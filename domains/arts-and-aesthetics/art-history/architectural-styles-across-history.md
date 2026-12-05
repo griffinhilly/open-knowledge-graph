@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 Architecture represents the largest and most visible art form, evolving through technological innovation (arches, vaults, iron frames), aesthetic preferences, and cultural values. Recognizable styles span periods—Romanesque, Gothic, Classical, Baroque, Modernist—and regions. Architectural history requires understanding both aesthetic form and practical function (load-bearing, climate, use), showing how beauty and engineering intersect.
 
+## How It's Best Learned
+Follow one problem, roofing a space while letting in light, through a sequence of solutions: post and lintel, round arch and barrel vault, pointed arch with ribbed vault and flying buttress, then steel frame. Sketch a cross-section of each and draw arrows for where the weight goes. Then identify the style of a building near you from both its structure and its ornament.
+
+## Common Misconceptions
+- Style is decoration that can be added to any building. (Many style changes followed structural ones; Gothic windows grew because pointed arches, ribbed vaults and buttresses moved weight off the walls.)
+- A building's style tells you when it was built. (Revival styles reuse older forms, so a nineteenth-century Gothic Revival church can look medieval.)
+- Romanesque churches were dark because their builders lacked skill. (Thick walls with small windows were a sound answer to the loads of round-arch vaulting, and the solid interiors suited the church's role as a refuge.)
+- Modernist buildings have no style because they removed ornament. (Stripping ornament was itself a stylistic position, as postmodern architects later argued.)
+
 ## Questions
 
 ```yaml

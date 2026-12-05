@@ -27,6 +27,15 @@ status: validated
 ## Core Idea
 Art history is not a neutral documentation of facts but a discipline shaped by interpretive frameworks and theoretical commitments. Different schools—formalist (analyzing style), iconographic (analyzing meaning), social historical (analyzing context), psychoanalytic, feminist (analyzing gender), postcolonial (analyzing power)—reveal different aspects of artworks and patterns. No single framework is comprehensive; together they show that interpreting art is an active practice shaped by the interpreter's values and historical moment.
 
+## How It's Best Learned
+Write four short readings of one painting, such as Picasso's Guernica: a formalist reading of its broken forms and grey palette, an iconographic reading of the bull, horse and light bulb, a social-historical reading tied to the 1937 bombing, and a feminist reading of its grieving women. Then list one thing each reading sees that the others miss.
+
+## Common Misconceptions
+- One framework is correct and the rest are biased. (Each framework asks different questions, so each reveals some features of a work and misses others.)
+- Sticking to documented facts keeps interpretation free of theory. (Choosing which facts matter and how to classify a style or period already involves theoretical commitments.)
+- Formalism is neutral, while feminist and postcolonial approaches are political. (Formalism also rests on assumptions, such as the priority of visual form over context; every approach brings values.)
+- Using several frameworks means every reading is as good as any other. (Each reading must still answer to the visual and documentary evidence, and some readings fit that evidence better.)
+
 ## Questions
 
 ```yaml

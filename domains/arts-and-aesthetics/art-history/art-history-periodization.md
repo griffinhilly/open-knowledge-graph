@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 Art history divides human creative expression into periods (Ancient, Medieval, Renaissance, Baroque, etc.) based on stylistic similarities, geographical context, and temporal boundaries. Periodization provides a framework for understanding how artistic styles developed, influenced each other, and responded to social, political, and technological changes. However, period boundaries are conventionally defined and often overlap; the divisions serve practical understanding rather than absolute historical markers.
 
+## How It's Best Learned
+Draw a timeline from 1300 to 1600 with two rows, Italy and northern Europe, and shade the years in which each region shows Gothic and Renaissance traits. The overlap shows why period dates are approximate. Then place a borderline work, such as a Jan van Eyck panel from the 1430s, and argue for each possible label.
+
+## Common Misconceptions
+- A period starts and ends on a fixed date everywhere at once. (Change was gradual and uneven; Italian artists worked in a Renaissance manner while much of northern Europe kept Gothic traditions.)
+- Every artist working within a period shares its style. (Period labels describe broad tendencies, and many artists mix traits or work against the dominant style.)
+- European period names fit art from every region. (Terms such as "Medieval" were built for European history and do not map cleanly onto China, West Africa or the pre-Columbian Americas.)
+- Later periods are more advanced than earlier ones. (Periodization groups works by shared traits; it does not rank them.)
+
 ## Questions
 
 ```yaml

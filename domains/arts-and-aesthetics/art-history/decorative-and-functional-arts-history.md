@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 Decorative arts, crafts, and functional design have historically been undervalued compared to 'fine art,' yet they represent crucial aspects of human creativity and cultural expression. Traditions like ceramics, textiles, metalwork, and furniture reveal technological innovation, aesthetic sophistication, and cultural values. The hierarchy between fine art and craft has particularly disadvantaged women artists (concentrated in textile and decorative traditions) and non-Western cultures. Examining decorative arts across cultures reveals the artificial nature of art-versus-craft distinctions.
 
+## How It's Best Learned
+Search one large museum's online collection for a raku tea bowl, a Navajo textile and a European oil painting, and record the department, gallery and label for each. The placement shows the hierarchy at work. Then study Judy Chicago's The Dinner Party as an argument: list the craft techniques it uses, such as china painting and needlework, and the ranking it challenges.
+
+## Common Misconceptions
+- The split between art and craft is natural and found in every culture. (It took shape in Renaissance and academic Europe; in the Japanese tea ceremony, for example, functional bowls hold the highest esteem.)
+- Craft takes less skill than painting. (Ceramics, weaving and metalwork can demand equal or greater technical mastery; the ranking reflected social status more than skill.)
+- Women worked in textiles and embroidery because they preferred those forms. (Exclusion from life classes, academies and large commissions channeled much of women's work into forms the hierarchy then dismissed.)
+- Now that museums collect craft, the hierarchy is gone. (It persists in separate museum departments, market prices and teaching curricula.)
+
 ## Questions
 
 ```yaml

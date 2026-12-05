@@ -24,7 +24,16 @@ status: validated
 # Evolution of Painting Techniques Across Historical Periods
 
 ## Core Idea
-Painting techniques evolved as artists discovered new materials (oils, synthetic pigments), developed methods (underpainting, glazing, impasto), and responded to aesthetic goals. Medieval fresco required different approaches than Renaissance tempera; Impressionism emerged partly from portable paints and faster-drying oils. Understanding technical innovation reveals artistic constraints and possibilities in different periods, and shows how material culture shapes aesthetic achievement.
+Painting techniques evolved as artists discovered new materials (oils, synthetic pigments), developed methods (underpainting, glazing, impasto), and responded to aesthetic goals. Fresco on walls required different approaches than tempera or oil on panels; Impressionism emerged partly from portable tube paints. Understanding technical innovation reveals artistic constraints and possibilities in different periods, and shows how material culture shapes aesthetic achievement.
+
+## How It's Best Learned
+Zoom in on high-resolution images of three works: a panel from Duccio's Maestà in egg tempera, Jan van Eyck's Arnolfini Portrait in oil, and a Monet from the 1870s. Compare how each builds skin, cloth and shadow: fine hatched strokes, smooth translucent glazes, or quick separate dabs. If you can, mix one pigment with egg yolk and one with linseed oil and try to blend each.
+
+## Common Misconceptions
+- Medieval painters lacked the skill to paint soft, glowing effects. (Egg tempera dries fast, which favors fine hatched strokes; deep layered glazes became practical with slow-drying oil.)
+- Jan van Eyck invented oil paint. (Oil binders were known earlier; van Eyck and other Netherlandish painters refined oil glazing to a new level.)
+- Fresco was replaced because it faded easily. (Pigment bound into the plaster is very durable; the main limit was speed, since each section had to be painted before the plaster set.)
+- New materials decide an artist's style. (Materials set limits on what is possible, and artists still choose how to work within those limits.)
 
 ## Questions
 

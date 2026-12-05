@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 Art Nouveau (1890-1910) applied curvilinear forms, organic motifs, and luxury materials across architecture, graphics, jewelry, and decorative arts. The style embraced industrial production techniques while celebrating nature's flowing lines and sensuous forms, serving as a bridge between aestheticism and modernist design principles.
 
+## How It's Best Learned
+Study photographs of one complete interior, such as the stair hall of Victor Horta's Hôtel Tassel in Brussels, and follow a single curve from the iron column into the painted walls and floor. Then set an Alphonse Mucha poster beside a Hector Guimard Métro entrance to see the same whiplash line in printed paper and in cast iron.
+
+## Common Misconceptions
+- Art Nouveau rejected industrial materials. (Designers such as Horta used iron and glass openly and shaped them into plant-like forms.)
+- Art Nouveau was mainly a painting style. (Its main achievements came in architecture, posters, jewelry, glass and furniture.)
+- The curves were surface decoration with no further purpose. (Designers offered organic forms as an alternative to recycled historical styles and plain utilitarian goods, and in Horta's buildings the curving forms were often the iron structure itself.)
+- Modernism threw Art Nouveau away completely. (Modernists dropped its ornament but kept its aim of designing the whole built environment.)
+
 ## Questions
 
 ```yaml

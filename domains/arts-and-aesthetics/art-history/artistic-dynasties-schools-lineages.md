@@ -20,6 +20,15 @@ status: validated
 ## Core Idea
 Art developed through lineages: Brueghel dynasty, Bellini workshop, Impressionist circles. Artists learned through apprenticeship or studio attendance, adopting and adapting their teachers' techniques. Some dynasties were biological (fathers teaching sons); others were studio-based (students of a master). Tracing these networks shows how innovation spreads, technical skill passes down, and aesthetic movements develop coherent voices. Family workshops were economically rational and artistically productive.
 
+## How It's Best Learned
+Draw a lineage tree for the Bellini family: Jacopo, his sons Gentile and Giovanni, and the younger painters linked to Giovanni's workshop. Then set an early Raphael, such as the Mond Crucifixion, beside a Perugino altarpiece, and compare both with Raphael's later School of Athens. The sequence shows absorption of a master's manner followed by departure from it.
+
+## Common Misconceptions
+- Great artists appear without teachers. (Most trained for years in a workshop or studio and began by copying their master's manner.)
+- A family dynasty passed talent down through blood. (Families passed down training, workshop methods, clients and contracts; the workshop was a business.)
+- A school of artists needs a master and pupils. (Circles such as the Impressionists shared ideas, exhibitions and techniques without a formal teacher.)
+- New techniques spread evenly across the art world. (They traveled along specific channels such as apprentices, traveling artists and imported works, so some regions adopted them decades later.)
+
 ## Questions
 
 ```yaml
@@ -69,4 +78,4 @@ The most literal form of artistic lineage is the **family dynasty**. The Bellini
 
 **Schools** and **circles** represent a looser but equally important form of lineage. The Impressionists were not a workshop or a family but a group of artists who exhibited together, painted side by side, exchanged ideas in cafés, and developed a shared set of technical innovations (broken brushwork, plein-air painting, the study of light). The Bauhaus was an institutional school that deliberately cultivated a lineage, with masters like Klee, Kandinsky, and Moholy-Nagy transmitting design principles to students who carried them worldwide. In each case, the school creates a recognizable style or approach — a "family resemblance" among works — that allows art historians to group works and trace influence even when direct documentation is lacking.
 
-Tracing these lineages matters because it reveals how **innovation actually spreads**. A technical breakthrough — oil glazing in the Van Eyck workshop, chiaroscuro in Caravaggio's circle, collage in the Cubist group — does not diffuse evenly across the art world. It travels along specific channels: from master to apprentice, from one member of a circle to another, from a prestigious academy to its graduates. When you can map these channels, you can explain not just why a particular style emerged but why it appeared *where* and *when* it did, and why some regions developed distinctive artistic traditions while others adopted innovations only after decades of delay.
+Tracing these lineages matters because it reveals how **innovation actually spreads**. A technical breakthrough — oil glazing in the Van Eyck workshop, tenebrism in Caravaggio's circle, collage in the Cubist group — does not diffuse evenly across the art world. It travels along specific channels: from master to apprentice, from one member of a circle to another, from a prestigious academy to its graduates. When you can map these channels, you can explain not just why a particular style emerged but why it appeared *where* and *when* it did, and why some regions developed distinctive artistic traditions while others adopted innovations only after decades of delay.

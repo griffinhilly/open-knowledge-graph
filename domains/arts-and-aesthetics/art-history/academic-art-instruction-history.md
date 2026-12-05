@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Formal art academies (beginning in Renaissance Italy, systematized in 17th-century France) fundamentally shaped artistic practice, canon formation, and definitions of 'high' art versus craft. Academies standardized hierarchies of genres, codified techniques, controlled access to artistic authority, and often excluded women and non-European artists. Academy practices both preserved knowledge and constrained innovation by enforcing convention—modern art revolts require understanding what academic art represented.
 
+## How It's Best Learned
+Draw the academy curriculum as a ladder: copying prints and drawings, then drawing plaster casts of ancient sculpture, then the live model. Then set Cabanel's The Birth of Venus beside Manet's Le Déjeuner sur l'herbe, both from 1863, and list each academic rule of finish, subject and genre that Manet's picture breaks.
+
+## Common Misconceptions
+- Academies taught technique and nothing more. (They also taught theory, including geometry, anatomy, perspective and the study of antiquity, in order to raise painting from a craft to a liberal art.)
+- The hierarchy of genres ranked paintings by how hard they were to make. (It ranked them by subject and purpose; history painting came first because it was meant to teach moral and intellectual lessons, so a superb still life still ranked below it.)
+- Academic art was bad art that modernism rightly swept away. (Academic training passed on real knowledge of anatomy, perspective and composition, and many modern artists trained in it; the fight was largely over authority and convention.)
+
 ## Questions
 
 ```yaml

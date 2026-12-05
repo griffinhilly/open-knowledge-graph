@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 Cubism (1907-1914) fragmented objects into geometric planes and presented multiple viewpoints simultaneously, dissolving Renaissance linear perspective and single-point viewpoint. Analytical and synthetic cubism progressively abstracted from recognizable representation, prioritizing formal structure and pictorial construction over illusionistic depth.
 
+## How It's Best Learned
+Draw a cup or bottle from three positions, then cut up the drawings and combine pieces of all three on one sheet. Next, compare an Analytic Cubist still life from 1910 or 1911 with Picasso's collage Still Life with Chair Caning (1912). The first breaks an object into facets, while the second builds a picture from flat shapes and real materials.
+
+## Common Misconceptions
+- Cubist paintings have no subject. (Analytic Cubist works keep subjects such as guitars, bottles and figures, broken into facets that the viewer can reassemble.)
+- Picasso and Braque fragmented objects because they could not handle perspective. (They rejected the single fixed viewpoint on purpose, as a claim about how we perceive objects from many angles over time.)
+- Analytic and Synthetic Cubism are two names for the same style. (Analytic Cubism breaks objects into facets in a muted palette; Synthetic Cubism builds images from flat shapes and pasted materials such as newspaper.)
+
 ## Questions
 
 ```yaml

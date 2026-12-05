@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 Art historians employ diverse frameworks: formal analysis (style, composition, technique); iconographic interpretation (symbols and meanings); contextual analysis (patronage, politics, social structures); psychoanalytic readings; feminist and postcolonial critique. No single framework exhausts an artwork's meaning; skilled interpretation combines approaches. Understanding these frameworks reveals how interpretation changes across time and cultures, and how historical evidence constrains but does not determine meaning.
 
+## How It's Best Learned
+Practice Panofsky's three levels on a simple image first: a woman holding scales, then the figure of Justice, then the idea of civic virtue. Next, analyze Goya's Third of May 1808 three times, once each with formal, iconographic and contextual analysis. For each pass, write down the question it asks and the kind of evidence it uses.
+
+## Common Misconceptions
+- Formal analysis is only for abstract art. (It applies to any work; describing the lantern light and the white shirt in Goya's Third of May 1808 is formal analysis of a figurative painting.)
+- Panofsky's levels can be applied in any order. (Each level depends on the one before: you identify what is shown before reading its symbols, and you know the symbols before reading their wider cultural meaning.)
+- Contextual analysis is objective because it rests on documents. (Choosing and reading documents involves judgment, and knowing who commissioned a work does not settle what it means.)
+- Two readings that disagree cannot both be valid. (They may answer different questions, such as how a portrait treats its female sitter and what the patron wanted from it.)
+
 ## Questions
 
 ```yaml

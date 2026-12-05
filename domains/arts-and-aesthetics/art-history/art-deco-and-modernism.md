@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 Art Deco (1920s-1930s) synthesized geometric abstraction, machine-age aesthetics, and streamlined forms in architecture, graphics, and industrial design. Where Art Nouveau embraced organic curves, Art Deco celebrated crystalline geometry and symmetrical composition as expressions of modernity, progress, and industrial rationality.
 
+## How It's Best Learned
+Compare one of Hector Guimard's Art Nouveau Paris Métro entrances with the Chrysler Building's crown and list the motifs each uses: plant stems and whiplash curves against sunbursts, chevrons and stepped forms. Then sort photographs of 1930s buildings, radios and trains into angular Deco and Streamline Moderne by looking at their corners and horizontal lines.
+
+## Common Misconceptions
+- Art Deco was a painting movement like Cubism. (It was mainly a design style, applied to architecture, furniture, jewelry, posters, typography and everyday objects.)
+- Art Deco opposed commerce like other avant-garde movements. (It served luxury and business openly, from Cartier jewelry to corporate skyscrapers.)
+- Streamline Moderne came first and angular Deco grew out of it. (The angular chevrons and ziggurats came first, in the 1920s; streamlined curves followed in the 1930s.)
+- Art Deco is an American style. (Its name comes from the 1925 Paris exposition, and it spread to cities as far apart as Mumbai, Shanghai and Havana.)
+
 ## Questions
 
 ```yaml

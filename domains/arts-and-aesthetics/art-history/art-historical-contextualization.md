@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 Artworks emerge from specific historical moments shaped by economics, politics, religious beliefs, technology, and social structures. Contextualizing art means understanding not only what is depicted but why it was made, who made it, who commissioned it, and how people of its time experienced it. This contextual reading often reveals meanings and intentions invisible when viewing art outside its original setting.
 
+## How It's Best Learned
+Build a context sheet for one work under four headings: patron, materials, intended setting, and first audience. Van Eyck's Arnolfini Portrait works well: list the mirror, candle, shoes and dog, write what each may have meant in 1430s Bruges, and mark which readings scholars still dispute. Then ask what a viewer of that time would have seen that you do not.
+
+## Common Misconceptions
+- Context means the artist's life story. (Biography is one part; patronage, materials, religion, economics and the first audience often explain more.)
+- A work means only what its first audience understood. (This error is called antiquarianism; artworks keep gaining meaning in later settings.)
+- Old art should be judged by today's standards, since good art is timeless. (This error is called presentism; a medieval altarpiece that follows set iconographic types met its own culture's standard of faithful repetition.)
+
 ## Questions
 
 ```yaml
@@ -51,7 +59,7 @@ Artworks emerge from specific historical moments shaped by economics, politics, 
 - question: "Contextual analysis of an artwork — reconstructing the circumstances of its creation, patronage, and original reception — can reveal meanings that are invisible from visual analysis alone."
   type: true-false
   answer: true
-  explanation: "The Van Eyck Arnolfini Portrait example in the explainer illustrates this directly: the mirror, candle, shoes, and dog are visually present, but their meaning as legal-documentary symbols within 15th-century Flemish culture is completely invisible without contextual knowledge. A viewer seeing only the visual surface sees a well-dressed couple in a bedroom; the contextually informed viewer sees what may be a legal record of a marriage contract. Context does not replace visual analysis — it extends it."
+  explanation: "The Van Eyck Arnolfini Portrait example in the explainer illustrates this directly: the mirror, candle, shoes, and dog are visually present, but their possible meanings within 15th-century Flemish culture, including Panofsky's disputed reading of them as signs of a legal marriage record, are invisible without contextual knowledge. A viewer seeing only the visual surface sees a well-dressed couple in a bedroom; the contextually informed viewer can weigh whether the painting records a marriage, a betrothal or something else. Context does not replace visual analysis — it extends it."
 
 - question: "The most rigorous art historical interpretation holds that an artwork's true meaning is fixed largely by what its original audience understood, and interpretations that reflect later concerns or values are methodologically invalid."
   type: true-false
@@ -68,7 +76,7 @@ Artworks emerge from specific historical moments shaped by economics, politics, 
 
 A painting in a museum looks like a self-contained object — a framed rectangle on a white wall, waiting to be appreciated for its colors, composition, and subject matter. But every artwork is the product of specific circumstances that shaped what the artist made and how audiences received it. **Art historical contextualization** is the practice of reconstructing those circumstances to understand what a work meant in its own time and place, and why it took the form it did.
 
-Consider a concrete example. Jan van Eyck's *Arnolfini Portrait* (1434) appears, at first glance, to be a straightforward depiction of a wealthy couple in their bedroom. But context transforms the reading entirely. The mirror on the back wall reflects two additional figures — witnesses. The single burning candle, the removed shoes, the small dog: each carries specific symbolic meaning within 15th-century Flemish visual culture. The painting may have functioned as a legal document recording a marriage contract — not a portrait in the modern sense at all. Without understanding the legal, religious, and commercial practices of Bruges in the 1430s, you see the surface but miss the purpose.
+Consider a concrete example. Jan van Eyck's *Arnolfini Portrait* (1434) appears, at first glance, to be a straightforward depiction of a wealthy couple in their bedroom. But context transforms the reading entirely. The mirror on the back wall reflects two additional figures, whom Erwin Panofsky read in 1934 as witnesses. The single burning candle, the removed shoes, the small dog: each has been read as a symbol within 15th-century Flemish visual culture. Panofsky argued that the painting served as a legal record of a marriage, not a portrait in the modern sense at all; many scholars now dispute that reading and the meaning of the objects, but the dispute itself turns on context. Without understanding the legal, religious, and commercial practices of Bruges in the 1430s, you see the surface but miss the purpose.
 
 Contextualization operates on several levels simultaneously. **Patronage** is often the most immediately revealing: who paid for the work, and what did they want? Renaissance altarpieces were commissioned by guilds, wealthy families, and churches, each with specific requirements about which saints to depict and how prominently the donor should appear. The Medici did not fund Botticelli out of pure aesthetic appreciation — art was a tool for projecting political legitimacy, religious piety, and cultural authority. **Technology and materials** constrain what is possible: oil painting enabled the luminous detail of Northern Renaissance panels; the availability of ultramarine (ground from lapis lazuli imported from Afghanistan) made the Virgin Mary's blue robe simultaneously a devotional statement and a display of expenditure. **Social structures** determine who can become an artist, what training they receive, and which subjects are considered worthy — the near-total exclusion of women from life drawing classes until the 19th century profoundly shaped the kinds of art women were able to produce.
 

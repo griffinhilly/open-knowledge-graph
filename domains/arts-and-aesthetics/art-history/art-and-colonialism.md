@@ -27,6 +27,15 @@ status: validated
 ## Core Idea
 European colonialism shaped global art history through erasure of non-Western artistic traditions, collection of colonial spoils into Western museums, and imposition of Western aesthetic categories on diverse practices. Postcolonial art history centers colonized artists' perspectives, recovers suppressed traditions, analyzes how colonialism distorted representation, and questions what remains in imperial-era museum collections. This work reveals how traditional art historical narratives obscured power relations and how recovering marginalized traditions challenges canonical histories.
 
+## How It's Best Learned
+Trace the life of one object, such as a Benin brass plaque: its making and use at the royal court, its seizure in the British raid of 1897, its sale and entry into a museum, and the current debate over its return. Then compare how two museums label similar objects. Ask who named the object, what category they chose, and whose account the label leaves out.
+
+## Common Misconceptions
+- Decolonizing art history means adding non-Western works to the existing canon. (Postcolonial scholars also question the canon's structure: its periods, its rankings of value, and categories such as art, craft and artifact.)
+- Major museum collections were built through neutral collecting and fair purchase. (Many objects were taken in military raids or under coercion, such as the Benin Bronzes seized by British forces in 1897.)
+- Postcolonial art history studies non-Western art and ignores European art. (It also examines European works, such as Orientalist paintings and ethnographic photographs, for how they pictured colonized peoples.)
+- Calling an object an "artifact" instead of "art" is a harmless label. (The label decided whether an object went to an ethnography museum or an art museum, and whether its maker was treated as an artist.)
+
 ## Questions
 
 ```yaml

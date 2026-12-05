@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 Art historical knowledge depends on evidence: museum records, provenance research, conservation reports, archival documents, scientific analysis (dendrochronology, pigment analysis). Archives in museums, libraries, and private collections preserve this evidence. Digital humanities and database technologies are transforming how art historians access and analyze information. Understanding archival methods reveals how gaps in the historical record (works destroyed, lost patrons, undocumented artists) shape our knowledge.
 
+## How It's Best Learned
+Take the published provenance of one painting from a museum website and rebuild it as a table: each owner, the dates, and the document that proves the transfer. Mark every gap. For any gap between 1933 and 1945, list the records you would search next, such as dealer stock books and sale catalogs. Then note what a pigment test could and could not settle about the same work.
+
+## Common Misconceptions
+- If an artist is missing from the archive, the artist did not exist or did not matter. (Archives keep what institutions chose to record, so silence often reflects exclusion from those institutions.)
+- Scientific tests can prove who painted a picture. (Tests such as dendrochronology and pigment analysis can set limits on a date or expose an anachronistic material, but they cannot by themselves name the painter or the owners.)
+- A gap in a provenance chain proves the work was stolen. (A gap calls for investigation, especially between 1933 and 1945, but many gaps come from lost papers or unrecorded private sales.)
+
 ## Questions
 
 ```yaml
@@ -31,11 +39,11 @@ Art historical knowledge depends on evidence: museum records, provenance researc
   type: multiple-choice
   options:
     - "Women artists were less prolific in this period, which explains the sparser documentation"
-    - "The archival gap reflects institutional exclusion — women were barred from academies and courts, so they left fewer institutional traces, not fewer artworks"
+    - "The archival gap reflects institutional exclusion — women were largely shut out of guild workshops and court posts, so they left fewer institutional traces, not fewer artworks"
     - "Archives are comprehensive records; absence of documentation indicates absence of activity"
     - "Court painters produced more commercially significant work, which always generates more documentation"
   answer: 1
-  explanation: "Archival survival reflects who had institutional access, not who was active. Court painters were documented because powerful patrons kept records of their commissions, payments, and appointments. Women artists excluded from guilds, academies, and court employment had no institutional structures generating records about them. The archive did not ignore women because they were absent; it underrepresents them because the institutions that created archives excluded them. Recognizing this bias — rather than inferring from archival silence that women weren't working — is a core methodological skill in art history."
+  explanation: "Archival survival reflects who had institutional access, not who was active. Court painters were documented because powerful patrons kept records of their commissions, payments, and appointments. Women artists largely excluded from guild workshops and court employment had few institutional structures generating records about them. The archive did not ignore women because they were absent; it underrepresents them because the institutions that created archives excluded them. Recognizing this bias — rather than inferring from archival silence that women weren't working — is a core methodological skill in art history."
 
 - question: "A museum is considering acquiring a painting with a provenance that shows a gap in documented ownership between 1933 and 1945. What is the primary significance of this specific gap?"
   type: multiple-choice

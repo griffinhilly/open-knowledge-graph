@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 Chinese, Japanese, and Korean landscape painting evolved from Daoist and Buddhist philosophical traditions, emphasizing atmospheric perspective, the artist's subjective response to nature, and spiritual cultivation through brushwork. Conveyed through hanging scrolls, handscrolls, and monochromatic ink techniques, these paintings prioritize poetic suggestion over descriptive detail.
 
+## How It's Best Learned
+View the two formats the way they were meant to be seen. Take in Fan Kuan's hanging scroll Travelers among Mountains and Streams from bottom to top, then move through a digitized handscroll, such as Along the River During the Qingming Festival, one arm's length at a time from right to left. Then look for Guo Xi's "three distances" (high, deep and level) in his Early Spring.
+
+## Common Misconceptions
+- Blank areas of silk or paper are unfinished. (Unpainted space works as mist, water, sky or distance and is a deliberate part of the composition.)
+- These paintings record specific places as they looked. (Painters often depicted idealized or imagined mountains, aiming to convey the spirit of nature over its exact appearance.)
+- Without linear perspective, these painters could not show depth. (They used other means, such as layered planes, mist and shifting viewpoints, to suggest vast distance.)
+- Monochrome ink was used because color was not available. (Colored landscape styles, such as the blue-and-green manner, also existed, so ink monochrome was a choice.)
+
 ## Questions
 
 ```yaml

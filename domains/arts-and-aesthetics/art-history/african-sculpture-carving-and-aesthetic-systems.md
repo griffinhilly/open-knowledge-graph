@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 African sculptural traditions across hundreds of distinct cultures feature bold abstraction, expressive carving, and forms that served religious, ceremonial, and social functions. These sophisticated works challenged Western representational assumptions and profoundly influenced early 20th-century European modernists seeking new formal vocabularies and authentic alternatives to academic realism.
 
+## How It's Best Learned
+Begin with one object whose use is well documented, such as a Kongo nkisi power figure, and learn how it was used before judging its form. Then compare objects from two cultures, such as a Fang reliquary guardian and a Baule figure, noting the differences in proportion, surface and purpose. The comparison shows why "African sculpture" covers many separate systems.
+
+## Common Misconceptions
+- Figures with an oversized head or short legs show that the carver lacked skill. (Proportion follows rule-governed systems; an enlarged head, for example, can signal wisdom or spiritual authority.)
+- African sculpture is a single shared style. (The continent holds thousands of distinct peoples, each with its own materials, conventions and purposes.)
+- These works were made to be looked at, like paintings in a gallery. (Many were made for use: masks were danced in performance, and power figures gathered nails and other materials through ceremonies over time.)
+- African sculpture became important when Picasso noticed it. (The works carried meaning and value in their own societies before any European artist saw them; the modernist encounter mainly changed European art.)
+
 ## Questions
 
 ```yaml

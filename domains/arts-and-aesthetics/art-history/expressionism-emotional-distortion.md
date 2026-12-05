@@ -26,7 +26,15 @@ status: validated
 # Expressionism and the Distortion of Form for Emotional Effect
 
 ## Core Idea
-Expressionist movements (German Expressionism, Fauvism, Italian Futurism) distorted color, form, and proportion to convey inner emotional states rather than external appearances. Expressionists embraced intensity, clashing colors, and gestural energy as direct expressions of subjective experience and psychological truth.
+Expressionist movements (German Expressionism, Fauvism) distorted color, form, and proportion to convey inner emotional states rather than external appearances. Expressionists embraced intensity, clashing colors, and gestural energy as direct expressions of subjective experience and psychological truth.
+
+## How It's Best Learned
+Set one of Kirchner's Berlin street scenes beside a photograph of a Berlin street from the same years. List each change of color, angle and proportion, and name the feeling each one produces. Then compare the Kirchner with Matisse's Woman with a Hat (1905) to see similar means of distortion serving a very different mood.
+
+## Common Misconceptions
+- Expressionist distortion shows poor drawing skill. (The distortions are chosen; Munch, for example, was a skilled draftsman who bent forms to convey feeling.)
+- Expressionism means painting anger or anxiety. (The Fauves used similar non-naturalistic color to express joy and vitality.)
+- Expressionism was one organized group with one program. (It included separate groups, such as Die Brücke and Der Blaue Reiter, with different aims and styles.)
 
 ## Questions
 
@@ -39,7 +47,7 @@ Expressionist movements (German Expressionism, Fauvism, Italian Futurism) distor
     - "That angular forms were the dominant academic style of early 20th-century Berlin"
     - "That figure drawing was considered less important than landscape in German Expressionism"
   answer: 1
-  explanation: "Kirchner was a trained artist who chose distortion purposefully. Calling his figures 'badly drawn' is like criticizing a jazz improvisation for not following classical notation — it applies the standards of one tradition to a work operating under entirely different ones. Expressionism's goal is not accurate representation of external reality but accurate representation of inner psychological experience. The angularity and jarring colors are not failures of technique; they are the technique."
+  explanation: "Kirchner trained mainly as an architect, but training is beside the point: he chose distortion purposefully. Calling his figures 'badly drawn' is like criticizing a jazz improvisation for not following classical notation — it applies the standards of one tradition to a work operating under entirely different ones. Expressionism's goal is not accurate representation of external reality but accurate representation of inner psychological experience. The angularity and jarring colors are not failures of technique; they are the technique."
 
 - question: "What distinguishes German Expressionists like Kirchner from French Fauves like Matisse, despite both movements using non-naturalistic color and distorted form?"
   type: multiple-choice

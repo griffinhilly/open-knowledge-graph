@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 Art history has traditionally centered on individual artists as creative geniuses whose biographies explain their work, but modern scholarship recognizes both the power and limitations of this biographical approach. An artist's life circumstances—access to materials, patronage, gender, education, cultural position—shape artistic production, yet reducing art to biography obscures broader historical patterns, workshop practices, and collective cultural forces. The 'artistic genius' myth has particularly excluded women and non-Western artists, making biographical recovery important for decentering historical narratives.
 
+## How It's Best Learned
+Take one painting by Frida Kahlo and sort explanations of it into two columns: what her accident and illness explain, and what they leave out, such as Mexican visual traditions, her politics and her relation to Surrealism. Then look at The Man with the Golden Helmet, once called a Rembrandt and later assigned to his circle, and ask what the change of label alters.
+
+## Common Misconceptions
+- An artist's life story is the key that unlocks the meaning of the work. (Biography is one context among many; patronage, training, materials and visual traditions also shape the work.)
+- Biography is irrelevant, so rigorous art history avoids it. (Life events leave real traces, such as Kahlo's injuries in her images of broken bodies.)
+- A painting attributed to a master was painted by that master alone. (Many pre-modern works came from workshops where trained assistants did much of the painting.)
+- The canon's great artists are there because they were the most talented. (The canon also reflects whose lives were recorded; women and artists outside European institutions were often left undocumented.)
+
 ## Questions
 
 ```yaml

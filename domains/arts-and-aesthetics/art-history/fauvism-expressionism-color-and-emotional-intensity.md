@@ -27,6 +27,14 @@ status: validated
 ## Core Idea
 Early 20th-century Fauvism and Expressionism liberated color from descriptive function—using vivid, non-naturalistic hues and distorted forms to convey psychological states, emotional intensity, and subjective experience. Rejecting Post-Impressionist balance, these movements pursued pure emotional expression and formal innovation as primary artistic goals.
 
+## How It's Best Learned
+Line up three paintings in order: a Gauguin from the 1890s, Matisse's Woman with a Hat (1905), and a Kirchner Berlin street scene. For each, ask whether the color still describes the object and what mood the color sets. Then recolor a black-and-white photograph of a face using only colors chosen for mood, to feel what freeing color from description means.
+
+## Common Misconceptions
+- Fauve color is random. (Matisse and Derain chose colors for their balance and effect across the whole canvas, even when the colors did not match the subject.)
+- Fauvism and German Expressionism are one movement under two names. (Both freed color from description, but Fauve color tended toward joy and decoration while German Expressionist color often carried anxiety and alienation.)
+- The Fauves used shocking color as political protest. (Their aims were mainly formal and sensory; the name "wild beasts" came from a critic's reaction to their color.)
+
 ## Questions
 
 ```yaml
