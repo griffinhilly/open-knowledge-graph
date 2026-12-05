@@ -8,6 +8,8 @@ prerequisites:
   type: hard
 - id: hypothesis-testing-fundamentals
   type: hard
+- id: z-test-t-test-means-theory
+  type: soft
 builds-toward:
 - neyman-pearson-lemma
 tags:

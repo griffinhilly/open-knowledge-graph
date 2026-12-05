@@ -9,7 +9,6 @@ prerequisites:
 builds-toward:
 - closed-sets-real-line
 - compact-sets
-- epsilon-delta-continuity
 tags:
 - open-sets
 - topology

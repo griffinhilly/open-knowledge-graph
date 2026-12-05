@@ -8,6 +8,8 @@ prerequisites:
   type: soft
 - id: probability-density-functions
   type: soft
+- id: independence-and-mutually-exclusive-events
+  type: soft
 builds-toward:
 - marginal-distributions-from-joint
 - conditional-distributions-of-random-variables

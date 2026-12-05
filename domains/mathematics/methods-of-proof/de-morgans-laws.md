@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: complement-of-a-set-intro
   type: soft
-builds-toward:
-- proof-structure-and-terminology
+builds-toward: []
 tags:
 - equivalence
 - negation

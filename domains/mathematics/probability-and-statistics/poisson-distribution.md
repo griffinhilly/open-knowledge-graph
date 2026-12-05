@@ -8,8 +8,9 @@ prerequisites:
   type: hard
 - id: expected-value
   type: soft
-builds-toward:
-- sampling-distributions
+- id: probability-with-combinatorics-probability-and-statistics
+  type: soft
+builds-toward: []
 tags:
 - poisson
 - rate

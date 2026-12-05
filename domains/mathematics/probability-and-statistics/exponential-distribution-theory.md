@@ -8,8 +8,7 @@ prerequisites:
   type: soft
 - id: geometric-distribution
   type: soft
-builds-toward:
-- poisson-distribution
+builds-toward: []
 tags:
 - exponential
 - waiting-time

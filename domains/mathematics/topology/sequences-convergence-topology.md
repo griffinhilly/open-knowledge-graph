@@ -6,6 +6,8 @@ course: topology
 prerequisites:
 - id: limit-points-and-accumulation
   type: hard
+- id: neighborhood-basis-topology
+  type: soft
 builds-toward:
 - continuous-functions-topology
 - first-countable-spaces

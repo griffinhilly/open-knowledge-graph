@@ -4,19 +4,18 @@ title: Integer Order of Operations
 domain: mathematics
 course: prealgebra
 prerequisites:
-  - id: order-of-operations
-    type: hard
-  - id: adding-integers
-    type: hard
-  - id: subtracting-integers
-    type: hard
-  - id: multiplying-integers
-    type: hard
-  - id: dividing-integers
-    type: hard
+- id: order-of-operations
+  type: hard
+- id: adding-integers
+  type: hard
+- id: subtracting-integers
+  type: hard
+- id: multiplying-integers
+  type: hard
+- id: dividing-integers
+  type: hard
 builds-toward:
-  - variable-expressions
-  - one-step-equations
+- variable-expressions
 tags: [order-of-operations, integers, PEMDAS]
 stage: abstract-reasoning
 status: validated

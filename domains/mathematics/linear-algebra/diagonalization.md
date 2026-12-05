@@ -10,6 +10,10 @@ prerequisites:
   type: hard
 - id: change-of-basis
   type: soft
+- id: composition-linear-transformations
+  type: soft
+- id: matrix-composition
+  type: soft
 builds-toward: []
 tags:
 - diagonalization

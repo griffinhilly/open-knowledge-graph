@@ -1,0 +1,121 @@
+ADD	composition-linear-transformations	diagonalization	soft	medium	A = PDP^-1 and A^n = PD^nP^-1 read as composing change-of-basis, scaling and change-back maps.
+ADD	matrix-composition	diagonalization	soft	medium	Same reason as composition-linear-transformations (near-duplicate topic); PDP^-1 is a composition of maps.
+DROP	composition-linear-transformations	eigenvalues-and-eigenvectors	-	medium	Av = lambda v needs a single linear map and determinants, not composition of maps.
+DROP	matrix-transpose	eigenvalues-and-eigenvectors	-	high	B never uses the transpose; it works with general A via det(A - lambda I) and null spaces.
+DROP	positive-definite-matrices	least-squares-approximation	-	medium	B needs only full column rank for (A^T A)^-1; positive definiteness is not invoked.
+DROP	singular-value-decomposition	least-squares-approximation	-	high	B is the normal-equations treatment via projection; SVD-based least squares is a later extension.
+DROP	covariance-between-random-variables	linear-regression	-	medium	B is the linear-algebra projection view of regression; covariance of random variables is not used.
+DROP	covariance-correlation-theory	linear-regression	-	medium	B is the linear-algebra projection view of regression; correlation coefficients are not used.
+DROP	matrix-transpose	matrix-inverses	-	medium	B defines inverses via AA^-1 = I, determinants and row reduction; transpose plays no role.
+DROP	gaussian-elimination-pivoting	matrix-norms-conditioning	-	high	B rests on SVD and vector norms; pivoting is motivated by conditioning, not the reverse.
+ADD	matrix-addition-subtraction	matrix-transpose	soft	medium	B states the property (A + B)^T = A^T + B^T, which assumes matrix addition.
+DROP	matrix-inverses	rank-nullity-theorem	-	medium	B counts pivot and free columns of kernel and image; inverses are not drawn on.
+DROP	determinants-2x2-3x3	systems-of-linear-equations	-	high	B covers Ax = b, consistency and column space with no determinant use.
+ADD	lp-completeness	banach-spaces	soft	medium	B names Lp as a canonical Banach space example; A reaches completeness via metric spaces, so no cycle.
+ADD	lp-space-completeness-riesz-fischer	banach-spaces	soft	medium	B names Lp as a canonical Banach space example (near-duplicate of lp-completeness).
+DROP	linear-functionals-dual-spaces	hilbert-spaces	-	medium	B defines complete inner product spaces and parallelogram law; duals and Riesz representation are not used.
+ADD	lebesgue-measure-real-line	lebesgue-integral-simple-functions	soft	medium	B's examples use interval lengths on [0,3] and the rationals having measure 0, both Lebesgue measure.
+DROP	null-sets-almost-everywhere	lebesgue-integral-simple-functions	-	medium	The simple-function integral needs only mu(A_i); almost-everywhere reasoning enters at later integral topics.
+ADD	set-operations	equivalence-relations	soft	medium	Partitions into disjoint classes and the disjointness proof draw on unions and intersections.
+ADD	uniqueness-proofs	injective-surjective-bijective	soft	medium	Proving injectivity (f(a1) = f(a2) forces a1 = a2) uses the same pattern as a uniqueness proof.
+JUDGE	logical-equivalence-propositional	logical-equivalences	-	medium	Near-duplicate topics across domains sharing logical-equivalence-intro; a merge-or-link decision, not a clear edge.
+DROP	proof-by-cases-exhaustion	mathematical-induction	-	medium	Induction is base case plus inductive step; B already lists proof-by-cases, so this duplicate adds nothing.
+DROP	proof-by-contradiction	proof-by-cases-exhaustion	-	high	Proof by cases splits a domain into exhaustive cases and needs no contradiction argument.
+DROP	de-morgans-laws	proof-structure-and-terminology	-	high	B is vocabulary (theorem, lemma, axiom, hypothesis); De Morgan's laws are not drawn on.
+ADD	direct-proof-introduction	proof-structure-and-terminology	soft	medium	B's annotate-a-proof exercise and hypothesis/conclusion terms build on having seen a first direct proof.
+DROP	proving-by-contradiction	proving-by-cases	-	high	Case analysis needs exhaustive cases and a direct argument in each, not contradiction.
+DROP	triple-integrals-cylindrical	applications-multivariable	-	medium	B's applications run through line integrals, optimization and Stokes/divergence; cylindrical coordinates are not used.
+DROP	triple-integrals-spherical	applications-multivariable	-	medium	B's sphere example needs only surface area and ball volume, not spherical-coordinate integration.
+ADD	tangent-planes	chain-rule-multivariable	soft	medium	The multivariable chain rule is derived from the linear approximation that tangent planes introduce.
+DROP	second-partials-test-extrema	constrained-optimization-lagrange	-	medium	B solves grad f = lambda grad g and checks candidates; the Hessian test is not used.
+DROP	mixed-partials-clairaut	critical-points-multivariable	-	medium	B needs only first partials set to zero; mixed partials enter at the second-partials test.
+JUDGE	contour-maps	gradient-vector	-	medium	Real link (grad is normal to level curves; B already has contour-maps-level-curves soft), but adding closes a cycle via level-sets-surfaces -> tangent-planes-surfaces -> gradient-vector; that soft edge into level-sets-surfaces looks backward.
+ADD	dot-product-geometry	gradient-vector	soft	high	Steepest ascent and orthogonality to level curves both rest on the dot product (D_u f = grad f . u).
+ADD	conservative-fields	greens-theorem	soft	medium	B's misconception on zero curl versus holes in the region is the conservative-field question.
+ADD	conservative-vector-fields	greens-theorem	soft	medium	Same as conservative-fields (near-duplicate topic); B's zero-curl, no-holes point concerns conservative fields.
+ADD	curl-and-divergence	greens-theorem	soft	medium	B states Green's theorem as the double integral of the (2D) curl over the region.
+ADD	curl-divergence	greens-theorem	soft	medium	Same as curl-and-divergence (near-duplicate topic); B is framed as integrating curl.
+DROP	second-partials-test	lagrange-multipliers	-	medium	Lagrange multipliers solve grad f = lambda grad g; second-derivative classification is not drawn on.
+ADD	equations-lines-planes	level-sets-surfaces	soft	medium	B's traces are intersections with planes z = c, and level sets of linear functions are planes.
+ADD	multivariable-functions-intro-domain	multivariable-limits	soft	medium	Limits are taken within the domain of f(x,y); B already has functions-of-several-variables hard, so soft suffices.
+DROP	tangent-planes-linear-approximation	optimization-multivariable-basics	-	medium	B's procedure is find, classify and compare critical and boundary points; linearization is not drawn on.
+DROP	contour-maps	partial-derivatives	-	medium	B is definition and computation; also partial-derivatives is already an ancestor of contour-maps, so adding it makes a cycle.
+DROP	conservative-fields	stokes-theorem	-	medium	B relates circulation to flux of curl and does not draw on potentials; A is already an ancestor via curl-divergence.
+DROP	curl-and-divergence	surface-integrals-flux	-	high	Flux integrals need parametrized surfaces and normals, not curl or divergence.
+DROP	level-sets-surfaces	tangent-planes-linear-approximation	-	medium	B treats tangent planes to graphs z = f(x,y); also B is already an ancestor of A via tangent-planes-surfaces, so adding it makes a cycle.
+ADD	directional-derivatives-gradient	vector-fields	soft	medium	Gradient fields are a canonical vector-field example and B's heat-flux example is a gradient field.
+ADD	quadratic-congruences	pells-equation	soft	medium	B's point that x^2 - 3y^2 = -1 is unsolvable rests on x^2 = 2 (mod 3) having no solution.
+DROP	sum-of-two-squares-theorem	pythagorean-triples-parametrization	-	medium	Euclid's parametrization does not need Fermat's two-squares theorem; B already lists the duplicate sum-two-squares-theorem.
+DROP	lu-decomposition-numerical-numerical-analysis	condition-number-of-a-matrix	-	medium	B defines kappa(A) = ||A|| ||A^-1|| and sensitivity; LU factorization is not drawn on.
+DROP	condition-number-of-a-matrix	jacobi-iterative-method	-	medium	Jacobi convergence turns on the spectral radius of D^-1(L+U), not the condition number.
+ADD	machine-epsilon	numerical-stability	soft	medium	B's double-precision example and backward-stability notion are measured against unit roundoff.
+ADD	convergence-iterative-methods	power-method-eigenvalues	soft	medium	Power-method convergence uses the same idea: repeated multiplication is governed by the dominant eigenvalue ratio.
+ADD	associative-property-multiplication-3rd	distributive-property	soft	medium	B's examples such as 3(2x) = 6x regroup factors, and B lists properties-of-operations as a soft base.
+ADD	commutative-property-multiplication-3rd	distributive-property	soft	medium	The area model and right-distribution (b + c)a rest on commutativity; B lists properties-of-operations as soft.
+DROP	integer-order-of-operations	one-step-equations	-	medium	A one-step equation applies a single inverse operation; order of operations is not drawn on.
+ADD	fractions-of-a-set	ratios	soft	medium	B's part-to-whole ratios (3 boys of 8) are fractions of a set.
+DROP	dividing-integers	solving-proportions	-	medium	Cross-multiplication then one division of positive numbers; signed-integer division is not needed and one-step-equations is already soft.
+DROP	discriminant	conic-sections-overview	-	medium	B covers standard forms, foci and axes; the quadratic discriminant is not used (the conic B^2-4AC test is a different object).
+DROP	odd-and-even-numbers-patterns-3rd	even-and-odd-functions	-	high	Shared name only; B's parity means symmetry under x -> -x, not number parity.
+ADD	confidence-intervals-rigorous-theory	bayesian-inference-foundations	soft	high	B explicitly contrasts credible intervals with confidence intervals.
+ADD	confidence-intervals-rigorous	bayesian-inference-foundations	soft	high	B explicitly contrasts credible intervals with confidence intervals (near-duplicate of the -theory topic).
+DROP	multivariate-normal-distribution	bayesian-inference-foundations	-	high	B's worked example is Beta-Binomial; the multivariate normal is not used.
+ADD	method-of-moments	consistency-of-estimators	soft	medium	B states method-of-moments estimators are consistent; A is staged one level higher, still draws-upon.
+DROP	sufficient-statistics	cramer-rao-lower-bound	-	medium	The CRLB proof uses Fisher information, the score and Cauchy-Schwarz; sufficiency is not used.
+DROP	differential-entropy	fisher-information	-	high	B is defined from the score function; differential entropy is not drawn on.
+ADD	independence-and-mutually-exclusive-events	conditional-distributions-of-random-variables	soft	medium	B's point that one variable's distribution depends on another's value is framed against independence.
+ADD	statistics-probability	discrete-random-variables	soft	medium	A is the bridge from relative frequency to probability; B's PMFs as bar charts summing to 1 build on it.
+DROP	uniform-distribution-continuous	exponential-distribution	-	medium	B builds on continuous random variables and the geometric distribution; the uniform is not used.
+ADD	stem-and-leaf-plots	histograms-and-frequency-distributions	soft	medium	A stem-and-leaf plot is a sideways histogram with bins by stem, a direct precursor.
+ADD	confidence-intervals-means-theory	hypothesis-testing-fundamentals	soft	medium	CI-test duality and shared standard-error machinery; intervals usually come first.
+ADD	confidence-intervals-means	hypothesis-testing-fundamentals	soft	medium	CI-test duality and shared standard-error machinery (near-duplicate of the -theory topic).
+ADD	confidence-intervals-proportions-theory	hypothesis-testing-fundamentals	soft	medium	CI-test duality and shared standard-error machinery for proportions.
+ADD	confidence-intervals-proportions	hypothesis-testing-fundamentals	soft	medium	CI-test duality for proportions (near-duplicate of the -theory topic).
+ADD	independence-and-mutually-exclusive-events	joint-probability-distributions	soft	medium	B says joint distributions reveal dependence structure; independence is the factorized baseline.
+ADD	box-and-whisker-plots	measures-of-spread	soft	medium	The prealgebra box plot gives a learner the IQR as box length before B formalizes it.
+DROP	binomial-distribution	normal-distribution	-	medium	B is the normal PDF, shape and CLT; the normal approximation to the binomial belongs to a separate topic.
+ADD	moment-generating-functions-theory	normal-distribution-theory	soft	medium	B's claim that linear combinations of independent normals are normal is standardly proved with MGFs.
+DROP	exponential-distribution-theory	poisson-distribution	-	medium	B derives Poisson as a binomial limit; exponential waiting times are not used (the dependence runs the other way).
+ADD	probability-with-combinatorics-probability-and-statistics	poisson-distribution	soft	medium	Deriving Poisson as a limit of the binomial uses C(n,k) counting.
+DROP	independence-and-multiplication-rule	random-variables-intro	-	medium	B defines a random variable as a function on outcomes; independence is not drawn on.
+DROP	regression-inference-hypothesis-tests	regression-diagnostics	-	medium	Diagnostics check assumptions before inference; B already builds toward inference-in-linear-regression, so the dominant direction is B -> inference.
+ADD	histograms-and-frequency-distributions	sampling-distributions	soft	medium	Sampling distributions are shown and read as histograms of simulated statistics.
+DROP	poisson-distribution	sampling-distributions	-	high	B covers the distribution of x-bar and p-hat; Poisson is not drawn on.
+ADD	z-test-t-test-means-theory	type-i-and-type-ii-errors	soft	medium	B's alpha/beta picture of the test statistic under H0 and H1 is usually worked with a z-test for a mean.
+DROP	open-closed-sets-real-line	epsilon-delta-continuity	-	medium	B is the epsilon-delta definition built on epsilon-N convergence; the open-set characterization is not used.
+DROP	open-sets-real-line	epsilon-delta-continuity	-	medium	B is the epsilon-delta definition built on epsilon-N convergence; the open-set characterization is not used.
+DROP	density-of-rationals	epsilon-n-convergence	-	medium	B's N = ceil(1/epsilon) uses the Archimedean property, not density of the rationals.
+DROP	taylors-theorem-remainder	lhopitals-rule-rigorous	-	high	B's proof runs on the Cauchy mean value theorem; Taylor's theorem is not used.
+DROP	uniform-continuity	riemann-integral-darboux-sums	-	medium	B defines upper/lower sums and the epsilon criterion; uniform continuity enters at integrability of continuous functions (riemann-integrability-criteria).
+ADD	sequential-characterization-continuity	uniform-continuity	soft	medium	Showing x^2 and 1/x fail uniform continuity is done with paired sequences x_n, y_n.
+DROP	extreme-value-theorem-rigorous	uniform-continuity-compact-sets	-	medium	B's proof uses Bolzano-Weierstrass and continuity at the limit directly; EVT is a sibling theorem, not an input.
+DROP	limit-superior-inferior	uniform-convergence	-	high	B reduces to a_n = sup |f_n - f| -> 0; limsup and liminf are not used.
+DROP	limit-superior-and-inferior	uniform-convergence-functions	-	high	B works with sup over x of |f_n - f|; limsup and liminf are not used.
+DROP	uniform-convergence-preserves-continuity	weierstrass-approximation-theorem	-	medium	B's Bernstein construction needs uniform convergence (already hard) and continuity of f, not the preservation theorem.
+JUDGE	uniform-convergence	weierstrass-m-test	-	medium	B truly needs uniform convergence (has duplicate uniform-convergence-functions hard), but adding closes a cycle via weierstrass-m-test -> uniform-convergence-power-series -> uniform-convergence (that soft edge looks backward).
+ADD	representations-of-abelian-groups	representation-ring	soft	medium	B's worked question computes R(Z/nZ) from the 1-dimensional characters of an abelian group.
+DROP	covering-spaces	classification-compact-surfaces	-	medium	B rests on van Kampen, quotient topology and invariants; covering spaces are not used.
+DROP	interior-operator-topology	closure-operator-topology	-	medium	B defines closure via closed supersets and limit points; the interior operator is not used.
+DROP	heine-borel-compact-sets	compactness-hausdorff-spaces	-	medium	B's results follow from open covers and Hausdorff separation; Heine-Borel is a special case, not an input.
+ADD	path-connected-spaces	connected-components-decomposition	soft	high	B's misconception contrasts components with path-joinability via the topologist's sine curve.
+DROP	closure-interior-boundary	continuous-functions-topology	-	medium	B uses only the preimage-of-open-sets definition; the closure characterization is not used.
+DROP	convergence-in-topology	continuous-functions-topology	-	medium	B uses no sequences; also A is staged higher than B.
+DROP	sequences-convergence-topology	continuous-functions-topology	-	medium	B uses only preimages of open sets; sequential continuity is not used.
+ADD	fundamental-group-circle	covering-spaces	soft	medium	B's z^3 example reads the image of p* as 3Z inside pi1(S^1) = Z.
+ADD	fundamental-group-of-circle	covering-spaces	soft	medium	B's z^3 example reads the image of p* as 3Z inside pi1(S^1) = Z (near-duplicate topic).
+DROP	connected-components	fundamental-group-definition	-	medium	B needs path-connectedness (already hard) for basepoint independence, not connected components.
+ADD	closure-interior-boundary	limit-points-and-accumulation	soft	medium	B states that the closure of A equals A together with its limit points, which uses the closure concept.
+DROP	closure-interior-and-boundary	limit-points-convergence-topology	-	medium	B defines limit points and convergence via neighborhoods; closure is not used.
+DROP	sequential-compactness	metrization-theorems	-	high	Metrization rests on regularity, countability and Urysohn's lemma; sequential compactness is not used.
+DROP	tietze-extension-theorem	metrization-theorems	-	high	Urysohn metrization uses Urysohn's lemma (already hard), not the Tietze extension theorem.
+DROP	subspace-topology	product-topology	-	medium	B builds the product from a basis of boxes and projections; subspaces are not used.
+DROP	subspace-topology	quotient-topology	-	medium	B defines the quotient via preimages under the quotient map; subspaces are not used.
+DROP	interior-closure-operators	separation-axioms-t3-regular	-	medium	B is stated with closed sets and open neighborhoods; the closure-operator characterization is not used.
+ADD	neighborhood-basis-topology	sequences-convergence-topology	soft	medium	B's point that sequences fail to describe non-first-countable spaces assumes countable neighborhood bases.
+DROP	first-countable-spaces	sequential-compactness	-	medium	B contrasts metric spaces with general spaces only; first countability is not drawn on.
+ADD	compactness-hausdorff-spaces	topological-manifolds-introduction	soft	medium	B's one-chart misconception uses that a compact subset of R^2 is closed.
+DROP	metrization-theorems	topological-manifolds-introduction	-	medium	B defines manifolds by Hausdorff, countable basis and charts; metrizability is not used (and A is staged higher).
+DROP	product-topology	topological-manifolds-introduction	-	medium	B's charts and examples (S^1 atlas, line with two origins, figure-eight) do not use product topology.
+DROP	tychonoff-theorem	topological-manifolds-introduction	-	high	Infinite products play no role in introducing manifolds.
+ADD	compactness-hausdorff-spaces	tychonoff-theorem	soft	high	B starts from the finite-product case, which A proves.
+ADD	quotient-maps-and-identification	van-kampen-theorem	soft	medium	B's wedge S^1 v S^1 and torus examples are identification spaces.

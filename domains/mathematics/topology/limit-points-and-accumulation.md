@@ -10,8 +10,10 @@ prerequisites:
   type: soft
 - id: neighborhoods-and-open-sets
   type: hard
+- id: closure-interior-boundary
+  type: soft
 builds-toward:
-  - sequences-convergence-topology
+- sequences-convergence-topology
 tags:
 - limit-points
 - convergence

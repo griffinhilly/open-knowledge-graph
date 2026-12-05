@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: rigorous-derivative-definition
   type: hard
-builds-toward:
-- lhopitals-rule-rigorous
+builds-toward: []
 tags:
 - taylor
 - remainder

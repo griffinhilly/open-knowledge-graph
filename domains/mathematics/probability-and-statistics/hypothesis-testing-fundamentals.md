@@ -16,6 +16,14 @@ prerequisites:
   type: soft
 - id: standard-normal-and-z-scores
   type: soft
+- id: confidence-intervals-means-theory
+  type: soft
+- id: confidence-intervals-means
+  type: soft
+- id: confidence-intervals-proportions-theory
+  type: soft
+- id: confidence-intervals-proportions
+  type: soft
 builds-toward:
 - type-i-and-type-ii-errors
 - z-test-and-t-test-for-means

@@ -6,8 +6,7 @@ course: 3rd-grade
 prerequisites:
 - id: even-and-odd-numbers
   type: soft
-builds-toward:
-- even-and-odd-functions
+builds-toward: []
 tags:
 - odd-even
 - patterns

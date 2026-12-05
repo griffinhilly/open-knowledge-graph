@@ -14,8 +14,7 @@ prerequisites:
   type: soft
 - id: total-differential
   type: soft
-builds-toward:
-- optimization-multivariable-basics
+builds-toward: []
 tags:
 - tangent-plane
 - linearization

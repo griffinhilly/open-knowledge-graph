@@ -10,6 +10,8 @@ prerequisites:
   type: hard
 - id: subrings-and-ideals
   type: soft
+- id: representations-of-abelian-groups
+  type: soft
 builds-toward: []
 tags:
 - representation-ring

@@ -14,6 +14,8 @@ prerequisites:
   type: soft
 - id: total-differential
   type: soft
+- id: tangent-planes
+  type: soft
 builds-toward:
 - implicit-differentiation
 - directional-derivatives-gradient

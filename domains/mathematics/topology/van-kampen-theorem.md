@@ -16,6 +16,8 @@ prerequisites:
   type: soft
 - id: simply-connected-spaces
   type: soft
+- id: quotient-maps-and-identification
+  type: soft
 builds-toward:
 - classification-compact-surfaces
 tags:

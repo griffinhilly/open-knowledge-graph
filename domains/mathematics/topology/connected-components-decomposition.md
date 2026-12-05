@@ -6,6 +6,8 @@ course: topology
 prerequisites:
 - id: connected-spaces
   type: hard
+- id: path-connected-spaces
+  type: soft
 tags:
 - connected-components
 - decomposition

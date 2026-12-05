@@ -8,6 +8,8 @@ prerequisites:
   type: soft
 - id: function-types-and-bijections
   type: soft
+- id: uniqueness-proofs
+  type: soft
 builds-toward:
 - cardinality-and-countability
 tags:

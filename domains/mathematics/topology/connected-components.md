@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: connected-spaces
   type: hard
-builds-toward:
-- fundamental-group-definition
+builds-toward: []
 tags:
 - components
 - equivalence-classes

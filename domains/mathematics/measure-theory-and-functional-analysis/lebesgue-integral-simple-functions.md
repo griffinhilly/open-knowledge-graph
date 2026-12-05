@@ -10,6 +10,8 @@ prerequisites:
   type: hard
 - id: introduction-lebesgue-integral
   type: soft
+- id: lebesgue-measure-real-line
+  type: soft
 builds-toward:
 - lebesgue-integral-non-negative
 tags:

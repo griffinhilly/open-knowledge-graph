@@ -15,7 +15,6 @@ prerequisites:
 builds-toward:
 - fundamental-theorem-line-integrals
 - greens-theorem
-- stokes-theorem
 tags:
 - conservative
 - potential-function

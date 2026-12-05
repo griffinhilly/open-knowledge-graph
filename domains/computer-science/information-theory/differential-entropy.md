@@ -13,7 +13,6 @@ prerequisites:
 builds-toward:
 - gaussian-channel
 - maximum-entropy-principle
-- fisher-information
 - information-geometry-basics
 tags:
 - differential entropy

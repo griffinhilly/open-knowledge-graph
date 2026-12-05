@@ -6,8 +6,7 @@ course: probability-and-statistics
 prerequisites:
 - id: continuous-random-variables
   type: hard
-builds-toward:
-- exponential-distribution
+builds-toward: []
 tags:
 - uniform
 - continuous-distribution

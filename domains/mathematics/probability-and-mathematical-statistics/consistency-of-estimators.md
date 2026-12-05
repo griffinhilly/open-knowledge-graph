@@ -8,6 +8,8 @@ prerequisites:
   type: hard
 - id: maximum-likelihood-estimation-theory
   type: soft
+- id: method-of-moments
+  type: soft
 builds-toward:
 - asymptotic-normality-mle
 tags:

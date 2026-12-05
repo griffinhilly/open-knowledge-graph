@@ -9,7 +9,6 @@ prerequisites:
 builds-toward:
 - determinant-properties
 - matrix-inverses
-- systems-of-linear-equations
 - characteristic-polynomial
 tags:
 - determinant

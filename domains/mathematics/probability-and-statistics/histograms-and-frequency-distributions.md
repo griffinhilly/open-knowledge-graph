@@ -6,6 +6,8 @@ course: probability-and-statistics
 prerequisites:
 - id: mean-median-mode
   type: soft
+- id: stem-and-leaf-plots
+  type: soft
 builds-toward:
 - normal-distribution
 - sampling-distributions

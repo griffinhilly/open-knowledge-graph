@@ -14,7 +14,6 @@ prerequisites:
   type: hard
 builds-toward:
 - greens-theorem
-- surface-integrals-flux
 tags:
 - curl
 - divergence

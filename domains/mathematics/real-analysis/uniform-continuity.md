@@ -6,6 +6,8 @@ course: real-analysis
 prerequisites:
 - id: epsilon-delta-continuity
   type: hard
+- id: sequential-characterization-continuity
+  type: soft
 builds-toward:
 - uniform-continuity-compact-sets
 - riemann-integral-darboux-sums

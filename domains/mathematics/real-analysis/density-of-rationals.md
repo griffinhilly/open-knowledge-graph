@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: supremum-and-infimum
   type: hard
-builds-toward:
-- epsilon-n-convergence
+builds-toward: []
 tags:
 - rationals
 - density

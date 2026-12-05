@@ -11,8 +11,7 @@ prerequisites:
 - id: compound-probability
   type: soft
 builds-toward:
-  - binomial-distribution
-  - random-variables-intro
+- binomial-distribution
 tags:
 - independence
 - multiplication-rule

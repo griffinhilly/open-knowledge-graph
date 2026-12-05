@@ -12,6 +12,8 @@ prerequisites:
   type: soft
 - id: rates-of-change-partial-derivatives
   type: soft
+- id: dot-product-geometry
+  type: soft
 builds-toward:
 - directional-derivatives
 - critical-points-multivariable

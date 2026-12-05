@@ -8,6 +8,8 @@ prerequisites:
   type: soft
 - id: vectors-in-3d
   type: hard
+- id: directional-derivatives-gradient
+  type: soft
 builds-toward:
 - line-integrals
 - curl-and-divergence

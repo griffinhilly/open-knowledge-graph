@@ -14,8 +14,7 @@ prerequisites:
   type: hard
 - id: existential-quantifier-introduction
   type: soft
-builds-toward:
-- proving-by-cases
+builds-toward: []
 tags:
 - proof
 - contradiction

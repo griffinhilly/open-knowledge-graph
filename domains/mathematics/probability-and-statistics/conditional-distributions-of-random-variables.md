@@ -14,6 +14,8 @@ prerequisites:
   type: hard
 - id: joint-probability-distributions
   type: hard
+- id: independence-and-mutually-exclusive-events
+  type: soft
 builds-toward:
 - conditional-expectation
 - bivariate-normal-distribution

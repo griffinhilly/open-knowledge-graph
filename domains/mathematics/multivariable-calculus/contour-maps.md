@@ -12,7 +12,6 @@ prerequisites:
   type: hard
 builds-toward:
 - directional-derivatives-gradient
-- partial-derivatives
 - gradient-vector
 tags:
 - contours

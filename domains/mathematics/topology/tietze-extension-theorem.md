@@ -10,8 +10,7 @@ prerequisites:
   type: hard
 - id: normal-spaces
   type: hard
-builds-toward:
-- metrization-theorems
+builds-toward: []
 tags:
 - tietze
 - extension

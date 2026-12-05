@@ -8,9 +8,11 @@ prerequisites:
   type: hard
 - id: place-value-whole-numbers
   type: soft
+- id: fractions-of-a-set
+  type: soft
 builds-toward:
-  - unit-rates
-  - proportions
+- unit-rates
+- proportions
 tags: [ratios, fractions, comparison]
 stage: abstract-reasoning
 status: validated

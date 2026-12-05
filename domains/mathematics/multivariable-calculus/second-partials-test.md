@@ -14,8 +14,7 @@ prerequisites:
   type: hard
 - id: mixed-partials-clairaut
   type: soft
-builds-toward:
-- lagrange-multipliers
+builds-toward: []
 tags:
 - second-derivative-test
 - Hessian

@@ -18,8 +18,7 @@ prerequisites:
   type: hard
 - id: tautologies-and-contradictions-methods-of-proof
   type: hard
-builds-toward:
-- proof-by-cases-exhaustion
+builds-toward: []
 tags:
 - proof
 - contradiction

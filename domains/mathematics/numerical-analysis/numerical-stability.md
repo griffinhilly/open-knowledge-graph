@@ -10,6 +10,8 @@ prerequisites:
   type: soft
 - id: rounding-errors
   type: hard
+- id: machine-epsilon
+  type: soft
 builds-toward:
 - condition-number
 tags:

@@ -8,6 +8,8 @@ prerequisites:
   type: hard
 - id: cartesian-products-relations
   type: hard
+- id: set-operations
+  type: soft
 tags:
 - relations
 - equivalence

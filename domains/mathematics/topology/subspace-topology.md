@@ -8,9 +8,7 @@ prerequisites:
   type: hard
 - id: subbasis-topology
   type: soft
-builds-toward:
-- product-topology
-- quotient-topology
+builds-toward: []
 tags:
 - subspace
 - relative-topology

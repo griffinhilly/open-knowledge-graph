@@ -6,6 +6,8 @@ course: probability-and-statistics
 prerequisites:
 - id: random-variables-intro
   type: hard
+- id: statistics-probability
+  type: soft
 builds-toward:
 - expected-value-and-variance
 - binomial-distribution

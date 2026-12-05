@@ -9,7 +9,6 @@ prerequisites:
 builds-toward:
 - compact-sets-heine-borel
 - connected-sets
-- epsilon-delta-continuity
 tags:
 - open-sets
 - closed-sets

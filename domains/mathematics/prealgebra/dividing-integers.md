@@ -4,11 +4,10 @@ title: Dividing Integers
 domain: mathematics
 course: prealgebra
 prerequisites:
-  - id: multiplying-integers
-    type: hard
+- id: multiplying-integers
+  type: hard
 builds-toward:
-  - integer-order-of-operations
-  - solving-proportions
+- integer-order-of-operations
 tags: [integers, division, operations]
 stage: abstract-reasoning
 status: validated

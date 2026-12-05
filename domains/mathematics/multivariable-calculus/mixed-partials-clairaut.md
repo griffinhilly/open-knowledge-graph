@@ -9,7 +9,6 @@ prerequisites:
 - id: clairaut-theorem
   type: soft
 builds-toward:
-- critical-points-multivariable
 - second-partials-test
 tags:
 - partials

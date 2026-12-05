@@ -14,7 +14,6 @@ prerequisites:
   type: hard
 builds-toward:
 - systems-of-linear-equations
-- rank-nullity-theorem
 tags:
 - matrices
 - inverses

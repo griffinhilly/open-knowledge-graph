@@ -12,9 +12,10 @@ prerequisites:
   type: soft
 - id: contour-maps-level-curves
   type: soft
+- id: equations-lines-planes
+  type: soft
 builds-toward:
 - contour-maps
-- tangent-planes-linear-approximation
 - gradient-vector
 tags:
 - level-sets

@@ -10,6 +10,8 @@ prerequisites:
   type: hard
 - id: properties-of-operations
   type: soft
+- id: commutative-property-multiplication-3rd
+  type: soft
 builds-toward:
 - two-step-equations
 - multiplying-polynomials

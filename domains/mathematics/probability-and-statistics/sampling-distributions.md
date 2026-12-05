@@ -22,6 +22,8 @@ prerequisites:
   type: soft
 - id: sampling-methods
   type: soft
+- id: histograms-and-frequency-distributions
+  type: soft
 builds-toward:
 - central-limit-theorem
 - confidence-intervals-means

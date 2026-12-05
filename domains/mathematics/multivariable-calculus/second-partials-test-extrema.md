@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: critical-points-multivariable-classification
   type: hard
-builds-toward:
-- constrained-optimization-lagrange
+builds-toward: []
 tags:
 - second-derivative-test
 - hessian

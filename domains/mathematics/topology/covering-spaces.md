@@ -12,9 +12,12 @@ prerequisites:
   type: soft
 - id: homotopy-paths
   type: hard
+- id: fundamental-group-circle
+  type: soft
+- id: fundamental-group-of-circle
+  type: soft
 builds-toward:
 - van-kampen-theorem
-- classification-compact-surfaces
 tags:
 - covering-spaces
 - deck-transformations

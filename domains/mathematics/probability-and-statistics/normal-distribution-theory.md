@@ -8,6 +8,8 @@ prerequisites:
   type: hard
 - id: bivariate-normal-distribution
   type: soft
+- id: moment-generating-functions-theory
+  type: soft
 builds-toward:
 - standard-normal-and-z-scores
 - central-limit-theorem

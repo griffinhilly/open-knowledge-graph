@@ -6,8 +6,7 @@ course: probability-and-statistics
 prerequisites:
 - id: linear-regression-simple-theory
   type: hard
-builds-toward:
-- regression-diagnostics
+builds-toward: []
 tags:
 - regression-inference
 stage: formal-systems

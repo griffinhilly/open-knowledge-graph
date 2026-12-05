@@ -6,8 +6,7 @@ course: numerical-analysis
 prerequisites:
 - id: gaussian-elimination-with-pivoting
   type: hard
-builds-toward:
-- condition-number-of-a-matrix
+builds-toward: []
 tags:
 - lu-decomposition
 - matrix-factorization

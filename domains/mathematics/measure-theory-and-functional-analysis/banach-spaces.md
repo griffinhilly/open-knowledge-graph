@@ -8,6 +8,10 @@ prerequisites:
   type: hard
 - id: completeness-metric-spaces
   type: hard
+- id: lp-completeness
+  type: soft
+- id: lp-space-completeness-riesz-fischer
+  type: soft
 builds-toward:
 - bounded-linear-operators
 tags:

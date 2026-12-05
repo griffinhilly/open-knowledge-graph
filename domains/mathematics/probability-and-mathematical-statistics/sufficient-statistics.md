@@ -10,7 +10,6 @@ prerequisites:
   type: soft
 builds-toward:
 - rao-blackwell-theorem
-- cramer-rao-lower-bound
 tags:
 - sufficient-statistics
 - statistics

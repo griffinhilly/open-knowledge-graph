@@ -8,6 +8,8 @@ prerequisites:
   type: hard
 - id: when-is-something-proven
   type: soft
+- id: direct-proof-introduction
+  type: soft
 builds-toward:
 - direct-proof
 - proof-by-contrapositive

@@ -9,7 +9,6 @@ prerequisites:
 builds-toward:
 - matrix-inverses
 - determinant-properties
-- eigenvalues-and-eigenvectors
 tags:
 - matrices
 - transpose

@@ -8,6 +8,8 @@ prerequisites:
   type: hard
 - id: mean-median-mode-with-data-sets
   type: hard
+- id: box-and-whisker-plots
+  type: soft
 builds-toward:
 - five-number-summary
 - boxplots-and-five-number-summary

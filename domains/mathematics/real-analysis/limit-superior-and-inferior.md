@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: subsequences
   type: hard
-builds-toward:
-- uniform-convergence-functions
+builds-toward: []
 tags:
 - limsup
 - liminf

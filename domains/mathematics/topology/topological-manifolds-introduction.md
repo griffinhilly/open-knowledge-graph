@@ -12,6 +12,8 @@ prerequisites:
   type: soft
 - id: local-compactness
   type: soft
+- id: compactness-hausdorff-spaces
+  type: soft
 tags:
 - manifolds
 - topological-manifolds

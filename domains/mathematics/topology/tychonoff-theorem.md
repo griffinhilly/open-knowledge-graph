@@ -10,8 +10,7 @@ prerequisites:
   type: hard
 - id: heine-borel-compact-sets
   type: soft
-builds-toward:
-- topological-manifolds-introduction
+builds-toward: []
 tags:
 - tychonoff
 - infinite-products

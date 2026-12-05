@@ -12,8 +12,7 @@ prerequisites:
   type: hard
 - id: limit-points-convergence-topology
   type: soft
-builds-toward:
-- metrization-theorems
+builds-toward: []
 tags:
 - sequential-compactness
 - convergent-subsequences

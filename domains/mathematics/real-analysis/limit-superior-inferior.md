@@ -12,8 +12,7 @@ prerequisites:
   type: soft
 - id: interchange-limit-derivative
   type: soft
-builds-toward:
-- uniform-convergence
+builds-toward: []
 tags:
 - limsup
 - liminf

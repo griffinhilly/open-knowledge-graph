@@ -18,8 +18,7 @@ prerequisites:
   type: soft
 - id: absolute-extrema-closed-interval
   type: soft
-builds-toward:
-- uniform-continuity-compact-sets
+builds-toward: []
 tags:
 - extreme-value
 - compactness

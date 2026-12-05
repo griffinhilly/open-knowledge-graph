@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: condition-number
   type: soft
-builds-toward:
-- jacobi-iterative-method
+builds-toward: []
 tags:
 - condition-number
 - matrix-sensitivity

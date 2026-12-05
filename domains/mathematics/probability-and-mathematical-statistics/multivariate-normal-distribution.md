@@ -16,7 +16,6 @@ prerequisites:
   type: soft
 builds-toward:
 - central-limit-theorem-rigorous
-- bayesian-inference-foundations
 tags:
 - multivariate-normal
 - distributions

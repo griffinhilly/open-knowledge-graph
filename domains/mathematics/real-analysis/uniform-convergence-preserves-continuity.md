@@ -18,7 +18,6 @@ prerequisites:
   type: hard
 builds-toward:
 - interchange-limit-integral
-- weierstrass-approximation-theorem
 tags:
 - uniform-convergence
 - continuity
