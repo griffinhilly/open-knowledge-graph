@@ -8,8 +8,7 @@ prerequisites:
   type: soft
 - id: early-reader-phonics-vocabulary-controlled
   type: soft
-builds-toward:
-- middle-grade-school-setting-social-dynamics
+builds-toward: []
 tags:
 - chapter-books
 - transitional-literature

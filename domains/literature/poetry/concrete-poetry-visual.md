@@ -10,8 +10,7 @@ prerequisites:
   type: soft
 - id: concrete-vs-abstract-in-poetry
   type: soft
-builds-toward:
-- digital-literature-circulation-comparison
+builds-toward: []
 tags:
 - concrete-poetry-visual
 - visual

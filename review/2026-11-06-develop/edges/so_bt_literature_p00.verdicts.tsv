@@ -1,0 +1,197 @@
+ADD	middle-grade-fiction-conventions	children-coming-of-age-bildung	soft	medium	Children's coming-of-age arcs are bounded middle-grade arcs (B's own example is Bridge to Terabithia), so MG conventions help.
+DROP	picture-book-narrative-construction	children-coming-of-age-bildung	-	medium	The coming-of-age arc does not draw on picture-book page and spread construction.
+DROP	nonsense-verse-linguistic-play-subversion	children-concrete-visual-poetry-form	-	medium	Concrete poetry's spatial form does not draw on nonsense wordplay; they are sibling forms of children's poetry.
+DROP	children-concrete-visual-poetry-form	children-graphic-novels-visual-literacy	-	medium	Graphic novels rest on sequential art and picture-book text-image integration, not on concrete poetry.
+DROP	newbery-caldecott-canon-and-awards	children-literature-censorship-banning-intellectual-freedom	-	medium	Censorship and challenge procedures do not require knowledge of award canons.
+DROP	alphabet-primer-learning-text	children-poetry-rhythmic-forms	-	medium	Nursery rhymes, limericks and ballads do not draw on alphabet books or primers.
+DROP	chapter-book-transition-form	middle-grade-school-setting-social-dynamics	-	medium	Chapter books precede MG in reading level, but school peer dynamics do not draw on the chapter-book form.
+DROP	board-and-concept-books-infants	picture-book-as-complete-art-form	-	medium	The picture book as unified art form does not depend on board books, a narrower sub-format.
+ADD	children-literature-didactic-function-morality	representation-diverse-voices-children-literature	soft	medium	B frames representation as both moral imperative and literary necessity, which is the didacticism-versus-quality debate.
+DROP	boarding-school-narrative-tradition	ya-adolescent-identity-exploration	-	medium	YA identity exploration does not draw on the boarding-school setting tradition.
+DROP	ya-romantic-relationships-first-love	ya-realism-contemporary-social-problems	-	medium	Social-problem realism does not draw on first-love romance conventions.
+DROP	myth-transformation-media	adaptation-dramatic-translation	-	medium	Both draw on adaptation theory as siblings; dramatic adaptation and translation do not draw on myth retelling.
+ADD	postcolonial-literature-encounter	casanova-literary-world-system	soft	medium	Casanova's center-periphery critique reads world letters as replicating colonial power, which postcolonial literature contests.
+ADD	anzaldua-borderlands-identity	diaspora-literature-displacement	soft	medium	Diaspora's border crossings and multiple identities draw on Anzaldua's borderlands and mestiza consciousness.
+DROP	adaptation-dramatic-translation	digital-literature-circulation-comparison	-	medium	Digital circulation, archives and e-literature do not draw on dramatic adaptation.
+DROP	diaspora-literature-displacement	digital-literature-circulation-comparison	-	medium	Digital circulation and distant reading do not draw on diaspora literature.
+DROP	literary-value-aesthetics-comparative	digital-literature-circulation-comparison	-	medium	B is about digital circulation and archive selection, not comparative aesthetic value.
+DROP	concrete-poetry-visual	digital-literature-circulation-comparison	-	medium	B is mainly about circulation and digital archives; concrete poetry is at most a precursor of e-poetry.
+ADD	authorial-function-construction	genetic-criticism-manuscripts	soft	medium	Genetic criticism challenges the inspired-genius myth of authorship, which draws on constructed-authorship theory.
+DROP	melodrama	genre-analysis-comparative	-	medium	Comparative genre theory (epic, lyric, tragedy, novel) does not draw on melodrama.
+ADD	prose-poetry-hybrid-form	genre-hybridity-mixing	soft	medium	Prose poetry is a paradigm case of the poetry-prose mixing that B theorizes.
+DROP	literary-influence-networks	literary-canonicity-power	-	medium	Canon and institutional power do not draw on influence-network genealogy.
+ADD	canon-contestation-pluralism	literary-cosmopolitanism	soft	medium	B asks whose voices are included in or excluded from canonized world literature, which is canon contestation.
+DROP	comparative-literary-analysis	literary-cosmopolitanism	-	medium	B is an ideological and ethical stance on circulation; it draws on the comparative-literature intro (already hard), not on analytic method.
+DROP	literary-influence-tradition	literary-cosmopolitanism	-	medium	Cosmopolitanism does not draw on Bloom's anxiety of influence.
+DROP	literary-periodization-global	literary-cosmopolitanism	-	medium	Cosmopolitanism does not draw on global periodization.
+DROP	literary-translation-interpretation	literary-cosmopolitanism	-	medium	B mentions an English-reading perspective but does not use translation-as-interpretation theory.
+ADD	literature-politics-ideology	literary-cosmopolitanism	soft	medium	B treats cosmopolitanism as an ideology with material effects, applying ideological critique.
+DROP	philosophy-literature-relationship	literary-cosmopolitanism	-	medium	B does not draw on philosophy-literature intersections.
+ADD	postcolonial-literature-theory	literary-cosmopolitanism	soft	high	B's critique of cosmopolitanism as a privileged English-reading perspective is a postcolonial critique.
+DROP	translation-ethics-venuti	literary-cosmopolitanism	-	medium	Cosmopolitanism does not need Venuti's domestication/foreignization distinction.
+ADD	world-literature-debates	literary-cosmopolitanism	soft	medium	B's contest over which world literature circulates is the Damrosch/Casanova debate in miniature.
+DROP	levinas-ethics-other	literary-cosmopolitanism	-	medium	B mentions alterity but does not need Levinas.
+DROP	said-orientalism-representation	literary-cosmopolitanism	-	medium	Reached through postcolonial theory (which has Said as hard); B does not use Said directly.
+DROP	postcolonial-rewriting-canon	literary-identity-nation-construction	-	medium	National canons and identity do not draw on writing-back to the canon; B already has postcolonial theory.
+DROP	postcolonial-translation-resistance	literary-identity-nation-construction	-	medium	B touches the language question but does not draw on translation-as-resistance theory.
+DROP	spivak-subaltern-voice	literary-identity-nation-construction	-	medium	National canon formation does not draw on the subaltern-speech argument.
+DROP	transtextuality-genette	literary-influence-tradition	-	medium	B's intertextuality is already a hard prerequisite; Genette's taxonomy is not needed.
+DROP	genealogical-contingency-emergence	literary-influence-tradition	-	medium	Bloom's influence model does not draw on Foucauldian genealogy.
+DROP	neoclassical-drama-formal-rules	literary-movements-comparative	-	medium	Comparing movements across traditions does not need neoclassical drama rules.
+DROP	romantic-drama-emotion-and-nature	literary-movements-comparative	-	medium	A single national genre case is not drawn on; B works at the movement level.
+DROP	digital-humanities-literary-analysis	literary-periodization-global	-	medium	Global periodization does not draw on computational analysis.
+ADD	world-literature-debates	literary-periodization-global	soft	medium	A says the debates shape how scholars periodize globally; B confronts Eurocentric period labels in that discourse.
+ADD	mahfouz-egyptian-realism	literary-realism-comparative	soft	medium	Mahfouz is a non-European realism case of the kind B compares; B already lists Tolstoy soft.
+ADD	premchand-hindi-realism	literary-realism-comparative	soft	medium	Premchand is a non-European realism case of the kind B compares; B already lists Tolstoy soft.
+DROP	world-literature-translation-negotiation	literary-value-aesthetics-comparative	-	medium	Comparing aesthetic criteria across traditions does not draw on translation ethics.
+DROP	philosophy-literature-relationship	literature-politics-ideology	-	medium	Ideological critique draws on Marxist, Foucauldian and Gramscian sources, not philosophy-literature intersections.
+ADD	expressionist-theatre-interior-states	modernism-international-movements	soft	medium	B names Berlin Expressionism as one of the linked avant-gardes; B already lists symbolist drama soft.
+DROP	romantic-drama-emotion-and-nature	modernism-international-movements	-	medium	B's modernism rejects realism; it does not draw on Romantic drama.
+ADD	imagism-poetry-precision-clarity	modernism-international-movements	soft	high	B's study method traces fragmentation through Imagism, Cubism and Russian Formalism.
+DROP	zola-experimental-novel-naturalism	modernism-international-movements	-	medium	B's avant-gardes reject realism; Zola's naturalism is not drawn on.
+DROP	lu-xun-modern-chinese-voice	modernism-international-movements	-	medium	B is the European avant-garde network (Paris, Moscow, Berlin); Lu Xun fits non-Western modernities instead.
+DROP	tang-dynasty-classical-poetry-forms	modernism-international-movements	-	medium	B does not draw on Tang classical forms.
+DROP	literary-influence-networks	modernism-non-western-centers	-	medium	B asks whether shared devices come from influence, but does not need influence-network genealogy.
+DROP	han-kang-existential-form	modernism-non-western-centers	-	medium	Han Kang is a contemporary writer, not part of the early-twentieth-century modernisms B covers.
+ADD	kawabata-minimalism-essence	modernism-non-western-centers	soft	medium	B names Japanese modernism; Kawabata was a New Sensationalist modernist (A itself lists japanese-modernism soft).
+DROP	mishima-beauty-death-aesthetics	modernism-non-western-centers	-	medium	Mishima's postwar traditionalist aesthetics are not drawn on by B's decentered modernisms.
+DROP	tagore-spiritual-modernity	modernism-non-western-centers	-	medium	B's multiple modernisms do not need Tagore, whom Bengali modernists largely reacted against.
+ADD	casanova-literary-world-system	moretti-distant-reading	soft	medium	Moretti's maps of world literary systems use the center-periphery model Casanova lays out.
+DROP	genre-analysis-comparative	narrative-forms-cross-cultural	-	medium	B is built on narratology and narrative voice; comparative genre theory is a sibling, not a source.
+DROP	myth-transformation-media	narrative-structures-cross-cultural	-	medium	Cross-cultural narrative structure does not draw on myth retelling across media.
+DROP	venuti-foreignizing-translation	postcolonial-literature-encounter	-	medium	Postcolonial encounter narratives do not need Venuti's translation theory.
+ADD	achebe-igbo-representation	postcolonial-literature-theory	soft	high	B's study method and questions are built on Things Fall Apart and Achebe's language essay.
+DROP	premchand-hindi-realism	postcolonial-literature-theory	-	medium	B's cases are Achebe and Ngugi; Premchand is not drawn on.
+DROP	tagore-spiritual-modernity	postcolonial-literature-theory	-	medium	B's theory and cases (Achebe, Ngugi, burden of representation) do not draw on Tagore.
+DROP	anzaldua-borderlands-identity	postcolonial-rewriting-canon	-	medium	Writing back to the canon does not draw on Anzaldua; B already has hybridity theory soft.
+DROP	comparative-literary-analysis	stylometry-distant-reading	-	medium	Stylometry draws on Moretti (hard), which already has A as hard; no direct dependence.
+JUDGE	world-literature-concept	weltliteratur-concept	-	medium	Mutual reinforcement; the modern circulation concept arguably builds on Goethe, so the dominant direction may be the reverse.
+DROP	memoir-family-narrative	biographical-narrative-structure	-	medium	Biography structure does not draw on family memoir.
+DROP	memoir-vs-autobiography	biographical-narrative-structure	-	medium	Biography is a separate life-writing form built on biography-literary-form; the memoir/autobiography split is not needed.
+ADD	nature-observation-technique	ecocriticism-landscape	soft	medium	B examines how writers' observations of nature are culturally framed, so it draws on observation technique.
+DROP	nature-writing-science-poetry	ecocriticism-landscape	-	medium	Reading landscape as ideology does not draw on the science-poetry blend.
+DROP	dillard-transcendent-observation	environmental-nonfiction	-	medium	B is crisis-focused writing built on the nature-writing tradition (hard); Dillard's mysticism is not drawn on.
+DROP	place-based-essayistic	environmental-nonfiction	-	medium	Environmental nonfiction about ecological crisis does not draw on place-based essay form.
+ADD	thoreau-naturalist-philosopher	environmental-nonfiction	soft	medium	B's mix of observation, science and ethical argument follows the Thoreau model.
+ADD	personal-essay-form	essay-collection-unity	soft	medium	Collection unity is built from individual personal essays in conversation.
+DROP	didion-writerly-authority	essayistic-argumentation	-	medium	Didion's detached authority is not exploratory argument; B rests on argumentative and personal essay forms.
+ADD	montaigne-essay-self-portraiture	essayistic-meditation	soft	high	Meditative essays that circle themes without conclusions descend directly from Montaigne's essais.
+ADD	montaigne-essay-self-portraiture	familiar-essay-conversational	soft	medium	The familiar essay's digressive, conversational self-presentation is Montaignean.
+DROP	creative-nonfiction-definition	graphic-memoir	-	medium	Already reached through memoir-vs-autobiography (hard), whose hard prerequisite is A; a direct edge adds nothing.
+DROP	capote-narrative-true-crime	immersion-reporting	-	medium	A is about true-crime narrative structure; immersion method does not draw on it.
+DROP	investigative-nonfiction	immersion-reporting	-	medium	Immersion and investigation are distinct reporting methods; neither draws on the other.
+DROP	new-journalism-movement	immersion-reporting	-	medium	B is a method grounded in literary-journalism technique; the movement's history is not drawn on.
+DROP	memoir-and-trauma	immersion-reporting-ethics	-	medium	Ethics of embedding with others does not draw on writing one's own trauma.
+DROP	frame-narrative-nonfiction	literary-journalism-technique	-	medium	Literary journalism's core techniques do not draw on frame narrative; A is a narrower device.
+DROP	memoir-family-narrative	memoir-and-trauma	-	medium	Trauma memoir does not draw on family-memoir ethics.
+ADD	memoir-vs-autobiography	memoir-and-trauma	soft	medium	Trauma memoir is a memoir subtype; memoir's selective, meaning-making form helps.
+DROP	autobiographical-authority	memoir-vs-autobiography	-	medium	Both rest on creative-nonfiction-definition; the form distinction does not draw on authority and credibility.
+DROP	nonfiction-voice-authenticity	memoir-vs-autobiography	-	medium	The memoir/autobiography distinction does not draw on voice and authenticity.
+DROP	memoir-structure-selectivity	narrative-arc-nonfiction	-	medium	General nonfiction arc does not depend on the memoir-specific structure topic.
+DROP	new-journalism-movement	narrative-journalism-characterization	-	medium	B is grounded in literary-journalism technique (hard); the movement's history is not needed.
+ADD	thoreau-naturalist-philosopher	place-based-essayistic	soft	high	B names Thoreau's Walden as the root of place-based writing.
+ADD	baldwin-essayist-voice	polemic-and-manifestos	soft	medium	B names Baldwin as an exemplar of polemic against systemic injustice.
+DROP	didion-writerly-authority	polemic-and-manifestos	-	medium	Didion's cool detachment is the opposite of B's combative polemic.
+DROP	mailer-engaged-intellectual	polemic-and-manifestos	-	medium	B's exemplars are Coates, Lorde and Baldwin; Mailer's interventions are not drawn on.
+DROP	nature-writing-science-poetry	science-writing-accessibility	-	medium	Making research accessible does not draw on nature writing's science-poetry blend.
+DROP	foucault-genealogy-discourse	apparatus-theory-ideological	-	medium	B is Althusserian apparatus theory; Foucault's genealogy is not drawn on.
+DROP	gaze-subjectivity-visuality	colonialism-orientalism-representation	-	medium	Said's Orientalism as discourse does not draw on gaze theory.
+ADD	althusser-ideology-apparatus	cultural-materialism	soft	medium	Cultural materialism (Dollimore, Sinfield) uses Althusser's account of ideology alongside Williams.
+DROP	barthesian-connotation-mythology	cultural-materialism	-	medium	Materialist analysis of culture does not draw on Barthes's semiology of myth.
+DROP	subject-and-interpellation	desire-lack-unconscious	-	medium	Althusser's interpellation borrows from Lacan, so any dependence runs the other way.
+ADD	virginia-woolf-time-interiority	feminist-literary-criticism	soft	medium	B's study method starts from Woolf's A Room of One's Own; A covers Woolf's feminist investment in women's experience.
+DROP	desire-lack-unconscious	gender-performativity-constitution	-	medium	B rests on subject formation and interpellation (hard); Butler's performativity does not need Lacanian desire.
+DROP	gaze-subjectivity-visuality	gender-performativity-constitution	-	medium	Performativity through iterated norms does not draw on gaze theory.
+DROP	new-historicist-context-specificity	genealogical-contingency-emergence	-	medium	New Historicism draws on Foucauldian genealogy, not the reverse; B's hard prerequisite is Foucault's genealogy.
+DROP	formalist-estrangement-technique	new-criticism-and-formalism	-	medium	B is Anglo-American New Criticism; Russian Formalist estrangement is a parallel school, not a source.
+ADD	deleuze-guattari-assemblage	object-oriented-ontology-literature	soft	medium	OOO and thing theory define their object-centered view against relational assemblage ontology.
+DROP	haraway-cyborg-boundary	object-oriented-ontology-literature	-	medium	Granting objects independent reality does not draw on the cyborg's nature-culture blending.
+DROP	biopolitics-literature	posthumanist-criticism	-	medium	Posthumanism rests on poststructuralism and Deleuze; Foucauldian biopolitics is not drawn on.
+ADD	interpretation-multiple-readings	reader-response-theory	soft	medium	Reader-response explains why texts support multiple readings by locating meaning in the reader.
+DROP	structuralist-deep-structure	semiotics-and-signs	-	medium	Both draw on structuralism-in-literature; sign theory does not need deep-structure analysis.
+DROP	formalist-estrangement-technique	structuralist-deep-structure	-	medium	Deep-structure analysis does not draw on defamiliarization.
+DROP	postcolonial-difference-hybridity	subject-and-interpellation	-	medium	Bhabha's hybridity draws on subject theory, not the reverse (A is advanced, B formal-systems).
+DROP	desire-lack-unconscious	symbolic-order-language-meaning	-	medium	A's own core idea says subjectivity emerges through the symbolic order, so dependence runs the other way.
+ADD	narrative-ideology-representation	symptomal-reading-ideology	soft	medium	Symptomal reading reads a narrative's gaps and absences for ideology, building on narrative-ideology analysis.
+DROP	twine-interactive-platform	branching-narrative-choice	-	medium	Twine is a tool for branching narrative; the concept does not draw on the tool.
+DROP	patchwork-girl-materiality-gender	ergodic-reading-effort-interpretation	-	medium	Patchwork Girl is a case; B draws on Aarseth's ergodic concept.
+DROP	transmedia-storytelling-multiplatform	fan-fiction-transformative-culture	-	medium	Fan fiction as transformative practice does not draw on transmedia franchise design.
+DROP	afternoon-a-story-lexical-paths	hypertext-lexia-fragmented-structure	-	medium	Afternoon is a case that applies the lexia; B draws on hypertext-fiction-form.
+DROP	ian-hamilton-finlay-garden-text	locative-literature-gps-place-specific	-	medium	GPS-locative narrative does not draw on Finlay's garden poetry.
+DROP	collaborative-fiction-community-networks	participatory-narrative-audience-creation	-	medium	Participatory narrative is the broader concept; it does not depend on the narrower collaborative-fiction case.
+DROP	inform-language-fiction-authoring	procedural-narrative-system-generation	-	medium	Procedural generation does not draw on the Inform authoring language.
+ADD	franz-kafka-alienation-absurdity	absurdist-theatre	soft	medium	Kafka's alienation and absurdity are a standard precursor to the Theatre of the Absurd.
+DROP	monologue-and-soliloquy-craft	character-transformation-arc	-	medium	Character arcs rest on motivation and conflict, not on monologue craft.
+DROP	subtext-and-unspoken-meaning	character-transformation-arc	-	medium	Character arcs rest on motivation and conflict, not on subtext.
+DROP	restoration-comedy-wit-and-manners	comedic-timing-and-pacing	-	medium	Comedic timing does not draw on Restoration comedy.
+ADD	dramatic-exposition-revelation	dialogue-construction-stage	soft	medium	B says stage dialogue must carry all exposition without authorial intrusion, which draws on exposition technique.
+DROP	script-notation-and-direction	dialogue-construction-stage	-	medium	Writing dialogue does not draw on stage-direction notation.
+DROP	tragic-irony-fate-and-knowledge	domestic-tragedy-intimate-conflict	-	medium	Domestic tragedy rests on tragic form and character development, not tragic irony.
+DROP	scene-beats-and-structure	dramatic-climax-construction	-	medium	Climax construction rests on climax, crisis and dramatic structure, not beat analysis.
+DROP	monologue-and-soliloquy-craft	dramatic-conventions-audience-contract	-	medium	B uses the soliloquy as a convention (soliloquy-and-aside), not monologue-writing craft.
+DROP	theatrical-period-movements	dramatic-conventions-audience-contract	-	medium	B notes conventions vary by period but rests on theatrical-conventions; period history is not drawn on.
+DROP	dramatic-conventions-audience-contract	dramatic-form-and-structure-types	-	medium	Structural types (well-made, episodic, circular) rest on dramatic structure, not the audience contract.
+DROP	ensemble-and-collective-drama	dramatic-form-and-structure-types	-	medium	B's structural types do not include or draw on ensemble focus.
+DROP	tragic-and-comic-vision	dramatic-form-and-structure-types	-	medium	Structural form types do not draw on tragic and comic vision (A is also staged higher).
+DROP	greek-tragedy-structure-performance	dramatic-form-and-structure-types	-	medium	B rests on dramatic structure and five-act structure; Greek tragedy is not drawn on.
+DROP	shakespeare-plays-dramatic-innovation	dramatic-form-and-structure-types	-	medium	B's structural survey does not draw on Shakespeare specifically; five-act structure is already hard.
+DROP	chekhov-modern-drama	dramatic-form-and-structure-types	-	medium	B's structural survey does not draw on Chekhov.
+DROP	kalidasa-sanskrit-drama	dramatic-form-and-structure-types	-	medium	B's structural survey does not draw on Sanskrit drama.
+DROP	soyinka-yoruba-theatre	dramatic-form-and-structure-types	-	medium	B's structural survey does not draw on Soyinka.
+DROP	shakespeare-plays-dramatic-innovation	dramatic-irony-in-drama	-	medium	B's anchor case is Oedipus Rex; Shakespeare is not drawn on.
+DROP	character-entrance-and-exit-function	dramatic-tension-and-suspense	-	medium	Tension rests on conflict and structure; entrances and exits are not drawn on.
+DROP	stichomythia-rapid-dialogue-exchange	dramatic-tension-and-suspense	-	medium	Tension is general; stichomythia is one narrow device that uses it.
+DROP	dramatic-conventions-audience-contract	ensemble-and-collective-drama	-	medium	Ensemble drama rests on the Greek chorus and character roles, not the audience contract.
+DROP	fourth-wall-convention-and-breaking	expressionist-theatre-interior-states	-	medium	Expressionism distorts reality to show inner states; it does not draw on the fourth wall.
+DROP	comic-relief	farce-and-physical-comedy	-	medium	Farce does not draw on comic relief within serious drama.
+ADD	commedia-dell-arte-tradition	farce-and-physical-comedy	soft	medium	Farce's stock situations, comic business and slapstick come from the commedia tradition.
+DROP	sentimental-comedy-and-pathos	melodrama	-	medium	Melodrama's moral clarity and sensation do not draw on sentimental comedy.
+DROP	five-act-structure	modern-realist-drama	-	medium	Modern realist drama rests on the well-made play and dramatic structure, not five-act form.
+DROP	subtext-and-unspoken-meaning	monologue-and-soliloquy-craft	-	medium	A soliloquy voices inner thought directly; it does not draw on subtext.
+DROP	character-transformation-arc	protagonist-antagonist-pairing	-	medium	The central opposition rests on conflict and character roles, not on transformation arcs.
+DROP	dramatic-action-and-activity	protagonist-antagonist-pairing	-	medium	The pairing rests on dramatic conflict and character roles; the action/activity distinction is not drawn on.
+DROP	neoclassical-drama-formal-restraint	restoration-comedy-wit-and-manners	-	medium	Restoration comedy rests on comedy and satire (both hard); neoclassical restraint is not drawn on.
+DROP	shakespearean-drama-early-modern	restoration-comedy-wit-and-manners	-	medium	Restoration comedy of manners does not draw on Elizabethan theatre.
+ADD	shakespearean-drama-early-modern	romantic-drama-emotion-and-nature	soft	medium	Romantic drama's rejection of the unities took Shakespeare as its model against neoclassical rules.
+DROP	neoclassical-satire-pope-swift	satire-in-drama	-	medium	Dramatic satire rests on comedy and irony; Pope and Swift's verse and prose satire is not drawn on.
+DROP	dialogue-construction-stage	scene-beats-and-structure	-	medium	Beat analysis rests on dramatic structure and action, not dialogue-writing craft.
+DROP	script-notation-and-direction	scene-beats-and-structure	-	medium	B already has stage-directions-and-performance-text soft, which covers the same ground.
+DROP	dramatic-space-and-setting	stage-blocking-movement	-	medium	Blocking rests on stagecraft and mise-en-scene; setting as an active element is not drawn on.
+DROP	dramatic-form-and-structure-types	theatrical-period-movements	-	medium	The period survey rests on Greek drama and commedia (hard); structural types are not drawn on.
+DROP	ensemble-and-collective-drama	theatrical-period-movements	-	medium	The period survey does not draw on ensemble structure.
+DROP	stage-blocking-movement	theatrical-period-movements	-	medium	The period survey does not draw on blocking.
+ADD	neoclassical-drama-formal-rules	theatrical-verisimilitude-believability	soft	medium	B's verisimilitude as internal coherence rather than photographic realism is the neoclassical vraisemblance behind the unities and decorum.
+ADD	character-transformation-arc	theme-in-dramatic-action	soft	medium	B says theme emerges from what characters choose when facing their central dilemma, which is the transformation arc.
+DROP	denouement-and-resolution	theme-in-dramatic-action	-	medium	Theme through action does not draw on denouement.
+DROP	dramatic-form-and-structure-types	theme-in-dramatic-action	-	medium	Theme through action does not draw on structural type.
+DROP	dramatic-space-and-setting	theme-in-dramatic-action	-	medium	Theme through action does not draw on setting.
+DROP	protagonist-antagonist-pairing	theme-in-dramatic-action	-	medium	Theme through choice does not need the pairing topic; B rests on theme analysis.
+DROP	denouement-and-resolution	tragic-and-comic-vision	-	medium	Tragic and comic vision rests on tragic form and comedy (hard), not denouement.
+DROP	theme-in-dramatic-action	tragic-and-comic-vision	-	medium	Tragic and comic vision as worldviews rests on tragic form and comedy, not theme through action.
+DROP	tragic-irony-fate-and-knowledge	tragic-hero-and-hamartia	-	medium	Hamartia rests on Aristotelian tragedy; tragic irony is not drawn on.
+DROP	sentimental-comedy-and-pathos	tragicomedy	-	medium	Tragicomedy rests on tragedy and comedy (both hard), not sentimental comedy.
+DROP	picaresque-rogue-narrative	bildungsroman-transformation-arc	-	medium	B mentions the picaresque only as a contrast in a question distractor.
+DROP	exposition-technique-and-info-delivery	dialogue-formatting-and-attribution	-	medium	Dialogue formatting is mechanical convention; it does not draw on exposition.
+DROP	narration-and-narrative-constraint	dialogue-formatting-and-attribution	-	medium	Dialogue formatting does not draw on narrative constraint.
+DROP	exposition-in-drama	dialogue-in-fiction	-	medium	Fiction dialogue rests on characterization and pragmatics, not dramatic exposition.
+DROP	world-building	dystopian-fiction	-	medium	B centers on extrapolating present social anxieties; it already has speculation-extrapolation soft.
+DROP	character-entrance-and-exit-function	exposition-technique-and-info-delivery	-	medium	Prose exposition does not draw on stage entrances and exits.
+DROP	chaucer-canterbury-tales	frame-narrative	-	medium	Canterbury Tales is a named example, but the case topic applies the frame concept; the dominant direction is concept to case.
+DROP	psychological-novel-consciousness	free-indirect-discourse	-	medium	FID is a technique the psychological novel uses; the dependence runs the other way.
+DROP	resolution-and-denouement-genre-variation	genre-conventions-and-reader-contract	-	medium	Genre variation in endings draws on genre conventions, not the reverse.
+DROP	suspense-and-tension-building	genre-conventions-and-reader-contract	-	medium	The genre contract rests on genre analysis; suspense is not drawn on.
+DROP	worldbuilding-beyond-fantasy	genre-hybrid-and-cross-genre-fiction	-	medium	Genre hybridity rests on genre conventions, not worldbuilding.
+DROP	genre-hybrid-and-cross-genre-fiction	genre-parody-metafiction-self-awareness	-	medium	Both rest on genre conventions (hard); parody does not need hybridity.
+DROP	narration-and-narrative-constraint	interior-consciousness-and-mind-representation	-	medium	Rendering thought rests on stream of consciousness and focalization, not information constraint.
+DROP	fantasy-worldbuilding-internal-logic	magical-realism	-	medium	Magical realism has no separate secondary world; B already has fantasy-genre soft.
+JUDGE	narrative-distance-focalization-theory	narration-and-narrative-constraint	-	medium	Near-duplicate scope (who knows what); the simpler constraint topic looks like the base, so the direction may be reversed.
+DROP	exposition-technique-and-info-delivery	narrative-distance-focalization-theory	-	medium	Focalization theory does not draw on exposition technique.
+DROP	moral-ambiguity-and-complex-antagonists	narrative-distance-focalization-theory	-	medium	Distance shapes sympathy for ambiguous characters, so any dependence runs the other way.
+DROP	flaubert-madame-bovary-style	narrative-distance-focalization-theory	-	medium	Flaubert is an example in B's questions; the Flaubert topic applies narrative distance, not the reverse.
+DROP	realist-novel-objective-representation	narrative-distance-focalization-theory	-	medium	Focalization theory rests on point of view and narrator types, not realist representation.
+DROP	short-story-compression-effect	narrative-pacing	-	medium	B already has short-story-form soft; compression and epiphany are not drawn on.
+DROP	queer-temporal-non-linearity	narrative-time-experimentation	-	medium	Experimental narrative time does not draw on queer temporality theory (A is also expert, B formal-systems).
+DROP	multiperspectival-ensemble	narrative-time-experimentation	-	medium	Temporal manipulation does not draw on multiple perspectives.
+DROP	bakhtin-dialogism	narrative-voice	-	medium	Narrative voice is a base topic (POV, tone, diction); Bakhtin builds on it, not the reverse.
+DROP	dialogic-heteroglossia-voices	narrative-voice	-	medium	Narrative voice is a base topic; heteroglossia builds on it, not the reverse.
+DROP	sensory-imagery-and-description	narrative-voice	-	medium	Narrative voice rests on POV, tone and diction, not sensory imagery.

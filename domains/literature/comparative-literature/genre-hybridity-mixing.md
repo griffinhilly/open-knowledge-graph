@@ -12,6 +12,8 @@ prerequisites:
   type: soft
 - id: genre-conventions-as-system
   type: hard
+- id: prose-poetry-hybrid-form
+  type: soft
 builds-toward:
 - literary-adaptation-media
 tags:

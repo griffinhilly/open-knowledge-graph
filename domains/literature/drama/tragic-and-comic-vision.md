@@ -12,8 +12,7 @@ prerequisites:
   type: soft
 - id: farce-and-physical-comedy
   type: soft
-builds-toward:
-- dramatic-form-and-structure-types
+builds-toward: []
 tags:
 - tragedy
 - comedy

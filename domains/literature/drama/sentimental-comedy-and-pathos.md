@@ -8,9 +8,7 @@ prerequisites:
   type: hard
 - id: emotional-storytelling-rhetorical-technique
   type: soft
-builds-toward:
-- melodrama
-- tragicomedy
+builds-toward: []
 tags:
 - comedy
 - sentiment

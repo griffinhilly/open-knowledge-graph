@@ -14,6 +14,8 @@ prerequisites:
   type: soft
 - id: literary-cosmopolitanism
   type: soft
+- id: postcolonial-literature-encounter
+  type: soft
 builds-toward:
 - moretti-distant-reading
 tags:

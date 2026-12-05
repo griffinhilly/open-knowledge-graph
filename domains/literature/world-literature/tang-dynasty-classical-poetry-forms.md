@@ -12,8 +12,7 @@ prerequisites:
   type: soft
 - id: regulated-verse-lushi-form-compression
   type: soft
-builds-toward:
-- modernism-international-movements
+builds-toward: []
 tags:
 - chinese-literature
 - tang-dynasty

@@ -10,8 +10,7 @@ prerequisites:
   type: soft
 - id: discourse-and-power
   type: soft
-builds-toward:
-- postcolonial-literature-encounter
+builds-toward: []
 tags:
 - translation-theory
 - cultural-politics

@@ -13,7 +13,6 @@ prerequisites:
 builds-toward:
 - personal-essay-form
 - essay-self-portraiture
-- memoir-vs-autobiography
 tags:
 - voice
 - style

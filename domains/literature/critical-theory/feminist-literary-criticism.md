@@ -10,6 +10,8 @@ prerequisites:
   type: soft
 - id: theme-identification
   type: soft
+- id: virginia-woolf-time-interiority
+  type: soft
 builds-toward:
 - gender-and-sexuality-in-literature
 - intersectionality-in-criticism

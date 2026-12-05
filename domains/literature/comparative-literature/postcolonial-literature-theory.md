@@ -12,6 +12,8 @@ prerequisites:
   type: soft
 - id: said-orientalism-representation
   type: hard
+- id: achebe-igbo-representation
+  type: soft
 builds-toward:
 - literary-cosmopolitanism
 - canon-contestation-pluralism

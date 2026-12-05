@@ -6,9 +6,7 @@ course: creative-nonfiction
 prerequisites:
 - id: literary-journalism-technique
   type: hard
-builds-toward:
-- immersion-reporting
-- narrative-journalism-characterization
+builds-toward: []
 tags:
 - journalism
 - new journalism

@@ -12,7 +12,6 @@ prerequisites:
   type: soft
 builds-toward:
 - ideological-criticism
-- cultural-materialism
 tags:
 - barthes
 - connotation

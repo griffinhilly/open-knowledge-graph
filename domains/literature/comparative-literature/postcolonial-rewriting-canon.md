@@ -16,8 +16,7 @@ prerequisites:
   type: soft
 - id: spivak-subaltern-voice
   type: soft
-builds-toward:
-- literary-identity-nation-construction
+builds-toward: []
 tags:
 - postcolonial
 - canon

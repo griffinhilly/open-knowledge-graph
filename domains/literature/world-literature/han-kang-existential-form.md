@@ -10,8 +10,7 @@ prerequisites:
   type: soft
 - id: korean-literary-modernity-colonial-postcolonial
   type: soft
-builds-toward:
-- modernism-non-western-centers
+builds-toward: []
 tags:
 - korean-literature
 - han-kang

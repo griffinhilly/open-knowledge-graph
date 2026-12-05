@@ -10,8 +10,7 @@ prerequisites:
   type: soft
 - id: fantastic-and-magical-modes
   type: soft
-builds-toward:
-- magical-realism
+builds-toward: []
 tags:
 - fantasy
 - worldbuilding

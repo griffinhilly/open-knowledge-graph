@@ -11,7 +11,6 @@ prerequisites:
 - id: dramatic-climax-construction
   type: soft
 builds-toward:
-- theme-in-dramatic-action
 - tragic-and-comic-vision
 tags:
 - denouement

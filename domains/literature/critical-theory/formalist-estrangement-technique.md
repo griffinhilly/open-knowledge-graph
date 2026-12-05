@@ -8,9 +8,7 @@ prerequisites:
   type: hard
 - id: literary-analysis-overview
   type: soft
-builds-toward:
-- structuralist-deep-structure
-- new-criticism-and-formalism
+builds-toward: []
 tags:
 - formalism
 - defamiliarization

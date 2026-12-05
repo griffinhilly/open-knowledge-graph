@@ -11,7 +11,6 @@ prerequisites:
 - id: structuralism-relational-systems
   type: soft
 builds-toward:
-- semiotics-and-signs
 - barthes-mythologies-culture
 tags:
 - structuralism

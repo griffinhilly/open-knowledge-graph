@@ -8,9 +8,7 @@ prerequisites:
   type: hard
 - id: rhetorical-analysis
   type: soft
-builds-toward:
-- essayistic-argumentation
-- polemic-and-manifestos
+builds-toward: []
 tags:
 - didion
 - rhetorical-authority

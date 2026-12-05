@@ -10,7 +10,6 @@ prerequisites:
   type: soft
 builds-toward:
 - scene-beats-and-structure
-- protagonist-antagonist-pairing
 tags:
 - action
 - character-choice

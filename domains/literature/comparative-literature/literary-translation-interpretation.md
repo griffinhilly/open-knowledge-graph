@@ -14,8 +14,7 @@ prerequisites:
   type: soft
 - id: linguistic-typology
   type: soft
-builds-toward:
-- literary-cosmopolitanism
+builds-toward: []
 tags:
 - translation
 - interpretation

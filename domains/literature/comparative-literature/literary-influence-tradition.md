@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: poetic-tradition-and-influence
   type: hard
-builds-toward:
-- literary-cosmopolitanism
+builds-toward: []
 tags:
 - influence
 - tradition

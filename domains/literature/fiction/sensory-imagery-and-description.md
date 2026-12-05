@@ -7,7 +7,6 @@ prerequisites:
 - id: show-tell-narrative-technique
   type: soft
 builds-toward:
-- narrative-voice
 - prose-rhythm-sentence-craft
 tags:
 - imagery

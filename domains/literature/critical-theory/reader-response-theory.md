@@ -14,6 +14,8 @@ prerequisites:
   type: soft
 - id: narratology
   type: soft
+- id: interpretation-multiple-readings
+  type: soft
 builds-toward:
 - cultural-studies-approach
 tags:

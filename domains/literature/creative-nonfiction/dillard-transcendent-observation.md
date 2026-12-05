@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: lyric-essay
   type: soft
-builds-toward:
-- environmental-nonfiction
+builds-toward: []
 tags:
 - dillard
 - nature-writing

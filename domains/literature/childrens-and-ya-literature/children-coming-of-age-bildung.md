@@ -6,6 +6,8 @@ course: childrens-and-ya-literature
 prerequisites:
 - id: child-protagonist-agency-empowerment
   type: hard
+- id: middle-grade-fiction-conventions
+  type: soft
 builds-toward:
 - ya-adolescent-identity-exploration
 tags:

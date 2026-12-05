@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: modernism-international-movements
   type: soft
-builds-toward:
-- modernism-non-western-centers
+builds-toward: []
 tags:
 - japanese-literature
 - mishima

@@ -12,8 +12,7 @@ prerequisites:
   type: soft
 - id: simulacra-hyperreality-baudrillard
   type: soft
-builds-toward:
-- literary-value-aesthetics-comparative
+builds-toward: []
 tags:
 - world-literature
 - translation

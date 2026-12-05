@@ -10,7 +10,6 @@ prerequisites:
   type: hard
 builds-toward:
 - dramatic-tension-management
-- theme-in-dramatic-action
 tags:
 - character
 - conflict

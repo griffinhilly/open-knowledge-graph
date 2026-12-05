@@ -6,8 +6,7 @@ course: drama
 prerequisites:
 - id: dramatic-structure
   type: hard
-builds-toward:
-- dialogue-in-fiction
+builds-toward: []
 tags:
 - exposition
 - technique

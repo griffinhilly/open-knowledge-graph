@@ -10,8 +10,7 @@ prerequisites:
   type: hard
 - id: deixis-and-reference
   type: soft
-builds-toward:
-- literary-influence-tradition
+builds-toward: []
 tags:
 - theory
 - Genette

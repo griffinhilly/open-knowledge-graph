@@ -8,9 +8,7 @@ prerequisites:
   type: hard
 - id: character-types-and-roles
   type: soft
-builds-toward:
-- dramatic-form-and-structure-types
-- theatrical-period-movements
+builds-toward: []
 tags:
 - ensemble
 - chorus

@@ -8,8 +8,6 @@ prerequisites:
   type: soft
 builds-toward:
 - gaze-subjectivity-visuality
-- symbolic-order-language-meaning
-- gender-performativity-constitution
 tags:
 - lacan
 - psychoanalysis

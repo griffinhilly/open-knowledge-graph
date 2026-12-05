@@ -6,9 +6,7 @@ course: literary-movements-and-periods
 prerequisites:
 - id: renaissance-humanist-literature-overview
   type: hard
-builds-toward:
-- dramatic-form-and-structure-types
-- dramatic-irony-in-drama
+builds-toward: []
 tags:
 - shakespeare
 - drama

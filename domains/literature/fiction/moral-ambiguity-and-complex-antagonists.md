@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: characterization-motivation-believability
   type: soft
-builds-toward:
-- narrative-distance-focalization-theory
+builds-toward: []
 tags:
 - morality
 - ambiguity

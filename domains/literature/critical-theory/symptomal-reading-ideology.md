@@ -10,6 +10,8 @@ prerequisites:
   type: soft
 - id: marxist-ideology-critique-method
   type: hard
+- id: narrative-ideology-representation
+  type: soft
 builds-toward: []
 tags:
 - symptomal-reading

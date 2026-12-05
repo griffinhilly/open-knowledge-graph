@@ -6,8 +6,7 @@ course: digital-and-experimental-literature
 prerequisites:
 - id: concrete-poetry-visual
   type: hard
-builds-toward:
-- locative-literature-gps-place-specific
+builds-toward: []
 tags:
 - ian-hamilton-finlay
 - concrete-poetry-visual

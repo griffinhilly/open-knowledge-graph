@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: narrative-structures-cross-cultural
   type: soft
-builds-toward:
-- literary-journalism-technique
+builds-toward: []
 tags:
 - frame-narrative
 - structure

@@ -4,8 +4,7 @@ title: Board Books and Concept Books for Infants and Toddlers
 domain: literature
 course: childrens-and-ya-literature
 prerequisites: []
-builds-toward:
-- picture-book-as-complete-art-form
+builds-toward: []
 tags:
 - board-books
 - concept-books

@@ -6,8 +6,7 @@ course: childrens-and-ya-literature
 prerequisites:
 - id: literary-canon-formation
   type: hard
-builds-toward:
-- children-literature-censorship-banning-intellectual-freedom
+builds-toward: []
 tags:
 - awards
 - canon

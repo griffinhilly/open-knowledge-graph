@@ -8,8 +8,7 @@ prerequisites:
   type: soft
 - id: genre-conventions-as-system
   type: soft
-builds-toward:
-- genre-analysis-comparative
+builds-toward: []
 tags:
 - melodrama
 - genre

@@ -12,8 +12,7 @@ prerequisites:
   type: soft
 - id: language-variation-and-change
   type: soft
-builds-toward:
-- digital-literature-circulation-comparison
+builds-toward: []
 tags:
 - adaptation
 - translation

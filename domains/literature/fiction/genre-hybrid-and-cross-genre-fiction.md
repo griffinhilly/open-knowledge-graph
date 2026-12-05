@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: genre-analysis-and-meaning
   type: soft
-builds-toward:
-- genre-parody-metafiction-self-awareness
+builds-toward: []
 tags:
 - genre-hybrid
 - cross-genre

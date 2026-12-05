@@ -10,7 +10,6 @@ prerequisites:
   type: hard
 builds-toward:
 - modernism-fragmentation-form
-- modernism-international-movements
 tags:
 - zola
 - naturalism

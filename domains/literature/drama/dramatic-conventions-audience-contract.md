@@ -10,9 +10,7 @@ prerequisites:
   type: soft
 - id: fourth-wall-convention-and-breaking
   type: soft
-builds-toward:
-- dramatic-form-and-structure-types
-- ensemble-and-collective-drama
+builds-toward: []
 tags:
 - conventions
 - audience

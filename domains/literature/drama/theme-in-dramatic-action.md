@@ -10,8 +10,7 @@ prerequisites:
   type: soft
 - id: dramatic-action-and-activity
   type: soft
-builds-toward:
-- tragic-and-comic-vision
+builds-toward: []
 tags:
 - theme
 - meaning

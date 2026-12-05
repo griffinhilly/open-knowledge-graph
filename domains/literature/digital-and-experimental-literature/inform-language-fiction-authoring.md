@@ -6,8 +6,7 @@ course: digital-and-experimental-literature
 prerequisites:
 - id: interactive-fiction-text-adventures
   type: hard
-builds-toward:
-- procedural-narrative-system-generation
+builds-toward: []
 tags:
 - inform
 - interactive-fiction

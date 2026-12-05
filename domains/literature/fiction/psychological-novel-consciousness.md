@@ -12,7 +12,6 @@ prerequisites:
   type: soft
 builds-toward:
 - narrative-time-experimentation
-- free-indirect-discourse
 tags:
 - psychology
 - consciousness

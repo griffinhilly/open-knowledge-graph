@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: metafiction-narrative-self-awareness
   type: soft
-builds-toward:
-- fan-fiction-transformative-culture
+builds-toward: []
 tags:
 - transmedia
 - narrative

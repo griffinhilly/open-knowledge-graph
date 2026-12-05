@@ -10,8 +10,7 @@ prerequisites:
   type: soft
 - id: gaze-subjectivity-visuality
   type: soft
-builds-toward:
-- object-oriented-ontology-literature
+builds-toward: []
 tags:
 - Haraway
 - cyborg

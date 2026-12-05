@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: literary-argument-writing
   type: soft
-builds-toward:
-- literary-periodization-global
+builds-toward: []
 tags:
 - digital
 - methods

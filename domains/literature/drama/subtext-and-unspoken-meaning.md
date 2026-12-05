@@ -18,9 +18,7 @@ prerequisites:
   type: soft
 - id: dialogue-construction-stage
   type: soft
-builds-toward:
-- character-transformation-arc
-- monologue-and-soliloquy-craft
+builds-toward: []
 tags:
 - subtext
 - character

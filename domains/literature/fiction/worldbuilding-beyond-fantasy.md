@@ -8,8 +8,7 @@ prerequisites:
   type: soft
 - id: setting-analysis-and-function
   type: hard
-builds-toward:
-- genre-hybrid-and-cross-genre-fiction
+builds-toward: []
 tags:
 - worldbuilding
 - setting

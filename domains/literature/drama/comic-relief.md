@@ -10,8 +10,7 @@ prerequisites:
   type: soft
 - id: comedic-timing-and-pacing
   type: soft
-builds-toward:
-- farce-and-physical-comedy
+builds-toward: []
 tags:
 - comedy
 - pacing

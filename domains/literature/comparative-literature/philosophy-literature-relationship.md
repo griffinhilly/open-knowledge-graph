@@ -6,9 +6,7 @@ course: comparative-literature
 prerequisites:
 - id: literary-criticism-overview
   type: hard
-builds-toward:
-- literature-politics-ideology
-- literary-cosmopolitanism
+builds-toward: []
 tags:
 - philosophy
 - ethics

@@ -12,6 +12,8 @@ prerequisites:
   type: soft
 - id: literary-realism-comparative
   type: soft
+- id: kawabata-minimalism-essence
+  type: soft
 builds-toward:
 - literary-periodization-non-western
 tags:

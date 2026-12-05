@@ -7,7 +7,6 @@ prerequisites:
 - id: creative-nonfiction-definition
   type: hard
 builds-toward:
-- memoir-vs-autobiography
 - essay-self-portraiture
 - nonfiction-voice-authenticity
 tags:

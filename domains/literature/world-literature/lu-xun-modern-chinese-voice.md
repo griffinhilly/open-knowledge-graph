@@ -12,8 +12,7 @@ prerequisites:
   type: soft
 - id: wenyan-classical-chinese-language-literature
   type: soft
-builds-toward:
-- modernism-international-movements
+builds-toward: []
 tags:
 - modern-chinese-literature
 - lu-xun

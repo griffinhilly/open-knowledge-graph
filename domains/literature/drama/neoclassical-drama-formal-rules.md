@@ -11,7 +11,6 @@ prerequisites:
 builds-toward:
 - romantic-drama-emotion-and-nature
 - theatrical-verisimilitude-believability
-- literary-movements-comparative
 tags:
 - neoclassicism
 - unities

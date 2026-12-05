@@ -8,9 +8,7 @@ prerequisites:
   type: hard
 - id: memoir-truth-memory
   type: soft
-builds-toward:
-- memoir-and-trauma
-- biographical-narrative-structure
+builds-toward: []
 tags:
 - memoir
 - family

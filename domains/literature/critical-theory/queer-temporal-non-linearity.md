@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: gender-performativity-constitution
   type: soft
-builds-toward:
-- narrative-time-experimentation
+builds-toward: []
 tags:
 - queer-theory
 - temporality

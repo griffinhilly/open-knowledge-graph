@@ -8,6 +8,8 @@ prerequisites:
   type: hard
 - id: historical-evidence-epistemology
   type: soft
+- id: authorial-function-construction
+  type: soft
 tags:
 - textual-study
 - manuscripts

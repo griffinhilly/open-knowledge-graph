@@ -10,8 +10,9 @@ prerequisites:
   type: soft
 - id: literary-identity-nation-construction
   type: soft
-builds-toward:
-- digital-literature-circulation-comparison
+- id: anzaldua-borderlands-identity
+  type: soft
+builds-toward: []
 tags:
 - diaspora
 - displacement

@@ -6,8 +6,7 @@ course: childrens-and-ya-literature
 prerequisites:
 - id: ya-adolescent-identity-exploration
   type: hard
-builds-toward:
-- ya-realism-contemporary-social-problems
+builds-toward: []
 tags:
 - ya
 - romance

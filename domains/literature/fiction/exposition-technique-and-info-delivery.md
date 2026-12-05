@@ -8,9 +8,7 @@ prerequisites:
   type: hard
 - id: narrative-voice
   type: soft
-builds-toward:
-- dialogue-formatting-and-attribution
-- narrative-distance-focalization-theory
+builds-toward: []
 tags:
 - exposition
 - backstory

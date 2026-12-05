@@ -12,7 +12,6 @@ prerequisites:
   type: soft
 builds-toward:
 - literary-realism-comparative
-- postcolonial-literature-theory
 tags:
 - hindi-literature
 - premchand

@@ -6,8 +6,7 @@ course: digital-and-experimental-literature
 prerequisites:
 - id: fan-fiction-transformative-culture
   type: hard
-builds-toward:
-- participatory-narrative-audience-creation
+builds-toward: []
 tags:
 - collaborative-fiction
 - authorship

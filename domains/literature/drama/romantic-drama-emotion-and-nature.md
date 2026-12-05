@@ -8,9 +8,7 @@ prerequisites:
   type: hard
 - id: european-romanticism-comparative
   type: soft
-builds-toward:
-- literary-movements-comparative
-- modernism-international-movements
+builds-toward: []
 tags:
 - romanticism
 - emotion

@@ -10,7 +10,6 @@ prerequisites:
   type: soft
 builds-toward:
 - flash-fiction
-- narrative-pacing
 tags:
 - form
 - short-story

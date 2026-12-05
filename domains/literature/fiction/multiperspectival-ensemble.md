@@ -9,7 +9,6 @@ prerequisites:
 - id: point-of-view-narrative-perspective
   type: hard
 builds-toward:
-- narrative-time-experimentation
 - postmodern-metafictional-play
 tags:
 - multiperspectival

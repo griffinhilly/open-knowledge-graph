@@ -8,8 +8,9 @@ prerequisites:
   type: soft
 - id: nature-observation-technique
   type: soft
-builds-toward:
-- environmental-nonfiction
+- id: thoreau-naturalist-philosopher
+  type: soft
+builds-toward: []
 tags:
 - place-based
 - geography

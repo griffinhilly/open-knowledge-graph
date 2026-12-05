@@ -10,7 +10,6 @@ prerequisites:
   type: soft
 builds-toward:
 - tragic-form-across-cultures
-- domestic-tragedy-intimate-conflict
 - tragic-hero-and-hamartia
 tags:
 - irony

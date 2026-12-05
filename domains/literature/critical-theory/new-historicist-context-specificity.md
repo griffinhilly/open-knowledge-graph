@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: literary-context-and-interpretation
   type: soft
-builds-toward:
-- genealogical-contingency-emergence
+builds-toward: []
 tags:
 - new-historicism
 - context

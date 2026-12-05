@@ -10,8 +10,7 @@ prerequisites:
   type: soft
 - id: russian-19th-century-novel-psychological-realism
   type: soft
-builds-toward:
-- dramatic-form-and-structure-types
+builds-toward: []
 tags:
 - russian-literature
 - chekhov

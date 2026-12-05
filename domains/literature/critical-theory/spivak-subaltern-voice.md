@@ -14,7 +14,6 @@ prerequisites:
   type: soft
 builds-toward:
 - postcolonial-rewriting-canon
-- literary-identity-nation-construction
 tags:
 - Spivak
 - subaltern

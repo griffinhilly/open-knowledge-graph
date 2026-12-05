@@ -8,8 +8,7 @@ prerequisites:
   type: soft
 - id: concrete-poetry-visual
   type: soft
-builds-toward:
-- children-graphic-novels-visual-literacy
+builds-toward: []
 tags:
 - concrete-poetry-visual
 - visual-poetry

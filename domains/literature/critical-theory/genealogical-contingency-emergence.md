@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: literary-periodization-global
   type: soft
-builds-toward:
-- literary-influence-tradition
+builds-toward: []
 tags:
 - genealogy
 - contingency

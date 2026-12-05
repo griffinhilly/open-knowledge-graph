@@ -8,6 +8,8 @@ prerequisites:
   type: hard
 - id: damrosch-world-literature-concept
   type: soft
+- id: casanova-literary-world-system
+  type: soft
 builds-toward:
 - stylometry-distant-reading
 tags:

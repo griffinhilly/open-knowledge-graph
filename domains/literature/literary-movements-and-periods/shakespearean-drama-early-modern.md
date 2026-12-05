@@ -11,7 +11,6 @@ prerequisites:
 - id: renaissance-sonnet-love-form
   type: soft
 builds-toward:
-- restoration-comedy-wit-and-manners
 - romantic-drama-emotion-and-nature
 tags:
 - shakespeare

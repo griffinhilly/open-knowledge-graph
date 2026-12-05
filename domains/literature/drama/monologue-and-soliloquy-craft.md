@@ -15,7 +15,6 @@ prerequisites:
 - id: authentic-speaker-voice-development
   type: soft
 builds-toward:
-- character-transformation-arc
 - dramatic-conventions-audience-contract
 tags:
 - monologue

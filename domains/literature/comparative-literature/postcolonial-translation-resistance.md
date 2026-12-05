@@ -22,8 +22,7 @@ prerequisites:
   type: soft
 - id: untranslatable-cultural-specificity
   type: soft
-builds-toward:
-- literary-identity-nation-construction
+builds-toward: []
 tags:
 - postcolonial
 - translation

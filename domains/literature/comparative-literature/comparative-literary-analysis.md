@@ -10,9 +10,7 @@ prerequisites:
   type: hard
 - id: narratology
   type: soft
-builds-toward:
-- stylometry-distant-reading
-- literary-cosmopolitanism
+builds-toward: []
 tags:
 - methodology
 - reading-practice

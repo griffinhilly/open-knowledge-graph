@@ -8,9 +8,7 @@ prerequisites:
   type: hard
 - id: punctuation-basics
   type: soft
-builds-toward:
-- dialogue-construction-stage
-- scene-beats-and-structure
+builds-toward: []
 tags:
 - script
 - notation

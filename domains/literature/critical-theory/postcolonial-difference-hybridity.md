@@ -10,7 +10,6 @@ prerequisites:
   type: soft
 builds-toward:
 - postcolonial-rewriting-canon
-- subject-and-interpellation
 tags:
 - postcolonial
 - hybridity

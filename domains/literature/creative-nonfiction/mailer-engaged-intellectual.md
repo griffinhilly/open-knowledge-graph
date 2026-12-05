@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: argumentative-essay-structure
   type: soft
-builds-toward:
-- polemic-and-manifestos
+builds-toward: []
 tags:
 - mailer
 - polemic

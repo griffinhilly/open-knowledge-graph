@@ -8,8 +8,7 @@ prerequisites:
   type: soft
 - id: philosophy-literature-relationship
   type: soft
-builds-toward:
-- literary-cosmopolitanism
+builds-toward: []
 tags:
 - Levinas
 - ethics

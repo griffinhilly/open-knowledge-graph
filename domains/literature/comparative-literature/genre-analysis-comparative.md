@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: literary-criticism-overview
   type: soft
-builds-toward:
-- narrative-forms-cross-cultural
+builds-toward: []
 tags:
 - genre
 - form

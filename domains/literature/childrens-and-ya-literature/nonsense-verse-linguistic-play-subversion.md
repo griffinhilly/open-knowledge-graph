@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: phonological-awareness-segmenting
   type: soft
-builds-toward:
-- children-concrete-visual-poetry-form
+builds-toward: []
 tags:
 - nonsense-verse
 - linguistic-play

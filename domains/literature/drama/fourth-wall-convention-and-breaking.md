@@ -8,7 +8,6 @@ prerequisites:
   type: soft
 builds-toward:
 - metafiction-narrative-self-awareness
-- expressionist-theatre-interior-states
 tags:
 - convention
 - audience

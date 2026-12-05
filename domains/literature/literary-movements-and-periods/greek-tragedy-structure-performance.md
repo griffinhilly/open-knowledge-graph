@@ -7,7 +7,6 @@ prerequisites:
 - id: classical-antiquity-literature-overview
   type: hard
 builds-toward:
-- dramatic-form-and-structure-types
 - tragic-form-across-cultures
 tags:
 - classical

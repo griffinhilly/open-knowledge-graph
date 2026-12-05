@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: plot-structure
   type: soft
-builds-toward:
-- immersion-reporting
+builds-toward: []
 tags:
 - capote
 - true-crime

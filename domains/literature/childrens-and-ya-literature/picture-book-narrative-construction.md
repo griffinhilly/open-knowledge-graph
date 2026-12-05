@@ -8,7 +8,6 @@ prerequisites:
   type: hard
 builds-toward:
 - picture-book-visual-text-integration
-- children-coming-of-age-bildung
 tags:
 - picture-books
 - narrative

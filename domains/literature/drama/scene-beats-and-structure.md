@@ -10,8 +10,7 @@ prerequisites:
   type: soft
 - id: dramatic-action-and-activity
   type: soft
-builds-toward:
-  - dramatic-climax-construction
+builds-toward: []
 tags:
 - structure
 - scene-construction

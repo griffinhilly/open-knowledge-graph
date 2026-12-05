@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: nonfiction-research-methods
   type: hard
-builds-toward:
-- immersion-reporting
+builds-toward: []
 tags:
 - investigative
 - reporting

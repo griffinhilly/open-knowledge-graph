@@ -12,7 +12,6 @@ prerequisites:
   type: soft
 builds-toward:
 - well-made-play
-- modern-realist-drama
 tags:
 - structure
 - dramatic-form

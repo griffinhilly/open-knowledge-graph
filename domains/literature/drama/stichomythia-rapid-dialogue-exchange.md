@@ -11,7 +11,6 @@ prerequisites:
 - id: conversational-implicature
   type: soft
 builds-toward:
-- dramatic-tension-and-suspense
 - blank-verse
 tags:
 - dialogue

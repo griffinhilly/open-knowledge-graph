@@ -7,7 +7,6 @@ prerequisites:
 - id: enlightenment-literature-reason-overview
   type: hard
 builds-toward:
-- satire-in-drama
 - irony-in-literature
 tags:
 - neoclassical

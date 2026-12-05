@@ -8,9 +8,7 @@ prerequisites:
   type: hard
 - id: narrative-voice
   type: soft
-builds-toward:
-- dialogue-formatting-and-attribution
-- interior-consciousness-and-mind-representation
+builds-toward: []
 tags:
 - narration
 - constraint

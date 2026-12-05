@@ -9,7 +9,6 @@ prerequisites:
 - id: gender-and-sexuality-in-literature
   type: soft
 builds-toward:
-- postcolonial-rewriting-canon
 - diaspora-literature-displacement
 tags:
 - Anzaldúa

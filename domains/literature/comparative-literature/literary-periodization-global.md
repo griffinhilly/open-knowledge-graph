@@ -10,8 +10,9 @@ prerequisites:
   type: hard
 - id: narrative-forms-cross-cultural
   type: soft
-builds-toward:
-- literary-cosmopolitanism
+- id: world-literature-debates
+  type: soft
+builds-toward: []
 tags:
 - periodization
 - history

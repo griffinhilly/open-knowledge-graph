@@ -10,8 +10,7 @@ prerequisites:
   type: soft
 - id: scene-and-chapter-structure
   type: soft
-builds-toward:
-  - genre-conventions-and-reader-contract
+builds-toward: []
 tags:
 - suspense
 - tension

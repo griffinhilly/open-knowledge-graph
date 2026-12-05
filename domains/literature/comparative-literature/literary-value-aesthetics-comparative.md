@@ -10,8 +10,7 @@ prerequisites:
   type: soft
 - id: literary-canonicity-power
   type: soft
-builds-toward:
-- digital-literature-circulation-comparison
+builds-toward: []
 tags:
 - aesthetics
 - value

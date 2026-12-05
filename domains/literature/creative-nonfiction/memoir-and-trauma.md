@@ -6,8 +6,7 @@ course: creative-nonfiction
 prerequisites:
 - id: memoir-truth-memory
   type: hard
-builds-toward:
-- immersion-reporting-ethics
+builds-toward: []
 tags:
 - memoir
 - trauma

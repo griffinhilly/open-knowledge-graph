@@ -12,7 +12,6 @@ prerequisites:
   type: soft
 builds-toward:
 - theme-in-dramatic-action
-- protagonist-antagonist-pairing
 tags:
 - character
 - development

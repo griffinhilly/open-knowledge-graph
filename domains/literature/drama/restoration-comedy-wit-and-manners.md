@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: satire-in-drama
   type: hard
-builds-toward:
-- comedic-timing-and-pacing
+builds-toward: []
 tags:
 - comedy
 - wit

@@ -11,7 +11,6 @@ prerequisites:
 - id: multilingualism-and-code-switching
   type: soft
 builds-toward:
-- narrative-voice
 - characterization-dialogue
 tags:
 - bakhtin

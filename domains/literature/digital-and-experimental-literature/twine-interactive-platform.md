@@ -8,8 +8,7 @@ prerequisites:
   type: soft
 - id: interactive-fiction-text-adventures
   type: soft
-builds-toward:
-- branching-narrative-choice
+builds-toward: []
 tags:
 - twine
 - interactive

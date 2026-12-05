@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: feminist-literary-criticism
   type: soft
-builds-toward:
-- ergodic-reading-effort-interpretation
+builds-toward: []
 tags:
 - patchwork-girl
 - shelley-jackson

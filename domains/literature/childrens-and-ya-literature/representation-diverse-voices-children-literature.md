@@ -8,6 +8,8 @@ prerequisites:
   type: soft
 - id: ya-realism-contemporary-social-problems
   type: soft
+- id: children-literature-didactic-function-morality
+  type: soft
 builds-toward:
 - children-literature-censorship-banning-intellectual-freedom
 tags:

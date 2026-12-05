@@ -10,9 +10,7 @@ prerequisites:
   type: soft
 - id: literary-adaptation-media
   type: soft
-builds-toward:
-- adaptation-dramatic-translation
-- narrative-structures-cross-cultural
+builds-toward: []
 tags:
 - myth
 - adaptation

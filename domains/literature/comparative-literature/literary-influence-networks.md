@@ -12,9 +12,7 @@ prerequisites:
   type: soft
 - id: allusion-and-literary-reference
   type: soft
-builds-toward:
-- modernism-non-western-centers
-- literary-canonicity-power
+builds-toward: []
 tags:
 - influence
 - genealogy

@@ -21,7 +21,6 @@ builds-toward:
 - flash-nonfiction
 - lyric-essay
 - epistolary-nonfiction
-- graphic-memoir
 - documentary-nonfiction-film
 tags:
 - genre

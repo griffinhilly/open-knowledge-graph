@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: stage-directions-and-performance-text
   type: soft
-builds-toward:
-- theatrical-period-movements
+builds-toward: []
 tags:
 - blocking
 - movement

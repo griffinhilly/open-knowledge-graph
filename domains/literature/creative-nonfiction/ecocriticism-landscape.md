@@ -6,6 +6,8 @@ course: creative-nonfiction
 prerequisites:
 - id: nature-writing-tradition
   type: soft
+- id: nature-observation-technique
+  type: soft
 tags:
 - ecocriticism
 - landscape

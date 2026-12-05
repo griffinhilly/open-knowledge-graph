@@ -6,8 +6,7 @@ course: literary-movements-and-periods
 prerequisites:
 - id: realism-movement-overview
   type: hard
-builds-toward:
-- narrative-distance-focalization-theory
+builds-toward: []
 tags:
 - realism
 - novel

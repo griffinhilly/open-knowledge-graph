@@ -12,7 +12,6 @@ prerequisites:
   type: soft
 builds-toward:
 - genette-transtextuality-framework
-- narrative-voice
 tags:
 - bakhtin
 - dialogue

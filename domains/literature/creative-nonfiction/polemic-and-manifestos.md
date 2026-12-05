@@ -8,6 +8,8 @@ prerequisites:
   type: hard
 - id: cultural-criticism-essay
   type: soft
+- id: baldwin-essayist-voice
+  type: soft
 tags:
 - polemic
 - manifesto

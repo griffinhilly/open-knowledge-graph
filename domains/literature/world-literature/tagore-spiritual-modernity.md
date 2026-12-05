@@ -10,9 +10,7 @@ prerequisites:
   type: soft
 - id: bengali-literature-renaissance-modernity
   type: soft
-builds-toward:
-- modernism-non-western-centers
-- postcolonial-literature-theory
+builds-toward: []
 tags:
 - indian-literature
 - tagore

@@ -20,9 +20,10 @@ prerequisites:
   type: soft
 - id: stage-blocking-movement
   type: soft
+- id: dramatic-exposition-revelation
+  type: soft
 builds-toward:
 - subtext-in-stories
-- scene-beats-and-structure
 tags:
 - dialogue
 - character

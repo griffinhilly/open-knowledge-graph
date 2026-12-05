@@ -10,9 +10,7 @@ prerequisites:
   type: hard
 - id: well-made-play
   type: soft
-builds-toward:
-- theme-in-dramatic-action
-- theatrical-period-movements
+builds-toward: []
 tags:
 - structure
 - form

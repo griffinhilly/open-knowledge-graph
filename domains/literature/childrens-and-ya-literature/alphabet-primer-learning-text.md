@@ -6,8 +6,7 @@ course: childrens-and-ya-literature
 prerequisites:
 - id: early-reader-conventions
   type: hard
-builds-toward:
-- children-poetry-rhythmic-forms
+builds-toward: []
 tags:
 - alphabet-books
 - primers

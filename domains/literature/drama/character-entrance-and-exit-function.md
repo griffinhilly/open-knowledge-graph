@@ -11,9 +11,7 @@ prerequisites:
 - id: in-the-round-theatre-staging
   type: soft
 builds-toward:
-- exposition-technique-and-info-delivery
 - rising-action-and-climax
-- dramatic-tension-and-suspense
 tags:
 - staging
 - structure

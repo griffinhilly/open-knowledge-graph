@@ -9,7 +9,6 @@ prerequisites:
 - id: literary-context-and-interpretation
   type: soft
 builds-toward:
-- apparatus-theory-ideological
 - literature-politics-ideology
 tags:
 - Foucault

@@ -12,6 +12,10 @@ prerequisites:
   type: soft
 - id: symbolist-drama-poetic-suggestion
   type: soft
+- id: expressionist-theatre-interior-states
+  type: soft
+- id: imagism-poetry-precision-clarity
+  type: soft
 tags:
 - modernism
 - avant-garde

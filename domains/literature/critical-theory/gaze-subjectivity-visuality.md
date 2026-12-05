@@ -10,7 +10,6 @@ prerequisites:
   type: soft
 builds-toward:
 - colonialism-orientalism-representation
-- gender-performativity-constitution
 tags:
 - gaze
 - visuality

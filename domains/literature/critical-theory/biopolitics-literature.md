@@ -10,8 +10,7 @@ prerequisites:
   type: soft
 - id: agamben-exception-sovereignty
   type: soft
-builds-toward:
-- posthumanist-criticism
+builds-toward: []
 tags:
 - biopolitics
 - power

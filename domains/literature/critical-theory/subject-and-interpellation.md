@@ -9,7 +9,6 @@ prerequisites:
 - id: discourse-knowledge-power
   type: soft
 builds-toward:
-- desire-lack-unconscious
 - gaze-subjectivity-visuality
 - gender-performativity-constitution
 - biopolitics-sovereign-power-agamben
