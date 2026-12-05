@@ -1,0 +1,805 @@
+diff --git a/domains/arts-and-aesthetics/design-principles/type-pairing-and-hierarchy.md b/domains/arts-and-aesthetics/design-principles/type-pairing-and-hierarchy.md
+index fec44af05..15ee11451 100644
+--- a/domains/arts-and-aesthetics/design-principles/type-pairing-and-hierarchy.md
++++ b/domains/arts-and-aesthetics/design-principles/type-pairing-and-hierarchy.md
+@@ -55,7 +55,7 @@ Build a 4-level typographic scale (headline, subhead, body, caption) using a mod
+     - "Multiple typefaces create visual noise rather than demonstrating skill; professionals typically use one or two"
+     - "The hierarchy levels will be indistinguishable from each other"
+   answer: 2
+-  explanation: "Professional typographic design typically uses one or two typefaces throughout a project. Using many faces signals design inexperience, not sophistication — each new typeface introduces a competing visual personality that overwhelms the content. Hierarchy is achieved through variation *within* a limited typeface set (weight, size, spacing, color), not by multiplying typefaces. Option 3 is the opposite of the real problem: too many typefaces makes each level feel *different*, not the same — the problem is incoherence, not indistinguishability."
++  explanation: "Professional typographic design typically uses one or two typefaces throughout a project. Using many faces signals design inexperience, not sophistication — each new typeface introduces a competing visual personality that overwhelms the content. Hierarchy is achieved through variation *within* a limited typeface set (weight, size, spacing, color), not by multiplying typefaces. Option D is the opposite of the real problem: too many typefaces makes each level feel *different*, not the same — the problem is incoherence, not indistinguishability."
+ 
+ - question: "A designer pairs two geometric sans-serif typefaces — one for headlines, one for body text. Readers report the design feels 'somehow off' but can't explain why. What best describes the problem?"
+   type: multiple-choice
+@@ -65,7 +65,7 @@ Build a 4-level typographic scale (headline, subhead, body, caption) using a mod
+     - "Geometric sans-serifs should never be used in body text"
+     - "Headlines always require a serif typeface"
+   answer: 1
+-  explanation: "The 'too similar' pairing is the most common type-pairing mistake. When two faces share the same classification (both geometric sans-serifs), the reader senses something is different but can't articulate what — which reads as inconsistency rather than intentional contrast. Effective pairing requires clear differentiation, typically across classifications (serif + sans, geometric + humanist). The goal is contrast with kinship: different enough to clearly signal different roles, similar enough to feel coherent. Options 2 and 3 state non-rules — both serifs and sans-serifs work in both positions."
++  explanation: "The 'too similar' pairing is the most common type-pairing mistake. When two faces share the same classification (both geometric sans-serifs), the reader senses something is different but can't articulate what — which reads as inconsistency rather than intentional contrast. Effective pairing requires clear differentiation, typically across classifications (serif + sans, geometric + humanist). The goal is contrast with kinship: different enough to clearly signal different roles, similar enough to feel coherent. Options C and D state non-rules — both serifs and sans-serifs work in both positions."
+ 
+ - question: "In a typographic hierarchy, increasing font size is the most reliable way to differentiate adjacent levels such as subhead and body text."
+   type: true-false
+diff --git a/domains/biology/biochemistry/dna-replication-machinery.md b/domains/biology/biochemistry/dna-replication-machinery.md
+index 8d0089474..ae322f304 100644
+--- a/domains/biology/biochemistry/dna-replication-machinery.md
++++ b/domains/biology/biochemistry/dna-replication-machinery.md
+@@ -47,7 +47,7 @@ Draw one replication fork with every strand end labeled 5' or 3'. Place each pro
+     - "Only the lagging strand fails to replicate; the leading strand continues unaffected"
+     - "Okazaki fragments form normally but cannot be joined because ligase has no substrate"
+   answer: 1
+-  explanation: "DNA polymerase III can only add nucleotides to an existing 3'-OH group — it cannot start a new chain from scratch. Primase synthesizes the short RNA primers that provide that 3'-OH end. Without primase, no primer can be laid down, so Pol III cannot begin synthesis on either strand (both strands need at least one primer at the origin). Option 2 is the classic misconception: students assume only the lagging strand is affected because it uses multiple primers, but the leading strand also requires an initial primer."
++  explanation: "DNA polymerase III can only add nucleotides to an existing 3'-OH group — it cannot start a new chain from scratch. Primase synthesizes the short RNA primers that provide that 3'-OH end. Without primase, no primer can be laid down, so Pol III cannot begin synthesis on either strand (both strands need at least one primer at the origin). Option C is the classic misconception: students assume only the lagging strand is affected because it uses multiple primers, but the leading strand also requires an initial primer."
+ 
+ - question: "Why is the lagging strand synthesized as discontinuous Okazaki fragments rather than as one continuous strand?"
+   type: multiple-choice
+diff --git a/domains/biology/biochemistry/enzyme-cooperativity.md b/domains/biology/biochemistry/enzyme-cooperativity.md
+index 2ae7a777c..fe52f62ce 100644
+--- a/domains/biology/biochemistry/enzyme-cooperativity.md
++++ b/domains/biology/biochemistry/enzyme-cooperativity.md
+@@ -45,7 +45,7 @@ Use the Hill equation to find how much [S] must rise to take an enzyme from 10%
+     - "Enzyme A — a Hill coefficient of 1.0 means it responds at all substrate concentrations, giving better coverage"
+     - "Enzyme B — a higher Hill coefficient means it has more binding sites, increasing total catalytic capacity"
+   answer: 1
+-  explanation: "A Hill coefficient of 1.0 means simple hyperbolic (Michaelis-Menten) kinetics — gradual increase with substrate concentration. A Hill coefficient of 2.8 produces a sigmoidal curve, meaning the enzyme switches rapidly from near-inactive to near-fully-active over a narrow concentration range. This switch-like behavior is ideal for threshold responses. Option 3 is the critical misconception to avoid: the Hill coefficient is NOT the number of binding sites. It measures apparent cooperativity. Hemoglobin has 4 binding sites but a Hill coefficient of only ~2.8."
++  explanation: "A Hill coefficient of 1.0 means simple hyperbolic (Michaelis-Menten) kinetics — gradual increase with substrate concentration. A Hill coefficient of 2.8 produces a sigmoidal curve, meaning the enzyme switches rapidly from near-inactive to near-fully-active over a narrow concentration range. This switch-like behavior is ideal for threshold responses. Option D is the critical misconception to avoid: the Hill coefficient is NOT the number of binding sites. It measures apparent cooperativity. Hemoglobin has 4 binding sites but a Hill coefficient of only ~2.8."
+ 
+ - question: "Hemoglobin has four oxygen-binding subunits. If there were no cooperativity between subunits, its oxygen-binding curve would be:"
+   type: multiple-choice
+diff --git a/domains/biology/biochemistry/post-translational-modifications.md b/domains/biology/biochemistry/post-translational-modifications.md
+index 1e9969031..6ddc8a1aa 100644
+--- a/domains/biology/biochemistry/post-translational-modifications.md
++++ b/domains/biology/biochemistry/post-translational-modifications.md
+@@ -49,7 +49,7 @@ Build a table with one row per modification and columns for target residue, what
+     - "The kinase stops working because negative feedback prevents further phosphorylation"
+     - "Ubiquitination of the signaling protein is immediately triggered to compensate"
+   answer: 1
+-  explanation: "Phosphorylation is reversible: kinases add phosphate groups; phosphatases remove them. Inhibiting the phosphatase removes the 'off switch,' locking the protein in its active state. This illustrates the kinase/phosphatase toggle that underlies signal transduction cascades — activity is determined not just by what modifications are added but by the balance between enzymes that add and remove them. Options 0 and 2 misunderstand the direction of the effect; option 3 introduces ubiquitination with no mechanistic basis."
++  explanation: "Phosphorylation is reversible: kinases add phosphate groups; phosphatases remove them. Inhibiting the phosphatase removes the 'off switch,' locking the protein in its active state. This illustrates the kinase/phosphatase toggle that underlies signal transduction cascades — activity is determined not just by what modifications are added but by the balance between enzymes that add and remove them. Options A and C misunderstand the direction of the effect; option D introduces ubiquitination with no mechanistic basis."
+ 
+ - question: "A cell needs to rapidly degrade a regulatory protein in response to a DNA damage signal. Which PTM most directly targets the protein for proteasomal destruction?"
+   type: multiple-choice
+diff --git a/domains/biology/genetics-and-molecular-biology/dominance-and-recessiveness.md b/domains/biology/genetics-and-molecular-biology/dominance-and-recessiveness.md
+index 54d12d642..bc0880fce 100644
+--- a/domains/biology/genetics-and-molecular-biology/dominance-and-recessiveness.md
++++ b/domains/biology/genetics-and-molecular-biology/dominance-and-recessiveness.md
+@@ -46,7 +46,7 @@ Work through test cross problems to determine unknown genotypes. Connect dominan
+     - "Cross with a homozygous recessive (tt) plant; if all offspring are tall, the original is definitively TT"
+     - "Self-fertilize; a 3:1 ratio proves the original was Tt"
+   answer: 1
+-  explanation: "The test cross — mating an unknown genotype with the homozygous recessive (tt) — is the definitive tool. A Tt × tt cross yields 50% Tt (tall) and 50% tt (short); any short offspring prove the unknown parent contributed a t allele, confirming Tt. Option 2 is incomplete: all-tall offspring from a test cross make TT probable but not certain with small samples (by chance, a Tt × tt cross could produce all tall offspring). Option 0 is insufficient because crossing two tall plants (both possibly Tt) might yield 0 short offspring by chance."
++  explanation: "The test cross — mating an unknown genotype with the homozygous recessive (tt) — is the definitive tool. A Tt × tt cross yields 50% Tt (tall) and 50% tt (short); any short offspring prove the unknown parent contributed a t allele, confirming Tt. Option C is incomplete: all-tall offspring from a test cross make TT probable but not certain with small samples (by chance, a Tt × tt cross could produce all tall offspring). Option A is insufficient because crossing two tall plants (both possibly Tt) might yield 0 short offspring by chance."
+ 
+ - question: "A geneticist discovers a new dominant disorder and says: 'This allele must be common in the population since dominant alleles always spread quickly.' Why is this reasoning flawed?"
+   type: multiple-choice
+diff --git a/domains/biology/genetics-and-molecular-biology/rna-processing.md b/domains/biology/genetics-and-molecular-biology/rna-processing.md
+index 5d03bbcea..b2ef55c35 100644
+--- a/domains/biology/genetics-and-molecular-biology/rna-processing.md
++++ b/domains/biology/genetics-and-molecular-biology/rna-processing.md
+@@ -47,7 +47,7 @@ Diagram the pre-mRNA and trace each processing event in order. Work through an e
+     - "Poly-A tail length variation changes mRNA stability and therefore the relative abundance of each protein"
+     - "RNA editing changes specific nucleotides after transcription, generating extensive sequence diversity"
+   answer: 1
+-  explanation: "Alternative splicing is the dominant mechanism. Over 90% of human multi-exon genes undergo alternative splicing, and combinatorial inclusion or exclusion of exons can generate dozens or hundreds of distinct mRNA variants from one gene. The Drosophila Dscam gene can theoretically produce over 38,000 variants from a single locus. While RNA editing (option 3) does contribute some diversity, it is far less widespread and impactful than alternative splicing in explaining the proteome-to-genome complexity ratio."
++  explanation: "Alternative splicing is the dominant mechanism. Over 90% of human multi-exon genes undergo alternative splicing, and combinatorial inclusion or exclusion of exons can generate dozens or hundreds of distinct mRNA variants from one gene. The Drosophila Dscam gene can theoretically produce over 38,000 variants from a single locus. While RNA editing (option D) does contribute some diversity, it is far less widespread and impactful than alternative splicing in explaining the proteome-to-genome complexity ratio."
+ 
+ - question: "What would most likely happen to a eukaryotic mRNA if its 5' cap were removed immediately after transcription?"
+   type: multiple-choice
+@@ -57,7 +57,7 @@ Diagram the pre-mRNA and trace each processing event in order. Work through an e
+     - "Splicing could not occur because the spliceosome requires the cap to identify the correct pre-mRNA"
+     - "The poly-A tail would compensate, and the mRNA would function normally"
+   answer: 1
+-  explanation: "The 5' cap serves two critical functions: protecting the mRNA's 5' end from exonuclease degradation, and serving as the recognition signal for the ribosomal initiation complex (via the cap-binding protein eIF4E). Without the cap, the mRNA is vulnerable to rapid 5'→3' degradation and ribosomes cannot efficiently initiate translation. The poly-A tail (option 3) protects the 3' end but cannot compensate for loss of 5' protection or the ribosome-binding function that the cap provides."
++  explanation: "The 5' cap serves two critical functions: protecting the mRNA's 5' end from exonuclease degradation, and serving as the recognition signal for the ribosomal initiation complex (via the cap-binding protein eIF4E). Without the cap, the mRNA is vulnerable to rapid 5'→3' degradation and ribosomes cannot efficiently initiate translation. The poly-A tail (option D) protects the 3' end but cannot compensate for loss of 5' protection or the ribosome-binding function that the cap provides."
+ 
+ - question: "The same pre-mRNA can give rise to proteins with different functions in different cell types through alternative splicing."
+   type: true-false
+diff --git a/domains/biology/microbiology/bacterial-chromosome-structure-and-organization.md b/domains/biology/microbiology/bacterial-chromosome-structure-and-organization.md
+index 763a5b791..38368a1b6 100644
+--- a/domains/biology/microbiology/bacterial-chromosome-structure-and-organization.md
++++ b/domains/biology/microbiology/bacterial-chromosome-structure-and-organization.md
+@@ -45,7 +45,7 @@ Lay out a short stretch of a bacterial genome map next to a same-length stretch
+     - "The chromosome fragments because gyrase is required for maintaining DNA strand integrity"
+     - "The chromosome converts from circular to linear form because gyrase maintains the covalently closed state"
+   answer: 1
+-  explanation: "DNA gyrase introduces negative supercoils that compact the chromosome and facilitate strand separation for replication and transcription. Inhibiting gyrase shifts the balance toward topoisomerase I's relaxing activity, reducing negative supercoiling and making the chromosome less compact. Reduced supercoiling also impairs replication and transcription (which require the torsional strain of negative supercoiling to facilitate strand separation). Option 0 confuses gyrase's direction of action: gyrase introduces negative supercoils; inhibiting it removes them."
++  explanation: "DNA gyrase introduces negative supercoils that compact the chromosome and facilitate strand separation for replication and transcription. Inhibiting gyrase shifts the balance toward topoisomerase I's relaxing activity, reducing negative supercoiling and making the chromosome less compact. Reduced supercoiling also impairs replication and transcription (which require the torsional strain of negative supercoiling to facilitate strand separation). Option A confuses gyrase's direction of action: gyrase introduces negative supercoils; inhibiting it removes them."
+ 
+ - question: "A newly discovered bacterium has most of its functionally related genes dispersed as individual genes rather than organized into operons. What is the most likely regulatory consequence?"
+   type: multiple-choice
+diff --git a/domains/biology/microbiology/bacterial-conjugation-plasmid-transfer.md b/domains/biology/microbiology/bacterial-conjugation-plasmid-transfer.md
+index b0b6c87dd..1778c7f5e 100644
+--- a/domains/biology/microbiology/bacterial-conjugation-plasmid-transfer.md
++++ b/domains/biology/microbiology/bacterial-conjugation-plasmid-transfer.md
+@@ -46,7 +46,7 @@ Draw conjugation as a four-panel strip: pilus contact, retraction into a mating
+     - "Only cells that directly contacted the original donor become F+; newly converted cells cannot yet conjugate"
+     - "The original donor loses its F plasmid after the first transfer and becomes F−"
+   answer: 1
+-  explanation: "The key is that conjugation transfers a COPY of the F plasmid — the donor retains its own copy. This means the donor cell can conjugate repeatedly, and more importantly, every new F+ recipient becomes a donor capable of spreading the plasmid further. The spread is exponential: one becomes two donors, two become four, and so on. Option 2 reflects the misconception that newly converted cells need time before they can conjugate — in fact, they can conjugate immediately once they carry the F plasmid. Option 3 also misunderstands rolling circle replication."
++  explanation: "The key is that conjugation transfers a COPY of the F plasmid — the donor retains its own copy. This means the donor cell can conjugate repeatedly, and more importantly, every new F+ recipient becomes a donor capable of spreading the plasmid further. The spread is exponential: one becomes two donors, two become four, and so on. Option C reflects the misconception that newly converted cells need time before they can conjugate — in fact, they can conjugate immediately once they carry the F plasmid. Option D also misunderstands rolling circle replication."
+ 
+ - question: "After a successful conjugation event, what happens to the F plasmid in the original donor cell?"
+   type: multiple-choice
+@@ -56,7 +56,7 @@ Draw conjugation as a four-panel strip: pilus contact, retraction into a mating
+     - "It is maintained intact — rolling circle replication synthesizes a new complementary strand in the donor as the other strand is transferred"
+     - "It integrates into the chromosome — the donor becomes an Hfr strain after every transfer"
+   answer: 2
+-  explanation: "Rolling circle replication is the mechanism that makes conjugation so powerful. One strand of the F plasmid is nicked at oriT and fed into the recipient, while the donor simultaneously synthesizes a replacement strand. Both cells end up with a complete double-stranded F plasmid. The donor loses nothing permanently. This is fundamentally different from chromosomal transfer in Hfr strains, and the 'halving' in option 1 confuses strand transfer with molecular splitting."
++  explanation: "Rolling circle replication is the mechanism that makes conjugation so powerful. One strand of the F plasmid is nicked at oriT and fed into the recipient, while the donor simultaneously synthesizes a replacement strand. Both cells end up with a complete double-stranded F plasmid. The donor loses nothing permanently. This is fundamentally different from chromosomal transfer in Hfr strains, and the 'halving' in option B confuses strand transfer with molecular splitting."
+ 
+ - question: "A single conjugation event involving an R (resistance) plasmid can simultaneously confer resistance to multiple antibiotics in the recipient cell."
+   type: true-false
+diff --git a/domains/biology/neuroscience/neuroimaging-methods.md b/domains/biology/neuroscience/neuroimaging-methods.md
+index 68016f26a..9498ef440 100644
+--- a/domains/biology/neuroscience/neuroimaging-methods.md
++++ b/domains/biology/neuroscience/neuroimaging-methods.md
+@@ -39,7 +39,7 @@ fMRI shows where thoughts are—it shows where blood flows. EEG shows everything
+     - "fMRI, because the BOLD signal is directly proportional to neural firing rate"
+     - "EEG, because it records individual action potentials from single cortical neurons"
+   answer: 1
+-  explanation: "fMRI's BOLD signal peaks approximately 5–6 seconds after neural activity — orders of magnitude too slow to capture 50 ms responses. EEG captures summed postsynaptic potentials with millisecond resolution, making it the correct tool for studying response timing. Option 3 is also wrong: EEG does not record individual action potentials (too brief, too deep) but rather summated synaptic currents from thousands of synchronously active neurons. Option 2 is wrong about fMRI's measurement basis — BOLD reflects metabolic demand, not directly firing rate."
++  explanation: "fMRI's BOLD signal peaks approximately 5–6 seconds after neural activity — orders of magnitude too slow to capture 50 ms responses. EEG captures summed postsynaptic potentials with millisecond resolution, making it the correct tool for studying response timing. Option D is also wrong: EEG does not record individual action potentials (too brief, too deep) but rather summated synaptic currents from thousands of synchronously active neurons. Option C is wrong about fMRI's measurement basis — BOLD reflects metabolic demand, not directly firing rate."
+ 
+ - question: "A brain region shows elevated BOLD signal during a spatial navigation task. What does this most directly indicate?"
+   type: multiple-choice
+@@ -49,7 +49,7 @@ fMRI shows where thoughts are—it shows where blood flows. EEG shows everything
+     - "That there is increased local blood flow and oxygenation reflecting greater metabolic demand in that region"
+     - "That the region is uniquely and exclusively responsible for spatial navigation"
+   answer: 2
+-  explanation: "BOLD signal measures hemodynamic response — increased blood flow and blood oxygenation — which is an indirect proxy for metabolic demand. It does not directly measure neural firing (option 1), does not imply that region fires faster than all others (other regions may be active without being the experimental contrast), and does not support exclusivity claims about function (option 3). The inferential gap from 'elevated BOLD' to 'this region computes spatial navigation' requires careful experimental design, appropriate baseline contrasts, and statistical rigor — it cannot be read directly from the signal."
++  explanation: "BOLD signal measures hemodynamic response — increased blood flow and blood oxygenation — which is an indirect proxy for metabolic demand. It does not directly measure neural firing (option B), does not imply that region fires faster than all others (other regions may be active without being the experimental contrast), and does not support exclusivity claims about function (option D). The inferential gap from 'elevated BOLD' to 'this region computes spatial navigation' requires careful experimental design, appropriate baseline contrasts, and statistical rigor — it cannot be read directly from the signal."
+ 
+ - question: "EEG has excellent temporal resolution because it directly records action potentials from individual neurons near the surface of the cortex."
+   type: true-false
+diff --git a/domains/biology/physiology/hemoglobin-cooperativity-oxygen-binding.md b/domains/biology/physiology/hemoglobin-cooperativity-oxygen-binding.md
+index 5e9b7115c..c4d7807ed 100644
+--- a/domains/biology/physiology/hemoglobin-cooperativity-oxygen-binding.md
++++ b/domains/biology/physiology/hemoglobin-cooperativity-oxygen-binding.md
+@@ -55,7 +55,7 @@ Plot the oxygen-hemoglobin dissociation curve and compare to a hyperbolic myoglo
+     - "Oxygen affinity is unchanged because temperature and pH affect myoglobin but not hemoglobin"
+     - "Oxygen affinity increases (curve shifts left) due to release of 2,3-BPG from red blood cells in acidic conditions"
+   answer: 1
+-  explanation: "The Bohr effect: decreased pH and increased PCO₂ shift the oxygen-hemoglobin curve rightward, reducing oxygen affinity. At the same PO₂, hemoglobin unloads more oxygen when pH is lower. Elevated temperature has the same effect. This is a feedback loop: the metabolic products of active tissue (CO₂, lactic acid, heat) trigger greater oxygen delivery precisely where it is needed. Option 3 gets the 2,3-BPG direction backward — 2,3-BPG shifts the curve rightward (reduces affinity), not leftward."
++  explanation: "The Bohr effect: decreased pH and increased PCO₂ shift the oxygen-hemoglobin curve rightward, reducing oxygen affinity. At the same PO₂, hemoglobin unloads more oxygen when pH is lower. Elevated temperature has the same effect. This is a feedback loop: the metabolic products of active tissue (CO₂, lactic acid, heat) trigger greater oxygen delivery precisely where it is needed. Option D gets the 2,3-BPG direction backward — 2,3-BPG shifts the curve rightward (reduces affinity), not leftward."
+ 
+ - question: "Hemoglobin's cooperative binding means that the first oxygen molecule binds with lower affinity than subsequent ones, producing a sigmoidal rather than hyperbolic binding curve."
+   type: true-false
+diff --git a/domains/biology/physiology/hypothalamic-neuroendocrine-integration.md b/domains/biology/physiology/hypothalamic-neuroendocrine-integration.md
+index dfb9da017..62079f4a1 100644
+--- a/domains/biology/physiology/hypothalamic-neuroendocrine-integration.md
++++ b/domains/biology/physiology/hypothalamic-neuroendocrine-integration.md
+@@ -48,7 +48,7 @@ Draw the two control routes side by side. In one, a supraoptic neuron runs its a
+     - "Posterior pituitary hormones only, since the posterior pituitary physically attaches at the median eminence"
+     - "All pituitary hormones equally, since the median eminence is the single control point for both lobes"
+   answer: 1
+-  explanation: "The median eminence is where hypothalamic releasing hormones are secreted into the hypophyseal portal circulation that carries them to the anterior pituitary. Destroying it severs this communication, impairing anterior pituitary function. ADH and oxytocin (option 0) travel down axons from hypothalamic nuclei to the posterior pituitary rather than through portal blood. Those axons do pass through the median eminence, so ADH release can also be impaired, but the anterior pituitary loses its whole supply of releasing hormones and is the most broadly affected. The two lobes are controlled by fundamentally different anatomical mechanisms."
++  explanation: "The median eminence is where hypothalamic releasing hormones are secreted into the hypophyseal portal circulation that carries them to the anterior pituitary. Destroying it severs this communication, impairing anterior pituitary function. ADH and oxytocin (option A) travel down axons from hypothalamic nuclei to the posterior pituitary rather than through portal blood. Those axons do pass through the median eminence, so ADH release can also be impaired, but the anterior pituitary loses its whole supply of releasing hormones and is the most broadly affected. The two lobes are controlled by fundamentally different anatomical mechanisms."
+ 
+ - question: "Why does chronic psychological stress suppress reproductive function, such as causing irregular menstrual cycles?"
+   type: multiple-choice
+diff --git a/domains/biology/physiology/lactation-neuroendocrine-control.md b/domains/biology/physiology/lactation-neuroendocrine-control.md
+index cbbacca02..5d106a27b 100644
+--- a/domains/biology/physiology/lactation-neuroendocrine-control.md
++++ b/domains/biology/physiology/lactation-neuroendocrine-control.md
+@@ -42,7 +42,7 @@ Measure prolactin and oxytocin levels during lactation cycle and in response to
+     - "High placental progesterone, with estrogen, acts on the breast itself to block milk secretion, even though prolactin levels are high"
+     - "The placenta secretes a lactation-suppressing hormone that competes with prolactin at breast tissue receptors"
+   answer: 2
+-  explanation: "The breast is anatomically ready for lactation during pregnancy, and prolactin rises steadily through pregnancy, so low prolactin (option 0) is not the reason. Milk secretion is held back mainly by high placental progesterone, with estrogen, acting on the breast to block prolactin's milk-secreting effect on the alveolar cells. Progesterone works through its own receptor, not by competing for the prolactin receptor (option 3). At delivery, the placenta is expelled, progesterone falls sharply, and copious milk secretion begins within a few days. The key is that the brake acts at the breast, not on prolactin secretion."
++  explanation: "The breast is anatomically ready for lactation during pregnancy, and prolactin rises steadily through pregnancy, so low prolactin (option A) is not the reason. Milk secretion is held back mainly by high placental progesterone, with estrogen, acting on the breast to block prolactin's milk-secreting effect on the alveolar cells. Progesterone works through its own receptor, not by competing for the prolactin receptor (option D). At delivery, the placenta is expelled, progesterone falls sharply, and copious milk secretion begins within a few days. The key is that the brake acts at the breast, not on prolactin secretion."
+ 
+ - question: "A breastfeeding mother returns to work and stops nursing abruptly after three months. What hormonal change most directly explains why milk production ceases within days?"
+   type: multiple-choice
+diff --git a/domains/chemistry/analytical-chemistry/clinical-diagnostic-analytical-chemistry.md b/domains/chemistry/analytical-chemistry/clinical-diagnostic-analytical-chemistry.md
+index ce66acd72..a91106272 100644
+--- a/domains/chemistry/analytical-chemistry/clinical-diagnostic-analytical-chemistry.md
++++ b/domains/chemistry/analytical-chemistry/clinical-diagnostic-analytical-chemistry.md
+@@ -41,7 +41,7 @@ Plot a set of QC results on a Levey-Jennings chart with lines at the mean and ±
+     - "Rerun only the QC sample after recalibration to confirm correction, then release results"
+     - "Average the drifting QC results and apply a mathematical correction factor to patient values"
+   answer: 1
+-  explanation: "A consistent trend (even within control limits) violates Westgard trend rules and signals systematic drift — the method may already be affecting patient results. The point of QC is to catch problems before they reach patients, not to confirm errors after the fact. Option 0 is the dangerous misconception: staying within limits is not sufficient if a trend indicates the method is no longer stable. Option 2 addresses only the QC without finding the root cause."
++  explanation: "A consistent trend (even within control limits) violates Westgard trend rules and signals systematic drift — the method may already be affecting patient results. The point of QC is to catch problems before they reach patients, not to confirm errors after the fact. Option A is the dangerous misconception: staying within limits is not sufficient if a trend indicates the method is no longer stable. Option C addresses only the QC without finding the root cause."
+ 
+ - question: "A clinical method for serum potassium has excellent accuracy on QC samples but high imprecision (large CV). What is the primary patient safety concern?"
+   type: multiple-choice
+@@ -51,7 +51,7 @@ Plot a set of QC results on a Levey-Jennings chart with lines at the mean and ±
+     - "The method will fail to detect any abnormal potassium values at all"
+     - "High CV is only a concern in research labs; clinical diagnostics tolerates wider variation"
+   answer: 1
+-  explanation: "Reference ranges define the normal window for healthy patients. If a method has wide random scatter, a patient with a true potassium of 4.0 mmol/L might be measured as 3.4 or 4.6; the low reading falls below the usual reference range and could prompt needless treatment, and the same scatter could push a truly abnormal result back inside the range and hide it. Good accuracy (option 0) is separately important but addresses systematic error, not random scatter. Precision determines whether the method reliably places each patient's result in the correct zone relative to the reference range."
++  explanation: "Reference ranges define the normal window for healthy patients. If a method has wide random scatter, a patient with a true potassium of 4.0 mmol/L might be measured as 3.4 or 4.6; the low reading falls below the usual reference range and could prompt needless treatment, and the same scatter could push a truly abnormal result back inside the range and hide it. Good accuracy (option A) is separately important but addresses systematic error, not random scatter. Precision determines whether the method reliably places each patient's result in the correct zone relative to the reference range."
+ 
+ - question: "The same spectrophotometric technique can be used in both an industrial QC lab and a clinical diagnostic lab, but clinical labs layer additional QC requirements on top of the standard method."
+   type: true-false
+diff --git a/domains/chemistry/general-chemistry/buffer-solutions.md b/domains/chemistry/general-chemistry/buffer-solutions.md
+index 505b386c8..8c09232e9 100644
+--- a/domains/chemistry/general-chemistry/buffer-solutions.md
++++ b/domains/chemistry/general-chemistry/buffer-solutions.md
+@@ -48,7 +48,7 @@ Prepare buffer problems in two steps: first use stoichiometry to determine how a
+     - "pH decreases because dilution shifts the acid-base equilibrium toward greater dissociation of HA"
+     - "Both pH and capacity remain exactly the same because a buffer resists all changes, including dilution with water"
+   answer: 1
+-  explanation: "Henderson-Hasselbalch shows pH depends on the logarithm of [A⁻]/[HA]. Diluting both components by the same factor leaves their ratio unchanged, so the log term is unchanged and pH barely moves. Buffer capacity, however, depends on the total moles of conjugate pair available to absorb acid or base — with half as many moles, the buffer exhausts faster. Dilution preserves pH but reduces capacity. Option 3 is the dangerous misconception: buffers resist pH changes from added acid or base, not changes in the number of available moles."
++  explanation: "Henderson-Hasselbalch shows pH depends on the logarithm of [A⁻]/[HA]. Diluting both components by the same factor leaves their ratio unchanged, so the log term is unchanged and pH barely moves. Buffer capacity, however, depends on the total moles of conjugate pair available to absorb acid or base — with half as many moles, the buffer exhausts faster. Dilution preserves pH but reduces capacity. Option D is the dangerous misconception: buffers resist pH changes from added acid or base, not changes in the number of available moles."
+ 
+ - question: "When a small amount of hydrochloric acid is added to a buffer containing acetic acid (HA) and acetate (A⁻), what prevents the pH from dropping sharply?"
+   type: multiple-choice
+@@ -58,7 +58,7 @@ Prepare buffer problems in two steps: first use stoichiometry to determine how a
+     - "The acetate (A⁻) reacts with the added H⁺ to form acetic acid (HA), neutralizing the free proton before it can lower pH"
+     - "Both HA and A⁻ react proportionally with H⁺, maintaining the ratio between them"
+   answer: 2
+-  explanation: "The acetate ion is the basic component of the buffer. When H⁺ is added, A⁻ captures it: A⁻ + H⁺ → HA. This converts one buffer component into the other without allowing free H⁺ to accumulate. The ratio [A⁻]/[HA] shifts slightly (less A⁻, more HA), which nudges pH slightly per Henderson-Hasselbalch — but the change is far smaller than adding H⁺ to pure water. Option 0 is wrong because HA does not react with additional H⁺; it is the A⁻ (conjugate base) that acts as the proton acceptor."
++  explanation: "The acetate ion is the basic component of the buffer. When H⁺ is added, A⁻ captures it: A⁻ + H⁺ → HA. This converts one buffer component into the other without allowing free H⁺ to accumulate. The ratio [A⁻]/[HA] shifts slightly (less A⁻, more HA), which nudges pH slightly per Henderson-Hasselbalch — but the change is far smaller than adding H⁺ to pure water. Option A is wrong because HA does not react with additional H⁺; it is the A⁻ (conjugate base) that acts as the proton acceptor."
+ 
+ - question: "A buffer solution can resist any amount of added acid or base indefinitely, as long as the solution's pH stays within one unit of the pKa."
+   type: true-false
+diff --git a/domains/chemistry/general-chemistry/heat-capacity-calorimetry.md b/domains/chemistry/general-chemistry/heat-capacity-calorimetry.md
+index ddb3e64fb..3612cf978 100644
+--- a/domains/chemistry/general-chemistry/heat-capacity-calorimetry.md
++++ b/domains/chemistry/general-chemistry/heat-capacity-calorimetry.md
+@@ -40,7 +40,7 @@ Solve calorimetry problems by setting q(lost) = −q(gained) and solving for the
+     - "Both reach the same final temperature because they received identical amounts of energy"
+     - "Iron, because metals conduct heat more efficiently than liquids"
+   answer: 1
+-  explanation: "From q = mcΔT, rearranging gives ΔT = q/(mc). With identical q and m, the sample with the smaller specific heat c shows a larger temperature increase. Iron's specific heat is about nine times smaller than water's, so iron's temperature rises roughly nine times more for the same energy input. This is why a metal pan handle becomes dangerously hot while the water inside barely warms — and why water is such an effective coolant. Option 3 confuses thermal conductivity (how fast heat moves through a material) with specific heat (how much energy is needed per degree of temperature change)."
++  explanation: "From q = mcΔT, rearranging gives ΔT = q/(mc). With identical q and m, the sample with the smaller specific heat c shows a larger temperature increase. Iron's specific heat is about nine times smaller than water's, so iron's temperature rises roughly nine times more for the same energy input. This is why a metal pan handle becomes dangerously hot while the water inside barely warms — and why water is such an effective coolant. Option D confuses thermal conductivity (how fast heat moves through a material) with specific heat (how much energy is needed per degree of temperature change)."
+ 
+ - question: "A chemist burns a sample inside a sealed, rigid steel vessel submerged in a water bath and measures a temperature rise of 3.5°C. The calorimeter constant is 5.0 kJ/°C. What thermodynamic quantity does this experiment directly measure?"
+   type: multiple-choice
+diff --git a/domains/chemistry/general-chemistry/molecular-geometry-basics.md b/domains/chemistry/general-chemistry/molecular-geometry-basics.md
+index 9960854fd..9728842d9 100644
+--- a/domains/chemistry/general-chemistry/molecular-geometry-basics.md
++++ b/domains/chemistry/general-chemistry/molecular-geometry-basics.md
+@@ -44,7 +44,7 @@ Tie two, three and four balloons together at their knots and watch them settle i
+     - "Electron pair geometry: tetrahedral; Molecular geometry: tetrahedral"
+     - "Electron pair geometry: trigonal pyramidal; Molecular geometry: tetrahedral"
+   answer: 1
+-  explanation: "4 electron groups (3 bonding + 1 lone pair) produce a tetrahedral electron pair geometry. But molecular geometry describes only where the atoms are — the lone pair is invisible in the shape name. With 3 bonded atoms arranged around a central atom with one lone pair pushing down, you get a tripod-like structure — trigonal pyramidal. Ammonia (NH₃) is the classic example. Option 2 (tetrahedral molecular geometry) is wrong because molecular geometry cannot include the lone pair in its shape description."
++  explanation: "4 electron groups (3 bonding + 1 lone pair) produce a tetrahedral electron pair geometry. But molecular geometry describes only where the atoms are — the lone pair is invisible in the shape name. With 3 bonded atoms arranged around a central atom with one lone pair pushing down, you get a tripod-like structure — trigonal pyramidal. Ammonia (NH₃) is the classic example. Option C (tetrahedral molecular geometry) is wrong because molecular geometry cannot include the lone pair in its shape description."
+ 
+ - question: "Water has a bond angle of approximately 104.5° rather than the ideal tetrahedral 109.5°. What best explains this compression?"
+   type: multiple-choice
+@@ -54,7 +54,7 @@ Tie two, three and four balloons together at their knots and watch them settle i
+     - "The two lone pairs repel the bonding pairs more strongly than bonding pairs repel each other, pushing the H–O–H angle inward"
+     - "Water's geometry is trigonal planar, which has a smaller ideal angle than tetrahedral"
+   answer: 2
+-  explanation: "The repulsion hierarchy is: lone pair–lone pair > lone pair–bonding pair > bonding pair–bonding pair. Lone pairs spread out more than bonding pairs because they are held by only one nucleus rather than pinned between two atoms. In water, two lone pairs squeeze the two O–H bonding pairs closer together, compressing the angle from the ideal 109.5° to ~104.5°. Option 0 misidentifies the cause — the tetrahedral electron pair geometry is set by all 4 groups; the compression comes from the lone pair's stronger repulsion."
++  explanation: "The repulsion hierarchy is: lone pair–lone pair > lone pair–bonding pair > bonding pair–bonding pair. Lone pairs spread out more than bonding pairs because they are held by only one nucleus rather than pinned between two atoms. In water, two lone pairs squeeze the two O–H bonding pairs closer together, compressing the angle from the ideal 109.5° to ~104.5°. Option A misidentifies the cause — the tetrahedral electron pair geometry is set by all 4 groups; the compression comes from the lone pair's stronger repulsion."
+ 
+ - question: "Water and methane both have 4 electron groups around their central atom, but they have different molecular geometries."
+   type: true-false
+diff --git a/domains/chemistry/general-chemistry/molecular-geometry-prediction.md b/domains/chemistry/general-chemistry/molecular-geometry-prediction.md
+index ca6e0c4fa..21ded830d 100644
+--- a/domains/chemistry/general-chemistry/molecular-geometry-prediction.md
++++ b/domains/chemistry/general-chemistry/molecular-geometry-prediction.md
+@@ -45,7 +45,7 @@ Follow one fixed sequence for every molecule: Lewis structure, electron groups o
+     - "Nitrogen's 3 bonds do produce trigonal planar geometry; the student's prediction is correct"
+     - "Lone pairs do not count as electron groups in VSEPR theory, so the student should use only the 3 bonds"
+   answer: 1
+-  explanation: "The student confused molecular geometry (where atoms are) with electron geometry (where all electron pairs are). NH₃ has 4 electron groups (3 bonds + 1 lone pair), giving tetrahedral electron geometry. But the molecular geometry describes only where the atoms are: the lone pair occupies one tetrahedral corner and is 'invisible,' so the 3 N–H bonds point to the other three corners, producing a trigonal pyramidal shape. Option 3 is the opposite error — lone pairs absolutely count as electron groups; ignoring them is precisely the mistake."
++  explanation: "The student confused molecular geometry (where atoms are) with electron geometry (where all electron pairs are). NH₃ has 4 electron groups (3 bonds + 1 lone pair), giving tetrahedral electron geometry. But the molecular geometry describes only where the atoms are: the lone pair occupies one tetrahedral corner and is 'invisible,' so the 3 N–H bonds point to the other three corners, producing a trigonal pyramidal shape. Option D is the opposite error — lone pairs absolutely count as electron groups; ignoring them is precisely the mistake."
+ 
+ - question: "Water (H₂O) has an H–O–H bond angle of 104.5°, less than the ideal tetrahedral angle of 109.5°. What best explains this compression?"
+   type: multiple-choice
+@@ -55,7 +55,7 @@ Follow one fixed sequence for every molecule: Lewis structure, electron groups o
+     - "Water has trigonal planar electron geometry with an ideal 120° angle, reduced by oxygen's electronegativity to 104.5°"
+     - "The hydrogen atoms are too small to maintain 109.5° separation, so they fall closer together"
+   answer: 1
+-  explanation: "Water has tetrahedral electron geometry (4 groups: 2 bonds + 2 lone pairs). Lone pairs are held closer to the central atom and spread out over a wider angular region than bonding pairs, exerting stronger repulsion on neighboring groups. The two lone pairs squeeze the two O–H bonds closer together, compressing the bond angle below the ideal 109.5°. Each additional lone pair adds more compression: NH₃ (1 lone pair) has 107°; H₂O (2 lone pairs) has 104.5°. Option 2 is wrong — water does not have trigonal planar electron geometry (which requires 3 electron groups, not 4)."
++  explanation: "Water has tetrahedral electron geometry (4 groups: 2 bonds + 2 lone pairs). Lone pairs are held closer to the central atom and spread out over a wider angular region than bonding pairs, exerting stronger repulsion on neighboring groups. The two lone pairs squeeze the two O–H bonds closer together, compressing the bond angle below the ideal 109.5°. Each additional lone pair adds more compression: NH₃ (1 lone pair) has 107°; H₂O (2 lone pairs) has 104.5°. Option C is wrong — water does not have trigonal planar electron geometry (which requires 3 electron groups, not 4)."
+ 
+ - question: "The electron geometry and molecular geometry of a molecule are always identical."
+   type: true-false
+diff --git a/domains/chemistry/general-chemistry/solubility-equilibria.md b/domains/chemistry/general-chemistry/solubility-equilibria.md
+index 7141d73a8..7311bfaad 100644
+--- a/domains/chemistry/general-chemistry/solubility-equilibria.md
++++ b/domains/chemistry/general-chemistry/solubility-equilibria.md
+@@ -43,7 +43,7 @@ Set up ICE tables for dissolution equilibria, being careful with stoichiometric
+     - "Yes, because Q = (2.0×10⁻⁹)(0.050) = 1.0×10⁻¹⁰ > Ksp = 1.8×10⁻¹⁰"
+     - "No, because the common ion (Cl⁻) from NaCl prevents any AgCl from precipitating"
+   answer: 1
+-  explanation: "Q = [Ag⁺][Cl⁻] = (2.0×10⁻⁹)(0.050) = 1.0×10⁻¹⁰. Since Q = 1.0×10⁻¹⁰ < Ksp = 1.8×10⁻¹⁰, the solution is undersaturated and no precipitate forms. Precipitation only occurs when Q > Ksp (supersaturated). Option 4 is a common misconception: the common ion effect does not prevent precipitation — it shifts the equilibrium toward solid, which means a common ion makes precipitation more likely (lowering the threshold for Q > Ksp), not less."
++  explanation: "Q = [Ag⁺][Cl⁻] = (2.0×10⁻⁹)(0.050) = 1.0×10⁻¹⁰. Since Q = 1.0×10⁻¹⁰ < Ksp = 1.8×10⁻¹⁰, the solution is undersaturated and no precipitate forms. Precipitation only occurs when Q > Ksp (supersaturated). Option D is a common misconception: the common ion effect does not prevent precipitation — it shifts the equilibrium toward solid, which means a common ion makes precipitation more likely (lowering the threshold for Q > Ksp), not less."
+ 
+ - question: "A student looks up Ksp values: AgCl has Ksp = 1.8×10⁻¹⁰ and PbI₂ has Ksp = 9.8×10⁻⁹. She concludes that PbI₂ is more soluble because its Ksp is larger. Is her reasoning correct?"
+   type: multiple-choice
+diff --git a/domains/chemistry/organic-chemistry/e2-elimination.md b/domains/chemistry/organic-chemistry/e2-elimination.md
+index afcd89bca..87ff0ca90 100644
+--- a/domains/chemistry/organic-chemistry/e2-elimination.md
++++ b/domains/chemistry/organic-chemistry/e2-elimination.md
+@@ -47,7 +47,7 @@ Use Newman projections to identify the anti-periplanar conformer required for E2
+     - "More E2 product with the less substituted (Hofmann) alkene, because t-BuOK's bulk prevents it from accessing the more hindered beta hydrogens"
+     - "No change; the identity of the leaving group, not the base, determines the E2/SN2 ratio"
+   answer: 2
+-  explanation: "t-BuOK is bulky and a poor nucleophile — it cannot easily perform the backside attack required for SN2. It functions instead as a base. Its steric bulk also steers it to the less hindered beta hydrogen, giving the Hofmann (less substituted) alkene rather than the Zaitsev product. The critical misconception in option 0 is that base strength and nucleophilicity are distinct properties. t-BuOK is a strong base and a weak nucleophile, and that combination predictably shifts reactions toward elimination."
++  explanation: "t-BuOK is bulky and a poor nucleophile — it cannot easily perform the backside attack required for SN2. It functions instead as a base. Its steric bulk also steers it to the less hindered beta hydrogen, giving the Hofmann (less substituted) alkene rather than the Zaitsev product. The critical misconception in option A is that base strength and nucleophilicity are distinct properties. t-BuOK is a strong base and a weak nucleophile, and that combination predictably shifts reactions toward elimination."
+ 
+ - question: "In a cyclohexane ring system, the leaving group currently occupies an equatorial position. A student attempts E2 elimination. What must occur first?"
+   type: multiple-choice
+@@ -57,7 +57,7 @@ Use Newman projections to identify the anti-periplanar conformer required for E2
+     - "A sufficiently strong base can force E2 regardless of geometry by providing enough activation energy to overcome the geometric constraint"
+     - "The leaving group must first ionize to form a planar carbocation before elimination can occur"
+   answer: 0
+-  explanation: "E2 requires the leaving group and abstracted hydrogen to be anti-periplanar (180°). In cyclohexane, this geometry is only achievable when both substituents are axial and on opposite faces of the ring (trans-diaxial). An equatorial leaving group cannot achieve this without a ring flip. If the ring flip is unfavorable (e.g., it places a large substituent axially), E2 can be significantly hindered. Options 1 and 2 misunderstand the mechanism: E2 is a strict geometric requirement, not a threshold to overcome with more energy."
++  explanation: "E2 requires the leaving group and abstracted hydrogen to be anti-periplanar (180°). In cyclohexane, this geometry is only achievable when both substituents are axial and on opposite faces of the ring (trans-diaxial). An equatorial leaving group cannot achieve this without a ring flip. If the ring flip is unfavorable (e.g., it places a large substituent axially), E2 can be significantly hindered. Options B and C misunderstand the mechanism: E2 is a strict geometric requirement, not a threshold to overcome with more energy."
+ 
+ - question: "The anti-periplanar requirement in E2 elimination means the beta hydrogen and the leaving group must be positioned on the same face of the molecule, close together so the base can remove them simultaneously."
+   type: true-false
+diff --git a/domains/chemistry/physical-chemistry/electrode-kinetics-butler-volmer.md b/domains/chemistry/physical-chemistry/electrode-kinetics-butler-volmer.md
+index 27e1e8acb..e250d4bd4 100644
+--- a/domains/chemistry/physical-chemistry/electrode-kinetics-butler-volmer.md
++++ b/domains/chemistry/physical-chemistry/electrode-kinetics-butler-volmer.md
+@@ -41,7 +41,7 @@ Plot the anodic and cathodic terms of the Butler-Volmer equation separately, the
+     - "A large anodic (oxidation) current flows, because negative overpotential favors electron donation from the electrode"
+     - "Current is proportional to the overpotential magnitude, because the Butler-Volmer equation linearizes at extreme values"
+   answer: 0
+-  explanation: "At large negative η, the term exp(αFη/RT) → 0 (anodic term vanishes) while exp(−(1−α)Fη/RT) grows exponentially (cathodic term dominates). This is the Tafel regime for reduction: one exponential completely dominates and the other is negligible. The common confusion is option 3 — negative overpotential favors REDUCTION (electrons flowing INTO the solution species), not oxidation."
++  explanation: "At large negative η, the term exp(αFη/RT) → 0 (anodic term vanishes) while exp(−(1−α)Fη/RT) grows exponentially (cathodic term dominates). This is the Tafel regime for reduction: one exponential completely dominates and the other is negligible. The common confusion is option C — negative overpotential favors REDUCTION (electrons flowing INTO the solution species), not oxidation."
+ 
+ - question: "An electrode interface has a very large exchange current density j₀. At equilibrium (zero overpotential), what is the net current?"
+   type: multiple-choice
+diff --git a/domains/chemistry/physical-chemistry/molecular-symmetry-and-group-theory.md b/domains/chemistry/physical-chemistry/molecular-symmetry-and-group-theory.md
+index 7f42237ae..e26afe4f8 100644
+--- a/domains/chemistry/physical-chemistry/molecular-symmetry-and-group-theory.md
++++ b/domains/chemistry/physical-chemistry/molecular-symmetry-and-group-theory.md
+@@ -43,7 +43,7 @@ Hold a model (physical or on-screen) of H₂O, NH₃, BF₃ and CH₄, find each
+     - "Yes — energy matching is the only requirement for orbital interaction"
+     - "No — only orbitals on the same atom can interact within a given point group"
+   answer: 1
+-  explanation: "Group theory dictates that two orbitals can interact only if they belong to the same irreducible representation. A₁ and B₂ are distinct symmetry species in C₂v; their overlap integral is identically zero by symmetry — not just small, but exactly zero. No amount of energy matching can overcome a symmetry-forbidden interaction. Option 0 is the common naive misconception: spatial proximity is necessary but not sufficient; symmetry compatibility is the gating criterion."
++  explanation: "Group theory dictates that two orbitals can interact only if they belong to the same irreducible representation. A₁ and B₂ are distinct symmetry species in C₂v; their overlap integral is identically zero by symmetry — not just small, but exactly zero. No amount of energy matching can overcome a symmetry-forbidden interaction. Option A is the common naive misconception: spatial proximity is necessary but not sufficient; symmetry compatibility is the gating criterion."
+ 
+ - question: "A centrosymmetric molecule (one with an inversion center, like CO₂) has a vibrational mode that is observed to be Raman active. Can this same mode also be IR active?"
+   type: multiple-choice
+diff --git a/domains/chemistry/physical-chemistry/quantum-chemistry-foundations.md b/domains/chemistry/physical-chemistry/quantum-chemistry-foundations.md
+index 63720ac97..05aea9ec9 100644
+--- a/domains/chemistry/physical-chemistry/quantum-chemistry-foundations.md
++++ b/domains/chemistry/physical-chemistry/quantum-chemistry-foundations.md
+@@ -55,7 +55,7 @@ Start by becoming fluent with operator algebra and bra-ket notation before apply
+   type: multiple-choice
+   options: ["The value of Ô at the position where |ψ|² is largest", "The integral of ψ*Ôψ over all space", "The eigenvalue of Ô corresponding to ψ", "The maximum value of ψ across all space"]
+   answer: 1
+-  explanation: "The expectation value ⟨Ô⟩ = ∫ψ*Ôψ dτ is the quantum mechanical average — what you would measure on average over many identical experiments. Option 3 (eigenvalue) is only correct when ψ happens to be an eigenstate of Ô; in general, ψ can be a superposition of many eigenstates."
++  explanation: "The expectation value ⟨Ô⟩ = ∫ψ*Ôψ dτ is the quantum mechanical average — what you would measure on average over many identical experiments. Option C (eigenvalue) is only correct when ψ happens to be an eigenstate of Ô; in general, ψ can be a superposition of many eigenstates."
+ 
+ - question: "The wavefunction ψ for an electron directly gives the probability of finding the electron at a given point in space."
+   type: true-false
+diff --git a/domains/chemistry/physical-chemistry/transition-state-geometry-activated-complex.md b/domains/chemistry/physical-chemistry/transition-state-geometry-activated-complex.md
+index 2c5f39eb0..89de02f1c 100644
+--- a/domains/chemistry/physical-chemistry/transition-state-geometry-activated-complex.md
++++ b/domains/chemistry/physical-chemistry/transition-state-geometry-activated-complex.md
+@@ -41,7 +41,7 @@ Work on a surface you can see. Take a contour plot for the collinear H + H₂ ex
+     - "The methyl group stabilizes the products, reducing the thermodynamic driving force for the reaction"
+     - "The reaction slows because the methyl group reduces the frequency of reactive collisions per second"
+   answer: 1
+-  explanation: "Transition state theory ties reaction rate to the energy gap between reactants and the transition state. The SN2 transition state has trigonal bipyramidal geometry with the nucleophile and leaving group at apical positions; a nearby methyl group creates steric strain specifically at this geometry, raising the transition state energy without necessarily destabilizing the reactants. Option 0 is the classic misconception — it is the transition state energy, not reactant energy, that determines Eₐ. Option 2 conflates kinetics with thermodynamics."
++  explanation: "Transition state theory ties reaction rate to the energy gap between reactants and the transition state. The SN2 transition state has trigonal bipyramidal geometry with the nucleophile and leaving group at apical positions; a nearby methyl group creates steric strain specifically at this geometry, raising the transition state energy without necessarily destabilizing the reactants. Option A is the classic misconception — it is the transition state energy, not reactant energy, that determines Eₐ. Option C conflates kinetics with thermodynamics."
+ 
+ - question: "A reactant can follow two competing pathways to two different products. Under kinetic control, which product predominates?"
+   type: multiple-choice
+@@ -51,7 +51,7 @@ Work on a surface you can see. Take a contour plot for the collinear H + H₂ ex
+     - "The product whose pathway has the lower-energy transition state relative to the reactants"
+     - "The product formed via the pathway with more elementary steps, since each individual step has a smaller barrier"
+   answer: 2
+-  explanation: "Under kinetic control, the faster pathway wins — the one with the smallest Eₐ, which means the lowest-energy transition state relative to the reactants. This is completely independent of product stability. A thermodynamically less stable product can form faster if its transition state is lower in energy. Options 0 and 1 confuse thermodynamic and kinetic control. Option 3 is incorrect: more steps means more barriers, not smaller individual ones."
++  explanation: "Under kinetic control, the faster pathway wins — the one with the smallest Eₐ, which means the lowest-energy transition state relative to the reactants. This is completely independent of product stability. A thermodynamically less stable product can form faster if its transition state is lower in energy. Options A and B confuse thermodynamic and kinetic control. Option D is incorrect: more steps means more barriers, not smaller individual ones."
+ 
+ - question: "The activated complex at a transition state has exactly one imaginary vibrational frequency, corresponding to motion along the reaction coordinate."
+   type: true-false
+diff --git a/domains/computer-science/compilers/parser-generators.md b/domains/computer-science/compilers/parser-generators.md
+index f899eadcf..0028e53ba 100644
+--- a/domains/computer-science/compilers/parser-generators.md
++++ b/domains/computer-science/compilers/parser-generators.md
+@@ -40,7 +40,7 @@ Write a five-line Bison grammar, `exp: exp '+' exp | exp '*' exp | NUM;`, and ru
+     - "Rewrite the recursive descent functions that handle expression parsing"
+     - "Update the FIRST and FOLLOW sets manually and patch the parser source code directly"
+   answer: 0
+-  explanation: "The core value of parser generators is maintainability: grammar changes require modifying the declarative specification file and regenerating — the tool handles table recomputation automatically. Options 2 and 4 describe what parser generators exist to avoid. Option 3 describes hand-written recursive descent, which is a different approach altogether."
++  explanation: "The core value of parser generators is maintainability: grammar changes require modifying the declarative specification file and regenerating — the tool handles table recomputation automatically. Options B and D describe what parser generators exist to avoid. Option C describes hand-written recursive descent, which is a different approach altogether."
+ 
+ - question: "During parser generation, Bison reports a shift-reduce conflict. What does this indicate, and what are valid responses?"
+   type: multiple-choice
+diff --git a/domains/computer-science/compilers/scanner-generator-implementation.md b/domains/computer-science/compilers/scanner-generator-implementation.md
+index 6f66347c9..923310fce 100644
+--- a/domains/computer-science/compilers/scanner-generator-implementation.md
++++ b/domains/computer-science/compilers/scanner-generator-implementation.md
+@@ -43,7 +43,7 @@ Scanners and parsers are independent (they often need to cooperate). Regular exp
+     - "A lexical error, because 'iffy' partially matches both a keyword and an identifier"
+     - "One token: keyword 'if', because keywords always have highest priority"
+   answer: 1
+-  explanation: "The longest match rule governs first: the scanner keeps consuming characters as long as a valid transition exists, then returns to the last accepting state. Reading 'iffy', the scanner can continue transitioning after 'if' (the 'f' and 'y' characters are valid identifier continuations), so it does not stop at 'if'. Priority ordering only breaks ties when two patterns match strings of *equal* length — for example, the input 'if ' in source code, where the space terminates the identifier pattern exactly at 'if'. Option 0 is the most common misconception: keyword priority does not override length."
++  explanation: "The longest match rule governs first: the scanner keeps consuming characters as long as a valid transition exists, then returns to the last accepting state. Reading 'iffy', the scanner can continue transitioning after 'if' (the 'f' and 'y' characters are valid identifier continuations), so it does not stop at 'if'. Priority ordering only breaks ties when two patterns match strings of *equal* length — for example, the input 'if ' in source code, where the space terminates the identifier pattern exactly at 'if'. Option A is the most common misconception: keyword priority does not override length."
+ 
+ - question: "Why does a scanner generator convert the combined NFA to a DFA before emitting scanner code, rather than simulating the NFA directly at runtime?"
+   type: multiple-choice
+@@ -53,7 +53,7 @@ Scanners and parsers are independent (they often need to cooperate). Regular exp
+     - "NFAs require exponentially more memory than DFAs and cannot be stored in a transition table"
+     - "DFAs are simpler to construct from regular expressions than NFAs using Thompson's construction"
+   answer: 1
+-  explanation: "NFAs and DFAs recognize exactly the same class of languages (the regular languages), so option 0 is wrong. The advantage of DFAs is determinism: at every step, current_state and current_character uniquely determine next_state. This makes the scanner loop trivially simple and fast — one table lookup per character, with no branching over multiple possible next states. Simulating an NFA requires maintaining a *set* of active states and computing ε-closures, which is slower and harder to compile efficiently. DFA table-driven scanning runs in O(n) time with tiny constants."
++  explanation: "NFAs and DFAs recognize exactly the same class of languages (the regular languages), so option A is wrong. The advantage of DFAs is determinism: at every step, current_state and current_character uniquely determine next_state. This makes the scanner loop trivially simple and fast — one table lookup per character, with no branching over multiple possible next states. Simulating an NFA requires maintaining a *set* of active states and computing ε-closures, which is slower and harder to compile efficiently. DFA table-driven scanning runs in O(n) time with tiny constants."
+ 
+ - question: "A scanner generator combines all token patterns into a single NFA (using alternation) before converting to a DFA, so that the resulting DFA can classify tokens from any of the specified patterns in a single left-to-right pass."
+   type: true-false
+diff --git a/domains/computer-science/computer-networking/bgp-border-gateway-protocol.md b/domains/computer-science/computer-networking/bgp-border-gateway-protocol.md
+index a87d008d4..66bba6168 100644
+--- a/domains/computer-science/computer-networking/bgp-border-gateway-protocol.md
++++ b/domains/computer-science/computer-networking/bgp-border-gateway-protocol.md
+@@ -45,7 +45,7 @@ On paper, pass one prefix announcement across five ASes, prepending each AS numb
+     - "The route through AS 300, because AS 100 earns revenue for carrying customer traffic and sets higher local preference for customer routes"
+     - "Whichever route has the lower BGP MED (multi-exit discriminator) value"
+   answer: 2
+-  explanation: "BGP's highest-priority decision criterion is local preference, which is set by the operator to reflect business relationships — not path length or latency. Customer routes are preferred because the customer pays AS 100 for transit; provider routes are least preferred because AS 100 pays the provider. AS path length (option 0) and physical performance (option 1) are lower-priority criteria in BGP's decision algorithm. This is the fundamental distinction from interior protocols: BGP routing is a business decision, not a technical optimization."
++  explanation: "BGP's highest-priority decision criterion is local preference, which is set by the operator to reflect business relationships — not path length or latency. Customer routes are preferred because the customer pays AS 100 for transit; provider routes are least preferred because AS 100 pays the provider. AS path length (option A) and physical performance (option B) are lower-priority criteria in BGP's decision algorithm. This is the fundamental distinction from interior protocols: BGP routing is a business decision, not a technical optimization."
+ 
+ - question: "What is the primary technical purpose of BGP's path-vector mechanism — advertising the full list of AS numbers in each route announcement?"
+   type: multiple-choice
+@@ -55,7 +55,7 @@ On paper, pass one prefix announcement across five ASes, prepending each AS numb
+     - "To compress route update messages so they consume less bandwidth than link-state flooding"
+     - "To provide a path quality metric equivalent to OSPF's link-state cost calculation"
+   answer: 1
+-  explanation: "The full AS path serves two purposes: loop prevention (if a router sees its own AS number already in the path, it rejects the route — it would be routing back to itself) and policy input (the path list is available for operators to make business-based decisions). BGP has no knowledge of link latency or performance (option 0), its updates are not compressed path representations (option 2), and it deliberately does not use a cost metric like OSPF (option 3). Loop prevention is the technical necessity; policy expressiveness is the operational value."
++  explanation: "The full AS path serves two purposes: loop prevention (if a router sees its own AS number already in the path, it rejects the route — it would be routing back to itself) and policy input (the path list is available for operators to make business-based decisions). BGP has no knowledge of link latency or performance (option A), its updates are not compressed path representations (option C), and it deliberately does not use a cost metric like OSPF (option D). Loop prevention is the technical necessity; policy expressiveness is the operational value."
+ 
+ - question: "BGP always selects the route with the fewest AS hops to any given destination."
+   type: true-false
+diff --git a/domains/computer-science/computer-networking/cyclic-redundancy-check.md b/domains/computer-science/computer-networking/cyclic-redundancy-check.md
+index bc44f09d6..e55255982 100644
+--- a/domains/computer-science/computer-networking/cyclic-redundancy-check.md
++++ b/domains/computer-science/computer-networking/cyclic-redundancy-check.md
+@@ -42,7 +42,7 @@ Compute a small CRC by hand. Append three zeros to the data 1101 and divide by t
+     - "The CRC check passed, so the receiver should request a retransmission to confirm"
+     - "A zero remainder means the CRC was lost in transit and must be re-requested"
+   answer: 1
+-  explanation: "A zero remainder means the received message passed the CRC check — but CRC cannot detect every possible error pattern. If the pattern of bit flips happens to be divisible by the generator polynomial (an astronomically unlikely but nonzero probability), the remainder will still be zero despite corruption. So the correct statement is 'no detectable errors,' not 'no errors.' Option 0 overclaims the guarantee. CRC is error detection, not error correction, so retransmission is triggered only on a nonzero remainder, making options 2 and 3 incorrect."
++  explanation: "A zero remainder means the received message passed the CRC check — but CRC cannot detect every possible error pattern. If the pattern of bit flips happens to be divisible by the generator polynomial (an astronomically unlikely but nonzero probability), the remainder will still be zero despite corruption. So the correct statement is 'no detectable errors,' not 'no errors.' Option A overclaims the guarantee. CRC is error detection, not error correction, so retransmission is triggered only on a nonzero remainder, making options C and D incorrect."
+ 
+ - question: "Why does CRC catch burst errors far more reliably than a simple additive byte checksum?"
+   type: multiple-choice
+@@ -52,7 +52,7 @@ Compute a small CRC by hand. Append three zeros to the data 1101 and divide by t
+     - "CRC recalculates a hash of the full message, while checksums only compare individual byte values"
+     - "CRC can correct burst errors once detected, which is why it catches more than checksums"
+   answer: 1
+-  explanation: "The advantage is mathematical, not just quantitative. Polynomial division over GF(2) (binary XOR arithmetic) has provable properties: any burst error shorter than the degree of the generator polynomial produces a nonzero remainder. This is a theorem about polynomial algebra, not a statistical approximation. A simple additive checksum can miss burst errors because reordering or swapping corrupted bytes can still sum to the same total. Option 0 is partially true but misses the algebraic guarantee. Option 3 is false — CRC is detection-only."
++  explanation: "The advantage is mathematical, not just quantitative. Polynomial division over GF(2) (binary XOR arithmetic) has provable properties: any burst error shorter than the degree of the generator polynomial produces a nonzero remainder. This is a theorem about polynomial algebra, not a statistical approximation. A simple additive checksum can miss burst errors because reordering or swapping corrupted bytes can still sum to the same total. Option A is partially true but misses the algebraic guarantee. Option D is false — CRC is detection-only."
+ 
+ - question: "CRC is implemented efficiently in hardware using shift registers with XOR feedback taps, allowing it to process data at wire speed without requiring division circuits."
+   type: true-false
+diff --git a/domains/computer-science/information-theory/joint-and-conditional-entropy.md b/domains/computer-science/information-theory/joint-and-conditional-entropy.md
+index 21e824233..3ce9c03c7 100644
+--- a/domains/computer-science/information-theory/joint-and-conditional-entropy.md
++++ b/domains/computer-science/information-theory/joint-and-conditional-entropy.md
+@@ -47,7 +47,7 @@ Write a small joint probability table, such as 2 x 3, and compute every quantity
+     - "H(X,Y) = max(H(X), H(Y))"
+     - "H(Y|X) = 0 because knowing X fully determines Y"
+   answer: 1
+-  explanation: "When X and Y are independent, knowing X tells you nothing about Y, so H(Y|X) = H(Y). The chain rule then gives H(X,Y) = H(X) + H(Y|X) = H(X) + H(Y). Joint entropy is additive for independent variables. Option 3 (H(Y|X) = 0) describes the opposite extreme: perfect dependence, where X completely determines Y."
++  explanation: "When X and Y are independent, knowing X tells you nothing about Y, so H(Y|X) = H(Y). The chain rule then gives H(X,Y) = H(X) + H(Y|X) = H(X) + H(Y). Joint entropy is additive for independent variables. Option D (H(Y|X) = 0) describes the opposite extreme: perfect dependence, where X completely determines Y."
+ 
+ - question: "A dataset contains patient records with variables Disease (D) and Symptom (S). A researcher finds H(S|D) = 0.2 bits and H(S) = 3.1 bits. What does this tell you?"
+   type: multiple-choice
+diff --git a/domains/computer-science/information-theory/source-coding-theorem.md b/domains/computer-science/information-theory/source-coding-theorem.md
+index ea7e6ca99..5ee307454 100644
+--- a/domains/computer-science/information-theory/source-coding-theorem.md
++++ b/domains/computer-science/information-theory/source-coding-theorem.md
+@@ -47,7 +47,7 @@ Take a binary source with P(0) = 0.9, whose entropy is about 0.469 bits. Coding
+     - "Shannon's theorem guarantees a code achieving exactly 2.5 bits per symbol for every individual sequence"
+     - "The savings of 0.5 bits per symbol is not achievable because Huffman codes require integer-length codewords"
+   answer: 1
+-  explanation: "The source coding theorem sets the limit at H = 2.5 bits/symbol. Codes like arithmetic coding can get arbitrarily close to this limit for long sequences. Option 3 is wrong because the theorem is about average rate over long sequences, not individual sequences. Option 4 is wrong because while Huffman coding is limited to integer-length codewords (achieving between H and H+1 bits per symbol), arithmetic coding and block Huffman codes can approach H arbitrarily closely."
++  explanation: "The source coding theorem sets the limit at H = 2.5 bits/symbol. Codes like arithmetic coding can get arbitrarily close to this limit for long sequences. Option C is wrong because the theorem is about average rate over long sequences, not individual sequences. Option D is wrong because while Huffman coding is limited to integer-length codewords (achieving between H and H+1 bits per symbol), arithmetic coding and block Huffman codes can approach H arbitrarily closely."
+ 
+ - question: "The source coding theorem guarantees that every individual sequence from a source with entropy H can be compressed to exactly H bits per symbol."
+   type: true-false
+diff --git a/domains/computer-science/programming-fundamentals/primitive-data-types.md b/domains/computer-science/programming-fundamentals/primitive-data-types.md
+index 33b712b26..1258e58e6 100644
+--- a/domains/computer-science/programming-fundamentals/primitive-data-types.md
++++ b/domains/computer-science/programming-fundamentals/primitive-data-types.md
+@@ -45,7 +45,7 @@ Write short programs that declare variables of each type and print them. Try ope
+     - "4"
+     - "This is a syntax error — you cannot divide two integers"
+   answer: 1
+-  explanation: "Integer division truncates the fractional part rather than rounding, so 7/2 = 3. To get 3.5, at least one operand must be a float (e.g., 7.0/2 or float(7)/2). This surprises many beginners who assume division always produces a decimal result — option 0 is the most tempting wrong answer because it's mathematically correct for real-number division, but type-constrained integer division is a different operation."
++  explanation: "Integer division truncates the fractional part rather than rounding, so 7/2 = 3. To get 3.5, at least one operand must be a float (e.g., 7.0/2 or float(7)/2). This surprises many beginners who assume division always produces a decimal result — option A is the most tempting wrong answer because it's mathematically correct for real-number division, but type-constrained integer division is a different operation."
+ 
+ - question: "A language that infers a variable's type from the assigned value and checks type rules when operations execute is called:"
+   type: multiple-choice
+diff --git a/domains/computer-science/theory-of-computation/p-vs-np-problem.md b/domains/computer-science/theory-of-computation/p-vs-np-problem.md
+index f5cd6d019..ca2c78de2 100644
+--- a/domains/computer-science/theory-of-computation/p-vs-np-problem.md
++++ b/domains/computer-science/theory-of-computation/p-vs-np-problem.md
+@@ -42,7 +42,7 @@ Study why the question is hard to resolve: both directions require proving a low
+     - "NP-complete problems would be reclassified as outside the NP complexity class"
+     - "The Turing machine model would be invalidated as a foundation for complexity theory"
+   answer: 0
+-  explanation: "If P = NP, every problem whose solution can be verified in polynomial time can also be solved in polynomial time. Integer factorization (which underlies RSA) is in NP — solutions can be verified easily — so it would have a polynomial-time algorithm, breaking RSA and most public-key cryptography. Option 1 reverses the consequence of P = NP versus P ≠ NP (SAT would gain a fast algorithm, not be proved to lack one)."
++  explanation: "If P = NP, every problem whose solution can be verified in polynomial time can also be solved in polynomial time. Integer factorization (which underlies RSA) is in NP — solutions can be verified easily — so it would have a polynomial-time algorithm, breaking RSA and most public-key cryptography. Option B reverses the consequence of P = NP versus P ≠ NP (SAT would gain a fast algorithm, not be proved to lack one)."
+ 
+ - question: "Which statement correctly captures the relationship between the complexity classes P and NP?"
+   type: multiple-choice
+@@ -52,7 +52,7 @@ Study why the question is hard to resolve: both directions require proving a low
+     - "P and NP are the same class — this has been proved, which is why the Millennium Prize remains unclaimed"
+     - "P problems are solvable on deterministic machines; NP problems require quantum computers or nondeterministic hardware"
+   answer: 0
+-  explanation: "NP stands for 'nondeterministic polynomial time' — the class of problems where a yes-certificate can be VERIFIED in polynomial time. P ⊆ NP always: if you can solve something quickly, you can verify it quickly. Whether NP ⊆ P (i.e., P = NP) is the open question. Options 2, 3, and 4 contain common misconceptions: NP does not mean 'impossible,' P = NP has NOT been proved, and NP is not about hardware type."
++  explanation: "NP stands for 'nondeterministic polynomial time' — the class of problems where a yes-certificate can be VERIFIED in polynomial time. P ⊆ NP always: if you can solve something quickly, you can verify it quickly. Whether NP ⊆ P (i.e., P = NP) is the open question. Options B, C, and D contain common misconceptions: NP does not mean 'impossible,' P = NP has NOT been proved, and NP is not about hardware type."
+ 
+ - question: "Computer scientists have proved that P ≠ NP, establishing that verification is fundamentally easier than solving for certain problems."
+   type: true-false
+diff --git a/domains/computer-science/theory-of-computation/reduction-techniques-undecidability.md b/domains/computer-science/theory-of-computation/reduction-techniques-undecidability.md
+index ff38790af..2c2b4c241 100644
+--- a/domains/computer-science/theory-of-computation/reduction-techniques-undecidability.md
++++ b/domains/computer-science/theory-of-computation/reduction-techniques-undecidability.md
+@@ -41,7 +41,7 @@ Write one reduction in full as a program that outputs program text. Given ⟨M,
+     - "It reduces L to itself, which is circular and proves nothing"
+     - "It proves L is decidable by showing it can simulate the halting problem"
+   answer: 1
+-  explanation: "The function f maps halting-problem instances ⟨M, w⟩ to L-instances ⟨M'⟩, establishing H_TM ≤_m L. The iff holds: if M accepts w (⟨M,w⟩ ∈ H_TM), then M' accepts all strings, so ⟨M'⟩ ∈ L; if M does not accept w, M' accepts nothing, so ⟨M'⟩ ∉ L. Since H_TM is undecidable and H_TM ≤_m L, a decider for L would give a decider for H_TM — contradiction. The reduction arrow always points from the known-hard problem toward the problem you want to prove hard. Option 0 reverses the direction and proves nothing new."
++  explanation: "The function f maps halting-problem instances ⟨M, w⟩ to L-instances ⟨M'⟩, establishing H_TM ≤_m L. The iff holds: if M accepts w (⟨M,w⟩ ∈ H_TM), then M' accepts all strings, so ⟨M'⟩ ∈ L; if M does not accept w, M' accepts nothing, so ⟨M'⟩ ∉ L. Since H_TM is undecidable and H_TM ≤_m L, a decider for L would give a decider for H_TM — contradiction. The reduction arrow always points from the known-hard problem toward the problem you want to prove hard. Option A reverses the direction and proves nothing new."
+ 
+ - question: "When constructing the reduction function f for H_TM ≤_m L, you need to build a new machine M' from the input ⟨M, w⟩. Which of the following correctly describes what f does?"
+   type: multiple-choice
+@@ -51,7 +51,7 @@ Write one reduction in full as a program that outputs program text. Given ⟨M,
+     - "f calls a subroutine that decides L on the input ⟨M, w⟩ and builds M' based on the result"
+     - "f enumerates strings until it finds one that M accepts, then constructs M' to accept that string"
+   answer: 1
+-  explanation: "The reduction function must be total and computable — it must halt and produce output for every input. Option 0 fails because running M on w may loop forever, making f non-total and breaking the composition argument. Options 2 and 3 either beg the question (using an L-oracle) or are non-halting (enumeration may not terminate). The correct approach is purely mechanical: f examines ⟨M, w⟩ as strings and constructs a description of M' by writing a program that says 'simulate M on w, then behave accordingly.' This description is always a finite string producible in finite time."
++  explanation: "The reduction function must be total and computable — it must halt and produce output for every input. Option A fails because running M on w may loop forever, making f non-total and breaking the composition argument. Options C and D either beg the question (using an L-oracle) or are non-halting (enumeration may not terminate). The correct approach is purely mechanical: f examines ⟨M, w⟩ as strings and constructs a description of M' by writing a program that says 'simulate M on w, then behave accordingly.' This description is always a finite string producible in finite time."
+ 
+ - question: "In a many-one reduction from A to B, the reduction function f must be both total (halt on every input) and computable (implementable by a Turing machine)."
+   type: true-false
+diff --git a/domains/earth-and-space-sciences/geology/metamorphic-mineral-assemblages-conditions.md b/domains/earth-and-space-sciences/geology/metamorphic-mineral-assemblages-conditions.md
+index ecfbf5db7..44180ea66 100644
+--- a/domains/earth-and-space-sciences/geology/metamorphic-mineral-assemblages-conditions.md
++++ b/domains/earth-and-space-sciences/geology/metamorphic-mineral-assemblages-conditions.md
+@@ -43,7 +43,7 @@ Match photos or hand samples of metabasalts to facies: a green chlorite-epidote-
+     - "Regional metamorphism from deep burial during continental collision, similar to amphibolite facies"
+     - "Hydrothermal alteration along a mid-ocean ridge spreading center"
+   answer: 0
+-  explanation: "Blueschist facies forms at high pressure but relatively low temperature — exactly the conditions of subduction zones, where cold oceanic crust is driven rapidly to depth before it has time to heat up. Glaucophane is diagnostic because it is only stable under these unusual HP-LT conditions. Option 2 (contact metamorphism) produces low-pressure, high-temperature assemblages — the opposite. Option 3 (amphibolite) forms at moderate-high T and moderate P, not blueschist conditions."
++  explanation: "Blueschist facies forms at high pressure but relatively low temperature — exactly the conditions of subduction zones, where cold oceanic crust is driven rapidly to depth before it has time to heat up. Glaucophane is diagnostic because it is only stable under these unusual HP-LT conditions. Option B (contact metamorphism) produces low-pressure, high-temperature assemblages — the opposite. Option C (amphibolite) forms at moderate-high T and moderate P, not blueschist conditions."
+ 
+ - question: "Two basalt samples — one from India, one from Norway — were metamorphosed under identical pressure-temperature conditions. What mineral assemblage would you expect in each?"
+   type: multiple-choice
+@@ -53,7 +53,7 @@ Match photos or hand samples of metabasalts to facies: a green chlorite-epidote-
+     - "Different assemblages, because metamorphic reactions proceed faster in warmer climates, producing different minerals"
+     - "The same assemblage only if both basalts were formed at mid-ocean ridges with identical magma chemistry"
+   answer: 0
+-  explanation: "This is the key predictive power of metamorphic petrology: mineral assemblage is controlled by bulk chemical composition and P-T conditions — not by geography, climate, or local history. Two rocks with the same starting chemistry under the same P-T conditions will develop the same assemblage worldwide. Option 1 (geographic origin matters) is the misconception being tested — origin is irrelevant once you specify composition and conditions."
++  explanation: "This is the key predictive power of metamorphic petrology: mineral assemblage is controlled by bulk chemical composition and P-T conditions — not by geography, climate, or local history. Two rocks with the same starting chemistry under the same P-T conditions will develop the same assemblage worldwide. Option B (geographic origin matters) is the misconception being tested — origin is irrelevant once you specify composition and conditions."
+ 
+ - question: "When interpreting metamorphic rocks, the presence of certain minerals is diagnostic of specific P-T conditions, but the absence of particular minerals provides no useful information."
+   type: true-false
+diff --git a/domains/earth-and-space-sciences/geology/subduction-zone-structure-metamorphism.md b/domains/earth-and-space-sciences/geology/subduction-zone-structure-metamorphism.md
+index a946bd89a..267615a61 100644
+--- a/domains/earth-and-space-sciences/geology/subduction-zone-structure-metamorphism.md
++++ b/domains/earth-and-space-sciences/geology/subduction-zone-structure-metamorphism.md
+@@ -48,7 +48,7 @@ On a P-T diagram, shade the blueschist field (above about 0.6 GPa, below about 5
+     - "Blueschist forms at shallower depths before the slab heats up, while eclogite forms at the same depths as amphibolite"
+     - "Seawater trapped in oceanic crust acts as a coolant, suppressing temperature regardless of burial depth"
+   answer: 1
+-  explanation: "The critical factor is thermal inertia. Oceanic lithosphere is chilled for millions of years at the seafloor and has low thermal conductivity; it subducts faster than heat can diffuse into it from the surrounding hot mantle. The result is a geothermal gradient that is anomalously cold relative to depth — high pressure from burial, but temperature lagging far behind. Amphibolite and granulite require the high-P AND high-T conditions of a normal geothermal gradient, which simply does not describe the subduction environment. Option 2 inverts the depth relationship: blueschist forms at significant depth, not shallow."
++  explanation: "The critical factor is thermal inertia. Oceanic lithosphere is chilled for millions of years at the seafloor and has low thermal conductivity; it subducts faster than heat can diffuse into it from the surrounding hot mantle. The result is a geothermal gradient that is anomalously cold relative to depth — high pressure from burial, but temperature lagging far behind. Amphibolite and granulite require the high-P AND high-T conditions of a normal geothermal gradient, which simply does not describe the subduction environment. Option C inverts the depth relationship: blueschist forms at significant depth, not shallow."
+ 
+ - question: "A geologist finds blueschist outcrops in an ancient, deeply eroded mountain belt with no active subduction today. What is the most defensible interpretation?"
+   type: multiple-choice
+diff --git a/domains/earth-and-space-sciences/geophysics/joint-inversion-gravity-seismics.md b/domains/earth-and-space-sciences/geophysics/joint-inversion-gravity-seismics.md
+index 45eed7084..fb81d26a5 100644
+--- a/domains/earth-and-space-sciences/geophysics/joint-inversion-gravity-seismics.md
++++ b/domains/earth-and-space-sciences/geophysics/joint-inversion-gravity-seismics.md
+@@ -44,7 +44,7 @@ Start with a slab estimate for a sedimentary basin: Δg = 2πGΔρh, about 0.042
+     - "Gravity measurements are not sufficiently precise to distinguish between different basin depths"
+     - "Gravity inversion only works when the basin is flat; irregular basement topography always causes non-uniqueness"
+   answer: 1
+-  explanation: "This is a fundamental mathematical property of potential field inversion, not a data-quality problem. The surface gravity field is the integral of the 3D density distribution — many different distributions can produce the same integral. Infinite thin-sheet models, finite thick-body models, and everything in between can match the same gravity data. Options 0 and 2 attribute the problem to insufficient data when the issue is inherent ill-posedness: even perfect, infinitely dense gravity measurements cannot uniquely resolve the 3D density structure."
++  explanation: "This is a fundamental mathematical property of potential field inversion, not a data-quality problem. The surface gravity field is the integral of the 3D density distribution — many different distributions can produce the same integral. Infinite thin-sheet models, finite thick-body models, and everything in between can match the same gravity data. Options A and C attribute the problem to insufficient data when the issue is inherent ill-posedness: even perfect, infinitely dense gravity measurements cannot uniquely resolve the 3D density structure."
+ 
+ - question: "In a petrophysically coupled joint inversion, the velocity-density relationship breaks down in a gas-saturated reservoir. What is the likely consequence?"
+   type: multiple-choice
+@@ -54,7 +54,7 @@ Start with a slab estimate for a sedimentary basin: Δg = 2πGΔρh, about 0.042
+     - "Structural coupling would exhibit the same failure, since it also depends on the velocity-density relationship"
+     - "Gas saturation increases both velocity and density proportionally, so the standard relationship still holds in this case"
+   answer: 1
+-  explanation: "Gas dramatically reduces seismic velocity by lowering the bulk modulus of the rock, while having relatively little effect on density. If the inversion enforces a standard empirical relationship (like Gardner's relation) that predicts density from velocity, it will infer anomalously low density from the anomalously low velocity — mischaracterizing the reservoir. This is a known limitation of petrophysically coupled inversion. Structural coupling (option 2) is unaffected because it makes no assumption about the velocity-density relationship; it only requires structural boundaries to coincide in both models."
++  explanation: "Gas dramatically reduces seismic velocity by lowering the bulk modulus of the rock, while having relatively little effect on density. If the inversion enforces a standard empirical relationship (like Gardner's relation) that predicts density from velocity, it will infer anomalously low density from the anomalously low velocity — mischaracterizing the reservoir. This is a known limitation of petrophysically coupled inversion. Structural coupling (option C) is unaffected because it makes no assumption about the velocity-density relationship; it only requires structural boundaries to coincide in both models."
+ 
+ - question: "Joint inversion reduces model non-uniqueness by requiring the subsurface model to simultaneously satisfy two datasets that each respond to different physical properties."
+   type: true-false
+diff --git a/domains/earth-and-space-sciences/oceanography/salinity-composition-seawater.md b/domains/earth-and-space-sciences/oceanography/salinity-composition-seawater.md
+index d9f6c8f8b..3926abadd 100644
+--- a/domains/earth-and-space-sciences/oceanography/salinity-composition-seawater.md
++++ b/domains/earth-and-space-sciences/oceanography/salinity-composition-seawater.md
+@@ -42,7 +42,7 @@ Work a constant-proportions calculation: chloride is about 55% of the dissolved
+     - "She is using a regional calibration table specific to that ocean basin where the composition is locally homogeneous"
+     - "Modern instruments measure chloride but automatically calculate total salinity from factory-set universal constants"
+   answer: 1
+-  explanation: "Marcet's principle (constant proportions) holds because the residence times of major ions (millions of years for Na⁺ and Cl⁻) far exceed the ocean's mixing time (~1,000 years), so the ocean equilibrates its composition many times over. The ratio between Cl⁻ and total dissolved solids is therefore nearly constant everywhere, allowing one measurement to stand in for all. Option 0 is a misconception: chloride constitutes about 55% of dissolved material, meaning the other ions are collectively ~45% — not negligible. It is the *constancy of ratios*, not the dominance of chloride, that makes the calculation valid."
++  explanation: "Marcet's principle (constant proportions) holds because the residence times of major ions (millions of years for Na⁺ and Cl⁻) far exceed the ocean's mixing time (~1,000 years), so the ocean equilibrates its composition many times over. The ratio between Cl⁻ and total dissolved solids is therefore nearly constant everywhere, allowing one measurement to stand in for all. Option A is a misconception: chloride constitutes about 55% of dissolved material, meaning the other ions are collectively ~45% — not negligible. It is the *constancy of ratios*, not the dominance of chloride, that makes the calculation valid."
+ 
+ - question: "When seawater in polar regions freezes to form sea ice, what happens to the dissolved ions?"
+   type: multiple-choice
+@@ -52,7 +52,7 @@ Work a constant-proportions calculation: chloride is about 55% of the dissolved
+     - "They precipitate as solid mineral crystals and sink to the seafloor during the freezing event"
+     - "They are released as gas into the atmosphere as the water molecules change phase"
+   answer: 1
+-  explanation: "Ice crystal formation requires a pure water lattice; dissolved ions are geometrically and energetically incompatible with the crystal structure and are expelled during freezing — a process called brine rejection. The remaining liquid water becomes cold and hypersaline (dense brine), which sinks and contributes to deep water mass formation (e.g., Antarctic Bottom Water). Option 0 is the most common misconception and explains why melting old sea ice produces nearly fresh, drinkable water — the salt was rejected long ago."
++  explanation: "Ice crystal formation requires a pure water lattice; dissolved ions are geometrically and energetically incompatible with the crystal structure and are expelled during freezing — a process called brine rejection. The remaining liquid water becomes cold and hypersaline (dense brine), which sinks and contributes to deep water mass formation (e.g., Antarctic Bottom Water). Option A is the most common misconception and explains why melting old sea ice produces nearly fresh, drinkable water — the salt was rejected long ago."
+ 
+ - question: "Surface salinity tends to be highest in the subtropical gyres (around 20–30° latitude) and lower both at the equator and at high latitudes."
+   type: true-false
+diff --git a/domains/earth-and-space-sciences/planetary-science/n-body-planetary-dynamics.md b/domains/earth-and-space-sciences/planetary-science/n-body-planetary-dynamics.md
+index 95100ce4f..3df09eebb 100644
+--- a/domains/earth-and-space-sciences/planetary-science/n-body-planetary-dynamics.md
++++ b/domains/earth-and-space-sciences/planetary-science/n-body-planetary-dynamics.md
+@@ -56,7 +56,7 @@ Code a star and one planet twice, once with forward Euler and once with a leapfr
+     - "The fundamental chaotic nature of gravitational N-body dynamics, where tiny initial differences amplify exponentially"
+     - "An unrealistically large perturbation — one millimeter exceeds measurement uncertainty for real planets"
+   answer: 2
+-  explanation: "Chaotic dynamics — not numerical error — is the correct interpretation. Chaos means that the system's sensitivity to initial conditions is intrinsic to the differential equations governing it, not a property of the numerical method. Even a perfect integrator (if one existed) would show divergence, because the underlying gravitational N-body system has a positive Lyapunov exponent: small differences in initial conditions grow exponentially with time. Options 0 and 1 attribute the divergence to numerical artifacts, which misunderstands the physics."
++  explanation: "Chaotic dynamics — not numerical error — is the correct interpretation. Chaos means that the system's sensitivity to initial conditions is intrinsic to the differential equations governing it, not a property of the numerical method. Even a perfect integrator (if one existed) would show divergence, because the underlying gravitational N-body system has a positive Lyapunov exponent: small differences in initial conditions grow exponentially with time. Options A and B attribute the divergence to numerical artifacts, which misunderstands the physics."
+ 
+ - question: "Why do planetary dynamicists run hundreds of N-body simulations with slightly varied initial conditions rather than one very long, high-precision simulation?"
+   type: multiple-choice
+diff --git a/domains/economics/development-economics/agricultural-development-and-modernization.md b/domains/economics/development-economics/agricultural-development-and-modernization.md
+index a2f85bdd3..4934bf7f1 100644
+--- a/domains/economics/development-economics/agricultural-development-and-modernization.md
++++ b/domains/economics/development-economics/agricultural-development-and-modernization.md
+@@ -45,7 +45,7 @@ Draw two production curves for one farm: output against fertilizer for a traditi
+     - "No adoption, because subsistence farmers in developing countries typically resist new seed varieties"
+     - "Large gains only in the first year, after which soil depletion erases the benefits"
+   answer: 0
+-  explanation: "This is the complementarity problem: technology and infrastructure must co-exist. High-yield varieties respond dramatically better to fertilizer and water — but without fertilizer markets, irrigation, roads to sell the surplus, and credit to buy inputs, the seeds underperform. The Green Revolution succeeded precisely where these complements existed. Distributing seeds alone replicates only the most visible component of a system that only works as a whole. Option 1 (genetic improvements work independently) is the misconception this question targets."
++  explanation: "This is the complementarity problem: technology and infrastructure must co-exist. High-yield varieties respond dramatically better to fertilizer and water — but without fertilizer markets, irrigation, roads to sell the surplus, and credit to buy inputs, the seeds underperform. The Green Revolution succeeded precisely where these complements existed. Distributing seeds alone replicates only the most visible component of a system that only works as a whole. Option B (genetic improvements work independently) is the misconception this question targets."
+ 
+ - question: "The Green Revolution increased agricultural yields primarily by:"
+   type: multiple-choice
+diff --git a/domains/economics/development-economics/foreign-direct-investment.md b/domains/economics/development-economics/foreign-direct-investment.md
+index 371f2ae85..3d57e56ca 100644
+--- a/domains/economics/development-economics/foreign-direct-investment.md
++++ b/domains/economics/development-economics/foreign-direct-investment.md
+@@ -43,7 +43,7 @@ Follow one foreign garment plant in two host countries. In the first, it buys lo
+     - "Rapid industrialization, because FDI always transfers technology to host country workers through daily operations"
+     - "Broad wage growth throughout the economy, because foreign firms bidding for workers raises the market wage everywhere"
+   answer: 1
+-  explanation: "Spillovers require absorptive capacity: workers who can learn advanced techniques, local suppliers capable of meeting quality standards, and domestic firms that can adopt better practices. Country X lacks these complements. Without them, multinational firms have little incentive to source locally, train workers beyond narrow tasks, or share proprietary technology. Capital scarcity (option 0) predicts high *returns* to the foreign investor, not automatic development benefits to the host. Options 2 and 3 describe possible outcomes under favorable conditions — they are not automatic consequences of FDI flows."
++  explanation: "Spillovers require absorptive capacity: workers who can learn advanced techniques, local suppliers capable of meeting quality standards, and domestic firms that can adopt better practices. Country X lacks these complements. Without them, multinational firms have little incentive to source locally, train workers beyond narrow tasks, or share proprietary technology. Capital scarcity (option A) predicts high *returns* to the foreign investor, not automatic development benefits to the host. Options C and D describe possible outcomes under favorable conditions — they are not automatic consequences of FDI flows."
+ 
+ - question: "What is the defining feature that distinguishes foreign direct investment from portfolio investment?"
+   type: multiple-choice
+@@ -53,7 +53,7 @@ Follow one foreign garment plant in two host countries. In the first, it buys lo
+     - "FDI is limited to manufacturing sectors, while portfolio investment covers financial and service sectors"
+     - "FDI flows from high-income countries to low-income countries; portfolio investment flows between high-income countries"
+   answer: 1
+-  explanation: "The defining criterion is *control*: FDI typically involves acquiring at least a 10% ownership stake that conveys managerial influence over the foreign enterprise. This is what brings technology, management practices, and supply chain access along with capital — the investor has direct operational stake in the foreign facility. Portfolio investment (stocks, bonds) conveys financial claims without managerial control. Options 0, 2, and 3 are empirically false: portfolio flows routinely exceed FDI flows, FDI spans all sectors, and FDI also flows significantly between high-income countries."
++  explanation: "The defining criterion is *control*: FDI typically involves acquiring at least a 10% ownership stake that conveys managerial influence over the foreign enterprise. This is what brings technology, management practices, and supply chain access along with capital — the investor has direct operational stake in the foreign facility. Portfolio investment (stocks, bonds) conveys financial claims without managerial control. Options A, C, and D are empirically false: portfolio flows routinely exceed FDI flows, FDI spans all sectors, and FDI also flows significantly between high-income countries."
+ 
+ - question: "FDI is generally considered more stable than portfolio capital flows because physical assets like factories and assembled workforces cannot be rapidly liquidated and repatriated the way stocks and bonds can."
+   type: true-false
+diff --git a/domains/economics/macroeconomics/demand-for-money-keynes.md b/domains/economics/macroeconomics/demand-for-money-keynes.md
+index 5e5dd8c93..81b29e05d 100644
+--- a/domains/economics/macroeconomics/demand-for-money-keynes.md
++++ b/domains/economics/macroeconomics/demand-for-money-keynes.md
+@@ -43,7 +43,7 @@ Illustrate each motive with concrete examples. Show how total money demand combi
+     - "It stays the same — speculative demand depends on income, not interest rates"
+     - "It increases — people want to hold cash to deploy it when rates eventually fall"
+   answer: 1
+-  explanation: "When rates rise, bonds become more attractive relative to money: they offer high current yield and, if rates are expected to stabilize or fall, prospective capital gains as bond prices recover. Money earns nothing, so the opportunity cost of holding money rises with the interest rate. Speculative demand for money therefore falls as rates rise — this is the downward-sloping liquidity preference curve. Option 3 sounds plausible but is incorrect: if rates have risen and are expected to fall, you want to hold bonds (to capture both yield and capital gain) not money."
++  explanation: "When rates rise, bonds become more attractive relative to money: they offer high current yield and, if rates are expected to stabilize or fall, prospective capital gains as bond prices recover. Money earns nothing, so the opportunity cost of holding money rises with the interest rate. Speculative demand for money therefore falls as rates rise — this is the downward-sloping liquidity preference curve. Option D sounds plausible but is incorrect: if rates have risen and are expected to fall, you want to hold bonds (to capture both yield and capital gain) not money."
+ 
+ - question: "A business keeps a buffer of cash on hand specifically to cover unexpected equipment repairs and emergency expenses. This best illustrates which Keynesian motive?"
+   type: multiple-choice
+diff --git a/domains/economics/microeconomics/profit-maximization-microeconomics.md b/domains/economics/microeconomics/profit-maximization-microeconomics.md
+index 95e828e11..5d079393c 100644
+--- a/domains/economics/microeconomics/profit-maximization-microeconomics.md
++++ b/domains/economics/microeconomics/profit-maximization-microeconomics.md
+@@ -53,7 +53,7 @@ First demonstrate MR = MC numerically using a table of revenues and costs, then
+   type: multiple-choice
+   options: ["Reduce output, since costs are rising", "Hold output steady, since MR > MC already means it is profitable", "Increase output, since each additional unit adds more revenue than cost", "Set output where marginal revenue equals zero"]
+   answer: 2
+-  explanation: "When MR > MC, producing one more unit adds more to revenue than to cost, so profit increases. The firm should expand until MR = MC. Option 3 (MR = 0) maximizes total revenue, not profit — a common confusion. Stopping at the current output leaves money on the table."
++  explanation: "When MR > MC, producing one more unit adds more to revenue than to cost, so profit increases. The firm should expand until MR = MC. Option D (MR = 0) maximizes total revenue, not profit — a common confusion. Stopping at the current output leaves money on the table."
+ 
+ - question: "A firm earning zero economic profit is failing to cover its costs and should consider shutting down."
+   type: true-false
+diff --git a/domains/engineering/circuits-and-electronics/bjt-amplifier-configurations.md b/domains/engineering/circuits-and-electronics/bjt-amplifier-configurations.md
+index 27cee6d03..dd4f0b13b 100644
+--- a/domains/engineering/circuits-and-electronics/bjt-amplifier-configurations.md
++++ b/domains/engineering/circuits-and-electronics/bjt-amplifier-configurations.md
+@@ -49,7 +49,7 @@ Master the hybrid-π small-signal model. For each configuration, systematically
+     - "Common-base, because its low input impedance matches the microphone's high output impedance"
+     - "Common-emitter with a large bypass capacitor to eliminate the impedance mismatch"
+   answer: 1
+-  explanation: "This is the emitter follower's defining use case: impedance transformation without inversion. Its input impedance (~(β+1)×R_E) is very high and does not load the source. Its output impedance (~1/g_m, typically tens of ohms) is very low and can drive a 50 Ω cable with minimal voltage drop. Voltage gain is ≈1, preserving signal amplitude. The common-emitter (option 0) has only moderate input impedance and would still load the microphone; it also inverts phase unnecessarily for this application."
++  explanation: "This is the emitter follower's defining use case: impedance transformation without inversion. Its input impedance (~(β+1)×R_E) is very high and does not load the source. Its output impedance (~1/g_m, typically tens of ohms) is very low and can drive a 50 Ω cable with minimal voltage drop. Voltage gain is ≈1, preserving signal amplitude. The common-emitter (option A) has only moderate input impedance and would still load the microphone; it also inverts phase unnecessarily for this application."
+ 
+ - question: "In a common-emitter amplifier, the emitter resistor R_E is present but not bypassed with a capacitor. Compared to a fully bypassed version, what happens to the voltage gain?"
+   type: multiple-choice
+@@ -59,7 +59,7 @@ Master the hybrid-π small-signal model. For each configuration, systematically
+     - "Voltage gain is unaffected because R_E only influences DC bias, not AC signals"
+     - "Voltage gain increases because un-bypassed R_E raises input impedance, drawing more signal current into the base"
+   answer: 1
+-  explanation: "When the emitter resistor is un-bypassed, it appears in the small-signal equivalent: A_v ≈ −g_m·R_C / (1 + g_m·R_E) ≈ −R_C/R_E when g_m·R_E >> 1. This can reduce gain from hundreds (bypassed) to single digits (un-bypassed). Option 2 reflects the most common error — R_E sees AC signal current through the emitter, so it absolutely affects AC gain. Shorting R_E with a bypass capacitor removes it from the AC path while preserving its DC biasing role."
++  explanation: "When the emitter resistor is un-bypassed, it appears in the small-signal equivalent: A_v ≈ −g_m·R_C / (1 + g_m·R_E) ≈ −R_C/R_E when g_m·R_E >> 1. This can reduce gain from hundreds (bypassed) to single digits (un-bypassed). Option C reflects the most common error — R_E sees AC signal current through the emitter, so it absolutely affects AC gain. Shorting R_E with a bypass capacitor removes it from the AC path while preserving its DC biasing role."
+ 
+ - question: "The common-collector amplifier is rarely useful in practice because its voltage gain is less than 1 and it provides no voltage amplification."
+   type: true-false
+diff --git a/domains/engineering/circuits-and-electronics/first-order-active-filters.md b/domains/engineering/circuits-and-electronics/first-order-active-filters.md
+index 647234b5b..ce4823479 100644
+--- a/domains/engineering/circuits-and-electronics/first-order-active-filters.md
++++ b/domains/engineering/circuits-and-electronics/first-order-active-filters.md
+@@ -46,7 +46,7 @@ Start from the inverting amplifier and replace either R_in or R_f with an impeda
+     - "Double C while keeping Rf and Rin unchanged — the capacitor controls both gain and cutoff equally"
+     - "Double both Rf and Rin proportionally — this maintains the gain ratio while adjusting for higher frequency"
+   answer: 0
+-  explanation: "Passband gain = Rf/Rin; cutoff fc = 1/(2πRfC). To double gain, double the ratio Rf/Rin. To keep cutoff fixed, keep Rf and C unchanged. Therefore halve Rin: new gain = Rf/(Rin/2) = 2Rf/Rin. Option 1 (doubling Rf only) changes both gain and cutoff simultaneously. This demonstrates the key advantage of active filters: gain (set by resistor ratio) and cutoff (set by Rf × C) are independently adjustable through separate components."
++  explanation: "Passband gain = Rf/Rin; cutoff fc = 1/(2πRfC). To double gain, double the ratio Rf/Rin. To keep cutoff fixed, keep Rf and C unchanged. Therefore halve Rin: new gain = Rf/(Rin/2) = 2Rf/Rin. Option B (doubling Rf only) changes both gain and cutoff simultaneously. This demonstrates the key advantage of active filters: gain (set by resistor ratio) and cutoff (set by Rf × C) are independently adjustable through separate components."
+ 
+ - question: "A first-order active low-pass filter and a first-order passive RC low-pass filter are both designed with a cutoff frequency of 1 kHz. How do their roll-off rates above 1 kHz compare?"
+   type: multiple-choice
+@@ -56,7 +56,7 @@ Start from the inverting amplifier and replace either R_in or R_f with an impeda
+     - "The active filter rolls off at -20 dB/decade; the passive rolls off at -10 dB/decade due to loading effects"
+     - "The active filter maintains flat gain at all frequencies; only the passive version has a roll-off region"
+   answer: 0
+-  explanation: "Roll-off rate is determined by filter ORDER — a first-order filter always rolls off at -20 dB/decade, regardless of whether it is active or passive. The op-amp does NOT add a pole in a first-order active filter; it provides gain and isolation. Option 1 (op-amp adds a pole, -40 dB/decade) is the most tempting misconception — active does not mean sharper. To get steeper roll-off, you need a higher-order filter design."
++  explanation: "Roll-off rate is determined by filter ORDER — a first-order filter always rolls off at -20 dB/decade, regardless of whether it is active or passive. The op-amp does NOT add a pole in a first-order active filter; it provides gain and isolation. Option B (op-amp adds a pole, -40 dB/decade) is the most tempting misconception — active does not mean sharper. To get steeper roll-off, you need a higher-order filter design."
+ 
+ - question: "A first-order active high-pass filter has a steeper roll-off below the cutoff frequency than an equivalent first-order passive RC high-pass filter."
+   type: true-false
+diff --git a/domains/engineering/control-systems/bandwidth-and-cutoff-frequencies.md b/domains/engineering/control-systems/bandwidth-and-cutoff-frequencies.md
+index 416fab0a1..34d3f7b31 100644
+--- a/domains/engineering/control-systems/bandwidth-and-cutoff-frequencies.md
++++ b/domains/engineering/control-systems/bandwidth-and-cutoff-frequencies.md
+@@ -35,7 +35,7 @@ Bandwidth is the frequency range over which a system responds adequately (typica
+     - "The bandwidth must increase by exactly √2, matching the change in damping ratio"
+     - "Rise time and bandwidth are independent design parameters that can be adjusted separately"
+   answer: 0
+-  explanation: "For a second-order system, tr ≈ 1.8/BW, so halving the rise time (100 ms → 50 ms) requires doubling the bandwidth. This is a fundamental physical constraint: a faster step response requires the system to pass higher-frequency content, which is exactly what wider bandwidth means. Option 3 is the key misconception to avoid — rise time and bandwidth are tightly coupled by the physics of frequency response. You cannot make a system respond faster without giving it higher-frequency tracking capability."
++  explanation: "For a second-order system, tr ≈ 1.8/BW, so halving the rise time (100 ms → 50 ms) requires doubling the bandwidth. This is a fundamental physical constraint: a faster step response requires the system to pass higher-frequency content, which is exactly what wider bandwidth means. Option D is the key misconception to avoid — rise time and bandwidth are tightly coupled by the physics of frequency response. You cannot make a system respond faster without giving it higher-frequency tracking capability."
+ 
+ - question: "A position control system uses an encoder with significant high-frequency electrical noise. An engineer considers increasing the closed-loop bandwidth from 5 Hz to 50 Hz to improve tracking speed. What is the most likely consequence?"
+   type: multiple-choice
+@@ -45,7 +45,7 @@ Bandwidth is the frequency range over which a system responds adequately (typica
+     - "The system will become unconditionally unstable because no practical system can operate above 50 Hz"
+     - "The motor will run more smoothly because wider bandwidth averages over more frequencies simultaneously"
+   answer: 1
+-  explanation: "A higher-bandwidth controller faithfully responds to all frequencies within its passband — including noise. Encoder electrical noise at high frequencies, previously attenuated by the narrow-bandwidth design, now passes through the control loop and commands the actuator to follow the noise. The result is increased actuator activity (chatter, wear, high current), not better performance. This is the core bandwidth-noise tradeoff: every frequency added to the passband adds both useful signal tracking and noise sensitivity. Option 0 is wrong — noise does not average away in a closed-loop system; it drives actuator commands."
++  explanation: "A higher-bandwidth controller faithfully responds to all frequencies within its passband — including noise. Encoder electrical noise at high frequencies, previously attenuated by the narrow-bandwidth design, now passes through the control loop and commands the actuator to follow the noise. The result is increased actuator activity (chatter, wear, high current), not better performance. This is the core bandwidth-noise tradeoff: every frequency added to the passband adds both useful signal tracking and noise sensitivity. Option A is wrong — noise does not average away in a closed-loop system; it drives actuator commands."
+ 
+ - question: "The -3 dB bandwidth is the frequency at which the closed-loop output power falls to half its DC value, corresponding to the magnitude ratio dropping to approximately 0.707."
+   type: true-false
+diff --git a/domains/engineering/fluid-mechanics/laminar-pipe-flow-hagen-poiseuille.md b/domains/engineering/fluid-mechanics/laminar-pipe-flow-hagen-poiseuille.md
+index a462ac63e..cdb7a1dfd 100644
+--- a/domains/engineering/fluid-mechanics/laminar-pipe-flow-hagen-poiseuille.md
++++ b/domains/engineering/fluid-mechanics/laminar-pipe-flow-hagen-poiseuille.md
+@@ -44,7 +44,7 @@ Measure pressure drop in laminar flow through tubes of different diameters and l
+     - "It decreases by a factor of 4, because Q scales with the cross-sectional area R²"
+     - "It decreases by a factor of 8, because Q scales with volume (R³)"
+   answer: 0
+-  explanation: "The Hagen-Poiseuille equation states Q = πR⁴ΔP/(8μL). Flow rate depends on the FOURTH power of radius. Halving R gives Q_new = Q_old × (R/2)⁴/R⁴ = Q_old/16. This extreme sensitivity is why even modest deposits dramatically reduce flow. Options 1–3 reflect intuitions from 2D area or 3D volume scaling — neither applies here. The R⁴ dependence is the single most important practical implication of Hagen-Poiseuille."
++  explanation: "The Hagen-Poiseuille equation states Q = πR⁴ΔP/(8μL). Flow rate depends on the FOURTH power of radius. Halving R gives Q_new = Q_old × (R/2)⁴/R⁴ = Q_old/16. This extreme sensitivity is why even modest deposits dramatically reduce flow. Options B–D reflect intuitions from 2D area or 3D volume scaling — neither applies here. The R⁴ dependence is the single most important practical implication of Hagen-Poiseuille."
+ 
+ - question: "An engineer compares two laminar flow systems: one with smooth glass tubing, one with rough steel pipes where roughness elements protrude about 5% of the pipe radius. Both have the same diameter, length, fluid, and pressure drop. Which system delivers greater flow rate?"
+   type: multiple-choice
+diff --git a/domains/engineering/fluid-mechanics/pipe-flow-network-analysis.md b/domains/engineering/fluid-mechanics/pipe-flow-network-analysis.md
+index 0ee01fce7..9b2ae6adf 100644
+--- a/domains/engineering/fluid-mechanics/pipe-flow-network-analysis.md
++++ b/domains/engineering/fluid-mechanics/pipe-flow-network-analysis.md
+@@ -43,7 +43,7 @@ Analyze and solve actual piping system problems using energy balance spreadsheet
+     - "Equal velocities exist in both pipes because the same pressure gradient drives them both"
+     - "Pipe A carries twice the flow of Pipe B to compensate for its higher resistance"
+   answer: 1
+-  explanation: "Parallel pipes share the same inlet and outlet nodes, so both experience identical upstream and downstream pressures. Energy compatibility therefore requires equal head loss across both: h_LA = h_LB. Since head loss scales with Q² (through Darcy-Weisbach), the lower-resistance Pipe B must carry more flow to achieve the same head loss. This is the defining feature of parallel flow: same ΔP, different Q. Option 0 describes series flow (same Q throughout a single path), which is the most common confusion. In parallel systems, flow splits — it is pressure that is shared, not flow rate."
++  explanation: "Parallel pipes share the same inlet and outlet nodes, so both experience identical upstream and downstream pressures. Energy compatibility therefore requires equal head loss across both: h_LA = h_LB. Since head loss scales with Q² (through Darcy-Weisbach), the lower-resistance Pipe B must carry more flow to achieve the same head loss. This is the defining feature of parallel flow: same ΔP, different Q. Option A describes series flow (same Q throughout a single path), which is the most common confusion. In parallel systems, flow splits — it is pressure that is shared, not flow rate."
+ 
+ - question: "A pump is operating in a piping system. An engineer partially closes a throttle valve, adding resistance. How does this change the operating point?"
+   type: multiple-choice
+@@ -53,7 +53,7 @@ Analyze and solve actual piping system problems using energy balance spreadsheet
+     - "The pump curve shifts left because the motor slows down under increased load"
+     - "The operating point stays fixed because pumps deliver constant flow regardless of downstream resistance"
+   answer: 0
+-  explanation: "Closing a valve adds resistance, raising the system curve (more head required at every flow rate). The pump curve (head vs. flow, a hardware property) does not change. The new intersection of the unchanged pump curve and the raised system curve occurs at lower Q and higher H — less flow at greater pressure. Option 3 is the most dangerous misconception: pumps are not constant-flow devices. They deliver whatever flow the pump-system intersection dictates. Treating a pump as a constant-flow source is a common error that leads to incorrect system analysis."
++  explanation: "Closing a valve adds resistance, raising the system curve (more head required at every flow rate). The pump curve (head vs. flow, a hardware property) does not change. The new intersection of the unchanged pump curve and the raised system curve occurs at lower Q and higher H — less flow at greater pressure. Option D is the most dangerous misconception: pumps are not constant-flow devices. They deliver whatever flow the pump-system intersection dictates. Treating a pump as a constant-flow source is a common error that leads to incorrect system analysis."
+ 
+ - question: "In a series pipe system, the volumetric flow rate Q is identical through every pipe segment, and the total head loss equals the sum of the individual pipe losses."
+   type: true-false

@@ -43,7 +43,7 @@ Set up ICE tables for dissolution equilibria, being careful with stoichiometric 
     - "Yes, because Q = (2.0×10⁻⁹)(0.050) = 1.0×10⁻¹⁰ > Ksp = 1.8×10⁻¹⁰"
     - "No, because the common ion (Cl⁻) from NaCl prevents any AgCl from precipitating"
   answer: 1
-  explanation: "Q = [Ag⁺][Cl⁻] = (2.0×10⁻⁹)(0.050) = 1.0×10⁻¹⁰. Since Q = 1.0×10⁻¹⁰ < Ksp = 1.8×10⁻¹⁰, the solution is undersaturated and no precipitate forms. Precipitation only occurs when Q > Ksp (supersaturated). Option 4 is a common misconception: the common ion effect does not prevent precipitation — it shifts the equilibrium toward solid, which means a common ion makes precipitation more likely (lowering the threshold for Q > Ksp), not less."
+  explanation: "Q = [Ag⁺][Cl⁻] = (2.0×10⁻⁹)(0.050) = 1.0×10⁻¹⁰. Since Q = 1.0×10⁻¹⁰ < Ksp = 1.8×10⁻¹⁰, the solution is undersaturated and no precipitate forms. Precipitation only occurs when Q > Ksp (supersaturated). Option D is a common misconception: the common ion effect does not prevent precipitation — it shifts the equilibrium toward solid, which means a common ion makes precipitation more likely (lowering the threshold for Q > Ksp), not less."
 
 - question: "A student looks up Ksp values: AgCl has Ksp = 1.8×10⁻¹⁰ and PbI₂ has Ksp = 9.8×10⁻⁹. She concludes that PbI₂ is more soluble because its Ksp is larger. Is her reasoning correct?"
   type: multiple-choice

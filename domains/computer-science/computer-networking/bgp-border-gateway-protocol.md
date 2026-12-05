@@ -45,7 +45,7 @@ On paper, pass one prefix announcement across five ASes, prepending each AS numb
     - "The route through AS 300, because AS 100 earns revenue for carrying customer traffic and sets higher local preference for customer routes"
     - "Whichever route has the lower BGP MED (multi-exit discriminator) value"
   answer: 2
-  explanation: "BGP's highest-priority decision criterion is local preference, which is set by the operator to reflect business relationships — not path length or latency. Customer routes are preferred because the customer pays AS 100 for transit; provider routes are least preferred because AS 100 pays the provider. AS path length (option 0) and physical performance (option 1) are lower-priority criteria in BGP's decision algorithm. This is the fundamental distinction from interior protocols: BGP routing is a business decision, not a technical optimization."
+  explanation: "BGP's highest-priority decision criterion is local preference, which is set by the operator to reflect business relationships — not path length or latency. Customer routes are preferred because the customer pays AS 100 for transit; provider routes are least preferred because AS 100 pays the provider. AS path length (option A) and physical performance (option B) are lower-priority criteria in BGP's decision algorithm. This is the fundamental distinction from interior protocols: BGP routing is a business decision, not a technical optimization."
 
 - question: "What is the primary technical purpose of BGP's path-vector mechanism — advertising the full list of AS numbers in each route announcement?"
   type: multiple-choice
@@ -55,7 +55,7 @@ On paper, pass one prefix announcement across five ASes, prepending each AS numb
     - "To compress route update messages so they consume less bandwidth than link-state flooding"
     - "To provide a path quality metric equivalent to OSPF's link-state cost calculation"
   answer: 1
-  explanation: "The full AS path serves two purposes: loop prevention (if a router sees its own AS number already in the path, it rejects the route — it would be routing back to itself) and policy input (the path list is available for operators to make business-based decisions). BGP has no knowledge of link latency or performance (option 0), its updates are not compressed path representations (option 2), and it deliberately does not use a cost metric like OSPF (option 3). Loop prevention is the technical necessity; policy expressiveness is the operational value."
+  explanation: "The full AS path serves two purposes: loop prevention (if a router sees its own AS number already in the path, it rejects the route — it would be routing back to itself) and policy input (the path list is available for operators to make business-based decisions). BGP has no knowledge of link latency or performance (option A), its updates are not compressed path representations (option C), and it deliberately does not use a cost metric like OSPF (option D). Loop prevention is the technical necessity; policy expressiveness is the operational value."
 
 - question: "BGP always selects the route with the fewest AS hops to any given destination."
   type: true-false

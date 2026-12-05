@@ -49,7 +49,7 @@ Build a table with one row per modification and columns for target residue, what
     - "The kinase stops working because negative feedback prevents further phosphorylation"
     - "Ubiquitination of the signaling protein is immediately triggered to compensate"
   answer: 1
-  explanation: "Phosphorylation is reversible: kinases add phosphate groups; phosphatases remove them. Inhibiting the phosphatase removes the 'off switch,' locking the protein in its active state. This illustrates the kinase/phosphatase toggle that underlies signal transduction cascades — activity is determined not just by what modifications are added but by the balance between enzymes that add and remove them. Options 0 and 2 misunderstand the direction of the effect; option 3 introduces ubiquitination with no mechanistic basis."
+  explanation: "Phosphorylation is reversible: kinases add phosphate groups; phosphatases remove them. Inhibiting the phosphatase removes the 'off switch,' locking the protein in its active state. This illustrates the kinase/phosphatase toggle that underlies signal transduction cascades — activity is determined not just by what modifications are added but by the balance between enzymes that add and remove them. Options A and C misunderstand the direction of the effect; option D introduces ubiquitination with no mechanistic basis."
 
 - question: "A cell needs to rapidly degrade a regulatory protein in response to a DNA damage signal. Which PTM most directly targets the protein for proteasomal destruction?"
   type: multiple-choice

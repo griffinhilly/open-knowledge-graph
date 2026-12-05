@@ -43,7 +43,7 @@ Follow one foreign garment plant in two host countries. In the first, it buys lo
     - "Rapid industrialization, because FDI always transfers technology to host country workers through daily operations"
     - "Broad wage growth throughout the economy, because foreign firms bidding for workers raises the market wage everywhere"
   answer: 1
-  explanation: "Spillovers require absorptive capacity: workers who can learn advanced techniques, local suppliers capable of meeting quality standards, and domestic firms that can adopt better practices. Country X lacks these complements. Without them, multinational firms have little incentive to source locally, train workers beyond narrow tasks, or share proprietary technology. Capital scarcity (option 0) predicts high *returns* to the foreign investor, not automatic development benefits to the host. Options 2 and 3 describe possible outcomes under favorable conditions — they are not automatic consequences of FDI flows."
+  explanation: "Spillovers require absorptive capacity: workers who can learn advanced techniques, local suppliers capable of meeting quality standards, and domestic firms that can adopt better practices. Country X lacks these complements. Without them, multinational firms have little incentive to source locally, train workers beyond narrow tasks, or share proprietary technology. Capital scarcity (option A) predicts high *returns* to the foreign investor, not automatic development benefits to the host. Options C and D describe possible outcomes under favorable conditions — they are not automatic consequences of FDI flows."
 
 - question: "What is the defining feature that distinguishes foreign direct investment from portfolio investment?"
   type: multiple-choice
@@ -53,7 +53,7 @@ Follow one foreign garment plant in two host countries. In the first, it buys lo
     - "FDI is limited to manufacturing sectors, while portfolio investment covers financial and service sectors"
     - "FDI flows from high-income countries to low-income countries; portfolio investment flows between high-income countries"
   answer: 1
-  explanation: "The defining criterion is *control*: FDI typically involves acquiring at least a 10% ownership stake that conveys managerial influence over the foreign enterprise. This is what brings technology, management practices, and supply chain access along with capital — the investor has direct operational stake in the foreign facility. Portfolio investment (stocks, bonds) conveys financial claims without managerial control. Options 0, 2, and 3 are empirically false: portfolio flows routinely exceed FDI flows, FDI spans all sectors, and FDI also flows significantly between high-income countries."
+  explanation: "The defining criterion is *control*: FDI typically involves acquiring at least a 10% ownership stake that conveys managerial influence over the foreign enterprise. This is what brings technology, management practices, and supply chain access along with capital — the investor has direct operational stake in the foreign facility. Portfolio investment (stocks, bonds) conveys financial claims without managerial control. Options A, C, and D are empirically false: portfolio flows routinely exceed FDI flows, FDI spans all sectors, and FDI also flows significantly between high-income countries."
 
 - question: "FDI is generally considered more stable than portfolio capital flows because physical assets like factories and assembled workforces cannot be rapidly liquidated and repatriated the way stocks and bonds can."
   type: true-false

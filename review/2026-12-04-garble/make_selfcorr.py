@@ -1,10 +1,12 @@
 """Purpose: find question lines (stem, answer, explanation) where the generator left its own self-correction in the text
 ("Wait — actually", "let me recalculate", "Hmm,"); such items often carry a wrong key too. Writes selfcorr/SCnn.tsv
 (item, file, line, snippet) for a fixer, skipping files in lesson batches that are in flight (passed as args).
-Usage: python make_selfcorr.py [--per 30] L249 L251 ...   (in-flight lesson batches)"""
+Usage: python make_selfcorr.py [--optnum] [--per 30] L249 L251 ...   (in-flight lesson batches)"""
 import re, sys, pathlib, csv
 ROOT = pathlib.Path(__file__).resolve().parents[2]; OUT = pathlib.Path(__file__).parent / 'selfcorr'
 args = sys.argv[1:]; PER = 30
+OPTNUM = '--optnum' in args   # instead: explanations that cite options by number ("Option 0"), while pages show A-D
+if OPTNUM: args.remove('--optnum'); OUT = OUT.parent / 'optnum'
 if '--per' in args: i = args.index('--per'); PER = int(args[i + 1]); del args[i:i + 2]
 busy = set()
 for b in args:
@@ -14,6 +16,7 @@ FIELD = re.compile(r'^\s*(-\s*)?(question|answer|explanation):')
 PAT = re.compile(r"\b[Ww]ait\s*(—|–|,\s*(actually|no\b|that|let|this))|\bHmm\b|\bhmm,|[Ll]et me (re|check|redo|try|think)|"
                  r"I made an? (error|mistake)|[Cc]orrection:|[Oo]n second thought|[Aa]ctually,? (wait\b|no,|let)|that's not right|"
                  r"[Rr]e-?reading the stem")
+if OPTNUM: PAT = re.compile(r'\b[Oo]ptions? \(?[0-9]\b')
 rows, skipped = [], 0
 for p in sorted((ROOT / 'domains').rglob('*.md')):
     rel = p.relative_to(ROOT).as_posix()
@@ -32,8 +35,8 @@ for f in dict.fromkeys(r[0] for r in rows):
     cur += grp
 if cur: batches.append(cur)
 for k, bt in enumerate(batches):
-    with open(OUT / f'SC{k+1:02d}.tsv', 'w', encoding='utf-8', newline='') as fh:
+    with open(OUT / (f'ON{k+1:02d}.tsv' if OPTNUM else f'SC{k+1:02d}.tsv'), 'w', encoding='utf-8', newline='') as fh:
         w = csv.writer(fh, delimiter='\t', lineterminator='\n'); w.writerow(['item', 'file', 'line', 'snippet'])
-        for i, r in enumerate(bt): w.writerow([f'S{k+1:02d}-{i+1:02d}'] + r)
+        for i, r in enumerate(bt): w.writerow([('N' if OPTNUM else 'S') + f'{k+1:02d}-{i+1:02d}'] + r)
 print('lines', len(rows), '| files', len({r[0] for r in rows}), '| batches', len(batches), [len(b) for b in batches],
       '| skipped (in-flight lessons)', skipped)

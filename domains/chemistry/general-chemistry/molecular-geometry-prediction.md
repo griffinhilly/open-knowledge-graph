@@ -45,7 +45,7 @@ Follow one fixed sequence for every molecule: Lewis structure, electron groups o
     - "Nitrogen's 3 bonds do produce trigonal planar geometry; the student's prediction is correct"
     - "Lone pairs do not count as electron groups in VSEPR theory, so the student should use only the 3 bonds"
   answer: 1
-  explanation: "The student confused molecular geometry (where atoms are) with electron geometry (where all electron pairs are). NH₃ has 4 electron groups (3 bonds + 1 lone pair), giving tetrahedral electron geometry. But the molecular geometry describes only where the atoms are: the lone pair occupies one tetrahedral corner and is 'invisible,' so the 3 N–H bonds point to the other three corners, producing a trigonal pyramidal shape. Option 3 is the opposite error — lone pairs absolutely count as electron groups; ignoring them is precisely the mistake."
+  explanation: "The student confused molecular geometry (where atoms are) with electron geometry (where all electron pairs are). NH₃ has 4 electron groups (3 bonds + 1 lone pair), giving tetrahedral electron geometry. But the molecular geometry describes only where the atoms are: the lone pair occupies one tetrahedral corner and is 'invisible,' so the 3 N–H bonds point to the other three corners, producing a trigonal pyramidal shape. Option D is the opposite error — lone pairs absolutely count as electron groups; ignoring them is precisely the mistake."
 
 - question: "Water (H₂O) has an H–O–H bond angle of 104.5°, less than the ideal tetrahedral angle of 109.5°. What best explains this compression?"
   type: multiple-choice
@@ -55,7 +55,7 @@ Follow one fixed sequence for every molecule: Lewis structure, electron groups o
     - "Water has trigonal planar electron geometry with an ideal 120° angle, reduced by oxygen's electronegativity to 104.5°"
     - "The hydrogen atoms are too small to maintain 109.5° separation, so they fall closer together"
   answer: 1
-  explanation: "Water has tetrahedral electron geometry (4 groups: 2 bonds + 2 lone pairs). Lone pairs are held closer to the central atom and spread out over a wider angular region than bonding pairs, exerting stronger repulsion on neighboring groups. The two lone pairs squeeze the two O–H bonds closer together, compressing the bond angle below the ideal 109.5°. Each additional lone pair adds more compression: NH₃ (1 lone pair) has 107°; H₂O (2 lone pairs) has 104.5°. Option 2 is wrong — water does not have trigonal planar electron geometry (which requires 3 electron groups, not 4)."
+  explanation: "Water has tetrahedral electron geometry (4 groups: 2 bonds + 2 lone pairs). Lone pairs are held closer to the central atom and spread out over a wider angular region than bonding pairs, exerting stronger repulsion on neighboring groups. The two lone pairs squeeze the two O–H bonds closer together, compressing the bond angle below the ideal 109.5°. Each additional lone pair adds more compression: NH₃ (1 lone pair) has 107°; H₂O (2 lone pairs) has 104.5°. Option C is wrong — water does not have trigonal planar electron geometry (which requires 3 electron groups, not 4)."
 
 - question: "The electron geometry and molecular geometry of a molecule are always identical."
   type: true-false

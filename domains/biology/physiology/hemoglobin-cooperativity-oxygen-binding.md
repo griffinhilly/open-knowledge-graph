@@ -55,7 +55,7 @@ Plot the oxygen-hemoglobin dissociation curve and compare to a hyperbolic myoglo
     - "Oxygen affinity is unchanged because temperature and pH affect myoglobin but not hemoglobin"
     - "Oxygen affinity increases (curve shifts left) due to release of 2,3-BPG from red blood cells in acidic conditions"
   answer: 1
-  explanation: "The Bohr effect: decreased pH and increased PCO₂ shift the oxygen-hemoglobin curve rightward, reducing oxygen affinity. At the same PO₂, hemoglobin unloads more oxygen when pH is lower. Elevated temperature has the same effect. This is a feedback loop: the metabolic products of active tissue (CO₂, lactic acid, heat) trigger greater oxygen delivery precisely where it is needed. Option 3 gets the 2,3-BPG direction backward — 2,3-BPG shifts the curve rightward (reduces affinity), not leftward."
+  explanation: "The Bohr effect: decreased pH and increased PCO₂ shift the oxygen-hemoglobin curve rightward, reducing oxygen affinity. At the same PO₂, hemoglobin unloads more oxygen when pH is lower. Elevated temperature has the same effect. This is a feedback loop: the metabolic products of active tissue (CO₂, lactic acid, heat) trigger greater oxygen delivery precisely where it is needed. Option D gets the 2,3-BPG direction backward — 2,3-BPG shifts the curve rightward (reduces affinity), not leftward."
 
 - question: "Hemoglobin's cooperative binding means that the first oxygen molecule binds with lower affinity than subsequent ones, producing a sigmoidal rather than hyperbolic binding curve."
   type: true-false

@@ -41,7 +41,7 @@ Plot the anodic and cathodic terms of the Butler-Volmer equation separately, the
     - "A large anodic (oxidation) current flows, because negative overpotential favors electron donation from the electrode"
     - "Current is proportional to the overpotential magnitude, because the Butler-Volmer equation linearizes at extreme values"
   answer: 0
-  explanation: "At large negative η, the term exp(αFη/RT) → 0 (anodic term vanishes) while exp(−(1−α)Fη/RT) grows exponentially (cathodic term dominates). This is the Tafel regime for reduction: one exponential completely dominates and the other is negligible. The common confusion is option 3 — negative overpotential favors REDUCTION (electrons flowing INTO the solution species), not oxidation."
+  explanation: "At large negative η, the term exp(αFη/RT) → 0 (anodic term vanishes) while exp(−(1−α)Fη/RT) grows exponentially (cathodic term dominates). This is the Tafel regime for reduction: one exponential completely dominates and the other is negligible. The common confusion is option C — negative overpotential favors REDUCTION (electrons flowing INTO the solution species), not oxidation."
 
 - question: "An electrode interface has a very large exchange current density j₀. At equilibrium (zero overpotential), what is the net current?"
   type: multiple-choice

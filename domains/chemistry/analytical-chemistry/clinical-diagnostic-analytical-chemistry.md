@@ -41,7 +41,7 @@ Plot a set of QC results on a Levey-Jennings chart with lines at the mean and ±
     - "Rerun only the QC sample after recalibration to confirm correction, then release results"
     - "Average the drifting QC results and apply a mathematical correction factor to patient values"
   answer: 1
-  explanation: "A consistent trend (even within control limits) violates Westgard trend rules and signals systematic drift — the method may already be affecting patient results. The point of QC is to catch problems before they reach patients, not to confirm errors after the fact. Option 0 is the dangerous misconception: staying within limits is not sufficient if a trend indicates the method is no longer stable. Option 2 addresses only the QC without finding the root cause."
+  explanation: "A consistent trend (even within control limits) violates Westgard trend rules and signals systematic drift — the method may already be affecting patient results. The point of QC is to catch problems before they reach patients, not to confirm errors after the fact. Option A is the dangerous misconception: staying within limits is not sufficient if a trend indicates the method is no longer stable. Option C addresses only the QC without finding the root cause."
 
 - question: "A clinical method for serum potassium has excellent accuracy on QC samples but high imprecision (large CV). What is the primary patient safety concern?"
   type: multiple-choice
@@ -51,7 +51,7 @@ Plot a set of QC results on a Levey-Jennings chart with lines at the mean and ±
     - "The method will fail to detect any abnormal potassium values at all"
     - "High CV is only a concern in research labs; clinical diagnostics tolerates wider variation"
   answer: 1
-  explanation: "Reference ranges define the normal window for healthy patients. If a method has wide random scatter, a patient with a true potassium of 4.0 mmol/L might be measured as 3.4 or 4.6; the low reading falls below the usual reference range and could prompt needless treatment, and the same scatter could push a truly abnormal result back inside the range and hide it. Good accuracy (option 0) is separately important but addresses systematic error, not random scatter. Precision determines whether the method reliably places each patient's result in the correct zone relative to the reference range."
+  explanation: "Reference ranges define the normal window for healthy patients. If a method has wide random scatter, a patient with a true potassium of 4.0 mmol/L might be measured as 3.4 or 4.6; the low reading falls below the usual reference range and could prompt needless treatment, and the same scatter could push a truly abnormal result back inside the range and hide it. Good accuracy (option A) is separately important but addresses systematic error, not random scatter. Precision determines whether the method reliably places each patient's result in the correct zone relative to the reference range."
 
 - question: "The same spectrophotometric technique can be used in both an industrial QC lab and a clinical diagnostic lab, but clinical labs layer additional QC requirements on top of the standard method."
   type: true-false

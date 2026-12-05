@@ -43,7 +43,7 @@ Scanners and parsers are independent (they often need to cooperate). Regular exp
     - "A lexical error, because 'iffy' partially matches both a keyword and an identifier"
     - "One token: keyword 'if', because keywords always have highest priority"
   answer: 1
-  explanation: "The longest match rule governs first: the scanner keeps consuming characters as long as a valid transition exists, then returns to the last accepting state. Reading 'iffy', the scanner can continue transitioning after 'if' (the 'f' and 'y' characters are valid identifier continuations), so it does not stop at 'if'. Priority ordering only breaks ties when two patterns match strings of *equal* length — for example, the input 'if ' in source code, where the space terminates the identifier pattern exactly at 'if'. Option 0 is the most common misconception: keyword priority does not override length."
+  explanation: "The longest match rule governs first: the scanner keeps consuming characters as long as a valid transition exists, then returns to the last accepting state. Reading 'iffy', the scanner can continue transitioning after 'if' (the 'f' and 'y' characters are valid identifier continuations), so it does not stop at 'if'. Priority ordering only breaks ties when two patterns match strings of *equal* length — for example, the input 'if ' in source code, where the space terminates the identifier pattern exactly at 'if'. Option A is the most common misconception: keyword priority does not override length."
 
 - question: "Why does a scanner generator convert the combined NFA to a DFA before emitting scanner code, rather than simulating the NFA directly at runtime?"
   type: multiple-choice
@@ -53,7 +53,7 @@ Scanners and parsers are independent (they often need to cooperate). Regular exp
     - "NFAs require exponentially more memory than DFAs and cannot be stored in a transition table"
     - "DFAs are simpler to construct from regular expressions than NFAs using Thompson's construction"
   answer: 1
-  explanation: "NFAs and DFAs recognize exactly the same class of languages (the regular languages), so option 0 is wrong. The advantage of DFAs is determinism: at every step, current_state and current_character uniquely determine next_state. This makes the scanner loop trivially simple and fast — one table lookup per character, with no branching over multiple possible next states. Simulating an NFA requires maintaining a *set* of active states and computing ε-closures, which is slower and harder to compile efficiently. DFA table-driven scanning runs in O(n) time with tiny constants."
+  explanation: "NFAs and DFAs recognize exactly the same class of languages (the regular languages), so option A is wrong. The advantage of DFAs is determinism: at every step, current_state and current_character uniquely determine next_state. This makes the scanner loop trivially simple and fast — one table lookup per character, with no branching over multiple possible next states. Simulating an NFA requires maintaining a *set* of active states and computing ε-closures, which is slower and harder to compile efficiently. DFA table-driven scanning runs in O(n) time with tiny constants."
 
 - question: "A scanner generator combines all token patterns into a single NFA (using alternation) before converting to a DFA, so that the resulting DFA can classify tokens from any of the specified patterns in a single left-to-right pass."
   type: true-false

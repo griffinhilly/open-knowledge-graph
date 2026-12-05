@@ -43,7 +43,7 @@ Hold a model (physical or on-screen) of H₂O, NH₃, BF₃ and CH₄, find each
     - "Yes — energy matching is the only requirement for orbital interaction"
     - "No — only orbitals on the same atom can interact within a given point group"
   answer: 1
-  explanation: "Group theory dictates that two orbitals can interact only if they belong to the same irreducible representation. A₁ and B₂ are distinct symmetry species in C₂v; their overlap integral is identically zero by symmetry — not just small, but exactly zero. No amount of energy matching can overcome a symmetry-forbidden interaction. Option 0 is the common naive misconception: spatial proximity is necessary but not sufficient; symmetry compatibility is the gating criterion."
+  explanation: "Group theory dictates that two orbitals can interact only if they belong to the same irreducible representation. A₁ and B₂ are distinct symmetry species in C₂v; their overlap integral is identically zero by symmetry — not just small, but exactly zero. No amount of energy matching can overcome a symmetry-forbidden interaction. Option A is the common naive misconception: spatial proximity is necessary but not sufficient; symmetry compatibility is the gating criterion."
 
 - question: "A centrosymmetric molecule (one with an inversion center, like CO₂) has a vibrational mode that is observed to be Raman active. Can this same mode also be IR active?"
   type: multiple-choice

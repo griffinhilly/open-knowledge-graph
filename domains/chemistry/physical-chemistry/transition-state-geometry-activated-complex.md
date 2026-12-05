@@ -41,7 +41,7 @@ Work on a surface you can see. Take a contour plot for the collinear H + H₂ ex
     - "The methyl group stabilizes the products, reducing the thermodynamic driving force for the reaction"
     - "The reaction slows because the methyl group reduces the frequency of reactive collisions per second"
   answer: 1
-  explanation: "Transition state theory ties reaction rate to the energy gap between reactants and the transition state. The SN2 transition state has trigonal bipyramidal geometry with the nucleophile and leaving group at apical positions; a nearby methyl group creates steric strain specifically at this geometry, raising the transition state energy without necessarily destabilizing the reactants. Option 0 is the classic misconception — it is the transition state energy, not reactant energy, that determines Eₐ. Option 2 conflates kinetics with thermodynamics."
+  explanation: "Transition state theory ties reaction rate to the energy gap between reactants and the transition state. The SN2 transition state has trigonal bipyramidal geometry with the nucleophile and leaving group at apical positions; a nearby methyl group creates steric strain specifically at this geometry, raising the transition state energy without necessarily destabilizing the reactants. Option A is the classic misconception — it is the transition state energy, not reactant energy, that determines Eₐ. Option C conflates kinetics with thermodynamics."
 
 - question: "A reactant can follow two competing pathways to two different products. Under kinetic control, which product predominates?"
   type: multiple-choice
@@ -51,7 +51,7 @@ Work on a surface you can see. Take a contour plot for the collinear H + H₂ ex
     - "The product whose pathway has the lower-energy transition state relative to the reactants"
     - "The product formed via the pathway with more elementary steps, since each individual step has a smaller barrier"
   answer: 2
-  explanation: "Under kinetic control, the faster pathway wins — the one with the smallest Eₐ, which means the lowest-energy transition state relative to the reactants. This is completely independent of product stability. A thermodynamically less stable product can form faster if its transition state is lower in energy. Options 0 and 1 confuse thermodynamic and kinetic control. Option 3 is incorrect: more steps means more barriers, not smaller individual ones."
+  explanation: "Under kinetic control, the faster pathway wins — the one with the smallest Eₐ, which means the lowest-energy transition state relative to the reactants. This is completely independent of product stability. A thermodynamically less stable product can form faster if its transition state is lower in energy. Options A and B confuse thermodynamic and kinetic control. Option D is incorrect: more steps means more barriers, not smaller individual ones."
 
 - question: "The activated complex at a transition state has exactly one imaginary vibrational frequency, corresponding to motion along the reaction coordinate."
   type: true-false

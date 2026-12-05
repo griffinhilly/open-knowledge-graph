@@ -46,7 +46,7 @@ Start from the inverting amplifier and replace either R_in or R_f with an impeda
     - "Double C while keeping Rf and Rin unchanged — the capacitor controls both gain and cutoff equally"
     - "Double both Rf and Rin proportionally — this maintains the gain ratio while adjusting for higher frequency"
   answer: 0
-  explanation: "Passband gain = Rf/Rin; cutoff fc = 1/(2πRfC). To double gain, double the ratio Rf/Rin. To keep cutoff fixed, keep Rf and C unchanged. Therefore halve Rin: new gain = Rf/(Rin/2) = 2Rf/Rin. Option 1 (doubling Rf only) changes both gain and cutoff simultaneously. This demonstrates the key advantage of active filters: gain (set by resistor ratio) and cutoff (set by Rf × C) are independently adjustable through separate components."
+  explanation: "Passband gain = Rf/Rin; cutoff fc = 1/(2πRfC). To double gain, double the ratio Rf/Rin. To keep cutoff fixed, keep Rf and C unchanged. Therefore halve Rin: new gain = Rf/(Rin/2) = 2Rf/Rin. Option B (doubling Rf only) changes both gain and cutoff simultaneously. This demonstrates the key advantage of active filters: gain (set by resistor ratio) and cutoff (set by Rf × C) are independently adjustable through separate components."
 
 - question: "A first-order active low-pass filter and a first-order passive RC low-pass filter are both designed with a cutoff frequency of 1 kHz. How do their roll-off rates above 1 kHz compare?"
   type: multiple-choice
@@ -56,7 +56,7 @@ Start from the inverting amplifier and replace either R_in or R_f with an impeda
     - "The active filter rolls off at -20 dB/decade; the passive rolls off at -10 dB/decade due to loading effects"
     - "The active filter maintains flat gain at all frequencies; only the passive version has a roll-off region"
   answer: 0
-  explanation: "Roll-off rate is determined by filter ORDER — a first-order filter always rolls off at -20 dB/decade, regardless of whether it is active or passive. The op-amp does NOT add a pole in a first-order active filter; it provides gain and isolation. Option 1 (op-amp adds a pole, -40 dB/decade) is the most tempting misconception — active does not mean sharper. To get steeper roll-off, you need a higher-order filter design."
+  explanation: "Roll-off rate is determined by filter ORDER — a first-order filter always rolls off at -20 dB/decade, regardless of whether it is active or passive. The op-amp does NOT add a pole in a first-order active filter; it provides gain and isolation. Option B (op-amp adds a pole, -40 dB/decade) is the most tempting misconception — active does not mean sharper. To get steeper roll-off, you need a higher-order filter design."
 
 - question: "A first-order active high-pass filter has a steeper roll-off below the cutoff frequency than an equivalent first-order passive RC high-pass filter."
   type: true-false

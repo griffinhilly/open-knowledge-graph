@@ -1,0 +1,70 @@
+item	final	note
+N01-01	OK	D = "hierarchy levels indistinguishable" matches the indistinguishability rebuttal
+N01-02	OK	C (sans never in body) and D (headlines need serif) are the two non-rules
+N01-03	OK	C = only the lagging strand fails
+N01-04	OK	D = higher Hill coefficient means more binding sites
+N01-05	OK	A (inactive faster) and C (kinase stops) are direction errors; D = ubiquitination
+N01-06	OK	C = all-tall test cross means definitively TT; A = cross with another tall plant
+N01-07	OK	D = RNA editing
+N01-08	OK	D = poly-A tail compensates
+N01-09	OK	A = more negatively supercoiled (direction confusion)
+N01-10	OK	C = new cells cannot yet conjugate; D = donor loses F plasmid
+N01-11	OK	B = "It is halved"
+N01-12	OK	D = EEG records single action potentials; C = BOLD proportional to firing rate
+N01-13	OK	B = neurons firing faster (neural-firing claim); D = uniquely and exclusively responsible; a 1-based reading would make option 3 the key, so 0-based holds
+N01-14	OK	D = affinity increases via 2,3-BPG
+N01-15	OK	A = ADH and oxytocin
+N01-16	OK	A = prolactin too low; D = hormone competing at prolactin receptors
+N01-17	OK	A = report normally within limits; C = rerun only the QC sample
+N01-18	OK	A = calibration off, systematic shift (accuracy)
+N01-19	OK	D = buffer resists all changes including dilution
+N01-20	OK	A = acetic acid reacts with added H+
+N01-21	OK	D = iron because metals conduct heat better
+N01-22	OK	C = tetrahedral/tetrahedral, matches the parenthetical
+N01-23	OK	A = water has only 2 bonding pairs
+N01-24	OK	D = lone pairs do not count as electron groups
+N01-25	OK	C = trigonal planar electron geometry
+N01-26	OK	1-based reading confirmed: only 4 options, so "Option 4" can only be the 4th; D = common ion prevents precipitation
+N01-27	CORRECTED	Letter A is right (A = more SN2 because stronger base means stronger nucleophile). FLAG confirmed and fixed by checker: "is that base strength and nucleophilicity are distinct properties" -> "is that base strength and nucleophilicity are the same property; they are distinct"
+N01-28	OK	B = cannot proceed in rings; C = strong base forces E2 past the geometry; key is A
+N01-29	OK	1-based reading confirmed: the anodic/oxidation option is the 3rd (C); D is the linearization option and does not fit "favors oxidation"
+N01-30	OK	A = any overlapping orbitals interact regardless of symmetry
+N01-31	OK	1-based reading confirmed: parenthetical "(eigenvalue)" names the 3rd option, C
+N01-32	OK	A = methyl destabilizes reactant; C = stabilizes products (thermodynamics)
+N01-33	OK	A and B = thermodynamic-stability options; D = more elementary steps
+N01-34	OK	1-based reading confirmed: C = rewrite recursive descent; B and D = hand-edited tables and manual FIRST/FOLLOW; key is A
+N01-35	OK	"Option 0" can only be 0-based; A = keyword 'if' then identifier 'fy'
+N01-36	OK	A = NFAs cannot recognize the same languages
+N01-37	OK	A = fewer AS hops; B = lowest physical latency
+N01-38	OK	A = latency; C = compression; D = OSPF-like cost metric
+N01-39	OK	A = perfect transmission (overclaims); C and D = retransmission/re-request options
+N01-40	OK	A = more bits, statistical coverage; D = CRC can correct burst errors
+N01-41	OK	D = H(Y|X) = 0, matches the parenthetical
+N01-42	OK	1-based reading confirmed: C = exactly 2.5 for every individual sequence; D = Huffman integer-length codewords
+N01-43	OK	A = "3.5"
+N01-44	OK	B = SAT proved to have no polynomial-time algorithm
+N01-45	OK	1-based reading confirmed: B (impossible), C (proved), D (hardware) match the three listed misconceptions in order; key is A
+N01-46	OK	A = reduces L to the halting problem (reversed direction)
+N01-47	OK	A = runs M on w; C = L-deciding subroutine; D = enumeration
+N01-48	OK	1-based reading confirmed: B = contact metamorphism; C = amphibolite; key is A
+N01-49	OK	B = geographic origin affects assemblage
+N01-50	OK	C = blueschist forms at shallower depths
+N01-51	OK	A = too few stations; C = insufficient precision
+N01-52	OK	C = structural coupling would fail the same way
+N01-53	OK	A = chloride dominates, others negligible
+N01-54	CORRECTED	Letter A is right (A = ions incorporated into the ice). FLAG confirmed and fixed by checker: "Option A is the most common misconception and explains why melting old sea ice..." -> "Option A is the most common misconception. Brine rejection also explains why melting old sea ice..."
+N01-55	OK	A = software bug; B = time step too large (numerical artifacts)
+N01-56	OK	B = genetic improvements operate independently
+N01-57	OK	A = capital scarcity; C = rapid industrialization; D = broad wage growth
+N01-58	OK	A = larger transfers; C = manufacturing only; D = high-to-low income; key is B
+N01-59	OK	D = hold cash to deploy when rates fall
+N01-60	OK	D = MR = 0, matches the parenthetical (inline options list)
+N01-61	OK	A = common-emitter, matches the parenthetical
+N01-62	OK	C = gain unaffected, R_E only DC
+N01-63	OK	B = doubling Rf only
+N01-64	OK	B = op-amp adds a pole, -40 dB/decade
+N01-65	OK	D = rise time and bandwidth independent
+N01-66	OK	A = noise averages out
+N01-67	OK	B-D = linear, area R^2, volume R^3 scaling; key is A
+N01-68	OK	A = equal flow rates (series-flow confusion)
+N01-69	OK	D = pumps deliver constant flow

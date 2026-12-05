@@ -45,7 +45,7 @@ Write short programs that declare variables of each type and print them. Try ope
     - "4"
     - "This is a syntax error — you cannot divide two integers"
   answer: 1
-  explanation: "Integer division truncates the fractional part rather than rounding, so 7/2 = 3. To get 3.5, at least one operand must be a float (e.g., 7.0/2 or float(7)/2). This surprises many beginners who assume division always produces a decimal result — option 0 is the most tempting wrong answer because it's mathematically correct for real-number division, but type-constrained integer division is a different operation."
+  explanation: "Integer division truncates the fractional part rather than rounding, so 7/2 = 3. To get 3.5, at least one operand must be a float (e.g., 7.0/2 or float(7)/2). This surprises many beginners who assume division always produces a decimal result — option A is the most tempting wrong answer because it's mathematically correct for real-number division, but type-constrained integer division is a different operation."
 
 - question: "A language that infers a variable's type from the assigned value and checks type rules when operations execute is called:"
   type: multiple-choice

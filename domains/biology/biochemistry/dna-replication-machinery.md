@@ -47,7 +47,7 @@ Draw one replication fork with every strand end labeled 5' or 3'. Place each pro
     - "Only the lagging strand fails to replicate; the leading strand continues unaffected"
     - "Okazaki fragments form normally but cannot be joined because ligase has no substrate"
   answer: 1
-  explanation: "DNA polymerase III can only add nucleotides to an existing 3'-OH group — it cannot start a new chain from scratch. Primase synthesizes the short RNA primers that provide that 3'-OH end. Without primase, no primer can be laid down, so Pol III cannot begin synthesis on either strand (both strands need at least one primer at the origin). Option 2 is the classic misconception: students assume only the lagging strand is affected because it uses multiple primers, but the leading strand also requires an initial primer."
+  explanation: "DNA polymerase III can only add nucleotides to an existing 3'-OH group — it cannot start a new chain from scratch. Primase synthesizes the short RNA primers that provide that 3'-OH end. Without primase, no primer can be laid down, so Pol III cannot begin synthesis on either strand (both strands need at least one primer at the origin). Option C is the classic misconception: students assume only the lagging strand is affected because it uses multiple primers, but the leading strand also requires an initial primer."
 
 - question: "Why is the lagging strand synthesized as discontinuous Okazaki fragments rather than as one continuous strand?"
   type: multiple-choice

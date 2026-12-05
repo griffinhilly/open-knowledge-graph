@@ -42,7 +42,7 @@ Study why the question is hard to resolve: both directions require proving a low
     - "NP-complete problems would be reclassified as outside the NP complexity class"
     - "The Turing machine model would be invalidated as a foundation for complexity theory"
   answer: 0
-  explanation: "If P = NP, every problem whose solution can be verified in polynomial time can also be solved in polynomial time. Integer factorization (which underlies RSA) is in NP — solutions can be verified easily — so it would have a polynomial-time algorithm, breaking RSA and most public-key cryptography. Option 1 reverses the consequence of P = NP versus P ≠ NP (SAT would gain a fast algorithm, not be proved to lack one)."
+  explanation: "If P = NP, every problem whose solution can be verified in polynomial time can also be solved in polynomial time. Integer factorization (which underlies RSA) is in NP — solutions can be verified easily — so it would have a polynomial-time algorithm, breaking RSA and most public-key cryptography. Option B reverses the consequence of P = NP versus P ≠ NP (SAT would gain a fast algorithm, not be proved to lack one)."
 
 - question: "Which statement correctly captures the relationship between the complexity classes P and NP?"
   type: multiple-choice
@@ -52,7 +52,7 @@ Study why the question is hard to resolve: both directions require proving a low
     - "P and NP are the same class — this has been proved, which is why the Millennium Prize remains unclaimed"
     - "P problems are solvable on deterministic machines; NP problems require quantum computers or nondeterministic hardware"
   answer: 0
-  explanation: "NP stands for 'nondeterministic polynomial time' — the class of problems where a yes-certificate can be VERIFIED in polynomial time. P ⊆ NP always: if you can solve something quickly, you can verify it quickly. Whether NP ⊆ P (i.e., P = NP) is the open question. Options 2, 3, and 4 contain common misconceptions: NP does not mean 'impossible,' P = NP has NOT been proved, and NP is not about hardware type."
+  explanation: "NP stands for 'nondeterministic polynomial time' — the class of problems where a yes-certificate can be VERIFIED in polynomial time. P ⊆ NP always: if you can solve something quickly, you can verify it quickly. Whether NP ⊆ P (i.e., P = NP) is the open question. Options B, C, and D contain common misconceptions: NP does not mean 'impossible,' P = NP has NOT been proved, and NP is not about hardware type."
 
 - question: "Computer scientists have proved that P ≠ NP, establishing that verification is fundamentally easier than solving for certain problems."
   type: true-false

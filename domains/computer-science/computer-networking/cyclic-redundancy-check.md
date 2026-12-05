@@ -42,7 +42,7 @@ Compute a small CRC by hand. Append three zeros to the data 1101 and divide by t
     - "The CRC check passed, so the receiver should request a retransmission to confirm"
     - "A zero remainder means the CRC was lost in transit and must be re-requested"
   answer: 1
-  explanation: "A zero remainder means the received message passed the CRC check — but CRC cannot detect every possible error pattern. If the pattern of bit flips happens to be divisible by the generator polynomial (an astronomically unlikely but nonzero probability), the remainder will still be zero despite corruption. So the correct statement is 'no detectable errors,' not 'no errors.' Option 0 overclaims the guarantee. CRC is error detection, not error correction, so retransmission is triggered only on a nonzero remainder, making options 2 and 3 incorrect."
+  explanation: "A zero remainder means the received message passed the CRC check — but CRC cannot detect every possible error pattern. If the pattern of bit flips happens to be divisible by the generator polynomial (an astronomically unlikely but nonzero probability), the remainder will still be zero despite corruption. So the correct statement is 'no detectable errors,' not 'no errors.' Option A overclaims the guarantee. CRC is error detection, not error correction, so retransmission is triggered only on a nonzero remainder, making options C and D incorrect."
 
 - question: "Why does CRC catch burst errors far more reliably than a simple additive byte checksum?"
   type: multiple-choice
@@ -52,7 +52,7 @@ Compute a small CRC by hand. Append three zeros to the data 1101 and divide by t
     - "CRC recalculates a hash of the full message, while checksums only compare individual byte values"
     - "CRC can correct burst errors once detected, which is why it catches more than checksums"
   answer: 1
-  explanation: "The advantage is mathematical, not just quantitative. Polynomial division over GF(2) (binary XOR arithmetic) has provable properties: any burst error shorter than the degree of the generator polynomial produces a nonzero remainder. This is a theorem about polynomial algebra, not a statistical approximation. A simple additive checksum can miss burst errors because reordering or swapping corrupted bytes can still sum to the same total. Option 0 is partially true but misses the algebraic guarantee. Option 3 is false — CRC is detection-only."
+  explanation: "The advantage is mathematical, not just quantitative. Polynomial division over GF(2) (binary XOR arithmetic) has provable properties: any burst error shorter than the degree of the generator polynomial produces a nonzero remainder. This is a theorem about polynomial algebra, not a statistical approximation. A simple additive checksum can miss burst errors because reordering or swapping corrupted bytes can still sum to the same total. Option A is partially true but misses the algebraic guarantee. Option D is false — CRC is detection-only."
 
 - question: "CRC is implemented efficiently in hardware using shift registers with XOR feedback taps, allowing it to process data at wire speed without requiring division circuits."
   type: true-false

@@ -1,0 +1,70 @@
+item	verdict	what_changed	basis
+N01-01	FIXED	Option 3 -> Option D	0-based: index 3 = "hierarchy levels will be indistinguishable" (explanation: indistinguishability); answer 2 consistent
+N01-02	FIXED	Options 2 and 3 -> Options C and D	0-based: index 2 = sans-serifs never in body text, index 3 = headlines always need serif (the two "non-rules")
+N01-03	FIXED	Option 2 -> Option C	0-based: index 2 = "Only the lagging strand fails"
+N01-04	FIXED	Option 3 -> Option D	0-based: index 3 = higher Hill coefficient means more binding sites
+N01-05	FIXED	Options 0 and 2 -> Options A and C; option 3 -> option D	0-based: index 0 inactive faster, index 2 kinase stops (direction errors), index 3 = ubiquitination
+N01-06	FIXED	Option 2 -> Option C; Option 0 -> Option A (same line)	0-based: index 2 = all-tall offspring means definitively TT; index 0 = cross with another tall plant
+N01-07	FIXED	option 3 -> option D	0-based: index 3 = RNA editing
+N01-08	FIXED	option 3 -> option D	0-based: index 3 = poly-A tail compensates
+N01-09	FIXED	Option 0 -> Option A	0-based: index 0 = chromosome becomes more negatively supercoiled
+N01-10	FIXED	Option 2 -> Option C; Option 3 -> Option D	0-based: index 2 = newly converted cells cannot yet conjugate; index 3 = donor loses its F plasmid (rolling circle)
+N01-11	FIXED	option 1 -> option B	0-based: index 1 = "It is halved"
+N01-12	FIXED	Option 3 -> Option D; Option 2 -> Option C	0-based: index 3 = EEG records individual action potentials; index 2 = BOLD proportional to firing rate
+N01-13	FIXED	option 1 -> option B; option 3 -> option D	0-based: index 1 = neurons firing faster than any other region (neural-firing claim); index 3 = uniquely and exclusively responsible; 1-based reading would cite the key (index 2) as wrong
+N01-14	FIXED	Option 3 -> Option D	0-based: index 3 = affinity increases via 2,3-BPG
+N01-15	FIXED	option 0 -> option A	0-based: index 0 = ADH and oxytocin
+N01-16	FIXED	option 0 -> option A; option 3 -> option D	0-based: index 0 = prolactin too low; index 3 = hormone competing at prolactin receptors
+N01-17	FIXED	Option 0 -> Option A; Option 2 -> Option C	0-based: index 0 = report normally, within limits; index 2 = rerun only the QC sample
+N01-18	FIXED	option 0 -> option A	0-based: index 0 = calibration off, systematic shift (accuracy)
+N01-19	FIXED	Option 3 -> Option D	0-based: index 3 = buffer resists all changes including dilution
+N01-20	FIXED	Option 0 -> Option A	0-based: index 0 = acetic acid reacts with added H+
+N01-21	FIXED	Option 3 -> Option D	0-based: index 3 = iron, because metals conduct heat better
+N01-22	FIXED	Option 2 -> Option C	0-based: index 2 = tetrahedral/tetrahedral (parenthetical matches)
+N01-23	FIXED	Option 0 -> Option A	0-based: index 0 = water has only 2 bonding pairs
+N01-24	FIXED	Option 3 -> Option D	0-based: index 3 = lone pairs do not count as electron groups
+N01-25	FIXED	Option 2 -> Option C	0-based: index 2 = trigonal planar electron geometry
+N01-26	FIXED	Option 4 -> Option D	1-based: 4th option (index 3) = common ion prevents precipitation; no index 4 exists
+N01-27	FIXED	option 0 -> option A	0-based: index 0 = more SN2 because stronger base is stronger nucleophile. FLAG: sentence says the misconception "is that base strength and nucleophilicity are distinct properties" - backward; option A's misconception is treating them as the same
+N01-28	FIXED	Options 1 and 2 -> Options B and C	0-based: index 1 = cannot proceed in rings, index 2 = strong base forces E2 (energy threshold); 1-based would cite the key (index 0)
+N01-29	FIXED	option 3 -> option C	1-based: explanation describes the anodic/oxidation option, which is the 3rd option (index 2); index 3 is the linearization option
+N01-30	FIXED	Option 0 -> Option A	0-based: index 0 = any overlapping orbitals interact regardless of symmetry
+N01-31	FIXED	Option 3 -> Option C	1-based: parenthetical "(eigenvalue)" names the 3rd option (index 2)
+N01-32	FIXED	Option 0 -> Option A; Option 2 -> Option C	0-based: index 0 = methyl destabilizes reactant; index 2 = stabilizes products (thermodynamics)
+N01-33	FIXED	Options 0 and 1 -> Options A and B; Option 3 -> Option D	0-based: indices 0,1 = thermodynamic-stability options; index 3 = more elementary steps
+N01-34	FIXED	Options 2 and 4 -> Options B and D; Option 3 -> Option C	1-based: "Option 3 describes hand-written recursive descent" = 3rd option (index 2); 2nd and 4th = hand-edited tables and manual FIRST/FOLLOW; key is index 0
+N01-35	FIXED	Option 0 -> Option A	0-based (no option 0 in 1-based): index 0 = keyword 'if' then identifier 'fy', keyword priority overriding longest match
+N01-36	FIXED	option 0 -> option A	0-based: index 0 = NFAs cannot recognize the same languages
+N01-37	FIXED	option 0 -> option A; option 1 -> option B	0-based: index 0 = fewer AS hops; index 1 = lowest physical latency
+N01-38	FIXED	option 0 -> option A; option 2 -> option C; option 3 -> option D	0-based: index 0 latency, index 2 compression, index 3 OSPF-like cost metric
+N01-39	FIXED	Option 0 -> Option A; options 2 and 3 -> options C and D	0-based: index 0 = perfect transmission (overclaims); indices 2,3 = retransmission/re-request options
+N01-40	FIXED	Option 0 -> Option A; Option 3 -> Option D	0-based: index 0 = more bits, statistical coverage; index 3 = CRC can correct burst errors
+N01-41	FIXED	Option 3 -> Option D	0-based: parenthetical H(Y|X) = 0 is index 3
+N01-42	FIXED	Option 3 -> Option C; Option 4 -> Option D	1-based: "individual sequences" = 3rd option (index 2); Huffman integer-length = 4th option (index 3)
+N01-43	FIXED	option 0 -> option A	0-based: index 0 = "3.5"
+N01-44	FIXED	Option 1 -> Option B	0-based: index 1 = SAT proved to have no polynomial-time algorithm; key is index 0
+N01-45	FIXED	Options 2, 3, and 4 -> Options B, C, and D	1-based: the three listed misconceptions (impossible, proved, hardware) are options 2-4 counting from 1 (indices 1-3); key is index 0
+N01-46	FIXED	Option 0 -> Option A	0-based: index 0 = reduces L to the halting problem (reversed direction)
+N01-47	FIXED	Option 0 -> Option A; Options 2 and 3 -> Options C and D	0-based: index 0 = runs M on w; index 2 = L-deciding subroutine; index 3 = enumeration
+N01-48	FIXED	Option 2 -> Option B; Option 3 -> Option C	1-based: parentheticals "(contact metamorphism)" = index 1, "(amphibolite)" = index 2; key is index 0
+N01-49	FIXED	Option 1 -> Option B	0-based: index 1 = geographic origin affects assemblage
+N01-50	FIXED	Option 2 -> Option C	0-based: index 2 = blueschist forms at shallower depths
+N01-51	FIXED	Options 0 and 2 -> Options A and C	0-based: index 0 = too few stations; index 2 = insufficient precision (data problems)
+N01-52	FIXED	option 2 -> option C	0-based: index 2 = structural coupling would fail the same way
+N01-53	FIXED	Option 0 -> Option A	0-based: index 0 = chloride dominates, others negligible
+N01-54	FIXED	Option 0 -> Option A	0-based: index 0 = ions incorporated into ice. FLAG (wording): sentence says option A "explains why melting old sea ice produces nearly fresh water"; it is brine rejection, not the misconception, that explains this
+N01-55	FIXED	Options 0 and 1 -> Options A and B	0-based: index 0 = software bug; index 1 = time step too large (numerical artifacts)
+N01-56	FIXED	Option 1 -> Option B	0-based: index 1 = genetic improvements operate independently
+N01-57	FIXED	option 0 -> option A; Options 2 and 3 -> Options C and D	0-based: index 0 = capital scarcity; indices 2,3 = rapid industrialization, broad wage growth
+N01-58	FIXED	Options 0, 2, and 3 -> Options A, C, and D	0-based: index 0 larger transfers, index 2 manufacturing only, index 3 high-to-low income; key is index 1
+N01-59	FIXED	Option 3 -> Option D	0-based: index 3 = hold cash to deploy when rates fall
+N01-60	FIXED	Option 3 -> Option D	0-based: parenthetical MR = 0 is index 3
+N01-61	FIXED	option 0 -> option A	0-based: parenthetical common-emitter is index 0
+N01-62	FIXED	Option 2 -> Option C	0-based: index 2 = gain unaffected, R_E only DC
+N01-63	FIXED	Option 1 -> Option B	0-based: parenthetical "doubling Rf only" is index 1
+N01-64	FIXED	Option 1 -> Option B	0-based: parenthetical -40 dB/decade is index 1
+N01-65	FIXED	Option 3 -> Option D	0-based: index 3 = rise time and bandwidth independent
+N01-66	FIXED	Option 0 -> Option A	0-based: index 0 = noise averages out
+N01-67	FIXED	Options 1–3 -> Options B–D	0-based: indices 1-3 = linear, area (R^2), volume (R^3) scaling; key is index 0
+N01-68	FIXED	Option 0 -> Option A	0-based: index 0 = equal flow rates (series-flow confusion)
+N01-69	FIXED	Option 3 -> Option D	0-based: index 3 = pumps deliver constant flow

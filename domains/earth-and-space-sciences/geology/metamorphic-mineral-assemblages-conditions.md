@@ -43,7 +43,7 @@ Match photos or hand samples of metabasalts to facies: a green chlorite-epidote-
     - "Regional metamorphism from deep burial during continental collision, similar to amphibolite facies"
     - "Hydrothermal alteration along a mid-ocean ridge spreading center"
   answer: 0
-  explanation: "Blueschist facies forms at high pressure but relatively low temperature — exactly the conditions of subduction zones, where cold oceanic crust is driven rapidly to depth before it has time to heat up. Glaucophane is diagnostic because it is only stable under these unusual HP-LT conditions. Option 2 (contact metamorphism) produces low-pressure, high-temperature assemblages — the opposite. Option 3 (amphibolite) forms at moderate-high T and moderate P, not blueschist conditions."
+  explanation: "Blueschist facies forms at high pressure but relatively low temperature — exactly the conditions of subduction zones, where cold oceanic crust is driven rapidly to depth before it has time to heat up. Glaucophane is diagnostic because it is only stable under these unusual HP-LT conditions. Option B (contact metamorphism) produces low-pressure, high-temperature assemblages — the opposite. Option C (amphibolite) forms at moderate-high T and moderate P, not blueschist conditions."
 
 - question: "Two basalt samples — one from India, one from Norway — were metamorphosed under identical pressure-temperature conditions. What mineral assemblage would you expect in each?"
   type: multiple-choice
@@ -53,7 +53,7 @@ Match photos or hand samples of metabasalts to facies: a green chlorite-epidote-
     - "Different assemblages, because metamorphic reactions proceed faster in warmer climates, producing different minerals"
     - "The same assemblage only if both basalts were formed at mid-ocean ridges with identical magma chemistry"
   answer: 0
-  explanation: "This is the key predictive power of metamorphic petrology: mineral assemblage is controlled by bulk chemical composition and P-T conditions — not by geography, climate, or local history. Two rocks with the same starting chemistry under the same P-T conditions will develop the same assemblage worldwide. Option 1 (geographic origin matters) is the misconception being tested — origin is irrelevant once you specify composition and conditions."
+  explanation: "This is the key predictive power of metamorphic petrology: mineral assemblage is controlled by bulk chemical composition and P-T conditions — not by geography, climate, or local history. Two rocks with the same starting chemistry under the same P-T conditions will develop the same assemblage worldwide. Option B (geographic origin matters) is the misconception being tested — origin is irrelevant once you specify composition and conditions."
 
 - question: "When interpreting metamorphic rocks, the presence of certain minerals is diagnostic of specific P-T conditions, but the absence of particular minerals provides no useful information."
   type: true-false

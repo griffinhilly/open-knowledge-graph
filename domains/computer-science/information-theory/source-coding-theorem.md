@@ -47,7 +47,7 @@ Take a binary source with P(0) = 0.9, whose entropy is about 0.469 bits. Coding 
     - "Shannon's theorem guarantees a code achieving exactly 2.5 bits per symbol for every individual sequence"
     - "The savings of 0.5 bits per symbol is not achievable because Huffman codes require integer-length codewords"
   answer: 1
-  explanation: "The source coding theorem sets the limit at H = 2.5 bits/symbol. Codes like arithmetic coding can get arbitrarily close to this limit for long sequences. Option 3 is wrong because the theorem is about average rate over long sequences, not individual sequences. Option 4 is wrong because while Huffman coding is limited to integer-length codewords (achieving between H and H+1 bits per symbol), arithmetic coding and block Huffman codes can approach H arbitrarily closely."
+  explanation: "The source coding theorem sets the limit at H = 2.5 bits/symbol. Codes like arithmetic coding can get arbitrarily close to this limit for long sequences. Option C is wrong because the theorem is about average rate over long sequences, not individual sequences. Option D is wrong because while Huffman coding is limited to integer-length codewords (achieving between H and H+1 bits per symbol), arithmetic coding and block Huffman codes can approach H arbitrarily closely."
 
 - question: "The source coding theorem guarantees that every individual sequence from a source with entropy H can be compressed to exactly H bits per symbol."
   type: true-false

@@ -42,7 +42,7 @@ Work a constant-proportions calculation: chloride is about 55% of the dissolved 
     - "She is using a regional calibration table specific to that ocean basin where the composition is locally homogeneous"
     - "Modern instruments measure chloride but automatically calculate total salinity from factory-set universal constants"
   answer: 1
-  explanation: "Marcet's principle (constant proportions) holds because the residence times of major ions (millions of years for Na⁺ and Cl⁻) far exceed the ocean's mixing time (~1,000 years), so the ocean equilibrates its composition many times over. The ratio between Cl⁻ and total dissolved solids is therefore nearly constant everywhere, allowing one measurement to stand in for all. Option 0 is a misconception: chloride constitutes about 55% of dissolved material, meaning the other ions are collectively ~45% — not negligible. It is the *constancy of ratios*, not the dominance of chloride, that makes the calculation valid."
+  explanation: "Marcet's principle (constant proportions) holds because the residence times of major ions (millions of years for Na⁺ and Cl⁻) far exceed the ocean's mixing time (~1,000 years), so the ocean equilibrates its composition many times over. The ratio between Cl⁻ and total dissolved solids is therefore nearly constant everywhere, allowing one measurement to stand in for all. Option A is a misconception: chloride constitutes about 55% of dissolved material, meaning the other ions are collectively ~45% — not negligible. It is the *constancy of ratios*, not the dominance of chloride, that makes the calculation valid."
 
 - question: "When seawater in polar regions freezes to form sea ice, what happens to the dissolved ions?"
   type: multiple-choice
@@ -52,7 +52,7 @@ Work a constant-proportions calculation: chloride is about 55% of the dissolved 
     - "They precipitate as solid mineral crystals and sink to the seafloor during the freezing event"
     - "They are released as gas into the atmosphere as the water molecules change phase"
   answer: 1
-  explanation: "Ice crystal formation requires a pure water lattice; dissolved ions are geometrically and energetically incompatible with the crystal structure and are expelled during freezing — a process called brine rejection. The remaining liquid water becomes cold and hypersaline (dense brine), which sinks and contributes to deep water mass formation (e.g., Antarctic Bottom Water). Option 0 is the most common misconception and explains why melting old sea ice produces nearly fresh, drinkable water — the salt was rejected long ago."
+  explanation: "Ice crystal formation requires a pure water lattice; dissolved ions are geometrically and energetically incompatible with the crystal structure and are expelled during freezing — a process called brine rejection. The remaining liquid water becomes cold and hypersaline (dense brine), which sinks and contributes to deep water mass formation (e.g., Antarctic Bottom Water). Option A is the most common misconception. Brine rejection also explains why melting old sea ice produces nearly fresh, drinkable water — the salt was rejected long ago."
 
 - question: "Surface salinity tends to be highest in the subtropical gyres (around 20–30° latitude) and lower both at the equator and at high latitudes."
   type: true-false

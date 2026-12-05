@@ -43,7 +43,7 @@ Analyze and solve actual piping system problems using energy balance spreadsheet
     - "Equal velocities exist in both pipes because the same pressure gradient drives them both"
     - "Pipe A carries twice the flow of Pipe B to compensate for its higher resistance"
   answer: 1
-  explanation: "Parallel pipes share the same inlet and outlet nodes, so both experience identical upstream and downstream pressures. Energy compatibility therefore requires equal head loss across both: h_LA = h_LB. Since head loss scales with Q² (through Darcy-Weisbach), the lower-resistance Pipe B must carry more flow to achieve the same head loss. This is the defining feature of parallel flow: same ΔP, different Q. Option 0 describes series flow (same Q throughout a single path), which is the most common confusion. In parallel systems, flow splits — it is pressure that is shared, not flow rate."
+  explanation: "Parallel pipes share the same inlet and outlet nodes, so both experience identical upstream and downstream pressures. Energy compatibility therefore requires equal head loss across both: h_LA = h_LB. Since head loss scales with Q² (through Darcy-Weisbach), the lower-resistance Pipe B must carry more flow to achieve the same head loss. This is the defining feature of parallel flow: same ΔP, different Q. Option A describes series flow (same Q throughout a single path), which is the most common confusion. In parallel systems, flow splits — it is pressure that is shared, not flow rate."
 
 - question: "A pump is operating in a piping system. An engineer partially closes a throttle valve, adding resistance. How does this change the operating point?"
   type: multiple-choice
@@ -53,7 +53,7 @@ Analyze and solve actual piping system problems using energy balance spreadsheet
     - "The pump curve shifts left because the motor slows down under increased load"
     - "The operating point stays fixed because pumps deliver constant flow regardless of downstream resistance"
   answer: 0
-  explanation: "Closing a valve adds resistance, raising the system curve (more head required at every flow rate). The pump curve (head vs. flow, a hardware property) does not change. The new intersection of the unchanged pump curve and the raised system curve occurs at lower Q and higher H — less flow at greater pressure. Option 3 is the most dangerous misconception: pumps are not constant-flow devices. They deliver whatever flow the pump-system intersection dictates. Treating a pump as a constant-flow source is a common error that leads to incorrect system analysis."
+  explanation: "Closing a valve adds resistance, raising the system curve (more head required at every flow rate). The pump curve (head vs. flow, a hardware property) does not change. The new intersection of the unchanged pump curve and the raised system curve occurs at lower Q and higher H — less flow at greater pressure. Option D is the most dangerous misconception: pumps are not constant-flow devices. They deliver whatever flow the pump-system intersection dictates. Treating a pump as a constant-flow source is a common error that leads to incorrect system analysis."
 
 - question: "In a series pipe system, the volumetric flow rate Q is identical through every pipe segment, and the total head loss equals the sum of the individual pipe losses."
   type: true-false

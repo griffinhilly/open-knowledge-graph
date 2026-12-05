@@ -41,7 +41,7 @@ Write one reduction in full as a program that outputs program text. Given ⟨M, 
     - "It reduces L to itself, which is circular and proves nothing"
     - "It proves L is decidable by showing it can simulate the halting problem"
   answer: 1
-  explanation: "The function f maps halting-problem instances ⟨M, w⟩ to L-instances ⟨M'⟩, establishing H_TM ≤_m L. The iff holds: if M accepts w (⟨M,w⟩ ∈ H_TM), then M' accepts all strings, so ⟨M'⟩ ∈ L; if M does not accept w, M' accepts nothing, so ⟨M'⟩ ∉ L. Since H_TM is undecidable and H_TM ≤_m L, a decider for L would give a decider for H_TM — contradiction. The reduction arrow always points from the known-hard problem toward the problem you want to prove hard. Option 0 reverses the direction and proves nothing new."
+  explanation: "The function f maps halting-problem instances ⟨M, w⟩ to L-instances ⟨M'⟩, establishing H_TM ≤_m L. The iff holds: if M accepts w (⟨M,w⟩ ∈ H_TM), then M' accepts all strings, so ⟨M'⟩ ∈ L; if M does not accept w, M' accepts nothing, so ⟨M'⟩ ∉ L. Since H_TM is undecidable and H_TM ≤_m L, a decider for L would give a decider for H_TM — contradiction. The reduction arrow always points from the known-hard problem toward the problem you want to prove hard. Option A reverses the direction and proves nothing new."
 
 - question: "When constructing the reduction function f for H_TM ≤_m L, you need to build a new machine M' from the input ⟨M, w⟩. Which of the following correctly describes what f does?"
   type: multiple-choice
@@ -51,7 +51,7 @@ Write one reduction in full as a program that outputs program text. Given ⟨M, 
     - "f calls a subroutine that decides L on the input ⟨M, w⟩ and builds M' based on the result"
     - "f enumerates strings until it finds one that M accepts, then constructs M' to accept that string"
   answer: 1
-  explanation: "The reduction function must be total and computable — it must halt and produce output for every input. Option 0 fails because running M on w may loop forever, making f non-total and breaking the composition argument. Options 2 and 3 either beg the question (using an L-oracle) or are non-halting (enumeration may not terminate). The correct approach is purely mechanical: f examines ⟨M, w⟩ as strings and constructs a description of M' by writing a program that says 'simulate M on w, then behave accordingly.' This description is always a finite string producible in finite time."
+  explanation: "The reduction function must be total and computable — it must halt and produce output for every input. Option A fails because running M on w may loop forever, making f non-total and breaking the composition argument. Options C and D either beg the question (using an L-oracle) or are non-halting (enumeration may not terminate). The correct approach is purely mechanical: f examines ⟨M, w⟩ as strings and constructs a description of M' by writing a program that says 'simulate M on w, then behave accordingly.' This description is always a finite string producible in finite time."
 
 - question: "In a many-one reduction from A to B, the reduction function f must be both total (halt on every input) and computable (implementable by a Turing machine)."
   type: true-false

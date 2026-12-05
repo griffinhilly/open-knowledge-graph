@@ -55,7 +55,7 @@ Start by becoming fluent with operator algebra and bra-ket notation before apply
   type: multiple-choice
   options: ["The value of Ô at the position where |ψ|² is largest", "The integral of ψ*Ôψ over all space", "The eigenvalue of Ô corresponding to ψ", "The maximum value of ψ across all space"]
   answer: 1
-  explanation: "The expectation value ⟨Ô⟩ = ∫ψ*Ôψ dτ is the quantum mechanical average — what you would measure on average over many identical experiments. Option 3 (eigenvalue) is only correct when ψ happens to be an eigenstate of Ô; in general, ψ can be a superposition of many eigenstates."
+  explanation: "The expectation value ⟨Ô⟩ = ∫ψ*Ôψ dτ is the quantum mechanical average — what you would measure on average over many identical experiments. Option C (eigenvalue) is only correct when ψ happens to be an eigenstate of Ô; in general, ψ can be a superposition of many eigenstates."
 
 - question: "The wavefunction ψ for an electron directly gives the probability of finding the electron at a given point in space."
   type: true-false

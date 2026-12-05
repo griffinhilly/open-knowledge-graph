@@ -47,7 +47,7 @@ Use Newman projections to identify the anti-periplanar conformer required for E2
     - "More E2 product with the less substituted (Hofmann) alkene, because t-BuOK's bulk prevents it from accessing the more hindered beta hydrogens"
     - "No change; the identity of the leaving group, not the base, determines the E2/SN2 ratio"
   answer: 2
-  explanation: "t-BuOK is bulky and a poor nucleophile — it cannot easily perform the backside attack required for SN2. It functions instead as a base. Its steric bulk also steers it to the less hindered beta hydrogen, giving the Hofmann (less substituted) alkene rather than the Zaitsev product. The critical misconception in option 0 is that base strength and nucleophilicity are distinct properties. t-BuOK is a strong base and a weak nucleophile, and that combination predictably shifts reactions toward elimination."
+  explanation: "t-BuOK is bulky and a poor nucleophile — it cannot easily perform the backside attack required for SN2. It functions instead as a base. Its steric bulk also steers it to the less hindered beta hydrogen, giving the Hofmann (less substituted) alkene rather than the Zaitsev product. The critical misconception in option A is that base strength and nucleophilicity are the same property; they are distinct. t-BuOK is a strong base and a weak nucleophile, and that combination predictably shifts reactions toward elimination."
 
 - question: "In a cyclohexane ring system, the leaving group currently occupies an equatorial position. A student attempts E2 elimination. What must occur first?"
   type: multiple-choice
@@ -57,7 +57,7 @@ Use Newman projections to identify the anti-periplanar conformer required for E2
     - "A sufficiently strong base can force E2 regardless of geometry by providing enough activation energy to overcome the geometric constraint"
     - "The leaving group must first ionize to form a planar carbocation before elimination can occur"
   answer: 0
-  explanation: "E2 requires the leaving group and abstracted hydrogen to be anti-periplanar (180°). In cyclohexane, this geometry is only achievable when both substituents are axial and on opposite faces of the ring (trans-diaxial). An equatorial leaving group cannot achieve this without a ring flip. If the ring flip is unfavorable (e.g., it places a large substituent axially), E2 can be significantly hindered. Options 1 and 2 misunderstand the mechanism: E2 is a strict geometric requirement, not a threshold to overcome with more energy."
+  explanation: "E2 requires the leaving group and abstracted hydrogen to be anti-periplanar (180°). In cyclohexane, this geometry is only achievable when both substituents are axial and on opposite faces of the ring (trans-diaxial). An equatorial leaving group cannot achieve this without a ring flip. If the ring flip is unfavorable (e.g., it places a large substituent axially), E2 can be significantly hindered. Options B and C misunderstand the mechanism: E2 is a strict geometric requirement, not a threshold to overcome with more energy."
 
 - question: "The anti-periplanar requirement in E2 elimination means the beta hydrogen and the leaving group must be positioned on the same face of the molecule, close together so the base can remove them simultaneously."
   type: true-false

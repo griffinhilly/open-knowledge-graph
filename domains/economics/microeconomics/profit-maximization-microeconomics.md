@@ -53,7 +53,7 @@ First demonstrate MR = MC numerically using a table of revenues and costs, then 
   type: multiple-choice
   options: ["Reduce output, since costs are rising", "Hold output steady, since MR > MC already means it is profitable", "Increase output, since each additional unit adds more revenue than cost", "Set output where marginal revenue equals zero"]
   answer: 2
-  explanation: "When MR > MC, producing one more unit adds more to revenue than to cost, so profit increases. The firm should expand until MR = MC. Option 3 (MR = 0) maximizes total revenue, not profit — a common confusion. Stopping at the current output leaves money on the table."
+  explanation: "When MR > MC, producing one more unit adds more to revenue than to cost, so profit increases. The firm should expand until MR = MC. Option D (MR = 0) maximizes total revenue, not profit — a common confusion. Stopping at the current output leaves money on the table."
 
 - question: "A firm earning zero economic profit is failing to cover its costs and should consider shutting down."
   type: true-false

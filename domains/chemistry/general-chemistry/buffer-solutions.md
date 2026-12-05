@@ -48,7 +48,7 @@ Prepare buffer problems in two steps: first use stoichiometry to determine how a
     - "pH decreases because dilution shifts the acid-base equilibrium toward greater dissociation of HA"
     - "Both pH and capacity remain exactly the same because a buffer resists all changes, including dilution with water"
   answer: 1
-  explanation: "Henderson-Hasselbalch shows pH depends on the logarithm of [A⁻]/[HA]. Diluting both components by the same factor leaves their ratio unchanged, so the log term is unchanged and pH barely moves. Buffer capacity, however, depends on the total moles of conjugate pair available to absorb acid or base — with half as many moles, the buffer exhausts faster. Dilution preserves pH but reduces capacity. Option 3 is the dangerous misconception: buffers resist pH changes from added acid or base, not changes in the number of available moles."
+  explanation: "Henderson-Hasselbalch shows pH depends on the logarithm of [A⁻]/[HA]. Diluting both components by the same factor leaves their ratio unchanged, so the log term is unchanged and pH barely moves. Buffer capacity, however, depends on the total moles of conjugate pair available to absorb acid or base — with half as many moles, the buffer exhausts faster. Dilution preserves pH but reduces capacity. Option D is the dangerous misconception: buffers resist pH changes from added acid or base, not changes in the number of available moles."
 
 - question: "When a small amount of hydrochloric acid is added to a buffer containing acetic acid (HA) and acetate (A⁻), what prevents the pH from dropping sharply?"
   type: multiple-choice
@@ -58,7 +58,7 @@ Prepare buffer problems in two steps: first use stoichiometry to determine how a
     - "The acetate (A⁻) reacts with the added H⁺ to form acetic acid (HA), neutralizing the free proton before it can lower pH"
     - "Both HA and A⁻ react proportionally with H⁺, maintaining the ratio between them"
   answer: 2
-  explanation: "The acetate ion is the basic component of the buffer. When H⁺ is added, A⁻ captures it: A⁻ + H⁺ → HA. This converts one buffer component into the other without allowing free H⁺ to accumulate. The ratio [A⁻]/[HA] shifts slightly (less A⁻, more HA), which nudges pH slightly per Henderson-Hasselbalch — but the change is far smaller than adding H⁺ to pure water. Option 0 is wrong because HA does not react with additional H⁺; it is the A⁻ (conjugate base) that acts as the proton acceptor."
+  explanation: "The acetate ion is the basic component of the buffer. When H⁺ is added, A⁻ captures it: A⁻ + H⁺ → HA. This converts one buffer component into the other without allowing free H⁺ to accumulate. The ratio [A⁻]/[HA] shifts slightly (less A⁻, more HA), which nudges pH slightly per Henderson-Hasselbalch — but the change is far smaller than adding H⁺ to pure water. Option A is wrong because HA does not react with additional H⁺; it is the A⁻ (conjugate base) that acts as the proton acceptor."
 
 - question: "A buffer solution can resist any amount of added acid or base indefinitely, as long as the solution's pH stays within one unit of the pKa."
   type: true-false

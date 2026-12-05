@@ -44,7 +44,7 @@ Measure pressure drop in laminar flow through tubes of different diameters and l
     - "It decreases by a factor of 4, because Q scales with the cross-sectional area R²"
     - "It decreases by a factor of 8, because Q scales with volume (R³)"
   answer: 0
-  explanation: "The Hagen-Poiseuille equation states Q = πR⁴ΔP/(8μL). Flow rate depends on the FOURTH power of radius. Halving R gives Q_new = Q_old × (R/2)⁴/R⁴ = Q_old/16. This extreme sensitivity is why even modest deposits dramatically reduce flow. Options 1–3 reflect intuitions from 2D area or 3D volume scaling — neither applies here. The R⁴ dependence is the single most important practical implication of Hagen-Poiseuille."
+  explanation: "The Hagen-Poiseuille equation states Q = πR⁴ΔP/(8μL). Flow rate depends on the FOURTH power of radius. Halving R gives Q_new = Q_old × (R/2)⁴/R⁴ = Q_old/16. This extreme sensitivity is why even modest deposits dramatically reduce flow. Options B–D reflect intuitions from 2D area or 3D volume scaling — neither applies here. The R⁴ dependence is the single most important practical implication of Hagen-Poiseuille."
 
 - question: "An engineer compares two laminar flow systems: one with smooth glass tubing, one with rough steel pipes where roughness elements protrude about 5% of the pipe radius. Both have the same diameter, length, fluid, and pressure drop. Which system delivers greater flow rate?"
   type: multiple-choice

@@ -45,7 +45,7 @@ Draw two production curves for one farm: output against fertilizer for a traditi
     - "No adoption, because subsistence farmers in developing countries typically resist new seed varieties"
     - "Large gains only in the first year, after which soil depletion erases the benefits"
   answer: 0
-  explanation: "This is the complementarity problem: technology and infrastructure must co-exist. High-yield varieties respond dramatically better to fertilizer and water — but without fertilizer markets, irrigation, roads to sell the surplus, and credit to buy inputs, the seeds underperform. The Green Revolution succeeded precisely where these complements existed. Distributing seeds alone replicates only the most visible component of a system that only works as a whole. Option 1 (genetic improvements work independently) is the misconception this question targets."
+  explanation: "This is the complementarity problem: technology and infrastructure must co-exist. High-yield varieties respond dramatically better to fertilizer and water — but without fertilizer markets, irrigation, roads to sell the surplus, and credit to buy inputs, the seeds underperform. The Green Revolution succeeded precisely where these complements existed. Distributing seeds alone replicates only the most visible component of a system that only works as a whole. Option B (genetic improvements work independently) is the misconception this question targets."
 
 - question: "The Green Revolution increased agricultural yields primarily by:"
   type: multiple-choice

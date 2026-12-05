@@ -43,7 +43,7 @@ Illustrate each motive with concrete examples. Show how total money demand combi
     - "It stays the same — speculative demand depends on income, not interest rates"
     - "It increases — people want to hold cash to deploy it when rates eventually fall"
   answer: 1
-  explanation: "When rates rise, bonds become more attractive relative to money: they offer high current yield and, if rates are expected to stabilize or fall, prospective capital gains as bond prices recover. Money earns nothing, so the opportunity cost of holding money rises with the interest rate. Speculative demand for money therefore falls as rates rise — this is the downward-sloping liquidity preference curve. Option 3 sounds plausible but is incorrect: if rates have risen and are expected to fall, you want to hold bonds (to capture both yield and capital gain) not money."
+  explanation: "When rates rise, bonds become more attractive relative to money: they offer high current yield and, if rates are expected to stabilize or fall, prospective capital gains as bond prices recover. Money earns nothing, so the opportunity cost of holding money rises with the interest rate. Speculative demand for money therefore falls as rates rise — this is the downward-sloping liquidity preference curve. Option D sounds plausible but is incorrect: if rates have risen and are expected to fall, you want to hold bonds (to capture both yield and capital gain) not money."
 
 - question: "A business keeps a buffer of cash on hand specifically to cover unexpected equipment repairs and emergency expenses. This best illustrates which Keynesian motive?"
   type: multiple-choice

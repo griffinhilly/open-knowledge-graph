@@ -49,7 +49,7 @@ Master the hybrid-π small-signal model. For each configuration, systematically 
     - "Common-base, because its low input impedance matches the microphone's high output impedance"
     - "Common-emitter with a large bypass capacitor to eliminate the impedance mismatch"
   answer: 1
-  explanation: "This is the emitter follower's defining use case: impedance transformation without inversion. Its input impedance (~(β+1)×R_E) is very high and does not load the source. Its output impedance (~1/g_m, typically tens of ohms) is very low and can drive a 50 Ω cable with minimal voltage drop. Voltage gain is ≈1, preserving signal amplitude. The common-emitter (option 0) has only moderate input impedance and would still load the microphone; it also inverts phase unnecessarily for this application."
+  explanation: "This is the emitter follower's defining use case: impedance transformation without inversion. Its input impedance (~(β+1)×R_E) is very high and does not load the source. Its output impedance (~1/g_m, typically tens of ohms) is very low and can drive a 50 Ω cable with minimal voltage drop. Voltage gain is ≈1, preserving signal amplitude. The common-emitter (option A) has only moderate input impedance and would still load the microphone; it also inverts phase unnecessarily for this application."
 
 - question: "In a common-emitter amplifier, the emitter resistor R_E is present but not bypassed with a capacitor. Compared to a fully bypassed version, what happens to the voltage gain?"
   type: multiple-choice
@@ -59,7 +59,7 @@ Master the hybrid-π small-signal model. For each configuration, systematically 
     - "Voltage gain is unaffected because R_E only influences DC bias, not AC signals"
     - "Voltage gain increases because un-bypassed R_E raises input impedance, drawing more signal current into the base"
   answer: 1
-  explanation: "When the emitter resistor is un-bypassed, it appears in the small-signal equivalent: A_v ≈ −g_m·R_C / (1 + g_m·R_E) ≈ −R_C/R_E when g_m·R_E >> 1. This can reduce gain from hundreds (bypassed) to single digits (un-bypassed). Option 2 reflects the most common error — R_E sees AC signal current through the emitter, so it absolutely affects AC gain. Shorting R_E with a bypass capacitor removes it from the AC path while preserving its DC biasing role."
+  explanation: "When the emitter resistor is un-bypassed, it appears in the small-signal equivalent: A_v ≈ −g_m·R_C / (1 + g_m·R_E) ≈ −R_C/R_E when g_m·R_E >> 1. This can reduce gain from hundreds (bypassed) to single digits (un-bypassed). Option C reflects the most common error — R_E sees AC signal current through the emitter, so it absolutely affects AC gain. Shorting R_E with a bypass capacitor removes it from the AC path while preserving its DC biasing role."
 
 - question: "The common-collector amplifier is rarely useful in practice because its voltage gain is less than 1 and it provides no voltage amplification."
   type: true-false

@@ -39,7 +39,7 @@ fMRI shows where thoughts are—it shows where blood flows. EEG shows everything
     - "fMRI, because the BOLD signal is directly proportional to neural firing rate"
     - "EEG, because it records individual action potentials from single cortical neurons"
   answer: 1
-  explanation: "fMRI's BOLD signal peaks approximately 5–6 seconds after neural activity — orders of magnitude too slow to capture 50 ms responses. EEG captures summed postsynaptic potentials with millisecond resolution, making it the correct tool for studying response timing. Option 3 is also wrong: EEG does not record individual action potentials (too brief, too deep) but rather summated synaptic currents from thousands of synchronously active neurons. Option 2 is wrong about fMRI's measurement basis — BOLD reflects metabolic demand, not directly firing rate."
+  explanation: "fMRI's BOLD signal peaks approximately 5–6 seconds after neural activity — orders of magnitude too slow to capture 50 ms responses. EEG captures summed postsynaptic potentials with millisecond resolution, making it the correct tool for studying response timing. Option D is also wrong: EEG does not record individual action potentials (too brief, too deep) but rather summated synaptic currents from thousands of synchronously active neurons. Option C is wrong about fMRI's measurement basis — BOLD reflects metabolic demand, not directly firing rate."
 
 - question: "A brain region shows elevated BOLD signal during a spatial navigation task. What does this most directly indicate?"
   type: multiple-choice
@@ -49,7 +49,7 @@ fMRI shows where thoughts are—it shows where blood flows. EEG shows everything
     - "That there is increased local blood flow and oxygenation reflecting greater metabolic demand in that region"
     - "That the region is uniquely and exclusively responsible for spatial navigation"
   answer: 2
-  explanation: "BOLD signal measures hemodynamic response — increased blood flow and blood oxygenation — which is an indirect proxy for metabolic demand. It does not directly measure neural firing (option 1), does not imply that region fires faster than all others (other regions may be active without being the experimental contrast), and does not support exclusivity claims about function (option 3). The inferential gap from 'elevated BOLD' to 'this region computes spatial navigation' requires careful experimental design, appropriate baseline contrasts, and statistical rigor — it cannot be read directly from the signal."
+  explanation: "BOLD signal measures hemodynamic response — increased blood flow and blood oxygenation — which is an indirect proxy for metabolic demand. It does not directly measure neural firing (option B), does not imply that region fires faster than all others (other regions may be active without being the experimental contrast), and does not support exclusivity claims about function (option D). The inferential gap from 'elevated BOLD' to 'this region computes spatial navigation' requires careful experimental design, appropriate baseline contrasts, and statistical rigor — it cannot be read directly from the signal."
 
 - question: "EEG has excellent temporal resolution because it directly records action potentials from individual neurons near the surface of the cortex."
   type: true-false

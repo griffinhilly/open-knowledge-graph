@@ -44,7 +44,7 @@ Start with a slab estimate for a sedimentary basin: Δg = 2πGΔρh, about 0.042
     - "Gravity measurements are not sufficiently precise to distinguish between different basin depths"
     - "Gravity inversion only works when the basin is flat; irregular basement topography always causes non-uniqueness"
   answer: 1
-  explanation: "This is a fundamental mathematical property of potential field inversion, not a data-quality problem. The surface gravity field is the integral of the 3D density distribution — many different distributions can produce the same integral. Infinite thin-sheet models, finite thick-body models, and everything in between can match the same gravity data. Options 0 and 2 attribute the problem to insufficient data when the issue is inherent ill-posedness: even perfect, infinitely dense gravity measurements cannot uniquely resolve the 3D density structure."
+  explanation: "This is a fundamental mathematical property of potential field inversion, not a data-quality problem. The surface gravity field is the integral of the 3D density distribution — many different distributions can produce the same integral. Infinite thin-sheet models, finite thick-body models, and everything in between can match the same gravity data. Options A and C attribute the problem to insufficient data when the issue is inherent ill-posedness: even perfect, infinitely dense gravity measurements cannot uniquely resolve the 3D density structure."
 
 - question: "In a petrophysically coupled joint inversion, the velocity-density relationship breaks down in a gas-saturated reservoir. What is the likely consequence?"
   type: multiple-choice
@@ -54,7 +54,7 @@ Start with a slab estimate for a sedimentary basin: Δg = 2πGΔρh, about 0.042
     - "Structural coupling would exhibit the same failure, since it also depends on the velocity-density relationship"
     - "Gas saturation increases both velocity and density proportionally, so the standard relationship still holds in this case"
   answer: 1
-  explanation: "Gas dramatically reduces seismic velocity by lowering the bulk modulus of the rock, while having relatively little effect on density. If the inversion enforces a standard empirical relationship (like Gardner's relation) that predicts density from velocity, it will infer anomalously low density from the anomalously low velocity — mischaracterizing the reservoir. This is a known limitation of petrophysically coupled inversion. Structural coupling (option 2) is unaffected because it makes no assumption about the velocity-density relationship; it only requires structural boundaries to coincide in both models."
+  explanation: "Gas dramatically reduces seismic velocity by lowering the bulk modulus of the rock, while having relatively little effect on density. If the inversion enforces a standard empirical relationship (like Gardner's relation) that predicts density from velocity, it will infer anomalously low density from the anomalously low velocity — mischaracterizing the reservoir. This is a known limitation of petrophysically coupled inversion. Structural coupling (option C) is unaffected because it makes no assumption about the velocity-density relationship; it only requires structural boundaries to coincide in both models."
 
 - question: "Joint inversion reduces model non-uniqueness by requiring the subsurface model to simultaneously satisfy two datasets that each respond to different physical properties."
   type: true-false

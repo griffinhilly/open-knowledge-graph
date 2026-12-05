@@ -40,7 +40,7 @@ Write a five-line Bison grammar, `exp: exp '+' exp | exp '*' exp | NUM;`, and ru
     - "Rewrite the recursive descent functions that handle expression parsing"
     - "Update the FIRST and FOLLOW sets manually and patch the parser source code directly"
   answer: 0
-  explanation: "The core value of parser generators is maintainability: grammar changes require modifying the declarative specification file and regenerating — the tool handles table recomputation automatically. Options 2 and 4 describe what parser generators exist to avoid. Option 3 describes hand-written recursive descent, which is a different approach altogether."
+  explanation: "The core value of parser generators is maintainability: grammar changes require modifying the declarative specification file and regenerating — the tool handles table recomputation automatically. Options B and D describe what parser generators exist to avoid. Option C describes hand-written recursive descent, which is a different approach altogether."
 
 - question: "During parser generation, Bison reports a shift-reduce conflict. What does this indicate, and what are valid responses?"
   type: multiple-choice

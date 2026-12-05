@@ -46,7 +46,7 @@ Draw conjugation as a four-panel strip: pilus contact, retraction into a mating 
     - "Only cells that directly contacted the original donor become F+; newly converted cells cannot yet conjugate"
     - "The original donor loses its F plasmid after the first transfer and becomes F−"
   answer: 1
-  explanation: "The key is that conjugation transfers a COPY of the F plasmid — the donor retains its own copy. This means the donor cell can conjugate repeatedly, and more importantly, every new F+ recipient becomes a donor capable of spreading the plasmid further. The spread is exponential: one becomes two donors, two become four, and so on. Option 2 reflects the misconception that newly converted cells need time before they can conjugate — in fact, they can conjugate immediately once they carry the F plasmid. Option 3 also misunderstands rolling circle replication."
+  explanation: "The key is that conjugation transfers a COPY of the F plasmid — the donor retains its own copy. This means the donor cell can conjugate repeatedly, and more importantly, every new F+ recipient becomes a donor capable of spreading the plasmid further. The spread is exponential: one becomes two donors, two become four, and so on. Option C reflects the misconception that newly converted cells need time before they can conjugate — in fact, they can conjugate immediately once they carry the F plasmid. Option D also misunderstands rolling circle replication."
 
 - question: "After a successful conjugation event, what happens to the F plasmid in the original donor cell?"
   type: multiple-choice
@@ -56,7 +56,7 @@ Draw conjugation as a four-panel strip: pilus contact, retraction into a mating 
     - "It is maintained intact — rolling circle replication synthesizes a new complementary strand in the donor as the other strand is transferred"
     - "It integrates into the chromosome — the donor becomes an Hfr strain after every transfer"
   answer: 2
-  explanation: "Rolling circle replication is the mechanism that makes conjugation so powerful. One strand of the F plasmid is nicked at oriT and fed into the recipient, while the donor simultaneously synthesizes a replacement strand. Both cells end up with a complete double-stranded F plasmid. The donor loses nothing permanently. This is fundamentally different from chromosomal transfer in Hfr strains, and the 'halving' in option 1 confuses strand transfer with molecular splitting."
+  explanation: "Rolling circle replication is the mechanism that makes conjugation so powerful. One strand of the F plasmid is nicked at oriT and fed into the recipient, while the donor simultaneously synthesizes a replacement strand. Both cells end up with a complete double-stranded F plasmid. The donor loses nothing permanently. This is fundamentally different from chromosomal transfer in Hfr strains, and the 'halving' in option B confuses strand transfer with molecular splitting."
 
 - question: "A single conjugation event involving an R (resistance) plasmid can simultaneously confer resistance to multiple antibiotics in the recipient cell."
   type: true-false

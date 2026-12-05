@@ -44,7 +44,7 @@ Tie two, three and four balloons together at their knots and watch them settle i
     - "Electron pair geometry: tetrahedral; Molecular geometry: tetrahedral"
     - "Electron pair geometry: trigonal pyramidal; Molecular geometry: tetrahedral"
   answer: 1
-  explanation: "4 electron groups (3 bonding + 1 lone pair) produce a tetrahedral electron pair geometry. But molecular geometry describes only where the atoms are — the lone pair is invisible in the shape name. With 3 bonded atoms arranged around a central atom with one lone pair pushing down, you get a tripod-like structure — trigonal pyramidal. Ammonia (NH₃) is the classic example. Option 2 (tetrahedral molecular geometry) is wrong because molecular geometry cannot include the lone pair in its shape description."
+  explanation: "4 electron groups (3 bonding + 1 lone pair) produce a tetrahedral electron pair geometry. But molecular geometry describes only where the atoms are — the lone pair is invisible in the shape name. With 3 bonded atoms arranged around a central atom with one lone pair pushing down, you get a tripod-like structure — trigonal pyramidal. Ammonia (NH₃) is the classic example. Option C (tetrahedral molecular geometry) is wrong because molecular geometry cannot include the lone pair in its shape description."
 
 - question: "Water has a bond angle of approximately 104.5° rather than the ideal tetrahedral 109.5°. What best explains this compression?"
   type: multiple-choice
@@ -54,7 +54,7 @@ Tie two, three and four balloons together at their knots and watch them settle i
     - "The two lone pairs repel the bonding pairs more strongly than bonding pairs repel each other, pushing the H–O–H angle inward"
     - "Water's geometry is trigonal planar, which has a smaller ideal angle than tetrahedral"
   answer: 2
-  explanation: "The repulsion hierarchy is: lone pair–lone pair > lone pair–bonding pair > bonding pair–bonding pair. Lone pairs spread out more than bonding pairs because they are held by only one nucleus rather than pinned between two atoms. In water, two lone pairs squeeze the two O–H bonding pairs closer together, compressing the angle from the ideal 109.5° to ~104.5°. Option 0 misidentifies the cause — the tetrahedral electron pair geometry is set by all 4 groups; the compression comes from the lone pair's stronger repulsion."
+  explanation: "The repulsion hierarchy is: lone pair–lone pair > lone pair–bonding pair > bonding pair–bonding pair. Lone pairs spread out more than bonding pairs because they are held by only one nucleus rather than pinned between two atoms. In water, two lone pairs squeeze the two O–H bonding pairs closer together, compressing the angle from the ideal 109.5° to ~104.5°. Option A misidentifies the cause — the tetrahedral electron pair geometry is set by all 4 groups; the compression comes from the lone pair's stronger repulsion."
 
 - question: "Water and methane both have 4 electron groups around their central atom, but they have different molecular geometries."
   type: true-false

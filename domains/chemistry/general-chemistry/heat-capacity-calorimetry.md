@@ -40,7 +40,7 @@ Solve calorimetry problems by setting q(lost) = −q(gained) and solving for the
     - "Both reach the same final temperature because they received identical amounts of energy"
     - "Iron, because metals conduct heat more efficiently than liquids"
   answer: 1
-  explanation: "From q = mcΔT, rearranging gives ΔT = q/(mc). With identical q and m, the sample with the smaller specific heat c shows a larger temperature increase. Iron's specific heat is about nine times smaller than water's, so iron's temperature rises roughly nine times more for the same energy input. This is why a metal pan handle becomes dangerously hot while the water inside barely warms — and why water is such an effective coolant. Option 3 confuses thermal conductivity (how fast heat moves through a material) with specific heat (how much energy is needed per degree of temperature change)."
+  explanation: "From q = mcΔT, rearranging gives ΔT = q/(mc). With identical q and m, the sample with the smaller specific heat c shows a larger temperature increase. Iron's specific heat is about nine times smaller than water's, so iron's temperature rises roughly nine times more for the same energy input. This is why a metal pan handle becomes dangerously hot while the water inside barely warms — and why water is such an effective coolant. Option D confuses thermal conductivity (how fast heat moves through a material) with specific heat (how much energy is needed per degree of temperature change)."
 
 - question: "A chemist burns a sample inside a sealed, rigid steel vessel submerged in a water bath and measures a temperature rise of 3.5°C. The calorimeter constant is 5.0 kJ/°C. What thermodynamic quantity does this experiment directly measure?"
   type: multiple-choice

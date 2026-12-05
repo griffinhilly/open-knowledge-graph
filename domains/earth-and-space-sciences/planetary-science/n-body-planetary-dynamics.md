@@ -56,7 +56,7 @@ Code a star and one planet twice, once with forward Euler and once with a leapfr
     - "The fundamental chaotic nature of gravitational N-body dynamics, where tiny initial differences amplify exponentially"
     - "An unrealistically large perturbation — one millimeter exceeds measurement uncertainty for real planets"
   answer: 2
-  explanation: "Chaotic dynamics — not numerical error — is the correct interpretation. Chaos means that the system's sensitivity to initial conditions is intrinsic to the differential equations governing it, not a property of the numerical method. Even a perfect integrator (if one existed) would show divergence, because the underlying gravitational N-body system has a positive Lyapunov exponent: small differences in initial conditions grow exponentially with time. Options 0 and 1 attribute the divergence to numerical artifacts, which misunderstands the physics."
+  explanation: "Chaotic dynamics — not numerical error — is the correct interpretation. Chaos means that the system's sensitivity to initial conditions is intrinsic to the differential equations governing it, not a property of the numerical method. Even a perfect integrator (if one existed) would show divergence, because the underlying gravitational N-body system has a positive Lyapunov exponent: small differences in initial conditions grow exponentially with time. Options A and B attribute the divergence to numerical artifacts, which misunderstands the physics."
 
 - question: "Why do planetary dynamicists run hundreds of N-body simulations with slightly varied initial conditions rather than one very long, high-precision simulation?"
   type: multiple-choice

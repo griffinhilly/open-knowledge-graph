@@ -55,7 +55,7 @@ Build a 4-level typographic scale (headline, subhead, body, caption) using a mod
     - "Multiple typefaces create visual noise rather than demonstrating skill; professionals typically use one or two"
     - "The hierarchy levels will be indistinguishable from each other"
   answer: 2
-  explanation: "Professional typographic design typically uses one or two typefaces throughout a project. Using many faces signals design inexperience, not sophistication — each new typeface introduces a competing visual personality that overwhelms the content. Hierarchy is achieved through variation *within* a limited typeface set (weight, size, spacing, color), not by multiplying typefaces. Option 3 is the opposite of the real problem: too many typefaces makes each level feel *different*, not the same — the problem is incoherence, not indistinguishability."
+  explanation: "Professional typographic design typically uses one or two typefaces throughout a project. Using many faces signals design inexperience, not sophistication — each new typeface introduces a competing visual personality that overwhelms the content. Hierarchy is achieved through variation *within* a limited typeface set (weight, size, spacing, color), not by multiplying typefaces. Option D is the opposite of the real problem: too many typefaces makes each level feel *different*, not the same — the problem is incoherence, not indistinguishability."
 
 - question: "A designer pairs two geometric sans-serif typefaces — one for headlines, one for body text. Readers report the design feels 'somehow off' but can't explain why. What best describes the problem?"
   type: multiple-choice
@@ -65,7 +65,7 @@ Build a 4-level typographic scale (headline, subhead, body, caption) using a mod
     - "Geometric sans-serifs should never be used in body text"
     - "Headlines always require a serif typeface"
   answer: 1
-  explanation: "The 'too similar' pairing is the most common type-pairing mistake. When two faces share the same classification (both geometric sans-serifs), the reader senses something is different but can't articulate what — which reads as inconsistency rather than intentional contrast. Effective pairing requires clear differentiation, typically across classifications (serif + sans, geometric + humanist). The goal is contrast with kinship: different enough to clearly signal different roles, similar enough to feel coherent. Options 2 and 3 state non-rules — both serifs and sans-serifs work in both positions."
+  explanation: "The 'too similar' pairing is the most common type-pairing mistake. When two faces share the same classification (both geometric sans-serifs), the reader senses something is different but can't articulate what — which reads as inconsistency rather than intentional contrast. Effective pairing requires clear differentiation, typically across classifications (serif + sans, geometric + humanist). The goal is contrast with kinship: different enough to clearly signal different roles, similar enough to feel coherent. Options C and D state non-rules — both serifs and sans-serifs work in both positions."
 
 - question: "In a typographic hierarchy, increasing font size is the most reliable way to differentiate adjacent levels such as subhead and body text."
   type: true-false

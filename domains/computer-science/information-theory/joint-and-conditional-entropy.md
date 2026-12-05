@@ -47,7 +47,7 @@ Write a small joint probability table, such as 2 x 3, and compute every quantity
     - "H(X,Y) = max(H(X), H(Y))"
     - "H(Y|X) = 0 because knowing X fully determines Y"
   answer: 1
-  explanation: "When X and Y are independent, knowing X tells you nothing about Y, so H(Y|X) = H(Y). The chain rule then gives H(X,Y) = H(X) + H(Y|X) = H(X) + H(Y). Joint entropy is additive for independent variables. Option 3 (H(Y|X) = 0) describes the opposite extreme: perfect dependence, where X completely determines Y."
+  explanation: "When X and Y are independent, knowing X tells you nothing about Y, so H(Y|X) = H(Y). The chain rule then gives H(X,Y) = H(X) + H(Y|X) = H(X) + H(Y). Joint entropy is additive for independent variables. Option D (H(Y|X) = 0) describes the opposite extreme: perfect dependence, where X completely determines Y."
 
 - question: "A dataset contains patient records with variables Disease (D) and Symptom (S). A researcher finds H(S|D) = 0.2 bits and H(S) = 3.1 bits. What does this tell you?"
   type: multiple-choice

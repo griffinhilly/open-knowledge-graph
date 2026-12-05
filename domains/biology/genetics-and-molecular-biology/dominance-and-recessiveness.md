@@ -46,7 +46,7 @@ Work through test cross problems to determine unknown genotypes. Connect dominan
     - "Cross with a homozygous recessive (tt) plant; if all offspring are tall, the original is definitively TT"
     - "Self-fertilize; a 3:1 ratio proves the original was Tt"
   answer: 1
-  explanation: "The test cross — mating an unknown genotype with the homozygous recessive (tt) — is the definitive tool. A Tt × tt cross yields 50% Tt (tall) and 50% tt (short); any short offspring prove the unknown parent contributed a t allele, confirming Tt. Option 2 is incomplete: all-tall offspring from a test cross make TT probable but not certain with small samples (by chance, a Tt × tt cross could produce all tall offspring). Option 0 is insufficient because crossing two tall plants (both possibly Tt) might yield 0 short offspring by chance."
+  explanation: "The test cross — mating an unknown genotype with the homozygous recessive (tt) — is the definitive tool. A Tt × tt cross yields 50% Tt (tall) and 50% tt (short); any short offspring prove the unknown parent contributed a t allele, confirming Tt. Option C is incomplete: all-tall offspring from a test cross make TT probable but not certain with small samples (by chance, a Tt × tt cross could produce all tall offspring). Option A is insufficient because crossing two tall plants (both possibly Tt) might yield 0 short offspring by chance."
 
 - question: "A geneticist discovers a new dominant disorder and says: 'This allele must be common in the population since dominant alleles always spread quickly.' Why is this reasoning flawed?"
   type: multiple-choice

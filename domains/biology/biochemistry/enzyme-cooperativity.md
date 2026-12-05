@@ -45,7 +45,7 @@ Use the Hill equation to find how much [S] must rise to take an enzyme from 10% 
     - "Enzyme A — a Hill coefficient of 1.0 means it responds at all substrate concentrations, giving better coverage"
     - "Enzyme B — a higher Hill coefficient means it has more binding sites, increasing total catalytic capacity"
   answer: 1
-  explanation: "A Hill coefficient of 1.0 means simple hyperbolic (Michaelis-Menten) kinetics — gradual increase with substrate concentration. A Hill coefficient of 2.8 produces a sigmoidal curve, meaning the enzyme switches rapidly from near-inactive to near-fully-active over a narrow concentration range. This switch-like behavior is ideal for threshold responses. Option 3 is the critical misconception to avoid: the Hill coefficient is NOT the number of binding sites. It measures apparent cooperativity. Hemoglobin has 4 binding sites but a Hill coefficient of only ~2.8."
+  explanation: "A Hill coefficient of 1.0 means simple hyperbolic (Michaelis-Menten) kinetics — gradual increase with substrate concentration. A Hill coefficient of 2.8 produces a sigmoidal curve, meaning the enzyme switches rapidly from near-inactive to near-fully-active over a narrow concentration range. This switch-like behavior is ideal for threshold responses. Option D is the critical misconception to avoid: the Hill coefficient is NOT the number of binding sites. It measures apparent cooperativity. Hemoglobin has 4 binding sites but a Hill coefficient of only ~2.8."
 
 - question: "Hemoglobin has four oxygen-binding subunits. If there were no cooperativity between subunits, its oxygen-binding curve would be:"
   type: multiple-choice

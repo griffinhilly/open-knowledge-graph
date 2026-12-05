@@ -47,7 +47,7 @@ Diagram the pre-mRNA and trace each processing event in order. Work through an e
     - "Poly-A tail length variation changes mRNA stability and therefore the relative abundance of each protein"
     - "RNA editing changes specific nucleotides after transcription, generating extensive sequence diversity"
   answer: 1
-  explanation: "Alternative splicing is the dominant mechanism. Over 90% of human multi-exon genes undergo alternative splicing, and combinatorial inclusion or exclusion of exons can generate dozens or hundreds of distinct mRNA variants from one gene. The Drosophila Dscam gene can theoretically produce over 38,000 variants from a single locus. While RNA editing (option 3) does contribute some diversity, it is far less widespread and impactful than alternative splicing in explaining the proteome-to-genome complexity ratio."
+  explanation: "Alternative splicing is the dominant mechanism. Over 90% of human multi-exon genes undergo alternative splicing, and combinatorial inclusion or exclusion of exons can generate dozens or hundreds of distinct mRNA variants from one gene. The Drosophila Dscam gene can theoretically produce over 38,000 variants from a single locus. While RNA editing (option D) does contribute some diversity, it is far less widespread and impactful than alternative splicing in explaining the proteome-to-genome complexity ratio."
 
 - question: "What would most likely happen to a eukaryotic mRNA if its 5' cap were removed immediately after transcription?"
   type: multiple-choice
@@ -57,7 +57,7 @@ Diagram the pre-mRNA and trace each processing event in order. Work through an e
     - "Splicing could not occur because the spliceosome requires the cap to identify the correct pre-mRNA"
     - "The poly-A tail would compensate, and the mRNA would function normally"
   answer: 1
-  explanation: "The 5' cap serves two critical functions: protecting the mRNA's 5' end from exonuclease degradation, and serving as the recognition signal for the ribosomal initiation complex (via the cap-binding protein eIF4E). Without the cap, the mRNA is vulnerable to rapid 5'→3' degradation and ribosomes cannot efficiently initiate translation. The poly-A tail (option 3) protects the 3' end but cannot compensate for loss of 5' protection or the ribosome-binding function that the cap provides."
+  explanation: "The 5' cap serves two critical functions: protecting the mRNA's 5' end from exonuclease degradation, and serving as the recognition signal for the ribosomal initiation complex (via the cap-binding protein eIF4E). Without the cap, the mRNA is vulnerable to rapid 5'→3' degradation and ribosomes cannot efficiently initiate translation. The poly-A tail (option D) protects the 3' end but cannot compensate for loss of 5' protection or the ribosome-binding function that the cap provides."
 
 - question: "The same pre-mRNA can give rise to proteins with different functions in different cell types through alternative splicing."
   type: true-false

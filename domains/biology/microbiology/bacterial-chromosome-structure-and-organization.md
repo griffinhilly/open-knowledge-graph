@@ -45,7 +45,7 @@ Lay out a short stretch of a bacterial genome map next to a same-length stretch 
     - "The chromosome fragments because gyrase is required for maintaining DNA strand integrity"
     - "The chromosome converts from circular to linear form because gyrase maintains the covalently closed state"
   answer: 1
-  explanation: "DNA gyrase introduces negative supercoils that compact the chromosome and facilitate strand separation for replication and transcription. Inhibiting gyrase shifts the balance toward topoisomerase I's relaxing activity, reducing negative supercoiling and making the chromosome less compact. Reduced supercoiling also impairs replication and transcription (which require the torsional strain of negative supercoiling to facilitate strand separation). Option 0 confuses gyrase's direction of action: gyrase introduces negative supercoils; inhibiting it removes them."
+  explanation: "DNA gyrase introduces negative supercoils that compact the chromosome and facilitate strand separation for replication and transcription. Inhibiting gyrase shifts the balance toward topoisomerase I's relaxing activity, reducing negative supercoiling and making the chromosome less compact. Reduced supercoiling also impairs replication and transcription (which require the torsional strain of negative supercoiling to facilitate strand separation). Option A confuses gyrase's direction of action: gyrase introduces negative supercoils; inhibiting it removes them."
 
 - question: "A newly discovered bacterium has most of its functionally related genes dispersed as individual genes rather than organized into operons. What is the most likely regulatory consequence?"
   type: multiple-choice
