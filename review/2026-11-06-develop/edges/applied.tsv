@@ -2292,3 +2292,5 @@ ADD	understanding-zero	numeral-recognition-0-10	soft
 DROP	counting-to-five	subitizing-to-five	-
 ADD	matrix-exponential	applications-linear-algebra-modeling	soft
 ADD	subspaces	basis-and-dimension	soft
+REMOVE	scaled-bar-graphs	data-and-graphs-intro	-
+REMOVE	line-plot-measurements	data-and-graphs-intro	-

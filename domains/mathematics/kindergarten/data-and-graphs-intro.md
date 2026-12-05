@@ -14,10 +14,6 @@ prerequisites:
   type: hard
 - id: sorting-by-attributes
   type: hard
-- id: line-plot-measurements
-  type: soft
-- id: scaled-bar-graphs
-  type: soft
 - id: picture-graph-simple
   type: soft
 tags:
