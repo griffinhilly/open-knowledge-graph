@@ -50,7 +50,7 @@ Present groups of 4-5 items where one is different. Start with obvious differenc
   answer: false
   explanation: "Different attributes can identify different odd ones out. In the set {2, 4, 7, 8}, 7 is the odd one out by parity (the only odd number), but 2 is the odd one out by digit count if you consider that the others are all composed of straight-line segments. The 'best' answer is the one supported by the most relevant or fundamental attribute, but multiple answers can be logically valid."
 
-- question: "A student picks the odd one out in a group but can seldom explain why. Has the student solved the problem?"
+- question: "A student picks the odd one out in a group but cannot explain why. Has the student solved the problem?"
   type: true-false
   answer: false
   explanation: "Identifying the odd one out requires stating the attribute that makes the others similar and the chosen item different. Without an explanation, the answer might be a guess, an intuition, or based on a superficial impression. The reasoning IS the solution — the item choice alone is just a claim without support. Logical thinking requires justification."

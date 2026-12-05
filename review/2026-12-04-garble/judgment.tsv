@@ -12,3 +12,12 @@ G1276	GB09	restore stem; explanation wrong: s⁴+s³+2s²+s+1 = (s²+1)(s²+s+1)
 G1277	GB09	restore stem; explanation wrong: fastest 2% settling is near ζ≈0.78, not ζ=1; contradicts G1273
 G1285	GB09	restore stem; explanation wrong: marginally stable systems are not BIBO stable; resonant input gives unbounded output
 G1823	GB13	softened is true; explanation's claim that brief ischemia plus reperfusion out-damages longer ischemia is dubious
+G1609	GB12	restore stem; explanation's straight-segment example is wrong (2 and 8 both have curves)
+G1622	GB12	restore 'must'; explanation wrongly calls them independent: inconsistent theories are decidable
+G1647	GB12	original true (added rules keep completeness); explanation's 'unsound proves everything' overstated; needs new stem
+G1669	GB12	restore stem; explanation says negation of AC consistent with ZFC, should be ZF
+G1677	GB12	restore stem; explanation calls 1/4 irrational (it is a rational non-endpoint)
+G1696	GB12	restore stem; explanation wrongly says reordering a 3-element set changes its order type
+G1699	GB12	explanation wrong: successor (regular) cardinals are not outnumbered by singulars; original key shaky
+G1706	GB12	restore stem; example wrong: proper subset on P(ℕ) not well-founded, and ∅ is a global minimum
+G1747	GB12	restore stem; explanation includes an impossible 120% AR example before self-correcting

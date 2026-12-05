@@ -1,0 +1,147 @@
+gid	verdict	new_stem	confidence	reason
+G1607	RESTORE	-	high	premise changed to 'Most cats' but explanation reasons about 'All cats'; 'is expected to' garbles
+G1608	RESTORE	-	medium	'Nearly every ... should increase' is muddled; explanation rebuts 'must'
+G1609	JUDGE	-	medium	restore stem; explanation's '2 by digit count / straight segments' example is wrong
+G1610	RESTORE	-	high	garbled: 'can seldom explain why'
+G1611	RESTORE	-	high	garbled: 'can primarily be made'
+G1612	RESTORE	-	high	'expected to generally follow' is arguable; explanation rebuts 'must always'
+G1613	KEEP	-	medium	still false: explanation says shape and number patterns are deeply connected
+G1614	RESTORE	-	high	garbled: 'can primarily be sorted in one correct way'
+G1615	RESTORE	-	high	garbled: 'primarily an algorithm if'
+G1616	RESTORE	-	medium	'mostly different kind of thinking' arguable (spatial vs verbal); original cleanly false
+G1617	RESTORE	-	high	garbled: 'involves mainly a single logical operation'
+G1618	KEEP	-	medium	still false: duality is about theorems, not formula-dual equivalence
+G1619	RESTORE	-	high	'most ... generally satisfied' muddled; explanation rebuts 'all'
+G1620	RESTORE	-	high	'exhaustively checking most' is self-contradictory
+G1621	KEEP	-	medium	still false: cut-free proofs are typically longer, explanation says relation is reversed
+G1622	JUDGE	-	medium	key right; explanation wrongly says independent: inconsistent theories are decidable, so undecidability implies consistency
+G1623	RESTORE	-	high	'most fragments undecidable' is arguable; explanation rebuts 'all'
+G1624	RESTORE	-	high	garbled: 'absolutely true in most possible worlds'
+G1625	RESTORE	-	medium	'nearly every occurrence' muddled; explanation rebuts 'every'
+G1626	RESTORE	-	medium	explanation rebuts 'every structure', not 'nearly every'
+G1627	RESTORE	-	high	garbled: 'most first-order theory'
+G1628	RESTORE	-	high	garbled: 'most sentence that is true'
+G1629	RESTORE	-	high	explanation shows some sentences undecided, which does not refute 'nearly every'
+G1630	RESTORE	-	high	garbled: 'set of most interpretations that satisfy most clause'
+G1631	RESTORE	-	high	garbled: 'can mainly be formed'
+G1632	RESTORE	-	high	garbled: 'most Herbrand interpretation'
+G1633	RESTORE	-	high	garbled: 'mainly one inference rule ... mainly a limited subset'
+G1634	RESTORE	-	high	'generally' arguable; explanation rebuts 'always' via blowup possibility
+G1635	RESTORE	-	high	garbled: 'valid formula — true in most structure'
+G1636	RESTORE	-	high	'nearly every truth assignment' breaks the definition of logical implication
+G1637	RESTORE	-	high	garbled: 'most of Γ and φ happen to be true'
+G1638	RESTORE	-	high	garbled: 'can seldom derive'
+G1639	RESTORE	-	medium	'is expected to be a tautology' vague; original 'must' cleanly false
+G1640	KEEP	-	medium	still false: no formula has a unique CNF
+G1641	RESTORE	-	high	'until most variables are bound' muddled; explanation rebuts all-bound requirement
+G1642	RESTORE	-	high	softened claim arguable: formal proofs are hard, most proofs are informal in practice
+G1643	RESTORE	-	high	garbled: 'set of most red things'
+G1644	RESTORE	-	high	garbled: 'consists mostly of universal ... mostly of existential'
+G1645	RESTORE	-	high	garbled: 'can seldom use the other'
+G1646	RESTORE	-	high	softened claim true: a formula true under nearly every valuation is satisfiable
+G1647	JUDGE	-	medium	original true (extra rules keep completeness); explanation wrongly says unsound systems prove everything; needs new stem
+G1648	RESTORE	-	high	garbled: 'valid (true in most structures)'
+G1649	KEEP	-	high	still false: cut is sound; 'should' change is immaterial
+G1650	RESTORE	-	medium	'most variables in scope' vague; explanation rebuts 'all variables'
+G1651	RESTORE	-	high	'true in most or false in most — no middle ground' is muddled
+G1652	RESTORE	-	high	'usually same meaning' arguable (capture-avoiding substitution); explanation rebuts 'always'
+G1653	RESTORE	-	high	garbled: 'replaces most occurrences ... including bound ones'
+G1654	RESTORE	-	high	garbled: 'to most variable'
+G1655	RESTORE	-	high	explanation rebuts 'all'; 'most' muddles the definition
+G1656	RESTORE	-	high	'nearly every tested' means some failed; explanation addresses untested assignments
+G1657	RESTORE	-	medium	'nearly every proposition' makes the grounding claim incoherent
+G1658	KEEP	-	high	still false: ground terms never risk capture
+G1659	RESTORE	-	high	garbled: 'cases that most support'
+G1660	RESTORE	-	high	'generally logically equivalent' muddled; explanation rebuts 'always'
+G1661	RESTORE	-	high	'few disprove' changes the case; explanation addresses none disproving
+G1662	RESTORE	-	high	garbled: 'statement about most even numbers'
+G1663	RESTORE	-	high	garbled: 'you is expected to'
+G1664	RESTORE	-	high	garbled: 'listing most possible outcomes'
+G1665	RESTORE	-	high	'usually false conclusion' arguable; explanation rebuts 'always'
+G1666	RESTORE	-	high	garbled: 'can primarily be used when'
+G1667	RESTORE	-	high	stem now says 'most metals'; explanation quotes 'all metals' and 'must'
+G1668	RESTORE	-	medium	'is expected to be true' vague; original 'must' cleanly false
+G1669	JUDGE	-	medium	restore stem; explanation says negation of AC consistent with ZFC, should be ZF
+G1670	RESTORE	-	high	garbled: 'are most equivalent'
+G1671	RESTORE	-	high	garbled: 'set of most natural numbers'
+G1672	RESTORE	-	high	garbled: 'set of most self-identical things'
+G1673	RESTORE	-	high	'typically smaller' arguable (true for finite sets); explanation rebuts 'always'
+G1674	RESTORE	-	high	'nearly every' arguable: every finite Boolean algebra is a power set
+G1675	RESTORE	-	high	'primarily ZF ... without additional axioms' self-contradictory
+G1676	RESTORE	-	high	garbled: 'most infinite sets are countable, since any infinite set'
+G1677	JUDGE	-	medium	restore stem; explanation calls 1/4 irrational (it is a rational non-endpoint)
+G1678	RESTORE	-	high	'applies mainly to infinite sets' arguable; explanation rebuts 'only'
+G1679	RESTORE	-	high	'you should construct a bijection' reads as sound advice, arguably true
+G1680	RESTORE	-	medium	'is expected to' readable as naive intuition; original 'must' cleanly false
+G1681	RESTORE	-	high	garbled: 'contains most negative integers'
+G1682	RESTORE	-	high	'nearly every' arguable since all successor cardinals are regular
+G1683	KEEP	-	high	still false: explanation says composition is generally not commutative
+G1684	RESTORE	-	medium	'usually higher strength' arguable; explanation rebuts 'always'
+G1685	RESTORE	-	medium	'is expected to be uncountable' vague; original 'must' cleanly false
+G1686	RESTORE	-	high	garbled: 'union of most levels'
+G1687	RESTORE	-	high	garbled: 'Most subset of ℝ ... is'
+G1688	RESTORE	-	medium	'should also be reflexive' readable as 'usually is', arguable
+G1689	RESTORE	-	high	'generally equal regardless of domains' muddled; explanation rebuts 'always'
+G1690	RESTORE	-	high	garbled: 'mainly well-defined when finite'
+G1691	RESTORE	-	medium	'depends mainly on formula' arguable; explanation rebuts 'only'
+G1692	RESTORE	-	high	'nearly every ordinal is a successor' arguable; explanation rebuts 'every'
+G1693	RESTORE	-	medium	'is expected to also hold' vague; original 'must' cleanly false
+G1694	RESTORE	-	high	garbled: 'Most inaccessible cardinal is'
+G1695	RESTORE	-	high	'typically same ordinal' arguable (finite sets); explanation rebuts 'always'
+G1696	JUDGE	-	medium	restore stem; explanation wrongly says reordering a 3-element set changes order type
+G1697	RESTORE	-	high	'nearly every property' muddles full reflection; explanation rebuts 'every'
+G1698	RESTORE	-	high	'generally another rational' breaks density; 'is expected to' garbles
+G1699	JUDGE	-	high	explanation wrong: successor cardinals are regular and as numerous as singulars; original key shaky
+G1700	RESTORE	-	high	garbled: 'Most set is a proper subset'
+G1701	RESTORE	-	high	softened claim true: ∅ is a proper subset of every nonempty set
+G1702	RESTORE	-	high	'most ordinals, including ω' muddled; explanation says proof stops at ω
+G1703	RESTORE	-	high	'for most ordinals' arguable (finite ones commute); explanation rebuts 'all'
+G1704	RESTORE	-	medium	'enumerating most reals' vague; explanation rebuts listing all reals
+G1705	RESTORE	-	high	garbled: 'hardly anything to collect'
+G1706	JUDGE	-	high	restore stem; explanation example wrong: proper subset on P(ℕ) not well-founded, ∅ is global minimum
+G1707	RESTORE	-	high	'nearly every chain' alters the hypothesis; explanation targets uniqueness only
+G1708	KEEP	-	medium	still false: upper bound need not lie in the chain; 'should' reads fine
+G1709	RESTORE	-	high	softened claim arguably true: compensation returns pH substantially toward 7.4
+G1710	RESTORE	-	high	'primarily apply when upright' muddled; explanation rebuts 'only'
+G1711	RESTORE	-	high	garbled: 'mostly different ... at most synapse'
+G1712	RESTORE	-	high	softened claim largely true: most arteries carry oxygenated blood
+G1713	RESTORE	-	medium	'typically mean exactly the same' contradictory; original cleanly false
+G1714	KEEP	-	medium	still false: organelle proportions vary enormously across cell types
+G1715	RESTORE	-	high	softened claim true: most absorbed nutrients go via portal vein; fats are the exception
+G1716	KEEP	-	medium	still false: steroids act slower; 'should' only in subordinate clause
+G1717	RESTORE	-	high	garbled: 'primarily partially reabsorbs'
+G1718	RESTORE	-	high	garbled: 'they is expected to generate'
+G1719	RESTORE	-	high	'largely independently' arguable; explanation rebuts 'completely independent'
+G1720	RESTORE	-	high	'mainly at hypothalamus' arguable; explanation rebuts 'only'
+G1721	KEEP	-	medium	still false: peptide hormones act faster; 'should' only in subordinate clause
+G1722	RESTORE	-	medium	'generally greater ROM' arguable (resistance training can raise ROM); explanation rebuts 'always'
+G1723	RESTORE	-	high	softened claim partly true: most filtered fluid is reabsorbed
+G1724	RESTORE	-	high	'typically produce movement' arguably true; explanation rebuts 'always'
+G1725	RESTORE	-	medium	'generally most effective' arguable; explanation rebuts 'always'
+G1726	RESTORE	-	high	garbled: 'can primarily reabsorb approximately 80%'
+G1727	RESTORE	-	medium	'a largely different receptor' muddled; original cleanly false
+G1728	RESTORE	-	high	garbled: 'they is expected to wait'
+G1729	KEEP	-	high	still false: control mechanisms differ fundamentally
+G1730	KEEP	-	medium	still false: reasoning is domain-sensitive, not a discrete switch
+G1731	RESTORE	-	high	'most children ... will develop problems' arguable; explanation rebuts 'all'
+G1732	RESTORE	-	high	garbled: 'primarily when ... most infant signal'
+G1733	KEEP	-	medium	still false: motor development is shaped by caregiving practices
+G1734	KEEP	-	medium	still false: sensitive periods are qualitatively different, not just a peak
+G1735	KEEP	-	medium	still false: recognition is not identical or unaffected by culture
+G1736	RESTORE	-	high	'most childhood stressors' arguable; explanation rebuts 'all'
+G1737	RESTORE	-	high	garbled: 'can seldom form memory traces'
+G1738	RESTORE	-	high	'most regions by end of infancy' arguable; explanation rebuts 'all'
+G1739	RESTORE	-	medium	'most novel contexts' softer; explanation rebuts 'all novel contexts'
+G1740	RESTORE	-	medium	'across most areas' arguable; explanation rebuts 'all'
+G1741	RESTORE	-	high	'usually indicates withdrawal' arguable; explanation rebuts 'always'
+G1742	RESTORE	-	high	garbled: 'can seldom yet reason'
+G1743	RESTORE	-	high	'very difficult events' changes the finding; 'substantially wrong' arguable
+G1744	RESTORE	-	high	garbled: 'can seldom perceive ... can seldom yet focus'
+G1745	RESTORE	-	high	garbled: 'an most-or-hardly anything'
+G1746	RESTORE	-	high	'typically same strategy' arguable; explanation rebuts 'always'
+G1747	JUDGE	-	medium	restore stem; explanation includes an impossible 120% AR example before self-correcting
+G1748	RESTORE	-	high	garbled: 'CIFs for most competing events ... equals 1'
+G1749	RESTORE	-	medium	'is expected to achieve' vague; original 'must' cleanly false
+G1750	RESTORE	-	medium	'complete picture since most contacts identified' is incoherent
+G1751	RESTORE	-	high	garbled: '95% of most patients'
+G1752	RESTORE	-	high	'generally better' arguable; explanation rebuts 'always'
