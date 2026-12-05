@@ -2376,3 +2376,4 @@ ADD	neighborhood-basis-topology	sequences-convergence-topology	soft
 ADD	compactness-hausdorff-spaces	topological-manifolds-introduction	soft
 DROP	tychonoff-theorem	topological-manifolds-introduction	-
 ADD	quotient-maps-and-identification	van-kampen-theorem	soft
+REMOVE	uniform-convergence-power-series	uniform-convergence	-
