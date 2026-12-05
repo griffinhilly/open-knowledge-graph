@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 Real control systems face practical limitations: actuators saturate, measurements include noise, computation introduces delays, parameters vary with temperature and wear. Linear analysis assumes ideal components; practical design must address these nonidealities through anti-windup schemes, filtering, and robust techniques.
 
+## How It's Best Learned
+Build one simulation of a PID loop and add nonidealities one at a time: an actuator limit with and without anti-windup, then a one-sample computation delay, then sensor noise with a raw and a filtered derivative. Compare the step responses after each change. Adding them separately shows which remedy fixes which problem.
+
+## Common Misconceptions
+- If the linear simulation meets the specs, the hardware will too. (An idealized linear model often leaves out saturation, computation delay, quantization and parameter drift; each can erode margins or cause windup, so the design needs margin to spare.)
+- Anti-windup is needed only when the controller is badly tuned. (Windup comes from the actuator hitting its limit, which happens with any tuning during large setpoint changes or disturbances.)
+- Derivative kick and derivative noise are the same problem. (Kick comes from differentiating a setpoint step in the error; noise amplification comes from differentiating measurement noise. Taking the derivative of the output removes kick but not noise, which needs a derivative filter.)
+
 ## Questions
 
 ```yaml
@@ -57,7 +65,7 @@ Real control systems face practical limitations: actuators saturate, measurement
 - question: "Increasing the sampling rate of a digital control system always improves stability, so sampling as fast as hardware allows is always the best approach."
   type: true-false
   answer: false
-  explanation: "While sampling too slowly is harmful (inadequate phase margin from delay), sampling far faster than the closed-loop bandwidth provides diminishing returns and introduces new problems: more ADC quantization steps within each sample amplify noise, the derivative term becomes excessively noise-sensitive at high rates, and computational word-length limitations cause coefficient quantization issues that can actually destabilize the controller. The engineering guideline is to sample at 10–20× the closed-loop bandwidth — fast enough to minimize delay-related phase loss, but not so fast that noise amplification and numerical precision become the binding constraints."
+  explanation: "While sampling too slowly is harmful (inadequate phase margin from delay), sampling far faster than the closed-loop bandwidth provides diminishing returns and introduces new problems: successive samples differ by only a few ADC quantization steps, so quantization noise dominates the differences, the derivative term becomes excessively noise-sensitive at high rates, and computational word-length limitations cause coefficient quantization issues that can actually destabilize the controller. The engineering guideline is to sample at 10–20× the closed-loop bandwidth — fast enough to minimize delay-related phase loss, but not so fast that noise amplification and numerical precision become the binding constraints."
 
 - question: "Explain what integrator windup is and why it occurs — what specific combination of controller feature and physical constraint produces it?"
   type: short-answer

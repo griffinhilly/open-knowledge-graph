@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 State feedback u = -Kx moves closed-loop poles to arbitrary locations (if system is controllable) by feeding back weighted state variables. Unlike transfer function design, state feedback directly assigns poles without iterative methods. Design involves: (1) specifying desired closed-loop poles from performance specs, (2) computing feedback gain K using pole placement, (3) verifying stability and margins.
 
+## How It's Best Learned
+Start with a double integrator (ẋ₁ = x₂, ẋ₂ = u). With u = −k₁x₁ − k₂x₂ the closed-loop polynomial is s² + k₂s + k₁, so poles at −2 ± 2j need K = [8 4]. Move them to −4 ± 4j (K = [32 8]) and compare the responses from x(0) = [1; 0]: twice the speed costs four times the initial control effort, 32 instead of 8.
+
+## Common Misconceptions
+- With u = −Kx the output automatically tracks a nonzero setpoint. (u = −Kx drives the state to zero; tracking a setpoint needs a feedforward gain on the reference or added integral action.)
+- State feedback can move the plant's zeros as well as its poles. (State feedback moves the poles but leaves the transfer-function zeros where they are, so a right-half-plane zero still limits performance.)
+- A system with an uncontrollable mode cannot be stabilized by state feedback. (It can, if every uncontrollable mode is already stable; this property is called stabilizability.)
+
 ## Questions
 
 ```yaml

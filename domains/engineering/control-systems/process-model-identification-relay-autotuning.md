@@ -27,6 +27,14 @@ status: validated
 ## Core Idea
 Relay feedback autotuning applies a relay controller to excite the process at its critical frequency (phase = −180°) without requiring an explicit plant model. Amplitude and frequency of resulting oscillation directly give the critical frequency and magnitude for PID tuning.
 
+## How It's Best Learned
+Simulate a relay test on G(s) = e^(−s)/(s + 1) with relay amplitude d = 1. Measure the oscillation period and the output amplitude a, compute K_u = 4d/(πa), and compare with the exact values from the frequency response: ω_u ≈ 2.03 rad/s (T_u ≈ 3.1 s) and K_u ≈ 2.26. The size of the gap shows what the describing-function approximation costs on this plant.
+
+## Common Misconceptions
+- The relay has to be set to the process's critical frequency before the test. (The loop settles into oscillation at the phase-crossover frequency on its own; the user chooses only the relay amplitude and, often, a hysteresis band.)
+- K_u = 4d/(πa) is an exact result. (It comes from the describing function, which keeps only the fundamental harmonic of the relay's square wave; it is accurate when the process strongly filters the higher harmonics, and less so otherwise.)
+- The relay test produces the final PID gains. (It produces K_u and T_u; a tuning rule turns those into gains, and the result is a starting point that often needs refinement on the real loop.)
+
 ## Questions
 
 ```yaml
@@ -38,7 +46,7 @@ Relay feedback autotuning applies a relay controller to excite the process at it
     - "K_u = d / a"
     - "K_u = 2d / a"
   answer: 1
-  explanation: "The describing function of a relay with amplitude d, evaluated at oscillation amplitude a, gives an effective gain of 4d/(πa). At the limit cycle, the loop gain equals 1: this relay gain times the process gain at the critical frequency must equal 1. Solving for the process gain (which is K_u) gives K_u = 4d/(πa). The factor of π comes from the Fourier series of a square wave — the fundamental harmonic has amplitude 4/π times the relay amplitude."
+  explanation: "The describing function of a relay with amplitude d, evaluated at oscillation amplitude a, gives an effective gain of 4d/(πa). At the limit cycle, the loop gain equals 1: this relay gain times the process gain at the critical frequency must equal 1. The process gain there is therefore πa/(4d), and K_u is its reciprocal: K_u = 4d/(πa). The factor of π comes from the Fourier series of a square wave — the fundamental harmonic has amplitude 4/π times the relay amplitude."
 
 - question: "Why does a relay feedback system naturally oscillate at the phase crossover frequency (the frequency where the open-loop phase is −180°), rather than at some other frequency?"
   type: multiple-choice
@@ -48,7 +56,7 @@ Relay feedback autotuning applies a relay controller to excite the process at it
     - "Sustained oscillation requires loop gain = 1 and loop phase = −180°; the relay automatically satisfies the phase condition, so the system settles at the only frequency where both conditions hold"
     - "The relay's switching speed is physically matched to the natural frequency of the process"
   answer: 2
-  explanation: "A sustained limit cycle requires two simultaneous conditions: loop gain = 1 and loop phase = −180°. The relay is a sign-inverting nonlinear element — its switching behavior introduces an effective −180° phase inversion (like a sign flip in feedback). A sinusoidal oscillation can persist only at the frequency where the process itself also contributes −180° of phase, making the total loop phase −360° (≡ 0°) or equivalently where the process phase is −180°. At any other frequency, the phase relationship causes the oscillation to die out or grow; only the phase crossover frequency supports a stable limit cycle."
+  explanation: "A sustained limit cycle requires two simultaneous conditions: loop gain = 1 and loop phase = −180°. An ideal relay adds no phase shift (its describing function 4d/(πa) is real and positive); the −180° sign inversion comes from the negative feedback. A sinusoidal oscillation can persist only at the frequency where the process itself also contributes −180° of phase, making the total loop phase −360° (≡ 0°) or equivalently where the process phase is −180°. At any other frequency, the phase relationship causes the oscillation to die out or grow; only the phase crossover frequency supports a stable limit cycle."
 
 - question: "The relay autotuning test is safer than finding the ultimate gain by manually increasing proportional gain because the relay limits the amplitude of the process excitation."
   type: true-false

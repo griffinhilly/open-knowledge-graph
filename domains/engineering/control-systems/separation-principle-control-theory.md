@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 The separation principle states that state feedback design and observer design can be done independently, then combined without loss of closed-loop stability (if both are stable individually). This allows decomposition of the control problem: stabilize the plant (state feedback), then estimate unmeasured states (observer), then combine them for output feedback. Closed-loop poles are union of state feedback and observer poles.
 
+## How It's Best Learned
+For a 2-state example, write the closed loop in coordinates [x; e] and display the 4×4 matrix [A − BK, BK; 0, A − LC]. Its block-triangular form lets you read the poles off the two diagonal blocks. Then rebuild it in coordinates [x; x̂], where the matrix [A, −BK; LC, A − BK − LC] is full, compute its eigenvalues numerically, and confirm they match.
+
+## Common Misconceptions
+- The observer poles show up in the response to a setpoint change. (When the reference enters through u, which drives both plant and observer, it does not excite the estimation error, so the observer poles cancel from the reference-to-output transfer function; they appear in responses to initial estimation errors and to disturbances.)
+- The separation principle lets the observer run at any speed without affecting performance. (It guarantees stability for any stable observer, but slow observer poles let estimation error distort the control for longer, and fast ones amplify noise.)
+- Separation also guarantees good robustness margins. (The principle says nothing about margins; an observer-based controller can have much smaller gain and phase margins than the full-state feedback it imitates.)
+
 ## Questions
 
 ```yaml
@@ -54,7 +62,7 @@ The separation principle states that state feedback design and observer design c
 - question: "The separation principle holds for all dynamical systems — linear, nonlinear, and time-varying — as long as both the state feedback controller and the observer are individually designed to be stable."
   type: true-false
   answer: false
-  explanation: "The separation principle holds exactly only for linear time-invariant (LTI) systems. For nonlinear systems, the estimation error dynamics generally depend on the control input u, destroying the block-triangular structure that makes poles split cleanly. Combining a stable nonlinear controller with a stable nonlinear observer does not guarantee stability of the combined system — the separation into independent subproblems is a special property of linearity, not a universal truth."
+  explanation: "The separation principle holds exactly for linear systems (the pole-union form needs time invariance); nonlinearity is what breaks it. For nonlinear systems, the estimation error dynamics generally depend on the control input u, destroying the block-triangular structure that makes poles split cleanly. Combining a stable nonlinear controller with a stable nonlinear observer does not guarantee stability of the combined system — the separation into independent subproblems is a special property of linearity, not a universal truth."
 
 - question: "Explain why the estimation error e(t) = x(t) − x̂(t) evolves independently of the control gain K, and how this independence is what makes the separation principle work."
   type: short-answer
@@ -72,4 +80,4 @@ To see why this works, write the combined dynamics. The plant state obeys ẋ = 
 
 The practical implication is enormous: **output feedback design becomes a two-step procedure**. First, design K as if you had full state access, placing the closed-loop poles for adequate speed and stability. Second, design L to make the observer poles fast enough that x̂ tracks x before the state changes significantly — a common rule of thumb is to place observer poles 2–5 times faster than the control poles. Then combine: u = −Kx̂. The separation principle guarantees the combined system is stable whenever both the state-feedback system and the observer are individually stable, making the two design problems completely decoupled in theory, though practical robustness concerns (noise amplification from fast observer poles, model mismatch) mean the two designs still interact in real implementations.
 
-One important caveat: the separation principle holds exactly for **linear time-invariant systems**, and only approximately for nonlinear or time-varying systems. For nonlinear systems, designing a nonlinear observer and a nonlinear controller independently and then combining them does not generally preserve stability — the separation into independent subproblems is a special gift of linearity that must be earned anew for each nonlinear system.
+One important caveat: the separation principle holds exactly for **linear systems** (the pole-union statement needs time invariance, but the block-triangular stability argument also covers linear time-varying systems), and not in general for nonlinear systems. For nonlinear systems, designing a nonlinear observer and a nonlinear controller independently and then combining them does not generally preserve stability — the separation into independent subproblems is a special gift of linearity that must be earned anew for each nonlinear system.

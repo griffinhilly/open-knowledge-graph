@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 Rise time, settling time, and overshoot are time-domain performance metrics. Rise time measures how fast the output reaches the desired value; settling time measures how long transients persist; overshoot measures how much the response exceeds its target. Trade-offs exist: reducing overshoot slows response.
 
+## How It's Best Learned
+Turn a spec such as 5% overshoot and a 1 s settling time (2% band) into pole locations: ζ ≥ 0.69 from the overshoot formula and ζωn ≥ 4 from Ts ≈ 4/(ζωn). Draw these as a wedge and a vertical line in the s-plane, pick poles inside the region, simulate, and measure all three metrics to see how close the formulas come.
+
+## Common Misconceptions
+- Rise time depends only on ωn. (ωn sets the time scale, but at a fixed ωn the 10–90% rise time also lengthens as ζ increases.)
+- The overshoot and settling-time formulas apply to any system with a pair of complex poles. (They hold for the standard second-order form with no zeros; extra poles, or a zero near the dominant poles, can change the overshoot noticeably.)
+- Ts ≈ 4/(ζωn) is exact. (It comes from the decay envelope e^(−ζωn·t) and ignores where the oscillation sits within that envelope, so the true settling time can differ from the estimate.)
+
 ## Questions
 
 ```yaml
@@ -37,7 +45,7 @@ Rise time, settling time, and overshoot are time-domain performance metrics. Ris
     - "Decrease both ζ and ωn proportionally — the ratio determines overshoot"
     - "Decrease ωn while holding ζ constant — lower natural frequency reduces oscillations"
   answer: 1
-  explanation: "Percent overshoot is determined solely by ζ via %OS = 100·exp(−πζ/√(1−ζ²)). Changing ωn does not affect overshoot at all. To go from 25% overshoot (ζ ≈ 0.4) to 5% overshoot (ζ ≈ 0.69), increase ζ. Rise time is primarily controlled by ωn, so if ωn is held roughly constant, rise time is preserved. The independence of these two parameters is the key design insight."
+  explanation: "Percent overshoot is determined solely by ζ via %OS = 100·exp(−πζ/√(1−ζ²)). Changing ωn does not affect overshoot at all. To go from 25% overshoot (ζ ≈ 0.4) to 5% overshoot (ζ ≈ 0.69), increase ζ. Rise time scales as 1/ωn, so holding ωn roughly constant keeps it in the same range; the higher ζ still lengthens it by roughly 40–50% here, which raising ωn by the same factor can offset."
 
 - question: "For a second-order underdamped system, what is the percent overshoot when the damping ratio ζ = 0.707?"
   type: multiple-choice
@@ -69,7 +77,7 @@ Rise time, settling time, and overshoot are time-domain performance metrics. Ris
 
 From your analysis of second-order systems, you know that the step response of a standard second-order system is governed by two parameters: the **natural frequency** ωn (which sets the overall speed) and the **damping ratio** ζ (which controls how oscillatory the response is). Rise time, settling time, and percent overshoot are essentially three different ways of reading the same underlying response — each capturing a different aspect of quality that matters in practice.
 
-**Rise time** tr measures how quickly the output first reaches the target. The standard definition is the time to go from 10% to 90% of the final value (avoiding the slow initial transient). For an underdamped second-order system, tr ≈ (π − arccos ζ)/(ωn·√(1−ζ²)). The key insight: rise time is primarily controlled by ωn. A higher natural frequency → faster rise. Increasing ζ slightly slows the rise (the arccos term grows), but the dominant handle is ωn. Think of it as: ωn determines the system's "gear ratio," and ζ determines how smoothly it shifts.
+**Rise time** tr measures how quickly the output first reaches the target. The standard definition is the time to go from 10% to 90% of the final value (avoiding the slow initial transient). For an underdamped second-order system, the 0–100% rise time (time to first reach the final value) is tr = (π − arccos ζ)/(ωn·√(1−ζ²)). The key insight: rise time is primarily controlled by ωn. A higher natural frequency → faster rise. Increasing ζ slows the rise (π − arccos ζ grows and √(1−ζ²) shrinks), but the dominant handle is ωn. Think of it as: ωn determines the system's "gear ratio," and ζ determines how smoothly it shifts.
 
 **Percent overshoot** (%OS) is determined entirely by ζ: %OS = 100·exp(−πζ/√(1−ζ²)). At ζ = 1 (critically damped), overshoot is exactly 0. At ζ = 0.707, overshoot is about 4.3%. At ζ = 0.5, it reaches 16.3%. At ζ = 0.2, it exceeds 50%. The formula shows overshoot is a function of ζ alone — changing ωn does not affect it. This means you can choose ζ to meet an overshoot specification, then choose ωn independently to meet a speed specification. The two parameters are (approximately) independent handles on two different aspects of transient response.
 

@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 Second-order systems are characterized by natural frequency ωₙ and damping ratio ζ. Overdamped (ζ>1): slow, no overshoot; critically damped (ζ=1): fastest without overshoot; underdamped (ζ<1): fast but with overshoot and oscillation. Overshoot M_p ≈ e^(-πζ/√(1-ζ²)); settling time T_s ≈ 4/(ζωₙ).
 
+## How It's Best Learned
+For a mass-spring-damper m·ẍ + c·ẋ + k·x = F with m = 1 kg and k = 100 N/m, ωₙ = √(k/m) = 10 rad/s and ζ = c/(2√(km)) = c/20. Choose c = 4, 10, 20 and 40 N·s/m to get ζ = 0.2, 0.5, 1 and 2, and plot each step response beside its pole pair to tie the damper setting to the pole picture.
+
+## Common Misconceptions
+- The step response oscillates at the natural frequency ωₙ. (It oscillates at the damped frequency ωd = ωₙ√(1 − ζ²), which is below ωₙ.)
+- Critical damping gives the shortest settling time of any ζ. (It is the fastest response with no overshoot, but a ζ near 0.78, whose overshoot just reaches 2%, enters and stays inside the 2% band sooner.)
+- The damping ratio is set by the damper alone. (For a mass-spring-damper, ζ = c/(2√(km)), so changing the mass or the spring changes ζ even with the same damper.)
+
 ## Questions
 
 ```yaml

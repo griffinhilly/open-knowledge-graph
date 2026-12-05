@@ -23,7 +23,15 @@ status: validated
 # Root Locus: Angle and Magnitude Conditions
 
 ## Core Idea
-Root locus points satisfy ∠[1 + KG(s)] = ±180°(2k+1) (angle) and |1 + KG(s)| = 0 (magnitude). The locus traces closed-loop pole trajectories as gain K varies from 0 to ∞. Angle condition determines which points lie on the locus; magnitude condition determines the gain K at each point.
+Root locus points satisfy ∠KG(s) = ±180°(2k+1) (angle) and |KG(s)| = 1 (magnitude), where KG(s) is the open-loop transfer function (KG(s)H(s) when the feedback path has H(s)). The locus traces closed-loop pole trajectories as gain K varies from 0 to ∞. Angle condition determines which points lie on the locus; magnitude condition determines the gain K at each point.
+
+## How It's Best Learned
+Test points by hand on G(s) = 1/(s(s + 2)). At s = −1 + j, the angles from the poles at 0 and −2 are 135° and 45°, so ∠G = −180° and the point is on the locus; both distances are √2, so K = 2. At s = −2 + j the pole angles sum to about 243°, so that point is off the locus. Confirm K = 2 by solving s² + 2s + 2 = 0.
+
+## Common Misconceptions
+- Any point where |KG(s)| = 1 for some K lies on the locus. (Every point satisfies that with K = 1/|G(s)|; membership is decided by the angle condition alone.)
+- Angles from zeros and angles from poles are added together. (Zero angles are added and pole angles are subtracted, because poles sit in the denominator of G(s).)
+- Points in the right half-plane cannot be on the root locus. (The locus can cross into the right half-plane; those points mark gains at which the closed loop is unstable.)
 
 ## Questions
 

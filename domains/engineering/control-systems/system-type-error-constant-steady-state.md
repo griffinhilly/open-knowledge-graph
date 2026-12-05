@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 System type is the number of free integrators in the open-loop transfer function. Type 0 systems cannot track ramps with zero error; Type 1 can track ramps; Type 2 can track parabolas. Error constants Kₚ, Kᵥ, and Kₐ (position, velocity, acceleration) determine steady-state error to reference inputs.
 
+## How It's Best Learned
+Compare two controllers on the plant 1/(s + 1). A proportional gain of 9 gives Kₚ = 9 and a step error of 0.1. The PI controller 9(s + 1)/s makes the loop 9/s, which is type 1, so the step error is 0 and a unit ramp leaves a constant error of 1/9. Simulate both to see the integrator remove one error class and expose the next.
+
+## Common Misconceptions
+- Only integrators in the controller count toward system type. (Integrators in the plant count too: a motor whose output is shaft angle already contains a 1/s from speed to angle, so its position loop is type 1 even under proportional control.)
+- e∞ = 1/(1 + Kₚ) gives the error for a step of any size. (The formulas are for unit inputs: a step of size A leaves A/(1 + Kₚ), and a ramp of slope R leaves R/Kᵥ.)
+- A larger error constant always means a better design. (Raising Kᵥ by raising gain shrinks the ramp error but usually reduces phase margin; lag compensation raises low-frequency gain while leaving the crossover nearly unchanged.)
+
 ## Questions
 
 ```yaml

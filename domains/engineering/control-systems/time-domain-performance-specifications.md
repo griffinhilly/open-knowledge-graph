@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 Control system performance is specified by time-domain metrics: rise time (time to reach 90% of final value), settling time (time to stay within ±2% of final value), peak overshoot (maximum deviation above final value), and steady-state error. These metrics tie directly to pole locations: left-shift increases speed (reduces rise and settling time), increased damping reduces overshoot. Trade-offs exist between these metrics—decreasing overshoot typically increases rise time.
 
+## How It's Best Learned
+Turn a written requirement into an s-plane target and test it. Overshoot under 10% and 2% settling within 0.5 s give ζ ≥ 0.59 and ζωₙ ≥ 8. Draw the wedge and the line Re(s) = −8, pick poles inside the region such as −10 ± j10 (ζ ≈ 0.71), then simulate the step response and measure whether both specs hold.
+
+## Common Misconceptions
+- Poles that meet the formula targets guarantee that the measured response meets the spec. (The formulas are approximations: poles at −8 ± j8 predict a 0.5 s settling time, but the exact second-order response settles in about 0.53 s, so leave margin and check by simulation.)
+- Moving poles straight up makes the response faster overall. (A larger imaginary part shortens the rise and peak times but lowers ζ, so overshoot grows, and the settling time, set by the real part, does not improve.)
+- Rise time and settling time measure the same kind of speed. (Rise time reflects how quickly the response first climbs and depends mostly on ωₙ; settling time is set by the decay rate ζωₙ, so a lightly damped system can rise fast yet settle slowly.)
+
 ## Questions
 
 ```yaml
@@ -69,7 +77,7 @@ Control system performance is specified by time-domain metrics: rise time (time 
 
 When you studied second-order systems, you learned that the step response is shaped by two parameters: **natural frequency** ωₙ (how fast the system would oscillate with zero damping) and **damping ratio** ζ (how quickly those oscillations decay). Time-domain performance specifications translate those abstract parameters into engineering requirements a customer can actually state: "the actuator must reach position within 50 ms" or "it must not overshoot by more than 5%." These four metrics — rise time, settling time, peak overshoot, and steady-state error — are the bridge between mathematical pole locations and physical design requirements.
 
-**Peak overshoot** (%OS) is directly tied to ζ alone: %OS = exp(−πζ/√(1−ζ²)) × 100. For ζ = 0.7 (a common design target), overshoot is about 4.3%. For ζ = 0.5, it jumps to roughly 16%. The critical insight: overshoot depends only on damping ratio, not on how fast the system is. Two systems with the same ζ but different ωₙ will exhibit the same percentage overshoot — just at different time scales. **Settling time** (to within ±2%) approximates to 4/(ζωₙ) for underdamped systems — four time constants of the decaying exponential envelope. **Rise time** is roughly 1.8/ωₙ for lightly damped systems. Both rise time and settling time scale inversely with ωₙ: doubling the natural frequency halves both.
+**Peak overshoot** (%OS) is directly tied to ζ alone: %OS = exp(−πζ/√(1−ζ²)) × 100. For ζ = 0.7 (a common design target), overshoot is about 4.6%. For ζ = 0.5, it jumps to roughly 16%. The critical insight: overshoot depends only on damping ratio, not on how fast the system is. Two systems with the same ζ but different ωₙ will exhibit the same percentage overshoot — just at different time scales. **Settling time** (to within ±2%) approximates to 4/(ζωₙ) for underdamped systems — four time constants of the decaying exponential envelope. **Rise time** is roughly 1.8/ωₙ for lightly damped systems. Both rise time and settling time scale inversely with ωₙ: doubling the natural frequency halves both.
 
 The s-plane interpretation makes these relationships visual. Poles have the form s = −ζωₙ ± jωₙ√(1−ζ²). Moving poles leftward (increasing |Re(s)| = ζωₙ) speeds up the transient response — shorter rise time and settling time. Moving poles further from the real axis (increasing |Im(s)|) increases the oscillation frequency and overshoot. A pole at s = −3 ± j4 decays with time constant 1/3 and oscillates at 4 rad/s. The same pole moved to s = −6 ± j4 decays twice as fast with the same oscillation — lower overshoot because ζ increased. Moving it to s = −3 ± j8 oscillates faster with much more overshoot. The tradeoff lives in the geometry of where poles sit.
 

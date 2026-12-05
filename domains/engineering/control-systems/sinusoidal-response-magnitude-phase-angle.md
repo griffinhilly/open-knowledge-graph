@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 When a linear system is excited by sinusoidal input u(t) = A sin(ωt), steady-state output is y(t) = A|G(jω)| sin(ωt + ∠G(jω)). The magnitude |G(jω)| and phase ∠G(jω) of the transfer function at frequency ω completely characterize the system's steady-state sinusoidal response.
 
+## How It's Best Learned
+Work G(s) = 10/(s + 10) at ω = 10 rad/s by hand: G(j10) = 10/(10 + j10) has magnitude 1/√2 ≈ 0.707 and phase −45°, so the input 2 sin(10t) gives the steady-state output 1.41 sin(10t − 45°). Simulate the system and check the amplitude and the time lag, about 0.079 s, once the transient has died out.
+
+## Common Misconceptions
+- A phase shift is a fixed time delay. (A 45° lag at 10 rad/s equals about 0.079 s, but for most systems the phase does not grow in proportion to ω, so the equivalent time lag changes with frequency.)
+- A|G(jω)| sin(ωt + ∠G(jω)) describes the output from the moment the sinusoid starts. (It gives only the steady state; transient terms from the poles add to it at first, and they die out only if the system is stable.)
+- The magnitude |G(jω)| can never exceed the DC gain. (Lightly damped systems amplify inputs near their resonant frequency, so |G(jω)| can be far larger than |G(0)|.)
+
 ## Questions
 
 ```yaml

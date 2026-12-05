@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 PID control law u(t) = Kₚ e(t) + Kᵢ ∫e(τ)dτ + Kd de/dt combines three actions: proportional provides immediate response; integral eliminates steady-state error but can destabilize; derivative improves stability and damping by responding to error rate.
 
+## How It's Best Learned
+Simulate the plant 1/(s + 1)³ under proportional control with Kp = 2 and note the steady-state offset of 1/3 for a unit step. Add integral action and watch the offset vanish as the response becomes more oscillatory, then add modest derivative action and watch the oscillation shrink. Changing one term at a time makes each action's role visible.
+
+## Common Misconceptions
+- Derivative action helps remove a steady offset. (A constant error has zero rate of change, so the derivative term contributes nothing at steady state; only integral action removes the offset.)
+- Each gain can be tuned on its own to fix its own problem. (The actions interact: integral action adds phase lag, which may force a lower Kp or some derivative action to keep the loop well damped.)
+- More derivative gain always adds more damping. (Large Kd amplifies measurement noise and drives the actuator hard; in practice the derivative is filtered, and past some point the noise outweighs the damping benefit.)
+
 ## Questions
 
 ```yaml

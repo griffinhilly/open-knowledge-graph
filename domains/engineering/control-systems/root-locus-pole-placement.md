@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 Root locus plots closed-loop pole locations as a function of controller gain K, showing how poles move with tuning. Designer specifies desired pole locations (based on rise time, overshoot, settling time specs) and reads required gain from the locus. Root locus enables interactive design: visualizing stability boundaries, identifying achievable performance limits, and systematically trading off performance metrics.
 
+## How It's Best Learned
+Draw the spec region before the locus: 10% overshoot and a 1 s settling time mean ζ ≥ 0.59 and Re(s) ≤ −4. For G(s) = K/(s(s + 4)) the complex branches run along Re(s) = −2, so no gain meets the settling spec. Adding the lead term (s + 4)/(s + 12) moves those branches to Re(s) = −6, which passes through the region.
+
+## Common Misconceptions
+- If the dominant poles meet the specs, the whole system will. (Other poles and any zeros near the dominant pair change the response; the approximation holds when the others are several times farther left, so the final design should be checked by simulation.)
+- Root-locus design can put every closed-loop pole at a chosen location. (Gain moves all poles together along fixed branches, so the designer usually picks only the dominant pair; the other poles land wherever that gain puts them.)
+- Adding a pole to the compensator pulls the locus toward it. (Added poles push branches away and tend to slow or destabilize the loop; added zeros attract them.)
+
 ## Questions
 
 ```yaml

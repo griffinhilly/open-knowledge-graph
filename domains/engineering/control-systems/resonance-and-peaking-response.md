@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 Resonance occurs when system natural frequency aligns with input frequency, causing amplitude amplification above DC gain. Peak resonance magnitude (Mr, resonance peak) and resonant frequency (ωr) depend on damping: lower damping yields higher peaks and sharpened resonance. The relationship between Mr, bandwidth, and damping provides design insight: reducing damping increases bandwidth but increases peaking and overshoot—a fundamental design trade-off.
 
+## How It's Best Learned
+Overlay Bode magnitude plots of 1/(s² + 2ζs + 1) for ζ = 0.2, 0.5, 0.707 and 1, and mark the predicted peak M_r = 1/(2ζ√(1 − ζ²)) at ω_r = √(1 − 2ζ²) wherever a peak exists. For ζ = 0.5 that gives M_r ≈ 1.15 at ω_r ≈ 0.71. Then plot the four step responses beside them to link peaking with overshoot.
+
+## Common Misconceptions
+- The magnitude peak sits exactly at the natural frequency ωn. (For the standard second-order system the peak is at ω_r = ωn√(1 − 2ζ²), below ωn, and for ζ ≥ 0.707 there is no peak above the DC gain.)
+- Any system whose step response overshoots also shows a resonance peak. (The step response overshoots for every ζ < 1, but the magnitude peak exists only for ζ < 0.707, so a system with ζ = 0.8 overshoots slightly yet has no peak in its magnitude plot.)
+- The resonance peak M_r and the step-response peak are the same number. (Both grow as ζ falls, but they differ: at ζ = 0.2, M_r ≈ 2.55 while the step response peaks at about 1.53.)
+
 ## Questions
 
 ```yaml
@@ -36,19 +44,19 @@ Resonance occurs when system natural frequency aligns with input frequency, caus
     - "The natural frequency ω_n automatically decreases to compensate, keeping overshoot constant"
     - "Bandwidth and overshoot change in opposite directions, so overall response quality remains constant"
   answer: 1
-  explanation: "Bandwidth, peaking (M_r), and step-response overshoot are not independent — they are all governed by the same damping ratio ζ and the same closed-loop pole locations. Moving poles closer to the imaginary axis (reducing ζ) simultaneously widens bandwidth, raises M_r, and increases percent overshoot. There is no free lunch: you cannot widen bandwidth without also accepting more peaking and overshoot. This interconnection is the central design trade-off in second-order system synthesis."
+  explanation: "Bandwidth, peaking (M_r), and step-response overshoot are not independent — they are all governed by the same damping ratio ζ and the same closed-loop pole locations. Moving poles closer to the imaginary axis (reducing ζ) simultaneously widens bandwidth, raises M_r, and increases percent overshoot. There is no free lunch: you cannot widen bandwidth by lowering ζ without also accepting more peaking and overshoot. This interconnection is the central design trade-off in second-order system synthesis."
 
 - question: "At ζ = 0.707 (the 'Butterworth' or 'critically flat' condition), what is special about the system's behavior?"
   type: multiple-choice
   options:
     - "The system is at the boundary of stability — any further reduction in ζ causes instability"
     - "The resonance peak M_r reaches its maximum value, providing the most amplification"
-    - "There is no resonance peaking in the frequency response, step overshoot is minimized (~4%), and the response is maximally flat before rolloff"
-    - "The bandwidth is exactly equal to the natural frequency ω_n, providing the simplest design relationship"
+    - "There is no resonance peaking in the frequency response, step overshoot is small (~4%), and the response is maximally flat before rolloff"
+    - "The bandwidth reaches its largest possible value for the given ω_n"
   answer: 2
-  explanation: "At ζ = 0.707, M_r ≈ 1 (no magnitude peak above the DC gain), and step overshoot is approximately 4% — often a good starting point for design. This is called the 'maximally flat' or Butterworth condition. It is not the stability boundary (that is ζ = 0); stability requires ζ > 0. Option B is exactly backwards: M_r is maximized as ζ → 0, not at ζ = 0.707."
+  explanation: "At ζ = 0.707, M_r ≈ 1 (no magnitude peak above the DC gain), and step overshoot is approximately 4% — often a good starting point for design. This is called the 'maximally flat' or Butterworth condition. It is not the stability boundary (that is ζ = 0); stability requires ζ > 0. Option B is exactly backwards: M_r is maximized as ζ → 0, not at ζ = 0.707. Option D is also wrong: lowering ζ below 0.707 widens the bandwidth further (at ζ = 0.707 the bandwidth equals ω_n)."
 
-- question: "A control system designer can independently choose to increase bandwidth (for faster tracking) while also decreasing percent overshoot (for less peaking), by selecting different values of the natural frequency ω_n and damping ratio ζ."
+- question: "A control system designer can independently choose to increase bandwidth (for faster tracking) while also decreasing percent overshoot (for less peaking), by changing only the damping ratio ζ while keeping the natural frequency ω_n fixed."
   type: true-false
   answer: false
   explanation: "Bandwidth and overshoot are both tied to the same parameter ζ, so they cannot be tuned independently by changing ζ alone. Reducing ζ raises both bandwidth and overshoot simultaneously. The partial workaround is to increase ω_n while holding ζ fixed — this speeds up the response without changing the overshoot percentage — but even this strategy eventually hits limits from actuator saturation, noise amplification, and higher-order dynamics. The fundamental trade-off between speed and damping cannot be eliminated."
@@ -58,9 +66,9 @@ Resonance occurs when system natural frequency aligns with input frequency, caus
   answer: true
   explanation: "From the resonance peak formula M_r = 1/(2ζ√(1−ζ²)), as ζ → 0, M_r → ∞. With zero damping, every cycle of forcing adds energy that cannot escape, so oscillation amplitude grows without bound. In physical systems this manifests as structural failure — the classic example being a bridge or aircraft component driven at its resonant frequency. In control systems, a plant with a lightly damped resonant mode can cause the loop to saturate or oscillate destructively if the controller excites that frequency."
 
-- question: "A spec requires fast settling time AND small overshoot. Using the resonance-damping-bandwidth relationship, explain the fundamental design tension this creates and how you would reason about resolving it."
+- question: "A spec requires fast rise time AND small overshoot. Using the resonance-damping-bandwidth relationship, explain the fundamental design tension this creates and how you would reason about resolving it."
   type: short-answer
-  answer: "Fast settling requires wide bandwidth, which requires low ζ. Small overshoot requires high ζ. Since both bandwidth and overshoot decrease together as ζ increases, the two specs pull in opposite directions on the same parameter. The standard resolution is to first select ζ to satisfy the overshoot constraint (e.g., ζ ≈ 0.6 for ~10% overshoot), then increase ω_n to meet the speed requirement — because raising ω_n scales up the response speed without changing the overshoot percentage. This separates the two specs onto different parameters: ζ controls overshoot shape, ω_n controls absolute speed."
+  answer: "Fast rise requires wide bandwidth, which at a fixed ω_n requires low ζ. Small overshoot requires high ζ. Since both bandwidth and overshoot decrease together as ζ increases, the two specs pull in opposite directions on the same parameter. The standard resolution is to first select ζ to satisfy the overshoot constraint (e.g., ζ ≈ 0.6 for ~10% overshoot), then increase ω_n to meet the speed requirement — because raising ω_n scales up the response speed without changing the overshoot percentage. This separates the two specs onto different parameters: ζ controls overshoot shape, ω_n controls absolute speed."
   explanation: "This is the core two-parameter design procedure for second-order systems: (1) set ζ from the overshoot (or M_r) specification, (2) set ω_n from the settling time or bandwidth specification. The trade-off is real but manageable because the two parameters control largely orthogonal aspects of response quality. Recognizing that simultaneous tight specs on both speed and overshoot may require accepting some compromise — or adding a compensator — is the practical skill this topic develops."
 ```
 

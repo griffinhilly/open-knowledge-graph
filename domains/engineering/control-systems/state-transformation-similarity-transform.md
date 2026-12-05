@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 State transformations x̄ = Tx change the state-space representation but not the input-output behavior. Ā = TAT⁻¹, B̄ = TB, C̄ = CT⁻¹. Similarity transformations preserve eigenvalues, transfer function, and controllability/observability properties. Diagonalization and modal forms are special cases used to decouple and simplify analysis.
 
+## How It's Best Learned
+Take A = [0 1; −2 −3], B = [0; 1], C = [1 0], whose eigenvalues −1 and −2 have eigenvectors [1; −1] and [1; −2]. Build P = [1 1; −1 −2] and compute P⁻¹AP = diag(−1, −2), P⁻¹B = [1; −1] and CP = [1 1]. Then check that the new matrices still give the transfer function 1/((s + 1)(s + 2)).
+
+## Common Misconceptions
+- Every textbook writes the transformed matrix as TAT⁻¹. (Texts that define x = Tx̄ get T⁻¹AT instead; the idea is the same with T and T⁻¹ swapped, so check the convention before using a formula.)
+- A clever change of coordinates can make an uncontrollable system controllable. (Controllability is preserved: with x̄ = Tx, the new controllability matrix is T times the old one, so its rank cannot change.)
+- Every A matrix can be diagonalized. (Diagonalization needs n independent eigenvectors; a matrix such as [0 1; 0 0] has only one and can be brought only to Jordan form.)
+
 ## Questions
 
 ```yaml
@@ -56,7 +64,7 @@ State transformations x̄ = Tx change the state-space representation but not the
 - question: "Diagonalizing the system matrix A via a similarity transformation changes the poles of the system to the eigenvalues of the new diagonal matrix Λ, which may differ from the original poles."
   type: true-false
   answer: false
-  explanation: "The diagonal entries of Λ = TAT⁻¹ (when T contains the eigenvectors of A) are precisely the eigenvalues of A — not new values. Diagonalization reveals existing eigenvalues in explicit form; it does not create new ones. The poles of the system are the eigenvalues of A, and since similarity transformations preserve eigenvalues, the poles are identical before and after diagonalization. What changes is the representation: the diagonal form decouples each mode, simplifying analysis, but the underlying dynamics are unchanged."
+  explanation: "The diagonal entries of Λ = TAT⁻¹ (when T⁻¹ has the eigenvectors of A as its columns) are precisely the eigenvalues of A — not new values. Diagonalization reveals existing eigenvalues in explicit form; it does not create new ones. The poles of the system are the eigenvalues of A, and since similarity transformations preserve eigenvalues, the poles are identical before and after diagonalization. What changes is the representation: the diagonal form decouples each mode, simplifying analysis, but the underlying dynamics are unchanged."
 
 - question: "In the similarity transformation, the input matrix transforms as B̄ = TB but the output matrix transforms as C̄ = CT⁻¹. Why are these asymmetric — why not C̄ = TC?"
   type: short-answer
@@ -70,6 +78,6 @@ The state-space representation of a system is not unique — there are infinitel
 
 Why do eigenvalues survive the transformation? From your prerequisite on eigenvalues and eigenvectors, if Av = λv, then (TAT⁻¹)(Tv) = TAv = T(λv) = λ(Tv). The same scalar eigenvalue λ appears in the transformed system, with eigenvector Tv. Because the poles of the transfer function are precisely the eigenvalues of A, and because system stability depends only on pole locations, similarity transformations leave stability completely unchanged. Controllability and observability are also preserved — a system that can be driven from any initial state remains fully controllable after any coordinate change.
 
-The most powerful application is **diagonalization**. If A has n linearly independent eigenvectors v₁, v₂, ..., vₙ, then choosing T = [v₁ v₂ ... vₙ] (the matrix whose columns are eigenvectors) transforms A into a diagonal matrix Λ = diag(λ₁, λ₂, ..., λₙ). In this **modal form**, each transformed state equation decouples: ẋ̄ᵢ = λᵢx̄ᵢ + B̄ᵢu. Mode i evolves independently of all others, controlled only by its own eigenvalue and input coupling. This makes analysis and simulation vastly simpler — you can study each mode of the system in isolation rather than solving a coupled system.
+The most powerful application is **diagonalization**. If A has n linearly independent eigenvectors v₁, v₂, ..., vₙ, then choosing T = [v₁ v₂ ... vₙ]⁻¹ (the inverse of the matrix whose columns are eigenvectors) transforms A into a diagonal matrix Λ = diag(λ₁, λ₂, ..., λₙ). In this **modal form**, each transformed state equation decouples: ẋ̄ᵢ = λᵢx̄ᵢ + B̄ᵢu. Mode i evolves independently of all others, controlled only by its own eigenvalue and input coupling. This makes analysis and simulation vastly simpler — you can study each mode of the system in isolation rather than solving a coupled system.
 
 The deeper implication is that similarity transformations are a change of basis in state space, exactly analogous to rotating coordinate axes in geometry. Just as the distance between two points does not depend on which coordinate system you use to measure it, the input-output behavior of a dynamical system does not depend on which state variables you choose to represent it. Different canonical forms are simply convenient coordinate choices tailored to different analysis tasks: controllable canonical form facilitates pole placement, observable canonical form facilitates observer design, and diagonal form decouples the dynamics for modal analysis. The invariants — eigenvalues, transfer function, controllability/observability — are the true system properties, independent of the basis.

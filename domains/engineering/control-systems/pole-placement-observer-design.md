@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 If system is controllable, state feedback u = -Kx can place closed-loop poles at arbitrary locations. Observer estimates unmeasured states from y; if observable, observer poles can be placed arbitrarily. Pole-placement design trade-off: faster response requires higher gain and larger control effort; observer poles typically placed faster than controller poles (separation principle).
 
+## How It's Best Learned
+Work one 2-state plant fully by hand, such as A = [0 1; −2 −3], B = [0; 1], C = [1 0]. Matching det(sI − A + BK) to s² + 8s + 32 (poles at −4 ± 4j) gives K = [30 5]. Matching det(sI − A + LC) to (s + 12)² gives L = [21; 79]. Then recompute K with Ackermann's formula and confirm that both routes agree.
+
+## Common Misconceptions
+- Controllability guarantees good performance at any chosen pole locations. (It guarantees that a K exists; poles far to the left need large gains that saturate actuators, amplify noise and increase sensitivity to model error.)
+- Observer poles must be faster than controller poles for the closed loop to be stable. (Stability needs only both sets in the left half-plane; the 2–5× rule is about performance, so the estimate settles before it degrades the response.)
+- The desired pole locations always fix K uniquely. (With a single input, K is unique for a given pole set; with several inputs, many different K give the same poles, and the extra freedom can be used to shape eigenvectors or robustness.)
+
 ## Questions
 
 ```yaml
@@ -35,9 +43,9 @@ If system is controllable, state feedback u = -Kx can place closed-loop poles at
     - "The closed-loop system will be stable, but the poles can only be placed on the real axis"
     - "A gain matrix K exists such that the eigenvalues of (A − BK) are exactly {−1 ± 2j, −5, −6}"
     - "The system's natural response is already fast enough; additional feedback only slightly adjusts performance"
-    - "Controllability guarantees the poles can be placed anywhere, including the right half-plane, for testing purposes"
+    - "Controllability guarantees the poles can be placed anywhere using small feedback gains"
   answer: 1
-  explanation: "Controllability is the precise mathematical condition guaranteeing that K can be chosen to make the closed-loop eigenvalues (poles of A − BK) be any desired set of values. This follows from the Cayley-Hamilton theorem: for a controllable system, the controllability matrix has full rank, enabling Ackermann's formula or direct comparison to solve for K given any target characteristic polynomial. Option A is wrong — poles can be placed anywhere in the complex plane (real or complex), not just on the real axis. Option D is technically true as a mathematical statement but misses the point — instability is of course never desired in practice."
+  explanation: "Controllability is the precise mathematical condition guaranteeing that K can be chosen to make the closed-loop eigenvalues (poles of A − BK) be any desired set of values. This follows from the Cayley-Hamilton theorem: for a controllable system, the controllability matrix has full rank, enabling Ackermann's formula or direct comparison to solve for K given any target characteristic polynomial. Option A is wrong — poles can be placed anywhere in the complex plane (real or complex), not just on the real axis. Option D is wrong — controllability guarantees that a K exists, not that it is small; poles placed far from the open-loop poles need large gains."
 
 - question: "In an observer-based control system, why are the observer poles typically designed to be 2 to 5 times faster (further left in the complex plane) than the controller poles?"
   type: multiple-choice

@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 System type (number of integrators in forward path) determines SSE to standard inputs: Type 0 has infinite error to ramp; Type 1 tracks ramps with finite error but infinite error to parabola. Error constants Kp, Kv, Ka quantify SSE magnitude. System type and gain must be chosen to meet steady-state accuracy specifications.
 
+## How It's Best Learned
+Take G(s) = 10(s + 2)/(s(s + 5)) in unity feedback. First check that the closed loop is stable (s² + 15s + 20 = 0 has both roots in the left half-plane), then find Kp = ∞, Kv = 4 and Ka = 0, giving errors of 0, 0.25 and unbounded for a unit step, ramp and parabola. Simulate the ramp case to see the 0.25 lag.
+
+## Common Misconceptions
+- The error constants give the steady-state error even when the closed loop is unstable. (The Final Value Theorem applies only to a stable closed loop; if the loop is unstable, the error grows whatever Kp or Kv says.)
+- System type counts the integrators in the closed-loop transfer function. (It counts poles at s = 0 in the open-loop transfer function of a unity-feedback loop; a loop with non-unity feedback has to be converted to an equivalent unity form first.)
+- An integrator anywhere in the loop removes the offset caused by a constant disturbance. (For a disturbance entering at the plant input, the integrator must be in the controller, before the point where the disturbance enters; an integrator inside the plant, after that point, leaves an offset.)
+
 ## Questions
 
 ```yaml
@@ -45,7 +53,7 @@ System type (number of integrators in forward path) determines SSE to standard i
     - "Option (a) only — gain can always be increased to eliminate steady-state error to any input"
     - "Option (b) only — only a Type 1 or higher system can track a ramp with zero steady-state error"
     - "Neither — ramp tracking with zero SSE requires at least a Type 2 system"
-  answer: 2
+  answer: 3
   explanation: "For a ramp input, SSE = 1/Kv, where Kv = lim(s→0) s·G(s). In a Type 0 system, G(s) has no poles at s=0, so s·G(s) → 0 as s→0, meaning Kv = 0 and SSE = 1/0 = ∞ regardless of gain. Increasing gain does not change the system type — it cannot turn an infinite error finite. Adding one integrator creates a Type 1 system with Kv = finite, giving SSE = 1/Kv. Increasing the gain of a Type 1 system reduces this finite error but only another integrator (Type 2) eliminates it entirely."
 
 - question: "A Type 1 system tracks a constant position (step) command with zero steady-state error and tracks a constant velocity (ramp) command with a finite steady-state error."
@@ -72,6 +80,6 @@ The rule is clean: a system of Type N tracks inputs of polynomial order up to N�
 
 **Error constants** quantify exactly how large the finite errors are. The **position error constant** Kp = lim(s→0) G(s) for Type 0 gives SSE = 1/(1+Kp) to a unit step. For Type 1 and above, Kp = ∞, confirming zero SSE to a step. The **velocity error constant** Kv = lim(s→0) sG(s) gives SSE = 1/Kv to a unit ramp for Type 1 systems. The **acceleration error constant** Ka = lim(s→0) s²G(s) gives SSE = 1/Ka to a unit parabola for Type 2 systems. All three constants derive directly from the Final Value Theorem applied to the error signal E(s) = R(s)/(1 + G(s)).
 
-The practical implication is that you can hit steady-state accuracy specs by either raising the system type or increasing the gain. Increasing gain for a Type 0 system reduces its step error (since SSE = 1/(1+Kp) and Kp = K·...) but can never eliminate it. Adding an integrator to the forward path bumps the system to Type 1 and eliminates step error entirely — but at the cost of reduced phase margin and potentially destabilizing the loop. This tradeoff between accuracy and stability is precisely why compensator design exists, and it leads directly into the compensation design topic this node builds toward.
+The practical implication is that you can hit steady-state accuracy specs by either raising the system type or increasing the gain. Increasing gain for a Type 0 system reduces its step error (since SSE = 1/(1+Kp) and Kp grows in proportion to the gain) but can never eliminate it. Adding an integrator to the forward path bumps the system to Type 1 and eliminates step error entirely — but at the cost of reduced phase margin and potentially destabilizing the loop. This tradeoff between accuracy and stability is precisely why compensator design exists, and it leads directly into the compensation design topic this node builds toward.
 
 

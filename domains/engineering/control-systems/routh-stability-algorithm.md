@@ -20,12 +20,20 @@ status: validated
 # Routh-Hurwitz Stability Test: Algorithm and Application
 
 ## Core Idea
-Routh-Hurwitz test determines stability without computing poles: arrange characteristic polynomial coefficients in a tableau, compute rows using specific rules. Number of sign changes in the first column equals number of poles in right half-plane. Test fails if any element is zero (repeated root on jω-axis); special cases require auxiliary polynomials.
+Routh-Hurwitz test determines stability without computing poles: arrange characteristic polynomial coefficients in a tableau, compute rows using specific rules. Number of sign changes in the first column equals number of poles in right half-plane. A zero in the first column or an all-zero row needs special handling: an ε substitution for a lone zero, an auxiliary polynomial for a zero row.
+
+## How It's Best Learned
+Work a gain problem by hand. For s³ + 3s² + 2s + K, the first column is 1, 3, (6 − K)/3, K, so the loop is stable for 0 < K < 6. At K = 6 the s¹ row vanishes, and the auxiliary polynomial 3s² + 6 gives the imaginary-axis crossing at s = ±j√2. Checking that s³ + 3s² + 2s + 6 = (s² + 2)(s + 3) confirms the table.
+
+## Common Misconceptions
+- Counting the negative entries in the first column gives the number of unstable poles. (Count sign changes instead: 2, 3, −1, 4, 1 has one negative entry but two sign changes, so two right-half-plane roots.)
+- If all the polynomial's coefficients are positive, the system is stable. (Positive coefficients are necessary but not sufficient above second order: s³ + s² + s + 2 has first column 1, 1, −1, 2 and two right-half-plane roots.)
+- An all-zero row means the system is unstable. (It signals roots placed symmetrically about the origin, such as a pair on the imaginary axis; the auxiliary polynomial finds them, and the rest of the table decides between marginal stability and instability.)
 
 ## Questions
 
 ```yaml
-- question: "After constructing the Routh tableau for a 5th-order system, the first column reads: 2, 3, −1, 4, 1. How many poles does the system have in the right half-plane?"
+- question: "After constructing the Routh tableau for a 4th-order system, the first column reads: 2, 3, −1, 4, 1. How many poles does the system have in the right half-plane?"
   type: multiple-choice
   options:
     - "Zero — the first column contains no zeros"
@@ -69,4 +77,4 @@ The algorithm builds a **Routh tableau** row by row. Write the characteristic po
 
 A concrete example grounds the algorithm. For the polynomial s³ + 6s² + 11s + 6 (roots at −1, −2, −3), the tableau's first column contains all positive entries — no sign changes, confirming stability. Perturbing the last coefficient to −6 introduces one RHP root; one sign change appears in the first column. The test is both necessary and sufficient: it cannot give false positives or negatives (in the absence of special cases).
 
-The **special cases** arise regularly in control design and cannot be ignored. If a first-column entry is zero but the row is not entirely zero, a pole lies on the imaginary axis — marginal stability, not Hurwitz stable. The standard workaround replaces the zero with a small positive ε, completes the tableau symbolically, and examines the sign changes as ε → 0⁺. If an **entire row is zero**, the characteristic polynomial has a factor that is itself a polynomial in s² — meaning poles come in symmetric pairs (e.g., ±jω pairs or ±σ pairs symmetric about the origin). In this case, form the **auxiliary polynomial** from the row just above the zero row, differentiate it with respect to s, use the derivative's coefficients to replace the zero row, and continue. The auxiliary polynomial's roots are the marginal poles whose location you need. This all-zero-row case appears naturally when asking "at what gain K does the closed-loop system become marginally stable?" — a standard root locus question that the Routh criterion answers algebraically without plotting.
+The **special cases** arise regularly in control design and cannot be ignored. If a first-column entry is zero but the row is not entirely zero, the polynomial is not Hurwitz: some roots lie on the imaginary axis or in the right half-plane. The standard workaround replaces the zero with a small positive ε, completes the tableau symbolically, and examines the sign changes as ε → 0⁺. If an **entire row is zero**, the characteristic polynomial has a factor that is itself a polynomial in s² — meaning poles come in symmetric pairs (e.g., ±jω pairs or ±σ pairs symmetric about the origin). In this case, form the **auxiliary polynomial** from the row just above the zero row, differentiate it with respect to s, use the derivative's coefficients to replace the zero row, and continue. The auxiliary polynomial's roots are the marginal poles whose location you need. This all-zero-row case appears naturally when asking "at what gain K does the closed-loop system become marginally stable?" — a standard root locus question that the Routh criterion answers algebraically without plotting.

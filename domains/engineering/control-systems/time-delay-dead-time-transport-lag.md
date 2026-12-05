@@ -22,7 +22,15 @@ status: validated
 # Time Delay and Dead-Time Effects in Control
 
 ## Core Idea
-Time delay (transport lag, e^(-sτ)) introduces phase lag proportional to frequency: at high frequencies, phase lag approaches -∞, severely limiting achievable bandwidth and destabilizing feedback. Dead time cannot be canceled by any causal controller; only reduced through faster sensing or predictive control. Design must explicitly account for delay through reduced bandwidth requirements and increased robustness margins.
+Time delay (transport lag, e^(-sτ)) introduces phase lag proportional to frequency: at high frequencies, phase lag approaches -∞, severely limiting achievable bandwidth and destabilizing feedback. Dead time cannot be canceled by any causal controller; it can be reduced through faster sensing and compensated (not removed) by predictive control. Design must explicitly account for delay through reduced bandwidth requirements and increased robustness margins.
+
+## How It's Best Learned
+Tabulate the delay's phase lag ωτ for τ = 0.1 s: 5.7° at 1 rad/s, 28.6° at 5 rad/s and 57.3° at 10 rad/s, with magnitude 1 throughout. Then add e^(−0.1s) to a loop you have already designed, keep the same gain crossover (the delay does not change magnitude), and subtract the lag at that frequency from the old phase margin.
+
+## Common Misconceptions
+- Dead time only shifts the response later, so it merely makes the loop slower. (Inside a feedback loop the delay adds phase lag ωτ that grows with frequency, which erodes phase margin and can make the loop oscillate or go unstable.)
+- A Padé approximation behaves like the delay at all frequencies. (A first-order Padé term matches the delay's phase only at low frequencies; its lag levels off at 180°, while the true delay's lag keeps growing.)
+- A Smith predictor makes the output respond without delay. (With an accurate model it removes the delay from the loop's characteristic equation, but the output still lags the input by τ, since no causal controller can undo the delay.)
 
 ## Questions
 

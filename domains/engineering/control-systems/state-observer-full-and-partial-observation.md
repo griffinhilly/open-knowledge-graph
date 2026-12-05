@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 When not all states are measured, a state observer estimates them from available measurements. The observer is a copy of the system with correction term proportional to measurement error: x̂̇ = Ax̂ + Bu + L(y − ŷ). Observer gain L can place observer eigenvalues anywhere in the LHP.
 
+## How It's Best Learned
+Use a mass with measured position (ẋ₁ = x₂, ẋ₂ = u, y = x₁). Design a full-order observer with both poles at −10, which gives L = [20; 100]. Then build a reduced-order observer for velocity alone: with z = x̂₂ − ℓy and ż = −ℓz − ℓ²y + u, ℓ = 10 puts its single pole at −10. Add noise to y and compare the two velocity estimates.
+
+## Common Misconceptions
+- A reduced-order observer is always the better choice because it is smaller. (It saves computation, but it uses the measured outputs directly, so their noise passes straight into the estimates; a full-order observer filters the measured states as well.)
+- An observer needs the plant's true initial state to work. (The estimation error decays from any starting estimate when A − LC is stable; starting from x̂(0) = 0 is common.)
+- Any observer gain that makes A − LC stable works equally well. (Gains with the same stability can differ widely in noise sensitivity and in robustness to model error, so the choice of pole locations still matters.)
+
 ## Questions
 
 ```yaml

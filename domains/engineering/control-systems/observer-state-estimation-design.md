@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 Not all states are measurable; observers estimate unmeasurable states from available outputs. Full-state observer reconstructs all n states from m outputs (requires observability). Observer eigenvalues are assigned like state feedback to control estimation error convergence. Faster observer response improves tracking but increases noise sensitivity. Trade-off between estimation accuracy and robustness to measurement noise.
 
+## How It's Best Learned
+Start from a mass with only a position sensor: ẋ₁ = x₂, ẋ₂ = u, y = x₁. With L = [l₁; l₂], A − LC has characteristic polynomial s² + l₁s + l₂, so observer poles at −10 and −10 need l₁ = 20 and l₂ = 100. Simulate from a wrong initial estimate, first with a clean y and then a noisy one, to see the speed-noise tradeoff.
+
+## Common Misconceptions
+- If a state has no sensor, its value cannot be known. (When the system is observable, the observer rebuilds that state from the output history and the known input; position measurements plus the model are enough to estimate velocity.)
+- Faster observer poles are always better because the estimate converges sooner. (Faster poles need a larger L, which feeds more measurement noise into x̂; noise and unmodeled dynamics limit how fast the observer should be.)
+- Once the error has converged, the estimate is exact. (The equation ė = (A − LC)e assumes the observer's model matches the plant; with model mismatch or unmeasured disturbances, a residual error remains that L can shrink but usually not remove.)
+
 ## Questions
 
 ```yaml

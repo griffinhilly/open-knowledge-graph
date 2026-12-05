@@ -23,6 +23,14 @@ status: validated
 ## Core Idea
 Second-order systems have two poles determined by natural frequency ωₙ and damping ratio ζ. For ζ < 1 (underdamped), response oscillates; ζ = 1 (critically damped) is the fastest non-oscillatory response; ζ > 1 (overdamped) is slower and non-oscillatory.
 
+## How It's Best Learned
+Solve s² + 2ζs + 1 = 0 (ωₙ = 1) for ζ = 0.5, 1 and 2. The roots are −0.5 ± j0.87, a double root at −1, and −0.27 and −3.73. Plot them on the s-plane beside the three step responses. The sign of ζ² − 1 decides whether the roots are complex or real, and the slow root at −0.27 explains why the ζ = 2 response is the slowest.
+
+## Common Misconceptions
+- Lighter damping makes the system faster overall. (Low ζ shortens the rise time but lengthens settling, because the oscillation decays slowly.)
+- In an overdamped system both poles shape the response equally. (The pole nearer the origin decays slowest and dominates the later response; as ζ grows at fixed ωₙ, that pole moves toward the origin.)
+- Any system with two poles follows the standard overshoot and settling formulas. (Those formulas assume H(s) = ωₙ²/(s² + 2ζωₙs + ωₙ²) with no zeros; a zero in the numerator changes overshoot and timing even with the same poles.)
+
 ## Questions
 
 ```yaml

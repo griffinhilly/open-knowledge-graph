@@ -25,7 +25,15 @@ status: validated
 # State-Space Canonical Forms: Controllable and Observable Forms
 
 ## Core Idea
-Controllable canonical form (companion form) reveals system controllability; observable canonical form reveals observability. Both are unique representations of the same system, obtained via similarity transformations. Canonical forms simplify controller and observer design by placing A, B, C matrices in special patterns where pole placement is straightforward.
+Controllable canonical form (companion form) is controllable by construction; observable canonical form is observable by construction. For a minimal realization, both represent the same system and are related by a similarity transformation. Canonical forms simplify controller and observer design by placing A, B, C matrices in special patterns where pole placement is straightforward.
+
+## How It's Best Learned
+Write H(s) = (s + 3)/(s² + 3s + 2) in controllable canonical form (A = [0 1; −2 −3], B = [0; 1], C = [3 1]) and in observable form as its transpose (Aᵀ, Cᵀ, Bᵀ), and confirm both give the same C(sI − A)⁻¹B. Then repeat with (s + 1)/(s² + 3s + 2): its controllable form is unobservable, because the zero cancels the pole at −1.
+
+## Common Misconceptions
+- The poles appear on the diagonal of a canonical-form A matrix. (A companion matrix holds the characteristic polynomial's coefficients in one row or column; the poles are its eigenvalues. Modal form is the one with the poles on the diagonal.)
+- In controllable canonical form, the gains in K equal the desired polynomial coefficients. (Each gain is a desired coefficient minus the matching open-loop coefficient, so a coefficient that already has the right value needs zero gain.)
+- The state variables in a canonical form are physical quantities. (They are coordinates chosen for structure; in controllable form they are an internal variable and its derivatives, which may match no sensor.)
 
 ## Questions
 
@@ -48,7 +56,7 @@ Controllable canonical form (companion form) reveals system controllability; obs
     - "Controllable canonical form diagonalizes A, making eigenvalue computation trivial"
     - "The companion matrix structure automatically satisfies Nyquist stability margins"
   answer: 1
-  explanation: "In controllable canonical form, the A matrix is the companion matrix whose last row is [−a₀, −a₁, …, −aₙ₋₁], where a₀ through aₙ₋₁ are the open-loop characteristic polynomial coefficients. State feedback u = −Kx modifies the last row by subtracting K, directly producing a new characteristic polynomial with coefficients [−a₀+k₁, −a₁+k₂, …, −aₙ₋₁+kₙ]. Desired pole locations specify the desired polynomial coefficients, so solving for K is simple coefficient matching. In a general state-space representation, this same calculation requires solving a large linear system (Ackermann's formula), which is more cumbersome."
+  explanation: "In controllable canonical form, the A matrix is the companion matrix whose last row is [−a₀, −a₁, …, −aₙ₋₁], where a₀ through aₙ₋₁ are the open-loop characteristic polynomial coefficients. State feedback u = −Kx modifies the last row by subtracting K, directly producing a new last row [−a₀−k₁, −a₁−k₂, …, −aₙ₋₁−kₙ], so the new characteristic polynomial has coefficients aᵢ + kᵢ₊₁. Desired pole locations specify the desired polynomial coefficients, so solving for K is simple coefficient matching. In a general state-space representation, this same calculation requires solving a large linear system (Ackermann's formula), which is more cumbersome."
 
 - question: "A similarity transformation T applied to a state-space model changes the eigenvalues of A, and thus moves the system's poles."
   type: true-false
@@ -58,7 +66,7 @@ Controllable canonical form (companion form) reveals system controllability; obs
 - question: "Controllable canonical form and observable canonical form are two different systems that share the same poles but may produce different outputs for the same input."
   type: true-false
   answer: false
-  explanation: "Both canonical forms are representations of the same system — they have the same transfer function H(s) = C(sI−A)⁻¹B and therefore produce identical outputs for any given input. They differ only in which linear combinations of the underlying modes are called 'state variables.' The transformation T that converts between them is invertible, so no information about the system's dynamics is lost or added. They are not different systems; they are the same system viewed from different state-variable coordinates."
+  explanation: "Both canonical forms are representations of the same system — they have the same transfer function H(s) = C(sI−A)⁻¹B and therefore produce identical outputs for any given input. They differ only in which linear combinations of the underlying modes are called 'state variables.' For a minimal realization, the transformation T that converts between them is invertible, so no information about the system's dynamics is lost or added. They are not different systems; they are the same system viewed from different state-variable coordinates."
 
 - question: "Explain the duality between controllable and observable canonical forms, and what this duality means for the practical relationship between controller design and observer design."
   type: short-answer
@@ -70,7 +78,7 @@ Controllable canonical form (companion form) reveals system controllability; obs
 
 When you first write a state-space model (x′ = Ax + Bu, y = Cx + Du), the A, B, and C matrices depend on which physical variables you chose as states. Rotate to a different basis — a different choice of state variables — and you get a different-looking but mathematically equivalent model. The key insight is that infinitely many state-space representations correspond to the same input-output transfer function. **Canonical forms** are special, standardized choices of that basis that reveal structural properties of the system and make design calculations tractable.
 
-**Controllable canonical form** (also called companion form) restructures the model so that the A matrix takes on a companion matrix pattern — its last row contains the coefficients of the characteristic polynomial — while B is a simple column vector with a 1 in the last entry. This form makes it immediately obvious whether you can drive all modes from the input, and it makes **pole placement** by state feedback nearly mechanical: because the feedback gain vector directly modifies the coefficients of the characteristic polynomial, choosing desired closed-loop poles tells you exactly what gains to use.
+**Controllable canonical form** (also called companion form) restructures the model so that the A matrix takes on a companion matrix pattern — its last row contains the coefficients of the characteristic polynomial — while B is a simple column vector with a 1 in the last entry. This form is controllable by construction, and it makes **pole placement** by state feedback nearly mechanical: because the feedback gain vector directly modifies the coefficients of the characteristic polynomial, choosing desired closed-loop poles tells you exactly what gains to use.
 
 **Observable canonical form** is the dual: it places A in a companion pattern and C in a simple row vector, making it straightforward to design a **Luenberger observer** (a reconstructor for unmeasured states). The duality between controllability and observability — a deep result in linear systems — means that the mathematics of observer design in observable canonical form mirrors exactly the mathematics of controller design in controllable canonical form. If you understand one, you understand both.
 
