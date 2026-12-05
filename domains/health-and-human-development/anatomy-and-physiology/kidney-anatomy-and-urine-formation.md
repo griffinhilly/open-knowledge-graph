@@ -31,6 +31,15 @@ status: validated
 ## Core Idea
 Each kidney contains about one million nephrons. In Bowman's capsule, the glomerulus filters water, glucose, amino acids, and urea from blood into the tubule (ultrafiltration). As filtrate moves through the proximal tubule, loop of Henle, and distal tubule, essential molecules are reabsorbed into blood while wastes are concentrated. The final urine is stored in the bladder and excreted.
 
+## How It's Best Learned
+On a labeled nephron diagram, follow a day's 180 liters of filtrate segment by segment, writing what leaves the tubule and what stays, until about 1–2 liters of urine remain. Then trace the collecting duct twice, once with ADH present and once without, to see where the final concentration of the urine is decided.
+
+## Common Misconceptions
+- The glomerulus filters out only waste and leaves useful molecules in the blood. (Filtration does not sort useful from waste: water and small solutes such as glucose, amino acids and urea all enter the filtrate, and the tubules then reabsorb about 99% of the filtered volume.)
+- Glucose in urine is normal because glucose is a waste product. (Healthy proximal tubules reabsorb filtered glucose; it typically appears in urine only when blood glucose is high enough to saturate the transporters, as in uncontrolled diabetes.)
+- ADH concentrates urine by pumping water out of the collecting duct. (ADH inserts aquaporin channels; water then leaves passively by osmosis toward the salty medulla that the loop of Henle built.)
+- The loop of Henle's job is to make the fluid inside it concentrated. (Its main product is the salt gradient in the medulla; fluid leaving the ascending limb is more dilute than plasma, and the final concentrating step happens in the collecting duct.)
+
 ## Questions
 
 ```yaml

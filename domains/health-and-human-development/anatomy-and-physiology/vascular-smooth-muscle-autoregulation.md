@@ -26,6 +26,12 @@ Vascular smooth muscle contraction is regulated by intracellular calcium through
 ## How It's Best Learned
 Understand the calcium-signaling cascade from receptor to contraction. Study myogenic autoregulation (Bayliss effect) and metabolic autoregulation (adenosine, lactate accumulation). Examine how endothelial dysfunction contributes to hypertension.
 
+## Common Misconceptions
+- A rise in pressure always widens an arteriole and pushes more flow through it. (In many vascular beds the extra stretch makes the smooth muscle contract, which narrows the vessel and keeps flow near constant; this is the myogenic or Bayliss response.)
+- Vascular smooth muscle uses troponin, as skeletal muscle does. (It lacks troponin; calcium binds calmodulin, which activates MLCK to phosphorylate myosin.)
+- Autoregulation keeps flow constant at any blood pressure. (It works only within a range of pressures; outside that range flow follows pressure, as when severe hypertension breaks through cerebral autoregulation.)
+- Nitric oxide is made by the smooth muscle cells themselves. (Endothelial cells make NO, which diffuses into the smooth muscle, raises cGMP and lowers intracellular calcium.)
+
 ## Questions
 
 ```yaml

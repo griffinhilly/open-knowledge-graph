@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 Bone is a composite material combining mineral (hydroxyapatite) with collagen fibers, creating structures optimized for load bearing while remaining light. Bone microarchitecture—trabecular orientation and cortical thickness—follows stress patterns imposed by muscle and gravity. Mechanical properties vary by region and adapt to functional demands through remodeling.
 
+## How It's Best Learned
+Compare a solid rod with a hollow tube made from the same amount of material: the tube resists bending better because its material sits farther from the center, which is the design of a long bone's shaft. Then trace the trabecular lines on an image of a sectioned upper femur and mark which ones follow compression and which follow tension when standing.
+
+## Common Misconceptions
+- Bone is a fixed scaffold once growth stops. (Bone is living tissue that osteocytes, osteoblasts and osteoclasts keep remodeling in response to load throughout life.)
+- Enough calcium in the diet keeps bones strong. (Loading drives bone maintenance; without it, as in long bed rest or spaceflight, bone is lost even with adequate calcium.)
+- Bone strength depends only on mineral density. (Architecture also matters: trabecular connectivity, trabecular orientation and cortical thickness all affect strength, so bones with similar density can differ in fracture risk.)
+- More mineral always makes bone better. (Mineral gives stiffness but alone is brittle; collagen supplies toughness and tensile strength, and the composite outperforms either part.)
+
 ## Questions
 
 ```yaml

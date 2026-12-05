@@ -29,6 +29,15 @@ status: validated
 ## Core Idea
 Metabolism shifts between fed and fasted states through coordinated hormonal control: high insulin-to-glucagon ratio in the fed state promotes glucose uptake, glycogen synthesis, and protein synthesis, while low insulin and high glucagon in fasting activate lipolysis, ketone production, and gluconeogenesis. The liver acts as a metabolic hub, switching between glucose uptake and glucose output. Tissue-specific responses reflect different metabolic roles (brain glucose-dependent, muscle metabolically flexible, adipose primarily energy storage).
 
+## How It's Best Learned
+Build a table with columns for the fed and fasted states and rows for liver, muscle, adipose tissue and brain, and fill in each tissue's main fuel and what it stores or releases. Then walk a timeline from a meal through an overnight fast to several days without food, marking when glycogenolysis, gluconeogenesis and ketogenesis become the main suppliers of fuel.
+
+## Common Misconceptions
+- During a fast the body burns glucose until it runs out, then switches to fat. (The shift is gradual and overlapping: as insulin falls and glucagon rises, glycogen breakdown, gluconeogenesis and fat release rise together, and ketone production grows as the fast lengthens.)
+- The brain switches to burning fatty acids when glucose runs low. (The brain makes little use of fatty acids as fuel; in prolonged fasting the liver turns fatty acids into ketone bodies, which the brain can use.)
+- Gluconeogenesis makes new glucose out of fat. (Its substrates are lactate, amino acids and glycerol; the glycerol from triglycerides can become glucose, but the even-chain fatty acids that make up most body fat cannot be converted into net glucose in humans.)
+- Muscle glycogen can be released to keep blood glucose up. (Muscle lacks glucose-6-phosphatase, so it cannot export free glucose; muscle glycogen fuels the muscle itself, while liver glycogen supplies the blood.)
+
 ## Questions
 
 ```yaml

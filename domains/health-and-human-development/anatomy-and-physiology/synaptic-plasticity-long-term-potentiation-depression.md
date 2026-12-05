@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 Synaptic strength changes through activity-dependent plasticity: long-term potentiation (LTP) strengthens synapses when postsynaptic stimulation enables NMDA-mediated Ca²⁺ influx, activating kinases that phosphorylate and insert AMPA receptors. Long-term depression (LTD) weakens synapses through opposite mechanisms. The pattern and timing of pre- and postsynaptic activity determines whether potentiation or depression occurs, encoding stimulus relationships and enabling learning.
 
+## How It's Best Learned
+Build a truth table for the NMDA receptor with two inputs, glutamate present or absent and the postsynaptic membrane at rest or depolarized, and fill in whether Mg²⁺ blocks the channel and whether Ca²⁺ enters. Then draw a line of postsynaptic Ca²⁺ level and mark the moderate zone that favors LTD and the high zone that favors LTP.
+
+## Common Misconceptions
+- NMDA receptors respond to glutamate alone. (At resting potential Mg²⁺ blocks the channel, so it passes Ca²⁺ only when glutamate is bound and the membrane is already depolarized.)
+- Once LTP is set up, NMDA receptors are needed to keep it going. (NMDA receptors are needed to induce LTP; its expression depends largely on the added and modified AMPA receptors.)
+- LTD is a passive fading of synaptic strength. (LTD is an active process triggered by particular activity patterns, such as prolonged low-frequency stimulation, that lead to removal of AMPA receptors.)
+- Any two neurons that fire close together in time will strengthen their connection. (In spike-timing-dependent plasticity order matters: presynaptic firing shortly before postsynaptic firing tends to potentiate, while the reverse order tends to depress.)
+
 ## Questions
 
 ```yaml
@@ -52,7 +61,7 @@ Synaptic strength changes through activity-dependent plasticity: long-term poten
 - question: "Long-term depression (LTD) uses a completely different receptor and ion channel than LTP, which is why weak stimulation produces the opposite outcome."
   type: true-false
   answer: false
-  explanation: "LTD and LTP both depend on the NMDA receptor and Ca²⁺ influx — the same receptor and the same ion. What differs is the amplitude and kinetics of the Ca²⁺ signal. High-frequency or coincident stimulation produces a large, rapid Ca²⁺ rise that activates kinases (particularly CaMKII), leading to AMPA receptor phosphorylation and insertion (LTP). Weak or asynchronous stimulation produces a smaller, slower Ca²⁺ signal that preferentially activates phosphatases, leading to AMPA receptor dephosphorylation and internalization (LTD). Same receptor, same ion, opposite outcomes — determined by the pattern of activity."
+  explanation: "At classic hippocampal (CA1) synapses, LTD and LTP both depend on the NMDA receptor and Ca²⁺ influx — the same receptor and the same ion. (Some other forms of LTD, such as in the cerebellum, rely on metabotropic glutamate receptors instead.) What differs is the amplitude and kinetics of the Ca²⁺ signal. High-frequency or coincident stimulation produces a large, rapid Ca²⁺ rise that activates kinases (particularly CaMKII), leading to AMPA receptor phosphorylation and insertion (LTP). Weak or asynchronous stimulation produces a smaller, slower Ca²⁺ signal that preferentially activates phosphatases, leading to AMPA receptor dephosphorylation and internalization (LTD). Same receptor, same ion, opposite outcomes — determined by the pattern of activity."
 
 - question: "Why does the direction of synaptic change — potentiation versus depression — depend on the pattern of Ca²⁺ influx rather than simply on whether Ca²⁺ enters the postsynaptic cell?"
   type: short-answer
@@ -70,4 +79,4 @@ From your study of synaptic transmission, you know that a synapse communicates b
 
 This timing-dependence has a precise formulation called **spike-timing-dependent plasticity (STDP)**: if the presynaptic neuron fires just before the postsynaptic neuron (pre then post), LTP results; if the order reverses (post then pre), LTD results. The logic is causal: a synapse strengthens when its activity appears to have caused the postsynaptic response, and weakens when it fired too late to have been the cause. This elegantly instantiates the Hebbian maxim that "neurons that fire together wire together" — and its corollary, neurons that fire out of phase weaken their connection. The asymmetric timing window, typically tens of milliseconds, is the biological implementation of associative learning at the cellular scale.
 
-The link to memory consolidation — your builds-toward topic — lies in the hippocampus, where LTP is the most studied and best-documented example. The formation of new explicit memories depends on hippocampal synaptic strengthening driven by these same NMDA/AMPA mechanisms. Blocking NMDA receptors in the hippocampus impairs new memory formation without affecting retrieval of old memories, demonstrating that LTP is not just a laboratory curiosity but the actual cellular substrate of learning.
+The link to memory consolidation lies in the hippocampus, where LTP is the most studied and best-documented example. The formation of new explicit memories depends on hippocampal synaptic strengthening driven by these same NMDA/AMPA mechanisms. Blocking NMDA receptors in the hippocampus impairs new memory formation without affecting retrieval of old memories, supporting the view that LTP is not just a laboratory curiosity but a leading candidate for a cellular basis of learning.

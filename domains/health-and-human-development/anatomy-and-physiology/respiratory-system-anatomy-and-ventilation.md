@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 The respiratory tract conducts air from nose through trachea, bronchi, and bronchioles to alveoli in the lungs. The diaphragm and intercostal muscles create pressure gradients that move air in and out. Ventilation (bulk air movement) must match perfusion (blood flow) to optimize gas exchange across the huge surface area of alveoli.
 
+## How It's Best Learned
+Build or watch a bell-jar lung model: pulling the rubber "diaphragm" down lowers the pressure inside the jar and the balloon lungs inflate, which shows Boyle's law at work. Then compare 12 breaths of 500 mL with 24 breaths of 250 mL per minute, subtracting 150 mL of dead space from each breath, to see how much air reaches the alveoli.
+
+## Common Misconceptions
+- Air rushing in is what expands the lungs. (The diaphragm and external intercostals enlarge the thorax first; the resulting drop in pressure below atmospheric draws air in.)
+- Breathing out at rest takes muscle effort. (Quiet exhalation is passive, driven by elastic recoil; expiratory muscles join in during forced exhalation, as in exercise or coughing.)
+- Gas exchange happens all along the airways. (The conducting zone, from the nose to the terminal bronchioles, exchanges no gas; exchange begins in the respiratory bronchioles and alveoli.)
+- Low oxygen dilates lung blood vessels, as it does in other tissues. (Pulmonary arterioles constrict when their alveoli are hypoxic, steering blood toward better-ventilated regions.)
+
 ## Questions
 
 ```yaml
@@ -66,7 +75,7 @@ The respiratory tract conducts air from nose through trachea, bronchi, and bronc
 
 ## Explainer
 
-The respiratory system solves a fundamental delivery problem: how to bring atmospheric oxygen into contact with blood, and how to expel CO₂ that blood brings from the tissues. The solution is an elaborate branching tree that starts wide (the trachea, about 2 cm across) and ends in roughly 300 million microscopic **alveoli**, each surrounded by capillaries. The total surface area of the alveoli is approximately 70 square meters — about the size of a tennis court — packed into lungs that fit inside your chest. This enormous surface area exists to maximize the diffusion interface, because gas exchange depends on surface contact, not bulk flow.
+The respiratory system solves a fundamental delivery problem: how to bring atmospheric oxygen into contact with blood, and how to expel CO₂ that blood brings from the tissues. The solution is an elaborate branching tree that starts wide (the trachea, about 2 cm across) and ends in roughly 300 million microscopic **alveoli**, each surrounded by capillaries. The total surface area of the alveoli is approximately 70 square meters — roughly a quarter to a third of a tennis court — packed into lungs that fit inside your chest. This enormous surface area exists to maximize the diffusion interface, because gas exchange depends on surface contact, not bulk flow.
 
 The conducting zone — nose, pharynx, larynx, trachea, bronchi, and bronchioles — does no gas exchange; its job is to warm, humidify, and filter incoming air, and to conduct it to the **respiratory zone** where alveoli begin. From your study of epithelial and connective tissue types, you can see this reflected in the wall structure: conducting airways are lined with ciliated pseudostratified columnar epithelium that sweeps particles out, while alveolar walls are extremely thin (type I pneumocytes, just 0.1–0.5 μm thick) to minimize the diffusion distance for gases.
 

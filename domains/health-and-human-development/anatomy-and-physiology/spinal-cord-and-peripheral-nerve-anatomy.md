@@ -22,6 +22,15 @@ status: validated
 ## Core Idea
 The spinal cord is organized into segments with dorsal sensory roots and ventral motor roots that merge into spinal nerves. Gray matter (neurons and synapses) forms a butterfly-shaped core; white matter (axons) surrounds it in ascending and descending tracts. Spinal nerves carry sensory and motor signals between the CNS and body.
 
+## How It's Best Learned
+Draw a cord cross-section and add one sensory and one motor neuron, labeling the dorsal root ganglion, dorsal root, dorsal horn, ventral horn, ventral root and spinal nerve. Then draw the dorsal columns, spinothalamic tract and corticospinal tract as lines, mark where each crosses the midline, and use the drawing to predict the deficits from a right-sided hemisection.
+
+## Common Misconceptions
+- The spinal cord runs the full length of the vertebral column. (In adults it ends near L1–L2; below that, nerve roots continue as the cauda equina.)
+- A spinal nerve carries either sensory or motor fibers. (Spinal nerves are mixed: the dorsal sensory root and ventral motor root merge just outside the cord.)
+- White matter is where the neuron cell bodies are. (Gray matter holds the cell bodies and synapses; white matter is mostly myelinated axons running in tracts.)
+- All sensory pathways cross the midline at the same level. (Pain and temperature fibers cross within a segment or two of entry, while fine touch and proprioception ascend on the same side and cross in the medulla.)
+
 ## Questions
 
 ```yaml

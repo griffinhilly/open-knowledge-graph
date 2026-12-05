@@ -24,6 +24,15 @@ status: validated
 ## Core Idea
 The small intestine absorbs carbohydrates, proteins, fats, and micronutrients through coordinated brush-border enzyme activity and selective transporter expression. Glucose enters via SGLT1 (Na⁺-dependent), fructose via GLUT5 (passive), and amino acids via multiple amino acid transporters. Fats are emulsified by bile, hydrolyzed to monoglycerides and fatty acids, and reconstituted into chylomicrons for lymphatic transport. Different nutrients are absorbed preferentially in different intestinal regions based on transporter distribution.
 
+## How It's Best Learned
+Draw one enterocyte with its apical side facing the lumen and its basolateral side facing the blood, then place each transporter on the correct membrane: SGLT1, GLUT5 and PepT1 on the apical side, GLUT2 and the Na⁺/K⁺-ATPase on the basolateral side. Route glucose, fructose, a dipeptide and a triglyceride through the cell and name where each one leaves: portal blood or lacteal.
+
+## Common Misconceptions
+- Glucose and fructose enter the enterocyte through the same transporter. (Glucose and galactose enter through SGLT1, coupled to Na⁺; fructose enters through GLUT5 by facilitated diffusion. Both leave through GLUT2 on the basolateral side.)
+- SGLT1 uses ATP directly to pull glucose into the cell. (SGLT1 is powered by Na⁺ flowing down its gradient; the ATP is spent by the basolateral Na⁺/K⁺-ATPase that keeps that gradient in place, which is why this is called secondary active transport.)
+- Dietary fat crosses the brush border as whole triglycerides. (Lipase first splits triglycerides into 2-monoglycerides and free fatty acids, which micelles carry to the brush border; the enterocyte rebuilds triglycerides inside.)
+- Absorbed long-chain fats go straight to the liver in portal blood, like sugars and amino acids. (They are packed into chylomicrons, which are too large to enter the villus capillaries, and travel through lacteals and the thoracic duct into the systemic blood.)
+
 ## Questions
 
 ```yaml
@@ -65,7 +74,7 @@ The small intestine absorbs carbohydrates, proteins, fats, and micronutrients th
 
 ## Explainer
 
-You already know from epithelial transport that epithelial cells are architecturally polarized — apical membranes face the lumen and are distinct in composition from basolateral membranes facing the bloodstream. The intestinal enterocyte applies this principle with extraordinary specificity. The apical surface is densely packed with **microvilli** forming the **brush border**, amplifying absorptive surface area roughly 600-fold. Embedded in the brush border membrane are digestive enzymes (lactase, sucrase-isomaltase, peptidases) and an array of nutrient transporters, each tuned to a different molecule class. The strategy: break nutrients into absorbable units at the apical surface, import them into the cell using specific transporters, and export them across the basolateral membrane into portal blood or lymph.
+You already know from epithelial transport that epithelial cells are architecturally polarized — apical membranes face the lumen and are distinct in composition from basolateral membranes facing the bloodstream. The intestinal enterocyte applies this principle with extraordinary specificity. The apical surface is densely packed with **microvilli** forming the **brush border**, amplifying absorptive surface area roughly 20-fold (about 600-fold together with the circular folds and villi). Embedded in the brush border membrane are digestive enzymes (lactase, sucrase-isomaltase, peptidases) and an array of nutrient transporters, each tuned to a different molecule class. The strategy: break nutrients into absorbable units at the apical surface, import them into the cell using specific transporters, and export them across the basolateral membrane into portal blood or lymph.
 
 For **sugars**, the mechanism depends on the sugar. Glucose and galactose enter through **SGLT1** (Sodium-Glucose Linked Transporter 1) on the apical membrane — a secondary active transporter that co-transports one glucose molecule with two sodium ions, using the sodium gradient maintained by basolateral Na⁺/K⁺-ATPase as the energy source. This allows glucose uptake even against its concentration gradient, essential after a carbohydrate-rich meal when the lumen glucose concentration may still be lower than the cytoplasm. Fructose, however, uses **GLUT5**, a facilitated diffusion transporter that requires no energy — it simply flows down its concentration gradient. Both sugars then exit the cell through **GLUT2** on the basolateral membrane into the portal circulation. This distinction explains why fructose absorption can be overwhelmed (GLUT5 has limited capacity), causing osmotic diarrhea with very high fructose loads.
 

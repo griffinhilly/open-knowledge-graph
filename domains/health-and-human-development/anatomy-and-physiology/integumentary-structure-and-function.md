@@ -26,6 +26,15 @@ status: validated
 ## Core Idea
 The skin serves multiple functions: it provides a protective barrier against pathogens and dehydration through tight epithelial junctions and keratin; it allows sensory perception of pressure, temperature, and pain through specialized receptors; it participates in thermoregulation through blood vessel control and sweat secretion. The epidermis is continuously renewed from basal stem cells that differentiate as they migrate outward, whereas the dermis provides structural support and contains sensory nerve endings.
 
+## How It's Best Learned
+Draw a vertical slice of skin from the surface down to the hypodermis, label the epidermal strata and the dermal structures, and trace one keratinocyte from the basal layer to the surface. Then run two scenarios through the drawing, a full-thickness burn and a hot day, and mark which structures each one disables or calls into action for barrier, sensation and heat loss.
+
+## Common Misconceptions
+- The surface of the skin is made of living cells. (The outermost epidermal cells are dead and packed with keratin; living, dividing keratinocytes sit deeper, starting in the basal layer.)
+- Melanocytes and their pigment are found in the dermis. (Melanocytes sit in the basal layer of the epidermis and pass melanin to neighboring keratinocytes.)
+- The epidermis has its own blood vessels. (The epidermis is avascular; its living cells receive nutrients by diffusion from capillaries in the dermis.)
+- Flushed skin during exercise means the skin is making extra heat. (Flushing shows dilated dermal arterioles carrying warm blood from the core to the surface, where the heat is lost to the environment.)
+
 ## Questions
 
 ```yaml

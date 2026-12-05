@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 Arteriolar smooth muscle tone is controlled by neural (sympathetic), endothelial, and metabolic factors. The endothelium releases nitric oxide to cause vasodilation and endothelin to cause vasoconstriction. Metabolic autoregulation allows tissues to match blood flow to their metabolic needs through local accumulation of metabolites like adenosine and hydrogen ions, which cause vasodilation.
 
+## How It's Best Learned
+Work Poiseuille's fourth-power rule with numbers: reduce an arteriole's radius by 10%, 20% and 50% and compute the new flow at the same pressure difference (about 66%, 41% and 6% of the original). Then sort norepinephrine, nitric oxide, endothelin-1, adenosine, H⁺ and K⁺ by source (nerve, endothelium or tissue) and by effect (constrict or dilate).
+
+## Common Misconceptions
+- Blood pressure is what decides how much blood each organ gets. (With arterial pressure held fairly steady, flow to each organ is set mainly by the resistance of its arterioles, which neural, endothelial and metabolic signals adjust.)
+- More sympathetic activity always means less blood flow to muscle. (During exercise, metabolites in working muscle override sympathetic constriction there, while resting tissues stay constricted.)
+- Cutting a tissue's sympathetic nerves makes its vessels clamp down. (Removing sympathetic tone dilates the vessels, because resting tone partly depends on ongoing norepinephrine release.)
+- The endothelium is a passive lining. (Endothelial cells sense shear and chemical signals and release nitric oxide to relax, or endothelin-1 to contract, the underlying smooth muscle.)
+
 ## Questions
 
 ```yaml

@@ -21,6 +21,15 @@ status: validated
 ## Core Idea
 Synaptic transmission occurs when presynaptic depolarization opens voltage-gated Ca²⁺ channels, triggering vesicle fusion and neurotransmitter release. Released transmitters diffuse across the synaptic cleft, bind postsynaptic receptors, and generate excitatory or inhibitory currents. Removal by reuptake and enzymatic degradation terminates the signal. Synaptic strength depends on available vesicles, reuptake efficiency, and receptor density.
 
+## How It's Best Learned
+Make a five-step flow chart: action potential arrives, Ca²⁺ channels open, vesicles fuse, transmitter binds receptors, transmitter is cleared. Then place botulinum toxin, an SSRI, cocaine and a nerve agent on the chart, marking the step each one acts on and predicting whether it strengthens or weakens the postsynaptic signal.
+
+## Common Misconceptions
+- The action potential jumps across the synapse. (At a chemical synapse the electrical signal stops at the terminal; it is converted into transmitter release and then back into an electrical change in the next cell.)
+- Calcium carries the signal across the cleft. (Ca²⁺ acts inside the presynaptic terminal to trigger vesicle fusion; the neurotransmitter is what diffuses across the cleft.)
+- Neurotransmitters are cleared mainly by enzymes that break them down. (Many transmitters, including serotonin and dopamine, are cleared mainly by reuptake; enzymatic breakdown in the cleft is the main route for acetylcholine.)
+- Each neurotransmitter has one receptor and one effect. (Most transmitters act on several receptor types, and many have both ionotropic and metabotropic receptors, so one transmitter can have fast or slow, excitatory or inhibitory effects depending on the receptor.)
+
 ## Questions
 
 ```yaml
@@ -39,10 +48,10 @@ Synaptic transmission occurs when presynaptic depolarization opens voltage-gated
   options:
     - "Ca²⁺ directly activates postsynaptic receptors, bypassing neurotransmitter"
     - "Ca²⁺ provides the membrane potential needed to initiate the action potential"
-    - "Ca²⁺ binds SNARE complex proteins, triggering vesicle fusion and neurotransmitter release"
+    - "Ca²⁺ binds synaptotagmin, which acts on the SNARE complex to trigger vesicle fusion and neurotransmitter release"
     - "Ca²⁺ opens postsynaptic ion channels, producing excitatory currents"
   answer: 2
-  explanation: "Calcium is the critical coupling signal that converts the electrical signal (action potential depolarization) into a chemical signal (neurotransmitter release). When voltage-gated Ca²⁺ channels open, Ca²⁺ rushes in and binds SNARE complex proteins, catalyzing vesicle fusion with the presynaptic membrane. It does not directly activate postsynaptic receptors (that is the neurotransmitter's job) nor generate the action potential itself."
+  explanation: "Calcium is the critical coupling signal that converts the electrical signal (action potential depolarization) into a chemical signal (neurotransmitter release). When voltage-gated Ca²⁺ channels open, Ca²⁺ rushes in and binds synaptotagmin, the vesicle's calcium sensor, which then acts on the SNARE complex to drive vesicle fusion with the presynaptic membrane. It does not directly activate postsynaptic receptors (that is the neurotransmitter's job) nor generate the action potential itself."
 
 - question: "Ionotropic receptors produce slower, longer-lasting effects than metabotropic receptors because they must wait for G-protein cascades to amplify the signal."
   type: true-false
@@ -64,7 +73,7 @@ Synaptic transmission occurs when presynaptic depolarization opens voltage-gated
 
 A synapse is the communication junction between neurons, and the logic of synaptic transmission follows directly from your two prerequisites: the structural anatomy of neurons and the mechanics of cell signaling. From **neural anatomy**, you know that a neuron has dendrites that receive input, a cell body that integrates it, and an axon that carries the output as an electrical signal (the action potential). At the end of the axon is the **presynaptic terminal**, a specialized bulb packed with membrane-bound sacs called **synaptic vesicles**, each loaded with thousands of neurotransmitter molecules. The synaptic cleft — a gap of about 20 nanometers — separates the presynaptic terminal from the **postsynaptic membrane** of the receiving cell.
 
-When an action potential arrives at the presynaptic terminal, it depolarizes the membrane. This opens **voltage-gated calcium channels**, and Ca²⁺ rushes into the terminal down its concentration gradient. Calcium is the trigger: it binds proteins (particularly SNARE complexes) that dock vesicles to the terminal membrane and catalyze their fusion. Fusion releases neurotransmitter molecules into the cleft. This is the critical step connecting **cell signaling** — your other prerequisite — to neural communication: the arrival of the electrical signal (action potential) is converted into a chemical signal (neurotransmitter release), which is then converted back into an electrical signal in the postsynaptic cell.
+When an action potential arrives at the presynaptic terminal, it depolarizes the membrane. This opens **voltage-gated calcium channels**, and Ca²⁺ rushes into the terminal down its concentration gradient. Calcium is the trigger: it binds the calcium sensor synaptotagmin, which acts on the SNARE complexes that dock vesicles to the terminal membrane and drives their fusion. Fusion releases neurotransmitter molecules into the cleft. This is the critical step connecting **cell signaling** — your other prerequisite — to neural communication: the arrival of the electrical signal (action potential) is converted into a chemical signal (neurotransmitter release), which is then converted back into an electrical signal in the postsynaptic cell.
 
 Neurotransmitters diffuse across the narrow cleft and bind to **receptors** on the postsynaptic membrane. There are two broad receptor types. **Ionotropic receptors** are ion channels themselves — binding the neurotransmitter directly opens the channel, producing fast electrical responses (milliseconds). **Metabotropic receptors** are G-protein coupled receptors that trigger slower, longer-lasting intracellular cascades through second messengers — a mechanism directly from your cell signaling prerequisite. Whether the postsynaptic effect is **excitatory** (depolarizing, making an action potential more likely) or **inhibitory** (hyperpolarizing, making one less likely) depends on which ions flow: Na⁺ influx is excitatory; Cl⁻ influx or K⁺ efflux is inhibitory. The postsynaptic cell continuously integrates thousands of these inputs — a process called **summation** — and fires only when net depolarization exceeds threshold.
 

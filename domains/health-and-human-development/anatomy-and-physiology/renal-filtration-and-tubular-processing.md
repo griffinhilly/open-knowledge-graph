@@ -28,6 +28,15 @@ status: validated
 ## Core Idea
 The kidney filters ~180 liters of plasma daily at the glomerulus, reabsorbing 99% while selectively excreting wastes. Glomerular filtration is driven by Starling forces and limited by the filtration barrier's selective permeability. Proximal tubule reabsorbs glucose, amino acids, and water through active transport and osmosis. The loop of Henle multiplies osmolarity through countercurrent multiplication, allowing the kidney to produce urine more concentrated than plasma.
 
+## How It's Best Learned
+Track osmolarity and volume along a nephron diagram: about 300 mOsm/kg leaving the proximal tubule with roughly a third of the filtered volume, up toward 1,200 at the bend of a long loop, down to about 100 at the top of the ascending limb, then dilute or concentrated depending on ADH. Then predict how blocking NKCC2 with a loop diuretic changes each number.
+
+## Common Misconceptions
+- Filtrate is plasma, proteins included. (The filtration barrier holds back cells and most plasma protein, so normal filtrate is nearly protein-free.)
+- The proximal tubule concentrates the filtrate. (Reabsorption there is isosmotic: water follows solute, so fluid leaving the proximal tubule has about the same osmolarity as plasma but much less volume.)
+- Fluid leaving the loop of Henle is concentrated because it has passed through the salty medulla. (The water-impermeable ascending limb removes NaCl, so fluid reaching the distal tubule is dilute, near 100 mOsm/kg; the loop's lasting product is the medullary gradient.)
+- ADH alone is enough to produce concentrated urine. (ADH makes the collecting duct permeable to water, but without the medullary gradient built by the loop, water has no osmotic pull to leave, which is why loop diuretics impair concentrating ability.)
+
 ## Questions
 
 ```yaml
@@ -59,7 +68,7 @@ The kidney filters ~180 liters of plasma daily at the glomerulus, reabsorbing 99
 - question: "Under normal conditions, glucose is present in urine because the proximal tubule can only reabsorb approximately 80% of filtered glucose."
   type: true-false
   answer: false
-  explanation: "Under normal conditions, essentially 100% of filtered glucose is reabsorbed in the proximal tubule via SGLT2 (and SGLT1 distally). Glucose does not appear in urine under normal physiological conditions. Glucosuria occurs only when plasma glucose is so high that the filtered load exceeds the transport maximum of the SGLT transporters — classically in uncontrolled diabetes mellitus (plasma glucose above ~180–200 mg/dL). Detecting glucose in urine is a reliable indicator of hyperglycemia precisely because normal renal glucose reabsorption is essentially complete."
+  explanation: "Under normal conditions, essentially 100% of filtered glucose is reabsorbed in the proximal tubule via SGLT2 (and SGLT1 in the late proximal tubule). Glucose does not appear in urine under normal physiological conditions. Glucosuria usually occurs when plasma glucose is so high that the filtered load exceeds the transport maximum of the SGLT transporters — classically in uncontrolled diabetes mellitus (plasma glucose above ~180–200 mg/dL); SGLT2-inhibitor drugs and rare inherited transporter defects are the exceptions. Outside those cases, glucose in urine points to hyperglycemia precisely because normal renal glucose reabsorption is essentially complete."
 
 - question: "Explain why the loop of Henle is essential for producing concentrated urine, even though ADH acts on the collecting duct, not the loop itself."
   type: short-answer

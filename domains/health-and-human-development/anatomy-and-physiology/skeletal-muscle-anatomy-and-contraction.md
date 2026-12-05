@@ -28,6 +28,15 @@ status: validated
 ## Core Idea
 Skeletal muscle is organized into bundles (fascicles) of fibers, each containing myofibrils made of sarcomeres. Sarcomeres contain thick filaments (myosin) and thin filaments (actin). During contraction, myosin heads pull actin, shortening the sarcomere. This sliding filament mechanism explains how muscles generate force.
 
+## How It's Best Learned
+Draw one sarcomere relaxed and one contracted, side by side and to the same scale, and mark the Z-lines, A-band, I-band and H-zone on each; note which bands narrow and which keep their width. Then walk through the cross-bridge cycle and mark the two jobs ATP does, using rigor mortis to check which job fails when ATP runs out.
+
+## Common Misconceptions
+- Actin and myosin filaments shorten during contraction. (The filaments keep their length and slide past each other; the sarcomere shortens as overlap increases and the Z-lines move closer.)
+- ATP is needed for contraction but not for relaxation. (ATP binding lets myosin detach from actin, and ATP also powers the pump that returns calcium to the sarcoplasmic reticulum; without ATP, cross-bridges stay locked, as in rigor mortis.)
+- Calcium switches on contraction by binding myosin. (In skeletal muscle calcium binds troponin, which shifts tropomyosin away from the binding sites on actin so myosin heads can attach.)
+- A muscle fiber and a myofibril are the same thing. (A fiber is a whole multinucleated cell; myofibrils are the contractile cylinders packed inside it, each a chain of sarcomeres.)
+
 ## Questions
 
 ```yaml

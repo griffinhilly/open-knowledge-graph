@@ -24,7 +24,13 @@ status: validated
 The hypothalamic-pituitary-gonadal (HPG) axis controls reproduction through pulsatile GnRH secretion, which stimulates LH and FSH release. In females, positive feedback from rising estrogen triggers ovulation, then negative feedback from progesterone maintains the luteal phase. In males, constant hormonal stimulation maintains continuous spermatogenesis. Sex steroids coordinate gonadal function with secondary sexual characteristics and reproductive behavior.
 
 ## How It's Best Learned
-Plot hormone levels across the menstrual cycle and correlate with follicular development and ovulation. Understand why early positive feedback on estrogen production differs from late negative feedback. Compare continuous male hormone patterns with cyclical female patterns.
+Plot hormone levels across the menstrual cycle and correlate with follicular development and ovulation. Understand why estradiol's feedback on LH and FSH is negative in the early follicular phase but switches to positive at midcycle. Compare continuous male hormone patterns with cyclical female patterns.
+
+## Common Misconceptions
+- Estrogen only ever suppresses LH. (Estradiol inhibits LH and FSH at low to moderate levels, but a sustained high level from the dominant follicle switches the response to positive feedback and triggers the LH surge.)
+- Progesterone triggers ovulation. (Rising estradiol triggers the LH surge; the corpus luteum, the main source of progesterone, forms after ovulation.)
+- The male reproductive axis has no feedback because its output is steady. (Testosterone feeds back negatively on GnRH and LH, and inhibin from Sertoli cells suppresses FSH; the male axis lacks the switch to positive feedback, which is why it does not cycle.)
+- Ovaries make new eggs throughout life, as testes make new sperm. (Primary oocytes form before birth and stay arrested in prophase I, and the supply shrinks with age, while men produce new sperm continuously from puberty onward.)
 
 ## Questions
 

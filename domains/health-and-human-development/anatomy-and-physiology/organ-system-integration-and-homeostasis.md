@@ -27,6 +27,15 @@ status: validated
 ## Core Idea
 Multiple organ systems work in coordinated fashion to maintain stable internal conditions—blood pH, osmolarity, temperature, oxygen, and nutrients—through hierarchical feedback mechanisms. Negative feedback loops prevent deviations from set points; positive feedback amplifies responses during acute challenges. Failure of any major system to contribute to homeostasis cascades through the organism.
 
+## How It's Best Learned
+Pick one disturbance, such as losing a liter of blood, and draw a timeline from seconds to days showing which sensors detect it and which systems respond at each stage: the baroreceptor reflex, the renin-angiotensin-aldosterone system and thirst. Repeat with a chronic rise in blood CO₂, then compare the two timelines to see where systems overlap and where one compensates for another.
+
+## Common Misconceptions
+- Each regulated variable is controlled by a single organ system. (Blood pressure, for example, draws on fast cardiovascular reflexes, slower kidney and hormone responses, and thirst, all acting on the same disturbance.)
+- Positive feedback is always a sign that homeostasis has failed. (The body uses positive feedback on purpose in self-limiting events such as childbirth, clotting and the LH surge; it becomes dangerous when it does not shut off.)
+- Homeostasis keeps variables perfectly constant. (Regulated variables fluctuate within a range around a set point, and corrections lag behind each disturbance.)
+- Compensation fully corrects the original problem. (Compensation is often partial: in chronic respiratory acidosis the kidneys raise bicarbonate, moving pH toward normal while CO₂ stays high.)
+
 ## Questions
 
 ```yaml

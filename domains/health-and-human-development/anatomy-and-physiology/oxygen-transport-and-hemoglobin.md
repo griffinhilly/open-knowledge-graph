@@ -27,7 +27,16 @@ status: validated
 # Oxygen Transport and Hemoglobin
 
 ## Core Idea
-Hemoglobin's oxygen-carrying capacity depends on cooperative binding: oxygen binding to one subunit increases affinity of others, creating a sigmoidal binding curve. This cooperativity allows high oxygen loading in lungs and substantial oxygen unloading in tissues. The oxygen content of blood includes both dissolved oxygen and hemoglobin-bound oxygen; dissolved oxygen contributes minimally but becomes significant at high altitude or hyperbaric conditions.
+Hemoglobin's oxygen-carrying capacity depends on cooperative binding: oxygen binding to one subunit increases affinity of others, creating a sigmoidal binding curve. This cooperativity allows high oxygen loading in lungs and substantial oxygen unloading in tissues. The oxygen content of blood includes both dissolved oxygen and hemoglobin-bound oxygen; dissolved oxygen contributes minimally but becomes significant under hyperbaric conditions.
+
+## How It's Best Learned
+Compute oxygen content with CaO₂ = (1.34 × Hb × SaO₂) + (0.003 × PaO₂) for three cases: a healthy adult (Hb 15 g/dL, SaO₂ 98%, PaO₂ 100 mmHg), a severely anemic patient (Hb 5 g/dL, SaO₂ 99%, PaO₂ 100 mmHg), and the healthy adult breathing pure oxygen (SaO₂ 100%, PaO₂ near 600 mmHg). Compare how much each change moves the total.
+
+## Common Misconceptions
+- A saturation of 99% means the blood holds plenty of oxygen. (Saturation is the fraction of hemoglobin carrying oxygen; content also depends on how much hemoglobin there is, so a severely anemic patient can be fully saturated and carry about a third of the normal amount.)
+- Most of the oxygen in blood is dissolved in plasma. (At a PaO₂ of 100 mmHg, dissolved oxygen is about 0.3 mL per 100 mL of blood, while hemoglobin carries close to 20 mL.)
+- Every oxygen-binding protein has an S-shaped binding curve. (Myoglobin, with a single binding site, has a hyperbolic curve; hemoglobin's sigmoid shape comes from cooperative binding among its four subunits.)
+- 2,3-BPG helps hemoglobin hold on to oxygen. (2,3-BPG binds deoxyhemoglobin and stabilizes the low-affinity T state, shifting the curve to the right and favoring release.)
 
 ## Questions
 
