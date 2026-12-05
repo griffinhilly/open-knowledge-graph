@@ -1,0 +1,147 @@
+gid	verdict	new_stem	confidence	reason
+G1899	KEEP	-	medium	still false: Middle Ages is constructed, not natural with clear universal boundaries
+G1900	RESTORE	-	high	'generally more reliable' is arguable; explanation argues proximity does not guarantee reliability
+G1901	RESTORE	-	high	'typically more reliable' is arguable; explanation says reliability depends on the question
+G1902	RESTORE	-	high	convergence can rule out most alternatives; explanation argues against 'all'
+G1903	KEEP	-	medium	'neutral, universal framework' still false; explanation fits
+G1904	RESTORE	-	high	'typically' makes claim arguable; explanation says no scale is inherently better
+G1905	RESTORE	-	high	'universal feature across most cultures' is self-contradictory
+G1906	KEEP	-	medium	still false: presentism long predates postmodernism; explanation fits
+G1907	KEEP	-	high	'ask the same fundamental question' still false; explanation fits
+G1908	KEEP	-	high	'neutral' and 'does not reflect assumptions' still false
+G1909	KEEP	-	high	neutral-synthesis aim still false; explanation fits
+G1910	KEEP	-	high	Spivak did not conclude historians should abandon the project; still false
+G1911	RESTORE	-	medium	'can seldom be distinguished' is the flagged hedge; original reads cleanly
+G1912	RESTORE	-	medium	'reported primarily that interpretation' arguable; explanation argues against silent selection
+G1913	RESTORE	-	high	'generally more reliable' arguably true; explanation argues quantity does not guarantee quality
+G1914	KEEP	-	high	'both explain' still false; explanation fits
+G1915	RESTORE	-	high	'can seldom be evaluated' and 'most narratives equally valid' are garbled
+G1916	RESTORE	-	high	'most narratives equally valid' muddled; explanation argues White did not claim all equal
+G1917	RESTORE	-	high	'mainly recovered from direct testimony' arguable; explanation argues against a requirement
+G1918	KEEP	-	medium	framework-questioning is equally central, so 'mainly methodological' still false
+G1919	RESTORE	-	high	'most history is just text' is garbled
+G1920	KEEP	-	medium	'directly and mechanically determines' still false; explanation fits
+G1921	KEEP	-	high	'very little to teach' still false; Skinner holds texts instructive
+G1922	RESTORE	-	medium	'primarily methodologically legitimate when' is awkward; original reads cleanly
+G1923	RESTORE	-	medium	'seldom experiencing expansion' partly arguable; explanation argues against 'never'
+G1924	KEEP	-	high	exchange being 'impractical' still false; explanation documents exchange
+G1925	KEEP	-	high	consistent papal control over most of Europe still false
+G1926	RESTORE	-	high	'seldom recovered' garbled; explanation says Henry recovered
+G1927	KEEP	-	high	democratic rights for most people still false; barons were self-interested
+G1928	RESTORE	-	medium	'largely subject to lord's will' arguable; original clearly false
+G1929	KEEP	-	medium	critiques were common in medieval reform; 'rarely raised' still false
+G1930	RESTORE	-	high	Anglo-Normans held much of Ireland by c.1250; 'most' arguably true
+G1931	KEEP	-	high	contemporaries did not see ordeal as irrational; still false
+G1932	KEEP	-	high	mystics mostly orthodox within Church; still false
+G1933	KEEP	-	high	accidents remain unchanged; 'largely transformed' still false
+G1934	KEEP	-	high	serfdom varied widely by region; still false
+G1935	RESTORE	-	high	'absolute poverty, owning hardly anything' is self-contradictory
+G1936	KEEP	-	high	'passive repositories' still false; explanation fits
+G1937	RESTORE	-	medium	prosperity across 'most regions' arguable; explanation stresses unevenness
+G1938	RESTORE	-	medium	'largely accurate' is partly true; explanation says critique partly fair
+G1939	KEEP	-	high	Viking named an activity, not an ethnicity; still false
+G1940	KEEP	-	high	anarchists favored non-hierarchical organization; still false
+G1941	KEEP	-	high	tactics chosen primarily for strategy; still false
+G1942	KEEP	-	high	other nations were central, not peripheral; still false
+G1943	KEEP	-	high	Burke supported incremental reform; still false
+G1944	RESTORE	-	high	explanation quotes 'always produces industrialization'
+G1945	KEEP	-	high	universalism applied selectively; still false
+G1946	KEEP	-	medium	explanation says perhaps most mainstream suffragists accepted gender roles; still false
+G1947	RESTORE	-	high	'most achieved' garbled; explanation says none achieved goals
+G1948	RESTORE	-	high	'seldom joining' garbled; the US never joined
+G1949	RESTORE	-	high	'primarily effective in authoritarian societies' arguable; explanation argues democracies vulnerable too
+G1950	RESTORE	-	high	explanation quotes 'always makes aggression irrational'
+G1951	KEEP	-	high	dilemma arises among purely defensive states; still false
+G1952	RESTORE	-	high	'universally to most peoples' is self-contradictory
+G1953	KEEP	-	medium	'natural and inevitable' still false; explanation fits
+G1954	RESTORE	-	medium	'most accounts equally valid' muddled; explanation argues against all claims equally valid
+G1955	KEEP	-	high	archives not destroyed; Spivak's point is mediation; still false
+G1956	RESTORE	-	high	explanation quotes 'all adjacent segments must differ'
+G1957	KEEP	-	high	complexity and accuracy are independent; still false
+G1958	RESTORE	-	high	'mainly one thematic role' garbled; John bears two roles
+G1959	KEEP	-	high	DRT builds cumulative discourse structure; still false
+G1960	KEEP	-	high	event variables cover states too; still false
+G1961	RESTORE	-	high	'rarely exhibit any' garbled
+G1962	RESTORE	-	high	'most languages share hierarchy' arguable; explanation says some structures recur widely
+G1963	RESTORE	-	high	'absent from the grammar largely' garbled
+G1964	RESTORE	-	high	softened is true: degrammaticalization is rare
+G1965	JUDGE	-	medium	restore stem; explanation conflates a posteriori with contingent and misstates Kripke's necessity thesis
+G1966	RESTORE	-	high	'retrieved at most' garbled
+G1967	KEEP	-	medium	OT does not predict convergence on one inventory; explanation fits
+G1968	RESTORE	-	high	'can seldom be prominent' garbled and arguably true
+G1969	RESTORE	-	medium	'mostly separate with no relationship' is muddled
+G1970	KEEP	-	high	inflection is outermost; 'usually before derivation' still false
+G1971	KEEP	-	high	'identical predictions about inflection' still false
+G1972	RESTORE	-	high	explanation argues against parser holding all parses
+G1973	RESTORE	-	high	'usually project' arguably true; explanation argues against 'always'
+G1974	RESTORE	-	high	'Most student read' ungrammatical; explanation discusses every/some
+G1975	RESTORE	-	medium	'typically takes widest scope' is true and clashes with 'fully determined'
+G1976	RESTORE	-	medium	'generally ... any' muddled; original reads cleanly
+G1977	KEEP	-	high	reanalysis has no surface change; still false
+G1978	RESTORE	-	high	'can seldom handle' garbled
+G1979	KEEP	-	high	change is gradual; 'suddenly and categorically' still false
+G1980	RESTORE	-	high	'most possible parse' garbled
+G1981	RESTORE	-	medium	'most scope ambiguities' muddles the claim; explanation targets 'all'
+G1982	KEEP	-	high	types do compose; still false
+G1983	KEEP	-	high	surface grammars differ enormously; still false
+G1984	KEEP	-	medium	processing difficulty varies across languages and structures; still false
+G1985	KEEP	-	high	comprehension is active; still false
+G1986	KEEP	-	high	paragraph needs unity, not length; still false
+G1987	RESTORE	-	high	'most line of writing' garbled
+G1988	KEEP	-	high	comprehension is not total recall; still false
+G1989	RESTORE	-	high	'is expected to be learned' garbled; blurs the reason claim
+G1990	KEEP	-	high	SVO strategy fails for non-canonical sentences; still false
+G1991	KEEP	-	medium	turn-taking begins in infancy; still false
+G1992	RESTORE	-	medium	'generally precise' arguable; explanation argues against 'always'
+G1993	RESTORE	-	high	most -ly words are adverbs; softened partly true
+G1994	RESTORE	-	high	'adverbs is expected to attach' garbled
+G1995	KEEP	-	high	person and gender agreement exist in English; still false
+G1996	RESTORE	-	high	softened is true: most appositives are nonessential and take commas
+G1997	RESTORE	-	medium	softening swapped 'must' for 'should'; explanation cites 'musted'
+G1998	RESTORE	-	high	swapped 'must' for 'should'; explanation compares must with have to
+G1999	RESTORE	-	medium	'generally before and' arguable; explanation argues against 'always'
+G2000	RESTORE	-	high	'typically determined' arguably true; explanation argues against 'always'
+G2001	RESTORE	-	high	'typically at the beginning' arguable; explanation says position varies
+G2002	RESTORE	-	medium	'nearly every' muddled; explanation argues against 'every'
+G2003	RESTORE	-	high	'Most transitive verb that takes' ungrammatical
+G2004	RESTORE	-	medium	'universal rule found across most languages' self-contradictory
+G2005	RESTORE	-	high	'generally preferable' arguable; explanation says ellipsis is optional
+G2006	KEEP	-	high	'should ... to be grammatically correct' still false; explanation fits
+G2007	RESTORE	-	high	'typically short / generally long' arguably true
+G2008	RESTORE	-	high	'is expected to contain' garbled
+G2009	RESTORE	-	high	'generally informal' arguably true
+G2010	RESTORE	-	high	'typically follows' arguably true
+G2011	KEEP	-	high	repositioning cannot fix a dangler; still false
+G2012	KEEP	-	medium	'no semantic consequence' still false; explanation fits
+G2013	RESTORE	-	high	'typically avoided' matches common style advice; arguable
+G2014	RESTORE	-	medium	'nearly every noun' muddled; explanation argues against 'every'
+G2015	KEEP	-	high	'love' and 'time' are abstract; still false
+G2016	RESTORE	-	high	'can seldom be touched' garbled
+G2017	KEEP	-	high	explanation: in most cases only the element changes; still false
+G2018	KEEP	-	medium	stranding is not a grammatical error; still false
+G2019	RESTORE	-	high	'mainly spatial' arguable; explanation argues against 'only'
+G2020	RESTORE	-	medium	explanation ends 'cannot always be substituted'
+G2021	RESTORE	-	high	'is expected to take' garbled
+G2022	RESTORE	-	medium	explanation argues against eliminating all pronouns
+G2023	RESTORE	-	high	'typically the nearest noun' arguably true
+G2024	RESTORE	-	high	'studied most night' ungrammatical
+G2025	RESTORE	-	medium	'generally a run-on' arguable; explanation says length is irrelevant
+G2026	RESTORE	-	high	'mainly ... hardly anything else' muddled and arguable
+G2027	RESTORE	-	medium	'typically plural' arguable; explanation argues proximity rule
+G2028	RESTORE	-	high	'generally the first noun' arguably true
+G2029	RESTORE	-	high	'largely disappeared' arguable; explanation says retreated from casual speech
+G2030	RESTORE	-	medium	'typically a grammar error' arguable given student fragments
+G2031	KEEP	-	high	syntactic ambiguity is structural; still false
+G2032	KEEP	-	high	explanation: most shifts are accidental; still false
+G2033	RESTORE	-	high	softened is true: most English verbs are regular
+G2034	KEEP	-	medium	multiple tenses are often necessary; still false
+G2035	RESTORE	-	high	'most action verbs physical' arguable
+G2036	KEEP	-	high	added 'nearly' is harmless; 'wants' is still the main verb
+G2037	KEEP	-	high	'two names for the same phenomenon' still false
+G2038	RESTORE	-	high	'can seldom become the subject' garbled
+G2039	KEEP	-	high	'identical pragmatic information' still false
+G2040	KEEP	-	medium	literal meaning is not the 'real' meaning; still false
+G2041	RESTORE	-	high	'usually predictable' arguably true for productive forms
+G2042	KEEP	-	high	'randomly chosen' still false
+G2043	RESTORE	-	high	most languages do mark plural; softened arguably true
+G2044	RESTORE	-	medium	'no alternation, most forms the same' self-contradictory
