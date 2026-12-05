@@ -10,7 +10,6 @@ prerequisites:
   type: soft
 builds-toward:
 - monetary-policy-tools
-- monetary-policy-transmission
 tags:
 - money-supply
 - banking

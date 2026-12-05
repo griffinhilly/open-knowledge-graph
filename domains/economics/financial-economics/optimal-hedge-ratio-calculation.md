@@ -10,8 +10,7 @@ prerequisites:
   type: soft
 - id: hedging-with-derivatives
   type: soft
-builds-toward:
-- portfolio-insurance-strategy
+builds-toward: []
 tags:
 - hedging
 - derivatives

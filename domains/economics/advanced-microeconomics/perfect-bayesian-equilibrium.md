@@ -8,6 +8,8 @@ prerequisites:
   type: hard
 - id: subgame-perfect-equilibrium
   type: hard
+- id: nash-equilibrium-refinements
+  type: soft
 builds-toward:
 - pooling-separating-equilibrium
 tags:

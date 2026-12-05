@@ -22,7 +22,6 @@ prerequisites:
   type: soft
 builds-toward:
 - is-lm-model
-- phillips-curve
 tags:
 - open-market-operations
 - fed-funds-rate

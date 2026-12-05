@@ -10,8 +10,9 @@ prerequisites:
   type: soft
 - id: equity-valuation-multiples
   type: hard
-builds-toward:
-- asset-allocation-framework
+- id: earnings-models-and-forecasting
+  type: soft
+builds-toward: []
 tags:
 - investing
 - styles

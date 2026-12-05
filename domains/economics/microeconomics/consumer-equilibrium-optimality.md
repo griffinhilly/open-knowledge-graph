@@ -12,7 +12,6 @@ prerequisites:
   type: soft
 builds-toward:
 - effects-income-substitution-price-change
-- demand-curve-individual-consumer
 tags:
 - optimization
 - equilibrium

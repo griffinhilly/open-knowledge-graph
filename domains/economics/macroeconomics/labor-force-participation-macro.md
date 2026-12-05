@@ -10,7 +10,6 @@ prerequisites:
   type: soft
 builds-toward:
 - okuns-law-output-unemployment
-- growth-accounting-decomposition
 tags:
 - labor-market
 - labor-supply

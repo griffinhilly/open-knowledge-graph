@@ -6,8 +6,7 @@ course: development-economics
 prerequisites:
 - id: geographic-determinants-development
   type: hard
-builds-toward:
-- institutions-economic-development
+builds-toward: []
 tags:
 - resources
 - curse

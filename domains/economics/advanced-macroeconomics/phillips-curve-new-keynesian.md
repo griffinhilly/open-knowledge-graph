@@ -14,6 +14,10 @@ prerequisites:
   type: hard
 - id: new-keynesian-framework
   type: soft
+- id: central-bank-credibility-expectations
+  type: soft
+- id: inflation-dynamics-and-persistence
+  type: soft
 builds-toward:
 - dsge-models
 - monetary-policy-transmission

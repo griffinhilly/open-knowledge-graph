@@ -6,8 +6,7 @@ course: econometrics
 prerequisites:
 - id: generalized-least-squares
   type: hard
-builds-toward:
-- dynamic-panel-gmm
+builds-toward: []
 tags:
 - estimation
 - heteroskedasticity

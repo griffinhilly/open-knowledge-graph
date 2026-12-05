@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: price-controls-and-deadweight-loss
   type: hard
-builds-toward:
-- first-welfare-theorem
+builds-toward: []
 tags:
 - surplus
 - welfare-analysis

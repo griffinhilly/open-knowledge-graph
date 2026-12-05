@@ -10,7 +10,6 @@ prerequisites:
   type: hard
 builds-toward:
 - inflation-and-price-level
-- phillips-curve
 tags:
 - cpi
 - inflation

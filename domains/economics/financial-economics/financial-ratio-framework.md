@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: stock-valuation-fundamentals
   type: soft
-builds-toward:
-- equity-valuation-growth-phases
+builds-toward: []
 tags:
 - financial-analysis
 - ratios

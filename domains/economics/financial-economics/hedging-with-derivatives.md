@@ -14,8 +14,7 @@ prerequisites:
   type: soft
 - id: forward-pricing-cost-of-carry
   type: soft
-builds-toward:
-- value-at-risk-measurement
+builds-toward: []
 tags:
 - hedging
 - risk-management

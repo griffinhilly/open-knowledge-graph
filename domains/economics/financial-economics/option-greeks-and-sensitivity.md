@@ -15,7 +15,6 @@ prerequisites:
 - id: binomial-option-pricing-model
   type: soft
 builds-toward:
-- option-trading-strategies
 - hedging-with-derivatives
 tags:
 - options

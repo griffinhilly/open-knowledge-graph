@@ -24,6 +24,8 @@ prerequisites:
   type: hard
 - id: rational-expectations-macro
   type: hard
+- id: new-keynesian-model-baseline
+  type: soft
 builds-toward:
 - monetary-policy-transmission
 tags:

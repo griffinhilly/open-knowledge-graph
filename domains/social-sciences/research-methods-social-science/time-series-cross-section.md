@@ -8,7 +8,6 @@ prerequisites:
   type: hard
 builds-toward:
 - vector-autoregression-var
-- dynamic-panel-models
 tags:
 - panel-time-series
 - comparative

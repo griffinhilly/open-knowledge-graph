@@ -31,3 +31,4 @@ bt_economics.verdicts.tsv
 bt_literature_p00.verdicts.tsv
 bt_language-and-communication.agreed.tsv
 so_bt_language-and-communication.verdicts.tsv
+bt_economics.agreed.tsv

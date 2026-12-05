@@ -10,6 +10,8 @@ prerequisites:
   type: hard
 - id: potential-output-and-capacity
   type: hard
+- id: labor-force-participation-macro
+  type: soft
 builds-toward:
 - output-gap-and-potential-output
 - recession-definition-measurement-dating

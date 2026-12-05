@@ -8,6 +8,8 @@ prerequisites:
   type: soft
 - id: production-function-microeconomics
   type: soft
+- id: poverty-traps-and-development-thresholds
+  type: soft
 builds-toward:
 - conditional-cash-transfers-cct
 tags:

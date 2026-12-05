@@ -8,6 +8,8 @@ prerequisites:
   type: hard
 - id: gdp-and-national-income
   type: soft
+- id: supply-shocks-aggregate-disruptions
+  type: soft
 builds-toward:
 - trend-and-cycle-decomposition
 tags:

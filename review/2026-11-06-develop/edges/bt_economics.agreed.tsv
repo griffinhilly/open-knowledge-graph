@@ -1,0 +1,48 @@
+ADD	new-keynesian-model-baseline	dsge-models	soft	high	two reviewers agree: DSGE explainer walks the canonical three-block NK model; overlaps the existing hard new-keynesian-framework prereq.
+ADD	phillips-curve-new-keynesian	monetary-policy-transmission	soft	high	two reviewers agree: The expectations channel relies on forward-looking NKPC pricing, though NK baseline already covers it.
+DROP	money-multiplier-dynamics	monetary-policy-transmission	-	high	two reviewers agree: Modern transmission channels (rates, credit, exchange rate, expectations) do not use the money multiplier; never mentioned.
+ADD	central-bank-credibility-expectations	phillips-curve-new-keynesian	soft	high	two reviewers agree: NKPC body and questions lean heavily on credibility; already transitive via inflation-expectations-formation.
+ADD	inflation-dynamics-and-persistence	phillips-curve-new-keynesian	soft	high	two reviewers agree: NKPC is defined against backward-looking inflation inertia, which this topic covers.
+DROP	consumer-surplus-deadweight-loss-policy	first-welfare-theorem	-	high	two reviewers agree: FWT is a Pareto-efficiency result on Walrasian equilibrium; surplus and deadweight loss are not used.
+ADD	nash-equilibrium-refinements	perfect-bayesian-equilibrium	soft	high	two reviewers agree: The refinements survey frames PBE as one refinement; PBE stands on subgame perfection and Bayesian games regardless.
+DROP	slutsky-equation	revealed-preference-axioms	-	high	two reviewers agree: WARP/SARP/GARP are built from choices and budget sets; Slutsky is a parallel consumer-theory result, not an input.
+ADD	nash-equilibrium-refinements	subgame-perfect-equilibrium	soft	high	two reviewers agree: The refinements survey motivates SPE as the first refinement; SPE is learnable from Nash plus extensive form alone.
+DROP	health-and-economic-development	demographic-transition-model	-	high	two reviewers agree: The transition already draws on health-outcomes-and-development; A's health-productivity channel is not used.
+ADD	poverty-traps-and-development-thresholds	human-capital-accumulation-development	soft	high	two reviewers agree: B frames conditional cash transfers as breaking a human-capital poverty trap, but its core needs no trap theory.
+DROP	dual-economy-agricultural-industrial	industrial-catch-up-growth	-	high	two reviewers agree: Catch-up uses the labor-shift idea from its existing Lewis prereq; its substance is technology adoption, not dual-economy mechanics.
+DROP	geographic-resource-endowments	institutions-economic-development	-	high	two reviewers agree: Institutions is the more basic topic (resource curse usually runs through institutions); B only contrasts geography in distractors.
+DROP	breusch-godfrey-test	dynamic-panel-gmm	-	high	two reviewers agree: B uses the Arellano-Bond AR(2) test, which needs the serial-correlation idea, not Breusch-Godfrey itself.
+DROP	feasible-generalized-least-squares-fgls	dynamic-panel-gmm	-	high	two reviewers agree: B never mentions GLS or weighting matrices; it builds on IV and Arellano-Bond.
+DROP	time-series-cross-section	dynamic-panel-models	-	high	two reviewers agree: Arellano-Bond dynamic panels build on panel FE and IV; Beck-Katz TSCS is a parallel tradition B never uses.
+DROP	hypothesis-testing-regression	r-squared-and-model-fit	-	high	two reviewers agree: R-squared is a descriptive fit measure; testing is not needed and is already linked via the soft f-test prereq.
+DROP	growth-vs-value-investing	asset-allocation-framework	-	high	two reviewers agree: Asset allocation builds on the efficient frontier and CAPM across asset classes; equity style choice is not used.
+DROP	net-present-value	dividend-discount-model	-	high	two reviewers agree: DDM is a present value of dividends, not a net-of-cost project rule; NPV already reaches DDM via stock-valuation-fundamentals.
+DROP	financial-ratio-framework	equity-valuation-growth-phases	-	high	two reviewers agree: Multi-stage valuation is built on DDM and growth-phase cash flows; B never uses financial ratios.
+DROP	dividend-policy-and-valuation	growth-vs-value-investing	-	high	two reviewers agree: B's P/E = (1-b)/(r-g) comes from constant-growth valuation; dividend policy only appears as a distractor.
+ADD	earnings-models-and-forecasting	growth-vs-value-investing	soft	high	two reviewers agree: B defines growth and value through expected earnings growth and P/E; forecasting earnings helps.
+DROP	option-greeks-and-sensitivity	option-trading-strategies	-	high	two reviewers agree: B teaches strategies through payoff diagrams and implied volatility; it never uses the Greeks.
+DROP	optimal-hedge-ratio-calculation	portfolio-insurance-strategy	-	high	two reviewers agree: B is about protective puts and their cost; futures hedge ratios are never mentioned.
+DROP	hedging-with-derivatives	value-at-risk-measurement	-	high	two reviewers agree: VaR measures a portfolio's loss quantile; it does not need hedging and never mentions it.
+DROP	leverage-and-margin-trading	value-at-risk-measurement	-	high	two reviewers agree: B never mentions leverage or margin; VaR rests on portfolio variance and quantiles.
+DROP	options-implied-volatility-extraction	volatility-garch-modeling	-	high	two reviewers agree: GARCH models volatility from return history; B never mentions implied volatility.
+DROP	types-of-unemployment	as-ad-model	-	high	two reviewers agree: AS-AD works with output, price level and potential output; B never uses unemployment types or the natural rate.
+DROP	labor-force-participation-macro	growth-accounting-decomposition	-	high	two reviewers agree: Growth accounting needs only labor-input growth from the production function; B never mentions participation.
+DROP	investment-function-accelerator	investment-demand-interest-sensitivity	-	high	two reviewers agree: B is about interest-rate sensitivity via NPV; the accelerator appears only as a contrasting distractor.
+ADD	inflation-dynamics-and-persistence	natural-rate-of-unemployment-nairu	soft	high	two reviewers agree: The NAIRU is defined by when inflation accelerates, which is A's inflation-dynamics material.
+ADD	labor-force-participation-macro	okuns-law-output-unemployment	soft	high	two reviewers agree: B repeatedly explains the Okun coefficient through participation exits, hours and productivity.
+DROP	natural-rate-of-unemployment-nairu	okuns-law-output-unemployment	-	high	two reviewers agree: Okun needs only u* as a reference point (types-of-unemployment covers it); NAIRU's inflation link is unused and sits two stages higher.
+ADD	natural-rate-of-unemployment-nairu	output-gap-and-potential-output	soft	high	two reviewers agree: B defines potential output as output at the natural rate consistent with stable inflation, the NAIRU idea.
+ADD	okuns-law-output-unemployment	output-gap-and-potential-output	soft	high	two reviewers agree: B reads the gap from unemployment and combines output with unemployment data, the Okun relationship, though it never names it.
+DROP	cpi-and-inflation-measurement	phillips-curve	-	high	two reviewers agree: B uses inflation as a rate from its existing inflation-and-price-level prereq; CPI construction is not needed.
+DROP	monetary-policy-tools	phillips-curve	-	high	two reviewers agree: B discusses central banks exploiting the tradeoff, but specific policy instruments are never needed.
+DROP	loanable-funds-equilibrium	real-interest-rate-and-fisher-equation	-	high	two reviewers agree: The Fisher equation needs only nominal rates and inflation; how the loanable-funds market sets the rate is not used.
+ADD	supply-shocks-aggregate-disruptions	recession-definition-measurement-dating	soft	high	two reviewers agree: B distinguishes supply-side recessions (1970s oil shocks) from demand collapses and their policy responses.
+DROP	demand-shocks-and-multipliers	supply-shocks-aggregate-disruptions	-	high	two reviewers agree: B's demand-shock contrast is basic AS-AD material; multiplier mechanics are never used.
+DROP	technological-progress-and-productivity	supply-shocks-aggregate-disruptions	-	high	two reviewers agree: B uses a productivity surge only as an example of a positive shock; TFP measurement and growth theory are not needed.
+DROP	steady-state-growth-path	technological-progress-and-productivity	-	high	two reviewers agree: B uses only the Solow no-growth steady state (reached via endogenous-growth-theory); the balanced-growth path builds on TFP, not the reverse.
+DROP	scarcity-and-opportunity-cost	consumer-surplus-microeconomics	-	high	two reviewers agree: Surplus is willingness to pay minus price over a demand curve; scarcity is only a distant ancestor via market-equilibrium.
+DROP	consumer-equilibrium-optimality	demand-curve-individual-consumer	-	high	two reviewers agree: B is an intro demand schedule (prereq only scarcity-choice) and never uses utility maximization.
+ADD	tax-incidence-and-elasticity	externalities-and-market-failure	soft	high	two reviewers agree: Pigouvian correction is a tax whose effects A analyzes; already transitive via price-controls-and-deadweight-loss.
+ADD	price-consumption-curve-demand-derivation	income-and-substitution-effects	soft	high	two reviewers agree: The price-consumption curve shows the total price effect that B then splits into two parts.
+ADD	demand-curve-individual-consumer	price-elasticity-of-demand	soft	high	two reviewers agree: Elasticity measures movement along a demand curve, the quantity-demanded distinction A teaches.
+DROP	market-clearing-equilibrium-price	price-elasticity-of-demand	-	high	two reviewers agree: Elasticity is a property of the demand curve alone; equilibrium already reaches B via comparative-statics.

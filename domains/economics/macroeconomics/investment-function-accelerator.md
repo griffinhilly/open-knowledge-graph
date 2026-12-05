@@ -7,7 +7,6 @@ prerequisites:
 - id: gdp-components
   type: soft
 builds-toward:
-- investment-demand-interest-sensitivity
 - business-cycles
 tags:
 - investment

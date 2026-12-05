@@ -10,6 +10,10 @@ prerequisites:
   type: hard
 - id: output-gap-macroeconomic
   type: soft
+- id: natural-rate-of-unemployment-nairu
+  type: soft
+- id: okuns-law-output-unemployment
+  type: soft
 builds-toward:
 - trend-and-cycle-decomposition
 - phillips-curve-new-keynesian

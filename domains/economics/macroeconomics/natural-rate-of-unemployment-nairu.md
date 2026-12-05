@@ -8,8 +8,9 @@ prerequisites:
   type: hard
 - id: phillips-curve-dynamics
   type: hard
+- id: inflation-dynamics-and-persistence
+  type: soft
 builds-toward:
-- okuns-law-output-unemployment
 - output-gap-and-potential-output
 tags:
 - unemployment

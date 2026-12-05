@@ -20,8 +20,7 @@ prerequisites:
   type: soft
 - id: capital-structure-modigliani-miller
   type: soft
-builds-toward:
-- growth-vs-value-investing
+builds-toward: []
 tags:
 - dividends
 - valuation

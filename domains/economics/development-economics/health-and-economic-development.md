@@ -10,8 +10,7 @@ prerequisites:
   type: soft
 - id: disease-health-constraints
   type: soft
-builds-toward:
-- demographic-transition-model
+builds-toward: []
 tags:
 - health
 - productivity

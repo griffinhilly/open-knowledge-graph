@@ -1,0 +1,70 @@
+ADD	new-keynesian-model-baseline	dsge-models	soft	high	The 3-equation NK model is the canonical small DSGE; the DSGE page's Taylor-principle determinacy exercise reuses it.
+ADD	dsge-models	monetary-policy-transmission	soft	medium	DSGE simulation is the tool for tracing how policy shocks propagate, but the channels can be taught from the NK baseline it already requires.
+ADD	phillips-curve-new-keynesian	monetary-policy-transmission	soft	high	The expectations channel to inflation runs through the forward-looking NKPC, which the transmission questions invoke.
+DROP	money-multiplier-dynamics	monetary-policy-transmission	-	medium	Transmission covers rate, exchange-rate, asset-price, credit and expectations channels; the deposit-multiplier mechanism is not used.
+ADD	central-bank-credibility-expectations	phillips-curve-new-keynesian	soft	medium	NKPC's misconceptions and first question turn on credible announcements moving expected inflation; no cycle found.
+ADD	inflation-dynamics-and-persistence	phillips-curve-new-keynesian	soft	high	The NKPC is taught against the backward-looking expectations-augmented curve and inflation inertia this topic covers.
+DROP	supply-shock-stagflation-effects	phillips-curve-new-keynesian	-	medium	ADD would close a cycle (NKPC -> inflation-unemployment-tradeoff -> natural-rate-hypothesis -> wage-price-dynamics -> this topic); NKPC only cites stagflation as an application.
+DROP	consumer-surplus-deadweight-loss-policy	first-welfare-theorem	-	medium	FWT concerns Pareto efficiency of Walrasian equilibrium and uses no surplus measure; it already requires Pareto efficiency and Walrasian equilibrium.
+ADD	nash-equilibrium-refinements	perfect-bayesian-equilibrium	soft	medium	PBE is framed as a refinement that prunes equilibria held up by unreasonable beliefs, the idea the overview introduces.
+DROP	slutsky-equation	revealed-preference-axioms	-	medium	The RP topic covers WARP/SARP consistency tests and never uses the Slutsky decomposition; that link belongs to integrability.
+ADD	nash-equilibrium-refinements	subgame-perfect-equilibrium	soft	medium	SPE is the first refinement taught; the overview motivates discarding equilibria propped up by non-credible threats.
+DROP	health-and-economic-development	demographic-transition-model	-	medium	DTM draws on mortality decline, already covered by its hard prereq health-outcomes-and-development; this expert topic on health as a productivity input is not needed.
+ADD	poverty-traps-and-development-thresholds	human-capital-accumulation-development	soft	medium	The HC topic frames credit-constrained under-investment in schooling as a cycle to break, which is poverty-trap logic.
+DROP	dual-economy-agricultural-industrial	industrial-catch-up-growth	-	medium	Catch-up is about technology adoption, complements and infant-industry policy; it already has the Lewis model soft and does not use sectoral wage-gap analysis.
+DROP	geographic-resource-endowments	institutions-economic-development	-	high	The institutions topic never uses resources; the resource-curse topic draws on institutions, so the dominant direction is the reverse.
+ADD	poverty-traps-and-development-thresholds	microfinance-and-microcredit	soft	medium	Microfinance is motivated as a way across capital thresholds, and its weak earnings evidence is read against poverty-trap predictions.
+DROP	natural-experiments	difference-in-differences	-	medium	DiD rests on its causal-inference and potential-outcomes prereqs and never invokes natural experiments; A is a higher-staged epidemiology overview.
+DROP	breusch-godfrey-test	dynamic-panel-gmm	-	medium	Dynamic-panel GMM relies on IV, Hausman and its own AR(2)/Hansen diagnostics; the time-series BG test is not used.
+DROP	feasible-generalized-least-squares-fgls	dynamic-panel-gmm	-	medium	The GMM page builds on IV and internal lag instruments, not estimated-covariance GLS.
+DROP	time-series-cross-section	dynamic-panel-models	-	medium	Arellano-Bond targets short-T panels and draws on panel FE and IV; the large-T TSCS framework from social-science methods is not used.
+DROP	gauss-markov-theorem-ols	estimator-consistency-unbiasedness	-	high	Gauss-Markov (BLUE) needs the unbiasedness and efficiency concepts this topic defines; the dominant direction is the reverse.
+ADD	interaction-terms-regression	nonlinear-models-interpretation	soft	medium	Covariate-dependent marginal effects in logit/probit extend the idea first met with interaction terms in linear models.
+DROP	hypothesis-testing-regression	r-squared-and-model-fit	-	medium	R-squared is a descriptive fit measure; the page uses no testing beyond its existing soft F-test link.
+DROP	natural-experiments	synthetic-control-methods	-	medium	Synthetic control draws on causal inference, DiD and matching; the epidemiology natural-experiments overview is not used.
+DROP	growth-vs-value-investing	asset-allocation-framework	-	medium	Asset allocation sets weights across asset classes via the efficient frontier; equity style tilts are not drawn on.
+DROP	net-present-value	dividend-discount-model	-	medium	DDM uses present value of a growing perpetuity (already hard), not the NPV decision rule; NPV also reaches DDM via stock-valuation-fundamentals.
+DROP	financial-ratio-framework	equity-valuation-growth-phases	-	medium	Growth-phase valuation is multi-stage DDM; ratio analysis is not used on the page.
+DROP	dividend-policy-and-valuation	growth-vs-value-investing	-	medium	Growth vs value rests on multiples and the duration of distant cash flows, not on payout policy.
+ADD	earnings-models-and-forecasting	growth-vs-value-investing	soft	medium	Growth vs value turns on the expected earnings growth a P/E implies, which earnings forecasting supplies.
+ADD	interest-rate-swap-contracts	hedging-with-derivatives	soft	medium	Hedging covers interest-rate risk with swaps; note near-duplicate interest-rate-swaps-mechanics is already a soft prereq.
+ADD	option-greeks-and-sensitivity	hedging-with-derivatives	soft	medium	Option hedges are sized by delta; note near-duplicate options-greeks-trading-applications is already a soft prereq.
+ADD	option-trading-strategies	hedging-with-derivatives	soft	medium	Protective puts and collars are option hedges, and the hedging page weighs option premiums as the cost of hedging.
+DROP	option-greeks-and-sensitivity	option-trading-strategies	-	medium	Strategies are taught with expiration payoff diagrams and put-call parity; Greeks need Black-Scholes and usually come later.
+ADD	risk-and-return-tradeoff	portfolio-diversification	soft	medium	Diversification is the way to cut risk without giving up expected return; already transitive via expected-return-and-variance-of-assets.
+DROP	optimal-hedge-ratio-calculation	portfolio-insurance-strategy	-	medium	Portfolio insurance uses protective puts and delta-based replication, not the minimum-variance futures hedge ratio.
+DROP	hedging-with-derivatives	value-at-risk-measurement	-	medium	VaR is a loss-quantile measure built on return distributions and portfolio variance; it does not use hedging.
+DROP	leverage-and-margin-trading	value-at-risk-measurement	-	medium	VaR computation does not draw on margin or leverage mechanics.
+DROP	options-implied-volatility-extraction	volatility-garch-modeling	-	medium	GARCH models conditional variance from past returns; implied volatility is not an input.
+DROP	types-of-unemployment	as-ad-model	-	medium	AS-AD works in output and price-level space; potential output comes from its hard LRAS prereq, and the unemployment typology is not used.
+ADD	investment-function-accelerator	business-cycles	soft	high	The business-cycles Core Idea says cycles are amplified by multiplier and accelerator mechanisms.
+ADD	savings-investment-identity	capital-flows-equilibrium	soft	medium	The S - I gap is what net capital flows finance, the accounting side of the capital-flow equilibrium the page sets up with UIP.
+DROP	labor-force-participation-macro	growth-accounting-decomposition	-	medium	Growth accounting takes labor-input growth as data; participation rates are not used on the page.
+DROP	investment-function-accelerator	investment-demand-interest-sensitivity	-	medium	Interest sensitivity rests on user cost and NPV; the output-growth accelerator is a separate determinant the page does not use.
+ADD	inflation-dynamics-and-persistence	natural-rate-of-unemployment-nairu	soft	medium	The NAIRU is read off an accelerationist curve whose logic is expectations-driven inflation persistence; no cycle found.
+ADD	labor-force-participation-macro	okuns-law-output-unemployment	soft	medium	Okun's misconceptions cite lower participation as one reason the output loss exceeds the rise in unemployment.
+DROP	natural-rate-of-unemployment-nairu	okuns-law-output-unemployment	-	medium	Okun needs only the natural-rate idea, available from types-of-unemployment and potential-output; the expert NAIRU inflation analysis is not used and would invert stages.
+ADD	natural-rate-of-unemployment-nairu	output-gap-and-potential-output	soft	high	The page defines potential as output at full employment with stable inflation and ties negative gaps to unemployment above the natural rate.
+ADD	okuns-law-output-unemployment	output-gap-and-potential-output	soft	medium	The page links the output gap to unemployment relative to the natural rate, which is Okun's gap form.
+DROP	cpi-and-inflation-measurement	phillips-curve	-	medium	The Phillips curve gets inflation from its hard prereq inflation-and-price-level, which already requires CPI; index construction is not used.
+DROP	demand-shock-output-inflation-effects	phillips-curve	-	medium	The Phillips curve gets demand-shock movements from its hard AS-AD prereq; the demand-shock topic itself applies Phillips-curve logic (NAIRU, wage-price pressure).
+DROP	monetary-policy-tools	phillips-curve	-	medium	The Phillips curve page uses expectations and disinflation history, not open-market operations or other policy instruments.
+DROP	loanable-funds-equilibrium	real-interest-rate-and-fisher-equation	-	medium	The Fisher equation relates nominal rate, real rate and expected inflation; it does not use loanable-funds equilibrium.
+ADD	okuns-law-output-unemployment	recession-definition-measurement-dating	soft	medium	The page's exercise turns on unemployment rising past the trough, the below-potential-growth point Okun's law explains.
+ADD	supply-shocks-aggregate-disruptions	recession-definition-measurement-dating	soft	medium	The page contrasts supply-driven and demand-driven recessions and their policy responses, restating supply-shock content.
+DROP	demand-shocks-and-multipliers	supply-shocks-aggregate-disruptions	-	medium	Supply shocks need only AS curves; the demand contrast comes from AS-AD basics, not multipliers, and A is staged higher.
+DROP	technological-progress-and-productivity	supply-shocks-aggregate-disruptions	-	medium	Supply shocks cite productivity only as one example of an AS shift; TFP and growth accounting are not used, and A is staged higher.
+DROP	steady-state-growth-path	technological-progress-and-productivity	-	high	Steady-state growth at n + g draws on technological progress, so the dominant direction is the reverse.
+DROP	supply-shocks-aggregate-disruptions	trend-and-cycle-decomposition	-	medium	Trend-cycle filtering names supply shocks only in passing; shock causes come from its hard business-cycles prereq.
+DROP	monopoly-pricing-markup	consumer-surplus-deadweight-loss-policy	-	medium	The DWL page teaches with taxes and price controls; monopoly DWL is applied downstream in deadweight-loss-monopoly, which already draws on this topic.
+DROP	scarcity-and-opportunity-cost	consumer-surplus-microeconomics	-	medium	Surplus uses willingness to pay and market equilibrium; scarcity already reaches it through supply-and-demand-basics.
+ADD	effects-income-substitution-price-change	demand-curve-derivation	soft	medium	The derivation traces optima as price varies; note its soft prereq income-and-substitution-effects is a near-duplicate of A.
+DROP	consumer-equilibrium-optimality	demand-curve-individual-consumer	-	medium	B is the intro law-of-demand topic that feeds equilibrium and elasticity; the derivation from utility maximization lives in demand-curve-derivation and the price-consumption curve.
+ADD	tax-incidence-and-elasticity	externalities-and-market-failure	soft	medium	Pigouvian tax analysis reuses the per-unit tax wedge and its welfare effect from tax incidence.
+ADD	substitutes-complements-cross-elasticity	income-and-cross-price-elasticity	soft	medium	B's cross-price half is A's content; note near-duplicate elasticity-cross-price-substitutes-complements is already a soft prereq.
+ADD	price-consumption-curve-demand-derivation	income-and-substitution-effects	soft	medium	The decomposition splits the move along the price-consumption path into substitution and income parts.
+ADD	demand-curve-individual-consumer	price-elasticity-of-demand	soft	medium	Elasticity is measured along a demand curve and rests on the demand vs quantity-demanded distinction; partly covered by supply-and-demand-basics.
+DROP	market-clearing-equilibrium-price	price-elasticity-of-demand	-	medium	Elasticity is a property of the demand curve; the page uses the midpoint formula and the revenue test, not equilibrium.
+DROP	firm-output-decision-competitive	supply-curve-individual-firm	-	medium	ADD would close a cycle (supply-curve -> market-equilibrium -> comparative-statics -> PED -> income-and-cross-price-elasticity -> consumer-theory-utility -> marginal-utility -> profit-maximization -> A); B builds its own MC-table schedule.
+ADD	elasticity-supply-responsiveness	tax-incidence-and-elasticity	hard	high	Incidence is set by relative elasticities; note A duplicates price-elasticity-of-supply, which is already a hard prereq.
+ADD	price-elasticity-demand-microeconomics	tax-incidence-and-elasticity	hard	high	Incidence is set by relative elasticities; note A duplicates price-elasticity-of-demand, which is already a hard prereq.

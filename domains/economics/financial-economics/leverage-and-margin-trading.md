@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: futures-and-forward-contracts
   type: soft
-builds-toward:
-- value-at-risk-measurement
+builds-toward: []
 tags:
 - leverage
 - margin

@@ -18,7 +18,6 @@ prerequisites:
   type: hard
 builds-toward:
 - compensated-demand-curves
-- revealed-preference-axioms
 tags:
 - consumer-theory
 - demand

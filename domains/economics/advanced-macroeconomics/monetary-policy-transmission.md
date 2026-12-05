@@ -12,6 +12,8 @@ prerequisites:
   type: soft
 - id: real-interest-rate-and-fisher-equation
   type: soft
+- id: phillips-curve-new-keynesian
+  type: soft
 tags:
 - policy-channels
 - propagation

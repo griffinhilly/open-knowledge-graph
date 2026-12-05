@@ -18,8 +18,7 @@ prerequisites:
   type: soft
 - id: variance-inflation-factor
   type: soft
-builds-toward:
-- dynamic-panel-gmm
+builds-toward: []
 tags:
 - serial-correlation
 - testing

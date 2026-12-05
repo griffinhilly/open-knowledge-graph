@@ -18,7 +18,6 @@ prerequisites:
   type: soft
 builds-toward:
 - f-test-joint-significance
-- r-squared-and-model-fit
 tags:
 - t-test
 - significance

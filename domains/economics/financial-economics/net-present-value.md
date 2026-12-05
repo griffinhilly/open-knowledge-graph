@@ -10,7 +10,6 @@ prerequisites:
   type: soft
 builds-toward:
 - stock-valuation-fundamentals
-- dividend-discount-model
 tags:
 - npv
 - investment-decision

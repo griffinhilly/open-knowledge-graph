@@ -8,7 +8,6 @@ prerequisites:
   type: hard
 builds-toward:
 - agricultural-productivity-development
-- industrial-catch-up-growth
 tags:
 - dual-economy
 - sectors

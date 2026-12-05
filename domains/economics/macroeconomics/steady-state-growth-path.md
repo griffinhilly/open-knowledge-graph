@@ -14,7 +14,6 @@ prerequisites:
   type: hard
 builds-toward:
 - output-gap-and-potential-output
-- technological-progress-and-productivity
 tags:
 - growth
 - steady-state

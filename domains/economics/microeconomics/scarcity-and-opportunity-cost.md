@@ -7,7 +7,6 @@ prerequisites: []
 builds-toward:
 - production-possibilities-frontier
 - supply-and-demand-basics
-- consumer-surplus-microeconomics
 tags:
 - scarcity
 - opportunity cost

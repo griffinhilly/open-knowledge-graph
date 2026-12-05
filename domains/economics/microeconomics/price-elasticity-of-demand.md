@@ -16,6 +16,8 @@ prerequisites:
   type: soft
 - id: elasticity-income-superior-inferior-goods
   type: soft
+- id: demand-curve-individual-consumer
+  type: soft
 builds-toward:
 - income-and-cross-price-elasticity
 - price-discrimination

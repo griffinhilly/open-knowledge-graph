@@ -9,7 +9,6 @@ prerequisites:
 - id: supply-curve-individual-firm
   type: hard
 builds-toward:
-- price-elasticity-of-demand
 - tax-incidence-and-elasticity
 tags:
 - equilibrium

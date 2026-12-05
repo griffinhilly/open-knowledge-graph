@@ -14,7 +14,6 @@ prerequisites:
   type: soft
 builds-toward:
 - crowding-out-and-fiscal-effects
-- real-interest-rate-and-fisher-equation
 tags:
 - financial-markets
 - interest-rates

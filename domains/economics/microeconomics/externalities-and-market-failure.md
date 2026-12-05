@@ -16,6 +16,8 @@ prerequisites:
   type: soft
 - id: consumer-surplus-microeconomics
   type: soft
+- id: tax-incidence-and-elasticity
+  type: soft
 builds-toward:
 - public-goods-and-common-resources
 tags:

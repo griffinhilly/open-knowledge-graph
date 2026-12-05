@@ -12,6 +12,8 @@ prerequisites:
   type: hard
 - id: indifference-curves
   type: hard
+- id: price-consumption-curve-demand-derivation
+  type: soft
 builds-toward:
 - demand-curve-derivation
 tags:

@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: option-intrinsic-and-time-value
   type: soft
-builds-toward:
-- volatility-garch-modeling
+builds-toward: []
 tags:
 - options
 - volatility

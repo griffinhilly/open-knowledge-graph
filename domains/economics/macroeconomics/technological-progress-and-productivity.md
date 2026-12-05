@@ -10,8 +10,7 @@ prerequisites:
   type: soft
 - id: growth-accounting-decomposition
   type: soft
-builds-toward:
-- supply-shocks-aggregate-disruptions
+builds-toward: []
 tags:
 - productivity
 - technology

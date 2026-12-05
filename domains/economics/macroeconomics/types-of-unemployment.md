@@ -8,7 +8,6 @@ prerequisites:
   type: hard
 builds-toward:
 - phillips-curve
-- as-ad-model
 tags:
 - frictional
 - structural
