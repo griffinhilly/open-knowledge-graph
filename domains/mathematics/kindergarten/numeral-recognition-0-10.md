@@ -10,6 +10,8 @@ prerequisites:
   type: soft
 - id: counting-to-10
   type: hard
+- id: understanding-zero
+  type: soft
 builds-toward:
 - numeral-writing-0-10
 tags:

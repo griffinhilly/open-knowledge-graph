@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: resonance-and-damping
   type: soft
-builds-toward:
-- laplace-transform-of-derivatives
+builds-toward: []
 tags:
 - application
 - electrical-circuits

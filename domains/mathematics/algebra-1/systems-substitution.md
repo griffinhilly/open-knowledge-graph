@@ -4,13 +4,15 @@ title: Systems of Equations — Substitution Method
 domain: mathematics
 course: algebra-1
 prerequisites:
-  - id: systems-graphing
-    type: soft
-  - id: solving-multi-step-equations
-    type: hard
+- id: systems-graphing
+  type: soft
+- id: solving-multi-step-equations
+  type: hard
+- id: equations-variables-both-sides
+  type: soft
 builds-toward:
-  - systems-word-problems
-  - systems-nonlinear
+- systems-word-problems
+- systems-nonlinear
 tags: [systems, substitution, solving, linear-equations]
 stage: abstract-reasoning
 status: validated

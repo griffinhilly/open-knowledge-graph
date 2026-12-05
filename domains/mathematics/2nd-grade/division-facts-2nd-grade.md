@@ -10,6 +10,10 @@ prerequisites:
   type: hard
 - id: multiplication-facts-basic-2nd
   type: hard
+- id: division-introduction-grouping
+  type: soft
+- id: division-introduction-sharing
+  type: soft
 builds-toward:
 - multiplication-division-relationship
 tags:

@@ -8,6 +8,8 @@ prerequisites:
   type: hard
 - id: determinants-2x2-3x3
   type: hard
+- id: second-order-linear-homogeneous-odes
+  type: soft
 builds-toward:
 - undetermined-coefficients
 - variation-of-parameters

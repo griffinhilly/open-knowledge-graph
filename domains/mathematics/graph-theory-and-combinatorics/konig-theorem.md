@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: matchings-bipartite-graphs
   type: hard
-builds-toward:
-- network-flows-max-flow-min-cut
+builds-toward: []
 tags:
 - konig-theorem
 - min-max

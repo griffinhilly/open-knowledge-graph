@@ -12,6 +12,8 @@ prerequisites:
   type: soft
 - id: skip-counting-by-100s
   type: soft
+- id: three-digit-number-forms
+  type: soft
 builds-toward:
 - rounding-whole-numbers
 - three-digit-addition

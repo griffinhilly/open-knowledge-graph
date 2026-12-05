@@ -14,6 +14,8 @@ prerequisites:
   type: soft
 - id: hyperbolic-functions
   type: soft
+- id: u-substitution
+  type: soft
 builds-toward:
 - arc-length
 tags:

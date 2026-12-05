@@ -8,6 +8,8 @@ prerequisites:
   type: hard
 - id: direction-fields-and-solution-curves
   type: soft
+- id: existence-uniqueness-ode
+  type: soft
 builds-toward:
 - phase-line-analysis
 - bifurcation-in-odes

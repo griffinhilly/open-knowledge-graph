@@ -1,0 +1,123 @@
+ADD	fact-families	addition-subtraction-word-problems	soft	high	two reviewers agree: Knowing add/subtract relations helps pick and check the operation in word problems.
+ADD	finding-missing-addends	addition-subtraction-word-problems	soft	high	two reviewers agree: Unknown-addend situations are one word-problem type; helpful, not required.
+ADD	subtraction-fact-families-1st	addition-subtraction-word-problems	soft	high	two reviewers agree: Fact-family relations support choosing the operation.
+DROP	addition-word-problems-2nd	addition-subtraction-word-problems	-	high	two reviewers agree: 2nd-grade word problems build on the 1st-grade topic, not the reverse.
+ADD	equal-groups-concept-1st	arrays	soft	high	two reviewers agree (strength differed; soft)
+ADD	number-recognition-1-100	comparing-two-digit-numbers	soft	high	two reviewers agree (strength differed; soft)
+ADD	identifying-three-dimensional-shapes	composing-shapes	soft	high	two reviewers agree: Composing includes 3D solids in 1st grade, but 2D is the main path.
+ADD	identifying-two-dimensional-shapes	decomposing-shapes	soft	high	two reviewers agree (strength differed; soft)
+ADD	time-to-half-hour-practice	elapsed-time	soft	high	two reviewers agree (strength differed; soft)
+DROP	skip-counting-by-5s	even-and-odd-numbers	-	high	two reviewers agree: Even/odd relies on pairing or counting by 2s, not 5s.
+DROP	fractions-halves-thirds-fourths	intro-to-fractions	-	high	two reviewers agree: 2nd-grade fractions build on 1st-grade intro, not the reverse.
+ADD	measuring-with-standard-units-length	measuring-length-with-ruler	soft	high	two reviewers agree: Knowing inch/cm units helps read a ruler.
+ADD	making-ten-strategy-1st	place-value-tens-and-ones	soft	high	two reviewers agree: Making ten foreshadows grouping into tens.
+ADD	number-bonds-to-20	place-value-tens-and-ones	soft	high	two reviewers agree: Decomposing teens as 10 + n supports place value.
+DROP	addition-subtraction-word-problems-1st	addition-within-100	-	high	two reviewers agree: Addition within 100 is a computation skill that does not require word problems.
+ADD	division-introduction-grouping	division-facts-2nd-grade	soft	high	two reviewers agree: One meaning of division; either model suffices for facts.
+ADD	division-introduction-sharing	division-facts-2nd-grade	soft	high	two reviewers agree: One meaning of division; either model suffices for facts.
+ADD	associative-property-addition-1st	mental-math-add-subtract-tens	soft	high	two reviewers agree: Regrouping addends supports mental strategies.
+DROP	doubles-and-near-doubles	mental-math-add-subtract-tens	-	high	two reviewers agree: Adding tens relies on place value, not doubles facts.
+ADD	subtraction-strategies-counting-back	mental-math-add-subtract-tens	soft	high	two reviewers agree: Counting back by tens extends counting back.
+ADD	three-digit-number-forms	number-line-to-1000	soft	high	two reviewers agree (strength differed; soft)
+ADD	time-to-half-hour-practice	telling-time-to-5-minutes	soft	high	two reviewers agree: Half-hour reading helps but hour reading is the core need.
+ADD	partition-shapes-equal-parts	area-by-counting-squares	soft	high	two reviewers agree: Partitioning into equal squares supports unit-square counting.
+ADD	division-as-equal-sharing	division-facts-within-100	soft	high	two reviewers agree: One meaning of division; helpful for facts.
+ADD	division-as-grouping	division-facts-within-100	soft	high	two reviewers agree: One meaning of division; helpful for facts.
+ADD	division-as-equal-sharing	division-word-problems	soft	high	two reviewers agree: Sharing is one situation type in division problems.
+ADD	partition-shapes-equal-parts	fractions-sixths-eighths	soft	high	two reviewers agree (strength differed; soft)
+ADD	division-word-problems	multi-step-word-problems-3rd	soft	high	two reviewers agree: Multi-step problems combine one-step problem types.
+ADD	multiplication-word-problems	multi-step-word-problems-3rd	soft	high	two reviewers agree: Multi-step problems combine one-step problem types.
+ADD	division-facts-2nd-grade	multiplication-division-relationship	soft	high	two reviewers agree: Knowing some division facts helps relate the operations.
+ADD	division-as-equal-sharing	multiplication-division-relationship	soft	high	two reviewers agree: A meaning of division helps link it to multiplication.
+ADD	picture-graph-simple	picture-graphs-3rd	soft	high	two reviewers agree (strength differed; soft)
+ADD	associative-property-multiplication	two-digit-by-one-digit-multiplication	soft	high	two reviewers agree: B uses the distributive property mainly; associativity helps with tens.
+ADD	equivalent-fractions-intro-3rd	adding-fractions-like-denominators	soft	high	two reviewers agree: Useful for simplifying sums, not needed to add.
+ADD	multiplication-arrays-3rd	area-of-rectangles	soft	high	two reviewers agree (strength differed; soft)
+ADD	multiplication-strategies-arrays-3rd	area-of-rectangles	soft	high	two reviewers agree: Array strategies support area, overlaps the arrays topic.
+DROP	estimating-length-2nd	estimation-strategies	-	high	two reviewers agree: B is numerical estimation (rounding), with no measurement content.
+ADD	fractions-sixths-eighths	fractions-on-number-line	soft	high	two reviewers agree: More denominators help, but halves/fourths suffice.
+DROP	measuring-length-nonstandard-units-1st	measurement-conversions-customary	-	high	two reviewers agree: Conversions rely on standard units and multiplication, not nonstandard units.
+DROP	weight-or-mass-comparison-1st	measurement-conversions-metric	-	high	two reviewers agree: Metric conversion relies on units and place value, not direct weight comparison.
+ADD	equal-groups-2nd-grade	multi-digit-multiplication	soft	high	two reviewers agree: Distant conceptual root; helps but not direct.
+ADD	associative-property-multiplication-3rd	multi-digit-multiplication	soft	high	two reviewers agree: Used in multiplying by multiples of ten.
+ADD	perimeter-finding-regular-shapes-3rd	perimeter	soft	high	two reviewers agree: Heavy overlap; 3rd-grade rectangle perimeter precedes the 4th-grade formula topic.
+DROP	positional-words	coordinate-plane-intro	-	high	two reviewers agree: Coordinate plane relies on number lines and ordered pairs, not K positional language.
+ADD	fractions-as-division	dividing-decimals	soft	high	two reviewers agree: Helps interpret quotients; not required for decimal division.
+ADD	division-facts-within-100	fractions-as-division	soft	high	two reviewers agree (strength differed; soft)
+ADD	distributive-property-intro	writing-numerical-expressions	soft	high	two reviewers agree: Expressions like 2 x (8 + 7) use it but do not require it.
+DROP	group-homomorphisms	cosets-lagrange-theorem	-	high	two reviewers agree: Lagrange's theorem does not use homomorphisms.
+ADD	cycle-notation-decomposition	dihedral-groups	soft	high	two reviewers agree: Useful for writing dihedral elements as permutations.
+ADD	permutation-groups	dihedral-groups	soft	high	two reviewers agree: Dihedral groups embed in S_n but can be taught as symmetries.
+ADD	irreducibility-criteria	field-extensions	soft	high	two reviewers agree: F[x]/(p) needs irreducible p; criteria help but are not required.
+ADD	dihedral-groups	group-actions	soft	high	two reviewers agree: A standard example of an action.
+ADD	quotient-rings	integral-domains	soft	high	two reviewers agree: R/P is a domain iff P prime; definition does not need it.
+ADD	orbit-stabilizer-theorem	sylow-theorems	soft	high	two reviewers agree (strength differed; soft)
+ADD	order-group-element	sylow-theorems	soft	high	two reviewers agree: Element orders are used but subgroup orders are central.
+ADD	order-of-group-element	sylow-theorems	soft	high	two reviewers agree: Same as order-group-element (A is a duplicate topic).
+ADD	proportions	direct-and-inverse-variation	soft	high	two reviewers agree (strength differed; soft)
+ADD	multiplying-polynomials	factoring-difference-of-squares	soft	high	two reviewers agree (strength differed; soft)
+ADD	multiplying-polynomials	factoring-trinomials	soft	high	two reviewers agree (strength differed; soft)
+ADD	point-slope-form	parallel-and-perpendicular-slopes	soft	high	two reviewers agree: Used to write the parallel/perpendicular line.
+ADD	slope-intercept-form	parallel-and-perpendicular-slopes	soft	high	two reviewers agree: Reading slope from y = mx + b helps; slope itself is the core need.
+ADD	factoring-gcf	solving-quadratics-by-factoring	soft	high	two reviewers agree: Needed for some quadratics such as x^2 + 3x = 0.
+ADD	multiplying-binomials-foil	solving-quadratics-by-factoring	soft	high	two reviewers agree: Used to check factorizations.
+ADD	equations-variables-both-sides	systems-substitution	soft	high	two reviewers agree (strength differed; soft)
+DROP	multi-step-word-problems-3rd	systems-word-problems	-	high	two reviewers agree: Too distant; algebra systems problems do not draw on 3rd-grade multi-step problems.
+ADD	systems-graphing	systems-word-problems	soft	high	two reviewers agree: One solution method; substitution or elimination also work.
+ADD	factorial	binomial-theorem	soft	high	two reviewers agree: nCr formula uses factorials; Pascal's triangle avoids them.
+DROP	geometric-sequences-and-series	binomial-theorem	-	high	two reviewers agree: The binomial theorem does not use geometric series.
+DROP	systems-of-three-variables	matrix-operations	-	high	two reviewers agree: Matrix operations do not draw on three-variable systems.
+DROP	distribution-shape-skewness-kurtosis	normal-distribution-intro	-	high	two reviewers agree: Intro normal distribution does not need skewness or kurtosis.
+DROP	chain-homotopy-equivalence	five-lemma	-	high	two reviewers agree: The five lemma is a diagram chase on exact sequences, not chain homotopy.
+ADD	relative-homology-long-exact-sequence	homology-of-spheres	soft	high	two reviewers agree: One computation route; Mayer-Vietoris is an alternative.
+ADD	cellular-homology	homology-with-coefficients	soft	high	two reviewers agree: Cellular chains make coefficient computations easy.
+ADD	constant-multiple-and-sum-rules	antiderivatives	soft	high	two reviewers agree: Antiderivative linearity mirrors these rules.
+ADD	improper-integrals-convergence	comparison-test	soft	high	two reviewers agree: Parallel comparison for integrals; helpful, not needed for series.
+ADD	derivatives-of-trigonometric-functions	trigonometric-integrals	soft	high	two reviewers agree: Trig antiderivatives come from trig derivatives.
+ADD	u-substitution	trigonometric-substitution	soft	high	two reviewers agree (strength differed; soft)
+ADD	dot-product-precalculus	work-as-integral	soft	high	two reviewers agree: W = F . d motivates work; 1D integrals do not need it.
+ADD	ca-flatness	ca-completion	soft	high	two reviewers agree: Flatness of completions is a key property.
+ADD	ca-local-rings	ca-going-up-going-down	soft	high	two reviewers agree: Proofs localize at primes.
+ADD	ca-ideal-operations	ca-krull-dimension	soft	high	two reviewers agree: Dimension uses prime chains; ideal operations help.
+ADD	residues-definition-computation	argument-principle	soft	high	two reviewers agree (strength differed; soft)
+ADD	singularities-classification	argument-principle	soft	high	two reviewers agree: Zeros and poles are the singularities of f'/f.
+ADD	complex-trigonometric-functions	evaluating-integrals-residues	soft	high	two reviewers agree: Trig integrals convert via complex exponentials.
+ADD	cauchys-integral-formula	taylor-series-complex	hard	high	two reviewers agree: Analyticity of holomorphic functions is proved via the integral formula.
+ADD	existence-uniqueness-ode	autonomous-equations	soft	high	two reviewers agree: Uniqueness explains why solutions do not cross equilibria.
+DROP	unit-step-function	convolution-theorem	-	high	two reviewers agree: The convolution theorem does not use step functions.
+ADD	first-order-linear-odes	higher-order-linear-odes	soft	high	two reviewers agree: Linearity carries over; first-order methods not required.
+DROP	rlc-circuits	laplace-transform-of-derivatives	-	high	two reviewers agree: RLC is an application, not a foundation, of Laplace of derivatives.
+ADD	wave-equation-pde	laplaces-equation	soft	high	two reviewers agree: Shared separation-of-variables method; either can come first.
+ADD	second-order-linear-homogeneous-odes	wronskian-linear-independence	soft	high	two reviewers agree: Wronskian is applied to solution sets; definable without it.
+DROP	hamiltonian-cycles-discrete	algorithm-complexity-discrete	-	high	two reviewers agree: Complexity basics do not need Hamiltonian cycles; reverse is likelier.
+ADD	permutations-arrangements-discrete	binomial-theorem-discrete	soft	high	two reviewers agree: Counting arrangements helps derive coefficients.
+ADD	euclidean-algorithm	chinese-remainder-theorem	soft	high	two reviewers agree (strength differed; soft)
+ADD	counting-principles	derangements	soft	high	two reviewers agree: Derangements use inclusion-exclusion; basic counting helps.
+ADD	graph-connectivity-components	euler-paths-circuits	soft	high	two reviewers agree (strength differed; soft)
+DROP	inclusion-exclusion-principle	generating-functions-discrete	-	high	two reviewers agree: Generating functions do not draw on inclusion-exclusion.
+DROP	inclusion-exclusion-advanced	generating-functions-intro	-	high	two reviewers agree: Generating functions do not draw on inclusion-exclusion.
+DROP	graph-traversal-algorithms	graph-coloring-discrete	-	high	two reviewers agree: Coloring concepts do not need DFS/BFS.
+ADD	trees-and-tree-properties	graph-traversal-algorithms	soft	high	two reviewers agree: DFS/BFS produce trees; helps but the reverse is equally common.
+DROP	bipartite-graphs-matching	hamiltonian-cycles-discrete	-	high	two reviewers agree: Hamiltonian cycles do not draw on matchings.
+ADD	binomial-theorem-discrete	inclusion-exclusion-advanced	soft	high	two reviewers agree: The binomial identity is used in the counting proof.
+DROP	multinomial-theorem	inclusion-exclusion-principle	-	high	two reviewers agree: Inclusion-exclusion does not use multinomials.
+ADD	cycle-detection-directed-graphs	strongly-connected-components	soft	high	two reviewers agree: SCCs relate to directed cycles.
+DROP	area-of-trapezoids	area-of-regular-polygons	-	high	two reviewers agree: Regular polygon area uses triangles and apothem, not trapezoids.
+DROP	corresponding-angles	coordinate-geometry-proofs	-	high	two reviewers agree: Coordinate proofs use slope and distance, not angle theorems.
+ADD	triangle-congruence-asa-aas	isosceles-triangle-theorem	soft	high	two reviewers agree: One proof route; SAS or SSS also work.
+ADD	angle-pairs	triangle-angle-sum	soft	high	two reviewers agree: The proof uses supplementary angles on a line.
+ADD	corresponding-angles	triangle-angle-sum	soft	high	two reviewers agree: The proof uses parallel-line angle relations (usually alternate interior).
+ADD	volume-of-prisms-and-cylinders	volume-of-spheres	soft	high	two reviewers agree: Cavalieri cylinder comparison helps.
+ADD	degree-sequences-erdos-gallai	extremal-graph-theory	soft	high	two reviewers agree: Degree counting is a common extremal tool.
+DROP	degree-sequences-erdos-gallai	graph-operations-and-products	-	high	two reviewers agree: Graph operations do not need Erdős–Gallai.
+ADD	edge-coloring-vizings-theorem	list-coloring	soft	high	two reviewers agree: List edge coloring generalizes edge coloring.
+ADD	adjacency-matrix-graphs	matrix-tree-theorem	soft	high	two reviewers agree: The Laplacian is built from the adjacency matrix.
+ADD	adjacency-matrix	matrix-tree-theorem	soft	high	two reviewers agree: The Laplacian is built from the adjacency matrix.
+DROP	konig-theorem	network-flows-max-flow-min-cut	-	high	two reviewers agree: Max-flow min-cut implies König, not the reverse.
+DROP	integer-partitions	polya-enumeration-theorem	-	high	two reviewers agree: Pólya counts orbits under group actions, not partitions.
+DROP	number-zero-concept	cardinality-principle	-	high	two reviewers agree: Cardinality does not need zero.
+DROP	number-zero-concept	counting-to-10	-	high	two reviewers agree: Counting to 10 starts at one.
+ADD	understanding-zero	numeral-recognition-0-10	soft	high	two reviewers agree: The numeral 0 needs the zero concept.
+DROP	counting-to-five	subitizing-to-five	-	high	two reviewers agree: Subitizing is perceptual and usually precedes counting.
+ADD	matrix-exponential	applications-linear-algebra-modeling	soft	high	two reviewers agree: One tool used in modeling.
+ADD	subspaces	basis-and-dimension	soft	high	two reviewers agree (strength differed; soft)

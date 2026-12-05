@@ -8,6 +8,8 @@ prerequisites:
   type: hard
 - id: picture-graphs
   type: soft
+- id: picture-graph-simple
+  type: soft
 builds-toward:
 - scaled-picture-graphs
 tags:

@@ -10,6 +10,8 @@ prerequisites:
   type: hard
 - id: vector-spaces
   type: hard
+- id: subspaces
+  type: soft
 builds-toward:
 - rank-nullity-theorem
 - change-of-basis

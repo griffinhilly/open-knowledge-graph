@@ -8,8 +8,7 @@ prerequisites:
   type: soft
 - id: addition-subtraction-word-problems-1st
   type: hard
-builds-toward:
-- addition-subtraction-word-problems
+builds-toward: []
 tags:
 - word-problems
 - addition

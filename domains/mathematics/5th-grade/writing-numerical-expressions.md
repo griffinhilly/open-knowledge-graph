@@ -10,6 +10,8 @@ prerequisites:
   type: soft
 - id: order-of-operations-intro-4th-grade
   type: hard
+- id: distributive-property-intro
+  type: soft
 builds-toward:
 - evaluating-expressions-with-grouping
 tags:

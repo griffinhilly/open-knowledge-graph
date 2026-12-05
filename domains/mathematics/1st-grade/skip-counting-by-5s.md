@@ -9,7 +9,6 @@ prerequisites:
 - id: counting-to-100-2nd-grade
   type: soft
 builds-toward:
-- even-and-odd-numbers
 - coins-and-their-values
 tags:
 - skip-counting

@@ -10,9 +10,7 @@ prerequisites:
   type: soft
 - id: understanding-zero
   type: soft
-builds-toward:
-- cardinality-principle
-- counting-to-10
+builds-toward: []
 tags:
 - zero
 - empty

@@ -4,13 +4,15 @@ title: Isosceles Triangle Theorem
 domain: mathematics
 course: geometry
 prerequisites:
-  - id: triangle-congruence-sas
-    type: hard
-  - id: cpctc
-    type: hard
+- id: triangle-congruence-sas
+  type: hard
+- id: cpctc
+  type: hard
+- id: triangle-congruence-asa-aas
+  type: soft
 builds-toward:
-  - perpendicular-bisectors
-  - coordinate-geometry-proofs
+- perpendicular-bisectors
+- coordinate-geometry-proofs
 tags: [triangles, isosceles, congruence, base-angles]
 stage: abstract-reasoning
 status: validated

@@ -6,6 +6,8 @@ course: abstract-algebra
 prerequisites:
 - id: first-isomorphism-theorem-rings
   type: hard
+- id: quotient-rings
+  type: soft
 builds-toward:
 - principal-ideal-domains
 - unique-factorization-domains

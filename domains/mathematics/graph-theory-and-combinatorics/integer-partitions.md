@@ -8,8 +8,7 @@ prerequisites:
   type: soft
 - id: exponential-generating-functions
   type: soft
-builds-toward:
-- polya-enumeration-theorem
+builds-toward: []
 tags:
 - combinatorics
 - partitions

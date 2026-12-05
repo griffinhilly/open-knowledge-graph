@@ -4,16 +4,20 @@ title: Triangle Angle Sum Theorem
 domain: mathematics
 course: geometry
 prerequisites:
-  - id: angle-basics-and-classification
-    type: hard
-  - id: parallel-lines-and-transversals
-    type: hard
-  - id: alternate-interior-angles
-    type: hard
+- id: angle-basics-and-classification
+  type: hard
+- id: parallel-lines-and-transversals
+  type: hard
+- id: alternate-interior-angles
+  type: hard
+- id: angle-pairs
+  type: soft
+- id: corresponding-angles
+  type: soft
 builds-toward:
-  - exterior-angle-theorem
-  - polygon-angle-sums
-  - triangle-congruence-asa-aas
+- exterior-angle-theorem
+- polygon-angle-sums
+- triangle-congruence-asa-aas
 tags: [triangles, angle-sum, 180-degrees]
 stage: abstract-reasoning
 status: validated

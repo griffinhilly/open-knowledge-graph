@@ -8,6 +8,8 @@ prerequisites:
   type: hard
 - id: binomial-theorem
   type: soft
+- id: permutations-arrangements-discrete
+  type: soft
 builds-toward:
 - generating-functions-intro
 - inclusion-exclusion-advanced

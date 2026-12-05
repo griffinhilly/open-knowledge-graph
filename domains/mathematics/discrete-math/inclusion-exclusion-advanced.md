@@ -10,8 +10,9 @@ prerequisites:
   type: soft
 - id: counting-fundamentals-discrete
   type: soft
-builds-toward:
-- generating-functions-intro
+- id: binomial-theorem-discrete
+  type: soft
+builds-toward: []
 tags:
 - inclusion-exclusion
 - derangements

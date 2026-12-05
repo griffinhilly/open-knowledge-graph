@@ -12,6 +12,10 @@ prerequisites:
   type: soft
 - id: multiplication-division-fact-families
   type: soft
+- id: division-facts-2nd-grade
+  type: soft
+- id: division-as-equal-sharing
+  type: soft
 builds-toward:
 - unknown-factor-problems
 - intro-to-long-division

@@ -8,6 +8,8 @@ prerequisites:
   type: hard
 - id: inclusion-exclusion-principle
   type: soft
+- id: counting-principles
+  type: soft
 tags:
 - combinatorics
 - permutations

@@ -4,13 +4,15 @@ title: Factoring Trinomials
 domain: mathematics
 course: algebra-1
 prerequisites:
-  - id: multiplying-binomials-foil
-    type: hard
-  - id: factoring-gcf
-    type: hard
+- id: multiplying-binomials-foil
+  type: hard
+- id: factoring-gcf
+  type: hard
+- id: multiplying-polynomials
+  type: soft
 builds-toward:
-  - factoring-completely
-  - solving-quadratics-by-factoring
+- factoring-completely
+- solving-quadratics-by-factoring
 tags: [factoring, trinomials, quadratics, polynomials]
 stage: abstract-reasoning
 status: validated

@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: graph-coloring-discrete
   type: soft
-builds-toward:
-- hamiltonian-cycles-discrete
+builds-toward: []
 tags:
 - bipartite
 - matching

@@ -6,6 +6,10 @@ course: complex-analysis
 prerequisites:
 - id: residue-theorem
   type: hard
+- id: residues-definition-computation
+  type: soft
+- id: singularities-classification
+  type: soft
 tags:
 - argument-principle
 - winding-number

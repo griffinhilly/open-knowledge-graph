@@ -11,7 +11,6 @@ prerequisites:
 - id: building-and-decomposing-shapes
   type: soft
 builds-toward:
-- intro-to-fractions
 - comparing-fractions
 - fractions-on-number-line
 tags:

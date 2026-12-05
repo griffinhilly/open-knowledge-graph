@@ -16,6 +16,10 @@ prerequisites:
   type: hard
 - id: arrays-2nd-grade
   type: soft
+- id: multiplication-arrays-3rd
+  type: soft
+- id: multiplication-strategies-arrays-3rd
+  type: soft
 builds-toward:
 - volume-of-rectangular-prisms
 - measurement-conversions-customary

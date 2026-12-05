@@ -12,6 +12,8 @@ prerequisites:
   type: hard
 - id: discernment-same-different
   type: soft
+- id: number-recognition-1-100
+  type: soft
 builds-toward:
 - ordering-numbers-to-20
 tags:

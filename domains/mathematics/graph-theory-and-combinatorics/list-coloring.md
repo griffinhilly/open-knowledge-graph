@@ -8,6 +8,8 @@ prerequisites:
   type: hard
 - id: brooks-theorem
   type: soft
+- id: edge-coloring-vizings-theorem
+  type: soft
 tags:
 - graph-theory
 - coloring

@@ -12,8 +12,7 @@ prerequisites:
   type: soft
 - id: combinations-and-selections
   type: hard
-builds-toward:
-- inclusion-exclusion-principle
+builds-toward: []
 tags:
 - combinatorics
 - multinomial

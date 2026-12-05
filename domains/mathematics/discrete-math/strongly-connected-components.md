@@ -10,6 +10,8 @@ prerequisites:
   type: hard
 - id: depth-first-search-graphs
   type: soft
+- id: cycle-detection-directed-graphs
+  type: soft
 builds-toward:
 - topological-sorting
 - condensation-digraph

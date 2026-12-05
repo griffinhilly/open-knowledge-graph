@@ -12,6 +12,8 @@ prerequisites:
   type: soft
 - id: holomorphic-functions
   type: hard
+- id: cauchys-integral-formula
+  type: hard
 builds-toward:
 - power-series-complex-plane
 - laurent-series

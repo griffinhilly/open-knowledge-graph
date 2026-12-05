@@ -14,6 +14,8 @@ prerequisites:
   type: soft
 - id: fractions-halves-fourths-thirds-2nd
   type: hard
+- id: fractions-sixths-eighths
+  type: soft
 builds-toward:
 - comparing-fractions
 - mixed-numbers-and-improper-fractions

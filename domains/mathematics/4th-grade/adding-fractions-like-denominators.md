@@ -12,6 +12,8 @@ prerequisites:
   type: soft
 - id: mixed-numbers-and-improper-fractions
   type: soft
+- id: equivalent-fractions-intro-3rd
+  type: soft
 builds-toward:
 - subtracting-fractions-like-denominators
 - adding-fractions-unlike-denominators

@@ -12,7 +12,6 @@ prerequisites:
   type: soft
 builds-toward:
 - counting-to-10
-- subitizing-to-five
 tags:
 - counting
 - number-sequence

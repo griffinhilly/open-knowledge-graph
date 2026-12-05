@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: euler-circuits-applications
   type: soft
-builds-toward:
-- algorithm-complexity-discrete
+builds-toward: []
 tags:
 - Hamiltonian-cycle
 - Hamiltonian-path

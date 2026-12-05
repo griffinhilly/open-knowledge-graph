@@ -16,6 +16,8 @@ prerequisites:
   type: soft
 - id: half-angle-identities
   type: soft
+- id: derivatives-of-trigonometric-functions
+  type: soft
 builds-toward:
 - trigonometric-substitution
 tags:

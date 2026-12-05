@@ -8,6 +8,8 @@ prerequisites:
   type: hard
 - id: solving-ivps-with-laplace-transforms
   type: soft
+- id: wave-equation-pde
+  type: soft
 tags:
 - laplace-equation
 - pde

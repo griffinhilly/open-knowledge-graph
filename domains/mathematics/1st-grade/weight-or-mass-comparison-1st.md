@@ -12,8 +12,7 @@ prerequisites:
   type: hard
 - id: measurement-comparison-weight
   type: soft
-builds-toward:
-- measurement-conversions-metric
+builds-toward: []
 tags:
 - measurement
 - weight

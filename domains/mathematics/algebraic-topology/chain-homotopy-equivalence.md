@@ -10,8 +10,7 @@ prerequisites:
   type: hard
 - id: homotopy-definition
   type: soft
-builds-toward:
-- five-lemma
+builds-toward: []
 tags: [algebraic-topology, chain-homotopy, homological-algebra, homotopy-invariance]
 stage: expert
 status: validated

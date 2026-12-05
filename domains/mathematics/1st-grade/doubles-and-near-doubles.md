@@ -14,8 +14,7 @@ prerequisites:
   type: hard
 - id: number-bonds-to-10
   type: soft
-builds-toward:
-- mental-math-add-subtract-tens
+builds-toward: []
 tags:
 - addition-facts
 - patterns

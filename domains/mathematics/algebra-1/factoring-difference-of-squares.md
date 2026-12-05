@@ -4,13 +4,15 @@ title: Factoring Difference of Squares
 domain: mathematics
 course: algebra-1
 prerequisites:
-  - id: multiplying-binomials-foil
-    type: hard
-  - id: square-roots-intro
-    type: soft
+- id: multiplying-binomials-foil
+  type: hard
+- id: square-roots-intro
+  type: soft
+- id: multiplying-polynomials
+  type: soft
 builds-toward:
-  - factoring-completely
-  - solving-quadratics-by-factoring
+- factoring-completely
+- solving-quadratics-by-factoring
 tags: [factoring, difference-of-squares, special-products, polynomials]
 stage: abstract-reasoning
 status: validated

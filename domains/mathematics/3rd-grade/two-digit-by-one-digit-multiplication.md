@@ -12,6 +12,8 @@ prerequisites:
   type: soft
 - id: multiplication-facts-within-100
   type: hard
+- id: associative-property-multiplication
+  type: soft
 builds-toward:
 - multi-digit-multiplication
 tags:

@@ -4,11 +4,10 @@ title: Corresponding Angles
 domain: mathematics
 course: geometry
 prerequisites:
-  - id: parallel-lines-and-transversals
-    type: hard
+- id: parallel-lines-and-transversals
+  type: hard
 builds-toward:
-  - triangle-angle-sum
-  - coordinate-geometry-proofs
+- triangle-angle-sum
 tags: [parallel-lines, corresponding-angles, congruence]
 stage: abstract-reasoning
 status: validated

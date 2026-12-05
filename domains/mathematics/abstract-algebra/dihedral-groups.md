@@ -8,6 +8,10 @@ prerequisites:
   type: hard
 - id: cyclic-groups
   type: soft
+- id: cycle-notation-decomposition
+  type: soft
+- id: permutation-groups
+  type: soft
 builds-toward:
 - group-actions
 - normal-subgroups

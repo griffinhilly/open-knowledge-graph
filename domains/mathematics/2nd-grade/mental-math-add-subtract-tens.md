@@ -14,6 +14,8 @@ prerequisites:
   type: soft
 - id: mental-math-strategies-subtraction-1st
   type: soft
+- id: subtraction-strategies-counting-back
+  type: soft
 builds-toward:
 - addition-within-100
 - subtraction-within-100

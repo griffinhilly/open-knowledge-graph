@@ -6,6 +6,8 @@ course: complex-analysis
 prerequisites:
 - id: residue-theorem
   type: hard
+- id: complex-trigonometric-functions
+  type: soft
 tags:
 - residue-method
 - real-integrals

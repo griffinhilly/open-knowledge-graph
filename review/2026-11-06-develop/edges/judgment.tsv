@@ -2571,3 +2571,17 @@ DROP	chinese-literary-modernity-transition-vernacular	mo-yan-rural-modernism	-	m
 DROP	japanese-modernism-consciousness-technique	murakami-surrealism-japan	-	medium	B names European modernism and Japanese tradition generally; Japanese modernism is not drawn on.
 DROP	partition-literature-displacement-violence	rushdie-postcolonial-hybridity	-	medium	B speaks of decolonization's violence generally; Partition literature is not named.
 ADD	bhakti-vernacular-poetry-devotion-tradition	tagore-spiritual-modernity	soft	medium	B grounds Tagore's lyrics in vernacular song and devotional address to the divine, the bhakti mode A explains.
+ADD	equal-groups-concept-1st	arrays	soft	high	two reviewers agree (strength differed; soft)	[would create cycle]
+ADD	identifying-two-dimensional-shapes	decomposing-shapes	soft	high	two reviewers agree (strength differed; soft)	[would create cycle]
+ADD	time-to-half-hour-practice	elapsed-time	soft	high	two reviewers agree (strength differed; soft)	[would create cycle]
+ADD	measuring-with-standard-units-length	measuring-length-with-ruler	soft	high	two reviewers agree: Knowing inch/cm units helps read a ruler.	[would create cycle]
+ADD	making-ten-strategy-1st	place-value-tens-and-ones	soft	high	two reviewers agree: Making ten foreshadows grouping into tens.	[would create cycle]
+ADD	number-bonds-to-20	place-value-tens-and-ones	soft	high	two reviewers agree: Decomposing teens as 10 + n supports place value.	[would create cycle]
+ADD	associative-property-addition-1st	mental-math-add-subtract-tens	soft	high	two reviewers agree: Regrouping addends supports mental strategies.	[would create cycle]
+ADD	time-to-half-hour-practice	telling-time-to-5-minutes	soft	high	two reviewers agree: Half-hour reading helps but hour reading is the core need.	[would create cycle]
+ADD	division-word-problems	multi-step-word-problems-3rd	soft	high	two reviewers agree: Multi-step problems combine one-step problem types.	[would create cycle]
+ADD	multiplication-word-problems	multi-step-word-problems-3rd	soft	high	two reviewers agree: Multi-step problems combine one-step problem types.	[would create cycle]
+ADD	perimeter-finding-regular-shapes-3rd	perimeter	soft	high	two reviewers agree: Heavy overlap; 3rd-grade rectangle perimeter precedes the 4th-grade formula topic.	[would create cycle]
+ADD	dihedral-groups	group-actions	soft	high	two reviewers agree: A standard example of an action.	[would create cycle]
+ADD	order-group-element	sylow-theorems	soft	high	two reviewers agree: Element orders are used but subgroup orders are central.	[would create cycle]
+ADD	order-of-group-element	sylow-theorems	soft	high	two reviewers agree: Same as order-group-element (A is a duplicate topic).	[would create cycle]

@@ -14,6 +14,8 @@ prerequisites:
   type: soft
 - id: ca-local-rings
   type: soft
+- id: ca-ideal-operations
+  type: soft
 builds-toward:
 - ca-regular-sequences
 - ca-going-up-going-down

@@ -10,7 +10,6 @@ prerequisites:
   type: soft
 builds-toward:
 - measuring-length-with-ruler
-- measurement-conversions-customary
 tags:
 - measurement
 - length

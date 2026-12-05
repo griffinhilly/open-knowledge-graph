@@ -8,6 +8,8 @@ prerequisites:
   type: hard
 - id: mayer-vietoris-sequence
   type: hard
+- id: relative-homology-long-exact-sequence
+  type: soft
 builds-toward:
 - degree-theory-maps-spheres
 - brouwer-fixed-point-theorem-homological

@@ -10,6 +10,8 @@ prerequisites:
   type: soft
 - id: multiplication-division-relationship
   type: soft
+- id: division-facts-within-100
+  type: soft
 builds-toward:
 - dividing-fractions
 - dividing-decimals

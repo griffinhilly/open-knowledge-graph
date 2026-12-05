@@ -10,7 +10,6 @@ prerequisites:
   type: soft
 builds-toward:
 - derangements
-- generating-functions-discrete
 tags:
 - combinatorics
 - inclusion-exclusion

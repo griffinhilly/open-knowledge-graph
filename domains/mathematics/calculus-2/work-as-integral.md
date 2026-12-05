@@ -12,6 +12,8 @@ prerequisites:
   type: soft
 - id: dot-product
   type: soft
+- id: dot-product-precalculus
+  type: soft
 builds-toward: []
 tags:
 - integration

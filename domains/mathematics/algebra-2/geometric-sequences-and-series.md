@@ -10,7 +10,6 @@ prerequisites:
   type: hard
 builds-toward:
 - sigma-notation
-- binomial-theorem
 - series-definition-and-partial-sums
 tags:
 - sequences

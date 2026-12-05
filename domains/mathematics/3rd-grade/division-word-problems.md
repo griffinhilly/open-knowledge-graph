@@ -12,6 +12,8 @@ prerequisites:
   type: soft
 - id: remainders-and-quotients-3rd
   type: soft
+- id: division-as-equal-sharing
+  type: soft
 builds-toward:
 - multi-step-word-problems-3rd
 - intro-to-long-division

@@ -12,7 +12,6 @@ prerequisites:
   type: soft
 builds-toward:
 - surface-area-intro
-- area-of-regular-polygons
 tags:
 - area
 - trapezoids

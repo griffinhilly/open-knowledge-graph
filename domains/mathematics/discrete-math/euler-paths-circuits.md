@@ -8,6 +8,8 @@ prerequisites:
   type: hard
 - id: degree-sequences-graphs
   type: soft
+- id: graph-connectivity-components
+  type: soft
 builds-toward:
 - hamiltonian-paths-cycles
 tags:

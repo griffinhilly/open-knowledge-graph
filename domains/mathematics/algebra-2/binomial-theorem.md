@@ -10,6 +10,8 @@ prerequisites:
   type: hard
 - id: multiplying-polynomials
   type: hard
+- id: factorial
+  type: soft
 builds-toward:
 - probability-with-combinatorics
 tags:

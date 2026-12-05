@@ -10,6 +10,12 @@ prerequisites:
   type: hard
 - id: addition-fact-families-1st
   type: soft
+- id: fact-families
+  type: soft
+- id: finding-missing-addends
+  type: soft
+- id: subtraction-fact-families-1st
+  type: soft
 tags:
 - word-problems
 - application

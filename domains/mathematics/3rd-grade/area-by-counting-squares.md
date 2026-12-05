@@ -10,6 +10,8 @@ prerequisites:
   type: hard
 - id: recognizing-2d-shapes
   type: soft
+- id: partition-shapes-equal-parts
+  type: soft
 builds-toward:
 - area-of-rectangles
 - area-rectilinear-shapes

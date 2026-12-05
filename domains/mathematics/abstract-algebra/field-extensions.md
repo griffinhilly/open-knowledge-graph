@@ -12,6 +12,8 @@ prerequisites:
   type: hard
 - id: polynomial-rings
   type: soft
+- id: irreducibility-criteria
+  type: soft
 builds-toward:
 - algebraic-transcendental-elements
 - splitting-fields

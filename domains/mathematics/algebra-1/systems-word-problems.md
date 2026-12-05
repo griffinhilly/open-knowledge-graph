@@ -10,6 +10,8 @@ prerequisites:
   type: hard
 - id: writing-linear-equations
   type: hard
+- id: systems-graphing
+  type: soft
 builds-toward:
 - linear-programming
 tags:

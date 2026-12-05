@@ -8,8 +8,9 @@ prerequisites:
   type: hard
 - id: breadth-first-search-graphs
   type: hard
-builds-toward:
-- graph-coloring-discrete
+- id: trees-and-tree-properties
+  type: soft
+builds-toward: []
 tags:
 - DFS
 - BFS

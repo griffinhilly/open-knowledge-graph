@@ -10,6 +10,8 @@ prerequisites:
   type: hard
 - id: discernment-same-different
   type: soft
+- id: identifying-three-dimensional-shapes
+  type: soft
 tags:
 - geometry
 - shapes

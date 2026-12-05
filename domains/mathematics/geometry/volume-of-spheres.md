@@ -8,6 +8,8 @@ prerequisites:
   type: soft
 - id: circle-basics
   type: hard
+- id: volume-of-prisms-and-cylinders
+  type: soft
 builds-toward: []
 tags:
 - 3d-geometry

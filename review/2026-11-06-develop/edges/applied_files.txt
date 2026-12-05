@@ -35,3 +35,4 @@ bt_economics.agreed.tsv
 bt_history.agreed.tsv
 bt_literature_p00.agreed.tsv
 bt_literature_p01.verdicts.tsv
+bt_mathematics_p00.agreed.tsv

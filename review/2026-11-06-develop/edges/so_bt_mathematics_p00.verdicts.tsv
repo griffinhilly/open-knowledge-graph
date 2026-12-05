@@ -1,0 +1,155 @@
+ADD	fact-families	addition-subtraction-word-problems	soft	high	Knowing related facts helps solve unknown-change stories; B already takes addition fact families as soft.
+ADD	finding-missing-addends	addition-subtraction-word-problems	soft	high	B covers unknown-change problems (6 - ? = 2), which are missing-addend situations.
+ADD	subtraction-fact-families-1st	addition-subtraction-word-problems	soft	medium	Fact families help pick and check the operation in join/remove stories, but B does not need them.
+DROP	two-digit-addition-no-regrouping	addition-subtraction-word-problems	-	medium	B works within 20 (CCSS 1.OA.1); two-digit addition is not drawn upon.
+DROP	addition-word-problems-2nd	addition-subtraction-word-problems	-	high	A is the 2nd-grade extension of B and already lists the 1st-grade word-problem topic as hard; direction is reversed.
+DROP	tens-and-ones-place-value	addition-within-20	-	medium	B is pre-formal sums to 20 via counting on/making ten; A sits downstream of place value, and adding it plus making-ten->place-value would form a cycle.
+ADD	equal-groups-concept-1st	arrays	soft	high	Arrays are rows of equal groups; B already has equal-groups as hard, so this near-duplicate fits as soft.
+ADD	number-recognition-1-100	comparing-two-digit-numbers	soft	high	Comparing 73 and 69 requires reading two-digit numerals; B already lists the 2nd-grade twin as soft.
+ADD	identifying-three-dimensional-shapes	composing-shapes	soft	medium	1st-grade composing covers 3D solids too (1.G.2), though B's text only shows 2D pattern blocks.
+ADD	identifying-two-dimensional-shapes	decomposing-shapes	soft	high	B asks learners to name the triangles and rectangles that cuts produce.
+ADD	time-to-half-hour-practice	elapsed-time	soft	high	Elapsed time needs clock reading; B already has the half-hour twins as hard, so this duplicate fits as soft.
+DROP	skip-counting-by-5s	even-and-odd-numbers	-	high	Even/odd rests on pairing and skip counting by 2s, not by 5s.
+DROP	fractions-halves-thirds-fourths	intro-to-fractions	-	high	B (1st grade) covers only halves and quarters; A is the 2nd-grade extension, so direction is reversed.
+ADD	measuring-with-standard-units-length	measuring-length-with-ruler	soft	medium	A introduces inches and centimeters that B's ruler reading uses; the two overlap heavily.
+DROP	tally-chart-data-collection-1st	picture-graphs	-	medium	B already has tally-charts as soft; adding A would form a cycle via organizing-data-picture-graphs, which A takes as a prereq.
+ADD	making-ten-strategy-1st	place-value-tens-and-ones	soft	medium	Making ten treats ten as a unit, the seed of tens-and-ones place value.
+ADD	number-bonds-to-20	place-value-tens-and-ones	soft	medium	Teen bonds like 10 + 3 = 13 preview the tens-and-ones split.
+DROP	tens-and-ones-place-value	subtraction-within-20	-	medium	B is pre-formal subtraction by counting back and relating to addition; A is downstream two-digit place value.
+DROP	addition-subtraction-word-problems-1st	addition-within-100	-	high	B is computation strategies within 100; it does not draw on word-problem solving.
+DROP	fact-family-relationships	addition-within-100	-	medium	B's strategies (regrouping, making tens, decomposing) do not use the inverse/fact-family relation.
+ADD	division-introduction-grouping	division-facts-2nd-grade	soft	high	Division facts need the meaning of division; B already has the grouping twin as hard.
+ADD	division-introduction-sharing	division-facts-2nd-grade	soft	high	Division facts need the meaning of division; B already has the sharing twin as hard.
+ADD	associative-property-addition-1st	mental-math-add-subtract-tens	soft	medium	47 + 30 = (40 + 30) + 7 regroups addends, which the associative property licenses.
+DROP	doubles-and-near-doubles	mental-math-add-subtract-tens	-	medium	Adding tens mentally works by changing the tens digit; doubles strategies are not used.
+ADD	subtraction-strategies-counting-back	mental-math-add-subtract-tens	soft	medium	Subtracting tens is often done by counting back by tens; B already has counting-on as soft.
+ADD	three-digit-number-forms	number-line-to-1000	soft	high	Placing 450 on a 0-1000 line requires reading three-digit numbers.
+JUDGE	category-data-collection	scaled-bar-graphs	-	medium	Pedagogically soft (B graphs collected data), but adding forms a cycle: data-and-graphs-intro (K) lists scaled-bar-graphs as a prereq and A takes data-and-graphs-intro.
+JUDGE	collecting-and-organizing-data-3rd	scaled-bar-graphs	-	medium	Pedagogically soft, but adding forms a cycle via collecting-organizing-data-2nd -> category-data-collection -> data-and-graphs-intro, which lists scaled-bar-graphs.
+JUDGE	category-data-collection	scaled-picture-graphs	-	medium	Pedagogically soft, but adding forms a cycle via scaled-bar-graphs -> data-and-graphs-intro -> A.
+JUDGE	collecting-and-organizing-data-3rd	scaled-picture-graphs	-	medium	Pedagogically soft, but adding forms a cycle via scaled-bar-graphs -> data-and-graphs-intro -> category-data-collection -> ... -> A.
+ADD	time-to-half-hour-practice	telling-time-to-5-minutes	soft	high	Reading to 5 minutes extends half-hour reading; B already has the twin telling-time-to-half-hour as hard.
+ADD	partition-shapes-equal-parts	area-by-counting-squares	soft	medium	Tiling a shape with equal unit squares extends partitioning into equal-area parts.
+ADD	division-as-equal-sharing	division-facts-within-100	soft	medium	Fact fluency rests on division meaning, though B mainly frames facts as inverse multiplication.
+ADD	division-as-grouping	division-facts-within-100	soft	medium	Fact fluency rests on division meaning, though B mainly frames facts as inverse multiplication.
+ADD	division-as-equal-sharing	division-word-problems	soft	high	B's problems are explicitly sharing or grouping situations.
+ADD	partition-shapes-equal-parts	fractions-sixths-eighths	soft	high	B partitions rectangles and circles into 6 and 8 equal parts.
+ADD	division-word-problems	multi-step-word-problems-3rd	soft	high	Multi-step 3rd-grade problems mix all four operations; B already has the twin division-word-problems-3rd as soft.
+ADD	multiplication-word-problems	multi-step-word-problems-3rd	soft	high	Multi-step problems include multiplication steps; B has the -3rd twin as hard.
+DROP	remainders-and-quotients-3rd	multi-step-word-problems-3rd	-	medium	B's multi-step problems use whole-number steps; interpreting remainders is a 4th-grade add-on, not drawn upon.
+ADD	division-facts-2nd-grade	multiplication-division-relationship	soft	high	B builds fact families from known division facts; already reachable via division-facts-within-100.
+ADD	division-as-equal-sharing	multiplication-division-relationship	soft	medium	The sharing model gives meaning to division as the inverse of multiplication.
+ADD	picture-graph-simple	picture-graphs-3rd	soft	high	Scaled pictographs extend one-to-one picture graphs; B already has picture-graphs as soft.
+ADD	associative-property-multiplication	two-digit-by-one-digit-multiplication	soft	medium	Multiplying by multiples of ten (3 x 20 = (3 x 2) x 10) uses associativity; distributivity carries the main load.
+ADD	equivalent-fractions-intro-3rd	adding-fractions-like-denominators	soft	medium	B simplifies results like 6/4 = 1 1/2, which uses equivalence; B already lists equivalent-fractions as soft.
+DROP	fractions-of-a-set-comparison-3rd	adding-fractions-like-denominators	-	medium	B adds same-size units; fractions of a set and set comparison are not drawn upon.
+DROP	area-of-irregular-shapes-3rd	area-of-rectangles	-	medium	Rectangle area uses whole-square counting (already hard prereqs); partial-square estimation on irregular shapes is not needed.
+ADD	multiplication-arrays-3rd	area-of-rectangles	soft	high	Length x width is an array of unit squares; B already lists arrays as soft.
+ADD	multiplication-strategies-arrays-3rd	area-of-rectangles	soft	high	Length x width is an array of unit squares; B already lists arrays as soft.
+DROP	estimating-length-2nd	estimation-strategies	-	high	B is computational estimation by rounding; estimating physical length is not drawn upon.
+ADD	fractions-sixths-eighths	fractions-on-number-line	soft	medium	Number-line work uses sixths and eighths as denominators; B already has halves/thirds/fourths as prereqs.
+JUDGE	picture-graph-creation-interpretation	interpreting-data-bar-graphs	-	medium	Pedagogically soft (B includes pictographs), but adding forms a cycle via scaled-bar-graphs -> data-and-graphs-intro -> tally-chart-data-collection-1st -> A.
+JUDGE	bar-graphs-read-create-2nd	interpreting-data-bar-graphs	-	medium	B builds on basic bar-graph reading (arguably hard), but adding forms a cycle via scaled-bar-graphs -> data-and-graphs-intro -> category-data-collection -> A.
+DROP	measuring-length-nonstandard-units-1st	measurement-conversions-customary	-	medium	Conversions draw on standard units (already many soft prereqs); nonstandard measuring is too remote.
+DROP	weight-or-mass-comparison-1st	measurement-conversions-metric	-	high	Metric conversion is powers-of-ten scaling; comparing heavier/lighter is not drawn upon.
+ADD	equal-groups-2nd-grade	multi-digit-multiplication	soft	medium	Meaning of multiplication; B already lists equal-groups and arrays-2nd-grade as soft.
+ADD	associative-property-multiplication-3rd	multi-digit-multiplication	soft	high	B already takes the twin associative-property-multiplication as soft (e.g., 30 x 40 = 3 x 4 x 100).
+ADD	perimeter-finding-regular-shapes-3rd	perimeter	soft	medium	B's rectangle formula P = 2l + 2w generalizes A's sum of sides for rectangles and squares.
+DROP	positional-words	coordinate-plane-intro	-	medium	Kindergarten above/below vocabulary is too remote; B draws on number lines and ordered pairs.
+ADD	fractions-as-division	dividing-decimals	soft	medium	B's "clearing the decimal" relies on scaling dividend and divisor, the fraction-as-quotient view.
+ADD	division-facts-within-100	fractions-as-division	soft	medium	B works examples like 7 / 2 = 3 1/2, which use whole-number division facts.
+ADD	distributive-property-intro	writing-numerical-expressions	soft	high	B explicitly compares 3 x (12 + 8) and 3 x 12 + 3 x 8 via the distributive property.
+DROP	order-of-operations	writing-numerical-expressions	-	high	A already lists B as a soft prereq; adding the reverse makes a cycle. B has the 4th-grade order-of-operations intro as hard.
+DROP	group-homomorphisms	cosets-lagrange-theorem	-	high	Cosets and Lagrange need only subgroups; homomorphisms (kernels as normal subgroups) come after, and normal-subgroups already takes both.
+ADD	cycle-notation-decomposition	dihedral-groups	soft	medium	B's worked example writes r = (1 2 3 4), s = (2 4) and multiplies in cycle notation.
+ADD	permutation-groups	dihedral-groups	soft	medium	B realizes D4 as permutations of the square's corners; the group itself can be met geometrically first.
+ADD	irreducibility-criteria	field-extensions	soft	medium	Degree arguments (e.g., [Q(cube root 2):Q] = 3) need an irreducibility check such as Eisenstein.
+ADD	dihedral-groups	group-actions	soft	medium	B's examples include the square's symmetry group acting on its diagonals; Dn on the n-gon is the stock example.
+ADD	quotient-rings	integral-domains	soft	medium	B's examples are Z/6Z and Z/7Z, and B already sits downstream of first-isomorphism-theorem-rings, which takes quotient-rings.
+DROP	dihedral-groups	normal-subgroups	-	medium	B's examples use S3 and A3, not Dn; B draws on cosets and homomorphisms.
+ADD	orbit-stabilizer-theorem	sylow-theorems	soft	high	Sylow proofs count orbits of conjugation/coset actions; already an ancestor via class-equation.
+ADD	order-group-element	sylow-theorems	soft	medium	B extends Cauchy's theorem on elements of order p; element order is used throughout.
+ADD	order-of-group-element	sylow-theorems	soft	medium	Duplicate of order-group-element; B extends Cauchy's theorem on elements of order p.
+ADD	proportions	direct-and-inverse-variation	soft	high	Direct variation y = kx is a proportion; B already has proportional-relationships hard and solving-proportions soft.
+ADD	multiplying-polynomials	factoring-difference-of-squares	soft	high	Factoring reverses multiplication; B already has the binomial case (FOIL) as hard.
+ADD	multiplying-polynomials	factoring-trinomials	soft	high	Factoring reverses multiplication; B already has the binomial case (FOIL) as hard.
+ADD	point-slope-form	parallel-and-perpendicular-slopes	soft	high	B writes the equation of a parallel or perpendicular line through a given point, the job point-slope form does.
+ADD	slope-intercept-form	parallel-and-perpendicular-slopes	soft	high	Reading slopes off y = mx + b equations is how B compares lines.
+ADD	factoring-gcf	solving-quadratics-by-factoring	soft	high	Equations like x^2 - 5x = 0 need GCF factoring; already an ancestor via factoring-trinomials.
+ADD	multiplying-binomials-foil	solving-quadratics-by-factoring	soft	medium	Checking a factorization uses FOIL; already an ancestor via the factoring topics.
+ADD	equations-variables-both-sides	systems-substitution	soft	medium	Substituted equations often have x on both sides, and B's contradiction/identity cases come from that topic.
+DROP	multi-step-word-problems-3rd	systems-word-problems	-	medium	3rd-grade arithmetic word problems are far upstream; B draws on writing two-variable equations.
+ADD	systems-graphing	systems-word-problems	soft	medium	Break-even comparisons are often read as graph intersections; B mainly solves by substitution or elimination.
+ADD	factorial	binomial-theorem	soft	high	B's coefficient formula C(n,k) = n!/(k!(n-k)!) uses factorials; combinations is already hard.
+DROP	geometric-sequences-and-series	binomial-theorem	-	high	Binomial expansion uses combinations and polynomial multiplication, not geometric series.
+DROP	systems-of-three-variables	matrix-operations	-	high	Matrix addition and multiplication do not draw on 3-variable systems; the link runs the other way, into matrix solving.
+DROP	distribution-shape-skewness-kurtosis	normal-distribution-intro	-	medium	B's intro (symmetry, empirical rule, z-scores) does not use skewness or kurtosis measures.
+DROP	chain-homotopy-equivalence	five-lemma	-	high	The five lemma is a diagram chase on exact rows; chain homotopy appears only as a later application.
+ADD	relative-homology-long-exact-sequence	homology-of-spheres	soft	high	B's core says the computation uses Mayer-Vietoris or the long exact sequence of (D^n, S^(n-1)).
+ADD	cellular-homology	homology-with-coefficients	soft	medium	B's worked example tensors the cellular chain complex of RP^2 with coefficient groups.
+DROP	poincare-duality	lefschetz-fixed-point-theorem	-	high	B is stated for compact polyhedra via traces on rational homology; Poincare duality is not used.
+ADD	constant-multiple-and-sum-rules	antiderivatives	soft	high	Antidifferentiating term by term relies on the linearity rules from differentiation.
+ADD	improper-integrals-convergence	comparison-test	soft	high	B calls itself the series analogue of the comparison test for improper integrals.
+ADD	derivatives-of-trigonometric-functions	trigonometric-integrals	soft	high	Integrating sin, cos, sec^2 uses known trig derivatives; already an ancestor via antiderivatives.
+ADD	u-substitution	trigonometric-substitution	soft	high	Trig substitution is a substitution technique (dx = a cos t dt); u-sub is already an ancestor via trigonometric-integrals.
+ADD	dot-product-precalculus	work-as-integral	soft	medium	W = F.d for an angled force uses the dot product; B already lists dot-product as soft, though its core is 1D.
+ADD	ca-flatness	ca-completion	soft	high	B's text relies on completion being faithfully flat to carry properties between R and its completion.
+ADD	ca-local-rings	ca-going-up-going-down	soft	medium	The lying-over proof localizes at P to reduce to the local case.
+ADD	ca-ideal-operations	ca-krull-dimension	soft	medium	Height and minimal primes over ideals (Krull's principal ideal theorem) use radicals and ideal sums/products.
+DROP	ca-flatness	ca-regular-sequences	-	medium	B builds depth from associated primes, local rings and modules; flatness is not used.
+DROP	ca-going-up-going-down	ca-valuation-rings	-	medium	B draws on local rings and integral extensions; going-up/going-down is not used.
+ADD	residues-definition-computation	argument-principle	soft	high	The proof computes residues of f'/f at zeros and poles; already an ancestor via residue-theorem.
+ADD	singularities-classification	argument-principle	soft	high	B counts zeros and poles of a meromorphic function, which rests on classifying isolated singularities.
+ADD	complex-trigonometric-functions	evaluating-integrals-residues	soft	medium	B covers trigonometric integrals, which use z = e^(it) and complex sin/cos.
+ADD	cauchys-integral-formula	taylor-series-complex	hard	medium	Holomorphic implies analytic is proved by expanding the Cauchy kernel; already a hard ancestor via the derivatives version.
+ADD	existence-uniqueness-ode	autonomous-equations	soft	medium	Uniqueness guarantees solution curves never cross equilibrium solutions, which B's stability analysis uses.
+DROP	unit-step-function	convolution-theorem	-	medium	The convolution theorem needs Laplace transforms and integration, not step functions.
+ADD	first-order-linear-odes	higher-order-linear-odes	soft	medium	Homogeneous-plus-particular structure first appears for first-order linear ODEs; already an ancestor via second-order.
+DROP	rlc-circuits	laplace-transform-of-derivatives	-	high	RLC circuits are an application; B is a transform property needing only the definition and integration by parts.
+ADD	wave-equation-pde	laplaces-equation	soft	high	B's explainer calls the wave equation "your prerequisite" and reuses its separation of variables.
+ADD	second-order-linear-homogeneous-odes	wronskian-linear-independence	soft	high	The Wronskian tests whether two solutions of a second-order linear ODE form a fundamental set.
+DROP	hamiltonian-cycles-discrete	algorithm-complexity-discrete	-	high	Big-O notation and growth classes do not draw on Hamiltonian cycles; NP-completeness of Hamiltonicity is a later application.
+ADD	permutations-arrangements-discrete	binomial-theorem-discrete	soft	medium	C(n,k) = P(n,k)/k! ties coefficients to arrangements; combinations is already the hard prereq.
+ADD	euclidean-algorithm	chinese-remainder-theorem	soft	high	Constructing the CRT solution needs modular inverses from the extended Euclidean algorithm; B has the gcd twin as hard.
+DROP	graph-matrices-representations	connectivity-components-discrete	-	medium	Connectivity, bridges and articulation points are defined by paths; matrix representations are not needed.
+DROP	discrete-math-overview	counting-fundamentals-discrete	-	medium	A is a course orientation with no content B uses; no topic in the graph takes the overview as a prereq.
+DROP	mathematical-proof-strategies	counting-fundamentals-discrete	-	medium	The multiplication and addition principles do not require formal proof techniques.
+ADD	counting-principles	derangements	soft	high	Deriving D(n) = (n-1)[D(n-1) + D(n-2)] is a case split using the addition and multiplication rules.
+ADD	graph-connectivity-components	euler-paths-circuits	soft	high	Euler's characterization is stated for connected graphs, so connectivity is part of the theorem.
+DROP	discrete-math-overview	formal-logic-propositions	-	medium	A is a course orientation with no content B uses; no topic in the graph takes the overview as a prereq.
+DROP	inclusion-exclusion-principle	generating-functions-discrete	-	medium	Generating functions encode sequences as power series; inclusion-exclusion is not used.
+DROP	inclusion-exclusion-advanced	generating-functions-intro	-	medium	B draws on geometric series, recurrences and binomial coefficients; inclusion-exclusion is not used.
+DROP	graph-traversal-algorithms	graph-coloring-discrete	-	medium	B covers chromatic number and the Delta + 1 bound; BFS/DFS are not used.
+ADD	trees-and-tree-properties	graph-traversal-algorithms	soft	high	BFS and DFS each produce a spanning tree, so B draws on tree vocabulary and properties.
+DROP	bipartite-graphs-matching	hamiltonian-cycles-discrete	-	medium	B (Hamiltonian paths, NP-completeness, TSP) does not use bipartite graphs or matchings.
+ADD	binomial-theorem-discrete	inclusion-exclusion-advanced	soft	high	B's explainer proves each element is counted once via (1 - 1)^k = 0 from the binomial theorem.
+DROP	multinomial-theorem	inclusion-exclusion-principle	-	high	Inclusion-exclusion does not use multinomial coefficients; adding would also cycle via derangements, which A takes as a prereq.
+DROP	linear-congruences-discrete	multiplicative-inverse-modular	-	high	A already lists B as a prereq (inverses are used to solve congruences); adding the reverse makes a cycle.
+DROP	discrete-math-overview	set-relations-functions-discrete	-	medium	A is a course orientation with no content B uses; no topic in the graph takes the overview as a prereq.
+ADD	cycle-detection-directed-graphs	strongly-connected-components	soft	medium	SCCs identify the cycles in a digraph, and both use DFS; B can be defined without A.
+DROP	strongly-connected-components	topological-sorting	-	high	Topological sorting needs DAGs and DFS; SCC algorithms build on topological order, not the reverse.
+DROP	area-of-trapezoids	area-of-regular-polygons	-	high	B splits the polygon into congruent isosceles triangles; trapezoid area is not used.
+DROP	corresponding-angles	coordinate-geometry-proofs	-	medium	B proves properties with distance, midpoint and slope; angle-pair theorems are not used.
+ADD	triangle-congruence-asa-aas	isosceles-triangle-theorem	soft	high	B's converse (equal base angles imply equal sides) is usually proved by AAS or ASA.
+ADD	angle-pairs	triangle-angle-sum	soft	high	The proof uses the three angles along the parallel line forming a straight (supplementary) angle of 180 degrees.
+ADD	corresponding-angles	triangle-angle-sum	soft	medium	Alternate interior angles, which B uses, follow from corresponding angles; B already has the alternate-angle topic as hard.
+ADD	volume-of-prisms-and-cylinders	volume-of-spheres	soft	high	B presents the sphere as 2/3 of the circumscribing cylinder's volume.
+ADD	degree-sequences-erdos-gallai	extremal-graph-theory	soft	medium	Extremal edge bounds use degree-sum counting; A is already an ancestor via erdos-gallai-theorem.
+DROP	degree-sequences-erdos-gallai	graph-operations-and-products	-	medium	B defines products on vertex pairs; degree-sequence realizability is not used.
+ADD	edge-coloring-vizings-theorem	list-coloring	soft	medium	B's explainer cites Galvin's theorem that bipartite graphs are Delta-edge-choosable, an edge-coloring result.
+ADD	adjacency-matrix-graphs	matrix-tree-theorem	soft	high	The Laplacian L = D - A is built from the adjacency matrix; this is a twin of adjacency-matrix.
+ADD	adjacency-matrix	matrix-tree-theorem	soft	high	The Laplacian L = D - A is built from the adjacency matrix; already an ancestor via graph-laplacian.
+DROP	konig-theorem	network-flows-max-flow-min-cut	-	high	Max-flow min-cut needs only flow definitions; Konig's theorem follows from it, so direction is reversed.
+DROP	integer-partitions	polya-enumeration-theorem	-	medium	Polya draws on group actions and cycle indices; partition-function theory is not used.
+DROP	turan-theorem	probabilistic-method-graphs	-	medium	The probabilistic method rests on expectation; Turan-type bounds are applications of it, not inputs.
+DROP	number-zero-concept	cardinality-principle	-	high	"Last number counted tells how many" does not need the concept of zero.
+DROP	numeral-recognition-and-matching-0-10	cardinality-principle	-	high	Cardinality is about counting objects; matching numerals to quantities draws on cardinality, not the reverse.
+DROP	comparing-quantities	combining-small-groups	-	medium	Combining two groups and counting the total does not require comparing quantities.
+DROP	understanding-zero	comparing-quantities-more-less	-	medium	Comparing two sets as more/less/equal does not need zero; B draws on cardinality and one-to-one matching.
+DROP	number-zero-concept	counting-to-10	-	high	Rote counting one to ten does not use zero; A is already an ancestor through counting-to-five anyway.
+ADD	understanding-zero	numeral-recognition-0-10	soft	medium	B includes the numeral 0, which links to zero as "none"; the symbol itself can be learned without it.
+DROP	classifying-and-sorting-shapes	sorting-by-attributes	-	medium	B is the general sorting skill; sorting shapes applies it, so the dominant direction is B to A.
+DROP	counting-to-five	subitizing-to-five	-	medium	Subitizing is instant perceptual recognition without counting and develops alongside or before it.
+DROP	iterative-methods-linear-systems	applications-linear-algebra-modeling	-	medium	B's applications (Leslie matrices, SVD, least squares, matrix exponentials) do not use iterative solvers.
+ADD	matrix-exponential	applications-linear-algebra-modeling	soft	high	B lists solving systems of differential equations via matrix exponentials as a core application.
+ADD	subspaces	basis-and-dimension	soft	high	Spans are subspaces and dimension is defined for subspaces; already an ancestor via span-and-basis.

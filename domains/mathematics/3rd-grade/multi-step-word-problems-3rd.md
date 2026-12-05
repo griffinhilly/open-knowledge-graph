@@ -14,8 +14,7 @@ prerequisites:
   type: hard
 - id: word-problems-addition-subtraction-1st
   type: hard
-builds-toward:
-- systems-word-problems
+builds-toward: []
 tags:
 - word-problems
 - problem-solving

@@ -10,8 +10,7 @@ prerequisites:
   type: soft
 - id: solving-ivps-with-laplace-transforms
   type: soft
-builds-toward:
-- convolution-theorem
+builds-toward: []
 tags:
 - laplace-transform
 - piecewise

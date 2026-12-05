@@ -4,15 +4,17 @@ title: Antiderivatives
 domain: mathematics
 course: calculus-1
 prerequisites:
-  - id: power-rule
-    type: hard
-  - id: derivatives-of-trigonometric-functions
-    type: hard
-  - id: derivatives-of-exponential-functions
-    type: hard
+- id: power-rule
+  type: hard
+- id: derivatives-of-trigonometric-functions
+  type: hard
+- id: derivatives-of-exponential-functions
+  type: hard
+- id: constant-multiple-and-sum-rules
+  type: soft
 builds-toward:
-  - indefinite-integrals
-  - fundamental-theorem-of-calculus-part-1
+- indefinite-integrals
+- fundamental-theorem-of-calculus-part-1
 tags: [integration, antiderivatives, reverse-differentiation]
 stage: formal-systems
 status: validated

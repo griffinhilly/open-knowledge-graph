@@ -12,6 +12,8 @@ prerequisites:
   type: hard
 - id: multiplying-dividing-by-powers-of-ten
   type: soft
+- id: fractions-as-division
+  type: soft
 builds-toward: []
 tags:
 - decimals

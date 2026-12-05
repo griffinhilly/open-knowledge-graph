@@ -10,6 +10,8 @@ prerequisites:
   type: hard
 - id: ca-modules-over-rings
   type: soft
+- id: ca-flatness
+  type: soft
 builds-toward: []
 tags:
 - completion

@@ -8,7 +8,6 @@ prerequisites:
   type: hard
 builds-toward:
 - group-isomorphisms
-- cosets-lagrange-theorem
 - normal-subgroups
 tags:
 - homomorphisms

@@ -16,6 +16,8 @@ prerequisites:
   type: hard
 - id: modular-arithmetic
   type: hard
+- id: euclidean-algorithm
+  type: soft
 tags:
 - number-theory
 - crt

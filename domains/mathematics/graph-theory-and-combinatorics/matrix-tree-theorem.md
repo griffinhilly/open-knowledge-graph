@@ -8,6 +8,10 @@ prerequisites:
   type: hard
 - id: graph-laplacian-spectrum
   type: hard
+- id: adjacency-matrix-graphs
+  type: soft
+- id: adjacency-matrix
+  type: soft
 tags:
 - algebraic-graph-theory
 - counting

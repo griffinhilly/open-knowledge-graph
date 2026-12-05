@@ -8,8 +8,7 @@ prerequisites:
   type: soft
 - id: descriptive-statistics-overview
   type: soft
-builds-toward:
-- normal-distribution-intro
+builds-toward: []
 tags:
 - distribution-shape
 - descriptive-statistics

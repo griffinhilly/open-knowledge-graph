@@ -10,6 +10,8 @@ prerequisites:
   type: soft
 - id: classification-finite-abelian-groups
   type: soft
+- id: cellular-homology
+  type: soft
 builds-toward:
 - universal-coefficient-theorem
 - cochain-complexes-cohomology

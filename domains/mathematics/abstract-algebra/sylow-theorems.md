@@ -6,6 +6,8 @@ course: abstract-algebra
 prerequisites:
 - id: class-equation
   type: hard
+- id: orbit-stabilizer-theorem
+  type: soft
 builds-toward:
 - applications-sylow-theorems
 tags:

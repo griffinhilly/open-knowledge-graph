@@ -8,6 +8,10 @@ prerequisites:
   type: hard
 - id: writing-linear-equations
   type: hard
+- id: point-slope-form
+  type: soft
+- id: slope-intercept-form
+  type: soft
 builds-toward:
 - coordinate-geometry-proofs
 tags:

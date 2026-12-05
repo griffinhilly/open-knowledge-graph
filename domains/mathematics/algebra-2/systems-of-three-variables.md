@@ -4,13 +4,12 @@ title: Systems of Three Variables
 domain: mathematics
 course: algebra-2
 prerequisites:
-  - id: systems-elimination
-    type: hard
-  - id: equations-variables-both-sides
-    type: hard
+- id: systems-elimination
+  type: hard
+- id: equations-variables-both-sides
+  type: hard
 builds-toward:
-  - matrices-intro
-  - matrix-operations
+- matrices-intro
 tags: [systems, three-variables, elimination, substitution]
 stage: abstract-reasoning
 status: validated

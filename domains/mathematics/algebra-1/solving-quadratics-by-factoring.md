@@ -12,6 +12,10 @@ prerequisites:
   type: soft
 - id: factoring-trinomials
   type: hard
+- id: factoring-gcf
+  type: soft
+- id: multiplying-binomials-foil
+  type: soft
 builds-toward:
 - quadratic-formula
 - graphing-quadratics

@@ -28,6 +28,10 @@ prerequisites:
   type: soft
 - id: arrays-2nd-grade
   type: soft
+- id: equal-groups-2nd-grade
+  type: soft
+- id: associative-property-multiplication-3rd
+  type: soft
 builds-toward:
 - intro-to-long-division
 - multiplying-decimals

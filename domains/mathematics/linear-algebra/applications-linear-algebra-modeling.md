@@ -6,6 +6,8 @@ course: linear-algebra
 prerequisites:
 - id: linear-transformation-matrix-representation
   type: soft
+- id: matrix-exponential
+  type: soft
 tags:
 - applications
 - modeling

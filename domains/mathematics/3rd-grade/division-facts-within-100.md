@@ -12,6 +12,10 @@ prerequisites:
   type: soft
 - id: multiplication-facts-within-100
   type: hard
+- id: division-as-equal-sharing
+  type: soft
+- id: division-as-grouping
+  type: soft
 builds-toward:
 - two-digit-by-one-digit-division
 - fractions-as-division

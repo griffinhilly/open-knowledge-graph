@@ -8,6 +8,8 @@ prerequisites:
   type: hard
 - id: variation-of-parameters
   type: soft
+- id: first-order-linear-odes
+  type: soft
 builds-toward:
 - systems-of-first-order-linear-odes
 tags:

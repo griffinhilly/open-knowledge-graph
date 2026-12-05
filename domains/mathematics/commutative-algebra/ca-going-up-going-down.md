@@ -12,6 +12,8 @@ prerequisites:
   type: soft
 - id: ca-flatness
   type: soft
+- id: ca-local-rings
+  type: soft
 builds-toward:
 - ca-valuation-rings
 tags:

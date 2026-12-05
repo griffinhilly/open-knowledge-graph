@@ -14,8 +14,7 @@ prerequisites:
   type: soft
 - id: positional-vocabulary-beside
   type: soft
-builds-toward:
-- coordinate-plane-intro
+builds-toward: []
 tags:
 - spatial
 - position

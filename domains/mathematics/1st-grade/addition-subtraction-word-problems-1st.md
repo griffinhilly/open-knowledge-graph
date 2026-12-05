@@ -16,7 +16,6 @@ prerequisites:
   type: soft
 builds-toward:
 - addition-subtraction-word-problems
-- addition-within-100
 tags:
 - word-problems
 - application

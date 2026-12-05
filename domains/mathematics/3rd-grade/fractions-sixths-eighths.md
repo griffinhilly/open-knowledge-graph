@@ -10,6 +10,8 @@ prerequisites:
   type: hard
 - id: unit-fractions-halves-thirds-fourths-3rd
   type: hard
+- id: partition-shapes-equal-parts
+  type: soft
 builds-toward:
 - fractions-on-number-line
 tags:

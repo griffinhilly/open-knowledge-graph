@@ -7,7 +7,6 @@ prerequisites:
 - id: formal-definitions-graph-theory
   type: hard
 builds-toward:
-- graph-operations-and-products
 - extremal-graph-theory
 tags:
 - degree-sequences

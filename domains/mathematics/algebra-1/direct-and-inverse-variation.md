@@ -10,6 +10,8 @@ prerequisites:
   type: hard
 - id: solving-proportions
   type: soft
+- id: proportions
+  type: soft
 builds-toward:
 - graphing-rational-functions
 tags:

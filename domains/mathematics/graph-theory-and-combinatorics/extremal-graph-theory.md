@@ -12,6 +12,8 @@ prerequisites:
   type: soft
 - id: turan-theorem
   type: soft
+- id: degree-sequences-erdos-gallai
+  type: soft
 tags:
 - graph-theory
 - extremal

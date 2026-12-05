@@ -10,8 +10,7 @@ prerequisites:
   type: hard
 - id: measuring-length-with-ruler-2nd-grade
   type: soft
-builds-toward:
-- estimation-strategies
+builds-toward: []
 tags:
 - measurement
 - estimation

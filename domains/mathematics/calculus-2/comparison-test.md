@@ -14,6 +14,8 @@ prerequisites:
   type: soft
 - id: integral-test
   type: soft
+- id: improper-integrals-convergence
+  type: soft
 builds-toward:
 - limit-comparison-test
 tags:
