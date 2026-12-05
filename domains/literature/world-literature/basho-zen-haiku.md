@@ -12,8 +12,7 @@ prerequisites:
   type: soft
 - id: waka-court-poetry-tradition-form
   type: soft
-builds-toward:
-- poetic-form-overview
+builds-toward: []
 tags:
 - japanese-poetry
 - haiku

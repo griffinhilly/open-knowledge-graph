@@ -12,7 +12,6 @@ prerequisites:
   type: soft
 builds-toward:
 - thematic-development
-- character-arc-analysis
 tags:
 - setting
 - atmosphere

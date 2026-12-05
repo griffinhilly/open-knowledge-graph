@@ -10,8 +10,7 @@ prerequisites:
   type: hard
 - id: urdu-literature-poetry-tradition
   type: soft
-builds-toward:
-- poetic-form-overview
+builds-toward: []
 tags:
 - urdu-literature
 - ghazal

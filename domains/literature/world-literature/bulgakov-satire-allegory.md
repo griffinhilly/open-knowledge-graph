@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: allegory-and-extended-metaphor
   type: soft
-builds-toward:
-- allegory-and-extended-metaphor
+builds-toward: []
 tags:
 - russian-literature
 - bulgakov

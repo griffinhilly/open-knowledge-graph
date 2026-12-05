@@ -13,7 +13,6 @@ prerequisites:
 - id: narrative-perspective-analysis
   type: soft
 builds-toward:
-- unreliable-narrator
 - stream-of-consciousness-close-reading
 tags:
 - point-of-view

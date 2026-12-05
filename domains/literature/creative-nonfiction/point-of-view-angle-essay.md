@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: rhetorical-analysis
   type: soft
-builds-toward:
-- narrative-perspective-analysis
+builds-toward: []
 tags:
 - point-of-view
 - perspective

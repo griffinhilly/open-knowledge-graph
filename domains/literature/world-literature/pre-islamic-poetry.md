@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: comparative-mythology-patterns
   type: soft
-builds-toward:
-- comparative-mythology-patterns
+builds-toward: []
 tags:
 - arabic-literature
 - pre-islamic-poetry

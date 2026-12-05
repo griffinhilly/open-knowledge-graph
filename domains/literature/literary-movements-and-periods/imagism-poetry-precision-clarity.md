@@ -8,6 +8,8 @@ prerequisites:
   type: hard
 - id: modernism-fragmentation-form
   type: soft
+- id: symbolism-poetry-suggestion-music
+  type: soft
 builds-toward:
 - modernism-international-movements
 - minimalism-reduction-economy

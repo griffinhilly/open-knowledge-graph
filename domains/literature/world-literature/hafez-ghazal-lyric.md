@@ -10,8 +10,7 @@ prerequisites:
   type: hard
 - id: sufi-mystical-poetry-ecstatic-tradition
   type: soft
-builds-toward:
-- poetic-form-overview
+builds-toward: []
 tags:
 - persian-literature
 - hafez

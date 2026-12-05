@@ -11,7 +11,6 @@ prerequisites:
 - id: science-fiction-hard-soft
   type: soft
 builds-toward:
-- noir-aesthetic-moral-corruption
 - genre-blending-hybridity
 tags:
 - science-fiction

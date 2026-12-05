@@ -17,7 +17,6 @@ prerequisites:
 - id: unreliable-narrator
   type: soft
 builds-toward:
-- thematic-development
 - literary-argument-writing
 tags:
 - irony

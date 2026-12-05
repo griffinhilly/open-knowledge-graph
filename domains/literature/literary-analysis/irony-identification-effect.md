@@ -9,7 +9,6 @@ prerequisites:
 - id: irony-analysis-types
   type: hard
 builds-toward:
-- irony-meaning-and-effect
 - dramatic-irony-in-drama
 tags:
 - irony

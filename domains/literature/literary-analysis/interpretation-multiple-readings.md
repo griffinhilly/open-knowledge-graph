@@ -9,7 +9,6 @@ prerequisites:
 - id: close-reading-techniques
   type: hard
 builds-toward:
-- interpretation-ambiguity-and-validity
 - reader-response-theory
 tags:
 - interpretation

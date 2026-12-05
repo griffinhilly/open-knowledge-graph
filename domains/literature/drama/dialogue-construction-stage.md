@@ -22,8 +22,7 @@ prerequisites:
   type: soft
 - id: dramatic-exposition-revelation
   type: soft
-builds-toward:
-- subtext-in-stories
+builds-toward: []
 tags:
 - dialogue
 - character

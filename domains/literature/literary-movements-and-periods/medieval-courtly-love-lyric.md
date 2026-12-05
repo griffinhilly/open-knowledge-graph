@@ -12,7 +12,6 @@ prerequisites:
   type: hard
 builds-toward:
 - renaissance-sonnet-love-form
-- romantic-poetry-emotion-imagination
 tags:
 - medieval
 - courtly-love

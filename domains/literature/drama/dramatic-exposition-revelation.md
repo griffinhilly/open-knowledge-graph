@@ -10,7 +10,6 @@ prerequisites:
   type: hard
 builds-toward:
 - dialogue-construction-stage
-- subtext-in-stories
 tags:
 - exposition
 - information-delivery

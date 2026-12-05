@@ -15,7 +15,6 @@ prerequisites:
 - id: literary-terminology-core-concepts
   type: soft
 builds-toward:
-- symbol-interpretation-method
 - extended-metaphor-analysis
 tags:
 - symbolism

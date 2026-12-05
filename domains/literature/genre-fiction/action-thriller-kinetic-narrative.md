@@ -10,8 +10,7 @@ prerequisites:
   type: soft
 - id: thriller-escalating-tension
   type: soft
-builds-toward:
-- thriller-escalating-tension
+builds-toward: []
 tags:
 - action-thriller
 - kinetic

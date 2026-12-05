@@ -6,8 +6,7 @@ course: mythology-folklore-oral-traditions
 prerequisites:
 - id: fable-moral-instruction
   type: hard
-builds-toward:
-- comparative-mythology-patterns
+builds-toward: []
 tags:
 - aesop
 - fables

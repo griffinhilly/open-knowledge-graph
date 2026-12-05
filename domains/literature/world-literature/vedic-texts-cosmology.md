@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: oral-tradition-transmission-variation
   type: hard
-builds-toward:
-- comparative-mythology-patterns
+builds-toward: []
 tags:
 - indian-literature
 - vedic-texts

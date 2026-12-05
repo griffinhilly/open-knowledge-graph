@@ -8,9 +8,7 @@ prerequisites:
   type: hard
 - id: narratology
   type: soft
-builds-toward:
-- interpretation-multiple-readings
-- interpretation-ambiguity-and-validity
+builds-toward: []
 tags:
 - Eco
 - semiotics

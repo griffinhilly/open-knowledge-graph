@@ -6,8 +6,7 @@ course: world-literature
 prerequisites:
 - id: african-oral-literature-griot-tradition
   type: soft
-builds-toward:
-- african-postcolonial-fiction-nationalism-identity
+builds-toward: []
 tags:
 - african-literature
 - swahili

@@ -10,7 +10,6 @@ prerequisites:
   type: soft
 builds-toward:
 - beat-generation-countercultural-spontaneity
-- contemporary-literary-fiction-21st-century
 tags:
 - jazz-age
 - modernism

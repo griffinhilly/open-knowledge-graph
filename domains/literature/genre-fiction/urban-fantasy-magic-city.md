@@ -12,7 +12,6 @@ prerequisites:
   type: soft
 builds-toward:
 - genre-blending-hybridity
-- magic-systems-rules-cosmology
 tags:
 - urban-fantasy
 - contemporary

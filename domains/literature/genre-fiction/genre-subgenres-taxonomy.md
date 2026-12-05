@@ -11,7 +11,6 @@ prerequisites:
 - id: genre-fiction-defining-characteristics
   type: hard
 builds-toward:
-- genre-conventions-tropes-archetypes
 - genre-blending-hybridity
 tags:
 - taxonomy

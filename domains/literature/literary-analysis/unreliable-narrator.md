@@ -12,7 +12,6 @@ prerequisites:
   type: soft
 builds-toward:
 - irony-in-literature
-- thematic-development
 tags:
 - unreliable narrator
 - reliability

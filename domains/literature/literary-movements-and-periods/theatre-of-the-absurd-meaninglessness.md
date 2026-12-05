@@ -12,7 +12,6 @@ prerequisites:
   type: soft
 builds-toward:
 - postmodernism-metafiction-self-reflexivity
-- beat-generation-countercultural-spontaneity
 tags:
 - absurdist
 - theatre

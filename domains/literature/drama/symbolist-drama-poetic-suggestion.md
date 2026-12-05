@@ -11,7 +11,6 @@ prerequisites:
 builds-toward:
 - expressionist-theatre-interior-states
 - modernism-international-movements
-- poetic-voice-and-tone
 tags:
 - symbolism
 - poetry

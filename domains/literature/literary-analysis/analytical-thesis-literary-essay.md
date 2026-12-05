@@ -10,8 +10,7 @@ prerequisites:
   type: hard
 - id: claim-evidence-connection
   type: soft
-builds-toward:
-- literary-argument-writing
+builds-toward: []
 tags:
 - thesis
 - argument

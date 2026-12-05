@@ -13,7 +13,6 @@ prerequisites:
 - id: mystery-genre-puzzle-structure
   type: hard
 builds-toward:
-- mystery-genre-puzzle-structure
 - hardboiled-noir-moral-ambiguity
 tags:
 - detective

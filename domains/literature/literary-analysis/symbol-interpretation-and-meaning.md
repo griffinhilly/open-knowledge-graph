@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: symbolism-in-literature
   type: hard
-builds-toward:
-- intertextual-analysis-and-meaning
+builds-toward: []
 tags:
 - symbolism
 - interpretation

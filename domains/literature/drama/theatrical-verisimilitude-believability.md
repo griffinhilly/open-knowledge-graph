@@ -12,8 +12,6 @@ prerequisites:
   type: soft
 builds-toward:
 - modern-realist-drama
-- naturalism-philosophical-system
-- character-interpretation-texts
 tags:
 - realism
 - verisimilitude

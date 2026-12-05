@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: poetic-form-overview
   type: soft
-builds-toward:
-- poetic-form-overview
+builds-toward: []
 tags:
 - stanza
 - structure

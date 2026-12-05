@@ -8,9 +8,7 @@ prerequisites:
   type: soft
 - id: literary-analysis-overview
   type: soft
-builds-toward:
-- characterization-methods
-- character-motivation-and-development
+builds-toward: []
 tags:
 - disability
 - crip-theory

@@ -6,8 +6,7 @@ course: mythology-folklore-oral-traditions
 prerequisites:
 - id: transformation-metamorphosis-myth
   type: soft
-builds-toward:
-- comparative-mythology-patterns
+builds-toward: []
 tags:
 - yokai
 - japanese-folklore

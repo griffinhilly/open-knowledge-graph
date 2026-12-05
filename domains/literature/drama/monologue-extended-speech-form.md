@@ -10,8 +10,6 @@ prerequisites:
   type: soft
 builds-toward:
 - dramatic-monologue-in-poetry
-- character-arc-analysis
-- psychological-novel-consciousness
 tags:
 - speech
 - monologue

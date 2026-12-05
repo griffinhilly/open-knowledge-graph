@@ -13,7 +13,6 @@ prerequisites:
 builds-toward:
 - unreliable-narrator
 - tone-and-mood
-- thematic-development
 tags:
 - point of view
 - narrator

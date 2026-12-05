@@ -12,7 +12,6 @@ prerequisites:
   type: soft
 builds-toward:
 - extended-metaphor-analysis
-- literary-allusion-identification-tracking
 tags:
 - symbol
 - interpretation

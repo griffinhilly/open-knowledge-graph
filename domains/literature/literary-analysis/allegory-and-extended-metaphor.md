@@ -13,7 +13,6 @@ prerequisites:
 - id: lexical-semantics
   type: soft
 builds-toward:
-- thematic-development
 - intertextuality-and-allusion
 tags:
 - allegory

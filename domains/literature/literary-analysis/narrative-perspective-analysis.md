@@ -10,7 +10,6 @@ prerequisites:
   type: hard
 builds-toward:
 - point-of-view-technical-effects
-- unreliable-narrator
 tags:
 - perspective
 - point-of-view

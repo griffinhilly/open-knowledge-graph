@@ -10,8 +10,7 @@ prerequisites:
   type: hard
 - id: deixis-and-reference
   type: soft
-builds-toward:
-- intertextual-analysis-and-meaning
+builds-toward: []
 tags:
 - narrator
 - reliability

@@ -10,8 +10,7 @@ prerequisites:
   type: hard
 - id: setting-functional-analysis
   type: soft
-builds-toward:
-- symbol-interpretation-and-meaning
+builds-toward: []
 tags:
 - setting
 - function

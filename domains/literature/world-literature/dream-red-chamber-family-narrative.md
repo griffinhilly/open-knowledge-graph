@@ -10,8 +10,7 @@ prerequisites:
   type: soft
 - id: qing-dynasty-novel-form-realism-social
   type: soft
-builds-toward:
-- novel-form
+builds-toward: []
 tags:
 - chinese-literature
 - family-narrative

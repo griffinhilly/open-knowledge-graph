@@ -11,7 +11,6 @@ prerequisites:
 - id: character-foil-analysis
   type: soft
 builds-toward:
-- character-arc-analysis
 - character-interpretation-texts
 tags:
 - character

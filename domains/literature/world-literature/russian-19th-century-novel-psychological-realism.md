@@ -7,7 +7,6 @@ prerequisites:
 - id: literary-analysis-overview
   type: hard
 builds-toward:
-- pushkin-russian-foundation
 - dostoevsky-existential-narrative
 - tolstoy-dostoevsky-psychological
 - chekhov-modern-drama

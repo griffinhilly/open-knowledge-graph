@@ -10,9 +10,7 @@ prerequisites:
   type: soft
 - id: science-fiction-hard-soft
   type: soft
-builds-toward:
-- science-fiction-hard-soft
-- first-contact-alien-other
+builds-toward: []
 tags:
 - science-fiction
 - space-opera

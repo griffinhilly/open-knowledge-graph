@@ -11,7 +11,6 @@ prerequisites:
 builds-toward:
 - tone-and-mood
 - symbolism-in-literature
-- thematic-development
 tags:
 - setting
 - atmosphere

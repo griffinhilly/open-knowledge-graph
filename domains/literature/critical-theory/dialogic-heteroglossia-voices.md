@@ -10,8 +10,7 @@ prerequisites:
   type: soft
 - id: multilingualism-and-code-switching
   type: soft
-builds-toward:
-- characterization-dialogue
+builds-toward: []
 tags:
 - bakhtin
 - dialogue

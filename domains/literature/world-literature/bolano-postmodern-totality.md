@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: postmodern-metafictional-play
   type: soft
-builds-toward:
-- postmodern-metafictional-play
+builds-toward: []
 tags:
 - chilean-literature
 - bolano

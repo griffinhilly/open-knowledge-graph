@@ -12,8 +12,7 @@ prerequisites:
   type: soft
 - id: characterization-dialogue
   type: soft
-builds-toward:
-- narrator-analysis-reliability
+builds-toward: []
 tags:
 - dialogue
 - character

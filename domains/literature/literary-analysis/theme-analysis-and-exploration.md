@@ -16,8 +16,7 @@ prerequisites:
   type: soft
 - id: symbolism-symbolic-meaning
   type: soft
-builds-toward:
-- symbol-interpretation-and-meaning
+builds-toward: []
 tags:
 - theme
 - meaning

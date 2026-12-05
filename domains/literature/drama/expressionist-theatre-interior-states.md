@@ -11,7 +11,6 @@ prerequisites:
 builds-toward:
 - psychological-novel-consciousness
 - modernism-international-movements
-- character-motivation-and-development
 tags:
 - expressionism
 - psychology

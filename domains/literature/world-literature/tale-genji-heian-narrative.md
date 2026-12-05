@@ -13,7 +13,6 @@ prerequisites:
 - id: waka-court-poetry-tradition-form
   type: hard
 builds-toward:
-- novel-form
 - psychological-novel-consciousness
 tags:
 - japanese-literature

@@ -13,7 +13,6 @@ prerequisites:
 builds-toward:
 - space-opera-galactic-scale
 - cyberpunk-technology-corruption
-- time-travel-narrative-mechanics
 tags:
 - science-fiction
 - hard-sf

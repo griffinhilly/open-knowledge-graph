@@ -10,7 +10,6 @@ prerequisites:
   type: soft
 builds-toward:
 - victorian-novel-social-expansion
-- psychological-novel-consciousness
 tags:
 - gothic
 - novel

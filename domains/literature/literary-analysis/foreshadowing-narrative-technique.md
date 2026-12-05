@@ -10,7 +10,6 @@ prerequisites:
   type: hard
 builds-toward:
 - foreshadowing-seed-payoff
-- plot-development-analysis
 tags:
 - foreshadowing
 - anticipation

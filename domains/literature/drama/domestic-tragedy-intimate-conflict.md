@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: character-development-methods
   type: hard
-builds-toward:
-- character-motivation-and-development
+builds-toward: []
 tags:
 - tragedy
 - domestic

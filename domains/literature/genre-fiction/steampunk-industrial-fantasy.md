@@ -9,7 +9,6 @@ prerequisites:
 - id: historical-fiction
   type: hard
 builds-toward:
-- alternate-history-divergence
 - genre-blending-hybridity
 tags:
 - steampunk

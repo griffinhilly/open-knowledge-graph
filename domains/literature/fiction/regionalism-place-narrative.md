@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: literary-geography-spatiality
   type: soft
-builds-toward:
-- social-realism-engagement
+builds-toward: []
 tags:
 - regionalism
 - place

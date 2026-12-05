@@ -22,7 +22,6 @@ prerequisites:
   type: soft
 builds-toward:
 - irony-in-literature
-- thematic-development
 - literary-argument-writing
 tags:
 - tone

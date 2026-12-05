@@ -10,7 +10,6 @@ prerequisites:
   type: soft
 builds-toward:
 - high-fantasy-secondary-world
-- quest-narrative-heroic-journey
 tags:
 - portal-fantasy
 - threshold

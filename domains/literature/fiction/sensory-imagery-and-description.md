@@ -6,8 +6,7 @@ course: fiction
 prerequisites:
 - id: show-tell-narrative-technique
   type: soft
-builds-toward:
-- prose-rhythm-sentence-craft
+builds-toward: []
 tags:
 - imagery
 - sensory

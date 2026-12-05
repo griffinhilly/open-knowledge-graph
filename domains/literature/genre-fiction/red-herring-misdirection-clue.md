@@ -11,7 +11,6 @@ prerequisites:
 - id: mystery-genre-puzzle-structure
   type: hard
 builds-toward:
-- mystery-genre-puzzle-structure
 - psychological-thriller-unreliable-mind
 tags:
 - red-herring

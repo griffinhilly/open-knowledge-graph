@@ -12,8 +12,7 @@ prerequisites:
   type: soft
 - id: historical-fiction-research-invention
   type: soft
-builds-toward:
-- historical-fiction-research-invention
+builds-toward: []
 tags:
 - period-voice
 - dialogue

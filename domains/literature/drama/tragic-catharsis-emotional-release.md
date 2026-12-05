@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: tragic-form-across-cultures
   type: hard
-builds-toward:
-- psychological-novel-consciousness
+builds-toward: []
 tags:
 - catharsis
 - tragedy

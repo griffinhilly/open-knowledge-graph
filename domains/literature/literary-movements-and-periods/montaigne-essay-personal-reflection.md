@@ -10,7 +10,6 @@ prerequisites:
   type: soft
 builds-toward:
 - enlightenment-satire-social-critique
-- romantic-poetry-emotion-imagination
 tags:
 - montaigne
 - essay

@@ -6,8 +6,7 @@ course: literary-movements-and-periods
 prerequisites:
 - id: aestheticism-movement-art-autonomy
   type: hard
-builds-toward:
-- irony-in-literature
+builds-toward: []
 tags:
 - wilde
 - aestheticism

@@ -8,8 +8,7 @@ prerequisites:
   type: hard
 - id: dystopian-fiction
   type: soft
-builds-toward:
-- noir-aesthetic-moral-corruption
+builds-toward: []
 tags:
 - grimdark
 - nihilism

@@ -6,8 +6,7 @@ course: mythology-folklore-oral-traditions
 prerequisites:
 - id: moral-and-lesson
   type: soft
-builds-toward:
-- myth-function-cosmological
+builds-toward: []
 tags:
 - fable
 - moral-instruction
