@@ -6,6 +6,8 @@ course: linguistics
 prerequisites: []
 builds-toward:
 - symbolic-representation-linguistics
+- formal-phonotactics
+- typed-feature-structures
 tags:
 - foundations
 - formalism

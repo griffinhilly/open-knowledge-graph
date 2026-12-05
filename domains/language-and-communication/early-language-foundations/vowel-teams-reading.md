@@ -10,6 +10,7 @@ prerequisites:
   type: hard
 builds-toward:
 - syllable-types-reading
+- reading-fluency-basics
 tags:
 - phonics
 - vowel-teams

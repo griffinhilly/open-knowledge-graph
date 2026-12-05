@@ -8,6 +8,7 @@ prerequisites:
   type: soft
 builds-toward:
 - compositional-semantics
+- linguistic-pragmatics
 tags:
 - semantics
 - word meaning

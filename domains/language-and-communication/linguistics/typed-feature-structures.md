@@ -12,6 +12,7 @@ prerequisites:
   type: soft
 builds-toward:
 - unification-mechanism
+- lexical-functional-grammar
 tags:
 - formalism
 - representation

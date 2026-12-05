@@ -2358,3 +2358,12 @@ DROP	editing-coherence-techniques	sentence-construction-emphasis	-	medium	Syntax
 DROP	direct-quotation-punctuation-dialogue	sentence-level-editing	-	medium	Proofreading is only B's final substep; quotation punctuation is one mechanic among many and not drawn on.
 ADD	compare-and-contrast-writing	synthesizing-multiple-sources	soft	medium	B organizes by idea not source and maps agreement/disagreement, i.e. point-by-point comparison; no cycle.
 ADD	claim-hierarchy-emphasis	topic-sentence-thesis-coordination	soft	medium	Each topic sentence carries a major claim under the thesis, which is the hierarchy A teaches; no cycle.
+DISAGREE	sight-word-recognition	reading-comprehension-strategies-early	-	medium	first reviewer ADD soft medium; second reviewer DROP high; restored (two-reviewer rule)
+DISAGREE	consonant-blends-reading	reading-fluency-basics	-	medium	first reviewer ADD soft medium; second reviewer DROP high; restored (two-reviewer rule)
+DISAGREE	vowel-teams-reading	reading-fluency-basics	-	medium	first reviewer ADD soft medium; second reviewer DROP high; restored (two-reviewer rule)
+DISAGREE	symbolic-representation-linguistics	derivation-vs-generation	-	medium	first reviewer ADD soft medium; second reviewer DROP high; restored (two-reviewer rule)
+DISAGREE	formal-linguistics-overview	formal-phonotactics	-	medium	first reviewer ADD soft medium; second reviewer DROP high; restored (two-reviewer rule)
+DISAGREE	typed-feature-structures	lexical-functional-grammar	-	medium	first reviewer ADD soft medium; second reviewer DROP high; restored (two-reviewer rule)
+DISAGREE	lexical-semantics	linguistic-pragmatics	-	medium	first reviewer ADD soft medium; second reviewer DROP high; restored (two-reviewer rule)
+DISAGREE	formal-linguistics-overview	typed-feature-structures	-	medium	first reviewer ADD soft medium; second reviewer DROP high; restored (two-reviewer rule)
+DISAGREE	topic-sentences-and-unity	expository-writing	-	medium	first reviewer ADD soft medium; second reviewer DROP high; restored (two-reviewer rule)
