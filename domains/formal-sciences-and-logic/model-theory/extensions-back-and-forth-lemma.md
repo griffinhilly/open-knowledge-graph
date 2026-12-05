@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 Extension lemmas state that partial elementary maps from finitely generated substructures extend to larger structures or automorphisms of homogeneous models. The back-and-forth construction iteratively extends partial maps by alternating extension in forward and backward directions, producing isomorphisms between structures or embeddings into homogeneous models.
 
+## How It's Best Learned
+Prove one extension lemma completely, then reuse it. For (ℚ, <), take a finite order-preserving map p and a new rational a, sort the cases by where a falls relative to the domain of p (below all of it, between two neighbors, above all of it), and pick a matching point in ℚ. Then rerun the back-and-forth construction with this lemma as a black box and note where countability enters.
+
+## Common Misconceptions
+- Partial isomorphisms and partial elementary maps are the same thing. (A partial isomorphism preserves atomic facts; a partial elementary map preserves all formulas. In (ℤ, <), sending 0 to 0 and 1 to 5 preserves order, but nothing lies between 0 and 1 while 2 lies between 0 and 5.)
+- Back-and-forth turns elementary equivalence of countable structures into isomorphism. (Each step needs the extension property. The algebraic closures of ℚ and of ℚ(t) are countable and elementarily equivalent, but they are not isomorphic.)
+- The method works for any two structures with the extension property. (The enumeration in countably many steps needs both structures to be countable. Between ℚ and ℝ every finite order-preserving map extends both ways, yet the two orders are not isomorphic.)
+
 ## Questions
 
 ```yaml
@@ -56,7 +64,7 @@ Extension lemmas state that partial elementary maps from finitely generated subs
 - question: "The back-and-forth method can construct an isomorphism between any two elementarily equivalent structures, regardless of their cardinality."
   type: true-false
   answer: false
-  explanation: "The back-and-forth method as usually presented requires both structures to be countable: the construction proceeds through countably many stages, each adding one element, and this enumeration exhausts both structures only when they are countable. For uncountable structures, the method as stated fails — you cannot cover an uncountable structure in countably many steps. The method extends to uncountable structures under additional conditions: if both structures are κ-saturated (for an appropriate cardinal κ), transfinite back-and-forth arguments work. But elementary equivalence alone is insufficient — elementarily equivalent structures need not be isomorphic even in the countable case if they lack homogeneity."
+  explanation: "The back-and-forth method as usually presented requires both structures to be countable: the construction proceeds through countably many stages, each adding one element, and this enumeration exhausts both structures only when they are countable. For uncountable structures, the method as stated fails — you cannot cover an uncountable structure in countably many steps. The method extends to uncountable structures under additional conditions: if both structures are κ-saturated (for an appropriate cardinal κ), transfinite back-and-forth arguments work. But elementary equivalence alone is insufficient — elementarily equivalent structures need not be isomorphic even in the countable case. Even countable homogeneous structures must also realize the same types: the algebraic closures of ℚ and of ℚ(t) are homogeneous and elementarily equivalent but not isomorphic."
 
 - question: "What role does the extension lemma play in the back-and-forth method, and what property of the target structure does it rely on to guarantee each step succeeds?"
   type: short-answer
@@ -72,4 +80,4 @@ The basic setup: you have two structures 𝔄 and 𝔅 and a partial elementary 
 
 The back step is what elevates the method beyond mere embedding. Without it, you might map 𝔄 injectively into 𝔅 while leaving elements of 𝔅 without preimages — an embedding, not an isomorphism. The back step ensures every element of 𝔅 eventually acquires a preimage in 𝔄. The name comes directly from this alternation: you go *forth* to cover 𝔄 and *back* to cover 𝔅, guaranteeing surjectivity alongside injectivity.
 
-The method's most celebrated application proves that the dense linear order without endpoints (ℚ, <) is the unique countable model of its theory up to isomorphism — a **categorical** theory. Given any two countable dense linear orders without endpoints, enumerate their elements and build an isomorphism by back-and-forth: at each stage, match one element from each structure, using density to guarantee that a matching element always exists. This proof is a template: for any countable homogeneous structure — one where every partial elementary map between finite subsets extends to an automorphism — back-and-forth produces an isomorphism from elementary equivalence, and the extension lemma is precisely the engine that makes each step possible.
+The method's most celebrated application proves that the dense linear order without endpoints (ℚ, <) is the unique countable model of its theory up to isomorphism — a **categorical** theory. Given any two countable dense linear orders without endpoints, enumerate their elements and build an isomorphism by back-and-forth: at each stage, match one element from each structure, using density to guarantee that a matching element always exists. This proof is a template: for any countable homogeneous structure — one where every partial elementary map between finite subsets extends to an automorphism — back-and-forth produces an isomorphism between two such structures that are elementarily equivalent and realize the same types, and the extension lemma is precisely the engine that makes each step possible.

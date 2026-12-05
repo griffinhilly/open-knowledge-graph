@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 A first-order theory T is complete if for every sentence σ, either T ⊢ σ or T ⊢ ¬σ. Equivalently, all models of T are elementarily equivalent. Complete theories are maximal consistent sets corresponding to the theories of single structures (Th(M)). Completeness is a strong restriction forcing model uniqueness up to elementary equivalence.
 
+## How It's Best Learned
+Take the theory of linear orders and find sentences it leaves open, such as "there is a least element", checking that ℕ and ℤ give the two answers. Then show DLO is complete with the Łoś–Vaught test: it has no finite models, and all its countable models are isomorphic. Finally, prove both directions of the equivalence with elementary equivalence, using the completeness theorem for one of them.
+
+## Common Misconceptions
+- A complete theory has only one model up to isomorphism. (Completeness fixes the true sentences, and many non-isomorphic models can share them. DLO is complete and has both ℚ and ℝ as models.)
+- Every complete theory is decidable. (Decidability also needs a computable list of axioms. The theory of (ℕ, +, ·) is complete, but by the incompleteness theorems it is undecidable.)
+- "Complete" here means the same as in Gödel's completeness theorem. (That theorem says every logical consequence of a theory is provable from it, a property of the proof system. A complete theory decides every sentence, which group theory, for example, does not.)
+
 ## Questions
 
 ```yaml
@@ -51,7 +59,7 @@ A first-order theory T is complete if for every sentence σ, either T ⊢ σ or 
 - question: "If a first-order theory is complete, then all of its models are isomorphic to each other."
   type: true-false
   answer: false
-  explanation: "Completeness guarantees only that all models are elementarily equivalent — they agree on the truth of every first-order sentence. But elementary equivalence does not imply isomorphism. For example, the theory of dense linear orders without endpoints (Th(ℚ, <)) is complete, but it has models of every infinite cardinality: ℚ, ℝ, and uncountable dense linear orders are all models, yet none are isomorphic to each other. A theory whose models are all isomorphic is called categorical (for a given cardinality), which is a stronger property than completeness."
+  explanation: "Completeness guarantees only that all models are elementarily equivalent — they agree on the truth of every first-order sentence. But elementary equivalence does not imply isomorphism. For example, the theory of dense linear orders without endpoints (Th(ℚ, <)) is complete, but it has models of every infinite cardinality: ℚ, ℝ, and other uncountable dense linear orders are all models, yet ℚ and ℝ are not isomorphic (one is countable, the other is not). A theory whose models are all isomorphic is called categorical (for a given cardinality), which is a stronger property than completeness."
 
 - question: "For any structure M, the set of all first-order sentences true in M — written Th(M) — is automatically a complete theory."
   type: true-false

@@ -23,6 +23,15 @@ status: validated
 ## Core Idea
 Model-theoretic methods yield striking results about algebraically closed fields (ACF) and real closed fields (RCF). Tarski proved ACF admits quantifier elimination and is decidable, while the Tarski-Seidenberg theorem shows RCF is decidable with quantifier elimination over real quantifiers. These results apply model theory to derive decidability of field-theoretic questions and analyze definable sets in algebraic and semi-algebraic geometry.
 
+## How It's Best Learned
+Eliminate one quantifier by hand in each field. Over ℝ, show that ∃y (y² + by + c = 0) is equivalent to b² − 4c ≥ 0, a semialgebraic condition on (b, c). Over ℂ, the same formula holds for every b and c. Then read each result as a projection: the set of triples (b, c, y) with y² + by + c = 0, projected onto (b, c).
+
+## Common Misconceptions
+- Semialgebraic sets are the same as real algebraic sets. (Semialgebraic sets may use inequalities. The half-line x ≥ 0 is semialgebraic, but a nonzero polynomial in one variable vanishes at only finitely many points, so the half-line is not a zero set.)
+- RCF eliminates quantifiers in any language for the real field. (The order symbol matters. Without <, the half-line x ≥ 0 is defined by ∃y (y² = x), but quantifier-free ring formulas in one variable define only finite or cofinite sets.)
+- Decidability of RCF means every question about the real numbers can be settled by an algorithm. (It covers first-order sentences in the language of ordered fields. The integers are not definable in the real field, so questions that quantify over integers are outside its reach.)
+- Since ℂ and ℝ both have quantifier elimination, their definable subsets of the line look alike. (In ℂ each such set is finite or cofinite. In ℝ they are finite unions of points and intervals, such as the open interval from 0 to 1.)
+
 ## Questions
 
 ```yaml
@@ -46,7 +55,7 @@ Model-theoretic methods yield striking results about algebraically closed fields
   answer: 1
   explanation: "This closure-under-projection property is exactly what quantifier elimination gives: the image of a semialgebraic set under any polynomial map is again semialgebraic. Logically, projecting is existential quantification — 'y = π(x) for some x ∈ S' — and quantifier elimination eliminates that quantifier to leave a quantifier-free (semialgebraic) description. Classical geometry had to prove this directly (Seidenberg's theorem); model theory gives it for free. Option A is too strong: images of semialgebraic sets need not be varieties."
 
-- question: "The first-order theory of ℝ (RCF) is decidable, while the first-order theory of ℤ is undecidable. This contrast is best explained by:"
+- question: "The first-order theory of ℝ (RCF) is decidable, while the first-order theory of ℤ is undecidable. Part of the explanation is that RCF eliminates quantifiers, and the set of integers is not definable in the ordered field ℝ."
   type: true-false
   answer: true
   explanation: "Exactly right. RCF admits quantifier elimination and is complete, so every sentence is provably true or provably false — an algorithm checks which. The theory of ℤ encodes enough arithmetic (multiplication and addition over all integers) to represent Gödel's undecidability argument. The key is that ℝ, as a real closed field, lacks the combinatorial complexity of integer arithmetic — there is no way to define 'x is an integer' in the first-order language of ordered fields over ℝ."

@@ -27,6 +27,11 @@ The amalgamation property holds for a class K if any two models in K sharing a c
 ## How It's Best Learned
 Work through examples where amalgamation holds (e.g., graphs, linear orders) versus fails. Explicitly construct amalgamation diagrams and verify the diagram lemmas.
 
+## Common Misconceptions
+- JEP and AP say the same thing, since both put two structures inside a common one. (JEP asks only for some structure containing copies of both. AP fixes a shared substructure A and requires the two copies of A to land in the same place, so the square of embeddings commutes.)
+- The amalgam must be exactly B and C glued along A, with nothing added and nothing merged. (AP asks only for some D in K with suitable embeddings. D may contain new elements, and an element of B outside A may land on the same point as an element of C outside A.)
+- Every natural class of finite structures has AP. (Finite forests, the graphs without cycles, fail it. Let A be two non-adjacent vertices a and b, let B add a path of length 2 from a to b, and let C add a path of length 3. Any graph containing both has two different paths from a to b, and so it has a cycle.)
+
 ## Questions
 
 ```yaml
@@ -34,11 +39,11 @@ Work through examples where amalgamation holds (e.g., graphs, linear orders) ver
   type: multiple-choice
   options:
     - "K₁ has AP but not JEP; K₂ has JEP but not AP"
-    - "K₁ has JEP but not necessarily AP; K₂ has AP (and therefore JEP)"
+    - "K₁ has JEP but not necessarily AP; K₂ has AP"
     - "Both have AP, since both can embed members into a common structure"
     - "K₁ has JEP but not AP; K₂ has AP but not JEP"
   answer: 1
-  explanation: "JEP requires only that any two members embed into a common structure — no shared substructure is needed. K₁ meets exactly this condition. AP is stronger: it requires the 'diamond' to be completable whenever two members share a common substructure (a span A ← B, A ← C must complete to a commuting square). K₂ meets exactly this condition. Since AP implies JEP (take A to be the empty or initial structure), K₂ has both. Option D reverses the relation between AP and JEP."
+  explanation: "JEP requires only that any two members embed into a common structure — no shared substructure is needed. K₁ meets exactly this condition. AP is stronger: it requires the 'diamond' to be completable whenever two members share a common substructure (a span A ← B, A ← C must complete to a commuting square). K₂ meets exactly this condition. AP gives JEP only when some member of the class embeds into every member, such as the empty structure; fields have AP, but fields of different characteristic have no common extension. Option D asserts failures that the stated conditions do not establish."
 
 - question: "In Fraïssé limit construction, why does the amalgamation property ensure the back-and-forth argument never reaches an impasse?"
   type: multiple-choice
@@ -57,8 +62,8 @@ Work through examples where amalgamation holds (e.g., graphs, linear orders) ver
 
 - question: "The amalgamation property is strictly stronger than the joint embedding property — any class with AP automatically has JEP, but not vice versa."
   type: true-false
-  answer: true
-  explanation: "AP implies JEP: given any two structures A, B ∈ K, take the empty (or initial) structure as their 'common substructure.' AP then provides a structure C into which both embed, which is exactly JEP. The converse fails: a class can have JEP (any two structures embed somewhere together) but fail AP (two structures with a specific common substructure cannot be jointly extended in a compatible way)."
+  answer: false
+  explanation: "AP gives JEP only when some member of K embeds into every member, such as the empty structure in a relational language: amalgamating over that member joins any two structures. Without such a member, AP can hold while JEP fails. Fields have AP, but a field of characteristic 2 and a field of characteristic 3 have no common extension. The converse also fails: finite forests have JEP (take the disjoint union) but not AP."
 
 - question: "Explain in your own words why the amalgamation property — rather than just the joint embedding property — is required for Fraïssé's theorem to produce a homogeneous universal limit."
   type: short-answer
@@ -72,7 +77,7 @@ From your study of structures and formal languages, you know a **structure** is 
 
 The **joint embedding property (JEP)** is the simpler condition. A class K of structures has JEP if, for any two structures A, B ∈ K, there exists some C ∈ K into which both A and B embed. Think of it as: any two members of the class can be "fit inside" a common larger structure. This is a global coherence condition on the class — it says the structures do not split into completely incompatible families. For example, the class of all finite graphs has JEP: given any two finite graphs, take their disjoint union, which is a (larger) finite graph containing both.
 
-The **amalgamation property (AP)** is stronger. Suppose A, B, and C are in K, and there are embeddings f: A → B and g: A → C — so both B and C "extend" the common substructure A. AP says there must exist D ∈ K with embeddings h: B → D and k: C → D such that h ∘ f = k ∘ g. In other words, you can always complete the "diamond": the two extensions of A can be unified without contradiction. Graphically, AP says every span A ← → B, A ← → C can be completed to a commuting square. AP implies JEP (take A to be the empty or initial structure).
+The **amalgamation property (AP)** is stronger. Suppose A, B, and C are in K, and there are embeddings f: A → B and g: A → C — so both B and C "extend" the common substructure A. AP says there must exist D ∈ K with embeddings h: B → D and k: C → D such that h ∘ f = k ∘ g. In other words, you can always complete the "diamond": the two extensions of A can be unified without contradiction. Graphically, AP says every span A ← → B, A ← → C can be completed to a commuting square. AP implies JEP when some member of K embeds into every member, such as the empty structure (take A to be that member). Without that condition it can fail: fields have AP, but fields of different characteristic have no common extension.
 
 The reason these properties matter is Fraïssé's theorem: a class K of finitely generated structures with countably many isomorphism types, satisfying JEP and AP (plus the hereditary property), has a unique countable **Fraïssé limit** — a homogeneous, universal structure. The Fraïssé limit of the class of finite linear orders is the rationals (ℚ, <). The Fraïssé limit of the class of finite graphs is the **random graph** (Rado graph), which contains every countable graph as an induced subgraph. AP ensures that the back-and-forth construction used to build the Fraïssé limit never gets stuck: at every step, two partial extensions can always be reconciled into a single larger extension. Without AP, the construction can reach an impasse where incompatible requirements cannot be simultaneously satisfied.
 

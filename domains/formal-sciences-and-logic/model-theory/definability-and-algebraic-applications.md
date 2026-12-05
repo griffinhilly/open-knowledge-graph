@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 A subset of a model is definable if it can be described by a first-order formula with parameters. Model-theoretic techniques studying definable sets have powerful applications in algebraic geometry: quantifier elimination gives effective descriptions of solution sets, stability theory constrains object dimension, and saturation reveals structural rigidity. Modern applications include proofs in o-minimal geometry.
 
+## How It's Best Learned
+Compute a few definable sets by hand before the general theorems. Show that ∃z (z² = x) defines the half-line x ≥ 0 in the real field, and that ∃y (x² + y² = 1) defines the interval −1 ≤ x ≤ 1, the shadow of the unit circle on the x-axis. Check that each answer is a finite union of points and intervals, as o-minimality predicts.
+
+## Common Misconceptions
+- A definable set must be defined without parameters. (Formulas may use parameters from the structure. With π as a parameter, the singleton {π} is definable in the real field, though no parameter-free formula defines it.)
+- Any subset of ℝ with a short description in words is definable in the real field. (The integers are not definable there. Every definable subset of ℝ is a finite union of points and intervals, and ℤ is not.)
+- O-minimality is a property of individual sets. (It is a property of a whole structure. Adding the sine function to the real field makes πℤ definable as the zero set of sine, so that expansion is not o-minimal.)
+
 ## Questions
 
 ```yaml
@@ -67,7 +75,7 @@ A subset of a model is definable if it can be described by a first-order formula
 
 From your work with model interpretation and satisfaction, you know that a first-order formula φ(x₁, …, xₙ) is satisfied by tuples from a structure M. A **definable set** is simply the solution set of such a formula: the collection of all n-tuples from M satisfying φ. In the real numbers (ℝ, +, ×, 0, 1), the formula x² + y² = 1 defines the unit circle; the formula x > 0 ∧ y > 0 defines the open first quadrant; the formula ∃z(z² = x) defines the non-negative reals. Every algebraic or semialgebraic set you can write as a boolean combination of polynomial equations and inequalities is definable in this structure. The deep question is: what sets are *not* definable, and what structure does the collection of definable sets impose?
 
-Your prerequisite on quantifier elimination is the key tool. A structure admits **quantifier elimination** if every first-order formula is equivalent, in that structure, to a quantifier-free formula. In (ℝ, +, ×, 0, 1), the Tarski-Seidenberg theorem says quantifier elimination holds — every definable set is a finite boolean combination of polynomial equalities and inequalities (a **semialgebraic set**). This has an immediate geometric payoff: the projection of a semialgebraic set is still semialgebraic, because projection corresponds to existential quantification, which quantifier elimination can eliminate. This single observation underlies much of real algebraic geometry.
+Your prerequisite on quantifier elimination is the key tool. A structure admits **quantifier elimination** if every first-order formula is equivalent, in that structure, to a quantifier-free formula. In the ordered field (ℝ, <, +, ×, 0, 1), the Tarski-Seidenberg theorem says quantifier elimination holds (the order symbol is needed: without it, ∃z(z² = x) has no quantifier-free equivalent) — every definable set is a finite boolean combination of polynomial equalities and inequalities (a **semialgebraic set**). This has an immediate geometric payoff: the projection of a semialgebraic set is still semialgebraic, because projection corresponds to existential quantification, which quantifier elimination can eliminate. This single observation underlies much of real algebraic geometry.
 
 The notion of **o-minimality** packages the tameness of semialgebraic geometry into an abstract model-theoretic condition. A structure (M, <, …) is **o-minimal** if every definable subset of M (using one variable) is a finite union of points and open intervals. The real numbers with semialgebraic sets are o-minimal. So is ℝ expanded by the restricted exponential and sine functions. O-minimal structures guarantee that definable sets have finite "topological complexity" — they decompose into finitely many cells, have well-behaved dimensions, and avoid pathological examples like the Cantor set. The finiteness theorem (definable families have uniformly bounded topological complexity) is a key result that has been applied in diophantine geometry.
 

@@ -30,6 +30,11 @@ The extension lemma states that a partial embedding f: A → M (where A ⊂ M) c
 ## How It's Best Learned
 Prove the extension lemma from compactness for a specific example: extending an embedding of Q into itself to an embedding of an algebraic extension.
 
+## Common Misconceptions
+- Extending f means finding room for m inside N. (N may have no room. The identity map on {0, 1}, from (ℚ, <) into (ℤ, <), cannot be extended to 1/2 inside ℤ, though it can inside the larger order ℚ.)
+- The image of the new element is forced. (It must stand in the same atomic relations to the image of A as m does to A, and usually many points qualify. In the example, any point strictly between the images of 0 and 1 will do.)
+- The extended map automatically preserves all first-order formulas. (The lemma produces an embedding, which preserves atomic facts. Preserving every formula needs more, such as working with the elementary diagram.)
+
 ## Questions
 
 ```yaml
@@ -55,27 +60,27 @@ Prove the extension lemma from compactness for a specific example: extending an 
 
 - question: "The extension lemma provides a 'local-to-global' principle: small, one-element extensions guaranteed by compactness can be iterated to build a global isomorphism between countable structures."
   type: true-false
-  answer: true
-  explanation: "This is exactly the back-and-forth method. Each stage extends a partial isomorphism by one element from one side, then one element from the other. The extension lemma guarantees each single step is possible. Iterating countably many times — alternating between the two structures — builds a total isomorphism. The 'local' is each one-element extension; the 'global' is the finished isomorphism."
+  answer: false
+  explanation: "Each step of the compactness version may pass to a larger target N′ ⊇ N, so iterating it embeds M into some extension of N; it does not give an isomorphism between two fixed countable structures. The back-and-forth method needs every one-element extension to land inside the given structures, which is an extra property of those structures (for countable dense linear orders without endpoints, density and the lack of endpoints supply it)."
 
 - question: "The extension lemma guarantees that a partial embedding f: A → N can always be extended within the same structure N, without passing to a larger structure."
   type: true-false
   answer: false
   explanation: "This is the key misreading to avoid. The lemma guarantees an extension into some N' that extends N — it does not promise the extension lands inside the original N. In general, N may not contain the necessary element. The construction produces a new structure N' ⊇ N. Requiring the extension to stay in N would be a much stronger (and often false) claim."
 
-- question: "Why does building a global isomorphism via back-and-forth require the extension lemma to apply at every stage, not just once?"
+- question: "Why does building a global isomorphism via back-and-forth require a one-element extension inside the given structures at every stage, not just once?"
   type: short-answer
-  answer: "Each stage of back-and-forth produces a new partial isomorphism that is larger than the previous one, with new elements on both sides. The extension lemma is invoked fresh at each stage to extend the current partial map by one more element. If the lemma failed at any stage — if some element could not be matched — the construction would halt and no total isomorphism would result. The entire argument is a countable iteration, and its validity rests on the lemma holding unconditionally at each step."
-  explanation: "This is why the extension lemma is 'foundational' for amalgamation and homogeneity results: those constructions are essentially back-and-forth arguments, and the lemma is the engine that makes every local extension work. A single failure would break the transfinite induction."
+  answer: "Each stage of back-and-forth produces a new partial isomorphism that is larger than the previous one, with new elements on both sides. At each stage the current partial map must be extended by one more element, and the new partner must be found inside the given structure itself, not in a larger extension as the compactness version of the extension lemma allows. If the extension failed at any stage — if some element could not be matched — the construction would halt and no total isomorphism would result. The entire argument is a countable iteration, and its validity rests on the extension being possible at each step."
+  explanation: "This is why one-element extension properties are foundational for amalgamation and homogeneity results: those constructions are essentially back-and-forth arguments, and the extension step is the engine that makes every local extension work. A single failure would break the transfinite induction."
 ```
 
 ## Explainer
 
 You already know the **diagram** of a structure M: the set of all atomic and negated-atomic sentences true in M when constants are introduced for each element. You also know that an **embedding** f: A → M is an injective map that preserves the truth of atomic formulas — it is a way of copying A faithfully into M. The extension lemma asks: given a partial embedding of a subset A of M into another structure N, can you extend it to embed a *larger* subset of M into some extension of N? The answer is yes, provided you choose N generously enough, and the proof uses compactness in a clean and instructive way.
 
-Here is the argument. Suppose f: A → N is an embedding of A (a subset of M) into N. You want to extend f to include a new element m ∈ M \ A. Introduce a new constant symbol c for m. Consider the **diagram of M expanded by A-constants**: all atomic and negated-atomic sentences about M using names for elements of A. Now form the set T of sentences that includes the existential consequences of this diagram — specifically, the type of m over A, expressing all the atomic relationships between m and the named elements of A. Ask whether T ∪ Th(N) is satisfiable. By the assumption that f embeds A into N, N already satisfies all the conditions on the A-constants. The new type of m over A consists of finitely supported conditions (by compactness), each of which is individually satisfiable in some extension of N. Compactness then guarantees a model of the whole set, giving an extension N' of N that contains an element playing the role of m.
+Here is the argument. Suppose f: A → N is an embedding of A (a subset of M) into N. You want to extend f to include a new element m ∈ M \ A. Introduce a new constant symbol c for m. Consider the **diagram of M expanded by A-constants**: all atomic and negated-atomic sentences about M using names for elements of A. Now form the set T of sentences that includes the existential consequences of this diagram — specifically, the type of m over A, expressing all the atomic relationships between m and the named elements of A. Ask whether T together with the diagram of N (reading each A-constant as its image under f) is satisfiable. By the assumption that f embeds A into N, N already satisfies all the conditions on the A-constants. Each finite subset of the combined set mentions only finitely many conditions on m and is satisfiable in some extension of N. Compactness then guarantees a model of the whole set, giving an extension N' of N that contains an element playing the role of m.
 
-The lemma's power comes from iteration: you can extend one element at a time, and a back-and-forth argument (alternating extensions from each side) builds **isomorphisms** between models. This is the engine behind proving that two countable homogeneous structures satisfying the same theory are isomorphic — each partial isomorphism can be extended because the extension lemma applies at every step. The result is also the foundation for **amalgamation** constructions: given two structures that each extend a common base A, you can amalgamate them into a single structure containing both, by applying the extension lemma to the pushout diagram.
+The lemma's power comes from iteration: you can extend one element at a time, and a back-and-forth argument (alternating extensions from each side) builds **isomorphisms** between models. This is the engine behind proving that two countable homogeneous structures that realize the same types are isomorphic — there, each extension must land inside the given structures, which is more than the compactness version of the lemma provides. The result is also the foundation for **amalgamation** constructions: given two structures that each extend a common base A, you can amalgamate them into a single structure containing both, by applying the extension lemma to the pushout diagram.
 
 Think of the extension lemma as the "local-to-global" principle of model theory. Globally building a large embedding or isomorphism is hard to guarantee directly. But locally — one element at a time — compactness ensures you can always take one more step. The art of model-theoretic construction is arranging these local steps into a coherent transfinite or back-and-forth procedure that reaches the globally desired structure.
 

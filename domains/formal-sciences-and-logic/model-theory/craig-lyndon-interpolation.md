@@ -24,6 +24,14 @@ status: validated
 ## Core Idea
 If φ → ψ is a tautology, there exists an interpolant θ (using only symbols common to φ and ψ) such that φ → θ and θ → ψ are both tautologies. The Lyndon version strengthens this: the interpolant can be chosen to preserve the direction of implications in formulas. Interpolation theorems are fundamental for studying definability and relationships between formulas.
 
+## How It's Best Learned
+Find interpolants by hand before studying the proof. For p ∧ q ⊨ q ∨ r, the shared letter q works. Then take ∀x (P(x) → Q(x)) ∧ P(c) ⊨ Q(c) ∨ R(c): the shared symbols are Q and c, and Q(c) is an interpolant. Mark each occurrence of Q as positive or negative in all three formulas to see the Lyndon condition hold.
+
+## Common Misconceptions
+- An entailment has a unique interpolant. (Any formula in the shared vocabulary that lies between φ and ψ counts. For p ∧ q ∧ s ⊨ q ∨ s ∨ r, each of q, s, q ∧ s and q ∨ s is an interpolant.)
+- If φ and ψ share no predicate symbols, φ ⊨ ψ can hold only when φ is unsatisfiable or ψ is valid. (With equality, a sentence using only = can sit between them. ∃x ∃y (P(x) ∧ ¬P(y)) entails ∃x ∃y ¬(x = y), and that equality-only sentence is itself an interpolant.)
+- A predicate occurs positively whenever no negation sign stands directly in front of it. (Polarity counts every negation above the occurrence, including the one hidden in the left side of →. In P(x) → Q(x), P occurs negatively; in ¬¬P(x), P occurs positively.)
+
 ## Questions
 
 ```yaml

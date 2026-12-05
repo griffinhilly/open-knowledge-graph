@@ -28,6 +28,11 @@ An embedding f: M → N is an injective homomorphism that preserves and reflects
 ## How It's Best Learned
 Prove that universal formulas are preserved under substructures by showing how a satisfying assignment in a substructure extends. Contrast with existential formulas, which can be false in a substructure despite being true in the parent.
 
+## Common Misconceptions
+- An injective homomorphism is automatically an embedding. (It must also reflect relations. The identity map from a graph with no edges to the complete graph on the same vertices is an injective homomorphism, but it turns non-edges into edges.)
+- A quantifier-free formula can change its truth value when M embeds into N. (Embeddings preserve and reflect atomic facts, so a quantifier-free formula is true of a tuple in M exactly when it is true of the image tuple in N.)
+- ∀∃ sentences are preserved under no natural construction. (They are preserved under unions of chains. For example, the union of a chain of fields is again a field, even though the inverse axiom is ∀∃.)
+
 ## Questions
 
 ```yaml

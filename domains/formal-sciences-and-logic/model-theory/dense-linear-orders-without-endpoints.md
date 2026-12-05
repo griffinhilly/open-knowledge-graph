@@ -24,10 +24,15 @@ status: validated
 # Dense Linear Orders without Endpoints
 
 ## Core Idea
-The theory DLO of dense linear orders without endpoints is a classical model-theoretic example: it is complete, ℵ₀-categorical (all countable models are isomorphic to ℚ), and admits quantifier elimination. DLO is the prototypical example of a homogeneous, universal, complete categorical theory, and its models are classified completely.
+The theory DLO of dense linear orders without endpoints is a classical model-theoretic example: it is complete, ℵ₀-categorical (all countable models are isomorphic to ℚ), and admits quantifier elimination. DLO is the prototypical example of a homogeneous, universal, complete categorical theory, and its countable models are classified completely (each is isomorphic to ℚ).
 
 ## How It's Best Learned
 Verify ℵ₀-categoricity using the back-and-forth method. Study why DLO admits quantifier elimination and why all countable models are isomorphic to (ℚ, <).
+
+## Common Misconceptions
+- Every dense linear order is a model of DLO. (DLO also forbids endpoints. The rationals in [0, 1] form a dense order with a least and a greatest element, so they are not a model.)
+- Every uncountable model of DLO is a copy of (ℝ, <). (The irrational numbers form a model of the same size that is not isomorphic to ℝ. The negative irrationals are bounded above but have no least upper bound among the irrationals.)
+- Quantifier elimination means a formula and its quantifier-free equivalent agree in every linear order. (They agree in models of DLO. The formula ∃z (x < z ∧ z < y) is equivalent to x < y in DLO, but not in (ℤ, <), where nothing lies between 0 and 1.)
 
 ## Questions
 
@@ -76,4 +81,4 @@ The first striking theorem is **ℵ₀-categoricity**: all countable models of D
 
 **Quantifier elimination** is the second major theorem: every formula in the language of DLO is equivalent (over DLO) to a quantifier-free formula. Quantifier-free formulas in this language can only say things like x < y or x = y, so quantifier elimination implies that the only things DLO can express are finite Boolean combinations of ordering comparisons between elements. This has a powerful consequence: DLO is **complete**. A theory is complete if it proves or refutes every sentence; DLO is complete because any sentence without free variables is either a tautology (a truth of pure logic) or a contradiction — there's nothing else a quantifier-free sentence in the order language can say. Combined with decidability (quantifier elimination gives an algorithm to reduce any sentence to a ground truth table), DLO is one of the cleanest examples of a theory that is simultaneously complete, decidable, categorical in ℵ₀, and admits quantifier elimination — a cluster of properties that appear together rarely and indicate a particularly well-understood structure.
 
-DLO serves as the foundational example for later model-theoretic ideas: it illustrates Vaught's theorem (a complete theory with no finite models that is categorical in some infinite cardinality is complete), and it is the starting point for studying homogeneous and universal structures. Note that DLO is not categorical in uncountable cardinals — (ℝ, <) and (ℝ × ℝ, <_lex) are both uncountable DLO models of different cardinality — so ℵ₀-categoricity is a special property of the countable setting.
+DLO serves as the foundational example for later model-theoretic ideas: it illustrates the Łoś–Vaught test (a theory in a countable language with no finite models that is categorical in some infinite cardinality is complete), and it is the starting point for studying homogeneous and universal structures. Note that DLO is not categorical in uncountable cardinals — (ℝ, <) and (ℝ × ℝ, <_lex) are both DLO models with the cardinality of the continuum, yet they are not isomorphic — so ℵ₀-categoricity is a special property of the countable setting.

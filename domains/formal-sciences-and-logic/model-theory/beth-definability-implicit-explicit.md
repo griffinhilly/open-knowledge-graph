@@ -21,7 +21,15 @@ status: validated
 # Beth Definability: From Implicit to Explicit Definitions
 
 ## Core Idea
-Beth's theorem states that if a predicate is implicitly defined by a theory (uniquely determined up to isomorphism), then it is explicitly definable (there is a formula φ such that the theory entails the predicate equals φ). This theorem bridges implicit definability (uniqueness up to models) and explicit definability (provable equivalence), with deep connections to model-theoretic properties.
+Beth's theorem states that if a predicate is implicitly defined by a theory (in every model, uniquely determined by the other symbols), then it is explicitly definable (there is a formula φ such that the theory entails the predicate equals φ). This theorem bridges implicit definability (uniqueness up to models) and explicit definability (provable equivalence), with deep connections to model-theoretic properties.
+
+## How It's Best Learned
+Trace the proof on a theory where the answer is visible. Let T say R(c) and ∀x (R(x) → x = c), so every model has R = {c}. Copy T with a fresh symbol R′, check that T together with the copy entails R(d) → R′(d) for a new constant d, and find an interpolant, here d = c. Then redo the argument for an arbitrary T, using compactness to replace T by one sentence.
+
+## Common Misconceptions
+- If T implicitly defines R, the explicit definition must already appear among T's axioms. (Beth's theorem gives a formula that T proves equivalent to R, and it can differ from every axiom. The theory {R(c), ∀x (R(x) → x = c)} proves ∀x (R(x) ↔ x = c), yet neither axiom has that form.)
+- Implicit definability can be checked in the intended model alone. (The condition covers every model of T: any two models that agree on the other symbols must agree on R. A predicate fixed in one structure can vary across other models.)
+- Beth's theorem also holds when only finite structures are allowed. (It fails there. Over finite linear orders, the set of odd-numbered positions can be implicitly defined, yet no first-order formula using only < defines it.)
 
 ## Questions
 
@@ -34,7 +42,7 @@ Beth's theorem states that if a predicate is implicitly defined by a theory (uni
     - "Undefinable, because the theory says nothing explicit about what R is"
     - "Redundant and automatically eliminable without using Beth's theorem"
   answer: 1
-  explanation: "Implicit definability is exactly this condition: every model extension that agrees on the base vocabulary must also agree on R. The predicate is pinned down by the theory up to isomorphism, but no explicit formula ∀x∀y(R(x,y) ↔ φ(x,y)) has been written down. Beth's theorem then guarantees that such an explicit formula must exist — but that conclusion requires proof, it does not follow trivially from the definition of implicit definability."
+  explanation: "Implicit definability is exactly this condition: every model extension that agrees on the base vocabulary must also agree on R. The predicate is pinned down in every model by the other symbols, but no explicit formula ∀x∀y(R(x,y) ↔ φ(x,y)) has been written down. Beth's theorem then guarantees that such an explicit formula must exist — but that conclusion requires proof, it does not follow trivially from the definition of implicit definability."
 
 - question: "Beth's theorem is proved by applying which result from earlier in model theory?"
   type: multiple-choice

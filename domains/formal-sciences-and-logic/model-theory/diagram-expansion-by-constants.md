@@ -28,6 +28,11 @@ The diagram of a structure M is formed by expanding the signature with a constan
 ## How It's Best Learned
 Write out the diagram of a small structure like Z_3 (integers mod 3) with constants for each element, then extend embeddings using the diagram.
 
+## Common Misconceptions
+- Diag(M) lists only the true atomic sentences. (It also contains the true negated atomic sentences, such as ¬(c₀ = c₁). Without them, a model of the sentences gives only a homomorphism from M, which may merge elements.)
+- A model of Diag(M) must be a copy of M. (It needs only to contain a copy. Any structure into which M embeds becomes a model once each c_a is read as the image of a.)
+- The new constants are a notational convenience that could be dropped. (Without names for elements, facts about particular elements of M cannot be written as sentences, and sentences are what compactness and the other tools act on.)
+
 ## Questions
 
 ```yaml
@@ -75,4 +80,4 @@ The construction: start with a structure M with domain A. Expand the signature �
 
 The key theorem is the **diagram lemma**: a σ-structure N (expanded to interpret the constants c_a) is a model of Diag(M) if and only if there exists an **embedding** (an injective homomorphism) from M into N. In other words, satisfying Diag(M) forces N to contain an isomorphic copy of M. This is the bridge between syntactic manipulation of theories and the semantic question of which structures embed into which. Whenever you want to extend M to a larger structure or find a model containing M, you work with Diag(M) — any model of Diag(M) works.
 
-The **elementary diagram** ElDiag(M) extends this further: it includes all first-order sentences (not just atomic ones) true in M_A. A structure N is an **elementary extension** of M — meaning it satisfies exactly the same first-order sentences — if and only if N models ElDiag(M). This is the syntactic characterization of elementary extensions, and it is how the upward Löwenheim-Skolem theorem is typically proved: you add Diag(M) plus witnesses for new elements, apply compactness, and the resulting model is an elementary extension of M. The diagram construction is the workhorse for building larger models that preserve exactly the properties you care about.
+The **elementary diagram** ElDiag(M) extends this further: it includes all first-order sentences (not just atomic ones) true in M_A. A structure N is an **elementary extension** of M — meaning it satisfies exactly the same first-order sentences — if and only if N models ElDiag(M). This is the syntactic characterization of elementary extensions, and it is how the upward Löwenheim-Skolem theorem is typically proved: you add ElDiag(M) plus witnesses for new elements, apply compactness, and the resulting model is an elementary extension of M. The diagram construction is the workhorse for building larger models that preserve exactly the properties you care about.

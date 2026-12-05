@@ -28,6 +28,12 @@ Amalgamation constructions build common extensions of two structures that have a
 ## How It's Best Learned
 Perform an explicit amalgamation of two graph structures over a common subgraph, then generalize using the extension lemma and compactness.
 
+## Common Misconceptions
+- The amalgam of B and C over A is unique. (Usually many amalgams exist. For graphs, a vertex of B outside A and a vertex of C outside A can be joined by an edge or left unjoined, and both choices give a graph containing B and C.)
+- To amalgamate B and C over A, it is enough that each contains some copy of A. (The amalgam must identify A through the two given embeddings, so the result depends on how A sits inside B and inside C.)
+- Gluing B and C along A and adding nothing else always gives a member of the class. (This free amalgam works for graphs but not for linear orders: a new element of B and a new element of C must still be compared, so the amalgam has to choose an order between them.)
+- The union of any chain of structures satisfies every first-order sentence true at each stage. (This holds for elementary chains, where each step is an elementary extension. For a chain of mere embeddings it can fail: each finite linear order {1, …, n} has a greatest element, but their union, the positive integers, has none.)
+
 ## Questions
 
 ```yaml

@@ -26,18 +26,24 @@ The automorphism group Aut(M) of a model M acts on its elements; orbits of this 
 ## How It's Best Learned
 Study automorphisms of (C, +, ·) fixing Q: two algebraic numbers are conjugate iff they have the same Galois type over Q, connecting Galois theory to model-theoretic types.
 
+## Common Misconceptions
+- Galois types over ℚ in ℂ only matter for algebraic numbers. (Transcendental numbers have them too. For any two complex numbers transcendental over ℚ, such as π and e, some automorphism of ℂ fixing ℚ sends one to the other, so they share a Galois type.)
+- Having the same Galois type over ∅ means having the same Galois type over any A. (Fixing more points shrinks the group and can split orbits. In (ℚ, <) all elements share one Galois type over ∅, but over A = {0} the positive and the negative rationals fall into different orbits.)
+- If a and b satisfy the same formulas over A in M, some automorphism of M fixing A sends a to b. (That needs M to be homogeneous enough. In the order made of a copy of ℚ followed by a copy of ℝ, all points satisfy the same formulas, yet no automorphism moves a point of the ℚ part into the ℝ part.)
+- Aut(M/A) contains every automorphism that maps A onto itself. (It contains only those that fix each element of A. Allowing A to be permuted gives a larger group and coarser orbits.)
+
 ## Questions
 
 ```yaml
 - question: "In the field ℂ with automorphisms fixing ℚ, which pair of numbers shares a Galois type over ℚ, and why?"
   type: multiple-choice
   options:
-    - "π and e, because both are transcendental and no algebraic formula can distinguish them over ℚ"
+    - "π and 22/7, because 22/7 approximates π so closely that no algebraic formula over ℚ can separate them"
     - "√2 and −√2, because they are roots of the same irreducible polynomial x²−2 over ℚ, related by a ℚ-fixing automorphism"
     - "√2 and √3, because both are irrational square roots with the same degree over ℚ"
     - "i and −1, because they are both non-real complex numbers"
   answer: 1
-  explanation: "√2 and −√2 are conjugate roots of x²−2, and the map √2 ↦ −√2 extends to a field automorphism of ℚ(√2) fixing ℚ pointwise — they share a Galois type over ℚ. While π and e are both transcendental, it is not known whether any ℚ-fixing automorphism of ℂ sends π to e; their orbit structure is far from obvious. √2 and √3 have different minimal polynomials (x²−2 vs x²−3) over ℚ, so no ℚ-fixing automorphism maps one to the other — different Galois types."
+  explanation: "√2 and −√2 are conjugate roots of x²−2, and the map √2 ↦ −√2 extends to a field automorphism of ℚ(√2) fixing ℚ pointwise — they share a Galois type over ℚ. 22/7 is rational, so it satisfies the formula 7x = 22 over ℚ and π does not — different Galois types. √2 and √3 have different minimal polynomials (x²−2 vs x²−3) over ℚ, so no ℚ-fixing automorphism maps one to the other — different Galois types."
 
 - question: "In the dense linear order (ℚ, <), what is the Galois type structure over the empty base set ∅?"
   type: multiple-choice
@@ -47,7 +53,7 @@ Study automorphisms of (C, +, ·) fixing Q: two algebraic numbers are conjugate 
     - "Rationals split into two Galois types: positive and negative"
     - "Galois types are undefined for linear orders because they are not algebraic structures"
   answer: 1
-  explanation: "In (ℚ, <), for any two rationals a and b, the translation x ↦ x + (b−a) is an order-preserving bijection of ℚ to itself sending a to b. Since any element can be mapped to any other by an automorphism, the entire domain is a single orbit under Aut(ℚ, <) over ∅ — one Galois type. This makes (ℚ, <) ω-categorical: maximally symmetric, with no formula over ∅ that can distinguish any two elements by position alone."
+  explanation: "In (ℚ, <), for any two rationals a and b, the translation x ↦ x + (b−a) is an order-preserving bijection of ℚ to itself sending a to b. Since any element can be mapped to any other by an automorphism, the entire domain is a single orbit under Aut(ℚ, <) over ∅ — one Galois type. So (ℚ, <) is maximally symmetric on single elements: no formula over ∅ can distinguish any two elements by position alone."
 
 - question: "Two elements having the same Galois type over A means there is no formula with parameters from A that is satisfied by one but not the other."
   type: true-false

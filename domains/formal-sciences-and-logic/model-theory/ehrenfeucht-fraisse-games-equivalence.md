@@ -20,6 +20,15 @@ status: validated
 ## Core Idea
 The Ehrenfeucht-Fraïssé game is a two-player game where Player I attempts to distinguish two structures and Player II attempts to maintain local equivalence. At each round, Player I selects an element from one structure and Player II responds from the other, preserving all relations. If Player II survives n rounds, the structures are equivalent up to quantifier depth n.
 
+## How It's Best Learned
+Play small games on paper. Use linear orders with 3 and 4 elements: Duplicator wins the 2-round game, and Spoiler wins the 3-round game by first choosing the second element of the 4-element order. Turn that winning strategy into a sentence of quantifier depth 3 that holds in one order and fails in the other.
+
+## Common Misconceptions
+- Spoiler must keep playing in the same structure. (Spoiler may switch structures each round, and Duplicator always answers in the other one. Between (ℕ, <) and (ℤ, <), Duplicator survives forever if Spoiler stays in ℕ, but Spoiler wins in two rounds by picking 0 in ℕ and then an integer below Duplicator's answer.)
+- Winning the n-round game for one n shows the structures are elementarily equivalent. (It shows agreement on sentences of quantifier depth at most n. Linear orders with 3 and 4 elements agree up to depth 2 but differ at depth 3.)
+- Duplicator only has to match each new element against the one chosen just before it. (At the end, the whole map aᵢ ↦ bᵢ must be a partial isomorphism, so each new choice must respect its relations to all earlier choices.)
+- The match between n rounds and quantifier depth n holds in any signature. (It is proved for finite relational signatures. With function symbols or infinitely many relation symbols, the statement needs changes.)
+
 ## Questions
 
 ```yaml
@@ -27,11 +36,11 @@ The Ehrenfeucht-Fraïssé game is a two-player game where Player I attempts to d
   type: multiple-choice
   options:
     - "For all n, since two pure sets look identical locally regardless of their sizes"
-    - "For all n < 30, since Duplicator can always respond while unused elements remain in the smaller structure"
+    - "For all n ≤ 30, since Duplicator can always respond while unused elements remain in the smaller structure"
     - "For no value of n, since the structures have different sizes and one round is enough to distinguish them"
     - "Only for n = 1, since Duplicator can match the first move but no further"
   answer: 1
-  explanation: "In a pure set (no relations in the signature), the only atomic formulas involve equality. Spoiler's only winning move is to force Duplicator to map two distinct elements to the same element (violating injectivity). With 30 elements in A, Duplicator can always respond to Spoiler's selections with fresh elements until A is exhausted. For n < 30, after n rounds only n elements of A have been selected, leaving 30−n unused. Duplicator always has a valid response. For n ≥ 30, Spoiler can exhaust all elements of A and pick a 31st from B with no corresponding element — winning the game."
+  explanation: "In a pure set (no relations in the signature), the only atomic formulas involve equality. Spoiler's only winning move is to force Duplicator to map two distinct elements to the same element (violating injectivity). With 30 elements in A, Duplicator can always respond to Spoiler's selections with fresh elements until A is exhausted. For n ≤ 30, before each round at most 29 elements of A have been selected, so an unused one remains and Duplicator always has a valid response. For n ≥ 31, Spoiler can pick 31 distinct elements of B; after A's 30 elements are used up, the 31st has no fresh partner — Spoiler wins."
 
 - question: "What does it mean, in logical terms, for Duplicator to have a winning strategy in EF_n(A, B)?"
   type: multiple-choice
@@ -56,7 +65,7 @@ The Ehrenfeucht-Fraïssé game is a two-player game where Player I attempts to d
 - question: "Explain why Duplicator winning EF_n(A, B) for every natural number n does not imply that A and B are isomorphic."
   type: short-answer
   answer: "Duplicator winning for all n implies A ≡ B — elementary equivalence — meaning the two structures satisfy exactly the same first-order sentences. But first-order logic has limited expressive power: it cannot distinguish structures that differ only in properties inexpressible in FO, such as cardinality. The canonical example is the dense linear order of the rationals (ℚ, <) and the reals (ℝ, <). Both satisfy the same first-order theory of dense linear orders without endpoints (DLO), so Duplicator wins every EF game between them. Yet they are not isomorphic: ℝ is uncountable while ℚ is countable. No FO sentence detects this difference, so the games cannot reveal it — illustrating the expressive gap between FO and full model-theoretic equivalence."
-  explanation: "This gap between elementary equivalence and isomorphism is one of the central themes of model theory. The compactness theorem and Löwenheim-Skolem theorems together imply that any first-order theory with an infinite model has models of every infinite cardinality — so distinct cardinalities are always elementarily equivalent in the absence of cardinality-constraining axioms (which FO cannot express). EF games are precisely calibrated to this expressive power."
+  explanation: "This gap between elementary equivalence and isomorphism is one of the central themes of model theory. The compactness theorem and Löwenheim-Skolem theorems together imply that any first-order theory in a countable language with an infinite model has models of every infinite cardinality — so distinct cardinalities are always elementarily equivalent in the absence of cardinality-constraining axioms (which FO cannot express). EF games are precisely calibrated to this expressive power."
 ```
 
 ## Explainer
@@ -67,4 +76,4 @@ The game EF_n(A, B) is played over n rounds between two players: **Spoiler** (Pl
 
 The fundamental theorem connects the game to logic: **Duplicator has a winning strategy in EF_n(A, B) if and only if A ≡_n B** — that is, A and B agree on all first-order sentences of quantifier depth at most n. More rounds correspond to richer logical sentences. If Duplicator wins for all n, then A ≡ B (full elementary equivalence). This converts an infinite logical question into a sequence of finite games.
 
-The power of this tool appears in **inexpressibility proofs**. Suppose you want to show that first-order logic cannot express "the domain has an even number of elements." You need to exhibit two structures, one of even size and one of odd size, such that Duplicator wins EF_n for all n. Take A = {1,...,2n+1} and B = {1,...,2n+2} — structures of sizes 2n+1 and 2n+2 respectively. Duplicator's strategy: whenever Spoiler picks an element, respond with any element not yet chosen in the other structure (which is always possible since both structures are large). After n rounds, the partial map is an isomorphism (both are linear orders with the same relative ordering among selected elements). Duplicator wins, so no sentence of depth n can distinguish even from odd domains. Since n was arbitrary, finiteness and parity are inexpressible in first-order logic. The game transforms what would otherwise be an unwieldy infinitary argument into a clean, constructive strategy.
+The power of this tool appears in **inexpressibility proofs**. Suppose you want to show that first-order logic cannot express "the domain has an even number of elements." You need to exhibit two structures, one of even size and one of odd size, such that Duplicator wins EF_n for all n. Take A = {1,...,2n+1} and B = {1,...,2n+2} as pure sets, with equality as the only relation — structures of sizes 2n+1 and 2n+2 respectively. Duplicator's strategy: if Spoiler picks an element already chosen, answer with its partner; otherwise respond with any element not yet chosen in the other structure (always possible, since each structure has more than n elements). After n rounds, the partial map preserves equality and inequality, so it is a partial isomorphism. Duplicator wins, so no sentence of depth n can distinguish even from odd domains. Since n was arbitrary, parity is inexpressible in first-order logic; playing a set of size n against an infinite set the same way shows finiteness is inexpressible too. (For linear orders this simple strategy fails: Spoiler can use the order, and orders of sizes 2n+1 and 2n+2 are separated in about log₂ n rounds.) The game transforms what would otherwise be an unwieldy infinitary argument into a clean, constructive strategy.

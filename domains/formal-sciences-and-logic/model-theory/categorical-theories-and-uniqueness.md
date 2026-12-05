@@ -26,7 +26,16 @@ status: validated
 # Categorical Theories and Uniqueness of Models
 
 ## Core Idea
-A complete theory T is κ-categorical if it has exactly one model of cardinality κ up to isomorphism. Categoricity captures that T completely determines model structure at a specific size. The spectrum of cardinalities where a theory is categorical is highly constrained: Morley proved surprising rigidity—if T is categorical in some uncountable κ, it is categorical in all uncountable cardinalities.
+A complete theory T is κ-categorical if it has exactly one model of cardinality κ up to isomorphism. Categoricity captures that T completely determines model structure at a specific size. The spectrum of cardinalities where a theory is categorical is highly constrained: Morley proved surprising rigidity—if T, in a countable language, is categorical in some uncountable κ, it is categorical in all uncountable cardinalities.
+
+## How It's Best Learned
+Fill in a table with two columns, countable and uncountable, for four theories: DLO, ACF₀, an infinite set with only equality, and Th(ℤ, <). For each cell, either explain why all models of that size are isomorphic or name two that are not, such as the algebraic closures of ℚ and of ℚ(t) for countable ACF₀. The four theories cover all four combinations.
+
+## Common Misconceptions
+- A κ-categorical theory has only one model. (Categoricity concerns a single cardinality. DLO is ℵ₀-categorical, yet the real line is a model of a different size, and uncountable models need not be isomorphic to each other.)
+- Categoricity in ℵ₀ and in uncountable cardinals go together. (They are independent. DLO is categorical only in ℵ₀, ACF₀ only in uncountable cardinals, and the theory of an infinite set with equality alone in every infinite cardinal.)
+- A theory that is categorical in some infinite cardinal is automatically complete. (The Łoś–Vaught test also needs the theory to have no finite models. The empty theory in the language of pure equality is categorical in every infinite cardinal but leaves "there are exactly two elements" undecided.)
+- Morley's theorem applies whatever the size of the language. (It assumes a countable language. A theory saying that uncountably many constants are all distinct is categorical in every cardinal above the number of constants but not at that cardinal itself.)
 
 ## Questions
 
@@ -49,7 +58,7 @@ A complete theory T is κ-categorical if it has exactly one model of cardinality
     - "T has exactly one model of every infinite cardinality"
     - "T is categorical in ℵ₂ but not necessarily ℵ₄"
   answer: 1
-  explanation: "By Morley's theorem, categoricity in any uncountable cardinal propagates to all uncountable cardinals. So knowing T is categorical in ℵ₃ immediately gives categoricity in ℵ₁, ℵ₂, ℵ₄, and every other uncountable cardinal. However, this says nothing about ℵ₀: a theory can be categorical in all uncountable cardinals while still having multiple countable models (or none, or one). The theory of algebraically closed fields of fixed characteristic exemplifies this."
+  explanation: "By Morley's theorem, categoricity in any uncountable cardinal propagates to all uncountable cardinals. So knowing T is categorical in ℵ₃ immediately gives categoricity in ℵ₁, ℵ₂, ℵ₄, and every other uncountable cardinal. However, this says nothing about ℵ₀: a theory can be categorical in all uncountable cardinals while still having multiple countable models (or exactly one). The theory of algebraically closed fields of fixed characteristic exemplifies this."
 
 - question: "A κ-categorical theory can have two non-isomorphic models of cardinality κ, provided they satisfy the same sentences."
   type: true-false
