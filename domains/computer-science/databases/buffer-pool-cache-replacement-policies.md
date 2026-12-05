@@ -57,7 +57,7 @@ Trace a short reference string by hand on a three-frame pool. For A B C A D A B,
   answer: 1
   explanation: "The clock algorithm approximates LRU with less bookkeeping. When the clock hand encounters a frame with reference bit = 1, it gives it a second chance: reset the bit to 0 and move on. Only when the hand returns to a frame and finds the bit still 0 (meaning no access occurred in the interim) does it evict that frame. This avoids LRU's expensive per-access list updates while still approximating recency — recently accessed pages have their bit reset to 1 before the hand can revisit them."
 
-- question: "LRU is the most commonly implemented replacement policy in real database buffer pools because it provides the best performance in most workloads."
+- question: "LRU is the most commonly implemented replacement policy in real database buffer pools because it provides the best performance in all workloads."
   type: true-false
   answer: false
   explanation: "Despite LRU's theoretical appeal, real database systems typically use approximations or variants of LRU, such as PostgreSQL's clock sweep or InnoDB's midpoint-insertion LRU, rather than true LRU. The reason is overhead: LRU requires updating a precise access ordering on every page access — typically maintaining a doubly-linked list — which adds synchronization cost in concurrent systems. The clock algorithm approximates LRU's behavior with a single reference bit and no per-access list manipulation. Additionally, LRU performs poorly on sequential scans (where every page is accessed exactly once and then not again), and real systems often use special-purpose policies for scan patterns."

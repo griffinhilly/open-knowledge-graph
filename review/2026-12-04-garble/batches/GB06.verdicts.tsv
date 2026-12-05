@@ -1,0 +1,147 @@
+gid	verdict	new_stem	confidence	reason
+G0731	RESTORE	-	high	softened claim arguable: random BSTs have logarithmic expected height; explanation argues only balanced trees guarantee it
+G0732	RESTORE	-	high	softened claim technically true: almost all triangle-free graphs are bipartite
+G0733	RESTORE	-	high	'should check most pairs' garbles the claim; explanation argues against checking all pairs
+G0734	RESTORE	-	high	softened claim true below optimal k; explanation argues against 'always'
+G0735	RESTORE	-	high	'mainly need' breaks the comparison with a dedicated stack or queue
+G0736	RESTORE	-	high	'nearly every vertex' garbles the all-pairs comparison; explanation costs all V sources
+G0737	RESTORE	-	medium	explanation targets the universal claim; 'usually' depends on the mix of graph densities
+G0738	JUDGE	-	high	explanation's counterexample fails: B(3-4) and C(5-9) do not overlap, so duration-greedy also gets 2
+G0739	RESTORE	-	high	'generally produces the same value' contradicts 'deterministic' and garbles the premise
+G0740	RESTORE	-	medium	arguable: Python, Ruby and JavaScript maps preserve insertion order
+G0741	RESTORE	-	high	softened claim true for typical large inputs
+G0742	RESTORE	-	high	arguable; explanation says neither structure is universally faster
+G0743	RESTORE	-	high	'generally unique, exactly one' is self-contradictory
+G0744	RESTORE	-	high	'can seldom be reduced' is garbled
+G0745	KEEP	-	medium	still false; MST paths need not be shortest; explanation fits
+G0746	RESTORE	-	high	softened claim arguable; explanation argues neither is universally superior
+G0747	RESTORE	-	high	'most processing' garbles the rationale
+G0748	KEEP	-	medium	still false: stacks remove from the top; explanation fits
+G0749	RESTORE	-	high	language count arguable; explanation argues TCO is not universal
+G0750	KEEP	-	high	premise 'more strictly balanced' still false; explanation fits
+G0751	KEEP	-	medium	still false: push is O(1) at the head; explanation fits
+G0752	RESTORE	-	high	softened claim true by convention, as the explanation itself concedes
+G0753	RESTORE	-	high	'most internal node has' is ungrammatical
+G0754	RESTORE	-	high	'most nodes' misstates CAP consistency; explanation contrasts with all replicas
+G0755	RESTORE	-	high	softened claim arguable: most 3NF relations are also in BCNF
+G0756	RESTORE	-	medium	'best in most workloads' is arguable; original 'all workloads' is cleanly false
+G0757	KEEP	-	high	fuzzy checkpoint guarantees no flush completion; explanation fits
+G0758	RESTORE	-	high	arguable: most replayed changes may come from committed transactions
+G0759	RESTORE	-	high	'typically lock in order' breaks the global-ordering example
+G0760	KEEP	-	high	one abort always suffices; explanation fits
+G0761	RESTORE	-	high	'depend on primarily part' is garbled
+G0762	RESTORE	-	high	softened claim true: BCNF decomposition usually preserves most FDs
+G0763	KEEP	-	high	deferring schema design is still unsafe; explanation fits
+G0764	KEEP	-	medium	'any schema' keeps it false; explanation fits
+G0765	RESTORE	-	high	'can primarily cause problems if' is garbled
+G0766	RESTORE	-	high	'guarantees most replicas are generally' is a garbled double hedge
+G0767	RESTORE	-	high	softened claim arguable: embedding is the common default guidance
+G0768	KEEP	-	high	attributes become columns; explanation fits
+G0769	RESTORE	-	high	'nearly every ... expected to ... nearly every' is garbled
+G0770	RESTORE	-	high	arguable: table-per-type is often called the main approach
+G0771	KEEP	-	medium	hash indexes win only equality lookups; explanation fits
+G0772	RESTORE	-	high	softened claim arguable: InnoDB and PostgreSQL RR block phantoms; original 'all systems' is cleanly false
+G0773	RESTORE	-	medium	softened claim arguable: 5NF tables are often practical
+G0774	RESTORE	-	high	'can seldom persist' is garbled
+G0775	RESTORE	-	high	'substantially eliminates the need for any' is garbled and half-true
+G0776	RESTORE	-	high	softened claim arguably true: MVD anomalies are rare
+G0777	KEEP	-	medium	OCC detects conflicts after the fact; explanation fits
+G0778	RESTORE	-	medium	'locks most rows' adds a confusing second error
+G0779	RESTORE	-	high	softened claim is defensible design advice
+G0780	RESTORE	-	high	softened claim matches a common naming convention, arguably true
+G0781	RESTORE	-	high	softened claim arguable; explanation argues against 'always'
+G0782	RESTORE	-	medium	arguable in OLTP contexts; explanation is framed against the universal claim
+G0783	RESTORE	-	high	arguable; explanation says plans are usually good
+G0784	RESTORE	-	high	'primarily ... not during' is self-contradictory
+G0785	RESTORE	-	high	'nearly every row' misdescribes schema enforcement
+G0786	RESTORE	-	high	softened claim often true when the column has no NULLs
+G0787	RESTORE	-	high	'evaluates most its WHEN conditions' is ungrammatical
+G0788	RESTORE	-	high	'can primarily appear' is garbled and arguably true
+G0789	RESTORE	-	medium	softened claim arguable; note explanation's 're-executed on each reference' is database-dependent
+G0790	RESTORE	-	high	'can seldom overlap' is garbled
+G0791	RESTORE	-	medium	'most rows' misdescribes SUM OVER and blurs the contrast
+G0792	RESTORE	-	medium	explanation targets treating all NULLs as errors
+G0793	KEEP	-	medium	PARTITION BY restarts ranks; explanation fits
+G0794	KEEP	-	medium	savepoint rollback commits nothing; explanation fits
+G0795	KEEP	-	medium	'regardless of optimizer' keeps it false; explanation fits
+G0796	KEEP	-	high	standard guidance keeps business logic out of triggers; explanation fits
+G0797	KEEP	-	medium	behavior is database-dependent; explanation fits
+G0798	KEEP	-	medium	exact statistics need a scan; explanation fits
+G0799	KEEP	-	medium	savepoint rollback commits nothing; explanation fits
+G0800	RESTORE	-	medium	'guarantees ... seldom' is awkward; explanation answers the 'never' claim
+G0801	RESTORE	-	high	'nearly every' and 'mainly guarantees' garble both guarantees
+G0802	RESTORE	-	high	'nearly every message ... at least once' is garbled
+G0803	RESTORE	-	high	'most k positions' misstates the membership test
+G0804	RESTORE	-	high	'most nodes observe most operations' is garbled
+G0805	RESTORE	-	high	'most machines' garbles the condition
+G0806	RESTORE	-	high	softened claim arguable: replication lag is usually small
+G0807	KEEP	-	medium	hash values do not change; explanation fits
+G0808	KEEP	-	high	'strictly better' keeps it false; explanation fits
+G0809	RESTORE	-	high	'nearly every key is generally accessible' is garbled
+G0810	KEEP	-	high	'no additional cost' keeps it false; explanation fits
+G0811	KEEP	-	high	logs alone are still insufficient; explanation fits
+G0812	KEEP	-	high	sampling is standard practice; explanation fits
+G0813	KEEP	-	medium	FLP is conditional on asynchrony; explanation fits
+G0814	KEEP	-	high	gossip has no coordinator; explanation fits
+G0815	KEEP	-	medium	false reason (message volume); explanation fits
+G0816	KEEP	-	medium	linearizable systems use replicas; explanation fits
+G0817	RESTORE	-	high	'is expected to' reads as probabilistic and arguable
+G0818	RESTORE	-	high	'most replicas' misstates eventual convergence
+G0819	RESTORE	-	high	softened claim true: a single leader usually ensures progress
+G0820	RESTORE	-	high	'guarantees ... typically' is garbled and arguable
+G0821	RESTORE	-	high	softened claim arguable; explanation concedes higher W can enable faster reads
+G0822	RESTORE	-	high	'most clients' is arguable; explanation contrasts the writer with all clients
+G0823	RESTORE	-	high	'is expected to ... at least nearly every' is garbled
+G0824	RESTORE	-	high	'most commits or most aborts' is garbled
+G0825	RESTORE	-	high	softened claim arguable: B often sees A's write in practice
+G0826	KEEP	-	medium	consensus orders every command up front; explanation fits
+G0827	KEEP	-	high	SEC accepts writes during partitions; explanation fits
+G0828	RESTORE	-	medium	'most messages' adds a second error to the synchrony definition
+G0829	RESTORE	-	high	softened claim arguable; explanation describes a tension, not a rule
+G0830	RESTORE	-	medium	arguable; explanation says the choice depends on requirements
+G0831	RESTORE	-	high	'among most candidates' is garbled
+G0832	RESTORE	-	high	'can seldom execute' is garbled
+G0833	RESTORE	-	high	softened claim arguable at low contention
+G0834	RESTORE	-	high	'typically holds the lock' garbles the condition the explanation addresses
+G0835	RESTORE	-	high	'typically' makes the progress claim arguable
+G0836	RESTORE	-	high	'usually guarantees' is garbled
+G0837	RESTORE	-	high	'most hardware device is' is ungrammatical
+G0838	RESTORE	-	high	softened claim arguable: starvation is rare in practice
+G0839	RESTORE	-	high	'should usually wait' and 'generally non-empty' garble the claim
+G0840	RESTORE	-	high	'enforces that ... usually' is garbled
+G0841	KEEP	-	medium	pipes copy data twice; explanation fits
+G0842	KEEP	-	medium	drivers run in kernel mode; explanation fits
+G0843	RESTORE	-	high	softened claim arguable for large files or random access
+G0844	RESTORE	-	high	'very likely delivery' is garbled
+G0845	RESTORE	-	high	'guarantees nearly every thread' is garbled
+G0846	RESTORE	-	medium	arguable; explanation concedes the OS optimizes for the general case
+G0847	RESTORE	-	high	softened claim arguably true: paging removes external fragmentation
+G0848	RESTORE	-	medium	'seldom changed' muddles the definition of static priority
+G0849	RESTORE	-	medium	arguable; explanation argues neither preference is universally better
+G0850	RESTORE	-	high	arguable; explanation describes a sweet spot, not a rule
+G0851	RESTORE	-	high	softened claim arguable; explanation attacks 'always preferable'
+G0852	KEEP	-	high	races are intermittent; explanation fits
+G0853	RESTORE	-	high	'can primarily occur' is garbled
+G0854	KEEP	-	high	page faults are normal; explanation fits
+G0855	RESTORE	-	high	'typically ... regardless of the input' is self-contradictory
+G0856	RESTORE	-	high	'can seldom be combined' is garbled
+G0857	RESTORE	-	high	softened claim arguable: results match whenever the first test is true
+G0858	RESTORE	-	high	'cover most cases' garbles the condition; explanation assumes all cases covered
+G0859	RESTORE	-	high	'most data saved' is arguably true; only the buffered tail is lost
+G0860	KEEP	-	high	small functions are not inefficient; explanation fits
+G0861	RESTORE	-	high	'can seldom reassign' is garbled
+G0862	KEEP	-	medium	removal still skips elements; explanation fits
+G0863	RESTORE	-	high	'exit most enclosing loops' is garbled
+G0864	RESTORE	-	medium	'nearly every iteration' misstates an invariant that holds every iteration
+G0865	RESTORE	-	high	softened claim arguable; it depends on mutation versus reassignment
+G0866	RESTORE	-	high	softened claim is broadly true
+G0867	KEEP	-	high	recursion uses more stack; explanation fits
+G0868	RESTORE	-	high	softened claim arguable: for most locals scope and lifetime coincide
+G0869	REWRITE	A switch statement's default case serves no purpose once you have listed every value you expect the expression to take.	medium	softened version garbled; original arguably true since default is good practice, not strictly necessary
+G0870	RESTORE	-	high	explanation addresses a fully passing suite, not 'most tests'
+G0871	KEEP	-	medium	dynamic languages are type-safe at runtime; explanation fits
+G0872	RESTORE	-	high	'can seldom be solved' is garbled
+G0873	RESTORE	-	high	softened claim arguable: most P problems have low-degree algorithms
+G0874	KEEP	-	medium	disambiguation preserves the language; explanation fits
+G0875	RESTORE	-	high	'nearly every clause' misdefines 3-SAT
+G0876	RESTORE	-	medium	'exhausts most possibilities' is an odd hedge; original is cleaner

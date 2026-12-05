@@ -1,0 +1,147 @@
+gid	final	new_stem	agree	reason
+G0731	RESTORE	-	Y	random BSTs have logarithmic expected height; original false
+G0732	RESTORE	-	Y	almost all triangle-free graphs are bipartite; original false
+G0733	RESTORE	-	Y	garbled rationale; original false
+G0734	RESTORE	-	Y	softened true below optimal k
+G0735	RESTORE	-	Y	'mainly need' garbles the scenario
+G0736	RESTORE	-	Y	'nearly every vertex' garbles all-pairs comparison
+G0737	RESTORE	-	Y	explanation targets 'always'
+G0738	JUDGE	-	Y	confirmed: duration-greedy picks B then C (no overlap), also 2; stem still false, explanation needs a new counterexample
+G0739	RESTORE	-	Y	'generally produces' contradicts determinism
+G0740	RESTORE	-	Y	arguable given ordered dicts in several languages
+G0741	RESTORE	-	Y	softened true for typical large inputs
+G0742	RESTORE	-	Y	explanation says neither universally faster
+G0743	RESTORE	-	Y	self-contradictory
+G0744	RESTORE	-	Y	'can seldom' garbled
+G0745	RESTORE	-	N	explanation refutes 'every pair', not 'nearly every'; 'guarantees nearly every' is a mixed hedge
+G0746	RESTORE	-	Y	explanation says neither universally superior
+G0747	RESTORE	-	Y	'most processing' garbles rationale
+G0748	REWRITE	A stack, like a queue, removes elements in the same order they were added, so both structures preserve insertion order.	N	original and softened arguably true: stack=push/pop front, queue=push back/pop front
+G0749	RESTORE	-	Y	most-languages count arguable
+G0750	KEEP	-	Y	premise false; explanation fits
+G0751	KEEP	-	Y	push is O(1) at head; explanation fits
+G0752	RESTORE	-	Y	softened true by convention
+G0753	RESTORE	-	Y	ungrammatical
+G0754	RESTORE	-	Y	'most nodes' misstates CAP consistency
+G0755	RESTORE	-	Y	arguable
+G0756	RESTORE	-	Y	original cleanly false
+G0757	RESTORE	-	N	explanation says 'this describes a sharp checkpoint', which flushes all pages, not most
+G0758	RESTORE	-	Y	arguable
+G0759	RESTORE	-	Y	'typically lock' breaks global ordering example
+G0760	KEEP	-	Y	one abort suffices; explanation fits
+G0761	RESTORE	-	Y	garbled
+G0762	RESTORE	-	Y	softened true
+G0763	KEEP	-	Y	conclusion still false; explanation fits
+G0764	KEEP	-	Y	'any schema' keeps it false
+G0765	RESTORE	-	Y	garbled
+G0766	RESTORE	-	Y	garbled double hedge
+G0767	RESTORE	-	Y	arguable
+G0768	KEEP	-	Y	attributes become columns; explanation fits
+G0769	RESTORE	-	Y	garbled
+G0770	RESTORE	-	Y	arguable
+G0771	KEEP	-	Y	hash wins only equality; explanation fits
+G0772	RESTORE	-	Y	arguable for major engines
+G0773	RESTORE	-	Y	arguable
+G0774	RESTORE	-	Y	garbled
+G0775	RESTORE	-	Y	garbled and half-true
+G0776	RESTORE	-	Y	arguably true
+G0777	KEEP	-	Y	OCC detects after the fact; explanation fits
+G0778	RESTORE	-	Y	'most rows' adds second error
+G0779	RESTORE	-	Y	defensible design advice
+G0780	RESTORE	-	Y	common naming convention
+G0781	RESTORE	-	Y	explanation targets 'always'
+G0782	RESTORE	-	Y	explanation targets universal claim
+G0783	RESTORE	-	Y	explanation says plans usually good
+G0784	RESTORE	-	Y	self-contradictory
+G0785	RESTORE	-	Y	'nearly every row' misdescribes enforcement
+G0786	RESTORE	-	Y	often true without NULLs
+G0787	RESTORE	-	Y	ungrammatical
+G0788	RESTORE	-	Y	garbled, arguably true
+G0789	RESTORE	-	Y	arguable; explanation's re-execution claim is database-dependent
+G0790	RESTORE	-	Y	garbled
+G0791	RESTORE	-	Y	'most rows' blurs contrast
+G0792	RESTORE	-	Y	explanation targets all NULLs
+G0793	RESTORE	-	N	'most rows share a single global sequence' is self-contradictory; original matches explanation
+G0794	KEEP	-	Y	commits nothing; explanation fits
+G0795	KEEP	-	Y	'regardless of optimizer' keeps it false
+G0796	KEEP	-	Y	explanation fits
+G0797	KEEP	-	Y	behavior database-dependent; explanation fits
+G0798	KEEP	-	Y	exact stats need a scan
+G0799	KEEP	-	Y	commits nothing; explanation fits
+G0800	RESTORE	-	Y	'guarantees seldom' arguable
+G0801	RESTORE	-	Y	garbled
+G0802	RESTORE	-	Y	garbled
+G0803	RESTORE	-	Y	'most k positions' misstates test
+G0804	RESTORE	-	Y	garbled
+G0805	RESTORE	-	Y	garbled condition
+G0806	RESTORE	-	Y	arguable
+G0807	KEEP	-	Y	hash values unchanged; explanation fits
+G0808	KEEP	-	Y	'strictly better' keeps it false
+G0809	RESTORE	-	Y	garbled
+G0810	KEEP	-	Y	'no additional cost' keeps it false
+G0811	KEEP	-	Y	logs alone insufficient
+G0812	KEEP	-	Y	sampling is standard
+G0813	RESTORE	-	N	'proves impractical' misdescribes FLP; explanation corrects the impossibility claim
+G0814	KEEP	-	Y	no coordinator; explanation fits
+G0815	RESTORE	-	N	'generally wins' wrongly implies highest ID can lose; original isolates the false reason
+G0816	KEEP	-	Y	linearizable systems use replicas
+G0817	RESTORE	-	Y	probabilistic reading arguable
+G0818	RESTORE	-	Y	'most replicas' misstates convergence
+G0819	RESTORE	-	Y	softened true
+G0820	RESTORE	-	Y	garbled, arguable
+G0821	RESTORE	-	Y	explanation concedes faster reads possible
+G0822	RESTORE	-	Y	'most clients' arguable
+G0823	RESTORE	-	Y	garbled
+G0824	RESTORE	-	Y	garbled
+G0825	RESTORE	-	Y	arguable
+G0826	KEEP	-	Y	consensus orders every command; explanation fits
+G0827	KEEP	-	Y	SEC accepts writes; explanation fits
+G0828	RESTORE	-	Y	'most messages' adds second error
+G0829	RESTORE	-	Y	arguable
+G0830	RESTORE	-	Y	arguable
+G0831	RESTORE	-	Y	garbled
+G0832	RESTORE	-	Y	garbled
+G0833	RESTORE	-	Y	arguable at low contention
+G0834	RESTORE	-	Y	garbles the condition
+G0835	RESTORE	-	Y	arguable
+G0836	RESTORE	-	Y	garbled
+G0837	RESTORE	-	Y	ungrammatical
+G0838	RESTORE	-	Y	arguable
+G0839	RESTORE	-	Y	garbled
+G0840	RESTORE	-	Y	garbled
+G0841	KEEP	-	Y	pipes copy twice; explanation fits
+G0842	KEEP	-	Y	drivers run in kernel mode
+G0843	RESTORE	-	Y	arguable
+G0844	RESTORE	-	Y	garbled
+G0845	RESTORE	-	Y	garbled
+G0846	RESTORE	-	Y	arguable
+G0847	RESTORE	-	Y	arguably true
+G0848	RESTORE	-	Y	'seldom changed' muddles definition
+G0849	RESTORE	-	Y	arguable
+G0850	RESTORE	-	Y	arguable
+G0851	RESTORE	-	Y	explanation attacks 'always preferable'
+G0852	KEEP	-	Y	races intermittent; explanation fits
+G0853	RESTORE	-	Y	garbled
+G0854	KEEP	-	Y	page faults normal; explanation fits
+G0855	RESTORE	-	Y	self-contradictory
+G0856	RESTORE	-	Y	garbled
+G0857	RESTORE	-	Y	arguable
+G0858	RESTORE	-	Y	garbles condition
+G0859	RESTORE	-	Y	arguably true
+G0860	KEEP	-	Y	explanation fits
+G0861	RESTORE	-	Y	garbled
+G0862	KEEP	-	Y	removal skips elements; explanation fits
+G0863	RESTORE	-	Y	garbled
+G0864	RESTORE	-	Y	misstates invariant
+G0865	RESTORE	-	Y	arguable
+G0866	RESTORE	-	Y	broadly true
+G0867	KEEP	-	Y	recursion uses more stack
+G0868	RESTORE	-	Y	arguable
+G0869	REWRITE	A switch statement's default case serves no purpose once you have listed every value you expect the expression to take.	Y	original arguably true; new stem false per explanation
+G0870	RESTORE	-	Y	explanation addresses fully passing suite
+G0871	KEEP	-	Y	runtime type safety; explanation fits
+G0872	RESTORE	-	Y	garbled
+G0873	RESTORE	-	Y	arguable
+G0874	KEEP	-	Y	standard fix preserves language
+G0875	RESTORE	-	Y	misdefines 3-SAT
+G0876	RESTORE	-	Y	original cleaner

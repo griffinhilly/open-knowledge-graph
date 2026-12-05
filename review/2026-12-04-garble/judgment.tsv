@@ -3,3 +3,4 @@ G0484	GB04	restore stem; explanation's 'most isotopes are stable' is wrong (most
 G0503	GB04	restore stem; double-bond tiebreak predates current rules, so 'older IUPAC rules' claim looks wrong
 G0516	GB04	restore stem; explanation's higher/lower priority rule is wrong, rank position decides the label
 G0545	GB04	restore stem; explanation's examples are not same-formula pairs
+G0738	GB06	confirmed: duration-greedy picks B then C (no overlap), also 2; stem still false, explanation needs a new counterexample

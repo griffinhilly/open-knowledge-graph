@@ -60,7 +60,7 @@ Implement classic recursive algorithms: factorial, fibonacci, tree traversal. Tr
   answer: false
   explanation: "Being the last line is not the same as being the last operation. Consider `return n * factorial(n-1)` — the recursive call is on the last line, but the multiplication by n happens after it returns. The correct criterion is that no computation uses the return value of the recursive call — i.e., the function simply returns whatever the recursive call returns, with no pending work. Tail recursion is about the call being in tail position, not its syntactic location."
 
-- question: "Most programming languages that support recursion will apply tail-call optimization to tail-recursive functions."
+- question: "All programming languages that support recursion will apply tail-call optimization to tail-recursive functions."
   type: true-false
   answer: false
   explanation: "TCO is a language/runtime design choice, not a universal guarantee. Scheme and many functional languages (Haskell, Erlang, Elixir) mandate TCO. Python and Java do not implement it — a tail-recursive function in Python will still grow the stack and hit the recursion limit just like any other recursive function. This has practical consequences: code written in a tail-recursive style for a TCO language must be manually converted to use an explicit loop or accumulator when ported to a language without TCO."
