@@ -7,3 +7,10 @@ broadcast-channel-capacity.md	Q1 key says weak user rate is roughly independent 
 borrowing-parallel-modes.md	line ~73 calls Fm the iv of G major (it is Cm); Core Idea says "vi" where flat-VI is meant
 subtraction-strategies-counting-back.md	misconception line ~37 contradicts the Core Idea
 synthetic-control (social sciences)	synthetic California weights listed as Colorado 58.9%; Abadie et al. 2010 weights are Utah ~.334, Nevada ~.234, Montana ~.199, Colorado ~.164, Connecticut ~.069 (verify on the web before editing)
+L262 political Q1 option B	checker noted, not edited
+L262 secular-art Q2 Rembrandt premise	needs a rewrite (checker noted)
+PATTERN: control systems older text	resonant-peak-to-overshoot mismatches, reversed lead/lag orientation, marginal stability called instability (c-L270). Grep the rest of control-systems for these.
+BOILERPLATE: 70 philosophy topics (applied-ethics 35 = whole course, continental-philosophy 19, philosophy-of-science 16)	generic applied-ethics template in How/Mis/Questions/Explainer; Core Ideas fine. Rebuild pass BP01-BP08 (review/2026-12-05-develop/boiler). Found by w-L276; corpus sweep (scratchpad dupsec.py) found no other template.
+domains/philosophy/continental-philosophy/posthumanism.md Q2 explanation	says Braidotti does not treat a tree and a person as ethically equivalent; c-L276 cut the same claim from the new misconceptions as unverifiable (clashes with her "zoe-centred egalitarianism"). Needs a source check.
+NEAR-DUP: applied-ethics/ai-ethics-foundations vs ethics/technology-ethics; applied-ethics/animal-rights-moral-status vs ethics/animal-ethics	possible near-duplicate pairs (r-BP01). Check with tools/find_near_duplicates.py before merging.
+domains/philosophy/continental-philosophy/zizek-ideology-enjoyment.md prereq	prerequisite points to social-sciences frankfurt-school-critical-theory, not the continental -continental twin (r-BP06); same pattern as the foucault prereqs flagged by w-L276 (cross-course twin resolved to the wrong course).
