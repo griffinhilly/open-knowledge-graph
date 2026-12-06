@@ -1,0 +1,4 @@
+domains/engineering/engineering-principles/engineering-failures-and-lessons.md
+domains/engineering/fluid-mechanics/lift-and-circulation-generation-vortex.md
+domains/engineering/statics-and-dynamics/vibrations-damped-forced.md
+domains/physics/classical-mechanics/resonance-and-resonance-frequency.md
