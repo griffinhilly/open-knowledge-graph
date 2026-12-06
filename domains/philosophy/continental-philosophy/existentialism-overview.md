@@ -29,6 +29,15 @@ status: validated
 ## Core Idea
 Existentialism is a philosophical movement centered on the idea that human existence precedes essence — we are not born with a fixed nature or purpose but must create meaning through our choices and actions. Existentialists emphasize freedom, responsibility, anxiety, authenticity, and the confrontation with absurdity or death. Though diverse in their conclusions (Kierkegaard was religious, Sartre was atheist, Beauvoir was feminist), existentialists share the conviction that abstract philosophical systems miss what matters most: the concrete, lived experience of being a particular person facing irreducible choices.
 
+## How It's Best Learned
+Start with Sartre's contrast between a paper cutter, whose purpose exists before it is made, and a human being with no designer. Then compare how three thinkers answer the anxiety of freedom: Kierkegaard with faith, Heidegger with being-toward-death and Sartre with commitment. An everyday excuse such as "I had no choice, it's my job" gives a concrete case of what authenticity is meant to overcome.
+
+## Common Misconceptions
+- Existentialism says life is meaningless, so nothing matters. (Sartre holds that no human nature or God gives meaning in advance, so meaning is made through choices, which raises the stakes of each one.)
+- Authenticity means discovering your true inner self. (That would assume the fixed essence existentialism rejects; authenticity concerns how one exists, owning one's choices instead of hiding behind roles.)
+- Radical freedom means you can do anything you want. (For Sartre, freedom is the inescapable task of choosing how to take up a situation you did not choose, and it carries full responsibility.)
+- All existentialists were atheists. (Kierkegaard, often counted the first existentialist, was a Christian who saw faith as the highest form of existence.)
+
 ## Questions
 
 ```yaml
@@ -55,7 +64,7 @@ Existentialism is a philosophical movement centered on the idea that human exist
 - question: "Existentialism is primarily a unified philosophical system with an agreed-upon set of doctrines."
   type: true-false
   answer: false
-  explanation: "Existentialism is a diverse movement with significant internal disagreements. Kierkegaard was a devout Christian who saw faith as the highest existential act; Sartre was an atheist who argued that God's nonexistence is the precondition of human freedom; Camus questioned whether life has meaning at all; Beauvoir developed existentialism in feminist and ethical directions. What unites them is a set of shared concerns — freedom, anxiety, authenticity, the primacy of concrete existence — not a shared doctrine."
+  explanation: "Existentialism is a diverse movement with significant internal disagreements. Kierkegaard was a devout Christian who saw faith as the highest existential act; Sartre was an atheist who argued that God's nonexistence is the precondition of human freedom; Camus, who rejected the existentialist label but is often grouped with them, questioned whether life has meaning at all; Beauvoir developed existentialism in feminist and ethical directions. What unites them is a set of shared concerns — freedom, anxiety, authenticity, the primacy of concrete existence — not a shared doctrine."
 ```
 
 ## Explainer

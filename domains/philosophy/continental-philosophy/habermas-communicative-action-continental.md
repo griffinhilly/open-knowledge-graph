@@ -25,6 +25,15 @@ status: validated
 ## Core Idea
 Jurgen Habermas reconstructs critical theory by grounding rationality not in the isolated subject (Descartes, Kant) but in communication between subjects. In The Theory of Communicative Action (1981), he distinguishes strategic action (aimed at success, treating others as means) from communicative action (aimed at mutual understanding, treating others as participants in dialogue). Genuine rationality is intersubjective: it emerges when participants in discourse can challenge and justify claims free from coercion. Habermas defends an "ideal speech situation" — a regulative ideal in which the only force is the force of the better argument — as the normative foundation for democracy, ethics, and social critique.
 
+## How It's Best Learned
+Take one real exchange, such as a planning meeting or a comment thread, and tag each move as strategic (aimed at getting a result) or communicative (aimed at agreement through reasons). For each communicative move, name the validity claim it raises: truth, rightness or sincerity. Then list what kept the exchange short of the ideal speech situation, such as unequal access, time pressure or threats.
+
+## Common Misconceptions
+- The ideal speech situation describes how real debates go. (It is a regulative ideal that real discourse never fully meets, used as a standard for criticizing distortion.)
+- Habermas rejects the Frankfurt School's critique of instrumental reason. (He accepts that critique but argues that it overlooks communicative rationality, which can ground social criticism.)
+- Communicative action means being polite and avoiding conflict. (It means raising claims one is ready to defend with reasons, and it includes challenge and disagreement.)
+- Discourse ethics makes a norm valid when a majority votes for it. (A norm is valid only if all those affected could agree to it in a discourse free of coercion.)
+
 ## Questions
 
 ```yaml

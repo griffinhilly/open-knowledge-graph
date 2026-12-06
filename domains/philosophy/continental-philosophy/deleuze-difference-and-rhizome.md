@@ -27,6 +27,15 @@ status: validated
 ## Core Idea
 Gilles Deleuze develops a philosophy that places difference, becoming, and multiplicity at the foundation of thought, reversing the Western philosophical tradition that subordinated difference to identity. In Difference and Repetition (1968), Deleuze argues that difference is not a relation between pre-existing identical things but is primary and productive — identities are effects of difference, not the other way around. With Felix Guattari, Deleuze introduces the concept of the rhizome: a non-hierarchical, non-linear model of thought and reality that contrasts with the "arborescent" (tree-like) models of traditional philosophy. Deleuzian thought replaces being with becoming, structure with process, and binary opposition with multiplicity.
 
+## How It's Best Learned
+Draw the same body of knowledge twice, such as how you learned one subject: once as a tree growing from a single root, once as a rhizome in which any point can link to any other. Note what each drawing makes easy to see and what it hides. Then describe an organism first as a stable thing that changes and then as a process that only looks stable.
+
+## Common Misconceptions
+- "Difference is primary" is a call to celebrate diversity. (It is an ontological claim: identities are secondary effects of underlying differences and intensities.)
+- A rhizome means having no structure at all. (A rhizome is a different kind of structure: decentered, with many entry points and connections that need not pass through a center.)
+- "Becoming-animal" means imitating an animal or turning into one. (Deleuze and Guattari distinguish becoming from imitation: a subject enters a zone of proximity with another's intensities, which loosens its fixed identity.)
+- Deterritorialization is good in itself. (It is followed by reterritorialization, and Deleuze and Guattari warn that a line of flight can turn into a line of destruction.)
+
 ## Questions
 
 ```yaml

@@ -27,6 +27,15 @@ status: validated
 ## Core Idea
 Michel Foucault argues that power and knowledge are inseparable: what counts as true, rational, or scientific in any era is not determined by correspondence to reality but by historically specific configurations of power that he calls discourse. Genealogy, his historical method (adapted from Nietzsche), traces how institutions, practices, and categories that appear natural and necessary — madness, sexuality, criminality, the subject itself — are contingent products of power relations. Power in Foucault's analysis is not merely repressive (the state forbidding things) but productive: it creates subjects, identities, desires, and forms of knowledge. Understanding power/knowledge is understanding how we became what we are — and that we could have become otherwise.
 
+## How It's Best Learned
+Pick one category that feels natural, such as "the delinquent" or a child's "normal development", and trace when and through which institutions it became something that could be measured and acted on. Then read the chapters on discipline in Discipline and Punish, list the techniques Foucault names (hierarchical observation, normalizing judgment, the examination) and find each one in a school or workplace you know.
+
+## Common Misconceptions
+- Power/knowledge means that powerful people control information. (Foucault describes how power relations shape what counts as knowledge and who may speak with authority, and how that knowledge in turn enables power; no single group need direct it.)
+- Foucault sees power as only repressive. (He stresses that power is productive: it creates categories of people, forms of knowledge, desires and identities.)
+- If knowledge is bound up with power, it must be false. (Foucault's point is that such knowledge is historically contingent; that does not make it false, but it means it could have been otherwise.)
+- Genealogy searches for the true origin of an institution. (Following Nietzsche, it traces contingent histories of conflict and reinterpretation to show that what seems necessary is not.)
+
 ## Questions
 
 ```yaml

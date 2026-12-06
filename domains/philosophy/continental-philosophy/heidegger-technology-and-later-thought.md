@@ -25,6 +25,14 @@ status: validated
 ## Core Idea
 Heidegger's later philosophy shifts from the existential analytic of Dasein to the question of how Being itself is disclosed in different historical epochs. In "The Question Concerning Technology" (1954), Heidegger argues that modern technology is not merely a set of tools but a way of revealing the world — one that reduces everything (including human beings) to "standing reserve" (Bestand), resources to be ordered, optimized, and consumed. This technological mode of revealing, which Heidegger calls Enframing (Gestell), is the greatest danger because it conceals other ways of relating to Being. The later Heidegger seeks alternatives in art, poetry, and a meditative thinking (Gelassenheit) that lets beings be rather than demanding they serve our purposes.
 
+## How It's Best Learned
+Follow Heidegger's paired examples in "The Question Concerning Technology": the old wooden bridge over the Rhine beside the hydroelectric plant, and the windmill that does not store the wind's energy. For each, ask what the river or wind shows up as. Then try a present-day case, such as a forest counted as carbon credits, and ask what is lost when that is the only way it appears.
+
+## Common Misconceptions
+- Heidegger says technology is evil and should be abandoned. (He calls for a free relation to technology that can say both yes and no to it; the danger he names is Enframing becoming the only way things are revealed.)
+- The essence of technology is machines and technique. (Heidegger says the essence of technology is nothing technological: it is Enframing, a way of revealing.)
+- Gelassenheit means passive resignation. (It names a meditative openness that lets beings show themselves otherwise than as resources, while technical devices remain in use.)
+
 ## Questions
 
 ```yaml

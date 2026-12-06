@@ -29,6 +29,15 @@ status: validated
 ## Core Idea
 Feminist phenomenology applies phenomenological methods to the lived experience of gendered embodiment, revealing how gender shapes perception, motility, spatial orientation, and self-understanding in ways that classical phenomenology — which claimed gender-neutrality — left unexamined. Iris Marion Young's landmark essay "Throwing Like a Girl" (1980) showed that women's bodily comportment reflects not biological incapacity but the internalized effects of a culture that treats the female body as object rather than subject. Feminist phenomenologists argue that the "neutral" body described by Merleau-Ponty is implicitly masculine, and that a genuinely universal phenomenology must account for how structures of oppression shape the most basic levels of bodily experience.
 
+## How It's Best Learned
+Begin with a first-person description of a physical task, such as throwing a ball or walking alone at night: where attention goes, how much space the body takes, what it expects from others. Then read Young's "Throwing Like a Girl" beside Merleau-Ponty's account of the body-subject and mark each place where her account of inhibited intentionality departs from his description of a confident, reaching body.
+
+## Common Misconceptions
+- Young says women could move freely if they decided to. (The inhibition she describes is pre-reflective: it is lodged in the body-schema and habit, below deliberate choice.)
+- Feminist phenomenology rejects Merleau-Ponty. (It keeps his tools, such as body-schema and motor intentionality, and argues that his body-subject must be situated in its social position.)
+- Young's analysis describes every woman. (She describes typical patterns of comportment in a particular society and does not claim a feminine essence.)
+- Feminist phenomenology concerns only gender. (Later work applies the same method to other social positions, as in Alcoff's analysis of how race is lived in perception.)
+
 ## Questions
 
 ```yaml

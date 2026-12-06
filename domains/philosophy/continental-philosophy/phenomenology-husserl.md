@@ -28,6 +28,14 @@ status: validated
 ## Core Idea
 Phenomenology, as founded by Edmund Husserl, is the systematic study of the structures of conscious experience as they appear from the first-person point of view. Rather than asking what the world is made of (metaphysics) or how we can know it (epistemology in the traditional sense), phenomenology asks: how do things show up for consciousness? Husserl's central insight is that consciousness is always consciousness *of* something — every mental act is directed toward an object. This directedness, called intentionality, is the foundational structure that phenomenology investigates.
 
+## How It's Best Learned
+Practice the epoché on one object, such as a coffee cup on your desk. For five minutes, describe only how it appears: the side you see, the sides you expect, the light, how the view changes as you move. Set aside what it is made of and whether it exists. Then compare your notes with a physical description of the same cup.
+
+## Common Misconceptions
+- The epoché means doubting that the world exists, as Descartes did. (It brackets the question of existence without doubting or denying it, so attention can turn to how things appear.)
+- Phenomenology is introspective psychology. (Psychology studies mental states as natural events; phenomenology describes the structures of experience and sets causal questions aside.)
+- Phenomenology reports private feelings that vary from person to person. (It looks for structures that any experience of a given kind shares, such as a physical object being given one side at a time.)
+
 ## Questions
 
 ```yaml

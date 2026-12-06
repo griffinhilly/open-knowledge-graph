@@ -28,6 +28,14 @@ status: validated
 ## Core Idea
 Post-structuralism radicalizes and destabilizes structuralism's insights. Where structuralism sought stable, universal deep structures underlying cultural phenomena, post-structuralists argue that structures are themselves unstable, historically contingent, and shot through with power relations. Meaning is not fixed by a system of differences but is endlessly deferred, contested, and produced through power. Key post-structuralist moves include Derrida's demonstration that binary oppositions are hierarchical and deconstructible, Foucault's analysis of how knowledge is inseparable from power, and Deleuze's replacement of identity-based thinking with a philosophy of difference and becoming. Post-structuralism does not reject structuralism but pushes its insights past the point of stability.
 
+## How It's Best Learned
+Learn the structuralist claim that meaning comes from a system of differences, then track that one claim through three thinkers. Ask what Derrida does with it (deferral), what Foucault does with it (historical power), and what Deleuze does with it (difference before identity). A three-column table with one worked example per column shows both the family resemblance and the disagreements.
+
+## Common Misconceptions
+- Post-structuralism rejects structuralism entirely. (It radicalizes structuralism, keeping the idea that meaning is differential while denying that structures are stable or closed.)
+- Post-structuralism holds that nothing means anything. (It studies how meaning is produced, maintained and changed; meaning is unstable, which is different from absent.)
+- Derrida, Foucault and Deleuze formed a school called post-structuralism. (The label comes mostly from later commentators, especially in English-language scholarship, and the thinkers it groups did not present themselves as a school.)
+
 ## Questions
 
 ```yaml

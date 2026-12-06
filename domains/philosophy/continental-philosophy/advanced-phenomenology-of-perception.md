@@ -27,6 +27,15 @@ status: validated
 ## Core Idea
 Advanced phenomenology of perception extends Merleau-Ponty's foundational insights into more rigorous analyses of the body-schema, motor intentionality, and the pre-reflective structures of perceptual life. Key developments include the analysis of habit acquisition as the body's capacity to incorporate new skills (the body "understands" a new tool by making it an extension of itself), the phenomenon of motor intentionality (the body's directedness toward practical goals without conscious representation), and the intercorporeal dimension of perception (we perceive others' bodies as expressive, meaningful wholes, not as physical objects to which we infer mental states). These analyses challenge both empiricist and intellectualist accounts of perception and have influenced cognitive science, robotics, and philosophy of mind.
 
+## How It's Best Learned
+Start from a skill you can watch yourself acquire, such as typing or probing the floor with a stick while your eyes are closed. Note when attention moves from the tool in your hand to the surface at its tip. Describe that shift in Merleau-Ponty's terms (body-schema, motor intentionality, incorporation), then test the description against an empiricist and an intellectualist account of the same skill.
+
+## Common Misconceptions
+- Motor intentionality is a reflex, so it involves no understanding. (Merleau-Ponty treats it as goal-directed know-how that adapts to the situation, as when a reach adjusts to a cup's position and size in mid-movement.)
+- Calling a cane part of the body is only a figure of speech. (On this account the body-schema itself is reorganized: the cane user feels the curb at the tip of the cane, not pressure in the palm.)
+- We understand another person's anger by inferring it from their behavior by analogy with our own case. (Merleau-Ponty argues that anger is perceived directly in the gesture, as an expressive whole, through a shared bodily schema.)
+- Rejecting mental representation turns this into a stimulus-response theory. (Merleau-Ponty rejects mechanical stimulus-response accounts as firmly as intellectualist ones; a typist can type sentences never typed before, which conditioning alone does not explain.)
+
 ## Questions
 
 ```yaml

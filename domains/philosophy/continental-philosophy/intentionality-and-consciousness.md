@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 Intentionality — the directedness of consciousness toward objects — is the central concept linking phenomenology to philosophy of mind. Franz Brentano proposed intentionality as the mark of the mental: every mental phenomenon is directed toward something, while no purely physical phenomenon is. Husserl developed this into a detailed analysis of how different modes of consciousness (perception, imagination, memory, judgment) each structure their objects differently. Understanding intentionality is essential for grasping how continental philosophy conceives of the mind-world relationship as one of meaning rather than causation.
 
+## How It's Best Learned
+Pick a house you know and describe it three ways: as seen from the street, as remembered from a past visit and as imagined in another color. For each, separate the act (noesis) from the house as given in that act (noema). Then add a case with no real object, such as fearing a dragon, and ask what Brentano's "intentional inexistence" says about it.
+
+## Common Misconceptions
+- Intentionality means intending to do something. (In phenomenology it names the directedness of any conscious act, including a sudden fright or a memory.)
+- The noema is the physical object. (The noema is the object as it is given in a particular act, such as the house seen from this angle in this light; one house can be given through many noemata.)
+- An intentional act needs an existing object to be about. (One can fear a monster or search for the fountain of youth; the act is directed whether or not its object exists.)
+
 ## Questions
 
 ```yaml

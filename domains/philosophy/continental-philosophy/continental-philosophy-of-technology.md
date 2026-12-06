@@ -26,6 +26,14 @@ status: validated
 ## Core Idea
 Continental philosophy of technology goes beyond instrumentalist views (technology as neutral tool) to examine how technologies shape human experience, subjectivity, and social relations. Heidegger's analysis of Enframing opened this field, but subsequent thinkers have developed more nuanced frameworks. Don Ihde's postphenomenology analyzes how specific technologies mediate the human-world relation (embodiment, hermeneutic, alterity, and background relations). Bernard Stiegler argues that technology is not opposed to human nature but constitutive of it — humans are fundamentally technical beings who co-evolve with their tools. The field asks not "is this technology good or bad?" but "how does this technology transform what it means to be human?"
 
+## How It's Best Learned
+Pick one device you use daily, such as a phone, and sort its uses into Ihde's four relations. A call carries a voice you hear through it (embodiment), the map is read (hermeneutic), the voice assistant is addressed (alterity), and updates run unnoticed (background). Then ask Heidegger's question, what the device reveals things as, and Stiegler's, what memory it holds for you.
+
+## Common Misconceptions
+- Continental philosophers of technology are against technology. (These thinkers ask how technologies reshape perception, memory and social life; Stiegler even holds that being human has always been technical.)
+- Ihde's four relations sort devices into four kinds. (They are kinds of relation, and one device can enter several, as a phone does when it is listened through, read and addressed.)
+- Stiegler sees technology as a corruption of an originally natural human being. (He argues there was never a pre-technical human; tool use and the formation of the human went together.)
+
 ## Questions
 
 ```yaml

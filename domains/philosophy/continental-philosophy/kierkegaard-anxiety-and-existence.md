@@ -22,7 +22,16 @@ status: validated
 # Kierkegaard — Anxiety and Existence
 
 ## Core Idea
-Soren Kierkegaard is often considered the first existentialist, though he predated the movement by a century. Writing against Hegel's rationalist system, Kierkegaard argued that the most important questions of human existence — how to live, what to commit to, how to face death — cannot be resolved by abstract reasoning. His key concepts include anxiety (Angst) as the "dizziness of freedom," the three stages of existence (aesthetic, ethical, religious), and the "leap of faith" as a choice that transcends rational justification. For Kierkegaard, truth is not an objective proposition but a subjective relationship: "truth is subjectivity."
+Soren Kierkegaard is often considered the first existentialist, though he predated the movement by a century. Writing against Hegel's rationalist system, Kierkegaard argued that the most important questions of human existence — how to live, what to commit to, how to face death — cannot be resolved by abstract reasoning. His key concepts include anxiety (Angst) as the "dizziness of freedom," the three stages of existence (aesthetic, ethical, religious), and the leap (Kierkegaard writes of "the leap"; "leap of faith" is the later popular phrase) as a choice that transcends rational justification. For Kierkegaard, truth is not an objective proposition but a subjective relationship: "truth is subjectivity."
+
+## How It's Best Learned
+Start from the cliff-edge case: separate the fear of falling, which has an object, from the dizzying sense that nothing stops you from jumping. Then read the Abraham story as retold in Fear and Trembling, and at each step ask what the ethical stage would require of Abraham and why faith asks something else. Check which pseudonym is speaking, since many of these books are not in Kierkegaard's voice.
+
+## Common Misconceptions
+- "Truth is subjectivity" means truth is personal opinion. (Kierkegaard means that truths about how to live call for passionate personal appropriation; he does not deny objective facts.)
+- Anxiety is fear of something specific. (Fear has a definite object, while anxiety is directed at possibility itself, the "dizziness of freedom".)
+- The three stages are phases everyone passes through in order. (They are modes of existence a person may remain in; movement between them comes through despair and choice, not through automatic growth.)
+- What a pseudonymous author says is Kierkegaard's own view. (He wrote many works under pseudonyms with distinct outlooks as a form of indirect communication and asked readers to credit their words to the pseudonyms.)
 
 ## Questions
 

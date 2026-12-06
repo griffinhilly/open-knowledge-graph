@@ -29,6 +29,15 @@ status: validated
 ## Core Idea
 Jean-Paul Sartre's Being and Nothingness (1943) develops a phenomenological ontology that divides reality into two fundamental modes: being-in-itself (en-soi) — the solid, self-identical existence of things — and being-for-itself (pour-soi) — consciousness, which is defined by its capacity for negation, lack, and self-questioning. Human beings are for-itself: we are not fixed things but a perpetual "nihilation," always separating ourselves from what we are and projecting toward what we are not yet. Bad faith is Sartre's term for the self-deception by which we deny our freedom, pretending to be determined things rather than confronting our radical openness.
 
+## How It's Best Learned
+Read the waiter passage, then write your own version for a role you play, such as student or employee, noting which gestures you perform as though the role were your nature. Next, list three excuses you use, such as "that's just who I am", and rewrite each as a choice you are making. The rewrites show what bad faith hides.
+
+## Common Misconceptions
+- Bad faith means lying to other people. (It is self-deception: hiding one's own freedom from oneself, so the deceiver and the deceived are the same person.)
+- Being-in-itself and being-for-itself are Descartes' matter and mind under new names. (They are two modes of being: the self-identical being of things and the negating, self-questioning being of consciousness.)
+- "Condemned to be free" means one can do whatever one likes. (Sartre means one cannot stop choosing how to take up one's situation; the situation constrains, but its meaning and one's response are chosen.)
+- Playing a social role is itself bad faith. (Sartre's target is treating a role as a fixed essence; one can hold a role while owning it as an ongoing choice.)
+
 ## Questions
 
 ```yaml
