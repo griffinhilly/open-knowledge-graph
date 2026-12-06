@@ -1,0 +1,73 @@
+file	part	claims	wrong	action	note
+domains/philosophy/continental-philosophy/latin-american-philosophy.md	old:core	1	1	fixed	Last sentence said the region produces philosophy inseparable from the praxis of liberation: an overstated absolute (region also has scholastic, positivist, phenomenological, analytic traditions) that misconception 2 contradicts. Replaced with: Its liberation strand treats philosophy as inseparable from the historical praxis of liberation.
+domains/philosophy/continental-philosophy/latin-american-philosophy.md	how	4	0	ok	Salazar Bondy, Existe una filosofia de nuestra America? (1968); Zea's reply, filosofia sin mas (1969); Dussel Philosophy of Liberation opens with center/periphery geopolitics.
+domains/philosophy/continental-philosophy/latin-american-philosophy.md	mis	6	0	ok	Liberation philosophy as one strand, Argentina early 1970s; Leon-Portilla's reconstruction of Nahua thought; debate over whether indigenous thought counts presented as debated.
+domains/philosophy/continental-philosophy/latin-american-philosophy.md	q0	3	0	ok	Solved: key 2 (imitative philosophy as sign of dependence) is the only correct option.
+domains/philosophy/continental-philosophy/latin-american-philosophy.md	q1	3	0	ok	Solved: key 0. Dussel's exteriority of the poor/colonized to the totality.
+domains/philosophy/continental-philosophy/latin-american-philosophy.md	q2	2	0	ok	False is unambiguous as framed; explanation fair.
+domains/philosophy/continental-philosophy/latin-american-philosophy.md	q3	4	0	ok	Dussel 1492 thesis; ego conquiro before ego cogito; underside of modernity.
+domains/philosophy/continental-philosophy/latin-american-philosophy.md	ex	18	0	ok	Valladolid 1550-51, Sepulveda's use of Aristotle's natural slavery; Marti Our America (neither European nor Yankee book); Vasconcelos La raza cosmica; Quijano coloniality of power; Ecuador 2008 constitution rights of nature all correct.
+domains/philosophy/continental-philosophy/levinas-ethics-of-the-other.md	old:core	2	2	fixed	(1) 'prior to ontology and metaphysics': in Totality and Infinity metaphysics precedes ontology and the ethical relation is metaphysics, so cut 'and metaphysics'. (2) 'the Other's face makes a silent claim': Levinas says the face speaks and its manifestation is already discourse, so cut 'silent'.
+domains/philosophy/continental-philosophy/levinas-ethics-of-the-other.md	how	3	0	ok	Ethics and Infinity (Nemo interviews); TI section on the face; Kantian autonomy vs heteronomy of the face is a fair contrast.
+domains/philosophy/continental-philosophy/levinas-ethics-of-the-other.md	mis	4	0	ok	Third party as origin of justice; 'my task does not consist in constructing ethics' paraphrased without quotes.
+domains/philosophy/continental-philosophy/levinas-ethics-of-the-other.md	q0	4	0	ok	Solved: key 1. Western philosophy as reduction of the other to the same.
+domains/philosophy/continental-philosophy/levinas-ethics-of-the-other.md	q1	3	0	ok	Solved: key 2 (third party opens justice).
+domains/philosophy/continental-philosophy/levinas-ethics-of-the-other.md	q2	3	0	ok	True unambiguous.
+domains/philosophy/continental-philosophy/levinas-ethics-of-the-other.md	q3	3	0	ok	Ontology as first philosophy is a philosophy of power (TI) correct.
+domains/philosophy/continental-philosophy/levinas-ethics-of-the-other.md	ex	20	0	ok	Freiburg 1928-29 with Husserl and Heidegger; POW and family murdered in Lithuania; OB (1974) dedication; TI (1961); stranger/widow/orphan and height; face forbids murder; Descartes's idea of the infinite; Violence and Metaphysics reading hedged; saying/said, hostage, substitution.
+domains/philosophy/continental-philosophy/marcuse-one-dimensional.md	old:core	1	1	fixed	Last sentence named 'repressive desublimation' as the route to liberation; in Marcuse it is the mechanism of control (as the Core Idea's first sentences and the new sections say). Replaced with: Against this, Marcuse points to the Great Refusal: a refusal of these false satisfactions that keeps open a space for imagination and negation beyond the system.
+domains/philosophy/continental-philosophy/marcuse-one-dimensional.md	how	3	0	ok	ODM ch. 1 The New Forms of Control; ch. 3 The Conquest of the Unhappy Consciousness: Repressive Desublimation.
+domains/philosophy/continental-philosophy/marcuse-one-dimensional.md	mis	6	0	ok	Vital needs have an unqualified claim; individuals decide 'in the last analysis' only when free; rule through satisfaction rather than terror.
+domains/philosophy/continental-philosophy/marcuse-one-dimensional.md	q0	4	0	ok	Solved: key 0. Freud's sublimation contrast correct.
+domains/philosophy/continental-philosophy/marcuse-one-dimensional.md	q1	5	1	fixed	Key 1 correct. Explanation ended 'his test turns on whose interests a need serves, whatever its origin'; Marcuse's test is precisely origin in interests in repression (needs stay products of such a society however much they become one's own). Now: his test is whether a need serves interests in repression, not whether it is learned or present at birth.
+domains/philosophy/continental-philosophy/marcuse-one-dimensional.md	q2	4	0	ok	True unambiguous; outcasts, persecuted, unemployed and unemployable from ODM conclusion.
+domains/philosophy/continental-philosophy/marcuse-one-dimensional.md	q3	4	0	ok	Two dimensions of thought; operationalism (ch. 1) and linguistic analysis (ch. 7) correct.
+domains/philosophy/continental-philosophy/marcuse-one-dimensional.md	ex	20	1	fixed	'Marcuse opens with the image of a comfortable, smooth ... unfreedom': the book opens with the Introduction (atomic catastrophe); that line opens chapter 1. Now 'The first chapter opens with'. Rest checked: subtitle; false-needs list; Eros and Civilization (1955) surplus repression; critical theory 'holding no promise'; Great Refusal as protest against what is; closing Benjamin line on hope for the hopeless.
+domains/philosophy/continental-philosophy/merleau-ponty-embodiment.md	core	1	0	ok	No flag. 'lived body' consistent with sections' own body (corps propre) gloss.
+domains/philosophy/continental-philosophy/merleau-ponty-embodiment.md	how	3	0	ok	Schneider is in Part One; reflex vs idea explanations both rejected.
+domains/philosophy/continental-philosophy/merleau-ponty-embodiment.md	mis	4	0	ok	Body schema as practical grasp; own body as third term; hidden sides as horizons.
+domains/philosophy/continental-philosophy/merleau-ponty-embodiment.md	q0	4	0	ok	Solved: key 2. Handkerchief vs pointing; projection into the possible.
+domains/philosophy/continental-philosophy/merleau-ponty-embodiment.md	q1	4	0	ok	Solved: key 0. Blind man's stick, typist, organist all in PhP.
+domains/philosophy/continental-philosophy/merleau-ponty-embodiment.md	q2	3	0	ok	False unambiguous; habitual body reading of phantom limb.
+domains/philosophy/continental-philosophy/merleau-ponty-embodiment.md	q3	4	0	ok	Attention argument against empiricism and intellectualism correct.
+domains/philosophy/continental-philosophy/merleau-ponty-embodiment.md	ex	18	0	ok	PhP 1945; 'I can' before 'I think'; Schneider's war wound; touching hands, flesh in The Visible and the Invisible; influence on enactivism, Dreyfus, Young, Fanon.
+domains/philosophy/continental-philosophy/nancy-being-singular-plural.md	core	1	0	ok	No flag.
+domains/philosophy/continental-philosophy/nancy-being-singular-plural.md	how	3	0	ok	Nancy's claim that Heidegger left Mitsein undeveloped; opening essay Of Being Singular Plural.
+domains/philosophy/continental-philosophy/nancy-being-singular-plural.md	mis	4	0	ok	Exposure, finitude, critique of fusion; community as unworkable (desoeuvree).
+domains/philosophy/continental-philosophy/nancy-being-singular-plural.md	q0	3	0	ok	Solved: key 1.
+domains/philosophy/continental-philosophy/nancy-being-singular-plural.md	q1	4	0	ok	Solved: key 0. Immanentism and totalitarianism in The Inoperative Community.
+domains/philosophy/continental-philosophy/nancy-being-singular-plural.md	q2	3	0	ok	False unambiguous; lost community as retrospective myth.
+domains/philosophy/continental-philosophy/nancy-being-singular-plural.md	q3	4	0	ok	Presented as Nancy's reading of Heidegger; fair.
+domains/philosophy/continental-philosophy/nancy-being-singular-plural.md	ex	15	0	ok	Three words without fixed syntax; compearance (comparution); partage; communism as practiced; Blanchot's The Unavowable Community answered Nancy's essay.
+domains/philosophy/continental-philosophy/phenomenology-of-race.md	core	1	0	ok	Flagged Wynter and Marriott as 'Black phenomenologists': a stretch (Wynter on sociogeny, Marriott on Fanon and psychoanalysis) but not certainly wrong, since both work in Fanon's phenomenological line. Left.
+domains/philosophy/continental-philosophy/phenomenology-of-race.md	how	4	0	ok	BSWM ch. 5 is The Lived Experience of the Black Man; historico-racial schema beneath the body schema; Yancy elevator in Black Bodies, White Gazes.
+domains/philosophy/continental-philosophy/phenomenology-of-race.md	mis	5	0	ok	Ahmed and Yancy on whiteness; Fanon's historico-racial and racial epidermal schemas.
+domains/philosophy/continental-philosophy/phenomenology-of-race.md	q0	4	0	ok	Solved: key 3.
+domains/philosophy/continental-philosophy/phenomenology-of-race.md	q1	3	0	ok	Solved: key 2. Ahmed, A Phenomenology of Whiteness (orientation).
+domains/philosophy/continental-philosophy/phenomenology-of-race.md	q2	4	0	ok	True unambiguous; Yancy on white antiracists ambushed; Al-Saji, A Phenomenology of Hesitation.
+domains/philosophy/continental-philosophy/phenomenology-of-race.md	q3	3	0	ok	Model answer fair.
+domains/philosophy/continental-philosophy/phenomenology-of-race.md	ex	16	0	ok	BSWM 1952 and both chapter-title translations; Gordon, Bad Faith and Antiblack Racism; Alcoff, Visible Identities; Yancy; Al-Saji; Ahmed.
+domains/philosophy/continental-philosophy/postcolonial-philosophy.md	core	1	0	ok	No flag.
+domains/philosophy/continental-philosophy/postcolonial-philosophy.md	how	4	0	ok	Said's Introduction uses Foucault's discourse but insists on the imprint of individual writers; Spivak's critique of Foucault and Deleuze.
+domains/philosophy/continental-philosophy/postcolonial-philosophy.md	mis	6	0	ok	Chakrabarty 'indispensable and inadequate' paraphrase without quotes; Said's Orientalism; Spivak on representation.
+domains/philosophy/continental-philosophy/postcolonial-philosophy.md	q0	4	0	ok	Solved: key 3.
+domains/philosophy/continental-philosophy/postcolonial-philosophy.md	q1	4	0	ok	Solved: key 1. Transparency of intellectuals; speaking for vs portraying (Vertretung/Darstellung).
+domains/philosophy/continental-philosophy/postcolonial-philosophy.md	q2	4	0	ok	True unambiguous; waiting room of history is Chakrabarty's phrase.
+domains/philosophy/continental-philosophy/postcolonial-philosophy.md	q3	3	0	ok	Pitfalls of National Consciousness; bourgeoisie as intermediary for foreign capital.
+domains/philosophy/continental-philosophy/postcolonial-philosophy.md	ex	18	0	ok	Orientalism 1978; compartmentalized colonial world; Cesaire on colonization decivilizing the colonizer; Spivak's epistemic violence; Wiredu's conceptual decolonization; Ahmad and Chibber's Marxist critique, with defenders' reply.
+domains/philosophy/continental-philosophy/ricoeur-hermeneutics-narrative.md	core	1	0	ok	Flagged 'Ricoeur develops a hermeneutic circle' can read as if he originated it; not false, since he does work out his own version (and the arc). Left.
+domains/philosophy/continental-philosophy/ricoeur-hermeneutics-narrative.md	how	4	0	ok	TN1 opens with Augustine Confessions XI then Aristotle's Poetics; mimesis 1-3; Ricoeur links refiguration to Gadamer's fusion of horizons.
+domains/philosophy/continental-philosophy/ricoeur-hermeneutics-narrative.md	mis	4	0	ok	Prenarrative structure; explain more to understand better; distanciation and world in front of the text.
+domains/philosophy/continental-philosophy/ricoeur-hermeneutics-narrative.md	q0	4	0	ok	Solved: key 1. Synthesis of the heterogeneous.
+domains/philosophy/continental-philosophy/ricoeur-hermeneutics-narrative.md	q1	5	0	ok	Solved: key 3. Interpretation as recollection of meaning vs as exercise of suspicion; double motivation; second naivety.
+domains/philosophy/continental-philosophy/ricoeur-hermeneutics-narrative.md	q2	3	0	ok	False unambiguous.
+domains/philosophy/continental-philosophy/ricoeur-hermeneutics-narrative.md	q3	5	0	ok	Ricoeur's reading of the title Truth and Method; hermeneutics and the critique of ideology.
+domains/philosophy/continental-philosophy/ricoeur-hermeneutics-narrative.md	ex	18	0	ok	Detour/long route; The Model of the Text; Freud and Philosophy (1965) three masters of suspicion; TN 1983-85; distentio animi; discordant concordance; history and fiction interweave.
+domains/philosophy/continental-philosophy/zizek-ideology-enjoyment.md	old:core	2	2	fixed	(1) Glossed 'surplus enjoyment' as 'jouissance'; surplus-enjoyment (plus-de-jouir) is a distinct Lacanian term. Now: enjoyment (Lacan's jouissance). (2) Credited 'authentic' desire to Lacan in quotes; not Lacan's term. Now: working through unconscious attachments at the level of fantasy, which Lacan calls traversing the fantasy. Prerequisite issue (frankfurt-school-critical-theory resolves to the social-sciences topic, not -continental) recorded only; not touched.
+domains/philosophy/continental-philosophy/zizek-ideology-enjoyment.md	how	3	0	ok	Sublime Object ch. 1 (How Did Marx Invent the Symptom?) holds the cynicism discussion.
+domains/philosophy/continental-philosophy/zizek-ideology-enjoyment.md	mis	4	0	ok	Jouissance mixes pleasure and pain; superego as imperative to enjoy (Lacan, Seminar XX).
+domains/philosophy/continental-philosophy/zizek-ideology-enjoyment.md	q0	3	0	ok	Solved: key 3. Sloterdijk's cynic formula.
+domains/philosophy/continental-philosophy/zizek-ideology-enjoyment.md	q1	3	0	ok	Solved: key 2.
+domains/philosophy/continental-philosophy/zizek-ideology-enjoyment.md	q2	3	0	ok	True unambiguous; antagonism and the anti-Semitic figure of the Jew.
+domains/philosophy/continental-philosophy/zizek-ideology-enjoyment.md	q3	3	0	ok	Traversing the fantasy is Lacan's phrase (Seminar XI).
+domains/philosophy/continental-philosophy/zizek-ideology-enjoyment.md	ex	16	0	ok	Commodity fetishism; Marx's 'they do not know it, but they do it'; Sublime Object 1989; Althusser's Pascal; theft of enjoyment; superego command.

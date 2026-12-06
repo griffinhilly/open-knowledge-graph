@@ -24,49 +24,55 @@ status: validated
 Phenomenology of race applies phenomenological methods to examine how race is lived and experienced. Against race as merely biological category or social construct, phenomenological analysis explores how race structures lived experience, embodiment, and world-disclosure. Black phenomenologists (Frantz Fanon, David Marriott, Sylvia Wynter) describe how racialization affects how one inhabits one's body and encounters the world. Racial oppression isn't merely external constraint but shapes one's fundamental way of being-in-the-world. The black body is exposed to a particular form of visibility that objectifies and endangers. This phenomenological account shows how race operates at the level of lived experience and bodily existence, not just ideology or identity. The field explores how racialization intersects with gender, sexuality, and class, and how liberation involves transformation of lived experience.
 
 ## How It's Best Learned
-Engage with concrete cases and real-world scenarios in this domain. Read primary sources and case studies that illustrate the tensions between ethical frameworks and practical constraints. Discussion with peers working in or affected by the field helps clarify stakes and challenges.
+Read Merleau-Ponty's account of the body schema, then the fifth chapter of Fanon's Black Skin, White Masks, where a child's frightened cry fixes Fanon under a racial gaze. Ask what Fanon says lies beneath the body schema. Then read George Yancy's account of a white woman clutching her purse as he enters an elevator, and describe the scene from each side.
 
 ## Common Misconceptions
-- Applied ethics is just applying pre-existing rules; it actually requires developing new frameworks and refining existing ones.
-- Applied ethics is merely professional advice; it is genuine philosophical inquiry addressing novel moral problems.
+- If race is socially constructed, it is not real in experience. (Most phenomenologists of race reject biological race, yet they show that racialization shapes how bodies are seen and met and how they move through space.)
+- Phenomenology of race studies only the experience of people racialized as nonwhite. (Writers such as Sara Ahmed and George Yancy also analyze whiteness, as a habitual orientation and a way of seeing that those who share it often fail to notice.)
+- Fanon applies Merleau-Ponty's body schema to Black experience without changing it. (Fanon argues that beneath the body schema lies a historico-racial schema that others wove out of stories and stereotypes, and that it can break the body schema apart.)
 
 ## Questions
 
 ```yaml
-- question: "Which of the following best characterizes the main tension in Phenomenology of Race & Racialization?"
+- question: "In Black Skin, White Masks, a white child's frightened cry at the sight of Fanon disrupts his sense of his own body. What does this scene show about the body schema?"
   type: multiple-choice
   options:
-    - "Balancing individual autonomy with collective welfare"
-    - "Determining which ethical framework applies in this domain"
-    - "Navigating between competing moral principles and practical constraints"
-    - "Establishing universal rules versus context-dependent decisions"
-  answer: 2
-  explanation: "Most advanced ethics topics involve navigating competing principles and practical constraints. The correct answer identifies this structural tension."
+    - "The body schema is a private achievement that others' perceptions cannot touch"
+    - "Racism affects only beliefs about bodies and leaves bodily experience intact"
+    - "Fanon misread the situation, and a calmer look would have restored his ease"
+    - "Others' racializing gaze, with its history, can enter and fracture one's lived body"
+  answer: 3
+  explanation: "Fanon describes his corporeal schema crumbling under the gaze and giving way to a racial epidermal schema. Beneath the body schema he finds a historico-racial schema woven by others out of stories and stereotypes. The scene shows that racialization enters bodily existence itself, which is why the private-achievement and belief-only readings fail."
 
-- question: "The field of phenomenology of race & racialization emerged primarily because existing ethical frameworks proved insufficient for addressing novel dilemmas."
+- question: "Sara Ahmed's phenomenology of whiteness describes whiteness as:"
+  type: multiple-choice
+  options:
+    - "A biological trait that fixes how each person perceives the surrounding world"
+    - "An attitude found only in individuals who hold conscious racial prejudice"
+    - "An orientation built into habits and spaces that some bodies move through with ease"
+    - "A legal category that plays no real part in people's everyday experience"
+  answer: 2
+  explanation: "Ahmed treats whiteness as an orientation: institutions and spaces take shape around some bodies, which then move through them without being stopped, while other bodies stand out. This makes whiteness a matter of habit and space as well as of individual attitudes, and it often goes unnoticed by those for whom the world is arranged."
+
+- question: "Phenomenologists of race argue that racializing perception can work through habit and bodily response even in people who sincerely reject racist beliefs."
   type: true-false
   answer: true
-  explanation: "Applied ethics domains typically develop in response to novel technological or social challenges that don't fit neatly into traditional ethical categories."
+  explanation: "Because perception and habit are bodily and largely prereflective, they can carry racial meanings that explicit belief does not control. George Yancy describes white antiracists being ambushed by responses they reject, and Alia Al-Saji analyzes racializing habits of seeing and how hesitation might interrupt them."
 
-- question: "What is the relationship between phenomenology of race & racialization and foundational ethical theories like utilitarianism and deontology?"
+- question: "What does George Yancy's elevator example show about racialization as a lived phenomenon?"
   type: short-answer
-  answer: "Phenomenology of Race & Racialization applies foundational ethical theories to specific contexts, but also reveals tensions and limitations in those theories when applied to complex real-world scenarios."
-  explanation: "This relationship is bidirectional: foundational theories guide applied ethics, while applied ethics often reveals problems requiring theoretical refinement."
-
-- question: "How do differences in moral frameworks (consequentialist vs. deontological) lead to different conclusions in phenomenology of race & racialization?"
-  type: short-answer
-  answer: "Consequentialist approaches focus on outcomes and consequences, while deontological approaches emphasize duties and rights. In applied contexts, these frameworks often yield different practical recommendations."
-  explanation: "Understanding how frameworks diverge in applied settings helps clarify what assumptions drive different ethical conclusions."
+  answer: "When Yancy enters an elevator and a white woman clutches her purse, her gesture expresses a perception of his body as a threat before any reasoning. He experiences his body returned to him as dangerous, a meaning he did not choose. Racialization works through perception and bodily response on both sides, as well as through explicit beliefs."
+  explanation: "The example carries Fanon's analysis of the racial gaze into an ordinary scene. The woman need not hold explicit racist views for the gesture to carry a racial meaning. Yancy describes how the white gaze distorts his body for him, which is the kind of lived effect phenomenology is suited to describe."
 ```
 
 ## Explainer
 
-Phenomenology of Race & Racialization brings together ethical theory and practice in a domain where novel challenges require careful reasoning. Unlike foundational ethics, which establishes abstract principles (utilitarianism, deontology, virtue ethics), applied ethics asks how these principles guide action in specific contexts.
+Phenomenology describes experience from the first-person point of view, as Husserl taught, and Merleau-Ponty showed that this point of view belongs to a body moving in a world of tasks and meanings. The phenomenology of race asks what happens to that lived body when it is racialized. Most writers in the field reject biological race. They argue that race is still real in experience: it shapes how bodies are seen, how they are met and how they move through space.
 
-The field emerged because technological change, social complexity, and genuine uncertainty create situations where ethical frameworks don't automatically yield clear answers. For example, traditional ethical theory didn't specifically address questions about genetic modification, autonomous weapons, or algorithm bias—yet these issues demand careful moral reasoning.
+The founding text is Frantz Fanon's Black Skin, White Masks (1952), especially the chapter now translated as "The Lived Experience of the Black Man" and earlier as "The Fact of Blackness". Fanon describes a white child crying out in fear at the sight of him. In that moment he finds himself fixed by a gaze that makes him an object. He takes up the idea of a corporeal schema, the practical sense by which one moves among things. Beneath it, he says, lies a historico-racial schema that others had woven out of stories, stereotypes and images. Under the gaze his body schema breaks apart, and his body returns to him as something seen from outside.
 
-A key challenge in applied ethics is that competing frameworks often yield different practical conclusions. A utilitarian might endorse an action that maximizes overall welfare but harms individuals; a deontologist might reject that same action because it violates individual rights. In real-world contexts, decision-makers must navigate these competing frameworks while under time pressure and uncertainty.
+Later writers develop this account. Lewis Gordon reads anti-Black racism through Sartre's idea of bad faith, a lie to oneself that denies the full humanity of others. Linda Martín Alcoff argues that race is a visible identity, sustained by learned practices of perception that sort bodies by their features. George Yancy describes entering an elevator where a white woman clutches her purse: her gesture expresses a perception of his body as a threat, and it returns to him a meaning he did not choose. Alia Al-Saji studies racializing habits of seeing and how hesitation might interrupt them.
 
-Most applied ethics also involves institutional, legal, and professional contexts that add layers of complexity. Medical ethics isn't just about what's morally right—it involves legal requirements (like informed consent), professional codes of conduct, and resource constraints. Environmental ethics isn't just about what we owe nature—it involves economic incentives, political institutions, and scientific uncertainty.
+Whiteness is a topic too. Sara Ahmed describes it as an orientation. Spaces and institutions take shape around some bodies, which then move through them with ease, while other bodies are stopped and made to stand out. Whiteness tends to go unnoticed by those for whom the world is arranged.
 
-Finally, applied ethics is inherently reflective. As practitioners grapple with specific cases, they often discover limitations in existing frameworks or generate new insights about fundamental principles. This feedback between practice and theory is what makes applied ethics a driving force in ongoing moral philosophy.
+The field also asks how race intersects with gender, sexuality and class, since no body is racialized in isolation, and what liberation means at the level of lived experience. If racism lives in habits and perception, changing laws and beliefs is needed but may not be enough. Habits of seeing and moving must change too, along with the spaces that shape them.
