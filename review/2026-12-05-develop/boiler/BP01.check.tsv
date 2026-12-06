@@ -1,0 +1,64 @@
+file	part	claims	wrong	action	note
+domains/philosophy/applied-ethics/ai-ethics-foundations.md	how	2	0	ok	Case trace and rights framing; Rights-Based Ethics title matches prereq.
+domains/philosophy/applied-ethics/ai-ethics-foundations.md	mis	5	0	ok	Proxy variables, code vs explanation, AI not a blame-bearer; all real confusions, corrections true.
+domains/philosophy/applied-ethics/ai-ethics-foundations.md	q0	4	0	ok	Solved: key 1 (proxy) is the only right option; explanation agrees.
+domains/philosophy/applied-ethics/ai-ethics-foundations.md	q1	3	0	ok	Solved: key 0 (accountability); case gives no grounds for the other three.
+domains/philosophy/applied-ethics/ai-ethics-foundations.md	q2	3	0	ok	False is unambiguous.
+domains/philosophy/applied-ethics/ai-ethics-foundations.md	q3	2	0	ok	Model answer sound.
+domains/philosophy/applied-ethics/ai-ethics-foundations.md	ex	14	0	ok	Four issues match Core Idea; explainability and responsibility-gap debates presented as contested. No attributions.
+domains/philosophy/applied-ethics/algorithmic-fairness-ethics.md	how	5	0	ok	Arithmetic checked: A flags 40+5=45, PPV 40/45=88.9%; B flags 16+8=24, PPV 16/24=66.7%; TPR 80% and FPR 10% in both, so equalized odds holds. COMPAS sides did use different criteria.
+domains/philosophy/applied-ethics/algorithmic-fairness-ethics.md	mis	5	0	ok	Base-rate conflict stated with both conditions (differing base rates, imperfect prediction); proxies; equal accuracy vs unequal FPR/FNR.
+domains/philosophy/applied-ethics/algorithmic-fairness-ethics.md	q0	5	0	ok	Solved: 30%/30% selection = statistical parity; TPR 80 vs 60 fails equal opportunity and equalized odds. Scenario is internally consistent (e.g. base rates 30% and 40%). Key 2 right.
+domains/philosophy/applied-ethics/algorithmic-fairness-ethics.md	q1	3	1	fixed	Explanation credited both papers with 'calibration within groups vs equal FPR and FNR'. Exact results: Chouldechova (2017), binary prediction: equal PPV (predictive parity) plus differing base rates means FPR and FNR cannot both be equal. Kleinberg, Mullainathan and Raghavan: calibration within groups, balance for the positive class and balance for the negative class (equal average score among those with / without the outcome) cannot all hold unless base rates are equal or prediction is perfect. Rewrote explanation to say this. Keyed option kept: it is the standard summary and holds for yes-or-no predictions; the other three options are plainly false.
+domains/philosophy/applied-ethics/algorithmic-fairness-ethics.md	q2	3	0	ok	True is unambiguous.
+domains/philosophy/applied-ethics/algorithmic-fairness-ethics.md	q3	4	1	fixed	Model answer said equal FPRs 'protect people who would not reoffend from being wrongly detained'; equal FPRs only equalize that risk across groups. Now: same chance of being wrongly flagged in every group.
+domains/philosophy/applied-ethics/algorithmic-fairness-ethics.md	ex	15	1	fixed	Old sentence: 'a calibrated score will then have unequal false positive or false negative rates', credited to both papers. Overstated: a calibrated score thresholded at one cutoff can have equal FPR and FNR across groups with different base rates (constructed a case: A scores {0.9,0.1} half each; B 0.08 at 0.9, 0.18 at 0.6, 0.2 at 0.1, 0.54 at 0; cutoff 0.5 gives TPR 0.9 and FPR 0.1 in both). Replaced with the two exact results (Chouldechova for binary/PPV, Kleinberg et al. for scores/average-score balance). COMPAS: ProPublica finding on non-reoffenders and Northpointe's equal-predictiveness reply both correct. Explainer about 446 words.
+domains/philosophy/applied-ethics/animal-rights-moral-status.md	how	3	0	ok	'All Animals Are Equal' is chapter 1 of Animal Liberation; Regan's subject-of-a-life view correct.
+domains/philosophy/applied-ethics/animal-rights-moral-status.md	mis	5	0	ok	Equal consideration of equal interests (Singer), not-merely-a-resource (Regan), individualist vs holistic conflict (cf. Callicott, Regan's 'environmental fascism' charge).
+domains/philosophy/applied-ethics/animal-rights-moral-status.md	q0	3	0	ok	Solved: key 3 right; intelligence distractor plausible but not the sentience-view answer.
+domains/philosophy/applied-ethics/animal-rights-moral-status.md	q1	3	0	ok	Solved: key 1 right; inherent-value option correctly tied to Regan.
+domains/philosophy/applied-ethics/animal-rights-moral-status.md	q2	3	0	ok	False is right: Regan's rights view is abolitionist about harmful research regardless of benefit.
+domains/philosophy/applied-ethics/animal-rights-moral-status.md	q3	3	0	ok	Model answer sound.
+domains/philosophy/applied-ethics/animal-rights-moral-status.md	ex	14	0	fixed	Precision only: 'Singer, writing as a utilitarian' changed to 'Singer, a utilitarian'; Singer holds that the Animal Liberation case does not depend on utilitarianism. 'Speciesism' text says Singer called it that, not that he coined it (Ryder did): ok. Singer/Regan split on experimentation correct.
+domains/philosophy/applied-ethics/autonomous-weapons-ethics.md	how	2	0	ok	Distinction and proportionality are jus in bello conditions.
+domains/philosophy/applied-ethics/autonomous-weapons-ethics.md	mis	4	0	ok	Meaningful human control is the real term of art in the CCW debate.
+domains/philosophy/applied-ethics/autonomous-weapons-ethics.md	q0	4	0	ok	Solved: key 2. Sparrow (2007, Killer Robots) is the right attribution for the AWS responsibility argument; 'responsibility gap' (Matthias 2004) is not credited to Sparrow as coiner, text says 'often called'.
+domains/philosophy/applied-ethics/autonomous-weapons-ethics.md	q1	4	0	ok	Solved: key 0. Arkin argued robots may act more ethically than soldiers since they lack fear, anger, revenge and self-preservation pressure: correct.
+domains/philosophy/applied-ethics/autonomous-weapons-ethics.md	q2	2	0	ok	True is unambiguous; matches DoD 3000.09, which classes operator-selected fire-and-forget munitions as semi-autonomous.
+domains/philosophy/applied-ethics/autonomous-weapons-ethics.md	q3	3	0	ok	Automation bias is the correct term.
+domains/philosophy/applied-ethics/autonomous-weapons-ethics.md	ex	14	0	ok	Definition (select and engage without further human intervention) matches DoD/ICRC usage; Sparrow paraphrase faithful; dignity and MHC presented as contested.
+domains/philosophy/applied-ethics/bioethics-foundations.md	how	3	0	ok	Belmont is short and has three principles.
+domains/philosophy/applied-ethics/bioethics-foundations.md	mis	5	0	ok	Beauchamp and Childress: prima facie principles, specification and balancing, no fixed ranking. Paternalism framing fine for competent adults.
+domains/philosophy/applied-ethics/bioethics-foundations.md	q0	3	0	ok	Solved: key 3 (autonomy vs beneficence).
+domains/philosophy/applied-ethics/bioethics-foundations.md	q1	5	0	ok	Solved: key 1. Belmont's justice section itself cites Tuskegee's use of disadvantaged rural Black men for a disease not confined to that population; Belmont folds 'do no harm' into beneficence.
+domains/philosophy/applied-ethics/bioethics-foundations.md	q2	2	0	ok	False is unambiguous.
+domains/philosophy/applied-ethics/bioethics-foundations.md	q3	3	0	ok	Model answer sound.
+domains/philosophy/applied-ethics/bioethics-foundations.md	ex	16	0	ok	Doctors' Trial produced the Nuremberg Code, first principle voluntary consent; Tuskegee withheld treatment after penicillin became standard; Belmont three vs B&C four kept distinct; casuistry and care ethics as rival approaches.
+domains/philosophy/applied-ethics/business-ethics-corporate-responsibility.md	how	3	0	ok	Friedman's 1970 NYT Magazine essay; Freeman stakeholder theory.
+domains/philosophy/applied-ethics/business-ethics-corporate-responsibility.md	mis	4	0	ok	Friedman's 'rules of the game': law, ethical custom, open and free competition without deception or fraud. Correct paraphrase.
+domains/philosophy/applied-ethics/business-ethics-corporate-responsibility.md	q0	4	0	ok	Solved: key 0; Friedman's executive-as-employee and 'imposing taxes and deciding how proceeds are spent' argument.
+domains/philosophy/applied-ethics/business-ethics-corporate-responsibility.md	q1	3	0	ok	Solved: key 2.
+domains/philosophy/applied-ethics/business-ethics-corporate-responsibility.md	q2	2	0	ok	True is unambiguous.
+domains/philosophy/applied-ethics/business-ethics-corporate-responsibility.md	q3	3	0	ok	Model answer sound; debate presented as open.
+domains/philosophy/applied-ethics/business-ethics-corporate-responsibility.md	ex	14	0	ok	Consequentialist argument for shareholder theory not pinned on Friedman: ok. 'Neither theory has won' keeps it contested.
+domains/philosophy/applied-ethics/climate-ethics.md	how	2	0	ok	Three burden-sharing principles standard (Caney, Page); Gardiner's perfect moral storm.
+domains/philosophy/applied-ethics/climate-ethics.md	mis	5	0	ok	Shue's subsistence vs luxury emissions correct; individual-obligation question presented as debated.
+domains/philosophy/applied-ethics/climate-ethics.md	q0	4	0	ok	Solved: key 1 (beneficiary pays).
+domains/philosophy/applied-ethics/climate-ethics.md	q1	3	0	ok	Solved: key 3. Gardiner's storms: global, intergenerational, theoretical; distractors map to the other two.
+domains/philosophy/applied-ethics/climate-ethics.md	q2	2	0	ok	False is unambiguous.
+domains/philosophy/applied-ethics/climate-ethics.md	q3	3	1	fixed	Explanation said Sinnott-Armstrong argued joyguzzling 'is not wrong'. His 2005 essay concludes cautiously that the moral principles he examines fail to show it wrong (to my recollection: we cannot claim to know it is wrong). Rewrote to that; true under either reading. Political-obligation half correct.
+domains/philosophy/applied-ethics/climate-ethics.md	ex	16	1	fixed	Same Sinnott-Armstrong overstatement; same fix. CO2 persistence, early industrializers' share, polluter-pays objections (ignorance, dead emitters), non-identity, discounting all ok.
+domains/philosophy/applied-ethics/consent-and-coercion.md	how	2	0	ok	Nozick's baseline test (Coercion, 1969).
+domains/philosophy/applied-ethics/consent-and-coercion.md	mis	5	0	ok	Coercive-offer question presented as debated.
+domains/philosophy/applied-ethics/consent-and-coercion.md	q0	3	0	ok	Solved: key 0; 'removes all choice' distractor correctly rejected.
+domains/philosophy/applied-ethics/consent-and-coercion.md	q1	4	0	ok	Solved: key 2 (undue inducement); its seriousness noted as debated.
+domains/philosophy/applied-ethics/consent-and-coercion.md	q2	3	0	ok	True; Wertheimer (Coercion 1987, Exploitation 1996) draws the exploitation/coercion distinction.
+domains/philosophy/applied-ethics/consent-and-coercion.md	q3	3	0	ok	Model answer sound; contested.
+domains/philosophy/applied-ethics/consent-and-coercion.md	ex	14	0	ok	Boat case: offer vs predicted baseline, threat vs moralized baseline: correct. Wertheimer's two-pronged moralized account stated right. Manipulation hedged 'on one common account'.
+domains/philosophy/applied-ethics/digital-ethics-social-media.md	how	2	0	ok	Privacy Ethics & Surveillance title matches prereq.
+domains/philosophy/applied-ethics/digital-ethics-social-media.md	mis	5	0	ok	First Amendment binds government, not private platforms; addiction label debated without contradicting Core Idea.
+domains/philosophy/applied-ethics/digital-ethics-social-media.md	q0	4	0	ok	Solved: key 2.
+domains/philosophy/applied-ethics/digital-ethics-social-media.md	q1	4	0	ok	Solved: key 0.
+domains/philosophy/applied-ethics/digital-ethics-social-media.md	q2	2	0	ok	False is unambiguous.
+domains/philosophy/applied-ethics/digital-ethics-social-media.md	q3	3	0	ok	Model answer sound; effect size flagged as debated.
+domains/philosophy/applied-ethics/digital-ethics-social-media.md	ex	14	0	ok	Section 230(c)(1) publisher treatment and (c)(2) good-faith removal both described right; Mill's harm principle used as one option, not a verdict.

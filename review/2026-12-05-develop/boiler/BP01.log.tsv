@@ -1,0 +1,10 @@
+file	done	core_idea_flag	note
+domains/philosophy/applied-ethics/ai-ethics-foundations.md	done	none	Four sections rebuilt around the Core Idea's four issues (bias, explainability, accountability, power). Content overlaps ethics/technology-ethics; possible near-duplicate pair.
+domains/philosophy/applied-ethics/algorithmic-fairness-ethics.md	done	none	How section has a worked example (selection 45 vs 24, precision 89% vs 67%; arithmetic checked). Names Kleinberg et al., Chouldechova, ProPublica/COMPAS without dates or figures.
+domains/philosophy/applied-ethics/animal-rights-moral-status.md	done	none	Framed against the environmental-ethics prereq (individualist vs holistic). Overlaps ethics/animal-ethics (Singer/Regan); possible near-duplicate pair.
+domains/philosophy/applied-ethics/autonomous-weapons-ethics.md	done	none	Attributions: Arkin (machines may follow laws of war better), Sparrow (responsibility premise). Term "responsibility gap" not attributed to Sparrow as coiner.
+domains/philosophy/applied-ethics/bioethics-foundations.md	done	none	Core Idea's principle list blends Belmont (respect for persons) with Beauchamp-Childress (non-maleficence); not an error, and the Explainer separates the two lists.
+domains/philosophy/applied-ethics/business-ethics-corporate-responsibility.md	done	none	Friedman 1970 essay paraphrased (law, ethical custom, no deception or fraud); no direct quotations.
+domains/philosophy/applied-ethics/climate-ethics.md	done	none	Polluter/beneficiary/ability-to-pay, Shue subsistence vs luxury, Gardiner perfect moral storm, Sinnott-Armstrong; individual-obligation question presented as open.
+domains/philosophy/applied-ethics/consent-and-coercion.md	done	none	Nozick baseline test and Wertheimer moralized account; whether offers or poverty can coerce presented as contested.
+domains/philosophy/applied-ethics/digital-ethics-social-media.md	done	none	Core Idea says "addiction"; sections say the clinical label is debated without contradicting the concern. Section 230 described with "generally".

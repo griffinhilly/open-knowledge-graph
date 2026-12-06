@@ -1,0 +1,782 @@
+diff --git a/domains/philosophy/applied-ethics/ai-ethics-foundations.md b/domains/philosophy/applied-ethics/ai-ethics-foundations.md
+index e4172666b..cfe83d88a 100644
+--- a/domains/philosophy/applied-ethics/ai-ethics-foundations.md
++++ b/domains/philosophy/applied-ethics/ai-ethics-foundations.md
+@@ -24,49 +24,57 @@ status: validated
+ AI ethics applies ethical reasoning to the design, deployment, and governance of artificial intelligence systems. Core issues include algorithmic bias and discrimination, transparency and explainability (whether humans can understand AI decisions), accountability (who is responsible when AI harms), and the concentration of power in AI-developing organizations.
+ 
+ ## How It's Best Learned
+-Engage with concrete cases and real-world scenarios in this domain. Read primary sources and case studies that illustrate the tensions between ethical frameworks and practical constraints. Discussion with peers working in or affected by the field helps clarify stakes and challenges.
++Take one deployed system, such as a résumé-screening or loan-approval model, and trace it through four questions: what data trained it, can a rejected person learn why, who answers when it errs, and who decided it should exist. Then ask which of these concerns Rights-Based Ethics frames well, such as a right against discrimination, and which it leaves out.
+ 
+ ## Common Misconceptions
+-- Applied ethics is just applying pre-existing rules; it actually requires developing new frameworks and refining existing ones.
+-- Applied ethics is merely professional advice; it is genuine philosophical inquiry addressing novel moral problems.
++- An AI system that never takes race or sex as an input cannot discriminate by race or sex. (Other inputs, such as postcode or gaps in work history, can stand in for protected attributes, so a model can reproduce group disparities it was never told about.)
++- Publishing a model's code makes it transparent. (Code and parameters rarely tell an affected person why a particular decision went against them; explainability concerns whether the reasons for a decision can be made understandable to the people it affects.)
++- When an AI system causes harm, either the machine is to blame or no one is. (Most ethicists do not treat current AI systems as agents that can bear blame. The open question is how to share responsibility among the people who build, sell, deploy and use a system when none of them intended the harm.)
+ 
+ ## Questions
+ 
+ ```yaml
+-- question: "Which of the following best characterizes the main tension in AI Ethics: Foundations?"
++- question: "A bank's credit model does not use race as an input, yet an audit finds it approves far fewer applicants from some largely minority neighborhoods. Which explanation best fits how algorithmic bias usually arises?"
+   type: multiple-choice
+   options:
+-    - "Balancing individual autonomy with collective welfare"
+-    - "Determining which ethical framework applies in this domain"
+-    - "Navigating between competing moral principles and practical constraints"
+-    - "Establishing universal rules versus context-dependent decisions"
+-  answer: 2
+-  explanation: "Most advanced ethics topics involve navigating competing principles and practical constraints. The correct answer identifies this structural tension."
+-
+-- question: "The field of ai ethics: foundations emerged primarily because existing ethical frameworks proved insufficient for addressing novel dilemmas."
+-  type: true-false
+-  answer: true
+-  explanation: "Applied ethics domains typically develop in response to novel technological or social challenges that don't fit neatly into traditional ethical categories."
++    - "Someone must have programmed the model to discriminate on purpose, since nothing else could produce the gap"
++    - "Inputs such as postcode can act as proxies for race, so the model can learn historical disparities without seeing race"
++    - "The gap shows the applicants are less creditworthy, because a model that never sees race must be neutral"
++    - "Bias of this kind appears only when the training data set is too small for the model to be accurate"
++  answer: 1
++  explanation: "Learned models pick up whatever patterns in past data predict the target. If past lending disadvantaged certain neighborhoods, and postcode correlates with race, the model can reproduce that disparity without any intent and without race as an input. A larger data set would not fix this, since it would contain the same historical pattern, and leaving race out of the inputs does not make the model neutral."
+ 
+-- question: "What is the relationship between ai ethics: foundations and foundational ethical theories like utilitarianism and deontology?"
+-  type: short-answer
+-  answer: "AI Ethics: Foundations applies foundational ethical theories to specific contexts, but also reveals tensions and limitations in those theories when applied to complex real-world scenarios."
+-  explanation: "This relationship is bidirectional: foundational theories guide applied ethics, while applied ethics often reveals problems requiring theoretical refinement."
++- question: "A hospital uses a vendor's diagnostic AI, and it misses a tumor a radiologist would likely have caught. The vendor says the hospital chose how to use the tool; the hospital says it relied on the vendor's testing. Which core issue does this case most directly raise?"
++  type: multiple-choice
++  options:
++    - "Accountability: responsibility for the harm is spread across parties who each point to another"
++    - "Concentration of power: a few firms control the most capable AI systems and the data behind them"
++    - "Explainability: the system cannot show which features of the image drove its output"
++    - "Bias: the system performs worse for one demographic group than for others"
++  answer: 0
++  explanation: "The case is built around the question of who answers for the harm. Each party has a plausible reason to deny responsibility, which is the accountability problem. Nothing in the case says the system was opaque to its users, favored some groups over others, or that the vendor dominates the market, so those issues are not what the case raises."
+ 
+-- question: "How do differences in moral frameworks (consequentialist vs. deontological) lead to different conclusions in ai ethics: foundations?"
++- question: "Publishing the source code of a complex AI model is enough to meet the demand for explainability, because anyone affected can then inspect how a decision was made."
++  type: true-false
++  answer: false
++  explanation: "Explainability asks whether the people affected can understand the reasons for a particular decision. For a large learned model, the code and even the learned parameters rarely yield such reasons. A person refused a loan needs to know which factors counted against them and what could change the outcome, which raw code does not tell them."
++
++- question: "Why might the concentration of AI development in a few organizations be an ethical concern even if each of their systems is accurate and unbiased?"
+   type: short-answer
+-  answer: "Consequentialist approaches focus on outcomes and consequences, while deontological approaches emphasize duties and rights. In applied contexts, these frameworks often yield different practical recommendations."
+-  explanation: "Understanding how frameworks diverge in applied settings helps clarify what assumptions drive different ethical conclusions."
++  answer: "Because those organizations gain the power to decide which systems are built, for what purposes and under what rules, and those decisions affect many people who have no say in them. The accuracy and fairness of each system do not answer who sets that agenda or how it can be checked."
++  explanation: "This concern is about legitimacy and control, a structural issue above the performance of any single system. It links AI ethics to political questions about how power over shared institutions should be held to account."
+ ```
+ 
+ ## Explainer
+ 
+-AI Ethics: Foundations brings together ethical theory and practice in a domain where novel challenges require careful reasoning. Unlike foundational ethics, which establishes abstract principles (utilitarianism, deontology, virtue ethics), applied ethics asks how these principles guide action in specific contexts.
++Introduction to Applied Ethics showed how general moral theories meet particular practices. AI ethics brings that method to systems that learn patterns from data and then make or shape decisions about people: who gets a loan, which résumé reaches a recruiter, which post a user sees. Four clusters of issues organize the field.
++
++The first is **bias and discrimination**. A model trained on past decisions learns the regularities in them, including unjust ones. Removing a protected attribute such as race from the inputs does not settle the matter, because other features, such as postcode or school attended, can carry much of the same information. A system can therefore treat groups very differently without anyone intending it. Rights-Based Ethics offers one way to frame the wrong: people have a right not to be disadvantaged on grounds such as race or sex, and that right does not lapse because the decision-maker is software.
+ 
+-The field emerged because technological change, social complexity, and genuine uncertainty create situations where ethical frameworks don't automatically yield clear answers. For example, traditional ethical theory didn't specifically address questions about genetic modification, autonomous weapons, or algorithm bias—yet these issues demand careful moral reasoning.
++The second is **transparency and explainability**. Many learned models are hard to interpret, even for the people who built them. This matters because a person refused a loan or flagged as a fraud risk may have no way to learn why, and so no way to contest the decision or correct an error. Some argue that people subject to important automated decisions are owed an explanation. Others reply that a useful explanation is hard to define for complex models, and that accuracy may matter more to the people affected than interpretability. How to weigh these is an open debate.
+ 
+-A key challenge in applied ethics is that competing frameworks often yield different practical conclusions. A utilitarian might endorse an action that maximizes overall welfare but harms individuals; a deontologist might reject that same action because it violates individual rights. In real-world contexts, decision-makers must navigate these competing frameworks while under time pressure and uncertainty.
++The third is **accountability**. When a human loan officer discriminates, we know whom to hold responsible. When an AI system causes harm, responsibility is spread across the people who collected the data, designed the model, chose to deploy it and relied on its outputs. Each can point to the others. Philosophers disagree about whether this creates a real gap in responsibility or a practical difficulty that law and institutional design can close.
+ 
+-Most applied ethics also involves institutional, legal, and professional contexts that add layers of complexity. Medical ethics isn't just about what's morally right—it involves legal requirements (like informed consent), professional codes of conduct, and resource constraints. Environmental ethics isn't just about what we owe nature—it involves economic incentives, political institutions, and scientific uncertainty.
++The fourth is **concentration of power**. Building advanced AI takes large amounts of data, computing power and skilled labor, which few organizations have. Those organizations make choices that affect many people who had no part in them. This concern differs from the other three: even a system that is accurate, fair and explainable raises the question of who decided it should exist and who can check that decision.
+ 
+-Finally, applied ethics is inherently reflective. As practitioners grapple with specific cases, they often discover limitations in existing frameworks or generate new insights about fundamental principles. This feedback between practice and theory is what makes applied ethics a driving force in ongoing moral philosophy.
++The four issues interact. A system that cannot be explained is hard to audit for bias, and a firm that faces no accountability has little reason to fix either problem. Studying AI ethics means learning to trace one deployed system through all four questions at once.
+diff --git a/domains/philosophy/applied-ethics/algorithmic-fairness-ethics.md b/domains/philosophy/applied-ethics/algorithmic-fairness-ethics.md
+index e817467e8..a32312bde 100644
+--- a/domains/philosophy/applied-ethics/algorithmic-fairness-ethics.md
++++ b/domains/philosophy/applied-ethics/algorithmic-fairness-ethics.md
+@@ -24,49 +24,55 @@ status: validated
+ Algorithmic fairness examines how machine learning systems can perpetuate or amplify discrimination based on race, gender, socioeconomic status, or other protected attributes. The field grapples with defining fairness mathematically (equal opportunity, equalized odds, statistical parity) and recognizing that different fairness criteria often conflict with one another.
+ 
+ ## How It's Best Learned
+-Engage with concrete cases and real-world scenarios in this domain. Read primary sources and case studies that illustrate the tensions between ethical frameworks and practical constraints. Discussion with peers working in or affected by the field helps clarify stakes and challenges.
++Work this case by hand: Group A has 100 applicants with 50 qualified, Group B has 100 with 20 qualified, and a test flags 80% of qualified and 10% of unqualified applicants in each. Equalized odds holds, yet selection rates differ (45 vs 24), as does the share of flagged applicants who are qualified (89% vs 67%). Then read the COMPAS risk-score dispute, where each side used a different criterion.
+ 
+ ## Common Misconceptions
+-- Applied ethics is just applying pre-existing rules; it actually requires developing new frameworks and refining existing ones.
+-- Applied ethics is merely professional advice; it is genuine philosophical inquiry addressing novel moral problems.
++- A fair algorithm is one that meets the correct fairness metric, and experts only need to discover which metric that is. (When groups differ in base rates and prediction is imperfect, common criteria such as calibration and equal error rates cannot all hold at once, so choosing among them requires a moral judgment about which errors matter most.)
++- Dropping protected attributes such as race from the data makes a model fair. (Other features can act as proxies for the dropped attribute, and removing it can make disparities harder to measure and correct.)
++- If a model is equally accurate for two groups, it treats them equally. (Equal overall accuracy can hide very different false positive and false negative rates, and those errors harm people in different ways, such as wrongful detention versus wrongful release.)
+ 
+ ## Questions
+ 
+ ```yaml
+-- question: "Which of the following best characterizes the main tension in Algorithmic Fairness & Discrimination?"
++- question: "A hiring model selects 30% of male applicants and 30% of female applicants. Among applicants who would in fact do well in the job, it selects 80% of the men but only 60% of the women. Which fairness criterion does the model satisfy?"
+   type: multiple-choice
+   options:
+-    - "Balancing individual autonomy with collective welfare"
+-    - "Determining which ethical framework applies in this domain"
+-    - "Navigating between competing moral principles and practical constraints"
+-    - "Establishing universal rules versus context-dependent decisions"
++    - "Equal opportunity, since qualified applicants of both sexes had a real chance of selection"
++    - "Equalized odds, since the overall rate of selection is balanced between the two groups"
++    - "Statistical parity, since men and women are selected at the same rate"
++    - "Calibration, since the same share of each group is selected regardless of qualification"
+   answer: 2
+-  explanation: "Most advanced ethics topics involve navigating competing principles and practical constraints. The correct answer identifies this structural tension."
++  explanation: "Statistical parity requires only equal selection rates, which the model meets at 30% for each group. Equal opportunity requires equal true positive rates among qualified applicants, and 80% versus 60% fails that. Equalized odds adds an equal false positive rate to that requirement, so it fails too. Calibration concerns whether a given score means the same chance of success in each group, which selection rates alone cannot show."
+ 
+-- question: "The field of algorithmic fairness & discrimination emerged primarily because existing ethical frameworks proved insufficient for addressing novel dilemmas."
++- question: "A risk score is imperfect, and the two groups it scores have different base rates of the outcome it predicts. What do the impossibility results in algorithmic fairness show about this situation?"
++  type: multiple-choice
++  options:
++    - "Every common criterion can be met at once if the protected attribute is removed from the inputs"
++    - "Calibration and equal error rates become compatible once the training data set is large enough"
++    - "Only statistical parity is ruled out, while calibration and equal error rates can still be met together"
++    - "Calibration within each group cannot hold together with equal false positive and false negative rates"
++  answer: 3
++  explanation: "Results by Jon Kleinberg and colleagues and by Alexandra Chouldechova show that when base rates differ and prediction is imperfect, calibration within groups conflicts with equal false positive and false negative rates. The conflict comes from the arithmetic of differing base rates, so removing the attribute or adding data does not dissolve it."
++
++- question: "A model with the same overall accuracy for two groups can still have very different false positive rates for those groups."
+   type: true-false
+   answer: true
+-  explanation: "Applied ethics domains typically develop in response to novel technological or social challenges that don't fit neatly into traditional ethical categories."
+-
+-- question: "What is the relationship between algorithmic fairness & discrimination and foundational ethical theories like utilitarianism and deontology?"
+-  type: short-answer
+-  answer: "Algorithmic Fairness & Discrimination applies foundational ethical theories to specific contexts, but also reveals tensions and limitations in those theories when applied to complex real-world scenarios."
+-  explanation: "This relationship is bidirectional: foundational theories guide applied ethics, while applied ethics often reveals problems requiring theoretical refinement."
++  explanation: "Overall accuracy counts all errors together. A model can make mostly false positives in one group and mostly false negatives in the other while getting the same share of cases right in each. Because a false positive and a false negative can harm people in very different ways, equal accuracy does not settle whether the burdens of error are fairly shared."
+ 
+-- question: "How do differences in moral frameworks (consequentialist vs. deontological) lead to different conclusions in algorithmic fairness & discrimination?"
++- question: "Why is choosing a fairness criterion for a pretrial risk tool a moral decision as well as a technical one?"
+   type: short-answer
+-  answer: "Consequentialist approaches focus on outcomes and consequences, while deontological approaches emphasize duties and rights. In applied contexts, these frameworks often yield different practical recommendations."
+-  explanation: "Understanding how frameworks diverge in applied settings helps clarify what assumptions drive different ethical conclusions."
++  answer: "Because when base rates differ the main criteria conflict, so any choice decides whose errors to reduce. Equal false positive rates protect people who would not reoffend from being wrongly detained, while calibration makes a score mean the same risk in every group, and weighing these depends on values such as liberty, safety and equal treatment."
++  explanation: "The impossibility results turn a measurement question into a distributive one: who bears the cost of the tool's mistakes. Mathematics can show the trade-off but cannot say which side of it to choose."
+ ```
+ 
+ ## Explainer
+ 
+-Algorithmic Fairness & Discrimination brings together ethical theory and practice in a domain where novel challenges require careful reasoning. Unlike foundational ethics, which establishes abstract principles (utilitarianism, deontology, virtue ethics), applied ethics asks how these principles guide action in specific contexts.
++AI Ethics: Foundations introduced the worry that learned systems can reproduce discrimination. Algorithmic fairness asks what it would mean for such a system to be fair, and finds several precise answers that pull against each other.
+ 
+-The field emerged because technological change, social complexity, and genuine uncertainty create situations where ethical frameworks don't automatically yield clear answers. For example, traditional ethical theory didn't specifically address questions about genetic modification, autonomous weapons, or algorithm bias—yet these issues demand careful moral reasoning.
++Consider a model that makes a yes-or-no prediction, such as whether a loan will be repaid, for people in two groups. Three criteria named in the Core Idea are common. **Statistical parity** asks that each group receive positive predictions at the same rate. **Equal opportunity** asks that, among people who really have the positive outcome, each group be correctly identified at the same rate, so true positive rates match. **Equalized odds** asks for that and also for equal false positive rates. A further idea, **calibration**, asks that a score mean the same thing in each group: of the people given a 70% risk score, about 70% should have the outcome, whatever their group.
+ 
+-A key challenge in applied ethics is that competing frameworks often yield different practical conclusions. A utilitarian might endorse an action that maximizes overall welfare but harms individuals; a deontologist might reject that same action because it violates individual rights. In real-world contexts, decision-makers must navigate these competing frameworks while under time pressure and uncertainty.
++Each criterion captures a real intuition. Parity tracks equal access to a benefit. Equal error rates track the idea that the burden of mistakes should not fall more heavily on one group. Calibration tracks the idea that a score should be equally trustworthy for everyone. The trouble is that when groups differ in how often the outcome occurs, and prediction is imperfect, these criteria cannot all hold together. Work by Jon Kleinberg and colleagues and by Alexandra Chouldechova made this precise: a calibrated score will then have unequal false positive or false negative rates, and equalizing those rates breaks calibration.
+ 
+-Most applied ethics also involves institutional, legal, and professional contexts that add layers of complexity. Medical ethics isn't just about what's morally right—it involves legal requirements (like informed consent), professional codes of conduct, and resource constraints. Environmental ethics isn't just about what we owe nature—it involves economic incentives, political institutions, and scientific uncertainty.
++The dispute over COMPAS, a risk score used in some US courts, shows the stakes. Journalists at ProPublica reported that, among defendants who did not go on to reoffend, Black defendants were more likely than white defendants to have been rated higher risk. The tool's maker replied that its scores predicted reoffending equally well for both groups. Both claims could be true at once, because they measured different criteria.
+ 
+-Finally, applied ethics is inherently reflective. As practitioners grapple with specific cases, they often discover limitations in existing frameworks or generate new insights about fundamental principles. This feedback between practice and theory is what makes applied ethics a driving force in ongoing moral philosophy.
++Here Distributive Justice: Applied Questions becomes relevant. Choosing a criterion means choosing how the costs of error are shared: who is wrongly denied bail, credit or a job, and who is wrongly granted it. Some defend equal error rates on grounds of equal treatment. Others defend calibration as the condition for using scores honestly. Still others argue that the deeper unfairness lies in the unequal base rates themselves, which may reflect past injustice. The field has no settled answer, and learning it well means being able to say, for a given use, which errors matter most and why.
+diff --git a/domains/philosophy/applied-ethics/animal-rights-moral-status.md b/domains/philosophy/applied-ethics/animal-rights-moral-status.md
+index 07e69bf0c..312bd56ee 100644
+--- a/domains/philosophy/applied-ethics/animal-rights-moral-status.md
++++ b/domains/philosophy/applied-ethics/animal-rights-moral-status.md
+@@ -22,49 +22,55 @@ status: validated
+ Animal ethics examines what moral status animals deserve. Utilitarian approaches focus on sentience—the capacity to suffer—as the morally relevant criterion, arguing that causing animal suffering requires strong justification. Rights-based approaches argue that some animals possess rights similar to humans. The field addresses factory farming, experimentation, hunting, and the treatment of companion animals.
+ 
+ ## How It's Best Learned
+-Engage with concrete cases and real-world scenarios in this domain. Read primary sources and case studies that illustrate the tensions between ethical frameworks and practical constraints. Discussion with peers working in or affected by the field helps clarify stakes and challenges.
++Read Peter Singer's chapter "All Animals Are Equal" from Animal Liberation alongside Tom Regan's case that subjects-of-a-life have rights. Then test both on a case where Environmental Ethics: Foundations pulls the other way, such as culling an invasive species to protect native wildlife. Ask where each view lands, and why an ecosystem-centered ethic may disagree with both.
+ 
+ ## Common Misconceptions
+-- Applied ethics is just applying pre-existing rules; it actually requires developing new frameworks and refining existing ones.
+-- Applied ethics is merely professional advice; it is genuine philosophical inquiry addressing novel moral problems.
++- Granting animals moral status means treating them exactly as we treat humans. (Singer's principle requires equal consideration of equal interests, and Regan's rights concern not being used merely as a resource. Neither view claims animals have every interest or right that humans have.)
++- Animal ethics and environmental ethics agree because both aim to protect nature. (Animal ethics usually values individual animals, while many environmental views value species and ecosystems; the two can conflict, for example over culling invasive animals.)
++- How much an animal matters morally depends on how intelligent it is. (Sentience-based views make the capacity to suffer and enjoy the threshold for moral status. Cognitive abilities can still affect which interests a being has, such as an interest in its own future.)
+ 
+ ## Questions
+ 
+ ```yaml
+-- question: "Which of the following best characterizes the main tension in Animal Rights & Moral Status?"
++- question: "Someone holds that it is wrong to make a dog suffer but acceptable to cause the same suffering to a pig, because dogs are pets. On a sentience-based view, what is the main flaw in this reasoning?"
+   type: multiple-choice
+   options:
+-    - "Balancing individual autonomy with collective welfare"
+-    - "Determining which ethical framework applies in this domain"
+-    - "Navigating between competing moral principles and practical constraints"
+-    - "Establishing universal rules versus context-dependent decisions"
+-  answer: 2
+-  explanation: "Most advanced ethics topics involve navigating competing principles and practical constraints. The correct answer identifies this structural tension."
++    - "Pigs are often said to be more intelligent than dogs, so their suffering should count for more"
++    - "Only wild animals have moral status, so the suffering of neither farm animals nor pets counts"
++    - "Moral status depends on species membership, so comparing a dog with a pig is a category error"
++    - "The difference tracks the animals' relation to people, not any difference in their capacity to suffer"
++  answer: 3
++  explanation: "On a sentience-based view, what matters is the capacity to suffer, and equal suffering counts equally. Being a pet is a fact about an animal's relation to humans, which does not change how much it can suffer. The appeal to intelligence misses the point too, since the view does not make the weight of suffering depend on intelligence, and the claims that only wild animals or only some species count conflict with the sentience criterion itself."
+ 
+-- question: "The field of animal rights & moral status emerged primarily because existing ethical frameworks proved insufficient for addressing novel dilemmas."
+-  type: true-false
+-  answer: true
+-  explanation: "Applied ethics domains typically develop in response to novel technological or social challenges that don't fit neatly into traditional ethical categories."
++- question: "Island managers propose shooting invasive goats to save rare native plants. Which response fits a holistic environmental ethic better than an individualist animal rights view?"
++  type: multiple-choice
++  options:
++    - "The cull is wrong, because each goat has inherent value that cannot be traded for the good of other beings"
++    - "The cull may be justified, because the health of the ecosystem and the survival of native species carry moral weight"
++    - "The cull is acceptable only if no goat feels pain, because pain is the only thing that matters morally"
++    - "The cull raises no moral question, because neither goats nor plants have any moral status at all"
++  answer: 1
++  explanation: "A holistic ethic gives moral weight to wholes such as species and ecosystems, so it can support killing individual animals to protect them. The appeal to each goat's inherent value is Regan's individualist rights view, which opposes the cull. The other two responses either reduce morality to pain alone or deny that the case involves anything of moral concern, and neither is a holistic position."
+ 
+-- question: "What is the relationship between animal rights & moral status and foundational ethical theories like utilitarianism and deontology?"
+-  type: short-answer
+-  answer: "Animal Rights & Moral Status applies foundational ethical theories to specific contexts, but also reveals tensions and limitations in those theories when applied to complex real-world scenarios."
+-  explanation: "This relationship is bidirectional: foundational theories guide applied ethics, while applied ethics often reveals problems requiring theoretical refinement."
++- question: "Tom Regan's rights view permits a painful experiment on an animal that is a subject-of-a-life if the experiment would save many more lives."
++  type: true-false
++  answer: false
++  explanation: "Regan held that subjects-of-a-life have inherent value and may not be treated merely as means to benefit others, however large the benefit. Rights in his view block this kind of trade-off. That is the main contrast with a utilitarian view such as Singer's, which weighs interests and so can in principle allow harm when the benefits are great enough."
+ 
+-- question: "How do differences in moral frameworks (consequentialist vs. deontological) lead to different conclusions in animal rights & moral status?"
++- question: "Why do many philosophers treat sentience, rather than intelligence or species, as the threshold for moral status?"
+   type: short-answer
+-  answer: "Consequentialist approaches focus on outcomes and consequences, while deontological approaches emphasize duties and rights. In applied contexts, these frameworks often yield different practical recommendations."
+-  explanation: "Understanding how frameworks diverge in applied settings helps clarify what assumptions drive different ethical conclusions."
++  answer: "Sentience is what makes it possible for things to go well or badly for a being from its own point of view, so a being that can suffer has an interest in not suffering. Intelligence and species may affect which further interests a being has, but on this view they do not decide whether its suffering counts."
++  explanation: "The sentience criterion ties moral status to having interests at all. Critics argue that other features, such as being a subject-of-a-life or standing in relationships with humans, also bear on what we owe animals."
+ ```
+ 
+ ## Explainer
+ 
+-Animal Rights & Moral Status brings together ethical theory and practice in a domain where novel challenges require careful reasoning. Unlike foundational ethics, which establishes abstract principles (utilitarianism, deontology, virtue ethics), applied ethics asks how these principles guide action in specific contexts.
++Environmental Ethics: Foundations asked which parts of nature deserve moral concern and introduced views that give weight to species and ecosystems. Animal ethics narrows the focus to individual animals and asks what moral status they have: whether, and how much, their interests count in our decisions.
+ 
+-The field emerged because technological change, social complexity, and genuine uncertainty create situations where ethical frameworks don't automatically yield clear answers. For example, traditional ethical theory didn't specifically address questions about genetic modification, autonomous weapons, or algorithm bias—yet these issues demand careful moral reasoning.
++The most influential answer appeals to **sentience**, the capacity to have experiences that feel good or bad. Peter Singer, writing as a utilitarian, argued that if a being can suffer, there is no defensible reason to ignore that suffering. He called the practice of discounting animal suffering merely because the sufferer is not human **speciesism**, and compared it to racism and sexism: in each case a trait unrelated to the capacity to suffer is used to give some beings' interests less weight. Singer's principle is equal consideration of equal interests. It does not say animals and humans are alike in every way, since a human may have interests, such as plans for the future, that a chicken lacks.
+ 
+-A key challenge in applied ethics is that competing frameworks often yield different practical conclusions. A utilitarian might endorse an action that maximizes overall welfare but harms individuals; a deontologist might reject that same action because it violates individual rights. In real-world contexts, decision-makers must navigate these competing frameworks while under time pressure and uncertainty.
++Because a utilitarian view weighs interests, it can in principle accept harm to animals when the benefits are large enough. **Rights-based** views reject that trade. Tom Regan argued that animals who are subjects-of-a-life, with beliefs, desires, memory and a welfare of their own, have inherent value and may not be treated merely as resources for others. On his view a painful experiment is wrong even if it would yield great benefits. Other writers hold that moral status comes in degrees, or ground our duties to animals in relationships and care, so the field has several live positions.
+ 
+-Most applied ethics also involves institutional, legal, and professional contexts that add layers of complexity. Medical ethics isn't just about what's morally right—it involves legal requirements (like informed consent), professional codes of conduct, and resource constraints. Environmental ethics isn't just about what we owe nature—it involves economic incentives, political institutions, and scientific uncertainty.
++These views bear on practices that affect very large numbers of animals. Industrial farming confines animals in ways that critics argue cause severe suffering, and Singer and Regan both condemn it, though for different reasons. Experimentation divides them more sharply. Hunting and the keeping of companion animals raise further questions, such as whether killing an animal painlessly harms it, and what owners owe animals that depend on them entirely.
+ 
+-Finally, applied ethics is inherently reflective. As practitioners grapple with specific cases, they often discover limitations in existing frameworks or generate new insights about fundamental principles. This feedback between practice and theory is what makes applied ethics a driving force in ongoing moral philosophy.
++The prerequisite also exposes a tension. Environmental ethics often values wholes: species, populations, ecosystems. Animal ethics usually values individuals. When an invasive species threatens native wildlife, a holistic view may favor culling, while a rights view resists killing animals for the sake of the system. Seeing why these frameworks diverge, and whether they can be reconciled, is one of the main tasks of this topic.
+diff --git a/domains/philosophy/applied-ethics/autonomous-weapons-ethics.md b/domains/philosophy/applied-ethics/autonomous-weapons-ethics.md
+index 79defcea4..ef5b7d237 100644
+--- a/domains/philosophy/applied-ethics/autonomous-weapons-ethics.md
++++ b/domains/philosophy/applied-ethics/autonomous-weapons-ethics.md
+@@ -24,49 +24,57 @@ status: validated
+ Autonomous weapons ethics examines the moral status of weapons systems that can select and engage targets without human intervention. Core questions include: Can machines make life-or-death decisions in ways that respect human dignity? Do autonomous weapons violate the principle of human control? What happens to accountability when a machine fires on a target?
+ 
+ ## How It's Best Learned
+-Engage with concrete cases and real-world scenarios in this domain. Read primary sources and case studies that illustrate the tensions between ethical frameworks and practical constraints. Discussion with peers working in or affected by the field helps clarify stakes and challenges.
++Take one scenario, such as a drone that patrols an area and fires on vehicles matching a target profile, and test it against the jus in bello conditions of distinction and proportionality from Just War Theory. Then compare a version in which an operator approves each strike, and ask exactly what moral difference the human makes, including who would answer for an unlawful killing.
+ 
+ ## Common Misconceptions
+-- Applied ethics is just applying pre-existing rules; it actually requires developing new frameworks and refining existing ones.
+-- Applied ethics is merely professional advice; it is genuine philosophical inquiry addressing novel moral problems.
++- If autonomous weapons could tell fighters from civilians better than soldiers can, the ethical debate would be over. (Better targeting would answer the distinction objection, but the objections about accountability for errors and about human dignity do not depend on accuracy.)
++- When an autonomous weapon kills unlawfully, the commander who deployed it is clearly responsible. (A commander may have had no way to foresee a learning system's particular choice; whether blame can fairly fall on commanders, programmers or no one is the heart of the responsibility-gap debate.)
++- Keeping a human "in the loop" solves the problem. (A person who approves targets in seconds, or who routinely defers to the machine's recommendation, may exercise little real control; this is why debates focus on what makes human control meaningful.)
+ 
+ ## Questions
+ 
+ ```yaml
+-- question: "Which of the following best characterizes the main tension in Autonomous Weapons Systems Ethics?"
++- question: "An autonomous drone, working as designed, strikes a group of civilians it misclassified as fighters. No one ordered that strike, the programmers could not have foreseen this case, and the commander followed procedure. Which objection to autonomous weapons does this case most directly illustrate?"
+   type: multiple-choice
+   options:
+-    - "Balancing individual autonomy with collective welfare"
+-    - "Determining which ethical framework applies in this domain"
+-    - "Navigating between competing moral principles and practical constraints"
+-    - "Establishing universal rules versus context-dependent decisions"
++    - "The proportionality objection: the military gain from the strike did not justify the harm it caused"
++    - "The dignity objection: being killed by a machine's decision is wrong even when the target is lawful"
++    - "The responsibility gap: a grave wrong occurred, yet no one seems fit to be blamed for it"
++    - "The proliferation objection: cheap autonomous weapons will spread to many states and armed groups"
+   answer: 2
+-  explanation: "Most advanced ethics topics involve navigating competing principles and practical constraints. The correct answer identifies this structural tension."
++  explanation: "The case is built so that each person who might be blamed has an excuse: no one intended the strike, no one could foresee it, and the commander did what was required. That is the problem Robert Sparrow raised for autonomous weapons, often called the responsibility gap. The dignity objection applies even to lawful targets, so it is not what this case highlights, and nothing in the case concerns the weighing of military gain or the spread of weapons."
+ 
+-- question: "The field of autonomous weapons systems ethics emerged primarily because existing ethical frameworks proved insufficient for addressing novel dilemmas."
++- question: "Which argument have defenders of autonomous weapons, such as Ronald Arkin, made?"
++  type: multiple-choice
++  options:
++    - "Machines might follow the laws of war more reliably than soldiers, because they do not act from fear or anger"
++    - "Machines can bear moral responsibility for their errors, so the question of who to blame does not arise"
++    - "Autonomous weapons are acceptable because a human still approves each individual strike before it occurs"
++    - "The rule of distinction does not apply to weapons that operate without a human at the controls"
++  answer: 0
++  explanation: "Arkin argued that robots could in principle behave more ethically than human soldiers in combat, since they need not act from fear, anger, revenge or the urge to protect themselves. Defenders do not usually claim machines can bear blame, the rules of war apply whatever weapon is used, and a system that needs human approval for each strike is not autonomous in the sense at issue."
++
++- question: "A missile that a human aims at a target the human has chosen, and that then guides itself to impact, is not an autonomous weapon in the sense at issue in this debate."
+   type: true-false
+   answer: true
+-  explanation: "Applied ethics domains typically develop in response to novel technological or social challenges that don't fit neatly into traditional ethical categories."
++  explanation: "The debate concerns systems that select and engage targets without further human intervention. A guided missile automates the flight to a target, but a human made the choice of target. What makes a weapon autonomous in this sense is that the system itself decides which target to attack."
+ 
+-- question: "What is the relationship between autonomous weapons systems ethics and foundational ethical theories like utilitarianism and deontology?"
++- question: "Why might an operator who approves each strike in two seconds, based on the machine's recommendation, fail to provide meaningful human control?"
+   type: short-answer
+-  answer: "Autonomous Weapons Systems Ethics applies foundational ethical theories to specific contexts, but also reveals tensions and limitations in those theories when applied to complex real-world scenarios."
+-  explanation: "This relationship is bidirectional: foundational theories guide applied ethics, while applied ethics often reveals problems requiring theoretical refinement."
+-
+-- question: "How do differences in moral frameworks (consequentialist vs. deontological) lead to different conclusions in autonomous weapons systems ethics?"
+-  type: short-answer
+-  answer: "Consequentialist approaches focus on outcomes and consequences, while deontological approaches emphasize duties and rights. In applied contexts, these frameworks often yield different practical recommendations."
+-  explanation: "Understanding how frameworks diverge in applied settings helps clarify what assumptions drive different ethical conclusions."
++  answer: "Such an operator has neither the time nor the information to form an independent judgment and is likely to defer to the system. Control is meaningful only when the person can understand the situation, assess the target and refuse, so that the decision, and responsibility for it, are really theirs."
++  explanation: "A human in the loop can be a formality. People tend to over-trust automated recommendations, a pattern called automation bias, so the debate asks what conditions of time, knowledge and authority make human involvement real."
+ ```
+ 
+ ## Explainer
+ 
+-Autonomous Weapons Systems Ethics brings together ethical theory and practice in a domain where novel challenges require careful reasoning. Unlike foundational ethics, which establishes abstract principles (utilitarianism, deontology, virtue ethics), applied ethics asks how these principles guide action in specific contexts.
++Just War Theory: Conditions & Limits set out rules for conduct in war: fighters must distinguish combatants from civilians, and harm to civilians must not be excessive compared with the military advantage sought. AI Ethics: Foundations added the problems of opaque systems and diffuse accountability. Autonomous weapons bring the two together.
++
++An autonomous weapon is one that, once activated, can select and engage targets without further human intervention. The key word is select. A guided missile aimed by a person at a chosen target is not autonomous in this sense. A system that searches an area and decides for itself which object to attack is. Some defensive systems that shoot down incoming missiles already operate with little human input once switched on, and the debate is mostly about extending such autonomy to attacks on people.
+ 
+-The field emerged because technological change, social complexity, and genuine uncertainty create situations where ethical frameworks don't automatically yield clear answers. For example, traditional ethical theory didn't specifically address questions about genetic modification, autonomous weapons, or algorithm bias—yet these issues demand careful moral reasoning.
++Three objections recur. The first concerns **distinction and proportionality**. Telling a civilian from a fighter, or judging whether a strike's harm is excessive, often depends on context that machines may handle poorly. Defenders such as Ronald Arkin reply that machines do not panic, seek revenge or fire out of fear, and so might one day follow the laws of war better than soldiers do. This disagreement is partly empirical and depends on how the technology develops.
+ 
+-A key challenge in applied ethics is that competing frameworks often yield different practical conclusions. A utilitarian might endorse an action that maximizes overall welfare but harms individuals; a deontologist might reject that same action because it violates individual rights. In real-world contexts, decision-makers must navigate these competing frameworks while under time pressure and uncertainty.
++The second is the **responsibility gap**. Robert Sparrow argued that fighting justly requires that someone can be held responsible for each death. If a learning system kills unlawfully in a way its programmers could not foresee and its commander did not order, it is unclear who that is, and the machine itself is not a moral agent that can be punished. Critics reply that commanders and states can still be held responsible for choosing to deploy such systems at all.
+ 
+-Most applied ethics also involves institutional, legal, and professional contexts that add layers of complexity. Medical ethics isn't just about what's morally right—it involves legal requirements (like informed consent), professional codes of conduct, and resource constraints. Environmental ethics isn't just about what we owe nature—it involves economic incentives, political institutions, and scientific uncertainty.
++The third concerns **dignity**. Some argue that a decision to kill a person should be made by someone who can recognize them as a person and weigh their life, and that being killed by a sorting rule fails to respect this. Others reply that what matters morally is whether the killing was justified, whoever or whatever made the decision.
+ 
+-Finally, applied ethics is inherently reflective. As practitioners grapple with specific cases, they often discover limitations in existing frameworks or generate new insights about fundamental principles. This feedback between practice and theory is what makes applied ethics a driving force in ongoing moral philosophy.
++Many of these debates converge on the idea of **meaningful human control**: a person must keep enough understanding of each use of force, and enough authority over it, that the decision is really theirs. How to define that threshold, and whether it should become a legal requirement, remains contested.
+diff --git a/domains/philosophy/applied-ethics/bioethics-foundations.md b/domains/philosophy/applied-ethics/bioethics-foundations.md
+index 9f742c4a8..b205dc3a2 100644
+--- a/domains/philosophy/applied-ethics/bioethics-foundations.md
++++ b/domains/philosophy/applied-ethics/bioethics-foundations.md
+@@ -24,49 +24,57 @@ status: validated
+ Bioethics applies ethical frameworks to issues arising in biological sciences and medicine, focusing on the relationship between moral principles (respect for persons, beneficence, non-maleficence, justice) and medical practice. The field emerged in response to human rights violations in research and medical experimentation, and now encompasses questions about resource allocation, end-of-life care, genetic modification, and emerging biotechnologies.
+ 
+ ## How It's Best Learned
+-Engage with concrete cases and real-world scenarios in this domain. Read primary sources and case studies that illustrate the tensions between ethical frameworks and practical constraints. Discussion with peers working in or affected by the field helps clarify stakes and challenges.
++Start with the Belmont Report, which is short, and note which research abuses each of its three principles answers. Then take one clinical case, such as a competent adult refusing a blood transfusion, and show where respect for autonomy and beneficence pull apart. Finally, ask how a consequentialist, using the tools of Consequentialist Frameworks, would weigh the same case.
+ 
+ ## Common Misconceptions
+-- Applied ethics is just applying pre-existing rules; it actually requires developing new frameworks and refining existing ones.
+-- Applied ethics is merely professional advice; it is genuine philosophical inquiry addressing novel moral problems.
++- The four principles form a ranking, with respect for autonomy always winning. (In the approach of Beauchamp and Childress no principle automatically overrides the others; when they conflict, each must be specified for the case and the principles balanced.)
++- Beneficence means doing whatever the doctor judges best for the patient. (Beneficence is a duty to act for the patient's good, but overriding a competent patient's informed choice for their own good is paternalism, which most bioethicists reject.)
++- Bioethics is the same thing as medical law and hospital policy. (Law and policy often draw on bioethics, but bioethics asks what ought to be done and can criticize existing law.)
+ 
+ ## Questions
+ 
+ ```yaml
+-- question: "Which of the following best characterizes the main tension in Bioethics: Foundations?"
++- question: "A competent adult patient refuses a blood transfusion that doctors believe would save their life. Under the four-principles approach, which two principles are most directly in conflict?"
+   type: multiple-choice
+   options:
+-    - "Balancing individual autonomy with collective welfare"
+-    - "Determining which ethical framework applies in this domain"
+-    - "Navigating between competing moral principles and practical constraints"
+-    - "Establishing universal rules versus context-dependent decisions"
+-  answer: 2
+-  explanation: "Most advanced ethics topics involve navigating competing principles and practical constraints. The correct answer identifies this structural tension."
+-
+-- question: "The field of bioethics: foundations emerged primarily because existing ethical frameworks proved insufficient for addressing novel dilemmas."
+-  type: true-false
+-  answer: true
+-  explanation: "Applied ethics domains typically develop in response to novel technological or social challenges that don't fit neatly into traditional ethical categories."
++    - "Justice and beneficence"
++    - "Non-maleficence and justice"
++    - "Respect for autonomy and justice"
++    - "Respect for autonomy and beneficence"
++  answer: 3
++  explanation: "Respect for autonomy requires honoring the patient's informed refusal, while beneficence pulls toward giving the treatment that would save their life. Justice concerns the fair distribution of benefits, burdens and resources, which this case does not raise. Overriding the refusal for the patient's own good would be paternalism, which most bioethicists reject for competent adults."
+ 
+-- question: "What is the relationship between bioethics: foundations and foundational ethical theories like utilitarianism and deontology?"
+-  type: short-answer
+-  answer: "Bioethics: Foundations applies foundational ethical theories to specific contexts, but also reveals tensions and limitations in those theories when applied to complex real-world scenarios."
+-  explanation: "This relationship is bidirectional: foundational theories guide applied ethics, while applied ethics often reveals problems requiring theoretical refinement."
++- question: "The Tuskegee study used poor Black men from rural Alabama to study a disease that affects people of every background. Which principle of the Belmont Report most directly addresses this choice of subjects?"
++  type: multiple-choice
++  options:
++    - "Respect for persons, which requires informed and voluntary consent"
++    - "Justice, which requires a fair distribution of the burdens and benefits of research"
++    - "Beneficence, which requires that risks to subjects be justified by expected benefits"
++    - "Non-maleficence, which the report lists as a separate fourth principle"
++  answer: 1
++  explanation: "The Belmont Report's principle of justice asks who should bear the burdens of research and who should receive its benefits, and it warns against selecting subjects because they are disadvantaged or easy to use. The Tuskegee men were also denied informed consent, which violates respect for persons, but the question is about the choice of subjects. The report names three principles, not four, and treats avoiding harm as part of beneficence."
+ 
+-- question: "How do differences in moral frameworks (consequentialist vs. deontological) lead to different conclusions in bioethics: foundations?"
++- question: "In the four-principles approach of Beauchamp and Childress, respect for autonomy always overrides beneficence when the two conflict."
++  type: true-false
++  answer: false
++  explanation: "Beauchamp and Childress treat the four principles as binding unless outweighed, with no fixed ranking among them. Conflicts are settled by specifying what each principle requires in the case and balancing them. Respect for autonomy often prevails in clinical practice, but not because the theory ranks it first."
++
++- question: "How would a strict act consequentialist and a defender of respect for autonomy differ in judging a doctor who secretly gives a refusing, competent patient a life-saving treatment?"
+   type: short-answer
+-  answer: "Consequentialist approaches focus on outcomes and consequences, while deontological approaches emphasize duties and rights. In applied contexts, these frameworks often yield different practical recommendations."
+-  explanation: "Understanding how frameworks diverge in applied settings helps clarify what assumptions drive different ethical conclusions."
++  answer: "A strict act consequentialist judges the act by its results, so saving the life could justify it if the overall outcome, including any loss of trust in doctors, is best. A defender of autonomy holds that the doctor wronged the patient by overriding a competent choice about their own body, whatever the outcome."
++  explanation: "The case shows why bioethics treats autonomy as a principle in its own right, rather than as one input to a calculation of welfare. Many consequentialists reach a similar verdict indirectly, arguing that a rule of respecting refusals produces better results over time."
+ ```
+ 
+ ## Explainer
+ 
+-Bioethics: Foundations brings together ethical theory and practice in a domain where novel challenges require careful reasoning. Unlike foundational ethics, which establishes abstract principles (utilitarianism, deontology, virtue ethics), applied ethics asks how these principles guide action in specific contexts.
++Introduction to Applied Ethics showed how general theories are brought to bear on concrete problems, and Consequentialist Frameworks gave you one such theory. Bioethics applies these tools to medicine and the life sciences, where decisions about bodies, risk and death are made every day.
++
++The field took shape in response to abuses. After the Second World War, the trial of Nazi doctors who had experimented on prisoners produced the Nuremberg Code, which put the voluntary consent of the subject first among its requirements for research. In the United States, the Tuskegee study followed Black men with syphilis for decades without treating them, even after penicillin became the standard cure. Outrage over such cases led to the Belmont Report, which named three principles for research on humans: **respect for persons**, **beneficence** and **justice**.
+ 
+-The field emerged because technological change, social complexity, and genuine uncertainty create situations where ethical frameworks don't automatically yield clear answers. For example, traditional ethical theory didn't specifically address questions about genetic modification, autonomous weapons, or algorithm bias—yet these issues demand careful moral reasoning.
++A related framework, set out by Tom Beauchamp and James Childress, uses four principles that are now widely taught in clinical ethics. **Respect for autonomy** requires honoring the informed choices of competent patients. **Non-maleficence** requires not causing harm. **Beneficence** requires acting for the patient's good. **Justice** requires a fair distribution of benefits, risks and costs. None of the four ranks above the others. When they conflict, one must specify what each requires in the case at hand and balance them.
+ 
+-A key challenge in applied ethics is that competing frameworks often yield different practical conclusions. A utilitarian might endorse an action that maximizes overall welfare but harms individuals; a deontologist might reject that same action because it violates individual rights. In real-world contexts, decision-makers must navigate these competing frameworks while under time pressure and uncertainty.
++Conflicts are common. A competent patient who refuses a life-saving transfusion sets autonomy against beneficence. Overriding the refusal for the patient's own good is **paternalism**, which most bioethicists reject for competent adults. A hospital with one intensive care bed and two patients who need it faces a question of justice. A drug that relieves pain but may hasten death tests how non-maleficence applies when harm is foreseen but not intended.
+ 
+-Most applied ethics also involves institutional, legal, and professional contexts that add layers of complexity. Medical ethics isn't just about what's morally right—it involves legal requirements (like informed consent), professional codes of conduct, and resource constraints. Environmental ethics isn't just about what we owe nature—it involves economic incentives, political institutions, and scientific uncertainty.
++The principles have critics. Some argue that a list of principles with no theory to rank them gives little real guidance. Others prefer to reason from paradigm cases, an approach called casuistry, or from the relationships of dependence that care ethics emphasizes. Consequentialists ask whether the principles are justified by their results, and whether autonomy should yield when much is at stake.
+ 
+-Finally, applied ethics is inherently reflective. As practitioners grapple with specific cases, they often discover limitations in existing frameworks or generate new insights about fundamental principles. This feedback between practice and theory is what makes applied ethics a driving force in ongoing moral philosophy.
++Today the field covers far more than research. It addresses how to allocate scarce resources, when life-sustaining treatment may be withdrawn, whether to permit genetic modification of embryos, and how to govern new biotechnologies. In each area the same skills apply: identify the principles in tension, get the facts right, and argue for a balance you could defend to the people affected.
+diff --git a/domains/philosophy/applied-ethics/business-ethics-corporate-responsibility.md b/domains/philosophy/applied-ethics/business-ethics-corporate-responsibility.md
+index c362fe5a8..3e5429df5 100644
+--- a/domains/philosophy/applied-ethics/business-ethics-corporate-responsibility.md
++++ b/domains/philosophy/applied-ethics/business-ethics-corporate-responsibility.md
+@@ -24,49 +24,57 @@ status: validated
+ Business ethics examines whether corporations have obligations beyond profit-maximization. Shareholder theory holds that corporations exist primarily to benefit shareholders; stakeholder theory argues they have obligations to employees, customers, suppliers, and communities. Issues include executive compensation, environmental externalities, labor practices, and the extent to which corporations should advance social causes.
+ 
+ ## How It's Best Learned
+-Engage with concrete cases and real-world scenarios in this domain. Read primary sources and case studies that illustrate the tensions between ethical frameworks and practical constraints. Discussion with peers working in or affected by the field helps clarify stakes and challenges.
++Read Milton Friedman's 1970 essay on the social responsibility of business, then a short statement of R. Edward Freeman's stakeholder theory. Apply both to one decision, such as whether a profitable factory should install pollution controls the law does not yet require. Use Consequentialist Frameworks to compare outcomes, and Distributive Justice: Applied Questions to ask who should bear the costs.
+ 
+ ## Common Misconceptions
+-- Applied ethics is just applying pre-existing rules; it actually requires developing new frameworks and refining existing ones.
+-- Applied ethics is merely professional advice; it is genuine philosophical inquiry addressing novel moral problems.
++- Shareholder theory lets a company do whatever makes money. (Friedman held that managers should increase profits while obeying the law and basic ethical custom, and without deception or fraud.)
++- Stakeholder theory gives every stakeholder group an equal say or an equal share. (It holds that managers owe duties to employees, customers, suppliers and communities as well as shareholders, but it leaves open how to weigh these claims, which is one of its main difficulties.)
++- If pollution is legal, a firm faces no ethical question about it. (Pollution is an externality, a cost the firm imposes on others without paying for it; many ethicists argue firms have duties to limit such harms even where the law is silent or lagging.)
+ 
+ ## Questions
+ 
+ ```yaml
+-- question: "Which of the following best characterizes the main tension in Business Ethics & Corporate Responsibility?"
++- question: "A manager spends company money on a local school program that will not raise profits. What is Milton Friedman's main objection?"
+   type: multiple-choice
+   options:
+-    - "Balancing individual autonomy with collective welfare"
+-    - "Determining which ethical framework applies in this domain"
+-    - "Navigating between competing moral principles and practical constraints"
+-    - "Establishing universal rules versus context-dependent decisions"
++    - "The manager is spending the owners' money on aims they never chose, in effect taxing them"
++    - "Charitable giving by anyone is wrong, because markets already direct resources to their most valued uses"
++    - "Supporting schools is acceptable only when the law requires it, because firms have no duties beyond legal ones"
++    - "The program would give the firm an unfair advantage over competitors who choose not to make donations"
++  answer: 0
++  explanation: "Friedman argued that a corporate executive is an employee of the owners. Spending their money on social causes they did not choose amounts to taxing them and deciding how the proceeds are spent, a task he thought belongs to government. He did not object to individuals giving their own money to charity, and his objection does not rest on fairness to competitors."
++
++- question: "Why do externalities weaken the claim that profit-seeking within the law tends to serve society well?"
++  type: multiple-choice
++  options:
++    - "A firm that causes an externality is always breaking some law, so the rules of the game have already been violated"
++    - "Externalities arise only when managers pursue social goals, which shareholder theory already forbids them to do"
++    - "Prices leave out costs the firm imposes on others, so its profit can rise while total welfare falls"
++    - "Externalities make customers pay too much, which over time lowers the firm's own profits and output"
+   answer: 2
+-  explanation: "Most advanced ethics topics involve navigating competing principles and practical constraints. The correct answer identifies this structural tension."
++  explanation: "The case for profit-seeking assumes that prices reflect the costs of production. When a firm imposes costs such as pollution on people who are not party to its transactions, those costs are missing from its prices, so it can profit while making society worse off. Externalities are often legal, and they arise from ordinary profit-seeking rather than from social goals."
+ 
+-- question: "The field of business ethics & corporate responsibility emerged primarily because existing ethical frameworks proved insufficient for addressing novel dilemmas."
++- question: "Friedman's version of shareholder theory requires managers to obey the law and to avoid deception and fraud while they pursue profit."
+   type: true-false
+   answer: true
+-  explanation: "Applied ethics domains typically develop in response to novel technological or social challenges that don't fit neatly into traditional ethical categories."
++  explanation: "Friedman held that the responsibility of business is to increase its profits while staying within the rules of the game, which he described as open and free competition without deception or fraud, and while conforming to law and ethical custom. Shareholder theory is often caricatured as permitting anything profitable, but that is not Friedman's view."
+ 
+-- question: "What is the relationship between business ethics & corporate responsibility and foundational ethical theories like utilitarianism and deontology?"
++- question: "Why do some critics say stakeholder theory gives managers too little guidance, and how might a defender reply?"
+   type: short-answer
+-  answer: "Business Ethics & Corporate Responsibility applies foundational ethical theories to specific contexts, but also reveals tensions and limitations in those theories when applied to complex real-world scenarios."
+-  explanation: "This relationship is bidirectional: foundational theories guide applied ethics, while applied ethics often reveals problems requiring theoretical refinement."
+-
+-- question: "How do differences in moral frameworks (consequentialist vs. deontological) lead to different conclusions in business ethics & corporate responsibility?"
+-  type: short-answer
+-  answer: "Consequentialist approaches focus on outcomes and consequences, while deontological approaches emphasize duties and rights. In applied contexts, these frameworks often yield different practical recommendations."
+-  explanation: "Understanding how frameworks diverge in applied settings helps clarify what assumptions drive different ethical conclusions."
++  answer: "Critics say that telling managers to balance the interests of many groups, with no rule for weighing them, lets managers justify almost any decision and makes them hard to hold to account. A defender can reply that firms already balance competing claims in practice, and that a single profit target ignores real duties to workers, customers and communities."
++  explanation: "This is one of the central exchanges between the two theories. Shareholder theory offers a clear test but may leave out duties; stakeholder theory includes those duties but needs some account of how to weigh them."
+ ```
+ 
+ ## Explainer
+ 
+-Business Ethics & Corporate Responsibility brings together ethical theory and practice in a domain where novel challenges require careful reasoning. Unlike foundational ethics, which establishes abstract principles (utilitarianism, deontology, virtue ethics), applied ethics asks how these principles guide action in specific contexts.
++Consequentialist Frameworks taught you to judge actions by their results, and Distributive Justice: Applied Questions asked how benefits and burdens should be shared. Business ethics applies both to the firm, an organization that controls large resources and affects many people who never agreed to its decisions. The central question is whether a corporation has moral obligations beyond earning profits for its owners.
++
++**Shareholder theory** answers no, within limits. Its best-known statement is Milton Friedman's 1970 essay, which argued that the social responsibility of business is to increase its profits while obeying the law and basic ethical custom, without deception or fraud. One argument for this rests on agency: managers are employees of the shareholders, so when they spend company money on social causes, they spend other people's money on goals those people did not choose. A second argument is consequentialist: on this view, competitive markets direct resources to their most valued uses, so profit-seeking within fair rules tends to benefit society.
+ 
+-The field emerged because technological change, social complexity, and genuine uncertainty create situations where ethical frameworks don't automatically yield clear answers. For example, traditional ethical theory didn't specifically address questions about genetic modification, autonomous weapons, or algorithm bias—yet these issues demand careful moral reasoning.
++**Stakeholder theory**, associated with R. Edward Freeman, answers yes. A firm depends on employees, customers, suppliers and communities as well as investors, and managers owe duties to all of them. A layoff, a supplier contract or a plant closing affects these groups directly, so their interests should count in the decision for their own sake, whatever the effect on share price.
+ 
+-A key challenge in applied ethics is that competing frameworks often yield different practical conclusions. A utilitarian might endorse an action that maximizes overall welfare but harms individuals; a deontologist might reject that same action because it violates individual rights. In real-world contexts, decision-makers must navigate these competing frameworks while under time pressure and uncertainty.
++Much of the debate turns on **externalities**, costs a firm imposes on others without paying for them, such as pollution. The consequentialist case for profit-seeking assumes that prices reflect costs. When they do not, a firm can raise its profit while making society worse off. Some argue the remedy is regulation, which lets firms keep a profit focus. Others argue firms have a duty to avoid such harms even where the law is silent or slow.
+ 
+-Most applied ethics also involves institutional, legal, and professional contexts that add layers of complexity. Medical ethics isn't just about what's morally right—it involves legal requirements (like informed consent), professional codes of conduct, and resource constraints. Environmental ethics isn't just about what we owe nature—it involves economic incentives, political institutions, and scientific uncertainty.
++Particular issues sharpen these positions. Executive pay raises questions of desert and of fairness to workers. Labor practices in supply chains raise questions about what a firm owes people it does not employ directly. Whether firms should take public stands on social causes raises the agency worry again, since shareholders, workers and customers often disagree.
+ 
+-Finally, applied ethics is inherently reflective. As practitioners grapple with specific cases, they often discover limitations in existing frameworks or generate new insights about fundamental principles. This feedback between practice and theory is what makes applied ethics a driving force in ongoing moral philosophy.
++Neither theory has won the argument. Critics of stakeholder theory say that balancing many interests without a rule lets managers justify almost anything. Critics of shareholder theory say that law alone cannot capture all of a firm's duties. A strong answer to any case names whose interests are at stake and why one way of weighing them is better than another.
+diff --git a/domains/philosophy/applied-ethics/climate-ethics.md b/domains/philosophy/applied-ethics/climate-ethics.md
+index 280b5819e..75c88a0d4 100644
+--- a/domains/philosophy/applied-ethics/climate-ethics.md
++++ b/domains/philosophy/applied-ethics/climate-ethics.md
+@@ -26,49 +26,57 @@ status: validated
+ Climate ethics examines the moral dimensions of climate change: intergenerational justice (future generations inherit a degraded planet), distributive justice (poor nations contribute least but suffer most), and the ethics of individual versus collective action. It addresses questions of historical responsibility, climate reparations, and the ethics of climate adaptation versus mitigation.
+ 
+ ## How It's Best Learned
+-Engage with concrete cases and real-world scenarios in this domain. Read primary sources and case studies that illustrate the tensions between ethical frameworks and practical constraints. Discussion with peers working in or affected by the field helps clarify stakes and challenges.
++Compare three rules for sharing the costs of climate action: polluter pays, beneficiary pays and ability to pay. Apply each to two countries, one that industrialized early and has high past emissions, and one with low past emissions that are now rising fast, and note where the rules disagree. Then read Stephen Gardiner's account of climate change as a perfect moral storm.
+ 
+ ## Common Misconceptions
+-- Applied ethics is just applying pre-existing rules; it actually requires developing new frameworks and refining existing ones.
+-- Applied ethics is merely professional advice; it is genuine philosophical inquiry addressing novel moral problems.
++- Historical responsibility means today's citizens are blamed for their ancestors' emissions. (That objection troubles polluter-pays views, which is one reason some theorists prefer a beneficiary-pays principle: people in rich countries today still benefit from past industrialization, whoever caused the emissions.)
++- Because one person's emissions make no detectable difference, individuals have no climate obligations. (This is debated. Some argue that individuals still owe a fair share of reductions, should avoid taking part in a practice that causes grave harm, or have duties to press for political change.)
++- All emissions are morally alike, so every country should cut by the same proportion. (Henry Shue distinguished subsistence emissions, needed to meet basic needs, from luxury emissions, and argued that the first deserve protection; many burden-sharing views build in a difference of this kind.)
+ 
+ ## Questions
+ 
+ ```yaml
+-- question: "Which of the following best characterizes the main tension in Climate Change Ethics & Justice?"
++- question: "A wealthy country says it should not pay for harm caused by its emissions from the 1800s, because no one then knew emissions were harmful. Which principle avoids this objection while still tying the country's costs to those past emissions?"
+   type: multiple-choice
+   options:
+-    - "Balancing individual autonomy with collective welfare"
+-    - "Determining which ethical framework applies in this domain"
+-    - "Navigating between competing moral principles and practical constraints"
+-    - "Establishing universal rules versus context-dependent decisions"
+-  answer: 2
+-  explanation: "Most advanced ethics topics involve navigating competing principles and practical constraints. The correct answer identifies this structural tension."
+-
+-- question: "The field of climate change ethics & justice emerged primarily because existing ethical frameworks proved insufficient for addressing novel dilemmas."
+-  type: true-false
+-  answer: true
+-  explanation: "Applied ethics domains typically develop in response to novel technological or social challenges that don't fit neatly into traditional ethical categories."
++    - "Polluter pays, because the country's past emissions caused the damage in the first place"
++    - "Beneficiary pays, because people in the country today still enjoy wealth built on those emissions"
++    - "Ability to pay, because costs should fall on whoever has the most resources, whatever their history"
++    - "Subsistence protection, because emissions needed to meet basic needs should not be cut first"
++  answer: 1
++  explanation: "Beneficiary pays does not depend on anyone having known the harm or being at fault, yet it links present costs to past emissions through the benefits they produced. Polluter pays is the principle the objection targets. Ability to pay avoids the objection but ignores history altogether, and protecting subsistence emissions concerns which emissions to cut, not who pays for past ones."
+ 
+-- question: "What is the relationship between climate change ethics & justice and foundational ethical theories like utilitarianism and deontology?"
+-  type: short-answer
+-  answer: "Climate Change Ethics & Justice applies foundational ethical theories to specific contexts, but also reveals tensions and limitations in those theories when applied to complex real-world scenarios."
+-  explanation: "This relationship is bidirectional: foundational theories guide applied ethics, while applied ethics often reveals problems requiring theoretical refinement."
++- question: "Stephen Gardiner calls climate change a perfect moral storm. What does the intergenerational part of the storm refer to?"
++  type: multiple-choice
++  options:
++    - "Older people today tend to worry less about climate change than younger people do"
++    - "Each country prefers that other countries cut their emissions first, so no one acts"
++    - "Our ethical theories give unclear guidance about future people and uncertain harms"
++    - "Present people gain from emitting while much of the harm falls on later generations"
++  answer: 3
++  explanation: "Gardiner's intergenerational storm is that the benefits of emitting come now and many costs come later, so each generation is tempted to pass costs to its successors, who cannot hold it to account. The reluctance of countries to act first belongs to the global part of the storm, and the weakness of our theories is the theoretical part."
+ 
+-- question: "How do differences in moral frameworks (consequentialist vs. deontological) lead to different conclusions in climate change ethics & justice?"
++- question: "Henry Shue argued that emissions needed to meet basic needs should be cut on the same terms as emissions from luxury consumption."
++  type: true-false
++  answer: false
++  explanation: "Shue distinguished subsistence emissions, which people need to meet basic needs, from luxury emissions, and argued that subsistence emissions should be protected while cuts fall on luxury emissions. The distinction is a main reason many views reject equal percentage cuts for rich and poor alike."
++
++- question: "Why does the fact that one person's emissions make no detectable difference to climate harm not settle whether individuals have climate obligations?"
+   type: short-answer
+-  answer: "Consequentialist approaches focus on outcomes and consequences, while deontological approaches emphasize duties and rights. In applied contexts, these frameworks often yield different practical recommendations."
+-  explanation: "Understanding how frameworks diverge in applied settings helps clarify what assumptions drive different ethical conclusions."
++  answer: "Because an obligation need not depend on one act's measurable effect. A person may owe a fair share of a collective effort, may have reason not to take part in a practice that together causes grave harm, or may have a duty to support political action that can make a difference."
++  explanation: "Walter Sinnott-Armstrong argued that individual acts such as a pleasure drive are not wrong because they make no difference, while holding that people have political obligations to push governments to act. Others answer with fair-share or complicity views. The debate remains open."
+ ```
+ 
+ ## Explainer
+ 
+-Climate Change Ethics & Justice brings together ethical theory and practice in a domain where novel challenges require careful reasoning. Unlike foundational ethics, which establishes abstract principles (utilitarianism, deontology, virtue ethics), applied ethics asks how these principles guide action in specific contexts.
++Global Justice & Poverty asked what rich and poor countries owe each other. Intergenerational Ethics & Sustainability asked what present people owe future ones. Environmental Ethics: Foundations asked how humans should value the natural world. Climate ethics combines all three, because carbon dioxide emitted anywhere warms the whole planet, and much of it stays in the atmosphere for centuries.
++
++Start with **distributive justice**. The countries that industrialized first have emitted much of the carbon dioxide now in the air, while many of the countries most exposed to drought, floods and rising seas have emitted little and have fewer resources to cope. Who should pay to cut emissions and to deal with the damage? Three principles compete. **Polluter pays** assigns costs by contribution, but faces the objections that past emitters did not know the harm and that many are dead. **Beneficiary pays** replies that people in rich countries today still benefit from that industrialization. **Ability to pay** assigns costs to those best able to bear them, whatever their history. Henry Shue added a distinction between **subsistence emissions**, needed to meet basic needs, and **luxury emissions**, arguing that the first should be protected. These principles shape arguments about climate finance and about claims for reparations.
+ 
+-The field emerged because technological change, social complexity, and genuine uncertainty create situations where ethical frameworks don't automatically yield clear answers. For example, traditional ethical theory didn't specifically address questions about genetic modification, autonomous weapons, or algorithm bias—yet these issues demand careful moral reasoning.
++The **intergenerational** side adds problems from your earlier study. Future people cannot bargain with us or hold us to account. Our policies will affect which people come to exist, which raises the non-identity problem. And anyone who discounts future harms must decide how much a harm next century counts against a cost today, a choice that turns partly on ethics as well as on data.
+ 
+-A key challenge in applied ethics is that competing frameworks often yield different practical conclusions. A utilitarian might endorse an action that maximizes overall welfare but harms individuals; a deontologist might reject that same action because it violates individual rights. In real-world contexts, decision-makers must navigate these competing frameworks while under time pressure and uncertainty.
++Stephen Gardiner calls this combination a perfect moral storm with three parts. Causes and effects are spread across the globe, harms are spread across generations, and our moral theories are poorly equipped for problems of this shape. Each country, and each generation, is tempted to pass costs to others.
+ 
+-Most applied ethics also involves institutional, legal, and professional contexts that add layers of complexity. Medical ethics isn't just about what's morally right—it involves legal requirements (like informed consent), professional codes of conduct, and resource constraints. Environmental ethics isn't just about what we owe nature—it involves economic incentives, political institutions, and scientific uncertainty.
++The **individual** level is contested. One person's emissions make no detectable difference, and Walter Sinnott-Armstrong argued on that basis that acts such as a pleasure drive are not wrong, though people have political obligations to push for collective action. Others argue that each of us owes a fair share of reductions, or should not take part in a practice that causes grave harm.
+ 
+-Finally, applied ethics is inherently reflective. As practitioners grapple with specific cases, they often discover limitations in existing frameworks or generate new insights about fundamental principles. This feedback between practice and theory is what makes applied ethics a driving force in ongoing moral philosophy.
++Finally, **mitigation**, which cuts emissions, and **adaptation**, which helps people cope with change already under way, compete for resources. Mitigation mainly reduces future harm, while adaptation can also help people facing harm now. How to balance them is a practical question and a moral one.
+diff --git a/domains/philosophy/applied-ethics/consent-and-coercion.md b/domains/philosophy/applied-ethics/consent-and-coercion.md
+index ccad23f9d..be9bfd46b 100644
+--- a/domains/philosophy/applied-ethics/consent-and-coercion.md
++++ b/domains/philosophy/applied-ethics/consent-and-coercion.md
+@@ -22,49 +22,57 @@ status: validated
+ Consent ethics examines when consent is valid and what makes actions coercive. Consent requires voluntariness (absence of coercion), information (understanding what one consents to), and capacity (ability to understand). The field addresses borderline cases: are unequal power relations inherently coercive? Can poverty coerce? Are manipulative offers coercive?
+ 
+ ## How It's Best Learned
+-Engage with concrete cases and real-world scenarios in this domain. Read primary sources and case studies that illustrate the tensions between ethical frameworks and practical constraints. Discussion with peers working in or affected by the field helps clarify stakes and challenges.
++Sort a set of proposals into threats and offers using Robert Nozick's baseline test: a robber's 'your money or your life', a dangerous job at high pay offered to someone with no other work, a large payment to clinical trial volunteers, and a boat owner who will rescue a drowning swimmer only for a fortune. Note which cases the test settles and which it leaves in dispute.
+ 
+ ## Common Misconceptions
+-- Applied ethics is just applying pre-existing rules; it actually requires developing new frameworks and refining existing ones.
+-- Applied ethics is merely professional advice; it is genuine philosophical inquiry addressing novel moral problems.
++- An offer that a desperate person cannot realistically refuse is coercive. (On many accounts coercion requires a threat to make someone worse off than their baseline. An offer that adds an option may still be exploitative or unfair, and whether offers can ever coerce is debated.)
++- A signed consent form shows that valid consent was given. (Valid consent requires understanding, capacity and voluntariness; a signature records agreement but does not show that those conditions were met.)
++- Coercion requires physical force. (A threat can coerce without any force, as when an employer threatens to fire a worker unless they keep quiet about a safety violation.)
+ 
+ ## Questions
+ 
+ ```yaml
+-- question: "Which of the following best characterizes the main tension in Consent & Coercion: Philosophical Foundations?"
++- question: "On Nozick's baseline test, why is a robber's 'your money or your life' a threat while 'I will pay you $500 to paint my house' is an offer?"
+   type: multiple-choice
+   options:
+-    - "Balancing individual autonomy with collective welfare"
+-    - "Determining which ethical framework applies in this domain"
+-    - "Navigating between competing moral principles and practical constraints"
+-    - "Establishing universal rules versus context-dependent decisions"
++    - "Refusing the first leaves you worse off than you would otherwise be; accepting the second leaves you better off"
++    - "The first proposal is illegal and the second is legal, and the test sorts proposals by their legal status"
++    - "The first proposal removes all choice from the person, while the second leaves the person free to choose"
++    - "The first comes from a stranger, while the second comes from someone the person has agreed to deal with"
++  answer: 0
++  explanation: "Nozick's test compares the outcome of a proposal with a baseline, the course of events the person could otherwise expect. The robber proposes to make you worse off than that baseline if you refuse, which marks a threat. The painting job makes you better off if you accept, which marks an offer. The robbery victim still has a choice, and the test turns on baselines rather than on legality or acquaintance."
++
++- question: "A clinical trial pays volunteers so much that poor applicants may overlook the risks. Which concern does this case raise most directly?"
++  type: multiple-choice
++  options:
++    - "Coercion, because the payment threatens to leave applicants worse off if they refuse to enroll"
++    - "Lack of capacity, because financial need makes a person unable to understand a consent form"
++    - "Undue inducement, because the size of the payment may distort applicants' judgment of the risks"
++    - "Deception, because offering payment conceals the risks that the trial poses to its subjects"
+   answer: 2
+-  explanation: "Most advanced ethics topics involve navigating competing principles and practical constraints. The correct answer identifies this structural tension."
++  explanation: "An attractive payment adds an option and threatens nothing, since refusing leaves applicants where they were, so it is not a threat. The worry research ethics calls undue inducement is that a large reward may lead people to discount risks they would otherwise weigh. Poverty does not remove the capacity to understand, and paying subjects does not by itself hide anything. How serious undue inducement is, and how to guard against it, is debated."
+ 
+-- question: "The field of consent & coercion: philosophical foundations emerged primarily because existing ethical frameworks proved insufficient for addressing novel dilemmas."
++- question: "A proposal can be wrongful or exploitative without being coercive."
+   type: true-false
+   answer: true
+-  explanation: "Applied ethics domains typically develop in response to novel technological or social challenges that don't fit neatly into traditional ethical categories."
++  explanation: "An employer who offers a desperate person dangerous work at a very low wage adds an option, so on a baseline view the offer is not coercive. It may still take unfair advantage of the person's need, which is exploitation. Alan Wertheimer is among the philosophers who draw this distinction between exploitation and coercion."
+ 
+-- question: "What is the relationship between consent & coercion: philosophical foundations and foundational ethical theories like utilitarianism and deontology?"
++- question: "Why is it disputed whether poverty can make a worker's consent to a job invalid?"
+   type: short-answer
+-  answer: "Consent & Coercion: Philosophical Foundations applies foundational ethical theories to specific contexts, but also reveals tensions and limitations in those theories when applied to complex real-world scenarios."
+-  explanation: "This relationship is bidirectional: foundational theories guide applied ethics, while applied ethics often reveals problems requiring theoretical refinement."
+-
+-- question: "How do differences in moral frameworks (consequentialist vs. deontological) lead to different conclusions in consent & coercion: philosophical foundations?"
+-  type: short-answer
+-  answer: "Consequentialist approaches focus on outcomes and consequences, while deontological approaches emphasize duties and rights. In applied contexts, these frameworks often yield different practical recommendations."
+-  explanation: "Understanding how frameworks diverge in applied settings helps clarify what assumptions drive different ethical conclusions."
++  answer: "On a baseline view, a job offer adds an option and threatens nothing, so accepting it is voluntary even for a desperate person. Others argue that when injustice leaves someone with no acceptable alternative, their choice is not fully voluntary, or that the employer wrongs them by exploiting their need even if the consent is valid."
++  explanation: "The dispute turns on whether voluntariness depends only on the proposal itself or also on the conditions that make it hard to refuse. Even those who think the consent is valid may judge the arrangement exploitative."
+ ```
+ 
+ ## Explainer
+ 
+-Consent & Coercion: Philosophical Foundations brings together ethical theory and practice in a domain where novel challenges require careful reasoning. Unlike foundational ethics, which establishes abstract principles (utilitarianism, deontology, virtue ethics), applied ethics asks how these principles guide action in specific contexts.
++Moral Reasoning and Justification gave you methods for testing a principle against cases. Consent and coercion are a good place to use them, because consent has a striking moral power: it can make permissible an act that would otherwise be wrong. Surgery without consent wrongs the patient; with consent it is treatment. Taking someone's car without consent is theft; with consent it is borrowing.
++
++Consent has this power only when it is **valid**, and three conditions are usually required. The person must be **informed**, understanding what they are agreeing to. They must have **capacity**, the ability to understand and weigh the decision, which young children and some people with severe cognitive impairments may lack. And the agreement must be **voluntary**, which means at least that it was not obtained by coercion.
+ 
+-The field emerged because technological change, social complexity, and genuine uncertainty create situations where ethical frameworks don't automatically yield clear answers. For example, traditional ethical theory didn't specifically address questions about genetic modification, autonomous weapons, or algorithm bias—yet these issues demand careful moral reasoning.
++What, then, is coercion? Robert Nozick proposed a test based on a **baseline**, the course of events a person could expect if no proposal were made. A **threat** proposes to make you worse off than the baseline if you refuse: a robber who demands your money or your life leaves you worse off than you would otherwise be. An **offer** proposes to make you better off if you accept, as a job or a trade does. On this view threats can coerce, while offers usually cannot, because refusing an offer leaves you where you were.
+ 
+-A key challenge in applied ethics is that competing frameworks often yield different practical conclusions. A utilitarian might endorse an action that maximizes overall welfare but harms individuals; a deontologist might reject that same action because it violates individual rights. In real-world contexts, decision-makers must navigate these competing frameworks while under time pressure and uncertainty.
++Hard cases test the baseline. A boat owner will rescue a drowning swimmer only for a huge fee. Measured against what would otherwise happen, this is an offer; measured against what the boat owner morally ought to do, it is a threat. Alan Wertheimer defended a moralized account on which a proposal coerces only if making it is wrongful and it leaves the person no reasonable alternative. Critics reply that this makes coercion depend too heavily on prior moral judgments.
+ 
+-Most applied ethics also involves institutional, legal, and professional contexts that add layers of complexity. Medical ethics isn't just about what's morally right—it involves legal requirements (like informed consent), professional codes of conduct, and resource constraints. Environmental ethics isn't just about what we owe nature—it involves economic incentives, political institutions, and scientific uncertainty.
++The questions in the Core Idea follow. Can poverty coerce? A job offer adds an option, yet a person with no tolerable alternative may feel they had no choice. Some argue such consent is valid but the arrangement may be **exploitative**, taking unfair advantage of need. Others argue that severe background injustice undermines voluntariness itself. Unequal power raises a similar question: a professor's request to a student involves no explicit threat, but the student may fear one. **Manipulation**, which on one common account works by exploiting biases or emotions instead of engaging a person's reasoning, can undermine consent without any threat at all.
+ 
+-Finally, applied ethics is inherently reflective. As practitioners grapple with specific cases, they often discover limitations in existing frameworks or generate new insights about fundamental principles. This feedback between practice and theory is what makes applied ethics a driving force in ongoing moral philosophy.
++These debates matter in medicine, research, employment, sexual ethics and law, where the line between valid and invalid consent decides whether an act is permitted.
+diff --git a/domains/philosophy/applied-ethics/digital-ethics-social-media.md b/domains/philosophy/applied-ethics/digital-ethics-social-media.md
+index bb188d3d7..488d4a3ba 100644
+--- a/domains/philosophy/applied-ethics/digital-ethics-social-media.md
++++ b/domains/philosophy/applied-ethics/digital-ethics-social-media.md
+@@ -24,49 +24,57 @@ status: validated
+ Digital ethics applies ethical frameworks to technology platforms. Issues include algorithmic amplification of misinformation, harassment and cyberbullying, addiction through persuasive design, and the concentration of power in tech platforms. The field addresses questions about free speech (what content should platforms host), responsibility (who is liable for user-generated harms), and corporate power.
+ 
+ ## How It's Best Learned
+-Engage with concrete cases and real-world scenarios in this domain. Read primary sources and case studies that illustrate the tensions between ethical frameworks and practical constraints. Discussion with peers working in or affected by the field helps clarify stakes and challenges.
++Trace one viral false post through the system: who wrote it, how the ranking algorithm chose to show it, who shared it, and what the platform's rules allowed. At each step, ask whose speech is at stake, who bears responsibility for the harm, and what power the platform exercised. Then ask how the engagement data behind its spread relates to the data collection studied in Privacy Ethics & Surveillance.
+ 
+ ## Common Misconceptions
+-- Applied ethics is just applying pre-existing rules; it actually requires developing new frameworks and refining existing ones.
+-- Applied ethics is merely professional advice; it is genuine philosophical inquiry addressing novel moral problems.
++- When a platform removes posts, it violates free speech in the same way government censorship does. (Legal free-speech protections such as the US First Amendment restrict governments, and private platforms may generally set their own rules. Whether the largest platforms should follow free-speech norms anyway, given their power over public discussion, is a live moral debate.)
++- Platforms are neutral pipes that carry whatever users post. (Ranking and recommendation systems choose what each user sees, so platform design shapes which content spreads. This is why amplification raises questions of responsibility that hosting alone does not.)
++- Persuasive design is a problem only if heavy social media use is a clinical addiction. (Researchers debate whether addiction is the right label, but design that exploits habits to capture attention raises concerns about autonomy whatever the label.)
+ 
+ ## Questions
+ 
+ ```yaml
+-- question: "Which of the following best characterizes the main tension in Digital Ethics & Social Media?"
++- question: "Why does a platform's ranking system make it harder for the platform to deny any responsibility for the spread of false health claims?"
+   type: multiple-choice
+   options:
+-    - "Balancing individual autonomy with collective welfare"
+-    - "Determining which ethical framework applies in this domain"
+-    - "Navigating between competing moral principles and practical constraints"
+-    - "Establishing universal rules versus context-dependent decisions"
++    - "Ranking systems are built by employees, so every post a system promotes has been reviewed and approved by staff"
++    - "Once a platform ranks content, users who share false claims no longer bear any responsibility for doing so"
++    - "Ranking means the platform chooses which posts users see, so its design helps decide how far the claims spread"
++    - "Ranking systems are opaque, and any system that cannot be fully explained is wrongful for that reason alone"
+   answer: 2
+-  explanation: "Most advanced ethics topics involve navigating competing principles and practical constraints. The correct answer identifies this structural tension."
++  explanation: "A platform that only stored posts would play a passive role. A ranking system selects and orders content for each user, so the platform's design choices help decide which claims reach large audiences. That gives it a share of responsibility without removing the responsibility of those who post and share. Ranking is automated, so promoted posts are not individually approved by staff, and opacity alone does not make a system wrongful."
+ 
+-- question: "The field of digital ethics & social media emerged primarily because existing ethical frameworks proved insufficient for addressing novel dilemmas."
+-  type: true-false
+-  answer: true
+-  explanation: "Applied ethics domains typically develop in response to novel technological or social challenges that don't fit neatly into traditional ethical categories."
++- question: "Which argument supports holding the largest platforms to free-speech norms even though they are private companies?"
++  type: multiple-choice
++  options:
++    - "A few platforms host so much public discussion that their moderation rules work like rules for public speech"
++    - "The First Amendment legally binds all private businesses in the same way that it binds governments"
++    - "Private companies have no right to set any rules for the services they choose to offer"
++    - "Free-speech norms protect only true statements, so moderating false claims can never raise any concern"
++  answer: 0
++  explanation: "The argument rests on the platforms' role: when a handful of firms carry much of public conversation, their rules shape what can be said in public much as a law would, but without public accountability. The First Amendment restricts government rather than private firms, companies do set rules for their services, and free-speech norms are not limited to true statements."
+ 
+-- question: "What is the relationship between digital ethics & social media and foundational ethical theories like utilitarianism and deontology?"
+-  type: short-answer
+-  answer: "Digital Ethics & Social Media applies foundational ethical theories to specific contexts, but also reveals tensions and limitations in those theories when applied to complex real-world scenarios."
+-  explanation: "This relationship is bidirectional: foundational theories guide applied ethics, while applied ethics often reveals problems requiring theoretical refinement."
++- question: "Because legal free-speech protections mainly restrict governments, how a private platform moderates speech raises no ethical question."
++  type: true-false
++  answer: false
++  explanation: "Legal and ethical questions come apart. A platform may be legally free to remove or keep posts, yet still face moral questions about fairness, consistency, harm to users and its influence over public debate. The size of the largest platforms makes these questions more pressing."
+ 
+-- question: "How do differences in moral frameworks (consequentialist vs. deontological) lead to different conclusions in digital ethics & social media?"
++- question: "Why might engagement-based ranking create a conflict between an ad-funded platform's business interests and its users' interests?"
+   type: short-answer
+-  answer: "Consequentialist approaches focus on outcomes and consequences, while deontological approaches emphasize duties and rights. In applied contexts, these frameworks often yield different practical recommendations."
+-  explanation: "Understanding how frameworks diverge in applied settings helps clarify what assumptions drive different ethical conclusions."
++  answer: "Ad-funded platforms earn more when users stay longer and interact more, so ranking tends to favor whatever holds attention, which can include outrage or false content. What holds attention is not always what serves users' wellbeing or the quality of public discussion, so the platform's incentive can pull away from users' interests."
++  explanation: "This links persuasive design, amplification and power: the platform controls the design and profits from engagement, while users and the public bear many of the costs. How large these effects are is studied and debated, but the incentive itself is the ethical concern."
+ ```
+ 
+ ## Explainer
+ 
+-Digital Ethics & Social Media brings together ethical theory and practice in a domain where novel challenges require careful reasoning. Unlike foundational ethics, which establishes abstract principles (utilitarianism, deontology, virtue ethics), applied ethics asks how these principles guide action in specific contexts.
++AI Ethics: Foundations introduced bias, opacity, accountability and concentrated power in automated systems. Privacy Ethics & Surveillance examined how data about people is gathered and used. Digital ethics applies both to social media platforms, which now carry a large share of public conversation.
++
++Begin with **amplification**. A platform does more than store posts. Its ranking and recommendation systems decide what each user sees, often by predicting what will hold attention. If false or inflammatory content draws more engagement, a system tuned for engagement may spread it further. Researchers disagree about how large these effects are, but the structure raises a moral question: when a design choice helps a falsehood reach millions of people, how much of the harm belongs to the platform and how much to the person who posted it?
+ 
+-The field emerged because technological change, social complexity, and genuine uncertainty create situations where ethical frameworks don't automatically yield clear answers. For example, traditional ethical theory didn't specifically address questions about genetic modification, autonomous weapons, or algorithm bias—yet these issues demand careful moral reasoning.
++That leads to **responsibility**. In the United States, Section 230 of the Communications Decency Act generally protects platforms from being treated as the publisher of what users post, and also protects good-faith removal of content. Supporters say this makes open online speech possible; critics say it lets firms profit from harms they help cause. The ethical question is separate from the legal one. Harassment and cyberbullying show the stakes: targets can suffer serious harm, and a platform's tools for blocking, reporting and enforcement shape how easily attackers reach them. A platform may owe duties to such users even where the law does not require it to act.
+ 
+-A key challenge in applied ethics is that competing frameworks often yield different practical conclusions. A utilitarian might endorse an action that maximizes overall welfare but harms individuals; a deontologist might reject that same action because it violates individual rights. In real-world contexts, decision-makers must navigate these competing frameworks while under time pressure and uncertainty.
++**Free speech** pulls the other way. Legal free-speech protections mainly limit governments, so a private platform is generally free to remove posts. Yet a few platforms host so much public discussion that their rules work like laws for public speech, set without public accountability. Some argue this calls for transparent, consistent moderation, or for treating the largest platforms more like public utilities. Others warn that pressure to remove more content invites overreach and can silence dissent. John Stuart Mill's harm principle offers one way to draw the line, but people disagree about what counts as harm online.
+ 
+-Most applied ethics also involves institutional, legal, and professional contexts that add layers of complexity. Medical ethics isn't just about what's morally right—it involves legal requirements (like informed consent), professional codes of conduct, and resource constraints. Environmental ethics isn't just about what we owe nature—it involves economic incentives, political institutions, and scientific uncertainty.
++**Persuasive design** raises a question of autonomy. Features such as infinite scroll, unpredictable rewards and frequent notifications are built to keep people using a service. Whether heavy use amounts to addiction is debated, but design that exploits habits to capture attention can weaken people's control over their own time.
+ 
+-Finally, applied ethics is inherently reflective. As practitioners grapple with specific cases, they often discover limitations in existing frameworks or generate new insights about fundamental principles. This feedback between practice and theory is what makes applied ethics a driving force in ongoing moral philosophy.
++Behind all of these lies **concentrated power**. A small number of firms control the data, the design and the rules for billions of users, which ties digital ethics back to the privacy and AI questions you have already studied.
