@@ -1,0 +1,9 @@
+part	claims	wrong	action	note
+core	6	0	none	Universal tree as classic claim; Clements 1985, Sagey 1986, McCarthy 1988, Clements & Hume 1995 correctly cited; single-node action predicts natural classes; Mielke 2008 emergent features framed as later critique, no winner.
+how	4	0	none	Standard tree nodes, Place spreading for nasal assimilation, no node grouping [voice]+[Labial], read critique against predictions: all sound.
+mis	3	0	none	Universal vs language-specific attribution right; [voice]+[Labial] non-spreading prediction right; real variation on [nasal] (Sagey soft-palate vs Root in Clements & Hume) and [continuant] (manner node vs oral cavity) and V-place/C-place.
+q0	4	0	none	Solved: Place spreading (key 1) is the only correct option; Laryngeal copies voicing, Root gives total assimilation, three rules miss the generalization.
+q1	4	0	none	Solved: key 1 correct; Clements & Hume share Labial/Coronal/Dorsal across C and V (round=Labial, front=Coronal, back=Dorsal) with V-place dependent within C-place; other options false (separate sets, no Place node, emergent view).
+q2	3	0	none	Solved: false is correct; Mielke argues features emerge from learned patterns and many recurrent classes are hard to state in standard feature sets.
+q3	4	0	none	Model answer correct: [voice] under Laryngeal, [Labial] under Place, lowest common node is Root, Root spreading is total assimilation; falsifiability framing fine.
+ex	14	0	none	McCarthy 1988 puts [sonorant]/[consonantal] in Root; Laryngeal holds [voice]/[spread glottis]/[constricted glottis]; Clements 1985 supralaryngeal node over Place and Manner; Sagey articulator model with [round] under Labial and [anterior] under Coronal ([distributed] omitted, fine since 'such as'); Clements & Hume oral cavity node replaces supralaryngeal, unified C/V place with V-place inside C-place; Mielke 2008 book title and argument correct; debate left open.
