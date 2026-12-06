@@ -398,3 +398,7 @@
 2026-12-05 22:45	rc-BP06 (8 wrong fixed, 6 in Core Ideas). Committed BP06 bed7d870f. Launched r-BP04. Done 37/70.
 2026-12-05 22:47	rc-BP07 (4 section + 2 core fixes). Committed BP07 359970642. Launched r-BP08. Done 45/70.
 2026-12-05 22:53	PAUSED by Griffin. No new launches. In flight (writing, will be uncommitted/unchecked): r-BP03 r-BP04 r-BP08. Brief: review/2026-12-05-develop/BRIEF.md.
+2026-12-05 22:57	Griffin: 1=A (reorder, push mine), 2=C (pause lessons until reset Dec 12), 3=rewrite feature geometry, 4=keep rebuild before lessons. Launched w-featgeo. Told okg-explainers reorder approved; will signal when tree clean. BP03/04/08 to be saved as patches + stashed when writers finish.
+2026-12-05 22:58	r-BP03 done (9/9; core flag informed-consent Nuremberg/Tuskegee order). qcheck ok. Saved boiler/BP03.diff and stashed (unchecked). Resume: git apply boiler/BP03.diff, then rc-BP03.
+2026-12-05 23:04	r-BP04 done (8/8). qcheck ok. Saved boiler/BP04.diff and stashed (unchecked).
+2026-12-05 23:04	r-BP08 done (8/8; minor core flag science-and-democracy). qcheck ok. Saved boiler/BP08.diff, stashed. All agents idle. Committing logs, then signalling okg-explainers to reorder.

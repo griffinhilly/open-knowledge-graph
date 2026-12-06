@@ -1,0 +1,789 @@
+diff --git a/domains/philosophy/applied-ethics/global-justice-poverty.md b/domains/philosophy/applied-ethics/global-justice-poverty.md
+index 3e4b1c4ad..40e7fb030 100644
+--- a/domains/philosophy/applied-ethics/global-justice-poverty.md
++++ b/domains/philosophy/applied-ethics/global-justice-poverty.md
+@@ -24,49 +24,55 @@ status: validated
+ Global justice examines moral obligations across international borders. Cosmopolitans argue that everyone has obligations to all humans regardless of nationality; nationalists give priority to fellow citizens. Central questions include: Do wealthy nations have obligations to reduce global poverty? Can colonialism and historical exploitation generate reparative duties? What role should international institutions play?
+ 
+ ## How It's Best Learned
+-Engage with concrete cases and real-world scenarios in this domain. Read primary sources and case studies that illustrate the tensions between ethical frameworks and practical constraints. Discussion with peers working in or affected by the field helps clarify stakes and challenges.
++Start with Peter Singer's "Famine, Affluence, and Morality" and its drowning-child case, and note which premise each critic rejects. Then read Thomas Pogge's argument that affluent countries harm the poor through the global institutional order. Compare the two grounds of obligation, a duty to aid and a duty not to harm, and ask which survives the statist reply that justice stops at borders.
+ 
+ ## Common Misconceptions
+-- Applied ethics is just applying pre-existing rules; it actually requires developing new frameworks and refining existing ones.
+-- Applied ethics is merely professional advice; it is genuine philosophical inquiry addressing novel moral problems.
++- Cosmopolitans hold that no one may favor their own family or compatriots. (Many cosmopolitans allow some special obligations. Their central claim is that every person counts equally as a unit of moral concern, so nationality alone cannot cancel duties to outsiders.)
++- Nationalists and statists deny that rich countries owe anything to the global poor. (Most accept some duties abroad. John Rawls defends a duty of assistance to burdened societies, and Thomas Nagel accepts humanitarian duties; what they deny is that full principles of distributive justice apply worldwide.)
++- The global poverty debate is only about how much charity the rich should give. (Pogge argues that the affluent help cause poverty through rules they impose, which makes the duty one of not harming. Arguments from colonialism appeal to repair for past wrongs, which also goes beyond charity.)
+ 
+ ## Questions
+ 
+ ```yaml
+-- question: "Which of the following best characterizes the main tension in Global Justice & Poverty?"
++- question: "Peter Singer and Thomas Pogge both argue that affluent people have strong obligations to the global poor. How does Pogge's ground for the obligation differ from Singer's?"
+   type: multiple-choice
+   options:
+-    - "Balancing individual autonomy with collective welfare"
+-    - "Determining which ethical framework applies in this domain"
+-    - "Navigating between competing moral principles and practical constraints"
+-    - "Establishing universal rules versus context-dependent decisions"
++    - "Pogge accepts Singer's duty to prevent suffering at small cost but limits it to people who share a state"
++    - "Pogge holds that the affluent help impose a global order that harms the poor, so the duty is not to harm"
++    - "Pogge holds that obligations of justice arise only among people who live under one coercive government"
++    - "Pogge argues that poverty is caused by corrupt local rulers, so the duty is to reform poor countries' politics"
++  answer: 1
++  explanation: "Singer grounds the obligation in a duty to prevent something bad when doing so sacrifices nothing of comparable moral importance. Pogge instead argues that affluent countries shape and uphold international rules, such as the privileges that let any group holding power sell a country's resources and borrow in its name, and that these rules foreseeably keep many people poor. On that view the affluent violate a negative duty not to harm. The view that justice needs a shared coercive state is Nagel's statist position, and Pogge rejects explanations that blame poverty on local factors alone."
++
++- question: "In The Law of Peoples, how does John Rawls treat the gap between rich and poor societies?"
++  type: multiple-choice
++  options:
++    - "He extends the difference principle worldwide, so global rules should favor the worst-off individuals"
++    - "He holds that well-ordered peoples owe nothing to societies beyond their own borders"
++    - "He holds a duty to help burdened societies until they can sustain liberal or decent institutions"
++    - "He argues that former colonial powers owe reparations in proportion to the wealth they extracted"
+   answer: 2
+-  explanation: "Most advanced ethics topics involve navigating competing principles and practical constraints. The correct answer identifies this structural tension."
++  explanation: "Rawls's duty of assistance aims to help burdened societies become well-ordered, and it has a cutoff: once a society can sustain liberal or decent institutions, the duty ends even if inequality remains. Cosmopolitan critics, including Charles Beitz and Pogge, argued that Rawls's own reasoning supports a global difference principle, which Rawls rejected. He did accept duties beyond borders, so the claim that peoples owe nothing is wrong, and reparations for colonialism are not part of his account."
+ 
+-- question: "The field of global justice & poverty emerged primarily because existing ethical frameworks proved insufficient for addressing novel dilemmas."
++- question: "Statist views such as Thomas Nagel's hold that wealthy states owe nothing at all to people in poor countries."
+   type: true-false
+-  answer: true
+-  explanation: "Applied ethics domains typically develop in response to novel technological or social challenges that don't fit neatly into traditional ethical categories."
+-
+-- question: "What is the relationship between global justice & poverty and foundational ethical theories like utilitarianism and deontology?"
+-  type: short-answer
+-  answer: "Global Justice & Poverty applies foundational ethical theories to specific contexts, but also reveals tensions and limitations in those theories when applied to complex real-world scenarios."
+-  explanation: "This relationship is bidirectional: foundational theories guide applied ethics, while applied ethics often reveals problems requiring theoretical refinement."
++  answer: false
++  explanation: "Nagel argues that the demands of socioeconomic justice, such as egalitarian distribution, hold only among people who share a coercive state, because only they are jointly subject to its laws. He accepts humanitarian duties to relieve severe suffering abroad. The statist claim limits the scope of justice, not the scope of all moral concern."
+ 
+-- question: "How do differences in moral frameworks (consequentialist vs. deontological) lead to different conclusions in global justice & poverty?"
++- question: "Why could someone who rejects Singer's demanding duty to aid still accept that colonial history creates duties to some poor countries?"
+   type: short-answer
+-  answer: "Consequentialist approaches focus on outcomes and consequences, while deontological approaches emphasize duties and rights. In applied contexts, these frameworks often yield different practical recommendations."
+-  explanation: "Understanding how frameworks diverge in applied settings helps clarify what assumptions drive different ethical conclusions."
++  answer: "Because the two duties have different grounds. Singer's duty rests on the capacity to prevent suffering, while a reparative duty rests on having wrongfully harmed others, or benefiting from that harm, and on owing repair for its lasting effects."
++  explanation: "Many people who think a duty of beneficence to strangers is weak still accept that wrongdoers must compensate those they harmed. Reparative arguments face their own questions: whether present states and citizens inherit responsibility for past wrongs, and how far today's poverty can be traced to colonial rule. These questions remain contested."
+ ```
+ 
+ ## Explainer
+ 
+-Global Justice & Poverty brings together ethical theory and practice in a domain where novel challenges require careful reasoning. Unlike foundational ethics, which establishes abstract principles (utilitarianism, deontology, virtue ethics), applied ethics asks how these principles guide action in specific contexts.
++From Distributive Justice: Applied Questions you know the debate over how a society should share income, wealth and opportunity among its members. From Cosmopolitanism you know the view that each person is a unit of moral concern, whatever their nationality. Global justice asks whether principles of distribution stop at a country's border. The question matters because the country where a person is born shapes their life prospects to a large degree.
+ 
+-The field emerged because technological change, social complexity, and genuine uncertainty create situations where ethical frameworks don't automatically yield clear answers. For example, traditional ethical theory didn't specifically address questions about genetic modification, autonomous weapons, or algorithm bias—yet these issues demand careful moral reasoning.
++**Peter Singer** gave the best-known argument for strong duties. If you pass a shallow pond where a child is drowning, you ought to wade in even if it ruins your clothes. Singer's principle generalizes the case: if we can prevent something bad without sacrificing anything of comparable moral importance, we ought to do it. Distance, he argues, makes no moral difference, and neither does the fact that many others could also help. The conclusion is demanding, and critics point to disanalogies: a donation's effects are uncertain, the need never ends, and no single identifiable victim stands in front of you.
+ 
+-A key challenge in applied ethics is that competing frameworks often yield different practical conclusions. A utilitarian might endorse an action that maximizes overall welfare but harms individuals; a deontologist might reject that same action because it violates individual rights. In real-world contexts, decision-makers must navigate these competing frameworks while under time pressure and uncertainty.
++**Thomas Pogge** takes a different route. He argues that affluent countries do more than fail to help: they shape and uphold a global institutional order that foreseeably keeps many people poor. His examples include the international resource and borrowing privileges, which let whoever holds power in a country sell its resources and borrow in its name. If Pogge is right, the affluent violate a negative duty not to harm, which many moral views treat as stronger than a duty to aid. His causal claims about the global order are disputed.
+ 
+-Most applied ethics also involves institutional, legal, and professional contexts that add layers of complexity. Medical ethics isn't just about what's morally right—it involves legal requirements (like informed consent), professional codes of conduct, and resource constraints. Environmental ethics isn't just about what we owe nature—it involves economic incentives, political institutions, and scientific uncertainty.
++The **scope** debate asks who owes justice to whom. In The Law of Peoples, **John Rawls** rejected a global difference principle and defended a duty of assistance to burdened societies, which ends once they can sustain liberal or decent institutions. **Thomas Nagel** argued that egalitarian justice holds only among people who share a coercive state, though humanitarian duties reach everyone. Cosmopolitans such as **Charles Beitz** argue that the global economy is itself a system of cooperation and power, so principles of justice should apply to it. Nationalists such as **David Miller** give weight to compatriots and to national responsibility, while accepting duties to protect basic human rights everywhere.
+ 
+-Finally, applied ethics is inherently reflective. As practitioners grapple with specific cases, they often discover limitations in existing frameworks or generate new insights about fundamental principles. This feedback between practice and theory is what makes applied ethics a driving force in ongoing moral philosophy.
++Two further questions run through the field. Can **colonialism** and past exploitation create reparative duties for present states, and how far can today's poverty be traced to them? And what part should **international institutions** play, as possible causes of harm on Pogge's view and as agents that can carry duties no single state can meet?
+diff --git a/domains/philosophy/applied-ethics/humanitarian-intervention-ethics.md b/domains/philosophy/applied-ethics/humanitarian-intervention-ethics.md
+index 5364bd785..c176a2355 100644
+--- a/domains/philosophy/applied-ethics/humanitarian-intervention-ethics.md
++++ b/domains/philosophy/applied-ethics/humanitarian-intervention-ethics.md
+@@ -24,49 +24,57 @@ status: validated
+ Humanitarian intervention ethics examines when, if ever, states can violate another state's sovereignty to prevent atrocities like genocide or ethnic cleansing. The Responsibility to Protect doctrine claims that sovereignty is conditional—nations that cannot or will not protect their citizens forfeit the right to non-intervention. Critics worry this doctrine enables neo-colonialism and selective intervention.
+ 
+ ## How It's Best Learned
+-Engage with concrete cases and real-world scenarios in this domain. Read primary sources and case studies that illustrate the tensions between ethical frameworks and practical constraints. Discussion with peers working in or affected by the field helps clarify stakes and challenges.
++Compare Rwanda in 1994, where the UN and outside powers failed to stop a genocide, with NATO's 1999 Kosovo campaign, which went ahead without UN Security Council authorization. Run each case through the criteria from Just War Theory: just cause, legitimate authority, right intention, last resort and prospect of success. Then read the 2005 World Summit paragraphs on the Responsibility to Protect and ask what they settle.
+ 
+ ## Common Misconceptions
+-- Applied ethics is just applying pre-existing rules; it actually requires developing new frameworks and refining existing ones.
+-- Applied ethics is merely professional advice; it is genuine philosophical inquiry addressing novel moral problems.
++- The Responsibility to Protect lets any state use force whenever a government abuses its people. (As UN members endorsed it in 2005, it covers four crimes: genocide, war crimes, ethnic cleansing and crimes against humanity. It puts prevention and assistance first and routes collective force through the Security Council.)
++- Humanitarian intervention means sending aid. (In this debate it means coercive action, usually military, inside a state without its consent, to stop mass atrocities. Delivering relief with a government's consent raises different questions.)
++- An intervention with strategic motives cannot count as humanitarian. (States usually act from mixed motives, and Michael Walzer is among those who treat this as the normal case. Many theorists ask whether a humanitarian purpose is present and whether the action protects people; how pure the intention must be is debated.)
+ 
+ ## Questions
+ 
+ ```yaml
+-- question: "Which of the following best characterizes the main tension in Humanitarian Intervention & Sovereignty?"
++- question: "What change in the idea of sovereignty does the Responsibility to Protect make?"
+   type: multiple-choice
+   options:
+-    - "Balancing individual autonomy with collective welfare"
+-    - "Determining which ethical framework applies in this domain"
+-    - "Navigating between competing moral principles and practical constraints"
+-    - "Establishing universal rules versus context-dependent decisions"
+-  answer: 2
+-  explanation: "Most advanced ethics topics involve navigating competing principles and practical constraints. The correct answer identifies this structural tension."
+-
+-- question: "The field of humanitarian intervention & sovereignty emerged primarily because existing ethical frameworks proved insufficient for addressing novel dilemmas."
+-  type: true-false
+-  answer: true
+-  explanation: "Applied ethics domains typically develop in response to novel technological or social challenges that don't fit neatly into traditional ethical categories."
++    - "Sovereignty belongs to whatever government controls a territory, whatever it does to the people living there"
++    - "Sovereignty is set aside, so international bodies may govern any state that violates human rights"
++    - "Sovereignty is held only by democracies, so non-democratic states have no claim against intervention"
++    - "Sovereignty includes a duty to protect one's population, which others share if a state manifestly fails"
++  answer: 3
++  explanation: "The doctrine recasts sovereignty as responsibility. Each state must protect its people from mass atrocity crimes; other states should help it do so; and if a state manifestly fails, the international community may act, with force as a last resort and through the Security Council. The first option states the older view that the doctrine rejects, and the doctrine neither abolishes sovereignty nor limits it to democracies."
+ 
+-- question: "What is the relationship between humanitarian intervention & sovereignty and foundational ethical theories like utilitarianism and deontology?"
+-  type: short-answer
+-  answer: "Humanitarian Intervention & Sovereignty applies foundational ethical theories to specific contexts, but also reveals tensions and limitations in those theories when applied to complex real-world scenarios."
+-  explanation: "This relationship is bidirectional: foundational theories guide applied ethics, while applied ethics often reveals problems requiring theoretical refinement."
++- question: "NATO's 1999 bombing campaign over Kosovo went ahead without Security Council authorization. Which just war criterion does that fact bear on most directly?"
++  type: multiple-choice
++  options:
++    - "Legitimate authority"
++    - "Proportionality in the conduct of war"
++    - "Discrimination between combatants and civilians"
++    - "Reasonable prospect of success"
++  answer: 0
++  explanation: "Legitimate authority asks who may authorize the use of force. Under the UN Charter, force beyond self-defense requires Security Council authorization, so Kosovo raised the question whether a regional alliance could act in its place. An independent international commission later called the campaign illegal but legitimate, separating legal authority from moral justification. The other criteria concern how force is used or whether it will work, not who authorizes it."
+ 
+-- question: "How do differences in moral frameworks (consequentialist vs. deontological) lead to different conclusions in humanitarian intervention & sovereignty?"
++- question: "Critics who say humanitarian intervention is applied selectively are thereby arguing that intervention is never morally permissible."
++  type: true-false
++  answer: false
++  explanation: "The selectivity objection points to inconsistency: powerful states intervene where their interests align and stay out elsewhere. One can accept that a particular intervention saved lives and still object that similar cases were ignored. Critics use selectivity to question states' motives and the fairness of the norm, and some go further, but the objection alone does not show that every intervention is wrong."
++
++- question: "Why does the 'reasonable prospect of success' criterion make humanitarian intervention harder to justify than the gravity of an atrocity alone would suggest?"
+   type: short-answer
+-  answer: "Consequentialist approaches focus on outcomes and consequences, while deontological approaches emphasize duties and rights. In applied contexts, these frameworks often yield different practical recommendations."
+-  explanation: "Understanding how frameworks diverge in applied settings helps clarify what assumptions drive different ethical conclusions."
++  answer: "Because a just cause is not enough. Military force can kill civilians, widen a conflict or leave a collapsed state behind, so if an intervention is unlikely to stop the atrocity at acceptable cost, the criterion counts against it however grave the crimes."
++  explanation: "Supporters of intervention cite cases where force halted killing; critics point to cases where it was followed by long instability. The 2011 intervention in Libya is disputed on these grounds: a Security Council mandate to protect civilians was followed by regime change and years of conflict, and observers disagree about what would have happened without it."
+ ```
+ 
+ ## Explainer
+ 
+-Humanitarian Intervention & Sovereignty brings together ethical theory and practice in a domain where novel challenges require careful reasoning. Unlike foundational ethics, which establishes abstract principles (utilitarianism, deontology, virtue ethics), applied ethics asks how these principles guide action in specific contexts.
++Just War Theory gave you criteria for going to war, and Global Justice & Poverty asked whether moral duties stop at borders. Humanitarian intervention joins the two questions: may a state use force inside another state, without its consent, to stop the mass killing of that state's own people?
++
++The **non-intervention** norm has strong support. The UN Charter forbids the use of force against the territorial integrity or political independence of any state, except in self-defense or with Security Council authorization. Philosophers defend the norm on several grounds. It protects weak states from powerful ones. It respects a people's right to shape its own political life, a point Michael Walzer develops in Just and Unjust Wars. And John Stuart Mill argued that freedom a people wins by its own efforts is more likely to last than freedom imposed from outside.
+ 
+-The field emerged because technological change, social complexity, and genuine uncertainty create situations where ethical frameworks don't automatically yield clear answers. For example, traditional ethical theory didn't specifically address questions about genetic modification, autonomous weapons, or algorithm bias—yet these issues demand careful moral reasoning.
++Against this stand the cases where atrocity met inaction. In Rwanda in 1994, genocide unfolded while the UN and outside powers failed to stop it. If sovereignty exists to protect people, it is hard to see why it should shield a government that murders them. Even Walzer, a strong defender of sovereignty, allows intervention against acts that shock the moral conscience of humankind, such as massacre or enslavement.
+ 
+-A key challenge in applied ethics is that competing frameworks often yield different practical conclusions. A utilitarian might endorse an action that maximizes overall welfare but harms individuals; a deontologist might reject that same action because it violates individual rights. In real-world contexts, decision-makers must navigate these competing frameworks while under time pressure and uncertainty.
++The **Responsibility to Protect** turned this thought into a doctrine. Proposed by an international commission in 2001 and endorsed at the 2005 UN World Summit, it treats sovereignty as responsibility. Each state must protect its population from genocide, war crimes, ethnic cleansing and crimes against humanity. Other states should help it do so. If peaceful means fail and a state is manifestly failing to protect its people, other states are prepared to take collective action through the Security Council.
+ 
+-Most applied ethics also involves institutional, legal, and professional contexts that add layers of complexity. Medical ethics isn't just about what's morally right—it involves legal requirements (like informed consent), professional codes of conduct, and resource constraints. Environmental ethics isn't just about what we owe nature—it involves economic incentives, political institutions, and scientific uncertainty.
++Just war criteria still apply. On most accounts, **just cause** requires mass atrocity, not ordinary repression. **Legitimate authority** is disputed: NATO's 1999 Kosovo campaign lacked Security Council approval, and an independent commission later called it illegal but legitimate. **Right intention** is complicated by mixed motives. **Last resort** and a **reasonable prospect of success** ask whether force will help or make things worse.
+ 
+-Finally, applied ethics is inherently reflective. As practitioners grapple with specific cases, they often discover limitations in existing frameworks or generate new insights about fundamental principles. This feedback between practice and theory is what makes applied ethics a driving force in ongoing moral philosophy.
++Critics raise two main worries. **Selectivity**: powerful states intervene where it suits them and ignore similar crimes elsewhere. **Neo-colonialism**: the language of protection can cover the pursuit of power over weaker, often formerly colonized, states. The 2011 intervention in Libya, which began as civilian protection and ended in regime change, sharpened both worries. Defenders reply that inconsistent rescue is better than none. The debate over when sovereignty gives way remains open.
+diff --git a/domains/philosophy/applied-ethics/immigration-ethics.md b/domains/philosophy/applied-ethics/immigration-ethics.md
+index b1c1dab5b..391f4bd29 100644
+--- a/domains/philosophy/applied-ethics/immigration-ethics.md
++++ b/domains/philosophy/applied-ethics/immigration-ethics.md
+@@ -22,49 +22,58 @@ status: validated
+ Immigration ethics examines whether states have the right to control borders and exclude immigrants. Open-borders advocates argue that restricting immigration is indefensible when people face poverty or persecution. Restrictivists argue that states can prioritize citizens and control membership. The field addresses refugee rights, asylum, family separation, and labor exploitation of migrants.
+ 
+ ## How It's Best Learned
+-Engage with concrete cases and real-world scenarios in this domain. Read primary sources and case studies that illustrate the tensions between ethical frameworks and practical constraints. Discussion with peers working in or affected by the field helps clarify stakes and challenges.
++Begin with Joseph Carens's claim that citizenship in rich democracies works like feudal birthright privilege. Set it beside Christopher Heath Wellman's argument that states, like individuals, have freedom of association, and find the premise where the two part. Then test both on a hard case: a person fleeing poverty rather than persecution, who does not count as a refugee under the 1951 Refugee Convention.
+ 
+ ## Common Misconceptions
+-- Applied ethics is just applying pre-existing rules; it actually requires developing new frameworks and refining existing ones.
+-- Applied ethics is merely professional advice; it is genuine philosophical inquiry addressing novel moral problems.
++- Open-borders advocates want to abolish states or all border checks. (Most defend a strong presumption in favor of free movement that states may override for serious reasons, such as a threat to public order. Their claim is that exclusion carries the burden of justification.)
++- Anyone fleeing hardship is legally a refugee. (The 1951 Refugee Convention covers people with a well-founded fear of persecution for reasons of race, religion, nationality, membership of a particular social group or political opinion. People fleeing poverty alone fall outside it, and some philosophers argue that the definition is too narrow.)
++- Because there is a human right to leave one's country, there must be a right to enter another. (International law recognizes a right to leave but no general right to enter a state of which one is not a citizen. Whether that asymmetry is coherent is part of the philosophical debate.)
++- Arguments for restriction rest only on economic self-interest. (Many appeal instead to self-determination, freedom of association, or the preservation of a national culture and democratic institutions.)
+ 
+ ## Questions
+ 
+ ```yaml
+-- question: "Which of the following best characterizes the main tension in Immigration Ethics & Border Rights?"
++- question: "Joseph Carens compares citizenship in wealthy democracies to feudal privilege. Which feature of citizenship does the comparison target?"
+   type: multiple-choice
+   options:
+-    - "Balancing individual autonomy with collective welfare"
+-    - "Determining which ethical framework applies in this domain"
+-    - "Navigating between competing moral principles and practical constraints"
+-    - "Establishing universal rules versus context-dependent decisions"
++    - "Citizens of rich states tend to vote for policies that protect the interests of the wealthy"
++    - "Modern states, like feudal lords, claim ownership of all the land within their borders"
++    - "It is a status assigned largely by birth that greatly shapes a person's life prospects"
++    - "It once required military service from citizens, as feudal land tenure did from vassals"
+   answer: 2
+-  explanation: "Most advanced ethics topics involve navigating competing principles and practical constraints. The correct answer identifies this structural tension."
++  explanation: "Carens's point is that feudal status was inherited, hard to change and decisive for a person's opportunities, and that citizenship in a rich country works the same way. If liberal democracies reject inherited privilege at home, he argues, they owe a justification for an arrangement that keeps most people out of places where their prospects would be far better. The comparison is about birthright and opportunity, not about voting, land ownership or military service."
+ 
+-- question: "The field of immigration ethics & border rights emerged primarily because existing ethical frameworks proved insufficient for addressing novel dilemmas."
++- question: "Christopher Heath Wellman argues that a legitimate state, like a person declining to marry, may refuse to associate with would-be immigrants. Which reply targets the analogy most directly?"
++  type: multiple-choice
++  options:
++    - "Immigration tends to raise total economic output, so receiving countries usually gain from admitting more people"
++    - "A rejected suitor can still marry others, but a border uses force to bar people from a whole territory"
++    - "Many would-be immigrants are refugees, and international law bars states from returning refugees to persecution"
++    - "Immigrants add to the culture of receiving countries, so excluding them makes a society poorer"
++  answer: 1
++  explanation: "This reply attacks the analogy itself: declining a marriage leaves the other person free to marry someone else and uses no force, while a border is enforced coercively and closes off jobs, homes and relationships across a whole territory. Critics add that a border also limits citizens who want to hire, house or marry outsiders. The other options raise economic, legal or cultural points that may bear on policy but leave the marriage analogy untouched."
++
++- question: "International human rights law recognizes a right to leave any country, including one's own, but no general right to enter a country of which one is not a citizen."
+   type: true-false
+   answer: true
+-  explanation: "Applied ethics domains typically develop in response to novel technological or social challenges that don't fit neatly into traditional ethical categories."
++  explanation: "The Universal Declaration of Human Rights says everyone has the right to leave any country and to return to their own, but it grants no right to enter other states. Open-borders theorists argue that this asymmetry is unstable, since a right to leave means little without somewhere to go. Defenders reply that the right to leave protects against being trapped by one's own state, which does not require any particular state to admit a person."
+ 
+-- question: "What is the relationship between immigration ethics & border rights and foundational ethical theories like utilitarianism and deontology?"
++- question: "How does Arash Abizadeh's border-coercion argument challenge the claim that a democracy may set immigration policy by the votes of its own citizens alone?"
+   type: short-answer
+-  answer: "Immigration Ethics & Border Rights applies foundational ethical theories to specific contexts, but also reveals tensions and limitations in those theories when applied to complex real-world scenarios."
+-  explanation: "This relationship is bidirectional: foundational theories guide applied ethics, while applied ethics often reveals problems requiring theoretical refinement."
+-
+-- question: "How do differences in moral frameworks (consequentialist vs. deontological) lead to different conclusions in immigration ethics & border rights?"
+-  type: short-answer
+-  answer: "Consequentialist approaches focus on outcomes and consequences, while deontological approaches emphasize duties and rights. In applied contexts, these frameworks often yield different practical recommendations."
+-  explanation: "Understanding how frameworks diverge in applied settings helps clarify what assumptions drive different ethical conclusions."
++  answer: "Abizadeh holds that democratic legitimacy requires justifying coercion to everyone subject to it. A border regime coerces the foreigners it keeps out, so its policy must be justified to them as well, which a vote of citizens alone does not do."
++  explanation: "If the premise holds, unilateral control of borders lacks democratic legitimacy. David Miller replied that border controls mostly prevent entry rather than coerce in the relevant sense, since outsiders keep many other options. Whether prevention counts as coercion is the point in dispute."
+ ```
+ 
+ ## Explainer
+ 
+-Immigration Ethics & Border Rights brings together ethical theory and practice in a domain where novel challenges require careful reasoning. Unlike foundational ethics, which establishes abstract principles (utilitarianism, deontology, virtue ethics), applied ethics asks how these principles guide action in specific contexts.
++Global Justice & Poverty showed how much a person's life prospects depend on the country of their birth. Immigration ethics asks whether states may stop people from moving to improve those prospects. Nearly every state claims a right to decide who enters and who becomes a member. Philosophers ask what, if anything, justifies that claim.
++
++The case for **open borders** comes from several directions. **Joseph Carens** argued that citizenship in a rich democracy works like feudal privilege: an inherited status, assigned by birth, that decides a great deal about a person's life, and one that liberal egalitarians should find hard to defend. Libertarians add that stopping a willing migrant from renting from a willing landlord or working for a willing employer is coercion that needs a reason. Utilitarians point to the welfare gains that moving often brings to migrants. Most open-borders views still allow restrictions for serious reasons, such as a threat to public order.
+ 
+-The field emerged because technological change, social complexity, and genuine uncertainty create situations where ethical frameworks don't automatically yield clear answers. For example, traditional ethical theory didn't specifically address questions about genetic modification, autonomous weapons, or algorithm bias—yet these issues demand careful moral reasoning.
++The case for **state discretion** also takes several forms. **Michael Walzer** compared political communities to clubs and families and argued that control over membership protects a community's distinct way of life. He held, though, that communities have duties of mutual aid toward refugees and that guest workers admitted to live and work must be offered a path to citizenship. **Christopher Heath Wellman** argues that legitimate states have freedom of association, which includes the right not to associate. **David Miller** defends national self-determination and the value of a shared public culture.
+ 
+-A key challenge in applied ethics is that competing frameworks often yield different practical conclusions. A utilitarian might endorse an action that maximizes overall welfare but harms individuals; a deontologist might reject that same action because it violates individual rights. In real-world contexts, decision-makers must navigate these competing frameworks while under time pressure and uncertainty.
++**Arash Abizadeh** attacks the idea that citizens alone may decide. A border coerces the outsiders it excludes, he argues, so on democratic principles border policy must be justified to them as well as to citizens. Miller replies that border controls mostly prevent entry rather than coerce, since outsiders keep other options.
+ 
+-Most applied ethics also involves institutional, legal, and professional contexts that add layers of complexity. Medical ethics isn't just about what's morally right—it involves legal requirements (like informed consent), professional codes of conduct, and resource constraints. Environmental ethics isn't just about what we owe nature—it involves economic incentives, political institutions, and scientific uncertainty.
++**Refugees** form a special case. The 1951 Refugee Convention protects people with a well-founded fear of persecution for reasons of race, religion, nationality, membership of a particular social group or political opinion. States may not return them to places where they face such danger, a rule called non-refoulement. Some philosophers find the definition too narrow, since it leaves out many people fleeing starvation, war or environmental collapse.
+ 
+-Finally, applied ethics is inherently reflective. As practitioners grapple with specific cases, they often discover limitations in existing frameworks or generate new insights about fundamental principles. This feedback between practice and theory is what makes applied ethics a driving force in ongoing moral philosophy.
++Finally, the field examines how states treat migrants already inside. **Family separation**, detention and **guest-worker** schemes that admit labor but deny membership raise questions of justice even for those who accept border control. A state may have a right to exclude, yet still wrong the people it admits by exploiting them.
+diff --git a/domains/philosophy/applied-ethics/informed-consent-ethics.md b/domains/philosophy/applied-ethics/informed-consent-ethics.md
+index e9d445f43..94250a356 100644
+--- a/domains/philosophy/applied-ethics/informed-consent-ethics.md
++++ b/domains/philosophy/applied-ethics/informed-consent-ethics.md
+@@ -22,49 +22,56 @@ status: validated
+ Informed consent requires that research subjects and patients understand the nature, risks, and benefits of proposed interventions before agreeing. This principle emerged from the Nuremberg Code after Nazi experiments and the Tuskegee syphilis study. It combines three elements: disclosure (full information), comprehension (understanding at an appropriate level), and voluntariness (absence of coercion).
+ 
+ ## How It's Best Learned
+-Engage with concrete cases and real-world scenarios in this domain. Read primary sources and case studies that illustrate the tensions between ethical frameworks and practical constraints. Discussion with peers working in or affected by the field helps clarify stakes and challenges.
++Read the first principle of the Nuremberg Code and the Belmont Report's section on informed consent. Then audit a real research consent form: mark where it discloses risks, how it checks understanding and what might pressure someone to enroll. Compare with Medical Ethics & Patient Autonomy, and ask what changes when an intervention aims to produce knowledge rather than to treat the person in front of you.
+ 
+ ## Common Misconceptions
+-- Applied ethics is just applying pre-existing rules; it actually requires developing new frameworks and refining existing ones.
+-- Applied ethics is merely professional advice; it is genuine philosophical inquiry addressing novel moral problems.
++- A signed consent form means consent was valid. (The signature documents consent. Validity depends on adequate disclosure, real understanding, capacity and voluntariness, and a person can sign without understanding what the study involves.)
++- Joining a clinical trial is a way to get the treatment that is best for me. (This belief is called the therapeutic misconception. A trial is designed to answer a research question, so features such as randomization, placebo arms and fixed protocols are not chosen for the individual participant's benefit.)
++- Paying participants is a form of coercion. (On a widely held view, an offer adds an option and does not coerce. The live worry is undue inducement, when payment leads people to accept risks against their better judgment, and how much payment is too much is debated.)
++- Research is ethical as long as participants consent. (Ethics committees also review whether risks are reasonable in relation to expected benefits and whether participants are selected fairly. Consent cannot make an unreasonably risky study acceptable.)
+ 
+ ## Questions
+ 
+ ```yaml
+-- question: "Which of the following best characterizes the main tension in Informed Consent & Research Ethics?"
++- question: "A trial participant says, 'My doctor would not have put me in this study unless it was the best option for me.' What does this belief illustrate?"
+   type: multiple-choice
+   options:
+-    - "Balancing individual autonomy with collective welfare"
+-    - "Determining which ethical framework applies in this domain"
+-    - "Navigating between competing moral principles and practical constraints"
+-    - "Establishing universal rules versus context-dependent decisions"
+-  answer: 2
+-  explanation: "Most advanced ethics topics involve navigating competing principles and practical constraints. The correct answer identifies this structural tension."
++    - "The therapeutic misconception, which confuses the aims of research with those of personal care"
++    - "Undue inducement, in which payment leads a person to accept risks they would otherwise refuse"
++    - "Coercion, in which a person is threatened with a worse outcome if they decline to take part"
++    - "Surrogate consent, in which another person makes the enrollment decision on the participant's behalf"
++  answer: 0
++  explanation: "The participant assumes that the study is designed around their individual welfare. In fact a trial is designed to answer a research question, and randomization, placebo arms and fixed protocols can mean a participant receives something other than what a physician would choose for them alone. Nothing in the statement mentions payment, a threat or another decision-maker."
+ 
+-- question: "The field of informed consent & research ethics emerged primarily because existing ethical frameworks proved insufficient for addressing novel dilemmas."
++- question: "A prison offers inmates who join a drug trial a better chance of early parole. Which element of informed consent does this arrangement most threaten?"
++  type: multiple-choice
++  options:
++    - "Disclosure, because the trial's risks may not be explained"
++    - "Comprehension, because inmates may not understand the protocol"
++    - "Capacity, because imprisonment reduces the ability to reason"
++    - "Voluntariness, because the offer exploits a setting of constraint"
++  answer: 3
++  explanation: "Linking enrollment to liberty, in an institution that controls nearly every part of inmates' lives, makes it hard for anyone to refuse freely. Nothing in the case suggests that risks were hidden, that the protocol was misunderstood or that inmates lack capacity. This concern is why research rules in many countries give prisoners extra protection."
++
++- question: "In the Belmont Report, the principle of respect for persons both grounds informed consent and calls for extra protection of people with diminished autonomy."
+   type: true-false
+   answer: true
+-  explanation: "Applied ethics domains typically develop in response to novel technological or social challenges that don't fit neatly into traditional ethical categories."
+-
+-- question: "What is the relationship between informed consent & research ethics and foundational ethical theories like utilitarianism and deontology?"
+-  type: short-answer
+-  answer: "Informed Consent & Research Ethics applies foundational ethical theories to specific contexts, but also reveals tensions and limitations in those theories when applied to complex real-world scenarios."
+-  explanation: "This relationship is bidirectional: foundational theories guide applied ethics, while applied ethics often reveals problems requiring theoretical refinement."
++  explanation: "The Belmont Report says respect for persons involves two commitments: treating individuals as autonomous agents, and protecting those whose autonomy is diminished, such as children or people with some cognitive impairments. Informed consent applies the first commitment; extra safeguards for vulnerable groups apply the second."
+ 
+-- question: "How do differences in moral frameworks (consequentialist vs. deontological) lead to different conclusions in informed consent & research ethics?"
++- question: "Why is comprehension often harder for researchers to secure than disclosure, and what can they do about it?"
+   type: short-answer
+-  answer: "Consequentialist approaches focus on outcomes and consequences, while deontological approaches emphasize duties and rights. In applied contexts, these frameworks often yield different practical recommendations."
+-  explanation: "Understanding how frameworks diverge in applied settings helps clarify what assumptions drive different ethical conclusions."
++  answer: "Disclosure is under the researcher's control, since risks and procedures can be written down, but comprehension depends on what the participant actually grasps. Researchers can use plain language and shorter forms, give time to decide, and ask participants to explain the study back in their own words."
++  explanation: "Long technical forms and unfamiliar ideas such as randomization or placebo controls can leave people who received every required fact without understanding them. Checking understanding directly, through questions or the teach-back method, targets the element that disclosure alone cannot guarantee."
+ ```
+ 
+ ## Explainer
+ 
+-Informed Consent & Research Ethics brings together ethical theory and practice in a domain where novel challenges require careful reasoning. Unlike foundational ethics, which establishes abstract principles (utilitarianism, deontology, virtue ethics), applied ethics asks how these principles guide action in specific contexts.
++Medical Ethics & Patient Autonomy showed why competent patients may accept or refuse treatment. Research adds a twist. A clinical study aims to produce knowledge that will help future patients, so the person enrolled is not the only one meant to benefit, and may not benefit at all. That weakens the protection a doctor's duty of care normally provides and puts more weight on consent.
+ 
+-The field emerged because technological change, social complexity, and genuine uncertainty create situations where ethical frameworks don't automatically yield clear answers. For example, traditional ethical theory didn't specifically address questions about genetic modification, autonomous weapons, or algorithm bias—yet these issues demand careful moral reasoning.
++The modern rules grew out of abuses. After the trials of Nazi physicians, the **Nuremberg Code** of 1947 opened with the principle that a subject's voluntary consent is an absolute requirement. The World Medical Association's **Declaration of Helsinki** followed in 1964. In the United States, the **Tuskegee syphilis study**, in which government researchers followed Black men with syphilis for four decades and withheld treatment even after penicillin became standard, was exposed in 1972. The outcry led, through a national commission, to the **Belmont Report** of 1979, with three principles: respect for persons, beneficence and justice.
+ 
+-A key challenge in applied ethics is that competing frameworks often yield different practical conclusions. A utilitarian might endorse an action that maximizes overall welfare but harms individuals; a deontologist might reject that same action because it violates individual rights. In real-world contexts, decision-makers must navigate these competing frameworks while under time pressure and uncertainty.
++Belmont's three elements of consent are information, often called **disclosure**; **comprehension**; and **voluntariness**. Disclosure covers the study's purpose, procedures, risks, expected benefits and alternatives, and the right to withdraw. Comprehension requires that the information be understood, which takes plain language and time. Voluntariness requires freedom from coercion and undue influence. Most accounts add **capacity**, the ability to make the decision at all.
+ 
+-Most applied ethics also involves institutional, legal, and professional contexts that add layers of complexity. Medical ethics isn't just about what's morally right—it involves legal requirements (like informed consent), professional codes of conduct, and resource constraints. Environmental ethics isn't just about what we owe nature—it involves economic incentives, political institutions, and scientific uncertainty.
++Each element can fail in its own way. A form can disclose every risk and still be unreadable. Comprehension is undercut by the **therapeutic misconception**, the belief that a study is designed for one's own benefit. Voluntariness is at risk when those recruiting have power over the participant, as with prisoners, students or employees, and when payment is large enough to be an **undue inducement**. For children, research ethics usually requires a parent's permission and, where possible, the child's own assent.
+ 
+-Finally, applied ethics is inherently reflective. As practitioners grapple with specific cases, they often discover limitations in existing frameworks or generate new insights about fundamental principles. This feedback between practice and theory is what makes applied ethics a driving force in ongoing moral philosophy.
++Consent is required in most research, but it is not sufficient. Ethics committees, called institutional review boards in the United States, also judge whether risks are reasonable relative to expected benefits and whether participants are selected fairly, so that research burdens do not fall mainly on vulnerable groups. Debates continue over payment, over waivers of consent for minimal-risk or emergency research, and over consent for future uses of stored tissue and data that no one could foresee at the time of donation.
+diff --git a/domains/philosophy/applied-ethics/intergenerational-ethics.md b/domains/philosophy/applied-ethics/intergenerational-ethics.md
+index 681eeade0..0e6b51371 100644
+--- a/domains/philosophy/applied-ethics/intergenerational-ethics.md
++++ b/domains/philosophy/applied-ethics/intergenerational-ethics.md
+@@ -24,49 +24,58 @@ status: validated
+ Intergenerational ethics asks what obligations present generations owe future generations. Central issues include climate change (leaving a degraded environment), resource depletion (consuming non-renewable resources), and technological risk (creating hazards future generations cannot escape). It grapples with the 'non-identity problem': how can we wrong future people if our actions bring them into existence?
+ 
+ ## How It's Best Learned
+-Engage with concrete cases and real-world scenarios in this domain. Read primary sources and case studies that illustrate the tensions between ethical frameworks and practical constraints. Discussion with peers working in or affected by the field helps clarify stakes and challenges.
++Work through Derek Parfit's depletion example in Reasons and Persons. A society chooses between depleting and conserving resources, and within a few generations the two policies lead to different people being born. Ask whom depletion harms. Then compare a person-affecting principle with an impersonal one, such as the impartial maximizing of well-being from Consequentialist Frameworks, and note which gives the verdict you expected.
+ 
+ ## Common Misconceptions
+-- Applied ethics is just applying pre-existing rules; it actually requires developing new frameworks and refining existing ones.
+-- Applied ethics is merely professional advice; it is genuine philosophical inquiry addressing novel moral problems.
++- Future people do not exist yet, so we cannot have obligations to them. (On most views we can harm people who will exist later, as when someone leaves broken glass in a forest that injures a child decades on. The non-identity problem is a narrower puzzle about choices that change who will exist.)
++- The non-identity problem shows that depleting resources wrongs no one, so it is permissible. (Parfit himself took that conclusion to be false and looked for a principle that explains the wrong. Proposed answers include impersonal principles and views on which a choice can wrong someone without making them worse off than they would otherwise have been.)
++- Discounting the future is a technical matter for economists. (Discounting for expected growth or uncertainty differs from pure time preference, which counts a harm as smaller only because it comes later. Henry Sidgwick and Frank Ramsey rejected pure time preference, and choosing a discount rate is partly an ethical decision.)
++- Sustainability means leaving natural resources untouched. (Weak sustainability allows using up natural resources if capital of equal value replaces them; strong sustainability requires keeping certain natural capital intact. Neither view forbids all use.)
+ 
+ ## Questions
+ 
+ ```yaml
+-- question: "Which of the following best characterizes the main tension in Intergenerational Ethics & Sustainability?"
++- question: "A society chooses depletion over conservation. A century later, people's lives are worse than lives would have been under conservation, but because of the choice they are different people, and their lives are still worth living. What puzzle does this raise?"
+   type: multiple-choice
+   options:
+-    - "Balancing individual autonomy with collective welfare"
+-    - "Determining which ethical framework applies in this domain"
+-    - "Navigating between competing moral principles and practical constraints"
+-    - "Establishing universal rules versus context-dependent decisions"
+-  answer: 2
+-  explanation: "Most advanced ethics topics involve navigating competing principles and practical constraints. The correct answer identifies this structural tension."
+-
+-- question: "The field of intergenerational ethics & sustainability emerged primarily because existing ethical frameworks proved insufficient for addressing novel dilemmas."
+-  type: true-false
+-  answer: true
+-  explanation: "Applied ethics domains typically develop in response to novel technological or social challenges that don't fit neatly into traditional ethical categories."
++    - "The repugnant conclusion, that a huge population of lives barely worth living could be better than a smaller flourishing one"
++    - "The non-identity problem, that the choice seems wrong though no one is worse off than they would otherwise have been"
++    - "The discounting problem, that harms occurring a century from now count for less than equal harms today"
++    - "The demandingness objection, that concern for distant generations asks too much of people now alive"
++  answer: 1
++  explanation: "The people born after depletion would not have existed under conservation, so depletion does not make any of them worse off than they would otherwise have been. Yet it seems wrong. That gap between the verdict and person-affecting explanations is the non-identity problem. The repugnant conclusion concerns comparisons of population size and welfare, and discounting and demandingness are separate issues."
+ 
+-- question: "What is the relationship between intergenerational ethics & sustainability and foundational ethical theories like utilitarianism and deontology?"
+-  type: short-answer
+-  answer: "Intergenerational Ethics & Sustainability applies foundational ethical theories to specific contexts, but also reveals tensions and limitations in those theories when applied to complex real-world scenarios."
+-  explanation: "This relationship is bidirectional: foundational theories guide applied ethics, while applied ethics often reveals problems requiring theoretical refinement."
++- question: "A country cuts down its old-growth forests and invests the proceeds in schools and factories of equal value. Which view of sustainability counts this as sustainable?"
++  type: multiple-choice
++  options:
++    - "Strong sustainability, because the total value of the country's capital is preserved"
++    - "Neither view, because a natural resource has been used up"
++    - "Both views, because nothing of value has been lost overall"
++    - "Weak sustainability, because built capital may replace natural capital of equal value"
++  answer: 3
++  explanation: "Weak sustainability asks whether the total stock of capital passed on is maintained, allowing human-made capital to substitute for natural capital. Strong sustainability holds that natural capital is not fully replaceable and that critical natural capital, such as old-growth forest, must be kept intact, so it would reject the trade. Neither view treats every use of a resource as unsustainable."
+ 
+-- question: "How do differences in moral frameworks (consequentialist vs. deontological) lead to different conclusions in intergenerational ethics & sustainability?"
++- question: "The non-identity problem arises only for policies chosen by whole societies, not for individual decisions such as when to have a child."
++  type: true-false
++  answer: false
++  explanation: "Parfit's examples include a young girl who chooses to have a child now rather than waiting some years. Her child's life is worse than the life a later child would have had, yet that later child would have been a different person. The same structure appears in individual reproductive choices and in social policies."
++
++- question: "Why do critics of pure time preference reject discounting future well-being because it comes later, even when they accept discounting for expected growth?"
+   type: short-answer
+-  answer: "Consequentialist approaches focus on outcomes and consequences, while deontological approaches emphasize duties and rights. In applied contexts, these frameworks often yield different practical recommendations."
+-  explanation: "Understanding how frameworks diverge in applied settings helps clarify what assumptions drive different ethical conclusions."
++  answer: "A harm to someone a century from now is as bad for that person as the same harm is for someone today, so its date alone is not a morally relevant difference. Discounting for growth is different, because it reflects the expectation that richer future people will lose less well-being from a given cost."
++  explanation: "Henry Sidgwick held that the time at which a person exists cannot affect the value of their happiness from a universal point of view, and Frank Ramsey called pure time discounting ethically indefensible. The stakes are large: at a pure rate of 5 percent a year, a harm a century away counts for less than a hundredth of the same harm today."
+ ```
+ 
+ ## Explainer
+ 
+-Intergenerational Ethics & Sustainability brings together ethical theory and practice in a domain where novel challenges require careful reasoning. Unlike foundational ethics, which establishes abstract principles (utilitarianism, deontology, virtue ethics), applied ethics asks how these principles guide action in specific contexts.
++Consequentialist Frameworks taught you to count everyone's well-being impartially. Environmental Ethics: Foundations asked what in nature has value and why. Intergenerational ethics carries both questions across time: what do people alive now owe the people who will live after them?
++
++The stakes show up in climate change, the depletion of fuels and minerals, and long-lived hazards such as nuclear waste. In each, the present gains while later generations bear costs. Three features make these cases hard.
+ 
+-The field emerged because technological change, social complexity, and genuine uncertainty create situations where ethical frameworks don't automatically yield clear answers. For example, traditional ethical theory didn't specifically address questions about genetic modification, autonomous weapons, or algorithm bias—yet these issues demand careful moral reasoning.
++First, **asymmetry of power**. Future people cannot vote, bargain or retaliate, and they cannot return any favor, so theories that ground duties in reciprocity or agreement struggle to include them. John Rawls proposed a just savings principle, which asks what each generation should pass on to the next.
+ 
+-A key challenge in applied ethics is that competing frameworks often yield different practical conclusions. A utilitarian might endorse an action that maximizes overall welfare but harms individuals; a deontologist might reject that same action because it violates individual rights. In real-world contexts, decision-makers must navigate these competing frameworks while under time pressure and uncertainty.
++Second, **discounting**. Economists often discount future costs and benefits, and some reasons for doing so are widely accepted: future people may be richer, and distant outcomes are uncertain. **Pure time preference**, counting a harm as smaller only because it comes later, is harder to defend. Henry Sidgwick and Frank Ramsey both rejected it, in line with the impartiality you met in consequentialism. Because discounting compounds, the rate chosen can decide whether protecting people centuries from now looks worth its cost.
+ 
+-Most applied ethics also involves institutional, legal, and professional contexts that add layers of complexity. Medical ethics isn't just about what's morally right—it involves legal requirements (like informed consent), professional codes of conduct, and resource constraints. Environmental ethics isn't just about what we owe nature—it involves economic incentives, political institutions, and scientific uncertainty.
++Third, the **non-identity problem**, set out by Derek Parfit in Reasons and Persons. Large policies change who meets whom and when children are conceived, so within a few generations they change who exists. Suppose a society chooses depletion over conservation. The people born a century later have lives worth living, and under conservation they would never have existed, so depletion has made none of them worse off than they would otherwise have been. Yet the choice seems wrong. Parfit concluded that person-affecting principles, which judge acts only by their effects on particular people, cannot explain the wrong, and he looked for an impersonal principle. That search led into **population ethics** and the **repugnant conclusion**: on a total view, a vast population with lives barely worth living could be better than a smaller flourishing one. Other responses appeal to rights, to thresholds of a decent life, or to what we owe humanity as a whole.
+ 
+-Finally, applied ethics is inherently reflective. As practitioners grapple with specific cases, they often discover limitations in existing frameworks or generate new insights about fundamental principles. This feedback between practice and theory is what makes applied ethics a driving force in ongoing moral philosophy.
++**Sustainability** is the policy form of these debates. The Brundtland Report of 1987 defined sustainable development as meeting present needs without compromising the ability of future generations to meet their own. **Weak sustainability** permits replacing natural capital with built capital of equal value; **strong sustainability** holds that some natural capital cannot be replaced.
+diff --git a/domains/philosophy/applied-ethics/journalism-ethics.md b/domains/philosophy/applied-ethics/journalism-ethics.md
+index fa4702a76..e18e79e56 100644
+--- a/domains/philosophy/applied-ethics/journalism-ethics.md
++++ b/domains/philosophy/applied-ethics/journalism-ethics.md
+@@ -24,49 +24,58 @@ status: validated
+ Journalism ethics balances truth-telling and public interest against privacy, national security, and harm to subjects. Core principles include accuracy, independence from commercial/political pressure, and accountability. The field addresses conflicts: publishing classified information in the public interest, protecting sources, doxxing, and balancing free press against misinformation.
+ 
+ ## How It's Best Learned
+-Engage with concrete cases and real-world scenarios in this domain. Read primary sources and case studies that illustrate the tensions between ethical frameworks and practical constraints. Discussion with peers working in or affected by the field helps clarify stakes and challenges.
++Take one hard case, such as the Pentagon Papers or the Snowden documents, and decide what to publish, redact and withhold. Use the four principles of the Society of Professional Journalists code: seek truth and report it, minimize harm, act independently, and be accountable and transparent. Note where they conflict, and compare your choices with the privacy reasoning from Privacy Ethics & Surveillance.
+ 
+ ## Common Misconceptions
+-- Applied ethics is just applying pre-existing rules; it actually requires developing new frameworks and refining existing ones.
+-- Applied ethics is merely professional advice; it is genuine philosophical inquiry addressing novel moral problems.
++- The public interest means whatever the public is interested in. (The public interest concerns information citizens need to govern or protect themselves, such as evidence of wrongdoing by officials. Curiosity about a private person's life does not meet that bar on its own.)
++- Fair reporting means giving equal space to both sides of every question. (Giving a fringe view equal weight against strong evidence misleads readers, a failure often called false balance. Verification aims at accuracy, which can mean reporting that one side is better supported.)
++- If a story is true, publishing it is justified. (Accuracy is necessary but not sufficient. Editors also weigh harm, such as naming a victim, endangering a source or exposing private facts with no public bearing.)
++- Granting anonymity to sources is always good practice. (Anonymity can protect whistleblowers, but it hides a source's motives from readers and weakens accountability, so many newsrooms limit it to important information that cannot be obtained on the record.)
+ 
+ ## Questions
+ 
+ ```yaml
+-- question: "Which of the following best characterizes the main tension in Journalism Ethics & Public Interest?"
++- question: "A newspaper obtains leaked government files showing that officials misled the public about a war. The files also name local informants. Which course best fits seeking truth while minimizing harm?"
+   type: multiple-choice
+   options:
+-    - "Balancing individual autonomy with collective welfare"
+-    - "Determining which ethical framework applies in this domain"
+-    - "Navigating between competing moral principles and practical constraints"
+-    - "Establishing universal rules versus context-dependent decisions"
++    - "Withhold the whole story, since publishing classified material may break the law"
++    - "Publish the complete files unedited, so readers can judge what matters for themselves"
++    - "Publish the evidence of deception and withhold details that would endanger the informants"
++    - "Return the files to the government and report only that a leak has taken place"
+   answer: 2
+-  explanation: "Most advanced ethics topics involve navigating competing principles and practical constraints. The correct answer identifies this structural tension."
++  explanation: "The deception of the public is a strong public-interest finding, so withholding the story or reporting only the leak fails the duty to seek and report truth. The informants' names add little public value and could get people killed, so publishing everything fails the duty to minimize harm. Reporting the core finding while redacting dangerous details honors both principles."
+ 
+-- question: "The field of journalism ethics & public interest emerged primarily because existing ethical frameworks proved insufficient for addressing novel dilemmas."
+-  type: true-false
+-  answer: true
+-  explanation: "Applied ethics domains typically develop in response to novel technological or social challenges that don't fit neatly into traditional ethical categories."
++- question: "Which revelation has the strongest public-interest case for overriding the subject's privacy?"
++  type: multiple-choice
++  options:
++    - "A mayor accepted payments from a firm that later won city contracts"
++    - "A well-known actor has been receiving treatment for depression"
++    - "A private citizen who once went viral has a messy divorce on record"
++    - "A senator's adult son quietly left his job to start a band"
++  answer: 0
++  explanation: "Payments to an official from a firm that later won public contracts bear on how public power is used, which is what the public-interest test protects. An actor's health, a private citizen's divorce and a politician's adult child's career may interest readers, but they reveal nothing about the exercise of public office."
+ 
+-- question: "What is the relationship between journalism ethics & public interest and foundational ethical theories like utilitarianism and deontology?"
+-  type: short-answer
+-  answer: "Journalism Ethics & Public Interest applies foundational ethical theories to specific contexts, but also reveals tensions and limitations in those theories when applied to complex real-world scenarios."
+-  explanation: "This relationship is bidirectional: foundational theories guide applied ethics, while applied ethics often reveals problems requiring theoretical refinement."
++- question: "Under the distinction between the public interest and what interests the public, strong reader demand for a story is enough to justify intruding on a private person's privacy."
++  type: true-false
++  answer: false
++  explanation: "Reader demand shows that a story interests the public, not that it serves the public interest. The public-interest test asks whether the information helps people govern or protect themselves, for example by exposing wrongdoing or danger. Popularity alone does not outweigh a private person's claim to privacy."
+ 
+-- question: "How do differences in moral frameworks (consequentialist vs. deontological) lead to different conclusions in journalism ethics & public interest?"
++- question: "Why do many newsrooms restrict anonymous sources, even though promising anonymity can help expose wrongdoing?"
+   type: short-answer
+-  answer: "Consequentialist approaches focus on outcomes and consequences, while deontological approaches emphasize duties and rights. In applied contexts, these frameworks often yield different practical recommendations."
+-  explanation: "Understanding how frameworks diverge in applied settings helps clarify what assumptions drive different ethical conclusions."
++  answer: "Anonymity hides who is speaking, so readers cannot judge the source's credibility or motives, and sources can make claims without being held to them. Newsrooms therefore tend to reserve it for important information that cannot be obtained on the record, and to tell readers why it was granted."
++  explanation: "The restriction balances two principles: protecting sources serves truth-seeking, while transparency and accountability require that readers be able to assess claims. Once granted, a promise of confidentiality is usually treated as binding, which is why some journalists have accepted jail rather than name a source."
+ ```
+ 
+ ## Explainer
+ 
+-Journalism Ethics & Public Interest brings together ethical theory and practice in a domain where novel challenges require careful reasoning. Unlike foundational ethics, which establishes abstract principles (utilitarianism, deontology, virtue ethics), applied ethics asks how these principles guide action in specific contexts.
++Professional Ethics Across Fields showed how roles create special duties, often written into codes. Journalism fits that pattern, but a journalist's main duty runs to the public rather than to a client. Privacy Ethics & Surveillance showed why people have claims to control information about themselves. Journalism ethics studies what happens when the public's claim to know meets those claims and others.
++
++The Society of Professional Journalists code groups its standards under four principles: **seek truth and report it**, **minimize harm**, **act independently**, and **be accountable and transparent**. Bill Kovach and Tom Rosenstiel argue in The Elements of Journalism that journalism's first obligation is to the truth and that its essence is a discipline of verification. Accuracy is the floor: check claims, attribute them, and correct errors openly.
+ 
+-The field emerged because technological change, social complexity, and genuine uncertainty create situations where ethical frameworks don't automatically yield clear answers. For example, traditional ethical theory didn't specifically address questions about genetic modification, autonomous weapons, or algorithm bias—yet these issues demand careful moral reasoning.
++The **public interest** test decides many hard cases. It separates information citizens need to govern and protect themselves, such as evidence of corruption, abuse of power or hidden danger, from what merely interests the public. A mayor's bribe passes the test; a private person's illness usually does not. Minimizing harm adds care for people caught up in the news. Many outlets do not name victims of sexual assault without their consent, and editors weigh the effect of graphic images on families.
+ 
+-A key challenge in applied ethics is that competing frameworks often yield different practical conclusions. A utilitarian might endorse an action that maximizes overall welfare but harms individuals; a deontologist might reject that same action because it violates individual rights. In real-world contexts, decision-makers must navigate these competing frameworks while under time pressure and uncertainty.
++**Classified information** sharpens the conflict. In 1971 the New York Times and the Washington Post published the Pentagon Papers, a secret government history of the Vietnam War, and the Supreme Court refused to let the government block publication. In 2013 reporters published documents leaked by Edward Snowden about mass surveillance by the US National Security Agency, while withholding material they judged too dangerous. Critics of some other leak publications argue that releasing unredacted names endangers people who had no say in the story.
+ 
+-Most applied ethics also involves institutional, legal, and professional contexts that add layers of complexity. Medical ethics isn't just about what's morally right—it involves legal requirements (like informed consent), professional codes of conduct, and resource constraints. Environmental ethics isn't just about what we owe nature—it involves economic incentives, political institutions, and scientific uncertainty.
++**Sources** raise a second cluster of duties. A promise of confidentiality can protect a whistleblower, and some journalists have gone to jail rather than break one. Yet anonymity weakens accountability, so many newsrooms limit it. **Doxxing**, publishing private identifying details such as a name or home address, tests a similar balance: unmasking an official who abuses power from behind a pseudonym may serve the public, while exposing an ordinary critic may do little but invite harassment.
+ 
+-Finally, applied ethics is inherently reflective. As practitioners grapple with specific cases, they often discover limitations in existing frameworks or generate new insights about fundamental principles. This feedback between practice and theory is what makes applied ethics a driving force in ongoing moral philosophy.
++Last, **independence** and **misinformation**. Owners, advertisers and political allies can bend coverage, so codes ask journalists to avoid conflicts of interest. And giving equal space to a fringe view against strong evidence, a failure called false balance, can mislead readers while appearing fair.
+diff --git a/domains/philosophy/applied-ethics/just-war-theory.md b/domains/philosophy/applied-ethics/just-war-theory.md
+index 693402087..c009fb10a 100644
+--- a/domains/philosophy/applied-ethics/just-war-theory.md
++++ b/domains/philosophy/applied-ethics/just-war-theory.md
+@@ -22,49 +22,58 @@ status: validated
+ Just War Theory attempts to establish conditions under which warfare can be morally justified. It addresses jus ad bellum (conditions for going to war: just cause, right intention, legitimate authority), jus in bello (conduct during war: discrimination between combatants and civilians, proportionality), and jus post bellum (justice after war: fair treatment of defeated parties, restoration).
+ 
+ ## How It's Best Learned
+-Engage with concrete cases and real-world scenarios in this domain. Read primary sources and case studies that illustrate the tensions between ethical frameworks and practical constraints. Discussion with peers working in or affected by the field helps clarify stakes and challenges.
++Sort the criteria into those that weigh outcomes, such as proportionality and probability of success, and those that constrain action whatever the outcome, such as discrimination and right intention, using Consequentialist Frameworks as the contrast. Then apply the full list to one war you know well, and to the atomic bombing of Hiroshima, where the two kinds of criteria can pull apart.
+ 
+ ## Common Misconceptions
+-- Applied ethics is just applying pre-existing rules; it actually requires developing new frameworks and refining existing ones.
+-- Applied ethics is merely professional advice; it is genuine philosophical inquiry addressing novel moral problems.
++- If a war has a just cause, whatever is needed to win it is permitted. (The theory judges conduct separately. A war fought for a just cause must still respect discrimination and proportionality in how it is fought.)
++- Proportionality means answering force with equal force. (It means the expected harms of an action must not be excessive relative to the good it is expected to achieve. Ad bellum it applies to the war as a whole; in bello it applies to particular attacks.)
++- Discrimination forbids any action that kills civilians. (It forbids intentionally attacking civilians. Most versions permit foreseen but unintended civilian deaths if they are proportionate, often reasoning along the lines of the doctrine of double effect, and critics question whether that distinction can carry so much weight.)
++- Just war theory is one settled doctrine. (Traditionalists such as Michael Walzer hold that soldiers on both sides have an equal right to fight; revisionists such as Jeff McMahan argue that those fighting for an unjust cause lack that right. The debate is ongoing.)
+ 
+ ## Questions
+ 
+ ```yaml
+-- question: "Which of the following best characterizes the main tension in Just War Theory: Conditions & Limits?"
++- question: "A state with a just cause bombs an enemy arms depot. It does not aim at civilians, but it expects the strike to kill hundreds of them for a minor military gain. Which criterion does the strike most clearly violate?"
+   type: multiple-choice
+   options:
+-    - "Balancing individual autonomy with collective welfare"
+-    - "Determining which ethical framework applies in this domain"
+-    - "Navigating between competing moral principles and practical constraints"
+-    - "Establishing universal rules versus context-dependent decisions"
+-  answer: 2
+-  explanation: "Most advanced ethics topics involve navigating competing principles and practical constraints. The correct answer identifies this structural tension."
+-
+-- question: "The field of just war theory: conditions & limits emerged primarily because existing ethical frameworks proved insufficient for addressing novel dilemmas."
++    - "Discrimination, because civilians die as a result of the strike"
++    - "Just cause, because no cause can justify any civilian deaths"
++    - "Last resort, because other military targets were available"
++    - "Proportionality, because the expected civilian harm is excessive"
++  answer: 3
++  explanation: "Discrimination forbids intentionally targeting civilians, and this strike is aimed at a military object, so it is proportionality in the conduct of war that fails: the foreseen civilian harm far exceeds the small military gain. Just cause concerns the reasons for the war as a whole, and last resort concerns whether war itself was necessary, not the choice among targets."
++
++- question: "Michael Walzer holds that soldiers on both sides of a war have an equal right to fight if they obey the rules of war. What does Jeff McMahan's revisionist view hold instead?"
++  type: multiple-choice
++  options:
++    - "Soldiers on both sides act wrongly whenever they kill, because all killing in war is murder"
++    - "Soldiers fighting for an unjust cause wrong just combatants, who are not liable to be killed"
++    - "Only volunteer soldiers, and not conscripts, have a right to take part in fighting a war"
++    - "Soldiers on either side keep the right to fight unless they themselves break the rules of war"
++  answer: 1
++  explanation: "McMahan argues that just combatants, fighting in a just cause, have done nothing to make themselves liable to attack, so soldiers on the unjust side who kill them wrong them even when obeying the rules of war. This denies the moral equality of combatants. The last option restates the traditional view he rejects; he does not hold that all killing in war is murder, and his view turns on the justice of the cause rather than on conscription."
++
++- question: "In the traditional theory, whether a war meets the jus ad bellum criteria and whether it is fought by the jus in bello rules are judged independently."
+   type: true-false
+   answer: true
+-  explanation: "Applied ethics domains typically develop in response to novel technological or social challenges that don't fit neatly into traditional ethical categories."
++  explanation: "On the traditional view, defended by Walzer, a just war can be fought unjustly and an unjust war can be fought justly, so the two sets of criteria are assessed separately. Revisionists such as McMahan challenge this independence, arguing that the justice of the cause affects what combatants may permissibly do."
+ 
+-- question: "What is the relationship between just war theory: conditions & limits and foundational ethical theories like utilitarianism and deontology?"
++- question: "Which just war criteria give the theory a consequentialist element, and what keeps the theory from being purely consequentialist?"
+   type: short-answer
+-  answer: "Just War Theory: Conditions & Limits applies foundational ethical theories to specific contexts, but also reveals tensions and limitations in those theories when applied to complex real-world scenarios."
+-  explanation: "This relationship is bidirectional: foundational theories guide applied ethics, while applied ethics often reveals problems requiring theoretical refinement."
+-
+-- question: "How do differences in moral frameworks (consequentialist vs. deontological) lead to different conclusions in just war theory: conditions & limits?"
+-  type: short-answer
+-  answer: "Consequentialist approaches focus on outcomes and consequences, while deontological approaches emphasize duties and rights. In applied contexts, these frameworks often yield different practical recommendations."
+-  explanation: "Understanding how frameworks diverge in applied settings helps clarify what assumptions drive different ethical conclusions."
++  answer: "Proportionality and probability of success require estimating outcomes, weighing a war's or an attack's expected goods against its harms. But the theory also contains constraints that hold whatever the outcome, such as the ban on intentionally killing civilians, which can forbid an act even if it would produce better results."
++  explanation: "This mix is why consequentialists and deontologists both engage with just war theory. Elizabeth Anscombe, for example, opposed Oxford's honorary degree for Harry Truman on the ground that deliberately killing civilians at Hiroshima and Nagasaki was murder, whatever its claimed effect in shortening the war."
+ ```
+ 
+ ## Explainer
+ 
+-Just War Theory: Conditions & Limits brings together ethical theory and practice in a domain where novel challenges require careful reasoning. Unlike foundational ethics, which establishes abstract principles (utilitarianism, deontology, virtue ethics), applied ethics asks how these principles guide action in specific contexts.
++Consequentialist Frameworks judged acts by their outcomes. Just war theory asks whether, and how, the great harms of war can ever be justified, and its answer mixes outcome-based tests with constraints that hold whatever the outcome. It stands between **realism**, which holds that ordinary moral rules do not apply to war, and **pacifism**, which holds that war is never morally justified.
++
++The tradition runs from Augustine through Thomas Aquinas, who named three conditions: legitimate authority, just cause and right intention. Later writers such as Hugo Grotius carried it into the law of nations, and much of it now shapes international law.
+ 
+-The field emerged because technological change, social complexity, and genuine uncertainty create situations where ethical frameworks don't automatically yield clear answers. For example, traditional ethical theory didn't specifically address questions about genetic modification, autonomous weapons, or algorithm bias—yet these issues demand careful moral reasoning.
++**Jus ad bellum** governs the decision to fight. Modern versions usually add to Aquinas's list: **last resort**, meaning peaceful options have been tried or would clearly fail; a **reasonable probability of success**; and **proportionality**, meaning the war's expected goods outweigh its expected harms. Self-defense against aggression is the clearest just cause.
+ 
+-A key challenge in applied ethics is that competing frameworks often yield different practical conclusions. A utilitarian might endorse an action that maximizes overall welfare but harms individuals; a deontologist might reject that same action because it violates individual rights. In real-world contexts, decision-makers must navigate these competing frameworks while under time pressure and uncertainty.
++**Jus in bello** governs conduct in war. **Discrimination** forbids intentionally attacking civilians. **Proportionality** forbids attacks whose foreseen harm to civilians is excessive compared with their military value. Many theorists defend some collateral civilian deaths with reasoning like the doctrine of double effect: harm that is foreseen but not intended may be permitted if proportionate. Michael Walzer added that soldiers must accept some extra risk to themselves in order to reduce harm to civilians.
+ 
+-Most applied ethics also involves institutional, legal, and professional contexts that add layers of complexity. Medical ethics isn't just about what's morally right—it involves legal requirements (like informed consent), professional codes of conduct, and resource constraints. Environmental ethics isn't just about what we owe nature—it involves economic incentives, political institutions, and scientific uncertainty.
++**Jus post bellum** asks what justice requires after the fighting: fair terms of peace, punishment of war crimes, and rebuilding rather than vengeance against the defeated population.
+ 
+-Finally, applied ethics is inherently reflective. As practitioners grapple with specific cases, they often discover limitations in existing frameworks or generate new insights about fundamental principles. This feedback between practice and theory is what makes applied ethics a driving force in ongoing moral philosophy.
++Two debates are especially live. First, Walzer's Just and Unjust Wars defends the **moral equality of combatants**: soldiers on both sides may fight if they obey the rules, so ad bellum and in bello judgments are independent. Revisionists such as Jeff McMahan reply that soldiers fighting for an unjust cause kill people who have done nothing to lose their right not to be killed, so they act wrongly even when they obey the rules. Second, the theory's outcome-based criteria sit beside constraints that seem absolute. Walzer argued that in a supreme emergency, when a political community faces imminent destruction, even the ban on attacking civilians might be overridden. Some critics see this as abandoning the constraint when it matters most.
+diff --git a/domains/philosophy/applied-ethics/medical-ethics-autonomy.md b/domains/philosophy/applied-ethics/medical-ethics-autonomy.md
+index c78faaea4..a7e1f25e7 100644
+--- a/domains/philosophy/applied-ethics/medical-ethics-autonomy.md
++++ b/domains/philosophy/applied-ethics/medical-ethics-autonomy.md
+@@ -24,49 +24,58 @@ status: validated
+ Medical ethics centers on respecting patient autonomy—the right of individuals to make decisions about their own bodies and medical care based on their own values. This conflicts with medical paternalism (acting 'in the patient's best interest' without consent) and requires examining when autonomy can be legitimately limited, such as in cases of incompetence, emergency, or danger to others.
+ 
+ ## How It's Best Learned
+-Engage with concrete cases and real-world scenarios in this domain. Read primary sources and case studies that illustrate the tensions between ethical frameworks and practical constraints. Discussion with peers working in or affected by the field helps clarify stakes and challenges.
++Work through the Dax Cowart case, in which a severely burned young man was treated for months against his repeated requests to stop. Ask whether he had decision-making capacity, using the four abilities: understanding, appreciation, reasoning and expressing a choice. Then ask what would change your verdict, and which principle from Bioethics: Foundations each change brings in.
+ 
+ ## Common Misconceptions
+-- Applied ethics is just applying pre-existing rules; it actually requires developing new frameworks and refining existing ones.
+-- Applied ethics is merely professional advice; it is genuine philosophical inquiry addressing novel moral problems.
++- Respecting autonomy means giving patients whatever treatment they ask for. (Autonomy is strongest as a right to refuse. It does not oblige clinicians to provide treatments that are not medically indicated, though how far they may decline requested care is debated.)
++- A patient who refuses recommended treatment must lack capacity. (Capacity concerns the ability to understand, appreciate, reason and choose, not agreement with the doctor. An unusual refusal may prompt a closer check, but it is not evidence of incapacity on its own.)
++- Capacity is all-or-nothing. (It is assessed for a specific decision at a specific time. A person with dementia may be able to choose among meal plans but not weigh a complex surgery, and capacity can come and go.)
++- All paternalism is wrong. (Soft paternalism, which steps in when a choice may not be informed or voluntary, as in some emergencies, is widely accepted. Hard paternalism, which overrides an informed and voluntary choice, is the contested form.)
+ 
+ ## Questions
+ 
+ ```yaml
+-- question: "Which of the following best characterizes the main tension in Medical Ethics & Patient Autonomy?"
++- question: "An unconscious patient's daughter tells the team, 'Dad always said he would never want to live on a ventilator.' Which standard for surrogate decisions is she using?"
+   type: multiple-choice
+   options:
+-    - "Balancing individual autonomy with collective welfare"
+-    - "Determining which ethical framework applies in this domain"
+-    - "Navigating between competing moral principles and practical constraints"
+-    - "Establishing universal rules versus context-dependent decisions"
++    - "Substituted judgment, which asks what the patient would have chosen"
++    - "Best interests, which asks what would most benefit the patient overall"
++    - "Therapeutic privilege, which allows withholding information that would harm"
++    - "Soft paternalism, which overrides choices that were not fully voluntary"
++  answer: 0
++  explanation: "The daughter appeals to her father's own known values to reconstruct the choice he would make, which is substituted judgment. The best-interests standard is used when the patient's wishes are unknown and asks what would benefit him by reasonable standards. Therapeutic privilege and soft paternalism concern disclosure and intervention, not how a surrogate decides."
++
++- question: "A competent, well-informed adult refuses a blood transfusion for religious reasons, and the doctor transfuses her anyway to save her life. How is the doctor's act best classified?"
++  type: multiple-choice
++  options:
++    - "Soft paternalism, because the doctor acted to protect the patient's own interests"
++    - "Implied consent, because in an emergency any reasonable patient would accept treatment"
++    - "Hard paternalism, because it overrides a choice that was informed and voluntary"
++    - "Not paternalism at all, because preserving life is the doctor's overriding duty"
+   answer: 2
+-  explanation: "Most advanced ethics topics involve navigating competing principles and practical constraints. The correct answer identifies this structural tension."
++  explanation: "Paternalism overrides a person's choice for their own good. It is soft when the choice may not be informed or voluntary, and hard when, as here, a competent patient has made an informed and voluntary choice. Implied consent covers patients who cannot express a choice in an emergency, not patients who have clearly refused."
+ 
+-- question: "The field of medical ethics & patient autonomy emerged primarily because existing ethical frameworks proved insufficient for addressing novel dilemmas."
++- question: "Decision-making capacity is assessed for a particular decision, so a patient may have capacity for one choice and lack it for another."
+   type: true-false
+   answer: true
+-  explanation: "Applied ethics domains typically develop in response to novel technological or social challenges that don't fit neatly into traditional ethical categories."
++  explanation: "Capacity is decision-specific and can change over time. A patient with mild cognitive impairment may understand and weigh a simple choice but not a complex one, and many clinicians and ethicists hold that riskier decisions call for a more careful assessment."
+ 
+-- question: "What is the relationship between medical ethics & patient autonomy and foundational ethical theories like utilitarianism and deontology?"
++- question: "Why does the harm principle give a stronger case for limiting a patient's autonomy when the patient endangers others than when the patient endangers only themselves?"
+   type: short-answer
+-  answer: "Medical Ethics & Patient Autonomy applies foundational ethical theories to specific contexts, but also reveals tensions and limitations in those theories when applied to complex real-world scenarios."
+-  explanation: "This relationship is bidirectional: foundational theories guide applied ethics, while applied ethics often reveals problems requiring theoretical refinement."
+-
+-- question: "How do differences in moral frameworks (consequentialist vs. deontological) lead to different conclusions in medical ethics & patient autonomy?"
+-  type: short-answer
+-  answer: "Consequentialist approaches focus on outcomes and consequences, while deontological approaches emphasize duties and rights. In applied contexts, these frameworks often yield different practical recommendations."
+-  explanation: "Understanding how frameworks diverge in applied settings helps clarify what assumptions drive different ethical conclusions."
++  answer: "John Stuart Mill's harm principle allows limiting liberty to prevent harm to others, but holds that a person's own good is not enough reason to override their choice. A refusal that risks only the patient's life falls within their own sphere, while a choice that threatens others, such as refusing isolation with a dangerous infectious disease, does not."
++  explanation: "This is why quarantine and duties to warn third parties are more widely accepted than overriding a competent patient's refusal of treatment. Even when others are at risk, most accounts ask for the least restrictive measure that removes the danger."
+ ```
+ 
+ ## Explainer
+ 
+-Medical Ethics & Patient Autonomy brings together ethical theory and practice in a domain where novel challenges require careful reasoning. Unlike foundational ethics, which establishes abstract principles (utilitarianism, deontology, virtue ethics), applied ethics asks how these principles guide action in specific contexts.
++Bioethics: Foundations gave you four principles, including respect for autonomy and beneficence. Rights-Based Ethics showed how a right protects a person's choices from being overridden merely because overriding them would do some good. Medical ethics brings both into the clinic, where a patient's right to decide often meets a physician's wish to help.
++
++For much of medical history, **paternalism** was the norm: the physician decided what was best, and the patient was expected to comply. In the twentieth century, courts and ethicists moved toward **autonomy**. In a 1914 New York case, Judge Benjamin Cardozo wrote that every adult of sound mind has a right to determine what shall be done with his own body. In many countries today, a competent adult may refuse even life-saving care, as many Jehovah's Witnesses refuse blood transfusions.
+ 
+-The field emerged because technological change, social complexity, and genuine uncertainty create situations where ethical frameworks don't automatically yield clear answers. For example, traditional ethical theory didn't specifically address questions about genetic modification, autonomous weapons, or algorithm bias—yet these issues demand careful moral reasoning.
++Autonomy is strongest as a right to **refuse**. It gives a weaker claim to demand treatments that clinicians judge useless or harmful, and the limits of that claim are disputed. Ezekiel and Linda Emanuel described models of the doctor-patient relationship ranging from paternalistic to purely informative, and argued for a deliberative model in which the doctor helps the patient reason about their own values.
+ 
+-A key challenge in applied ethics is that competing frameworks often yield different practical conclusions. A utilitarian might endorse an action that maximizes overall welfare but harms individuals; a deontologist might reject that same action because it violates individual rights. In real-world contexts, decision-makers must navigate these competing frameworks while under time pressure and uncertainty.
++Autonomy can be limited in three main situations. **Incapacity**: a patient has decision-making capacity if they can understand the relevant information, appreciate how it applies to them, reason about the options and express a choice. Capacity is specific to a decision and can fluctuate. When it is absent, clinicians look first to any valid advance directive; otherwise a surrogate uses **substituted judgment**, deciding as the patient would have, or, when the patient's wishes are unknown, the **best interests** standard.
+ 
+-Most applied ethics also involves institutional, legal, and professional contexts that add layers of complexity. Medical ethics isn't just about what's morally right—it involves legal requirements (like informed consent), professional codes of conduct, and resource constraints. Environmental ethics isn't just about what we owe nature—it involves economic incentives, political institutions, and scientific uncertainty.
++**Emergency**: when a patient cannot consent and delay would cause serious harm, clinicians may treat on the basis of implied consent, unless they know the patient has refused that treatment. **Danger to others**: John Stuart Mill's harm principle allows limiting liberty to prevent harm to others, which supports isolating patients with dangerous infections and, in some jurisdictions, a duty to warn people a patient has threatened.
+ 
+-Finally, applied ethics is inherently reflective. As practitioners grapple with specific cases, they often discover limitations in existing frameworks or generate new insights about fundamental principles. This feedback between practice and theory is what makes applied ethics a driving force in ongoing moral philosophy.
++The line between **soft** and **hard paternalism** organizes much of the debate. Soft paternalism steps in when a choice may not be informed or voluntary; hard paternalism overrides choices that are. Defenders of **relational autonomy** add that people decide within families and communities, so respecting a patient can mean supporting those relationships rather than treating the patient as an isolated chooser.
+diff --git a/domains/philosophy/applied-ethics/neuroethics.md b/domains/philosophy/applied-ethics/neuroethics.md
+index 797aeb5ef..5b0da40ac 100644
+--- a/domains/philosophy/applied-ethics/neuroethics.md
++++ b/domains/philosophy/applied-ethics/neuroethics.md
+@@ -24,49 +24,58 @@ status: validated
+ Neuroethics applies ethics to neurotechnology—interventions affecting the brain. It includes clinical neuroethics (treatment of brain disorders) and enhancement ethics (improving cognitive function beyond normal). Questions include: Can pharmaceutical cognitive enhancement be unjust if only the wealthy access it? Does modifying personality or memory violate personal identity? What counts as therapeutic versus enhancing?
+ 
+ ## How It's Best Learned
+-Engage with concrete cases and real-world scenarios in this domain. Read primary sources and case studies that illustrate the tensions between ethical frameworks and practical constraints. Discussion with peers working in or affected by the field helps clarify stakes and challenges.
++Start from a clinical case: a patient whose deep brain stimulation for Parkinson's disease eases tremors but who reports feeling like a different person. Ask what being the same person means here, separating numerical identity from narrative identity. Then compare a healthy student who takes a prescription stimulant before exams with the enhancement arguments from Genetic Engineering & Modification Ethics.
+ 
+ ## Common Misconceptions
+-- Applied ethics is just applying pre-existing rules; it actually requires developing new frameworks and refining existing ones.
+-- Applied ethics is merely professional advice; it is genuine philosophical inquiry addressing novel moral problems.
++- If treatment changes someone's personality, they literally become a different person. (Most worries in the debate concern narrative identity, a person's sense of their own story and values, not numerical identity. The patient is still the same person in the numerical sense, even if they feel estranged from who they were.)
++- The line between therapy and enhancement is sharp. (Many cases blur it, such as slowing normal age-related memory decline. One common proposal draws the line at restoring normal species functioning, but critics question whether that baseline carries moral weight.)
++- Prescription stimulants make healthy people much smarter. (Evidence suggests that effects in healthy users are modest and vary by task and person, and users may overrate their own improvement. Much of the ethical debate concerns stronger enhancers that may come later.)
++- Enhancement is unfair only when access is unequal. (Even with equal access, some argue that enhancement pressures others to enhance, offers gains that are only positional, or undermines the value of effort. Whether these objections succeed is disputed.)
+ 
+ ## Questions
+ 
+ ```yaml
+-- question: "Which of the following best characterizes the main tension in Neuroethics: Brain Modification & Enhancement?"
++- question: "Deep brain stimulation relieves a patient's Parkinson's symptoms but leaves him more impulsive, and his family say he is not the man he was. On a distinction common in neuroethics, what does this most plausibly show?"
+   type: multiple-choice
+   options:
+-    - "Balancing individual autonomy with collective welfare"
+-    - "Determining which ethical framework applies in this domain"
+-    - "Navigating between competing moral principles and practical constraints"
+-    - "Establishing universal rules versus context-dependent decisions"
++    - "He has ceased to exist and been replaced by a numerically distinct person with his body"
++    - "The change has no ethical weight, because the device only treats a disease"
++    - "His narrative identity, the story and values that shape his sense of self, is disrupted"
++    - "He has lost decision-making capacity in every area of his life, not just this one"
+   answer: 2
+-  explanation: "Most advanced ethics topics involve navigating competing principles and practical constraints. The correct answer identifies this structural tension."
++  explanation: "The family's complaint concerns his character and how his life hangs together, which is narrative identity. Nothing suggests that a different person now exists, so numerical identity is not in question. The change matters ethically even though the device treats a disease, and impulsivity alone does not show a global loss of capacity."
+ 
+-- question: "The field of neuroethics: brain modification & enhancement emerged primarily because existing ethical frameworks proved insufficient for addressing novel dilemmas."
+-  type: true-false
+-  answer: true
+-  explanation: "Applied ethics domains typically develop in response to novel technological or social challenges that don't fit neatly into traditional ethical categories."
++- question: "Norman Daniels's idea of normal species functioning is often used to separate therapy from enhancement. Which case does it most clearly class as enhancement?"
++  type: multiple-choice
++  options:
++    - "Restoring memory lost after a stroke to the level the person had before"
++    - "Giving a stimulant to a healthy student who wants to study longer than usual"
++    - "Treating severe depression that has kept a person from working for a year"
++    - "Prescribing medication to a child with a diagnosis of attention deficit disorder"
++  answer: 1
++  explanation: "On this account, therapy restores or maintains functioning within the normal range for the species, while enhancement raises it beyond that range. The stroke patient, the depressed person and the child with a diagnosed disorder are all being brought toward normal functioning. The healthy student already functions normally, so the stimulant aims to go beyond the baseline."
+ 
+-- question: "What is the relationship between neuroethics: brain modification & enhancement and foundational ethical theories like utilitarianism and deontology?"
+-  type: short-answer
+-  answer: "Neuroethics: Brain Modification & Enhancement applies foundational ethical theories to specific contexts, but also reveals tensions and limitations in those theories when applied to complex real-world scenarios."
+-  explanation: "This relationship is bidirectional: foundational theories guide applied ethics, while applied ethics often reveals problems requiring theoretical refinement."
++- question: "If cognitive enhancers were free and available to everyone, all fairness objections to their use would disappear."
++  type: true-false
++  answer: false
++  explanation: "Equal access answers the worry that only the wealthy would benefit, but other objections remain. In competitive settings gains may be positional, cancelling out if everyone enhances; people may feel pressure to enhance against their wishes; and some argue that enhanced achievements are less earned. Whether these objections succeed is debated, but equal access alone does not dissolve them."
+ 
+-- question: "How do differences in moral frameworks (consequentialist vs. deontological) lead to different conclusions in neuroethics: brain modification & enhancement?"
++- question: "Why might widespread use of cognitive enhancers by students put pressure even on those who would prefer not to use them?"
+   type: short-answer
+-  answer: "Consequentialist approaches focus on outcomes and consequences, while deontological approaches emphasize duties and rights. In applied contexts, these frameworks often yield different practical recommendations."
+-  explanation: "Understanding how frameworks diverge in applied settings helps clarify what assumptions drive different ethical conclusions."
++  answer: "If enhancers improve performance in competitive settings such as exams or job applications, students who abstain fall behind their peers. Declining becomes costly, so one person's freedom to enhance can reduce another's real freedom not to."
++  explanation: "This is sometimes called indirect or implicit coercion. Critics of the argument reply that the same pressure arises from tutoring, coffee or longer study hours, so the question is whether drug-based enhancement differs in kind. That question remains contested."
+ ```
+ 
+ ## Explainer
+ 
+-Neuroethics: Brain Modification & Enhancement brings together ethical theory and practice in a domain where novel challenges require careful reasoning. Unlike foundational ethics, which establishes abstract principles (utilitarianism, deontology, virtue ethics), applied ethics asks how these principles guide action in specific contexts.
++Genetic Engineering & Modification Ethics introduced the line between therapy and enhancement and the worry that new technologies could widen inequality. Medical Ethics & Patient Autonomy explained consent and decision-making capacity. Neuroethics brings both to the brain, where interventions can change the very faculties a person uses to consent, reason and form a sense of self.
++
++Adina Roskies distinguished two branches: the **ethics of neuroscience**, which asks what is right in brain research and intervention, and the **neuroscience of ethics**, which studies how the brain produces moral judgment. This topic belongs mainly to the first.
+ 
+-The field emerged because technological change, social complexity, and genuine uncertainty create situations where ethical frameworks don't automatically yield clear answers. For example, traditional ethical theory didn't specifically address questions about genetic modification, autonomous weapons, or algorithm bias—yet these issues demand careful moral reasoning.
++**Clinical neuroethics** concerns treatment. Deep brain stimulation can ease the symptoms of Parkinson's disease, yet some patients report changes in mood, impulsivity or their sense of who they are. Some people taking antidepressants say the drugs make them feel more like themselves; others feel less so. These cases raise hard questions about consent when the organ that consents is the one being treated, and about how to weigh relief of symptoms against changes in personality.
+ 
+-A key challenge in applied ethics is that competing frameworks often yield different practical conclusions. A utilitarian might endorse an action that maximizes overall welfare but harms individuals; a deontologist might reject that same action because it violates individual rights. In real-world contexts, decision-makers must navigate these competing frameworks while under time pressure and uncertainty.
++**Enhancement** concerns healthy people. Some students take prescription drugs such as methylphenidate or modafinil to study, though evidence suggests the gains in healthy users are modest. Supporters argue that improving one's own mind with drugs differs little in principle from education or coffee. Critics raise unequal access, pressure on others to enhance, and gains that matter only relative to rivals. Michael Sandel, whom you met in the genetic engineering debate, argues that a drive to master our own nature erodes our appreciation of human abilities as gifts. Norman Daniels's idea of normal species functioning is often used to mark the line between therapy and enhancement, but many cases blur it.
+ 
+-Most applied ethics also involves institutional, legal, and professional contexts that add layers of complexity. Medical ethics isn't just about what's morally right—it involves legal requirements (like informed consent), professional codes of conduct, and resource constraints. Environmental ethics isn't just about what we owe nature—it involves economic incentives, political institutions, and scientific uncertainty.
++**Personal identity** links the two branches. Researchers have studied whether drugs given soon after a trauma can blunt the formation of distressing memories, and critics worry that dulling memories could distort how a person understands their own life. Here it helps to separate **numerical identity**, whether this is the same person at all, from **narrative identity**, the story and values through which a person understands themselves. On most views, brain interventions do not threaten the first but can disrupt the second, and whether a given disruption counts as harm, cure or the person's own choice is often what the dispute is about.
+ 
+-Finally, applied ethics is inherently reflective. As practitioners grapple with specific cases, they often discover limitations in existing frameworks or generate new insights about fundamental principles. This feedback between practice and theory is what makes applied ethics a driving force in ongoing moral philosophy.
++Finally, as brain-computer interfaces and neural recording improve, some theorists propose new rights, such as **cognitive liberty** and **mental privacy**, to protect people from unwanted access to or interference with their minds. Others argue that existing human rights already cover these interests.

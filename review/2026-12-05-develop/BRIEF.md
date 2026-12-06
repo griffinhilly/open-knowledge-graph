@@ -1,6 +1,6 @@
 # OKG content run: session brief, Dec 4–5, 2026
 
-**Status:** paused at Griffin's request on the evening of Dec 5. Nothing has been pushed since the push he approved on Dec 4. 77 commits from this session wait locally.
+**Status:** paused at Griffin's request on the evening of Dec 5. Decisions since: push A (reorder, push lessons only), pace C (no lesson batches until the Dec 12 reset), feature geometry rewritten (786bbf71d), rebuild stays ahead of lessons. Nothing has been pushed since the push he approved on Dec 4. 77 commits from this session wait locally.
 
 ## Background
 
@@ -84,9 +84,10 @@ Full list: `review/2026-12-04-garble/followup_leads.tsv`.
 
 ## How to resume
 
-1. **Finish BP03, BP04 and BP08.** For each batch:
-   1. Save its diff: `git diff -- $(cat boiler/BPnn.tsv) > boiler/BPnn.diff`.
+1. **Finish BP03, BP04 and BP08.** Each is written and passed `qcheck.py`, but none is fact-checked. Each is saved as `boiler/BPnn.diff` and also stashed. For each batch:
+   1. Restore it: `git apply review/2026-12-05-develop/boiler/BPnn.diff`.
    2. Run `python boiler/qcheck.py boiler/BPnn.tsv`.
+   2a. Core Idea flags to give the checker: informed-consent-ethics (BP03: Nuremberg 1947 reads as after Tuskegee); science-and-democracy (BP08: one view stated as all of democratic theory).
    3. Launch a checker with the Checker part of `REBUILD-INSTRUCTIONS.md`.
    4. Run the scoped validator.
    5. Commit by explicit path.

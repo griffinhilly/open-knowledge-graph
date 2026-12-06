@@ -1,0 +1,679 @@
+diff --git a/domains/philosophy/applied-ethics/privacy-ethics-surveillance.md b/domains/philosophy/applied-ethics/privacy-ethics-surveillance.md
+index bb13fd0f9..346e8724b 100644
+--- a/domains/philosophy/applied-ethics/privacy-ethics-surveillance.md
++++ b/domains/philosophy/applied-ethics/privacy-ethics-surveillance.md
+@@ -24,49 +24,55 @@ status: validated
+ Privacy ethics examines what moral status privacy deserves and how to balance privacy against competing values like security and transparency. It addresses government surveillance, corporate data collection, intimate privacy, and informational privacy (control over personal data). The field grapples with whether privacy is an intrinsic right or valuable instrumentally (by protecting autonomy and freedom).
+ 
+ ## How It's Best Learned
+-Engage with concrete cases and real-world scenarios in this domain. Read primary sources and case studies that illustrate the tensions between ethical frameworks and practical constraints. Discussion with peers working in or affected by the field helps clarify stakes and challenges.
++Take one piece of information, such as a diagnosis, and trace three flows: patient to doctor, doctor to specialist, and doctor to the patient's employer. The information is the same each time, so ask why only some flows feel like violations. Then compare Helen Nissenbaum's contextual integrity account with the view that privacy is control over personal data, and see which explains your verdicts better.
+ 
+ ## Common Misconceptions
+-- Applied ethics is just applying pre-existing rules; it actually requires developing new frameworks and refining existing ones.
+-- Applied ethics is merely professional advice; it is genuine philosophical inquiry addressing novel moral problems.
++- Information that is already public, or that a person has shared before, carries no privacy interest. (Combining scattered facts, such as purchases, locations and contacts, can reveal health, religion or politics that no single fact shows. On contextual views, moving information into a new setting can also violate privacy.)
++- Privacy and security are a fixed trade, so any loss of privacy buys some safety. (Some surveillance measures reduce privacy without making anyone safer, so each measure has to be judged on evidence of its effectiveness and on who bears its costs.)
++- Clicking "I agree" settles the ethics of corporate data collection. (Many people do not read privacy policies, and later uses of data are hard to foresee, so critics argue that notice and consent give people weak protection.)
+ 
+ ## Questions
+ 
+ ```yaml
+-- question: "Which of the following best characterizes the main tension in Privacy Ethics & Surveillance?"
++- question: "A patient tells a doctor about a diagnosis. The doctor shares it with a specialist, and later a pharmacy sells the patient's prescription records to a marketing firm. On Helen Nissenbaum's contextual integrity account, why is the second flow a privacy violation while the first is not?"
+   type: multiple-choice
+   options:
+-    - "Balancing individual autonomy with collective welfare"
+-    - "Determining which ethical framework applies in this domain"
+-    - "Navigating between competing moral principles and practical constraints"
+-    - "Establishing universal rules versus context-dependent decisions"
+-  answer: 2
+-  explanation: "Most advanced ethics topics involve navigating competing principles and practical constraints. The correct answer identifies this structural tension."
++    - "Any commercial use of health information is a violation, whatever the context"
++    - "The second flow breaks the norms of the medical context, while the first fits them"
++    - "The patient signed a written consent for the first flow but not for the second"
++    - "Health information is private in itself, so only the patient's own doctor may see it"
++  answer: 1
++  explanation: "Contextual integrity holds that each social context has norms about how information should flow. Passing a diagnosis to a specialist serves the patient's care and fits the norms of medicine; selling prescription records to marketers does not. The account does not ban every commercial use, and it does not treat health information as private in every setting, since the referral to a specialist is acceptable. Nothing in the case turns on a written consent form."
+ 
+-- question: "The field of privacy ethics & surveillance emerged primarily because existing ethical frameworks proved insufficient for addressing novel dilemmas."
++- question: "A critic of mass surveillance argues that people who believe they are watched censor their speech and avoid unpopular groups, even when they have done nothing wrong. Which view of privacy's value does this argument support?"
++  type: multiple-choice
++  options:
++    - "Privacy is valuable in itself, apart from anything it brings about"
++    - "Privacy matters mainly to people who have something to conceal"
++    - "Privacy is a form of property right over facts about oneself"
++    - "Privacy is valuable because it protects autonomy and free expression"
++  answer: 3
++  explanation: "The argument appeals to effects: surveillance leads people to restrict their own speech and associations, a worry often called a chilling effect. That makes it an instrumental argument, valuing privacy for the autonomy and freedom it protects. It does not show that privacy is good in itself, and it concerns people who have nothing to hide. Nothing in it treats information as property."
++
++- question: "In Michel Foucault's reading of Jeremy Bentham's panopticon, surveillance shapes behavior even at moments when no one is watching, because those observed cannot tell whether they are being watched."
+   type: true-false
+   answer: true
+-  explanation: "Applied ethics domains typically develop in response to novel technological or social challenges that don't fit neatly into traditional ethical categories."
+-
+-- question: "What is the relationship between privacy ethics & surveillance and foundational ethical theories like utilitarianism and deontology?"
+-  type: short-answer
+-  answer: "Privacy Ethics & Surveillance applies foundational ethical theories to specific contexts, but also reveals tensions and limitations in those theories when applied to complex real-world scenarios."
+-  explanation: "This relationship is bidirectional: foundational theories guide applied ethics, while applied ethics often reveals problems requiring theoretical refinement."
++  explanation: "Bentham designed the panopticon so that an inspector could observe any inmate without being seen. Since inmates could never tell when they were observed, they had reason to behave at all times as if they were. Foucault took this as a model of modern discipline, in which people come to monitor themselves."
+ 
+-- question: "How do differences in moral frameworks (consequentialist vs. deontological) lead to different conclusions in privacy ethics & surveillance?"
++- question: "Why do critics say the argument 'if you have nothing to hide, you have nothing to fear' misunderstands privacy?"
+   type: short-answer
+-  answer: "Consequentialist approaches focus on outcomes and consequences, while deontological approaches emphasize duties and rights. In applied contexts, these frameworks often yield different practical recommendations."
+-  explanation: "Understanding how frameworks diverge in applied settings helps clarify what assumptions drive different ethical conclusions."
++  answer: "The argument assumes privacy only shields wrongdoing. Privacy also protects autonomy, intimate relationships and the freedom to think and associate without being watched, and data held about innocent people can be misread, leaked or misused."
++  explanation: "Critics such as the legal scholar Daniel Solove argue that the argument treats privacy as secrecy about misconduct. Once privacy is understood as also protecting autonomy, relationships and freedom from chilling effects, an innocent person still has much to lose from surveillance."
+ ```
+ 
+ ## Explainer
+ 
+-Privacy Ethics & Surveillance brings together ethical theory and practice in a domain where novel challenges require careful reasoning. Unlike foundational ethics, which establishes abstract principles (utilitarianism, deontology, virtue ethics), applied ethics asks how these principles guide action in specific contexts.
++Rights-Based Ethics introduced rights as claims that protect individuals even when overriding them would produce better aggregate outcomes. AI Ethics: Foundations raised questions about systems that sort and predict people using their data. Privacy ethics asks whether privacy belongs among those protected claims, and how much weight it should carry against security, efficiency and transparency.
+ 
+-The field emerged because technological change, social complexity, and genuine uncertainty create situations where ethical frameworks don't automatically yield clear answers. For example, traditional ethical theory didn't specifically address questions about genetic modification, autonomous weapons, or algorithm bias—yet these issues demand careful moral reasoning.
++Accounts of what privacy is fall into a few families. On access views, privacy is a condition of limited access to a person, their body, their space or information about them. On control views, associated with Alan Westin, privacy is a person's ability to decide when, how and how far information about them is shared. Helen Nissenbaum's **contextual integrity** account holds that each social context, such as medicine, friendship or employment, has norms for how information flows. Privacy is violated when a flow breaks those norms. This explains why a diagnosis may pass from doctor to specialist but not from doctor to employer, though the information is the same.
+ 
+-A key challenge in applied ethics is that competing frameworks often yield different practical conclusions. A utilitarian might endorse an action that maximizes overall welfare but harms individuals; a deontologist might reject that same action because it violates individual rights. In real-world contexts, decision-makers must navigate these competing frameworks while under time pressure and uncertainty.
++Why does privacy matter? Judith Jarvis Thomson argued that the right to privacy is derivative: every privacy violation also violates some other right, such as a right over one's property or one's person. Others hold that privacy has its own distinct importance. James Rachels argued that deciding who knows what about us lets us sustain different kinds of relationships, since intimacy depends on sharing with some people what we withhold from others. Further arguments add that privacy protects autonomy and political freedom, since people who believe they are watched may censor themselves. Whether privacy also has intrinsic value, apart from what it makes possible, remains disputed.
+ 
+-Most applied ethics also involves institutional, legal, and professional contexts that add layers of complexity. Medical ethics isn't just about what's morally right—it involves legal requirements (like informed consent), professional codes of conduct, and resource constraints. Environmental ethics isn't just about what we owe nature—it involves economic incentives, political institutions, and scientific uncertainty.
++Surveillance raises these questions sharply. Jeremy Bentham designed the panopticon, a prison in which inmates could be watched at any moment but could never tell whether they were. Michel Foucault took it as a model of modern discipline: people who might be watched learn to watch themselves. Government surveillance is usually defended on security grounds, and the debate turns on necessity, proportionality, oversight and whether bulk collection of innocent people's data can be justified. Corporate data collection raises different issues. Firms gather data through consent screens that many people never read and combine it in ways few users foresee. Shoshana Zuboff calls the resulting business model surveillance capitalism.
+ 
+-Finally, applied ethics is inherently reflective. As practitioners grapple with specific cases, they often discover limitations in existing frameworks or generate new insights about fundamental principles. This feedback between practice and theory is what makes applied ethics a driving force in ongoing moral philosophy.
++Aggregation is a recurring problem. Facts that are each harmless or public, such as purchases, locations and contacts, can together reveal health, religion or political views. Defenders of current practices reply that data collection funds free services and can improve safety, and that users accept the terms. Critics answer that consent given without understanding protects little. How to weigh these claims is a live question.
+diff --git a/domains/philosophy/applied-ethics/professional-ethics.md b/domains/philosophy/applied-ethics/professional-ethics.md
+index 3620a8bf0..15a1668c6 100644
+--- a/domains/philosophy/applied-ethics/professional-ethics.md
++++ b/domains/philosophy/applied-ethics/professional-ethics.md
+@@ -24,49 +24,55 @@ status: validated
+ Professional ethics applies ethical principles to specific vocations—medicine, law, engineering, psychology, journalism, accounting. Each profession has a code of ethics reflecting its special responsibilities. Professional ethics examines conflicts of interest, confidentiality, the proper use of expertise and authority, and the professional's duty to society versus to clients.
+ 
+ ## How It's Best Learned
+-Engage with concrete cases and real-world scenarios in this domain. Read primary sources and case studies that illustrate the tensions between ethical frameworks and practical constraints. Discussion with peers working in or affected by the field helps clarify stakes and challenges.
++Put three codes side by side, such as the American Medical Association's Code of Medical Ethics, the National Society of Professional Engineers' code and the American Bar Association's Model Rules, and find each one's rules on confidentiality and on duties to the public. Then work through the Tarasoff case, in which a therapist's duty of confidentiality met a threat to an identifiable person.
+ 
+ ## Common Misconceptions
+-- Applied ethics is just applying pre-existing rules; it actually requires developing new frameworks and refining existing ones.
+-- Applied ethics is merely professional advice; it is genuine philosophical inquiry addressing novel moral problems.
++- A professional whose judgment is not actually swayed by a payment has no conflict of interest. (A conflict of interest is a situation in which a secondary interest, such as money, risks unduly influencing judgment about a primary interest, such as a patient's health. It exists whether or not judgment is swayed, and disclosing it does not always remove it.)
++- Professional ethics is ordinary morality applied at work, so professionals owe others the same as anyone else does. (Roles add special duties, such as confidentiality and loyalty to clients, that a stranger does not owe. Whether a role can also permit what ordinary morality forbids is debated.)
++- Professional confidentiality is absolute. (Codes in medicine, law and psychology allow or require disclosure in some cases, such as a serious threat to an identifiable person or legally required reports of child abuse.)
+ 
+ ## Questions
+ 
+ ```yaml
+-- question: "Which of the following best characterizes the main tension in Professional Ethics Across Fields?"
++- question: "A physician who receives speaking fees from a drug company often prescribes that company's drug. The physician sincerely believes the fees have no effect on their judgment. Why do most accounts of professional ethics still treat this as a conflict of interest?"
+   type: multiple-choice
+   options:
+-    - "Balancing individual autonomy with collective welfare"
+-    - "Determining which ethical framework applies in this domain"
+-    - "Navigating between competing moral principles and practical constraints"
+-    - "Establishing universal rules versus context-dependent decisions"
++    - "Professional codes classify every payment from industry as a bribe, whatever its size"
++    - "The physician's prescribing shows that the company's drug must be worse than the alternatives"
++    - "A conflict is a situation that risks undue influence, whether or not judgment is swayed"
++    - "Patients hold a right to choose which company's drugs they are prescribed"
+   answer: 2
+-  explanation: "Most advanced ethics topics involve navigating competing principles and practical constraints. The correct answer identifies this structural tension."
++  explanation: "A conflict of interest is defined by the situation: a secondary interest, here the fees, is in a position to sway judgment about a primary interest, the patient's health. It exists even if the physician's judgment stays sound, partly because people tend to underestimate their own bias and partly because patients cannot check it. Nothing in the case shows the drug is inferior, codes do not treat every industry payment as a bribe, and patient choice of manufacturer is a different issue."
+ 
+-- question: "The field of professional ethics across fields emerged primarily because existing ethical frameworks proved insufficient for addressing novel dilemmas."
+-  type: true-false
+-  answer: true
+-  explanation: "Applied ethics domains typically develop in response to novel technological or social challenges that don't fit neatly into traditional ethical categories."
++- question: "A patient tells a therapist that they intend to kill a specific, named person. What does the reasoning of the Tarasoff case, followed in some form by many US states, hold about the therapist's duty?"
++  type: multiple-choice
++  options:
++    - "Confidentiality yields to a duty to take reasonable steps to protect the person threatened"
++    - "Confidentiality is absolute, so the therapist must keep the threat private whatever the risk"
++    - "The therapist must end treatment at once and refer the patient to another clinician"
++    - "The threat waives all confidentiality, so the therapist may disclose the patient's whole record"
++  answer: 0
++  explanation: "The California Supreme Court held in Tarasoff that a therapist whose patient poses a serious danger of violence to another person must use reasonable care to protect the intended victim, for example by warning them or notifying the police. The ruling limits confidentiality without abolishing it: disclosure should go only as far as protecting the victim requires. Referring the patient elsewhere would do nothing to protect the person threatened."
+ 
+-- question: "What is the relationship between professional ethics across fields and foundational ethical theories like utilitarianism and deontology?"
+-  type: short-answer
+-  answer: "Professional Ethics Across Fields applies foundational ethical theories to specific contexts, but also reveals tensions and limitations in those theories when applied to complex real-world scenarios."
+-  explanation: "This relationship is bidirectional: foundational theories guide applied ethics, while applied ethics often reveals problems requiring theoretical refinement."
++- question: "If a profession's code of ethics permits an action, a member of that profession who does it has acted ethically."
++  type: true-false
++  answer: false
++  explanation: "Codes set minimum standards and cannot anticipate every case. An act a code permits can still be wrong, for instance a technically accurate but misleading statement to a client, and codes have been criticized for protecting the profession's interests. Following a code is a starting point; professional judgment has to do the rest."
+ 
+-- question: "How do differences in moral frameworks (consequentialist vs. deontological) lead to different conclusions in professional ethics across fields?"
++- question: "A defense lawyer believes a client is guilty but argues for acquittal. How do defenders of the lawyer's role justify this, and what limit do critics place on that justification?"
+   type: short-answer
+-  answer: "Consequentialist approaches focus on outcomes and consequences, while deontological approaches emphasize duties and rights. In applied contexts, these frameworks often yield different practical recommendations."
+-  explanation: "Understanding how frameworks diverge in applied settings helps clarify what assumptions drive different ethical conclusions."
++  answer: "Defenders argue that the adversary system tests the prosecution's case and protects everyone's right to a defense, so committed advocacy serves justice even for a client the lawyer believes guilty. Critics reply that a role can excuse only what the institution behind it justifies, and they question tactics such as discrediting a witness the lawyer believes is truthful."
++  explanation: "This is the problem of role morality: whether a professional role can permit acts that ordinary morality would question. Many argue that the adversary-system defense is strongest in criminal cases, where the state's power is at stake, and weaker in civil matters where a lawyer helps a client pursue harmful but legal ends."
+ ```
+ 
+ ## Explainer
+ 
+-Professional Ethics Across Fields brings together ethical theory and practice in a domain where novel challenges require careful reasoning. Unlike foundational ethics, which establishes abstract principles (utilitarianism, deontology, virtue ethics), applied ethics asks how these principles guide action in specific contexts.
++Introduction to Applied Ethics showed how general principles meet particular cases. Professional ethics studies a special kind of case: what people owe others because of the role they hold. Doctors, lawyers, engineers, accountants and psychologists have knowledge their clients lack, and clients trust them with health, liberty, money or safety. That gap in knowledge and power is the usual starting point for explaining why professionals carry special duties.
+ 
+-The field emerged because technological change, social complexity, and genuine uncertainty create situations where ethical frameworks don't automatically yield clear answers. For example, traditional ethical theory didn't specifically address questions about genetic modification, autonomous weapons, or algorithm bias—yet these issues demand careful moral reasoning.
++One common account treats a profession as a bargain with society. The profession receives privileges, such as control over who may practice and a large measure of self-regulation, and in return its members commit to serving the public as well as themselves. Codes of ethics express that commitment. They state special duties, such as a physician's duty of confidentiality or a lawyer's duty of loyalty, and they tell outsiders what to expect.
+ 
+-A key challenge in applied ethics is that competing frameworks often yield different practical conclusions. A utilitarian might endorse an action that maximizes overall welfare but harms individuals; a deontologist might reject that same action because it violates individual rights. In real-world contexts, decision-makers must navigate these competing frameworks while under time pressure and uncertainty.
++Several problems recur across fields. A **conflict of interest** arises when a secondary interest, such as payment from a drug company, risks swaying a professional's judgment about a primary interest, such as a patient's health. The conflict lies in the situation, so it exists even if judgment stays sound, and disclosure alone may not resolve it. **Confidentiality** protects the trust that lets clients speak freely, but it has limits. In the Tarasoff case, the California Supreme Court held that a therapist whose patient poses a serious danger of violence to another person must take reasonable steps to protect the intended victim.
+ 
+-Most applied ethics also involves institutional, legal, and professional contexts that add layers of complexity. Medical ethics isn't just about what's morally right—it involves legal requirements (like informed consent), professional codes of conduct, and resource constraints. Environmental ethics isn't just about what we owe nature—it involves economic incentives, political institutions, and scientific uncertainty.
++A deeper question concerns **role morality**: can a role permit what ordinary morality would question? Many hold that a defense lawyer may argue for the acquittal of a client the lawyer believes guilty. Defenders of this role argue that the adversary system needs committed advocates on both sides to test evidence and protect rights, so the role is justified by the institution it serves. Critics reply that a role can excuse only what its institution justifies, and that lawyers remain morally answerable for the ends they help clients pursue.
+ 
+-Finally, applied ethics is inherently reflective. As practitioners grapple with specific cases, they often discover limitations in existing frameworks or generate new insights about fundamental principles. This feedback between practice and theory is what makes applied ethics a driving force in ongoing moral philosophy.
++Duties to clients can also clash with duties to society. Many engineering codes direct engineers to hold paramount the safety, health and welfare of the public, which places public safety above loyalty to an employer or client. An auditing firm is paid by the company it audits, yet investors rely on the audit. When duties pull apart, the methods of Moral Reasoning and Justification apply: test candidate principles against cases, check them for consistency and use judgment where the codes run out.
+diff --git a/domains/philosophy/applied-ethics/punishment-ethics-justice.md b/domains/philosophy/applied-ethics/punishment-ethics-justice.md
+index aa553cb20..aae4c1118 100644
+--- a/domains/philosophy/applied-ethics/punishment-ethics-justice.md
++++ b/domains/philosophy/applied-ethics/punishment-ethics-justice.md
+@@ -22,49 +22,55 @@ status: validated
+ Punishment ethics examines the moral basis of punishing crime. Retributive theories hold that punishment is deserved as payback for wrongdoing; consequentialist theories justify punishment by its preventive effects (deterrence, incapacitation, rehabilitation). The field addresses questions about proportionality, mass incarceration, capital punishment, and the ethics of imprisonment.
+ 
+ ## How It's Best Learned
+-Engage with concrete cases and real-world scenarios in this domain. Read primary sources and case studies that illustrate the tensions between ethical frameworks and practical constraints. Discussion with peers working in or affected by the field helps clarify stakes and challenges.
++Work through the scapegoat case: a sheriff can stop a deadly riot only by framing and punishing an innocent person. Ask what a plain consequentialist calculation recommends and why many people resist it. Then read Kant on punishment in The Metaphysics of Morals and H. L. A. Hart's mixed theory, which uses consequences to justify punishment as a practice and desert to limit who may be punished.
+ 
+ ## Common Misconceptions
+-- Applied ethics is just applying pre-existing rules; it actually requires developing new frameworks and refining existing ones.
+-- Applied ethics is merely professional advice; it is genuine philosophical inquiry addressing novel moral problems.
++- Retribution is a formal name for revenge. (Retributivists distinguish the two: punishment is imposed by a public authority, limited by proportion to the wrong and directed at the offense, while revenge can be personal, unlimited and driven by the victim's anger.)
++- Harsher sentences reliably deter more crime. (Deterrence depends on whether potential offenders expect to be caught and think about consequences. Much criminological research suggests that the certainty of punishment deters more than its severity.)
++- Consequentialists have no answer to the charge that their theory would justify punishing the innocent. (Rule consequentialists and mixed theorists reply that a practice letting officials punish the innocent would have bad consequences overall. Critics doubt that this reply covers every case.)
+ 
+ ## Questions
+ 
+ ```yaml
+-- question: "Which of the following best characterizes the main tension in Punishment Ethics & Criminal Justice?"
++- question: "A judge must sentence an offender who will never offend again and whose punishment, the judge knows, would deter no one else. Which theory still gives a clear reason to punish?"
+   type: multiple-choice
+   options:
+-    - "Balancing individual autonomy with collective welfare"
+-    - "Determining which ethical framework applies in this domain"
+-    - "Navigating between competing moral principles and practical constraints"
+-    - "Establishing universal rules versus context-dependent decisions"
++    - "Retributivism, since the offender deserves punishment for the wrong done"
++    - "Deterrence theory, since any punishment prevents some future crime"
++    - "Incapacitation theory, since the offender must be kept from reoffending"
++    - "Rehabilitation theory, since every offender needs to be reformed"
++  answer: 0
++  explanation: "The case removes every forward-looking benefit: the offender will not reoffend, so there is nothing to incapacitate or reform, and no one else will be deterred. Retributivism looks backward to the wrong already done, so it still finds a reason to punish. Kant made the point vividly, arguing that even a society about to dissolve should first execute the last murderer in its prisons."
++
++- question: "H. L. A. Hart proposed a mixed theory of punishment. How does it combine the consequentialist and retributive traditions?"
++  type: multiple-choice
++  options:
++    - "It uses desert to justify the practice and consequences to set each sentence"
++    - "It lets judges pick case by case whichever theory gives the better result"
++    - "It uses consequences to justify the practice and desert to limit who is punished"
++    - "It treats deterrence and retribution as two names for the same moral aim"
+   answer: 2
+-  explanation: "Most advanced ethics topics involve navigating competing principles and practical constraints. The correct answer identifies this structural tension."
++  explanation: "Hart separated the general justifying aim of punishment from the question of its distribution. The practice as a whole is justified by its good consequences, chiefly reducing crime. But who may be punished is limited by a retributive principle: only offenders, for offenses they committed. This blocks the scapegoat case without making desert the reason for having punishment at all."
+ 
+-- question: "The field of punishment ethics & criminal justice emerged primarily because existing ethical frameworks proved insufficient for addressing novel dilemmas."
++- question: "On a purely consequentialist theory, whether a punishment is justified depends on its effects and not on what the offender deserves."
+   type: true-false
+   answer: true
+-  explanation: "Applied ethics domains typically develop in response to novel technological or social challenges that don't fit neatly into traditional ethical categories."
+-
+-- question: "What is the relationship between punishment ethics & criminal justice and foundational ethical theories like utilitarianism and deontology?"
+-  type: short-answer
+-  answer: "Punishment Ethics & Criminal Justice applies foundational ethical theories to specific contexts, but also reveals tensions and limitations in those theories when applied to complex real-world scenarios."
+-  explanation: "This relationship is bidirectional: foundational theories guide applied ethics, while applied ethics often reveals problems requiring theoretical refinement."
++  explanation: "Consequentialism judges punishment by its results. Jeremy Bentham held that all punishment is in itself an evil, to be admitted only if it promises to exclude some greater evil. Desert plays no independent role; a consequentialist may still care about guilt, but only because punishing the guilty tends to have better effects."
+ 
+-- question: "How do differences in moral frameworks (consequentialist vs. deontological) lead to different conclusions in punishment ethics & criminal justice?"
++- question: "Why does the possibility of wrongful conviction weigh especially heavily in debates over capital punishment?"
+   type: short-answer
+-  answer: "Consequentialist approaches focus on outcomes and consequences, while deontological approaches emphasize duties and rights. In applied contexts, these frameworks often yield different practical recommendations."
+-  explanation: "Understanding how frameworks diverge in applied settings helps clarify what assumptions drive different ethical conclusions."
++  answer: "An execution cannot be undone, so if the conviction was mistaken the error cannot be corrected and the person executed cannot be compensated. Since any justice system run by people makes some errors, keeping the death penalty means accepting a risk of executing innocent people."
++  explanation: "Both traditions can accept this objection. Retributivists hold that the innocent deserve no punishment, and consequentialists count wrongful executions as a grave cost. Defenders reply that safeguards can make such errors very rare or that the penalty deters, though whether it deters better than long imprisonment remains unsettled."
+ ```
+ 
+ ## Explainer
+ 
+-Punishment Ethics & Criminal Justice brings together ethical theory and practice in a domain where novel challenges require careful reasoning. Unlike foundational ethics, which establishes abstract principles (utilitarianism, deontology, virtue ethics), applied ethics asks how these principles guide action in specific contexts.
++From Consequentialist Frameworks you know that consequentialism judges actions by their outcomes. Punishment tests that view and its rivals, because punishment deliberately imposes suffering or loss on a person. Something has to justify doing that, and the two main traditions disagree about what.
+ 
+-The field emerged because technological change, social complexity, and genuine uncertainty create situations where ethical frameworks don't automatically yield clear answers. For example, traditional ethical theory didn't specifically address questions about genetic modification, autonomous weapons, or algorithm bias—yet these issues demand careful moral reasoning.
++Consequentialist theories look forward. Jeremy Bentham held that all punishment is in itself an evil, justified only if it prevents a greater one. Punishment can prevent crime in three main ways. **Deterrence** gives the offender and others a reason not to offend. **Incapacitation** removes an offender's opportunity to offend, as imprisonment does. **Rehabilitation** changes the offender's dispositions. On this view the right punishment is the one with the best expected results, and punishment that does no good is needless suffering.
+ 
+-A key challenge in applied ethics is that competing frameworks often yield different practical conclusions. A utilitarian might endorse an action that maximizes overall welfare but harms individuals; a deontologist might reject that same action because it violates individual rights. In real-world contexts, decision-makers must navigate these competing frameworks while under time pressure and uncertainty.
++Retributive theories look backward. They hold that wrongdoers deserve punishment because of what they did, in proportion to the seriousness of the wrong. Kant is the classic source: a person may be punished only because they have committed a crime, never merely as a means to some social good. Retributivists differ among themselves. Negative retributivism treats desert as a limit: only the guilty may be punished, and no more than they deserve. Positive retributivism treats desert as a reason to punish in its own right.
+ 
+-Most applied ethics also involves institutional, legal, and professional contexts that add layers of complexity. Medical ethics isn't just about what's morally right—it involves legal requirements (like informed consent), professional codes of conduct, and resource constraints. Environmental ethics isn't just about what we owe nature—it involves economic incentives, political institutions, and scientific uncertainty.
++Each tradition faces a standard objection. Critics argue that consequentialism could in principle justify framing an innocent scapegoat, or punishing far beyond what a crime merits, if doing so prevented enough crime. Retributivism faces the charge that it cannot explain why making the guilty suffer is good in itself, and that it drifts toward revenge. H. L. A. Hart proposed a mixed theory: the practice of punishment is justified by its consequences, while desert limits who may be punished. Expressive theories, associated with Joel Feinberg, add that punishment communicates society's condemnation of the wrong.
+ 
+-Finally, applied ethics is inherently reflective. As practitioners grapple with specific cases, they often discover limitations in existing frameworks or generate new insights about fundamental principles. This feedback between practice and theory is what makes applied ethics a driving force in ongoing moral philosophy.
++These theories bear on live disputes. **Proportionality** asks whether sentences fit crimes, a question sharpened by long mandatory sentences in some countries. Critics of **mass incarceration** argue that very high imprisonment rates impose heavy costs on prisoners, families and communities for doubtful gains in safety, while others defend incarceration as protecting the public. Debates over **capital punishment** turn partly on whether it deters better than long imprisonment, which the evidence has not settled, and partly on irreversibility: an execution cannot be undone if the conviction was wrong.
+diff --git a/domains/philosophy/applied-ethics/reproductive-ethics.md b/domains/philosophy/applied-ethics/reproductive-ethics.md
+index f6c06a2ef..de5af9bab 100644
+--- a/domains/philosophy/applied-ethics/reproductive-ethics.md
++++ b/domains/philosophy/applied-ethics/reproductive-ethics.md
+@@ -24,49 +24,55 @@ status: validated
+ Reproductive ethics examines moral questions around reproduction: abortion, contraception, infertility treatment, surrogacy, and the ethics of genetic selection. Central debates include whether fetuses have moral status, what grounds the right to refuse parenthood, whether reproductive choices are purely individual or have social dimensions, and whether creating a child involves obligations to create a child with good prospects.
+ 
+ ## How It's Best Learned
+-Engage with concrete cases and real-world scenarios in this domain. Read primary sources and case studies that illustrate the tensions between ethical frameworks and practical constraints. Discussion with peers working in or affected by the field helps clarify stakes and challenges.
++Read Judith Jarvis Thomson's 'A Defense of Abortion' alongside Don Marquis's 'Why Abortion Is Immoral'. Thomson grants fetal personhood for the sake of argument, while Marquis argues about what makes killing wrong, so locate the premise where they part. Then test both on a dispute between former partners over frozen embryos, where no pregnancy is involved.
+ 
+ ## Common Misconceptions
+-- Applied ethics is just applying pre-existing rules; it actually requires developing new frameworks and refining existing ones.
+-- Applied ethics is merely professional advice; it is genuine philosophical inquiry addressing novel moral problems.
++- Defenders of abortion rights must hold that a fetus has no moral value at all. (Many grant the fetus some moral value, often thought to grow during development, while holding that it does not outweigh the pregnant person's claims, at least early in pregnancy.)
++- Thomson's violinist argument, if sound, shows that every abortion is permissible. (Thomson herself denied this. She held that some abortions would be indecent, such as one sought late in pregnancy only to avoid postponing a trip abroad, and her analogy fits pregnancy from rape most directly.)
++- Embryo selection and genetic screening raise the same issues as abortion. (Selecting among embryos in IVF involves no pregnancy and no claim about bodily autonomy, so it turns on different questions: the status of early embryos, obligations to future children and what selection expresses about disability.)
+ 
+ ## Questions
+ 
+ ```yaml
+-- question: "Which of the following best characterizes the main tension in Reproductive Ethics & Parenthood?"
++- question: "In Judith Jarvis Thomson's violinist case, you wake up connected to a famous violinist who needs the use of your kidneys for nine months to survive. What is the case designed to show?"
+   type: multiple-choice
+   options:
+-    - "Balancing individual autonomy with collective welfare"
+-    - "Determining which ethical framework applies in this domain"
+-    - "Navigating between competing moral principles and practical constraints"
+-    - "Establishing universal rules versus context-dependent decisions"
+-  answer: 2
+-  explanation: "Most advanced ethics topics involve navigating competing principles and practical constraints. The correct answer identifies this structural tension."
++    - "A fetus lacks the mental capacities that would make it a person like the violinist"
++    - "Killing a person is always morally worse than allowing that person to die"
++    - "A right to bodily property outweighs every other right a person may have"
++    - "A right to life need not include a right to use another person's body"
++  answer: 3
++  explanation: "The violinist is plainly a person with a right to life, which is the point: Thomson grants the fetus full personhood for the sake of argument. She then argues that you do not violate the violinist's right to life by unplugging yourself, because that right does not entitle him to use your body. The case is not about the fetus's mental capacities, and Thomson does not claim that bodily rights outweigh every other right or that killing is always worse than letting die."
+ 
+-- question: "The field of reproductive ethics & parenthood emerged primarily because existing ethical frameworks proved insufficient for addressing novel dilemmas."
+-  type: true-false
+-  answer: true
+-  explanation: "Applied ethics domains typically develop in response to novel technological or social challenges that don't fit neatly into traditional ethical categories."
++- question: "A couple uses embryo screening to choose an embryo without a serious genetic condition instead of one that has it. Why do many philosophers say this choice does not make the resulting child better off?"
++  type: multiple-choice
++  options:
++    - "Genetic conditions make no difference to how well a person's life goes"
++    - "Choosing a different embryo brings a different person into existence"
++    - "The future child cannot consent to the screening before being born"
++    - "A child's welfare cannot be judged until the child reaches adulthood"
++  answer: 1
++  explanation: "This is Derek Parfit's non-identity problem. The child born from the selected embryo would not have existed otherwise, and the child who would have had the condition is a different person, so no individual child is made better off. That does not settle whether the choice is right. Julian Savulescu's principle of procreative beneficence holds that parents should select the child expected to have the best life, a reason that does not depend on benefiting any particular child."
+ 
+-- question: "What is the relationship between reproductive ethics & parenthood and foundational ethical theories like utilitarianism and deontology?"
+-  type: short-answer
+-  answer: "Reproductive Ethics & Parenthood applies foundational ethical theories to specific contexts, but also reveals tensions and limitations in those theories when applied to complex real-world scenarios."
+-  explanation: "This relationship is bidirectional: foundational theories guide applied ethics, while applied ethics often reveals problems requiring theoretical refinement."
++- question: "Don Marquis's argument against abortion depends on first establishing that the fetus is a person."
++  type: true-false
++  answer: false
++  explanation: "Marquis set the personhood question aside. He argued that killing an adult is wrong mainly because it deprives the victim of a valuable future, and that a typical fetus has a future of the same kind. Critics question whether an early fetus has a future in the relevant sense, but the argument does not rest on a claim about personhood."
+ 
+-- question: "How do differences in moral frameworks (consequentialist vs. deontological) lead to different conclusions in reproductive ethics & parenthood?"
++- question: "What is the expressivist objection to prenatal testing and selection against disability, and how do defenders of testing reply?"
+   type: short-answer
+-  answer: "Consequentialist approaches focus on outcomes and consequences, while deontological approaches emphasize duties and rights. In applied contexts, these frameworks often yield different practical recommendations."
+-  explanation: "Understanding how frameworks diverge in applied settings helps clarify what assumptions drive different ethical conclusions."
++  answer: "The objection, pressed by disability scholars such as Adrienne Asch, holds that selecting against a trait expresses a negative judgment about people who live with it and lets one trait stand for a whole future person. Defenders reply that a choice about one's own family need not express any view of existing people's worth, and that parents may reasonably weigh the burdens a condition brings."
++  explanation: "The debate turns on whether a private choice can carry a public message. Critics of the objection note that treating a disease is not usually thought to insult people who have it; proponents answer that selection differs because it decides which person will exist rather than helping a person who already does."
+ ```
+ 
+ ## Explainer
+ 
+-Reproductive Ethics & Parenthood brings together ethical theory and practice in a domain where novel challenges require careful reasoning. Unlike foundational ethics, which establishes abstract principles (utilitarianism, deontology, virtue ethics), applied ethics asks how these principles guide action in specific contexts.
++Medical Ethics & Patient Autonomy established a person's right to decide about their own body and care. Feminist Bioethics & Gender added that such choices are shaped by social context and power. Reproductive ethics tests both ideas, because reproductive decisions often involve the body of the person deciding and also a potential new person.
+ 
+-The field emerged because technological change, social complexity, and genuine uncertainty create situations where ethical frameworks don't automatically yield clear answers. For example, traditional ethical theory didn't specifically address questions about genetic modification, autonomous weapons, or algorithm bias—yet these issues demand careful moral reasoning.
++Abortion is the most familiar case, and much of the debate concerns the **moral status** of the fetus. Mary Anne Warren argued that personhood rests on capacities such as reasoning, communication and self-awareness, which she held a fetus lacks. Don Marquis argued that killing is mainly wrong because it deprives a being of a valuable future, and that a typical fetus has such a future. Judith Jarvis Thomson took another route. She granted for argument's sake that the fetus is a person and asked whether its right to life includes a right to use another person's body. In her violinist case, you are attached without consent to a stranger who needs your kidneys for nine months. Thomson argued that you are not morally required to stay attached, though it would be kind. Each argument has well-known replies, and none has settled the question.
+ 
+-A key challenge in applied ethics is that competing frameworks often yield different practical conclusions. A utilitarian might endorse an action that maximizes overall welfare but harms individuals; a deontologist might reject that same action because it violates individual rights. In real-world contexts, decision-makers must navigate these competing frameworks while under time pressure and uncertainty.
++Assisted reproduction raises newer questions. In vitro fertilization creates embryos outside the body, which can lead to disputes over frozen embryos when partners separate. There the claim at stake is a right not to become a genetic parent, which cannot appeal to the burdens of pregnancy because no one is pregnant. **Surrogacy** raises worries about commodification: critics such as Elizabeth Anderson argue that commercial surrogacy treats women's reproductive labor and children as goods for sale, while defenders see it as an exercise of autonomy that helps people form families.
+ 
+-Most applied ethics also involves institutional, legal, and professional contexts that add layers of complexity. Medical ethics isn't just about what's morally right—it involves legal requirements (like informed consent), professional codes of conduct, and resource constraints. Environmental ethics isn't just about what we owe nature—it involves economic incentives, political institutions, and scientific uncertainty.
++**Genetic selection** raises the Core Idea's question about obligations to create a child with good prospects. Julian Savulescu's principle of procreative beneficence holds that parents should select, among the children they could have, the one expected to have the best life. Derek Parfit's non-identity problem complicates such claims: choosing a different embryo creates a different person, so no particular child is made better off. Disability scholars such as Adrienne Asch object that selecting against a trait can express a negative view of people who live with it.
+ 
+-Finally, applied ethics is inherently reflective. As practitioners grapple with specific cases, they often discover limitations in existing frameworks or generate new insights about fundamental principles. This feedback between practice and theory is what makes applied ethics a driving force in ongoing moral philosophy.
++Feminist bioethics widens the frame beyond individual choice. The reproductive justice movement, developed by Black women activists in the United States, links the right not to have children with the right to have them and to raise them in safe conditions. On this view, poverty, access to care and coercive policies belong in the ethics of reproduction alongside individual rights.
+diff --git a/domains/philosophy/applied-ethics/research-ethics-human-subjects.md b/domains/philosophy/applied-ethics/research-ethics-human-subjects.md
+index bbc44f1ec..741ecc363 100644
+--- a/domains/philosophy/applied-ethics/research-ethics-human-subjects.md
++++ b/domains/philosophy/applied-ethics/research-ethics-human-subjects.md
+@@ -24,49 +24,55 @@ status: validated
+ Research ethics establishes principles for conducting research with human subjects, enforced through Institutional Review Boards (IRBs). Core requirements include informed consent, minimization of harm, fair subject selection, and special protections for vulnerable populations (children, prisoners, economically disadvantaged). Historical violations like Tuskegee and Nazi experiments drove the development of these protections.
+ 
+ ## How It's Best Learned
+-Engage with concrete cases and real-world scenarios in this domain. Read primary sources and case studies that illustrate the tensions between ethical frameworks and practical constraints. Discussion with peers working in or affected by the field helps clarify stakes and challenges.
++Read the Belmont Report, which is short, and match each of its three principles to its application: respect for persons to informed consent, beneficence to the assessment of risks and benefits, and justice to the selection of subjects. Then act as a review board for one protocol, such as a well-paid drug trial recruiting at a homeless shelter, and decide what each principle requires.
+ 
+ ## Common Misconceptions
+-- Applied ethics is just applying pre-existing rules; it actually requires developing new frameworks and refining existing ones.
+-- Applied ethics is merely professional advice; it is genuine philosophical inquiry addressing novel moral problems.
++- Research that only uses records or surveys carries no ethical risk. (Breaches of confidentiality can bring stigma or legal, financial or social harm, so review boards also weigh privacy risks, though such studies often qualify for lighter review.)
++- Protecting vulnerable groups means keeping them out of research. (Exclusion can leave groups without evidence about treatments they will later receive, as has happened with children and pregnant women. The Belmont principle of justice concerns the fair distribution of both burdens and benefits.)
++- Once a review board approves a study, its ethics are settled. (Approval assesses a plan before the study begins. Investigators remain responsible for following it, reporting problems and protecting subjects as new risks emerge, and boards can continue to oversee approved research.)
+ 
+ ## Questions
+ 
+ ```yaml
+-- question: "Which of the following best characterizes the main tension in Research Ethics: Human Subjects Protection?"
++- question: "A randomized trial will compare a new drug with the standard treatment. On Benjamin Freedman's principle of clinical equipoise, what condition must hold for randomizing patients between the two to be ethical?"
+   type: multiple-choice
+   options:
+-    - "Balancing individual autonomy with collective welfare"
+-    - "Determining which ethical framework applies in this domain"
+-    - "Navigating between competing moral principles and practical constraints"
+-    - "Establishing universal rules versus context-dependent decisions"
++    - "Every subject has signed a consent form that describes the risks"
++    - "The expert community is uncertain which treatment is better"
++    - "The new drug has already shown benefit in animal studies"
++    - "The investigator personally believes the new drug is better"
++  answer: 1
++  explanation: "Clinical equipoise places the required uncertainty in the community of expert clinicians: randomizing is compatible with patients' interests when there is honest professional disagreement about which treatment is better, even if an individual investigator leans one way. An investigator's own belief that the new drug is superior is the opposite of the uncertainty the principle requires. Consent and animal data matter for other reasons, but neither answers whether random assignment withholds a treatment known to be better."
++
++- question: "A researcher plans to recruit subjects for a risky study mainly from a prison, because prisoners are easy to enroll. Which Belmont principle does this choice most directly engage?"
++  type: multiple-choice
++  options:
++    - "Beneficence, since the study's benefits to science must be as large as possible"
++    - "Respect for persons, since prisoners lack the capacity to understand a study"
++    - "Justice, since ease of access is not a fair reason to place risks on one group"
++    - "Non-maleficence, which Belmont lists as a fourth principle forbidding all risk"
+   answer: 2
+-  explanation: "Most advanced ethics topics involve navigating competing principles and practical constraints. The correct answer identifies this structural tension."
++  explanation: "Belmont's discussion of justice warns against selecting subjects because of their easy availability or compromised position rather than for reasons tied to the research question. Prisoners can understand a study; the concern about them under respect for persons is constrained voluntariness, which supports extra safeguards but is not what this choice of recruitment site most directly raises. Belmont names three principles and folds avoiding harm into beneficence."
+ 
+-- question: "The field of research ethics: human subjects protection emerged primarily because existing ethical frameworks proved insufficient for addressing novel dilemmas."
++- question: "A study that offers its subjects no prospect of direct benefit can still be ethically approved."
+   type: true-false
+   answer: true
+-  explanation: "Applied ethics domains typically develop in response to novel technological or social challenges that don't fit neatly into traditional ethical categories."
+-
+-- question: "What is the relationship between research ethics: human subjects protection and foundational ethical theories like utilitarianism and deontology?"
+-  type: short-answer
+-  answer: "Research Ethics: Human Subjects Protection applies foundational ethical theories to specific contexts, but also reveals tensions and limitations in those theories when applied to complex real-world scenarios."
+-  explanation: "This relationship is bidirectional: foundational theories guide applied ethics, while applied ethics often reveals problems requiring theoretical refinement."
++  explanation: "Many studies, such as early drug trials in healthy volunteers, offer subjects no medical benefit. They can be approved when risks are minimized, are reasonable in relation to the knowledge expected, and subjects give informed consent. Rules for children are stricter, allowing only limited risk in research that offers them no direct benefit."
+ 
+-- question: "How do differences in moral frameworks (consequentialist vs. deontological) lead to different conclusions in research ethics: human subjects protection?"
++- question: "What is the therapeutic misconception, and why does it threaten informed consent?"
+   type: short-answer
+-  answer: "Consequentialist approaches focus on outcomes and consequences, while deontological approaches emphasize duties and rights. In applied contexts, these frameworks often yield different practical recommendations."
+-  explanation: "Understanding how frameworks diverge in applied settings helps clarify what assumptions drive different ethical conclusions."
++  answer: "It is a research subject's belief that decisions in a study, such as which treatment they receive, are made for their own benefit as in ordinary care. A subject who holds it has misunderstood the study's purpose and methods, such as randomization or placebos, and so has not understood what they agreed to."
++  explanation: "Paul Appelbaum and colleagues named the misconception after finding it among research participants. Research aims at knowledge that can be generalized, so protocols are set by the study design, not by each subject's needs. Consent requires understanding that difference, which a signature alone cannot show."
+ ```
+ 
+ ## Explainer
+ 
+-Research Ethics: Human Subjects Protection brings together ethical theory and practice in a domain where novel challenges require careful reasoning. Unlike foundational ethics, which establishes abstract principles (utilitarianism, deontology, virtue ethics), applied ethics asks how these principles guide action in specific contexts.
++Informed Consent & Research Ethics treated consent as disclosure, comprehension and voluntariness. Research with human subjects needs more than consent, because research differs from treatment in its aim. A physician treating a patient aims at that patient's good. A researcher aims at knowledge that can be generalized, and subjects bear risks so that others may benefit later. That gap explains much of the case for independent oversight.
+ 
+-The field emerged because technological change, social complexity, and genuine uncertainty create situations where ethical frameworks don't automatically yield clear answers. For example, traditional ethical theory didn't specifically address questions about genetic modification, autonomous weapons, or algorithm bias—yet these issues demand careful moral reasoning.
++The rules grew out of scandal. At the Nuremberg Doctors' Trial, physicians were convicted for experiments on concentration camp prisoners, and the Nuremberg Code, part of the court's judgment, begins with the requirement of voluntary consent. In the Tuskegee study, the US Public Health Service followed Black men with syphilis for decades without treating them, even after penicillin became the standard treatment. Henry Beecher's 1966 article described ethically troubling studies published in respected journals, suggesting that abuse was not limited to a few outliers.
+ 
+-A key challenge in applied ethics is that competing frameworks often yield different practical conclusions. A utilitarian might endorse an action that maximizes overall welfare but harms individuals; a deontologist might reject that same action because it violates individual rights. In real-world contexts, decision-makers must navigate these competing frameworks while under time pressure and uncertainty.
++In the United States, the outcry over Tuskegee led to the Belmont Report, which names three principles and pairs each with an application. **Respect for persons** requires informed consent and added protection for people with diminished autonomy. **Beneficence** requires that risks be minimized and justified by expected benefits. **Justice** requires fair selection of subjects: groups should not bear research burdens because they are easy to recruit, nor be shut out of research that could benefit them. Federal regulations known as the Common Rule require an Institutional Review Board to approve most federally funded research with human subjects before it begins.
+ 
+-Most applied ethics also involves institutional, legal, and professional contexts that add layers of complexity. Medical ethics isn't just about what's morally right—it involves legal requirements (like informed consent), professional codes of conduct, and resource constraints. Environmental ethics isn't just about what we owe nature—it involves economic incentives, political institutions, and scientific uncertainty.
++Vulnerable groups receive extra protection. Children cannot give legally valid consent, so US regulations require a parent's permission and, where appropriate, the child's own assent. Prisoners make choices under pressure from authorities and with limited options. Economically disadvantaged people may accept risks for payment they badly need, which raises concern about undue inducement. Here principles pull apart, the kind of conflict Moral Reasoning and Justification prepares you to weigh: too little protection exposes these groups to exploitation, while too much can leave them without evidence about treatments they will later receive.
+ 
+-Finally, applied ethics is inherently reflective. As practitioners grapple with specific cases, they often discover limitations in existing frameworks or generate new insights about fundamental principles. This feedback between practice and theory is what makes applied ethics a driving force in ongoing moral philosophy.
++Randomized trials raise a further question. If doctors believe one treatment is better, assigning patients to the other by chance seems to betray them. Benjamin Freedman's principle of **clinical equipoise** answers that randomization does not betray patients when expert clinicians honestly disagree about which treatment is better, even if one investigator leans one way. Subjects can also mistake research for personal care, believing their assignment was chosen for their benefit. Paul Appelbaum and colleagues called this the therapeutic misconception, and it shows how a signed form can fail to reflect informed consent.
+diff --git a/domains/philosophy/applied-ethics/scientific-integrity-ethics.md b/domains/philosophy/applied-ethics/scientific-integrity-ethics.md
+index 3cb2e1358..e75cbcd7b 100644
+--- a/domains/philosophy/applied-ethics/scientific-integrity-ethics.md
++++ b/domains/philosophy/applied-ethics/scientific-integrity-ethics.md
+@@ -22,49 +22,55 @@ status: validated
+ Scientific integrity requires honest, accurate reporting of methods and results. Research misconduct includes fabrication (making up data), falsification (altering data), and plagiarism (using others' work without attribution). The pressure to publish and secure funding creates incentives for corner-cutting. Reproducibility crises in psychology and other fields have heightened attention to integrity.
+ 
+ ## How It's Best Learned
+-Engage with concrete cases and real-world scenarios in this domain. Read primary sources and case studies that illustrate the tensions between ethical frameworks and practical constraints. Discussion with peers working in or affected by the field helps clarify stakes and challenges.
++Sort five practices into fabrication, falsification, plagiarism, questionable practice or honest error: inventing survey responses, deleting data points that weaken a result without saying so, copying a colleague's grant text without credit, testing many outcomes and reporting only the significant one, and a coding mistake later corrected. Note which cases resist sorting, then read about Diederik Stapel's fabrications and ask why they went unnoticed for years.
+ 
+ ## Common Misconceptions
+-- Applied ethics is just applying pre-existing rules; it actually requires developing new frameworks and refining existing ones.
+-- Applied ethics is merely professional advice; it is genuine philosophical inquiry addressing novel moral problems.
++- Any error in a published study counts as research misconduct. (Under the US federal definition, misconduct requires fabrication, falsification or plagiarism committed intentionally, knowingly or recklessly. Honest error and differences of opinion are excluded.)
++- A failed replication shows that the original authors cheated. (Failures can come from chance, small samples, differences in methods or populations, or common analytic habits. Fraud is one possible cause among many.)
++- Practices short of fabrication, such as reporting only the analyses that worked, are harmless. (Selective reporting and flexible analysis can produce false positives at scale, and many researchers argue that their total damage exceeds that of rare outright fraud.)
+ 
+ ## Questions
+ 
+ ```yaml
+-- question: "Which of the following best characterizes the main tension in Scientific Integrity & Research Misconduct?"
++- question: "A researcher tests ten outcome measures, finds one statistically significant result, and reports only that one as if it had been the planned test. Why does this undermine the finding?"
+   type: multiple-choice
+   options:
+-    - "Balancing individual autonomy with collective welfare"
+-    - "Determining which ethical framework applies in this domain"
+-    - "Navigating between competing moral principles and practical constraints"
+-    - "Establishing universal rules versus context-dependent decisions"
++    - "Testing many outcomes shrinks the sample available for each single test"
++    - "The reported numbers were invented and have no basis in the experiment"
++    - "Many tests raise the odds of a chance hit, and hiding the others masks that"
++    - "Significance tests are invalid whenever a study measures more than one outcome"
+   answer: 2
+-  explanation: "Most advanced ethics topics involve navigating competing principles and practical constraints. The correct answer identifies this structural tension."
++  explanation: "At the usual 5 percent threshold, ten independent tests of effects that do not exist give about a 40 percent chance of at least one significant result. Reporting only that result, as if it were planned, hides how likely a false positive was. The data were real, so this is not fabrication, and measuring several outcomes is legitimate when all are reported or the analysis corrects for them."
+ 
+-- question: "The field of scientific integrity & research misconduct emerged primarily because existing ethical frameworks proved insufficient for addressing novel dilemmas."
+-  type: true-false
+-  answer: true
+-  explanation: "Applied ethics domains typically develop in response to novel technological or social challenges that don't fit neatly into traditional ethical categories."
++- question: "Which of these counts as research misconduct under the standard definition of fabrication, falsification and plagiarism?"
++  type: multiple-choice
++  options:
++    - "Publishing a result that later fails to replicate in other labs"
++    - "Making an honest coding error that changes a study's conclusion"
++    - "Disagreeing with colleagues about how the data should be read"
++    - "Editing an image to remove a band that contradicts the claim"
++  answer: 3
++  explanation: "Altering an image so that it misrepresents what the experiment showed is falsification, since it changes the research record. A failed replication, an honest error and a dispute over interpretation can all occur without any intent to deceive, and the federal definition explicitly excludes honest error and differences of opinion."
+ 
+-- question: "What is the relationship between scientific integrity & research misconduct and foundational ethical theories like utilitarianism and deontology?"
+-  type: short-answer
+-  answer: "Scientific Integrity & Research Misconduct applies foundational ethical theories to specific contexts, but also reveals tensions and limitations in those theories when applied to complex real-world scenarios."
+-  explanation: "This relationship is bidirectional: foundational theories guide applied ethics, while applied ethics often reveals problems requiring theoretical refinement."
++- question: "Plagiarism in research is limited to copying another author's words without quotation marks."
++  type: true-false
++  answer: false
++  explanation: "The US federal definition describes plagiarism as taking another person's ideas, processes, results or words without giving appropriate credit. Presenting someone else's idea or method as one's own is plagiarism even when every word is new."
+ 
+-- question: "How do differences in moral frameworks (consequentialist vs. deontological) lead to different conclusions in scientific integrity & research misconduct?"
++- question: "How can the incentives of academic science encourage questionable practices even among researchers who value honesty?"
+   type: short-answer
+-  answer: "Consequentialist approaches focus on outcomes and consequences, while deontological approaches emphasize duties and rights. In applied contexts, these frameworks often yield different practical recommendations."
+-  explanation: "Understanding how frameworks diverge in applied settings helps clarify what assumptions drive different ethical conclusions."
++  answer: "Hiring, promotion and funding reward frequent publication and striking positive results, while null results and replications are harder to publish. Under that pressure, many small choices about which analyses to run and report can drift toward the publishable result without any decision to cheat."
++  explanation: "This is why reformers target institutions as well as individuals. Preregistration, registered reports and data sharing make analytic choices visible and reduce the payoff from flexible analysis."
+ ```
+ 
+ ## Explainer
+ 
+-Scientific Integrity & Research Misconduct brings together ethical theory and practice in a domain where novel challenges require careful reasoning. Unlike foundational ethics, which establishes abstract principles (utilitarianism, deontology, virtue ethics), applied ethics asks how these principles guide action in specific contexts.
++Research Ethics: Human Subjects Protection concerned what researchers owe the people they study. Scientific integrity concerns what researchers owe everyone who relies on their results: other scientists who build on the work, clinicians and policymakers who act on it, and the public who fund much of it. Most readers cannot check a study's raw data, so a false result can spread far before anyone detects it.
+ 
+-The field emerged because technological change, social complexity, and genuine uncertainty create situations where ethical frameworks don't automatically yield clear answers. For example, traditional ethical theory didn't specifically address questions about genetic modification, autonomous weapons, or algorithm bias—yet these issues demand careful moral reasoning.
++The sociologist Robert Merton described norms he took to govern science, among them disinterestedness and organized skepticism, the practice of exposing claims to critical scrutiny. Research misconduct is the clearest breach of such norms. US federal policy defines misconduct as fabrication, falsification or plagiarism. **Fabrication** is making up data or results. **Falsification** is manipulating materials, equipment or processes, or changing or omitting data, so that the research record misrepresents what was done or found. **Plagiarism** is taking another person's ideas, processes, results or words without due credit. A finding of misconduct requires that the act was committed intentionally, knowingly or recklessly, and honest error and differences of opinion are excluded. The social psychologist Diederik Stapel, who invented data for many published papers, is a well-known case of fabrication.
+ 
+-A key challenge in applied ethics is that competing frameworks often yield different practical conclusions. A utilitarian might endorse an action that maximizes overall welfare but harms individuals; a deontologist might reject that same action because it violates individual rights. In real-world contexts, decision-makers must navigate these competing frameworks while under time pressure and uncertainty.
++Between honest work and misconduct lies a gray zone of **questionable research practices**. These include trying many analyses and reporting the one that reaches significance, often called p-hacking; presenting a hypothesis formed after seeing the data as if it had been predicted; and leaving unpublished the studies that found nothing. None requires invented data, yet together they can fill a literature with false positives. Many researchers argue that such practices helped cause the replication crisis, in which large projects in psychology and other fields failed to reproduce many published effects.
+ 
+-Most applied ethics also involves institutional, legal, and professional contexts that add layers of complexity. Medical ethics isn't just about what's morally right—it involves legal requirements (like informed consent), professional codes of conduct, and resource constraints. Environmental ethics isn't just about what we owe nature—it involves economic incentives, political institutions, and scientific uncertainty.
++Why do honest people cut corners? Careers depend on publications and grants, and journals have tended to favor novel, positive results over null findings and replications. The incentive structure rewards the kind of result that questionable practices produce, which places part of the responsibility on institutions. Reforms include **preregistration**, in which researchers record hypotheses and analysis plans before collecting or analyzing data; registered reports, which journals accept before the results are known; and norms of sharing data and code.
+ 
+-Finally, applied ethics is inherently reflective. As practitioners grapple with specific cases, they often discover limitations in existing frameworks or generate new insights about fundamental principles. This feedback between practice and theory is what makes applied ethics a driving force in ongoing moral philosophy.
++Integrity also covers credit and correction: who earns authorship, how conflicts of interest are disclosed, and how errors are fixed. Correcting or retracting a flawed paper is part of honest science. A field in which errors come to light is practicing the organized skepticism Merton described.
+diff --git a/domains/philosophy/applied-ethics/sports-ethics.md b/domains/philosophy/applied-ethics/sports-ethics.md
+index 053151177..c92acaaa2 100644
+--- a/domains/philosophy/applied-ethics/sports-ethics.md
++++ b/domains/philosophy/applied-ethics/sports-ethics.md
+@@ -24,49 +24,53 @@ status: validated
+ Sports ethics examines moral questions in athletic competition: doping and performance enhancement, fair access (resource distribution, discrimination), violence (contact sports injuries), and commercialization (athlete exploitation, corruption). It addresses whether sport has intrinsic value (valued for its own sake) or is merely instrumental, and what distinguishes fair competition from coercion.
+ 
+ ## How It's Best Learned
+-Engage with concrete cases and real-world scenarios in this domain. Read primary sources and case studies that illustrate the tensions between ethical frameworks and practical constraints. Discussion with peers working in or affected by the field helps clarify stakes and challenges.
++Start with Bernard Suits's account of playing a game as a voluntary attempt to overcome unnecessary obstacles. Test it on a basketball team that fouls on purpose late in a game to stop the clock: does the foul break the game or belong to it? Then compare your answer with how you judge an athlete who dopes in secret.
+ 
+ ## Common Misconceptions
+-- Applied ethics is just applying pre-existing rules; it actually requires developing new frameworks and refining existing ones.
+-- Applied ethics is merely professional advice; it is genuine philosophical inquiry addressing novel moral problems.
++- Anything the rules do not forbid counts as fair play. (Many writers distinguish the written rules from the shared ethos of a sport. Running up the score against a badly outmatched opponent usually breaks no rule, yet many judge it unsporting.)
++- Doping is banned only because it harms athletes' health. (Anti-doping rules also appeal to fairness, to the pressure on clean athletes to dope in order to compete, and to a contested idea of the spirit of sport, which the World Anti-Doping Agency lists among its criteria for banning a substance.)
++- Fair competition means every competitor starts with equal abilities. (Sport tests unequal talents by design. Fairness concerns equal rules, fair access to legitimate means and categories that keep contests meaningful, and where to draw those lines is debated.)
+ 
+ ## Questions
+ 
+ ```yaml
+-- question: "Which of the following best characterizes the main tension in Sports Ethics: Competition & Fair Play?"
++- question: "Bernard Suits defined playing a game as the voluntary attempt to overcome unnecessary obstacles. On this account, why doesn't a golfer just walk the ball to the hole and drop it in?"
+   type: multiple-choice
+   options:
+-    - "Balancing individual autonomy with collective welfare"
+-    - "Determining which ethical framework applies in this domain"
+-    - "Navigating between competing moral principles and practical constraints"
+-    - "Establishing universal rules versus context-dependent decisions"
+-  answer: 2
+-  explanation: "Most advanced ethics topics involve navigating competing principles and practical constraints. The correct answer identifies this structural tension."
++    - "Accepting limits on efficient means is what makes the activity golf"
++    - "Carrying the ball would cost more time and effort than striking it"
++    - "The rules of golf reflect a natural law that every sport must follow"
++    - "Players are moved mainly by fear of the penalties officials impose"
++  answer: 0
++  explanation: "For Suits, a game's rules forbid the most efficient means to its goal, and players accept those limits because doing so makes the game possible. Dropping the ball in the hole by hand would be easier, which is why the rules forbid it, and a golfer who did so would not be playing golf. The obstacles are freely accepted, so they rest on neither natural law nor fear of officials."
+ 
+-- question: "The field of sports ethics: competition & fair play emerged primarily because existing ethical frameworks proved insufficient for addressing novel dilemmas."
++- question: "Which argument against permitting doping turns on the position of athletes who do not want to take drugs?"
++  type: multiple-choice
++  options:
++    - "The harm argument: drugs damage the health of the athletes who use them"
++    - "The coercion argument: if rivals dope, clean athletes must dope to compete"
++    - "The spirit argument: doping betrays the values that give sport its point"
++    - "The cost argument: enhancement favors athletes with wealthy sponsors"
++  answer: 1
++  explanation: "The coercion argument holds that if doping were allowed or widespread, clean athletes would face a choice between taking health risks they would rather avoid and giving up hope of winning. The harm argument concerns users' own health, the spirit argument concerns the meaning of sport, and the cost argument concerns unequal access to enhancement."
++
++- question: "Some philosophers argue that doping should be allowed within safety limits, partly because sport already accepts unequal natural and technological advantages."
+   type: true-false
+   answer: true
+-  explanation: "Applied ethics domains typically develop in response to novel technological or social challenges that don't fit neatly into traditional ethical categories."
++  explanation: "Julian Savulescu and colleagues have argued that permitting enhancement within safe limits would be fairer than a ban that is hard to enforce, noting that athletes already differ in genes, training conditions and equipment. Critics such as Michael Sandel reply that the drive to enhance threatens appreciation of the gifted character of human abilities, which sport celebrates. The question remains debated."
+ 
+-- question: "What is the relationship between sports ethics: competition & fair play and foundational ethical theories like utilitarianism and deontology?"
++- question: "Is a deliberate foul to stop the clock at the end of a basketball game a form of cheating? Give the main reasoning on each side."
+   type: short-answer
+-  answer: "Sports Ethics: Competition & Fair Play applies foundational ethical theories to specific contexts, but also reveals tensions and limitations in those theories when applied to complex real-world scenarios."
+-  explanation: "This relationship is bidirectional: foundational theories guide applied ethics, while applied ethics often reveals problems requiring theoretical refinement."
+-
+-- question: "How do differences in moral frameworks (consequentialist vs. deontological) lead to different conclusions in sports ethics: competition & fair play?"
+-  type: short-answer
+-  answer: "Consequentialist approaches focus on outcomes and consequences, while deontological approaches emphasize duties and rights. In applied contexts, these frameworks often yield different practical recommendations."
+-  explanation: "Understanding how frameworks diverge in applied settings helps clarify what assumptions drive different ethical conclusions."
++  answer: "On a strict formalist view, a game is defined by its rules, so deliberately breaking one is a kind of cheating. Others argue that the foul is open, expected and penalized as the rules provide, so no one is deceived and players accept the penalty as a price, which makes it a legitimate tactic even if some find it unsporting."
++  explanation: "The case divides theories of what a game is. Formalists look to the written rules, conventionalists look to the shared practice of players, which accepts strategic fouls, and broad internalists ask which reading best serves the purpose of the sport."
+ ```
+ 
+ ## Explainer
+ 
+-Sports Ethics: Competition & Fair Play brings together ethical theory and practice in a domain where novel challenges require careful reasoning. Unlike foundational ethics, which establishes abstract principles (utilitarianism, deontology, virtue ethics), applied ethics asks how these principles guide action in specific contexts.
+-
+-The field emerged because technological change, social complexity, and genuine uncertainty create situations where ethical frameworks don't automatically yield clear answers. For example, traditional ethical theory didn't specifically address questions about genetic modification, autonomous weapons, or algorithm bias—yet these issues demand careful moral reasoning.
++Introduction to Applied Ethics showed how to bring general principles to bear on specific problems. Sport is a revealing practice because it is built from rules that people choose to follow. Bernard Suits defined playing a game as the voluntary attempt to overcome unnecessary obstacles. A golfer could drop the ball into the hole by hand, but the rules forbid the easy way, and accepting that limit is what makes golf possible. This bears on the question of sport's value. If sport is valued for its own sake, its point lies in the challenge. If it is valued only as a means to health, money or national prestige, critics worry that those outside goals will distort it.
+ 
+-A key challenge in applied ethics is that competing frameworks often yield different practical conclusions. A utilitarian might endorse an action that maximizes overall welfare but harms individuals; a deontologist might reject that same action because it violates individual rights. In real-world contexts, decision-makers must navigate these competing frameworks while under time pressure and uncertainty.
++Philosophers disagree about what fair play requires. Formalists hold that a game is defined by its written rules, so a player who breaks them is, strictly, no longer playing. Conventionalists point to the unwritten norms players share, such as treating a late strategic foul as part of basketball. Broad internalists look for the purpose that best explains a sport. Robert Simon, for example, describes good competition as a mutual quest for excellence through challenge. On that view a cheat wins nothing worth having, because the test the contest was meant to provide never took place.
+ 
+-Most applied ethics also involves institutional, legal, and professional contexts that add layers of complexity. Medical ethics isn't just about what's morally right—it involves legal requirements (like informed consent), professional codes of conduct, and resource constraints. Environmental ethics isn't just about what we owe nature—it involves economic incentives, political institutions, and scientific uncertainty.
++**Doping** is the most debated case. Arguments against it cite harm to the athlete's health, unfair advantage over those who follow the rules, pressure on clean athletes to dope in order to keep up, and the claim that it violates the spirit of sport. The World Anti-Doping Agency lists the spirit of sport among its criteria for adding a substance to its Prohibited List. Critics of the ban answer that health risks could be managed, that athletes already differ in genes, training conditions and equipment, and that the spirit of sport is too vague to decide cases. Julian Savulescu and colleagues have argued for allowing enhancement within safety limits. Michael Sandel argues that the drive to enhance threatens our appreciation of the gifted character of human abilities. With Consequentialist Frameworks you can ask which policy produces better outcomes, but the dispute also turns on what kind of excellence sport is meant to test.
+ 
+-Finally, applied ethics is inherently reflective. As practitioners grapple with specific cases, they often discover limitations in existing frameworks or generate new insights about fundamental principles. This feedback between practice and theory is what makes applied ethics a driving force in ongoing moral philosophy.
++The other issues in this topic raise questions of their own. Contact sports raise the question of what athletes can consent to when injuries, such as repeated head trauma, may show their effects only years later. Fair access involves funding, discrimination and how to set eligibility rules for competition categories. Commercialization raises worries that athletes, especially young or unpaid ones, are exploited for revenue they do not share.
+diff --git a/domains/philosophy/applied-ethics/whistleblowing-ethics.md b/domains/philosophy/applied-ethics/whistleblowing-ethics.md
+index 5666ae390..c64228999 100644
+--- a/domains/philosophy/applied-ethics/whistleblowing-ethics.md
++++ b/domains/philosophy/applied-ethics/whistleblowing-ethics.md
+@@ -22,49 +22,55 @@ status: validated
+ Whistleblowing ethics examines when employees are justified in publicly disclosing institutional wrongdoing. It balances institutional loyalty (obligation to the organization) against loyalty to the public interest and personal conscience. The field addresses questions about procedural requirements (internal reporting first?), burden on whistleblowers, and what constitutes sufficient wrongdoing to justify disclosure.
+ 
+ ## How It's Best Learned
+-Engage with concrete cases and real-world scenarios in this domain. Read primary sources and case studies that illustrate the tensions between ethical frameworks and practical constraints. Discussion with peers working in or affected by the field helps clarify stakes and challenges.
++Apply Richard De George's conditions for permissible and obligatory whistleblowing to one case, such as the engineers who warned before the Challenger launch that cold weather could compromise the O-ring seals in its booster rockets. Check each condition in turn. Then ask whether his conditions of strong evidence and likely success set the bar too high, as some critics argue.
+ 
+ ## Common Misconceptions
+-- Applied ethics is just applying pre-existing rules; it actually requires developing new frameworks and refining existing ones.
+-- Applied ethics is merely professional advice; it is genuine philosophical inquiry addressing novel moral problems.
++- Whistleblowing is by nature a betrayal of one's employer. (Many argue that loyalty to an organization does not extend to helping it harm others, and some question whether a company can be an object of loyalty at all.)
++- If whistleblowing would be justified, everyone who knows of the wrongdoing is obliged to do it. (Many accounts separate permissible from obligatory whistleblowing. De George, for instance, requires further conditions, such as convincing evidence and good reason to expect success, before disclosure becomes a duty, and very high personal costs may make it admirable but beyond duty.)
++- A whistleblower acting partly from spite or self-interest cannot be justified. (Many separate the justification of the disclosure from the motive behind it. A disclosure that prevents serious harm can be justified even if it was made partly from resentment, though motive bears on how we judge the person.)
+ 
+ ## Questions
+ 
+ ```yaml
+-- question: "Which of the following best characterizes the main tension in Whistleblowing Ethics & Institutional Loyalty?"
++- question: "On Richard De George's account, which condition helps turn whistleblowing from merely permissible into obligatory?"
+   type: multiple-choice
+   options:
+-    - "Balancing individual autonomy with collective welfare"
+-    - "Determining which ethical framework applies in this domain"
+-    - "Navigating between competing moral principles and practical constraints"
+-    - "Establishing universal rules versus context-dependent decisions"
+-  answer: 2
+-  explanation: "Most advanced ethics topics involve navigating competing principles and practical constraints. The correct answer identifies this structural tension."
++    - "The firm's product or policy threatens serious harm to the public"
++    - "The employee has first raised the concern with an immediate superior"
++    - "The employee has exhausted the internal channels within the firm"
++    - "The employee has evidence that would convince an impartial observer"
++  answer: 3
++  explanation: "De George's first three conditions (serious harm, reporting to a superior and exhausting internal channels) make whistleblowing permissible. It becomes obligatory only when two more conditions also hold: the employee has documented evidence that would convince a reasonable, impartial observer, and has good reason to believe that going public will bring about the needed change."
+ 
+-- question: "The field of whistleblowing ethics & institutional loyalty emerged primarily because existing ethical frameworks proved insufficient for addressing novel dilemmas."
+-  type: true-false
+-  answer: true
+-  explanation: "Applied ethics domains typically develop in response to novel technological or social challenges that don't fit neatly into traditional ethical categories."
++- question: "An employee argues that reporting the firm's illegal dumping of toxic waste to regulators would betray loyalty to the firm. Which reply most directly challenges this argument?"
++  type: multiple-choice
++  options:
++    - "Loyalty to an organization does not require helping it seriously harm others"
++    - "Loyalty is only a feeling and so cannot create any moral obligation at all"
++    - "Employees owe loyalty to their managers as persons, never to the firm itself"
++    - "Reporting the dumping is legally protected, so it cannot count as disloyal"
++  answer: 0
++  explanation: "This reply accepts that employees may owe some loyalty but denies that loyalty covers complicity in serious wrongdoing. The other replies overreach: loyalty can ground obligations even if it involves feeling, loyalty to managers would not settle the case, and legal protection settles what the law permits without settling whether loyalty is breached."
+ 
+-- question: "What is the relationship between whistleblowing ethics & institutional loyalty and foundational ethical theories like utilitarianism and deontology?"
+-  type: short-answer
+-  answer: "Whistleblowing Ethics & Institutional Loyalty applies foundational ethical theories to specific contexts, but also reveals tensions and limitations in those theories when applied to complex real-world scenarios."
+-  explanation: "This relationship is bidirectional: foundational theories guide applied ethics, while applied ethics often reveals problems requiring theoretical refinement."
++- question: "Every major account of justified whistleblowing requires the employee to report internally before going public, whatever the circumstances."
++  type: true-false
++  answer: false
++  explanation: "De George's account does require internal reporting first, but critics argue that internal channels can be futile or dangerous, for example when senior managers are involved in the wrongdoing or evidence may be destroyed. Michael Davis's complicity theory grounds the duty in the whistleblower's own contribution to the wrong and does not make internal reporting a fixed precondition."
+ 
+-- question: "How do differences in moral frameworks (consequentialist vs. deontological) lead to different conclusions in whistleblowing ethics & institutional loyalty?"
++- question: "Why might whistleblowing be admirable yet not required of a particular employee?"
+   type: short-answer
+-  answer: "Consequentialist approaches focus on outcomes and consequences, while deontological approaches emphasize duties and rights. In applied contexts, these frameworks often yield different practical recommendations."
+-  explanation: "Understanding how frameworks diverge in applied settings helps clarify what assumptions drive different ethical conclusions."
++  answer: "Whistleblowers often face retaliation, job loss and lasting damage to their careers, and morality does not usually require people to bear very great costs to prevent harm that others could also act on. When the cost is high or success unlikely, disclosure may be supererogatory, praiseworthy beyond what duty requires."
++  explanation: "This is why many accounts separate permissible from obligatory whistleblowing, and why some argue that institutions have a duty to lower the cost through safe reporting channels and legal protection against retaliation."
+ ```
+ 
+ ## Explainer
+ 
+-Whistleblowing Ethics & Institutional Loyalty brings together ethical theory and practice in a domain where novel challenges require careful reasoning. Unlike foundational ethics, which establishes abstract principles (utilitarianism, deontology, virtue ethics), applied ethics asks how these principles guide action in specific contexts.
++Professional Ethics Across Fields introduced the tension between duties to clients or employers and duties to the public. Whistleblowing is where that tension becomes acute. A whistleblower is a member, or former member, of an organization who discloses its wrongdoing to people who may be able to stop it. The disclosure may go to someone higher in the organization outside the normal chain of command, which is internal whistleblowing, or to regulators, journalists or the public, which is external whistleblowing.
+ 
+-The field emerged because technological change, social complexity, and genuine uncertainty create situations where ethical frameworks don't automatically yield clear answers. For example, traditional ethical theory didn't specifically address questions about genetic modification, autonomous weapons, or algorithm bias—yet these issues demand careful moral reasoning.
++Whistleblowing combines dissent, an accusation and a breach of the trust an organization places in its members, which is why it needs justification. The usual objection appeals to **loyalty**. Employees benefit from their organizations, often hold confidential information and may have agreed to protect it. Defenders of whistleblowing reply that loyalty to an organization does not extend to helping it harm others. Ronald Duska went further, arguing that a business is not a proper object of loyalty at all, since the relationship rests on mutual self-interest.
+ 
+-A key challenge in applied ethics is that competing frameworks often yield different practical conclusions. A utilitarian might endorse an action that maximizes overall welfare but harms individuals; a deontologist might reject that same action because it violates individual rights. In real-world contexts, decision-makers must navigate these competing frameworks while under time pressure and uncertainty.
++Richard De George proposed an influential list of conditions. Whistleblowing is permissible, he argued, when the organization's product or policy threatens serious harm to the public, the employee has reported the concern to a superior, and internal channels have been exhausted without result. It becomes obligatory when, in addition, the employee has evidence that would convince a reasonable, impartial observer and good reason to believe that going public will bring about change. Some critics argue that these conditions are too demanding. Internal reporting can be futile or dangerous, and a requirement of likely success would excuse silence where institutions are most entrenched. Michael Davis proposed a different basis, the complicity theory: disclosure is required when one's own work for the organization would otherwise contribute to the serious wrongdoing one reveals.
+ 
+-Most applied ethics also involves institutional, legal, and professional contexts that add layers of complexity. Medical ethics isn't just about what's morally right—it involves legal requirements (like informed consent), professional codes of conduct, and resource constraints. Environmental ethics isn't just about what we owe nature—it involves economic incentives, political institutions, and scientific uncertainty.
++The burden on whistleblowers shapes the ethics. Whistleblowers often suffer retaliation, including lost jobs and careers, and some face prosecution. Because ordinary morality rarely demands such great sacrifice, many treat whistleblowing at high personal cost as admirable but beyond duty. That view shifts attention to institutions, which can provide safe reporting channels and legal protection against retaliation.
+ 
+-Finally, applied ethics is inherently reflective. As practitioners grapple with specific cases, they often discover limitations in existing frameworks or generate new insights about fundamental principles. This feedback between practice and theory is what makes applied ethics a driving force in ongoing moral philosophy.
++How much wrongdoing justifies disclosure has no agreed answer. Clear threats to life, such as unsafe products, are easier cases than disclosures involving national security. Daniel Ellsberg's release of the Pentagon Papers and Edward Snowden's disclosures about government surveillance have both divided opinion. Such cases set the public interest against legal duties of secrecy, and judgments depend on the harm revealed, the harm risked by disclosure and whether lawful channels were available.

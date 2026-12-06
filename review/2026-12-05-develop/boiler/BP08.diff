@@ -1,0 +1,704 @@
+diff --git a/domains/philosophy/philosophy-of-science/philosophy-of-physics.md b/domains/philosophy/philosophy-of-science/philosophy-of-physics.md
+index f2f1fb297..dbc68dd41 100644
+--- a/domains/philosophy/philosophy-of-science/philosophy-of-physics.md
++++ b/domains/philosophy/philosophy-of-science/philosophy-of-physics.md
+@@ -22,49 +22,55 @@ status: validated
+ Philosophy of physics examines foundational questions about the nature of physical reality, space, time, causation, and the relationship between theories and world. It grapples with puzzles unique to modern physics: the interpretation of quantum mechanics (does the wave function represent physical reality or only knowledge?), the nature of spacetime (is time fundamental or emergent?), and whether physics describes how the world is or merely predicts observations. The field also addresses questions about unification, reductionism, and whether physics can ever produce a complete description of reality.
+ 
+ ## How It's Best Learned
+-Engage with concrete cases and real-world scenarios in this domain. Read primary sources and case studies that illustrate the tensions between ethical frameworks and practical constraints. Discussion with peers working in or affected by the field helps clarify stakes and challenges.
++Start with the measurement problem: show that if a measuring device obeys the Schrödinger equation, measuring a system in superposition leaves the device in a superposition of readings, not one definite reading. Then compare how collapse theories, Bohmian mechanics and many-worlds each respond. For space and time, read Newton's bucket argument and the Leibniz–Clarke correspondence, then ask how relativity changes the debate.
+ 
+ ## Common Misconceptions
+-- Applied ethics is just applying pre-existing rules; it actually requires developing new frameworks and refining existing ones.
+-- Applied ethics is merely professional advice; it is genuine philosophical inquiry addressing novel moral problems.
++- In quantum mechanics a measurement needs a conscious observer, so the mind creates physical reality. (Standard quantum mechanics does not say what counts as a measurement, and that gap is the measurement problem. Collapse theories, Bohmian mechanics and many-worlds give consciousness no special role; the view that consciousness causes collapse has had defenders but is a minority position.)
++- Quantum mechanics has proven that nature is fundamentally random. (Collapse theories are indeterministic, but Bohmian mechanics and the many-worlds interpretation have deterministic fundamental dynamics and agree with standard quantum predictions in ordinary experiments. Whether chance is fundamental depends on which interpretation is right.)
++- Relativity shows that everything is relative to the observer. (Relativity makes simultaneity, lengths and durations depend on the frame of reference, but it also identifies quantities all observers agree on, such as the speed of light in a vacuum and the spacetime interval between two events.)
+ 
+ ## Questions
+ 
+ ```yaml
+-- question: "Which of the following best characterizes the main tension in Philosophy of Physics?"
++- question: "Which statement best describes the measurement problem in quantum mechanics?"
+   type: multiple-choice
+   options:
+-    - "Balancing individual autonomy with collective welfare"
+-    - "Determining which ethical framework applies in this domain"
+-    - "Navigating between competing moral principles and practical constraints"
+-    - "Establishing universal rules versus context-dependent decisions"
++    - "The uncertainty principle stops any instrument from fixing position and momentum together"
++    - "Linear quantum dynamics predicts superpositions of outcomes, yet each measurement shows one outcome"
++    - "Measuring a system disturbs it, so its state before measurement cannot be known"
++    - "Identically prepared systems give inconsistent statistics in different laboratories"
++  answer: 1
++  explanation: "The Schrödinger equation is linear, so a measuring device that obeys it, interacting with a system in superposition, should end in a superposition of pointer readings. Yet every measurement shows one result. Collapse theories change the dynamics, Bohmian mechanics adds definite particle positions, and many-worlds accepts that every outcome occurs in some branch. The uncertainty principle and measurement disturbance are separate topics, and identically prepared systems give stable statistics."
++
++- question: "In Newton's bucket experiment, the water's surface is flat when the bucket starts spinning and the water is still, and concave later when water and bucket turn together with no motion relative to each other. What did Newton conclude?"
++  type: multiple-choice
++  options:
++    - "All motion is relative to nearby bodies, and here the relevant body is the bucket"
++    - "The curvature comes from friction between the water and the bucket's walls"
++    - "The concave surface shows true rotation, which is rotation relative to absolute space"
++    - "The curvature shows rotation relative to the distant stars, so absolute space is not needed"
+   answer: 2
+-  explanation: "Most advanced ethics topics involve navigating competing principles and practical constraints. The correct answer identifies this structural tension."
++  explanation: "The curvature does not track motion relative to the bucket: it is absent when that relative motion is greatest and present when there is none. Newton took this to show that true rotation is motion relative to absolute space, so space is more than a set of relations among bodies. The appeal to the distant stars is Ernst Mach's later reply, not Newton's conclusion. The dispute between substantivalists and relationalists continued into general relativity."
+ 
+-- question: "The field of philosophy of physics emerged primarily because existing ethical frameworks proved insufficient for addressing novel dilemmas."
++- question: "Bohmian mechanics is a deterministic theory that reproduces the statistical predictions of standard nonrelativistic quantum mechanics."
+   type: true-false
+   answer: true
+-  explanation: "Applied ethics domains typically develop in response to novel technological or social challenges that don't fit neatly into traditional ethical categories."
+-
+-- question: "What is the relationship between philosophy of physics and foundational ethical theories like utilitarianism and deontology?"
+-  type: short-answer
+-  answer: "Philosophy of Physics applies foundational ethical theories to specific contexts, but also reveals tensions and limitations in those theories when applied to complex real-world scenarios."
+-  explanation: "This relationship is bidirectional: foundational theories guide applied ethics, while applied ethics often reveals problems requiring theoretical refinement."
++  explanation: "In Bohmian mechanics particles always have definite positions, and the wave function guides them by a deterministic equation. If initial positions are distributed according to the Born rule, the theory reproduces the standard statistics, which then reflect ignorance of exact positions. So the randomness of measurement results does not by itself show that the world is indeterministic."
+ 
+-- question: "How do differences in moral frameworks (consequentialist vs. deontological) lead to different conclusions in philosophy of physics?"
++- question: "The basic laws of classical mechanics work the same forward and backward in time, yet many processes, such as ice melting in warm water, run only one way. How do many philosophers of physics explain this arrow of time?"
+   type: short-answer
+-  answer: "Consequentialist approaches focus on outcomes and consequences, while deontological approaches emphasize duties and rights. In applied contexts, these frameworks often yield different practical recommendations."
+-  explanation: "Understanding how frameworks diverge in applied settings helps clarify what assumptions drive different ethical conclusions."
++  answer: "They appeal to statistical mechanics: far more microstates correspond to high-entropy conditions than to low-entropy ones, so a system is overwhelmingly likely to move toward higher entropy. Because the same reasoning run backward would also predict higher entropy in the past, they add that the universe began in a very low-entropy state, an assumption David Albert calls the Past Hypothesis."
++  explanation: "Time-symmetric laws cannot by themselves single out a direction of time, so the asymmetry has to come from a boundary condition. Whether that low-entropy beginning needs its own explanation, and whether it also accounts for other arrows such as memory and causation, is debated. The case links to reduction: thermodynamics is recovered from reversible micro-laws only with added statistical assumptions."
+ ```
+ 
+ ## Explainer
+ 
+-Philosophy of Physics brings together ethical theory and practice in a domain where novel challenges require careful reasoning. Unlike foundational ethics, which establishes abstract principles (utilitarianism, deontology, virtue ethics), applied ethics asks how these principles guide action in specific contexts.
++Physics is our most mathematically precise science, yet its best theories leave open what the world is like. Philosophy of physics studies that gap: what a theory says about reality once its equations and predictions are agreed.
+ 
+-The field emerged because technological change, social complexity, and genuine uncertainty create situations where ethical frameworks don't automatically yield clear answers. For example, traditional ethical theory didn't specifically address questions about genetic modification, autonomous weapons, or algorithm bias—yet these issues demand careful moral reasoning.
++Quantum mechanics gives the sharpest case. It describes a system by a wave function that evolves smoothly and deterministically under the Schrödinger equation. When we measure, though, we see one definite result, with probabilities given by the Born rule. If measuring devices are themselves quantum systems, the smooth evolution should leave them in superpositions of readings. This is the measurement problem. Collapse theories, such as the one proposed by Ghirardi, Rimini and Weber, change the dynamics so that superpositions collapse spontaneously. Bohmian mechanics adds particles with definite positions guided by the wave function. The many-worlds interpretation, which descends from Hugh Everett's work, keeps the smooth evolution and accepts that every outcome occurs in some branch. Each view pays a price: collapse theories alter the physics, Bohmian mechanics is hard to reconcile with relativity, and many-worlds must explain what probability means when every outcome happens. A further question is whether the wave function describes something physical or only an agent's beliefs or information, as QBism and other epistemic views hold.
+ 
+-A key challenge in applied ethics is that competing frameworks often yield different practical conclusions. A utilitarian might endorse an action that maximizes overall welfare but harms individuals; a deontologist might reject that same action because it violates individual rights. In real-world contexts, decision-makers must navigate these competing frameworks while under time pressure and uncertainty.
++Space and time raise older questions. Newton held that space exists in its own right; Leibniz held that it is only a system of relations among bodies. Relativity changed the terms of the debate. Special relativity makes simultaneity relative to a frame while keeping the spacetime interval invariant. General relativity makes the geometry of spacetime itself dynamical. Einstein's hole argument, revived by John Earman and John Norton, suggests that treating spacetime points as real objects brings a kind of indeterminism, and substantivalists have answered in several ways. Some approaches to quantum gravity go further and suggest that space and time are not fundamental at all.
+ 
+-Most applied ethics also involves institutional, legal, and professional contexts that add layers of complexity. Medical ethics isn't just about what's morally right—it involves legal requirements (like informed consent), professional codes of conduct, and resource constraints. Environmental ethics isn't just about what we owe nature—it involves economic incentives, political institutions, and scientific uncertainty.
++Your prerequisite on reduction and emergence applies directly. Thermodynamics says the entropy of an isolated system does not decrease, yet the mechanical laws beneath it run the same forward and backward. Statistical mechanics recovers the one-way behavior only with probabilistic assumptions and, on a common view, a very low-entropy initial state of the universe. Whether this counts as a reduction, and what explains the initial state, are open questions.
+ 
+-Finally, applied ethics is inherently reflective. As practitioners grapple with specific cases, they often discover limitations in existing frameworks or generate new insights about fundamental principles. This feedback between practice and theory is what makes applied ethics a driving force in ongoing moral philosophy.
++Behind these debates lies the question of realism. A realist reads the best physics as a guide to what exists; an instrumentalist treats it as a tool for prediction. Physics makes the choice pressing, because rival quantum interpretations largely agree on the data while telling very different stories about the world.
+diff --git a/domains/philosophy/philosophy-of-science/philosophy-of-psychology.md b/domains/philosophy/philosophy-of-science/philosophy-of-psychology.md
+index 0b68bc9f9..e090c7653 100644
+--- a/domains/philosophy/philosophy-of-science/philosophy-of-psychology.md
++++ b/domains/philosophy/philosophy-of-science/philosophy-of-psychology.md
+@@ -22,49 +22,58 @@ status: validated
+ Philosophy of psychology examines the conceptual foundations of psychological science: what is the mind? Can folk psychology (our common-sense understanding of beliefs, desires, and intentionality) be eliminated in favor of neuroscience? The field addresses questions about cognitive reductionism, the explanatory autonomy of psychology, the nature of mental representation, and whether consciousness can be fully explained by neural processes. It grapples with issues of free will and determinism, personal identity, and the possibility of artificial minds. Central to the field is the 'mind-body problem': how does subjective experience relate to neural activity?
+ 
+ ## How It's Best Learned
+-Engage with concrete cases and real-world scenarios in this domain. Read primary sources and case studies that illustrate the tensions between ethical frameworks and practical constraints. Discussion with peers working in or affected by the field helps clarify stakes and challenges.
++Start with an everyday explanation, such as someone taking an umbrella because they believe it will rain and want to stay dry, and ask what would make it true. Then read Paul Churchland's case for eliminative materialism beside Jerry Fodor's defense of the special sciences. Finally, describe one cognitive task, such as adding numbers, at each of David Marr's three levels.
+ 
+ ## Common Misconceptions
+-- Applied ethics is just applying pre-existing rules; it actually requires developing new frameworks and refining existing ones.
+-- Applied ethics is merely professional advice; it is genuine philosophical inquiry addressing novel moral problems.
++- If every mental state is a brain state, psychology must reduce to neuroscience. (Multiple realizability arguments, from Hilary Putnam and Jerry Fodor, hold that one kind of psychological state could be realized by different kinds of physical system, so psychological kinds may not map one-to-one onto neural kinds. Many physicalists accept that each mental state is physical while denying that psychology reduces.)
++- Eliminative materialism says beliefs and desires are brain states. (That is the identity theory. Eliminativists such as Paul and Patricia Churchland argue that folk psychology may be a false theory, so that beliefs and desires, as folk psychology conceives them, may not exist at all.)
++- Folk psychology is just common sense, so it has nothing to do with theories. (Many philosophers treat it as an implicit theory that predicts and explains behavior, which is what lets eliminativists call it false. Simulation theorists reply that we understand others mainly by imagining ourselves in their place, without applying a theory.)
++- A computational theory of mind says the brain works like a desktop computer. (The claim is that cognition is information processing over representations, described at a level that abstracts from hardware. It does not require serial processing, a central processor or stored programs, and connectionist models compute in a very different way.)
+ 
+ ## Questions
+ 
+ ```yaml
+-- question: "Which of the following best characterizes the main tension in Philosophy of Psychology?"
++- question: "Pain might be realized by different neural structures in humans and octopuses, and perhaps by silicon circuits in a possible machine. What does the multiple realizability argument conclude from this?"
+   type: multiple-choice
+   options:
+-    - "Balancing individual autonomy with collective welfare"
+-    - "Determining which ethical framework applies in this domain"
+-    - "Navigating between competing moral principles and practical constraints"
+-    - "Establishing universal rules versus context-dependent decisions"
++    - "Pain must be a nonphysical state, since no single physical state realizes it"
++    - "Only creatures whose neurons resemble ours in structure can really be in pain"
++    - "Neuroscience can tell us nothing about the nature of pain or its causes"
++    - "Pain may not be identical to any one neural kind, contrary to type-identity theory"
++  answer: 3
++  explanation: "Hilary Putnam argued that if pain can be realized in different physical structures, pain cannot be identical to one type of brain state, as type-identity theory holds. The conclusion fits with physicalism, since each instance of pain may still be physical, and functionalists identify pain with a causal role that different structures can fill. It does not make neuroscience irrelevant. William Bechtel and Jennifer Mundale argue that once brain states are classified at the right grain, multiple realization is less common than the argument assumes."
++
++- question: "A researcher explains a pocket calculator by saying it computes the sum of the numbers entered, without describing the carrying procedure it follows or its circuits. At which of David Marr's levels is this explanation?"
++  type: multiple-choice
++  options:
++    - "The implementational level"
++    - "The algorithmic and representational level"
++    - "The computational level"
++    - "The behavioral level"
+   answer: 2
+-  explanation: "Most advanced ethics topics involve navigating competing principles and practical constraints. The correct answer identifies this structural tension."
++  explanation: "Marr's computational level says what function a system computes and why it is appropriate. The algorithmic and representational level says which representations and procedures compute it, such as the carrying procedure, and the implementational level says how they are physically realized, such as in circuits. Marr had no separate behavioral level. Because each level can be studied with some independence, the framework is often used to defend the explanatory autonomy of psychology."
+ 
+-- question: "The field of philosophy of psychology emerged primarily because existing ethical frameworks proved insufficient for addressing novel dilemmas."
++- question: "Eliminative materialism holds that beliefs and desires exist and are identical to particular brain states."
+   type: true-false
+-  answer: true
+-  explanation: "Applied ethics domains typically develop in response to novel technological or social challenges that don't fit neatly into traditional ethical categories."
++  answer: false
++  explanation: "That describes the identity theory. Eliminative materialism holds that folk psychology may be a false theory whose categories a mature neuroscience will not keep, so that beliefs and desires, as folk psychology conceives them, may turn out not to exist."
+ 
+-- question: "What is the relationship between philosophy of psychology and foundational ethical theories like utilitarianism and deontology?"
++- question: "What does it mean to say that psychology has explanatory autonomy, and what is one challenge to that claim?"
+   type: short-answer
+-  answer: "Philosophy of Psychology applies foundational ethical theories to specific contexts, but also reveals tensions and limitations in those theories when applied to complex real-world scenarios."
+-  explanation: "This relationship is bidirectional: foundational theories guide applied ethics, while applied ethics often reveals problems requiring theoretical refinement."
+-
+-- question: "How do differences in moral frameworks (consequentialist vs. deontological) lead to different conclusions in philosophy of psychology?"
+-  type: short-answer
+-  answer: "Consequentialist approaches focus on outcomes and consequences, while deontological approaches emphasize duties and rights. In applied contexts, these frameworks often yield different practical recommendations."
+-  explanation: "Understanding how frameworks diverge in applied settings helps clarify what assumptions drive different ethical conclusions."
++  answer: "Psychology is autonomous if its kinds and generalizations explain behavior in their own right, even though they do not map onto neural kinds, because they describe functional roles that different physical systems could fill. One challenge is that psychological explanations are sketches of mechanisms, so findings in neuroscience can confirm, revise or even eliminate psychological categories."
++  explanation: "Jerry Fodor grounded the autonomy of the special sciences in multiple realizability. Gualtiero Piccinini and Carl Craver argue that functional analyses in psychology are mechanism sketches that must be filled in with neural detail. Eliminativists go further and hold that some folk-psychological categories may not survive. The dispute concerns how levels of explanation relate, and its parties usually accept that the mind is physical."
+ ```
+ 
+ ## Explainer
+ 
+-Philosophy of Psychology brings together ethical theory and practice in a domain where novel challenges require careful reasoning. Unlike foundational ethics, which establishes abstract principles (utilitarianism, deontology, virtue ethics), applied ethics asks how these principles guide action in specific contexts.
++Your prerequisite on the mind-body problem asked how mental states relate to physical ones. Philosophy of psychology turns the question toward a working science: what are psychologists studying, and how do their explanations relate to those of neuroscience?
++
++Start with folk psychology, the everyday practice of explaining behavior by beliefs and desires: someone takes an umbrella because they believe it will rain and want to stay dry. Many philosophers treat this practice as an implicit theory. Jerry Fodor argued that it is largely true and that cognitive science supports it: beliefs and desires are relations to mental representations with a sentence-like structure, a language of thought, and thinking is computation over them. Paul and Patricia Churchland argued that folk psychology is a stagnant theory that a mature neuroscience may replace, so that beliefs and desires, as folk psychology conceives them, may not exist. Daniel Dennett took a middle path: attributing beliefs is a predictive stance that works whether or not each belief corresponds to a distinct inner state.
+ 
+-The field emerged because technological change, social complexity, and genuine uncertainty create situations where ethical frameworks don't automatically yield clear answers. For example, traditional ethical theory didn't specifically address questions about genetic modification, autonomous weapons, or algorithm bias—yet these issues demand careful moral reasoning.
++A second question concerns reduction. Type-identity theory says each kind of mental state is a kind of brain state. Hilary Putnam and Fodor replied with multiple realizability: if one psychological state could be realized in very different physical systems, psychological kinds cannot be identical to neural kinds. Functionalism, which defines mental states by their causal roles, became the leading response, and it supports the explanatory autonomy of psychology. Critics question how often multiple realization occurs in practice, and mechanistic philosophers argue that cognitive explanations must eventually be integrated with neural ones.
+ 
+-A key challenge in applied ethics is that competing frameworks often yield different practical conclusions. A utilitarian might endorse an action that maximizes overall welfare but harms individuals; a deontologist might reject that same action because it violates individual rights. In real-world contexts, decision-makers must navigate these competing frameworks while under time pressure and uncertainty.
++David Marr's three levels give a useful frame. A computational account says what problem a system solves and why; an algorithmic account says which representations and procedures solve it; an implementational account says how the brain realizes them. Debates about autonomy are partly debates about how far one level constrains another.
+ 
+-Most applied ethics also involves institutional, legal, and professional contexts that add layers of complexity. Medical ethics isn't just about what's morally right—it involves legal requirements (like informed consent), professional codes of conduct, and resource constraints. Environmental ethics isn't just about what we owe nature—it involves economic incentives, political institutions, and scientific uncertainty.
++Representation is a third theme. Cognitive scientists routinely describe brain states as representing edges, locations or goals. What makes a state represent one thing and not another, and whether its content does causal work, remain contested.
+ 
+-Finally, applied ethics is inherently reflective. As practitioners grapple with specific cases, they often discover limitations in existing frameworks or generate new insights about fundamental principles. This feedback between practice and theory is what makes applied ethics a driving force in ongoing moral philosophy.
++Finally, consciousness. Even a complete functional and neural account of what the brain does might leave open why some of that processing is accompanied by experience. David Chalmers calls this the hard problem of consciousness. Others hold that once the functions are explained, nothing further remains to explain.
+diff --git a/domains/philosophy/philosophy-of-science/philosophy-of-social-science.md b/domains/philosophy/philosophy-of-science/philosophy-of-social-science.md
+index 8057a48bc..0fee15734 100644
+--- a/domains/philosophy/philosophy-of-science/philosophy-of-social-science.md
++++ b/domains/philosophy/philosophy-of-science/philosophy-of-social-science.md
+@@ -20,49 +20,57 @@ status: validated
+ Philosophy of social science examines how human behavior and social institutions should be studied scientifically. Core issues include: what role does human intentionality play in social explanation? Can we explain social phenomena using only physical laws, or do we need irreducibly social explanations? How do quantitative (statistical) and qualitative (interpretive) methods relate? The field addresses questions about reductionism (can sociology reduce to psychology, psychology to neurobiology?), the nature of social kinds (are races, genders, or social classes objective categories?), and whether social science can achieve the same explanatory power as natural science.
+ 
+ ## How It's Best Learned
+-Engage with concrete cases and real-world scenarios in this domain. Read primary sources and case studies that illustrate the tensions between ethical frameworks and practical constraints. Discussion with peers working in or affected by the field helps clarify stakes and challenges.
++Take one finding, such as the link between education and voting, and explain it twice: once with statistical causal inference across many people, and once by interpreting what voting means to particular voters. Then read Émile Durkheim's study of suicide, which treats suicide rates as social facts, beside Max Weber's case for interpretive understanding.
+ 
+ ## Common Misconceptions
+-- Applied ethics is just applying pre-existing rules; it actually requires developing new frameworks and refining existing ones.
+-- Applied ethics is merely professional advice; it is genuine philosophical inquiry addressing novel moral problems.
++- Social science counts as science only if it finds exceptionless laws like those of physics. (Few social generalizations hold without exception; most hold only when other things are equal. Many philosophers argue that causal explanation, through tested causal models or well-described mechanisms, does not require strict laws, and biology also relies on generalizations of this kind.)
++- Interpretive methods give only subjective opinion, while quantitative methods are objective. (Interpretation has its own standards, such as fit with what people say and do and with their wider practices. Quantitative work also rests on interpretive choices, such as how to define and measure unemployment or religiosity.)
++- If a category such as race or class is socially constructed, it is not real. (Saying a category is socially constructed concerns how it came to exist and is kept in place. Constructed categories can be stable and can shape how people are treated and what opportunities they have.)
+ 
+ ## Questions
+ 
+ ```yaml
+-- question: "Which of the following best characterizes the main tension in Philosophy of Social Science?"
++- question: "Ian Hacking argues that classifying people, for example under a psychiatric diagnosis, can change how those people understand and conduct themselves, which in turn can change the category. Why does this matter for social science?"
+   type: multiple-choice
+   options:
+-    - "Balancing individual autonomy with collective welfare"
+-    - "Determining which ethical framework applies in this domain"
+-    - "Navigating between competing moral principles and practical constraints"
+-    - "Establishing universal rules versus context-dependent decisions"
++    - "It shows that social categories are illusions, so researchers should stop using them"
++    - "It proves that statistical methods cannot be applied to people who know they are studied"
++    - "Human kinds can change in response to being classified, so the targets of study can move"
++    - "It shows that psychiatric diagnoses are always mistaken about the people who receive them"
+   answer: 2
+-  explanation: "Most advanced ethics topics involve navigating competing principles and practical constraints. The correct answer identifies this structural tension."
++  explanation: "Hacking calls this a looping effect. He contrasts interactive kinds, such as kinds of people, which can respond to how they are classified, with indifferent kinds such as quarks, which cannot. The effect means that a social science's categories can alter its own subject matter, so generalizations about human kinds may shift over time. It does not make the categories illusory, rule out statistics, or show that diagnoses are wrong."
+ 
+-- question: "The field of philosophy of social science emerged primarily because existing ethical frameworks proved insufficient for addressing novel dilemmas."
+-  type: true-false
+-  answer: true
+-  explanation: "Applied ethics domains typically develop in response to novel technological or social challenges that don't fit neatly into traditional ethical categories."
++- question: "A researcher explains a bank run by showing how each depositor, expecting others to withdraw, withdraws too. Which approach to social explanation does this illustrate?"
++  type: multiple-choice
++  options:
++    - "Methodological individualism, explaining a social outcome through individuals' beliefs and choices"
++    - "Holism, explaining the outcome by a social fact that constrains individuals from outside"
++    - "Interpretivism, recovering what the run meant to those who took part in it"
++    - "Strict naturalism, deriving the outcome from laws of physics and chemistry"
++  answer: 0
++  explanation: "The account builds the run from individual expectations and actions, as methodological individualism requires. It is also a self-fulfilling prophecy, a pattern Robert Merton analyzed: the belief that the bank will fail leads to the withdrawals that make it fail. A holist would stress social facts, such as the institution of deposit banking, that shape the choices available. An interpretivist would focus on what the depositors' actions meant to them."
+ 
+-- question: "What is the relationship between philosophy of social science and foundational ethical theories like utilitarianism and deontology?"
+-  type: short-answer
+-  answer: "Philosophy of Social Science applies foundational ethical theories to specific contexts, but also reveals tensions and limitations in those theories when applied to complex real-world scenarios."
+-  explanation: "This relationship is bidirectional: foundational theories guide applied ethics, while applied ethics often reveals problems requiring theoretical refinement."
++- question: "Peter Winch argued that the social sciences should model themselves on the natural sciences by seeking causal laws of human behavior."
++  type: true-false
++  answer: false
++  explanation: "Winch argued that social behavior is meaningful and rule-governed, so understanding it requires grasping the rules and concepts of the participants' way of life, a task he saw as closer to philosophy than to natural science. Naturalists reply that reasons can be causes and that social science can combine interpretation with causal inference."
+ 
+-- question: "How do differences in moral frameworks (consequentialist vs. deontological) lead to different conclusions in philosophy of social science?"
++- question: "Survey data show that two social variables are strongly correlated. Why is this not yet an explanation, and what more would a social scientist need?"
+   type: short-answer
+-  answer: "Consequentialist approaches focus on outcomes and consequences, while deontological approaches emphasize duties and rights. In applied contexts, these frameworks often yield different practical recommendations."
+-  explanation: "Understanding how frameworks diverge in applied settings helps clarify what assumptions drive different ethical conclusions."
++  answer: "A correlation can arise from a common cause, from reverse causation, or from how the sample was selected, so it does not show what produces what. The researcher needs evidence of a causal relation, for example from a randomized or natural experiment, and ideally a mechanism showing how the cause works through what individuals do."
++  explanation: "Mechanism-based approaches, defended by Jon Elster and Peter Hedström among others, hold that social explanation should show how causes produce effects through individuals' actions and interactions. Qualitative and interpretive work can help identify such mechanisms, which is one way the two families of methods complement each other."
+ ```
+ 
+ ## Explainer
+ 
+-Philosophy of Social Science brings together ethical theory and practice in a domain where novel challenges require careful reasoning. Unlike foundational ethics, which establishes abstract principles (utilitarianism, deontology, virtue ethics), applied ethics asks how these principles guide action in specific contexts.
++Social science studies people, who act for reasons, follow rules and can respond to what is said about them. Philosophy of social science asks whether these features change what scientific explanation can be in this domain.
++
++Naturalists hold that the social sciences can use the same broad methods as the natural sciences: form causal hypotheses, measure variables and test predictions. Interpretivists reply that human action is meaningful. Max Weber held that sociology must interpret the subjective meaning an action has for the agent, a kind of understanding called Verstehen, though he also sought causal explanation. Peter Winch went further: understanding a society means grasping the rules and concepts of its way of life, a task closer to philosophy than to physics. Much current practice combines the two, using interpretation to identify what people are doing and causal methods to test what produces it.
+ 
+-The field emerged because technological change, social complexity, and genuine uncertainty create situations where ethical frameworks don't automatically yield clear answers. For example, traditional ethical theory didn't specifically address questions about genetic modification, autonomous weapons, or algorithm bias—yet these issues demand careful moral reasoning.
++A second debate concerns levels. Methodological individualists hold that social phenomena should be explained through individuals' beliefs, desires and interactions; rational choice theory is a prominent version. Holists, following Émile Durkheim, argue that social facts such as norms and institutions constrain individuals and explain patterns that no one intends. Durkheim explained differences in suicide rates between groups by their degree of social integration and regulation. A middle view traces mechanisms from social conditions to individual action and back to aggregate outcomes.
+ 
+-A key challenge in applied ethics is that competing frameworks often yield different practical conclusions. A utilitarian might endorse an action that maximizes overall welfare but harms individuals; a deontologist might reject that same action because it violates individual rights. In real-world contexts, decision-makers must navigate these competing frameworks while under time pressure and uncertainty.
++Laws pose a third problem. Social generalizations rarely hold without exception; most hold only when other things are equal. Some conclude that social science is weaker than physics. Others argue that explanation need not rest on strict laws, and that tested causal models and well-described mechanisms explain in their own right.
+ 
+-Most applied ethics also involves institutional, legal, and professional contexts that add layers of complexity. Medical ethics isn't just about what's morally right—it involves legal requirements (like informed consent), professional codes of conduct, and resource constraints. Environmental ethics isn't just about what we owe nature—it involves economic incentives, political institutions, and scientific uncertainty.
++Social science can also change its own subject matter. Robert Merton described self-fulfilling prophecies, as when a false rumor that a bank is failing causes the run that makes it fail. Ian Hacking describes looping effects: people classified under a category may change in response, which changes the category. This bears on social kinds such as race, gender and class. Many philosophers hold that such kinds are socially constructed yet real in their effects; others ask whether constructed kinds are stable enough to support scientific generalization.
+ 
+-Finally, applied ethics is inherently reflective. As practitioners grapple with specific cases, they often discover limitations in existing frameworks or generate new insights about fundamental principles. This feedback between practice and theory is what makes applied ethics a driving force in ongoing moral philosophy.
++Finally, the categories social scientists study, such as poverty and crime, carry moral and political meaning. Whether this threatens objectivity connects the field to wider debates about values in science.
+diff --git a/domains/philosophy/philosophy-of-science/science-and-democracy.md b/domains/philosophy/philosophy-of-science/science-and-democracy.md
+index 04f277ca8..94fd96f5c 100644
+--- a/domains/philosophy/philosophy-of-science/science-and-democracy.md
++++ b/domains/philosophy/philosophy-of-science/science-and-democracy.md
+@@ -20,49 +20,58 @@ status: validated
+ Science and democracy examines how scientific expertise relates to democratic decision-making. Democratic theory claims that citizens, not experts, should determine policy. Yet complex issues (climate change, pandemic response, nuclear safety) require specialized knowledge most citizens lack. The field grapples with questions about scientific literacy, the difference between accepting scientific claims and understanding their grounds, and how to structure decisions involving technical uncertainty. It addresses the democratization of science (should citizens participate in research decisions?), the politics of science funding, and how to handle disagreement among experts. It also examines public understanding of science and resistance to scientific claims.
+ 
+ ## How It's Best Learned
+-Engage with concrete cases and real-world scenarios in this domain. Read primary sources and case studies that illustrate the tensions between ethical frameworks and practical constraints. Discussion with peers working in or affected by the field helps clarify stakes and challenges.
++Start from one policy decision with a technical core, such as setting a safe limit for a pollutant, and sort its questions into factual ones and value ones. Then read Walter Lippmann's doubts about public competence beside John Dewey's reply in The Public and Its Problems. Finish with Philip Kitcher's ideal of well-ordered science, and ask who would set research priorities under it.
+ 
+ ## Common Misconceptions
+-- Applied ethics is just applying pre-existing rules; it actually requires developing new frameworks and refining existing ones.
+-- Applied ethics is merely professional advice; it is genuine philosophical inquiry addressing novel moral problems.
++- People resist scientific claims mainly because they lack scientific knowledge, so more information will fix it. (This is the deficit model. Research in science studies suggests that trust, values and group identity shape how people respond to scientific claims, and that lay groups sometimes hold relevant knowledge that experts lack.)
++- Democracy means that every question, factual ones included, should be settled by majority vote. (Few defenders of democracy hold that facts are settled by vote. A common view is that citizens decide goals and weigh values while evidence settles facts; the hard cases are decisions where facts and values are entangled, such as how much risk is acceptable.)
++- A citizen who defers to experts has given up thinking for themselves. (No one can check most scientific claims personally, so rational belief depends on trusting reliable sources. The democratic task is to judge which experts deserve trust and to hold expert institutions accountable.)
++- Democratizing science means letting non-experts decide which results are true. (Most proposals concern which questions get funded and how research affects communities. Kitcher's well-ordered science, for example, asks what research agenda informed, deliberating citizens would choose, and leaves the testing of results to scientific methods.)
+ 
+ ## Questions
+ 
+ ```yaml
+-- question: "Which of the following best characterizes the main tension in Science & Democracy: Public Understanding?"
++- question: "Brian Wynne studied how government scientists advised sheep farmers in Cumbria after fallout from the Chernobyl accident. The scientists' predictions proved wrong, and they discounted the farmers' knowledge of local land and flock management. What general point does the case illustrate?"
+   type: multiple-choice
+   options:
+-    - "Balancing individual autonomy with collective welfare"
+-    - "Determining which ethical framework applies in this domain"
+-    - "Navigating between competing moral principles and practical constraints"
+-    - "Establishing universal rules versus context-dependent decisions"
+-  answer: 2
+-  explanation: "Most advanced ethics topics involve navigating competing principles and practical constraints. The correct answer identifies this structural tension."
+-
+-- question: "The field of science & democracy: public understanding emerged primarily because existing ethical frameworks proved insufficient for addressing novel dilemmas."
+-  type: true-false
+-  answer: true
+-  explanation: "Applied ethics domains typically develop in response to novel technological or social challenges that don't fit neatly into traditional ethical categories."
++    - "Scientific knowledge is no more reliable than the opinions of local residents"
++    - "Public distrust of experts comes mainly from low scientific literacy among citizens"
++    - "Technical decisions should be settled by a vote of the people they affect"
++    - "Lay knowledge can matter to technical advice, and advice that ignores it can fail"
++  answer: 3
++  explanation: "Wynne's study is a standard case against the deficit model. The farmers knew things about their land and flocks that the experts' assumptions missed, and the way experts dismissed that knowledge eroded trust. The case shows that expertise has limits and that relevant knowledge can lie outside credentialed science. It does not show that science is no better than opinion or that facts should be settled by vote."
+ 
+-- question: "What is the relationship between science & democracy: public understanding and foundational ethical theories like utilitarianism and deontology?"
+-  type: short-answer
+-  answer: "Science & Democracy: Public Understanding applies foundational ethical theories to specific contexts, but also reveals tensions and limitations in those theories when applied to complex real-world scenarios."
+-  explanation: "This relationship is bidirectional: foundational theories guide applied ethics, while applied ethics often reveals problems requiring theoretical refinement."
++- question: "A common view divides labor so that experts supply the facts and citizens supply the values. Why do some philosophers argue that this line cannot be drawn cleanly?"
++  type: multiple-choice
++  options:
++    - "Scientific facts are settled by consensus, which makes them matters of opinion"
++    - "Expert work itself involves value judgments, such as how much evidence is enough"
++    - "Citizens hold no values that bear on decisions with a technical core"
++    - "A democratic vote on a question can change what the evidence shows"
++  answer: 1
++  explanation: "The inductive risk argument holds that deciding whether evidence is sufficient depends on the costs of error, which is a value judgment made inside science. The framing of a question, such as which risks count, can also shape which facts are gathered. So values enter expert work, and citizens' values bear on it. This does not make facts matters of opinion or subject to a vote."
+ 
+-- question: "How do differences in moral frameworks (consequentialist vs. deontological) lead to different conclusions in science & democracy: public understanding?"
++- question: "Philip Kitcher's ideal of well-ordered science would have research priorities set by a popular vote without input from experts."
++  type: true-false
++  answer: false
++  explanation: "Kitcher's ideal asks what research agenda would be chosen by deliberators representing the range of citizens' perspectives, after experts had informed them about what research could achieve. It is a counterfactual standard for judging research agendas, and experts play an informing role in it."
++
++- question: "Contrast Walter Lippmann's and John Dewey's views of the public's role in decisions that require expert knowledge."
+   type: short-answer
+-  answer: "Consequentialist approaches focus on outcomes and consequences, while deontological approaches emphasize duties and rights. In applied contexts, these frameworks often yield different practical recommendations."
+-  explanation: "Understanding how frameworks diverge in applied settings helps clarify what assumptions drive different ethical conclusions."
++  answer: "Lippmann doubted that ordinary citizens could form sound opinions about complex public affairs and gave trained experts a large role in informing government, with the public's role limited mainly to supporting or opposing those in power. Dewey held that the remedy was better inquiry and communication, so that people affected by shared problems could form a public, and that expertise should inform public deliberation instead of replacing it."
++  explanation: "Their exchange in the 1920s frames the problem this topic studies. Lippmann's position anticipates technocratic models of expertise, and Dewey's anticipates participatory ones, which hold that those affected by a decision know things about its effects that experts may miss. Many current proposals, such as citizen panels advised by experts, try to combine the two."
+ ```
+ 
+ ## Explainer
+ 
+-Science & Democracy: Public Understanding brings together ethical theory and practice in a domain where novel challenges require careful reasoning. Unlike foundational ethics, which establishes abstract principles (utilitarianism, deontology, virtue ethics), applied ethics asks how these principles guide action in specific contexts.
++Modern democracies face decisions that turn on technical knowledge: how fast the climate will warm, whether a vaccine is safe, how to store nuclear waste. Democratic legitimacy comes from citizens, but the relevant knowledge is held by relatively few experts. This topic asks how the two can fit together.
++
++The tension is old. In the 1920s Walter Lippmann argued that ordinary citizens could not form sound opinions about complex public affairs and that trained experts should do much of the work of informing government. John Dewey accepted much of Lippmann's diagnosis but replied that better inquiry and communication would let people affected by shared problems recognize themselves as a public. Technocratic and participatory models of expertise still follow these two lines.
+ 
+-The field emerged because technological change, social complexity, and genuine uncertainty create situations where ethical frameworks don't automatically yield clear answers. For example, traditional ethical theory didn't specifically address questions about genetic modification, autonomous weapons, or algorithm bias—yet these issues demand careful moral reasoning.
++A common starting point divides labor: experts establish facts, while citizens and their representatives choose goals and weigh values. The division is useful but imperfect. Deciding how much evidence is enough before calling a chemical safe involves judging the cost of being wrong, a value judgment made inside science. The framing of a question, such as which risks count, also shapes which facts get gathered.
+ 
+-A key challenge in applied ethics is that competing frameworks often yield different practical conclusions. A utilitarian might endorse an action that maximizes overall welfare but harms individuals; a deontologist might reject that same action because it violates individual rights. In real-world contexts, decision-makers must navigate these competing frameworks while under time pressure and uncertainty.
++A second theme is public understanding of science. The deficit model holds that resistance to science comes from ignorance and that information will cure it. Work in science studies has challenged this. Brian Wynne's study of Cumbrian sheep farmers after the Chernobyl accident found experts making confident predictions that failed while they discounted the farmers' knowledge of their own land. Trust, on this account, depends on how experts treat the public as well as on what the public knows. Harry Collins and Robert Evans add that expertise comes in kinds, and that some people without formal credentials, such as patient activists who master a field's research, gain real expertise.
+ 
+-Most applied ethics also involves institutional, legal, and professional contexts that add layers of complexity. Medical ethics isn't just about what's morally right—it involves legal requirements (like informed consent), professional codes of conduct, and resource constraints. Environmental ethics isn't just about what we owe nature—it involves economic incentives, political institutions, and scientific uncertainty.
++A third theme is how research is steered. Public money funds much science, so the choice of questions is a public matter. Philip Kitcher proposes an ideal of well-ordered science, in which research priorities match what citizens would choose after deliberating with each other and being informed by experts. Critics ask how such an ideal could be approached in practice, and whether citizen panels and public consultations do so.
+ 
+-Finally, applied ethics is inherently reflective. As practitioners grapple with specific cases, they often discover limitations in existing frameworks or generate new insights about fundamental principles. This feedback between practice and theory is what makes applied ethics a driving force in ongoing moral philosophy.
++Finally, experts disagree. A citizen who cannot assess the evidence directly must judge experts by indirect signs, such as their track records, the degree of consensus and their independence from interested parties. Alvin Goldman's analysis of this novice-expert problem leads into questions of public epistemology.
+diff --git a/domains/philosophy/philosophy-of-science/science-communication-epistemology.md b/domains/philosophy/philosophy-of-science/science-communication-epistemology.md
+index 486c499e8..51558b1cf 100644
+--- a/domains/philosophy/philosophy-of-science/science-communication-epistemology.md
++++ b/domains/philosophy/philosophy-of-science/science-communication-epistemology.md
+@@ -22,49 +22,60 @@ status: validated
+ Science communication and public epistemology examines how scientific knowledge is communicated beyond specialized communities and how non-specialists should relate to science. The field grapples with: How can scientists convey uncertainty without undermining credibility? What responsibilities do scientists have to communicate findings clearly and accurately? How should the public evaluate scientific claims when verification is impossible for individuals? It addresses the role of trust, credibility, and scientific authority in the epistemic practices of non-specialists. The field also examines how misinformation spreads, the limits of scientific literacy approaches to combating it, and how to structure public communication when experts disagree.
+ 
+ ## How It's Best Learned
+-Engage with concrete cases and real-world scenarios in this domain. Read primary sources and case studies that illustrate the tensions between ethical frameworks and practical constraints. Discussion with peers working in or affected by the field helps clarify stakes and challenges.
++Begin with John Hardwig's argument that much of what scientists themselves know rests on trust in other scientists. Then take one public controversy, such as industry-funded doubt about the harms of smoking, and list the cues a non-expert could use to tell real scientific disagreement from manufactured doubt. Finally, compare echo chambers with epistemic bubbles as C. Thi Nguyen distinguishes them.
+ 
+ ## Common Misconceptions
+-- Applied ethics is just applying pre-existing rules; it actually requires developing new frameworks and refining existing ones.
+-- Applied ethics is merely professional advice; it is genuine philosophical inquiry addressing novel moral problems.
++- If scientists admit uncertainty, the public will rightly conclude that the science is unreliable. (A claim can be well supported and still carry stated uncertainty, as with a forecast given as a probability or a result reported with error bars. Communicators debate how best to present uncertainty, but hiding it can damage trust when later findings revise the message.)
++- A good thinker believes only what they have checked personally, so believing experts is irrational. (No one, scientists included, can check more than a small part of what they rely on. Rational belief in a complex society depends on trust in reliable sources, and the question is how to place that trust well.)
++- Giving both sides equal time is the fair way to report any scientific question. (When the evidence strongly favors one answer, equal time misrepresents the state of knowledge. This false balance can make a settled finding look contested.)
++- Misinformation spreads because people lack facts, so correcting the facts will end it. (Corrections can help, but belief also follows trust in sources and group identity. Research on motivated reasoning suggests that people can read the same evidence differently depending on who presents it and what it implies for their group.)
+ 
+ ## Questions
+ 
+ ```yaml
+-- question: "Which of the following best characterizes the main tension in Science Communication & Public Epistemology?"
++- question: "John Hardwig pointed to research teams in which each member contributes work that the others cannot check for themselves. What did he conclude?"
+   type: multiple-choice
+   options:
+-    - "Balancing individual autonomy with collective welfare"
+-    - "Determining which ethical framework applies in this domain"
+-    - "Navigating between competing moral principles and practical constraints"
+-    - "Establishing universal rules versus context-dependent decisions"
++    - "The results of such teams do not count as knowledge, since no one person holds all the evidence"
++    - "Much scientific knowledge rests on trust in other inquirers, so rational belief can depend on testimony"
++    - "Scientists should work alone so that each can check every step of their own results"
++    - "Each team member should repeat all the work of the others before the results are published"
++  answer: 1
++  explanation: "Hardwig argued that epistemic dependence is normal in science: researchers rely on colleagues' testimony for parts of the work they cannot verify, and this trust is part of how scientific knowledge is produced. Denying that such results are knowledge, or demanding that each scientist check everything, would rule out most modern science. The same point applies with more force to non-specialists."
++
++- question: "C. Thi Nguyen distinguishes an epistemic bubble, in which outside voices are left out, from an echo chamber, in which outside voices are actively discredited. Why does he think echo chambers are harder to escape?"
++  type: multiple-choice
++  options:
++    - "Members of echo chambers have never encountered any views from outside the group"
++    - "Echo chambers form only on social media, where algorithms filter what users see"
++    - "Members are taught to distrust outsiders, so hearing outside views can deepen their distrust"
++    - "Members of echo chambers are less able than other people to evaluate evidence"
+   answer: 2
+-  explanation: "Most advanced ethics topics involve navigating competing principles and practical constraints. The correct answer identifies this structural tension."
++  explanation: "A bubble can be popped by exposing its members to the voices they missed. An echo chamber works through trust: its members have been led to distrust outside sources, so hearing those sources can confirm what they were told to expect. Nguyen holds that members can be reasoning sensibly given the sources they trust, so the problem lies in the structure of trust more than in a lack of ability."
+ 
+-- question: "The field of science communication & public epistemology emerged primarily because existing ethical frameworks proved insufficient for addressing novel dilemmas."
++- question: "When the evidence on a scientific question strongly favors one answer, giving the minority view equal coverage gives the audience an accurate picture of expert opinion."
+   type: true-false
+-  answer: true
+-  explanation: "Applied ethics domains typically develop in response to novel technological or social challenges that don't fit neatly into traditional ethical categories."
++  answer: false
++  explanation: "Equal coverage implies that experts are roughly evenly divided. When they are not, the format misrepresents the state of knowledge, a problem known as false balance. Fair reporting reflects the weight of evidence and the distribution of expert judgment, while noting real dissent where it exists."
+ 
+-- question: "What is the relationship between science communication & public epistemology and foundational ethical theories like utilitarianism and deontology?"
++- question: "Two experts disagree about a technical question that a non-expert cannot assess directly. What indirect cues can the non-expert use to decide whom to trust?"
+   type: short-answer
+-  answer: "Science Communication & Public Epistemology applies foundational ethical theories to specific contexts, but also reveals tensions and limitations in those theories when applied to complex real-world scenarios."
+-  explanation: "This relationship is bidirectional: foundational theories guide applied ethics, while applied ethics often reveals problems requiring theoretical refinement."
+-
+-- question: "How do differences in moral frameworks (consequentialist vs. deontological) lead to different conclusions in science communication & public epistemology?"
+-  type: short-answer
+-  answer: "Consequentialist approaches focus on outcomes and consequences, while deontological approaches emphasize duties and rights. In applied contexts, these frameworks often yield different practical recommendations."
+-  explanation: "Understanding how frameworks diverge in applied settings helps clarify what assumptions drive different ethical conclusions."
++  answer: "The non-expert can ask how many other experts side with each, check each one's credentials and track record, look for interests or funding that could bias either, and see how well each answers the other's arguments even without following every detail."
++  explanation: "Alvin Goldman lists cues of these kinds for the novice facing disagreeing experts. None is decisive: consensus can be wrong, and an interest does not prove error. Elizabeth Anderson argues that ordinary citizens can still judge expertise, honesty and consensus well enough to assess scientific testimony reasonably."
+ ```
+ 
+ ## Explainer
+ 
+-Science Communication & Public Epistemology brings together ethical theory and practice in a domain where novel challenges require careful reasoning. Unlike foundational ethics, which establishes abstract principles (utilitarianism, deontology, virtue ethics), applied ethics asks how these principles guide action in specific contexts.
++Your prerequisite on science and democracy asked how expert knowledge should enter public decisions. This topic asks a narrower question: how can people who cannot check the evidence themselves form reasonable beliefs about science?
++
++The starting point is dependence. John Hardwig argued that even scientists rely on trust: in a large collaboration no member can verify every part of the work, so much scientific knowledge rests on testimony. Non-specialists depend on others even more. Belief on authority is therefore a normal route to knowledge in a complex society, and it can be fully rational. The question is whether trust is well placed.
++
++Several accounts address how a novice can judge experts. Alvin Goldman lists indirect cues: how each side handles the other's arguments, how many other experts agree, credentials and the judgments of other specialists, conflicts of interest, and track records. Elizabeth Anderson argues that ordinary citizens can assess expertise, honesty and consensus well enough to judge scientific testimony, even when they cannot follow the technical details.
+ 
+-The field emerged because technological change, social complexity, and genuine uncertainty create situations where ethical frameworks don't automatically yield clear answers. For example, traditional ethical theory didn't specifically address questions about genetic modification, autonomous weapons, or algorithm bias—yet these issues demand careful moral reasoning.
++Communication raises its own problems. Scientists must convey uncertainty without inviting the inference that nothing is known. A forecast given as a probability, or a result reported with error bars, can be uncertain and reliable at once. When communicators hide uncertainty to sound confident, later revisions can look like reversals and erode trust. Journalists face a related problem: treating every question as having two equal sides. When the evidence strongly favors one answer, equal coverage produces false balance.
+ 
+-A key challenge in applied ethics is that competing frameworks often yield different practical conclusions. A utilitarian might endorse an action that maximizes overall welfare but harms individuals; a deontologist might reject that same action because it violates individual rights. In real-world contexts, decision-makers must navigate these competing frameworks while under time pressure and uncertainty.
++Doubt can also be manufactured. Naomi Oreskes and Erik Conway documented how parts of the tobacco industry, and later some opponents of action on climate change, funded and publicized doubt about findings that most scientists considered well established. The strategy worked partly because empirical science always leaves some uncertainty, which can be presented as deep disagreement.
+ 
+-Most applied ethics also involves institutional, legal, and professional contexts that add layers of complexity. Medical ethics isn't just about what's morally right—it involves legal requirements (like informed consent), professional codes of conduct, and resource constraints. Environmental ethics isn't just about what we owe nature—it involves economic incentives, political institutions, and scientific uncertainty.
++The structure of information networks matters too. C. Thi Nguyen distinguishes epistemic bubbles, where outside voices are absent, from echo chambers, where they are present but discredited in advance. A bubble can be popped by exposure; an echo chamber often cannot, because members have learned to distrust outside sources. This may help explain why campaigns that only supply facts often disappoint. Beliefs about science often track whom people trust, so making institutions trustworthy, and showing that they are, matters alongside supplying information.
+ 
+-Finally, applied ethics is inherently reflective. As practitioners grapple with specific cases, they often discover limitations in existing frameworks or generate new insights about fundamental principles. This feedback between practice and theory is what makes applied ethics a driving force in ongoing moral philosophy.
++These questions are partly empirical, about how people actually reason, and partly normative, about what responsible belief and communication require.
+diff --git a/domains/philosophy/philosophy-of-science/scientific-explanation-models.md b/domains/philosophy/philosophy-of-science/scientific-explanation-models.md
+index d30c2c363..79e974297 100644
+--- a/domains/philosophy/philosophy-of-science/scientific-explanation-models.md
++++ b/domains/philosophy/philosophy-of-science/scientific-explanation-models.md
+@@ -22,49 +22,58 @@ status: validated
+ Scientific explanation and causal models examines what makes an explanation scientific. Traditional philosophy treated explanation in terms of logical structure (deductive-nomological model), but modern philosophy recognizes that causal models provide different, often superior explanations. The field asks: must all explanations mention causes? Can statistical correlations (without causal intervention) explain? How do explanations relate to prediction—can something be predictable without being explainable? The field also addresses mechanistic explanation, interventionist accounts of causation, and why simple, elegant theories often outperform more complex alternatives in explanation.
+ 
+ ## How It's Best Learned
+-Engage with concrete cases and real-world scenarios in this domain. Read primary sources and case studies that illustrate the tensions between ethical frameworks and practical constraints. Discussion with peers working in or affected by the field helps clarify stakes and challenges.
++Run the flagpole case through the deductive-nomological model: deduce the shadow's length from the pole's height and the sun's elevation, then deduce the pole's height from the shadow, and ask why only the first explains. Then draw a causal graph of the case and ask which variable an intervention would change. Finish with James Woodward's interventionist account.
+ 
+ ## Common Misconceptions
+-- Applied ethics is just applying pre-existing rules; it actually requires developing new frameworks and refining existing ones.
+-- Applied ethics is merely professional advice; it is genuine philosophical inquiry addressing novel moral problems.
++- If we can predict an event, we have explained it. (A falling barometer predicts a storm without explaining it, since both are effects of a drop in air pressure. Hempel held that explanation and prediction share a logical form, and cases like this are a main objection to that symmetry.)
++- A strong correlation between two variables shows that one causes the other. (A correlation can come from a common cause, from reverse causation or from how cases were selected. Causal models make these alternatives explicit, and interventions, as in randomized experiments, help tell them apart.)
++- Every scientific explanation must cite a law of nature. (Many explanations in biology and the social sciences describe mechanisms or causal dependencies that hold only in a limited range of conditions. Interventionist accounts ask only for generalizations that stay stable under some range of interventions.)
++- A causal explanation must list every cause of an event. (Explanations select the causes that make a difference to the question asked, which is often a contrast: why this happened instead of that. A full list of causes would be unmanageable and would not show which ones mattered.)
+ 
+ ## Questions
+ 
+ ```yaml
+-- question: "Which of the following best characterizes the main tension in Scientific Explanation & Causal Models?"
++- question: "From a flagpole's height, the sun's elevation and the laws of optics, we can deduce the length of its shadow. From the shadow's length and the same laws, we can deduce the pole's height. Why does this case trouble the deductive-nomological model?"
+   type: multiple-choice
+   options:
+-    - "Balancing individual autonomy with collective welfare"
+-    - "Determining which ethical framework applies in this domain"
+-    - "Navigating between competing moral principles and practical constraints"
+-    - "Establishing universal rules versus context-dependent decisions"
+-  answer: 2
+-  explanation: "Most advanced ethics topics involve navigating competing principles and practical constraints. The correct answer identifies this structural tension."
+-
+-- question: "The field of scientific explanation & causal models emerged primarily because existing ethical frameworks proved insufficient for addressing novel dilemmas."
++    - "Both derivations fit the model, yet only the first explains, which points to causal asymmetry"
++    - "The laws of optics used in the derivations are not true laws of nature"
++    - "The second derivation contains a logical error that the model fails to detect"
++    - "Shadows depend on too many variables to be deduced from any set of laws"
++  answer: 0
++  explanation: "Both arguments deduce their conclusions from a law about the straight-line travel of light plus particular conditions, so the deductive-nomological model counts both as explanations. Yet the pole's height explains the shadow, and the shadow does not explain the pole's height. The usual diagnosis is that explanation follows causal direction, which the model's logical form leaves out. The example is usually credited to Sylvain Bromberger."
++
++- question: "Ice cream sales and drownings rise and fall together over the year. How would an interventionist test whether ice cream sales cause drownings?"
++  type: multiple-choice
++  options:
++    - "Check whether the correlation stays strong across many more years of data"
++    - "Check whether rises in ice cream sales come before rises in drownings"
++    - "Find a law of nature from which the drowning rate can be deduced"
++    - "Ask whether changing ice cream sales directly, with the weather unchanged, would change drownings"
++  answer: 3
++  explanation: "On James Woodward's account, X causes Y if some intervention that sets X, without affecting Y by any other route, would change Y. Hot weather is a common cause of both variables, so changing ice cream sales while the weather stays the same should leave drownings unchanged. More data and temporal order cannot rule out a common cause, and deduction from a law is the older nomological criterion."
++
++- question: "On Wesley Salmon's statistical relevance account, a factor can explain an outcome even when the outcome remains improbable given that factor."
+   type: true-false
+   answer: true
+-  explanation: "Applied ethics domains typically develop in response to novel technological or social challenges that don't fit neatly into traditional ethical categories."
++  explanation: "Hempel's inductive-statistical model required that an explanation make the outcome highly probable. Salmon dropped this requirement: what matters is that the factor is statistically relevant, changing the outcome's probability. The standard example is untreated latent syphilis, which is taken to explain paresis even though only a minority of such patients develop paresis."
+ 
+-- question: "What is the relationship between scientific explanation & causal models and foundational ethical theories like utilitarianism and deontology?"
++- question: "Why might a mechanistic explanation of a phenomenon be more satisfying than a derivation from a law, even when both predict equally well?"
+   type: short-answer
+-  answer: "Scientific Explanation & Causal Models applies foundational ethical theories to specific contexts, but also reveals tensions and limitations in those theories when applied to complex real-world scenarios."
+-  explanation: "This relationship is bidirectional: foundational theories guide applied ethics, while applied ethics often reveals problems requiring theoretical refinement."
+-
+-- question: "How do differences in moral frameworks (consequentialist vs. deontological) lead to different conclusions in scientific explanation & causal models?"
+-  type: short-answer
+-  answer: "Consequentialist approaches focus on outcomes and consequences, while deontological approaches emphasize duties and rights. In applied contexts, these frameworks often yield different practical recommendations."
+-  explanation: "Understanding how frameworks diverge in applied settings helps clarify what assumptions drive different ethical conclusions."
++  answer: "A mechanistic explanation shows which parts and activities produce the phenomenon and how they are organized, so it tells us what would happen if particular parts were changed. A derivation from a law can predict the outcome without showing what produces it or where one could intervene."
++  explanation: "Peter Machamer, Lindley Darden and Carl Craver describe mechanisms as entities and activities organized so that they produce regular changes, and much explanation in biology and neuroscience takes this form. Mechanistic detail supports reasoning about interventions, which links mechanisms to causal models. Unificationists such as Philip Kitcher locate explanatory power elsewhere, in deriving many phenomena from few patterns of argument."
+ ```
+ 
+ ## Explainer
+ 
+-Scientific Explanation & Causal Models brings together ethical theory and practice in a domain where novel challenges require careful reasoning. Unlike foundational ethics, which establishes abstract principles (utilitarianism, deontology, virtue ethics), applied ethics asks how these principles guide action in specific contexts.
++Your prerequisite on deductive-nomological explanation gave you Carl Hempel and Paul Oppenheim's account: to explain an event is to deduce a description of it from laws of nature plus particular conditions. The account is precise, and its failures shaped much later work.
++
++Two kinds of counterexample stand out. The first concerns asymmetry. From a flagpole's height, the sun's elevation and the laws of optics, we can deduce the length of its shadow; from the shadow and the same laws, we can deduce the pole's height. Both arguments fit the model, but only the first explains. The second concerns relevance. A man who takes birth control pills does not become pregnant, and a derivation of that fact can cite the pills even though they make no difference. Hempel's claim that explanation and prediction share a logical form also struggles. A falling barometer predicts a storm without explaining it, and untreated syphilis explains paresis though most people with untreated syphilis never develop paresis.
+ 
+-The field emerged because technological change, social complexity, and genuine uncertainty create situations where ethical frameworks don't automatically yield clear answers. For example, traditional ethical theory didn't specifically address questions about genetic modification, autonomous weapons, or algorithm bias—yet these issues demand careful moral reasoning.
++The common diagnosis is that explanation tracks causation. Wesley Salmon developed a causal-mechanical account, on which explaining an event means tracing the causal processes and interactions that lead to it. Later work on mechanisms, especially in biology and neuroscience, describes them as organized entities and activities that produce a phenomenon.
+ 
+-A key challenge in applied ethics is that competing frameworks often yield different practical conclusions. A utilitarian might endorse an action that maximizes overall welfare but harms individuals; a deontologist might reject that same action because it violates individual rights. In real-world contexts, decision-makers must navigate these competing frameworks while under time pressure and uncertainty.
++Interventionism gives causal talk a precise form. On James Woodward's account, X causes Y when some possible intervention on X, an idealized manipulation that changes X without affecting Y by another route, would change Y. Explanations then cite generalizations that stay stable under such interventions, and these need not be strict laws. The account fits the causal models developed by Judea Pearl and by Peter Spirtes, Clark Glymour and Richard Scheines, in which directed graphs represent which variables depend on which. Such models show when a correlation reflects a common cause, and when data can or cannot support a causal conclusion.
+ 
+-Most applied ethics also involves institutional, legal, and professional contexts that add layers of complexity. Medical ethics isn't just about what's morally right—it involves legal requirements (like informed consent), professional codes of conduct, and resource constraints. Environmental ethics isn't just about what we owe nature—it involves economic incentives, political institutions, and scientific uncertainty.
++Causal accounts are not the only option. Philip Kitcher argues that explanation is unification: a theory explains by deriving many phenomena from a few patterns of argument. Unification may also account for why simple, elegant theories often seem to explain better, since a theory that covers more with less does more explanatory work. Some philosophers argue that there are also non-causal explanations, such as the mathematical fact that explains why no walk across the bridges of Königsberg can cross each bridge exactly once.
+ 
+-Finally, applied ethics is inherently reflective. As practitioners grapple with specific cases, they often discover limitations in existing frameworks or generate new insights about fundamental principles. This feedback between practice and theory is what makes applied ethics a driving force in ongoing moral philosophy.
++Whether all scientific explanation is causal, and what makes simpler theories better explainers, remain open questions.
+diff --git a/domains/philosophy/philosophy-of-science/scientific-models-representation.md b/domains/philosophy/philosophy-of-science/scientific-models-representation.md
+index 2878836fe..c80e53e57 100644
+--- a/domains/philosophy/philosophy-of-science/scientific-models-representation.md
++++ b/domains/philosophy/philosophy-of-science/scientific-models-representation.md
+@@ -22,49 +22,58 @@ status: validated
+ Scientific models and representation asks: how do models represent reality? Models are idealized systems—weather models simplify the actual atmosphere, economic models abstract from real market complexity—yet they successfully guide research and prediction. The field examines what makes a model accurate or useful despite its simplifications, how models relate to theories, and what it means to 'learn from' a model. It addresses the role of analogies, metaphors, and visual representations in science, and how models can lead us astray. Understanding models is crucial for grasping how science actually works, since much scientific practice involves constructing and manipulating models rather than directly testing theories.
+ 
+ ## How It's Best Learned
+-Engage with concrete cases and real-world scenarios in this domain. Read primary sources and case studies that illustrate the tensions between ethical frameworks and practical constraints. Discussion with peers working in or affected by the field helps clarify stakes and challenges.
++Run Thomas Schelling's segregation model by hand with two kinds of coins on a checkerboard, moving any coin with too few like neighbors, and watch clusters form. Ask what the model represents, what it leaves out, and what it can and cannot show about real cities. Then contrast it with the ideal gas law, an idealized model built for prediction.
+ 
+ ## Common Misconceptions
+-- Applied ethics is just applying pre-existing rules; it actually requires developing new frameworks and refining existing ones.
+-- Applied ethics is merely professional advice; it is genuine philosophical inquiry addressing novel moral problems.
++- A good model matches its target in every detail. (Models are useful partly because they leave things out. A model with every detail would be as hard to understand as its target, so modelers choose idealizations that keep the features relevant to their question.)
++- A model that contains false assumptions cannot teach us anything true. (Idealized models can show how features of a system depend on one another. Robustness analysis, which checks whether a result holds across models with different false assumptions, helps identify results that do not depend on the falsehoods.)
++- A model is just a simplified version of a theory. (Many models are built from several sources at once: theory, data, analogy and mathematical convenience. Mary Morgan and Margaret Morrison argue that this makes models partly independent of both theory and world, which lets them mediate between the two.)
++- A computer simulation's output is an observation of the world. (A simulation computes what a model implies. Its results bear on the world only as far as the model represents its target well, which has to be checked separately, for example against data. Philosophers debate how far simulations resemble experiments.)
+ 
+ ## Questions
+ 
+ ```yaml
+-- question: "Which of the following best characterizes the main tension in Scientific Models & Representation?"
++- question: "In Thomas Schelling's segregation model, agents with only mild preferences about their neighbors end up in strongly segregated clusters. What does the model establish about real cities?"
+   type: multiple-choice
+   options:
+-    - "Balancing individual autonomy with collective welfare"
+-    - "Determining which ethical framework applies in this domain"
+-    - "Navigating between competing moral principles and practical constraints"
+-    - "Establishing universal rules versus context-dependent decisions"
+-  answer: 2
+-  explanation: "Most advanced ethics topics involve navigating competing principles and practical constraints. The correct answer identifies this structural tension."
+-
+-- question: "The field of scientific models & representation emerged primarily because existing ethical frameworks proved insufficient for addressing novel dilemmas."
++    - "That segregation in real cities is caused by mild preferences, not by discrimination or policy"
++    - "That strong segregation can arise from mild preferences, so the pattern alone does not reveal strong ones"
++    - "Nothing, since its agents and grid are too unrealistic to bear on any real case"
++    - "That planners can predict the exact layout of neighborhoods from residents' stated preferences"
++  answer: 1
++  explanation: "The model gives a how-possibly explanation: it shows that a simple mechanism is sufficient, under idealized conditions, to produce the pattern. It does not show that this mechanism is what operates in any actual city, where housing markets, discrimination and policy also matter. Dismissing it as unrealistic misses what idealized models can do, which is to reveal what a mechanism is capable of producing."
++
++- question: "Ecologists build several predator-prey models with different simplifying assumptions, and all of them predict that a pesticide killing both predators and prey will raise the prey's abundance relative to the predators'. Why does this agreement add confidence in the prediction?"
++  type: multiple-choice
++  options:
++    - "Agreement among several models proves that the prediction holds in every real ecosystem"
++    - "Several models together contain more parameters, so jointly they fit the data more closely"
++    - "Agreement shows that the models' simplifying assumptions were true of the system after all"
++    - "The result survives changes in idealization, so it likely rests on what the models share"
++  answer: 3
++  explanation: "This is robustness analysis, proposed by Richard Levins and developed by Michael Weisberg. If models with different false assumptions agree, the shared result is less likely to be an artifact of any one falsehood. Agreement does not prove the result for every real system, and it does not make the idealizations true. The prediction in the question is the Volterra principle, which Weisberg and Kenneth Reisman examined in this way."
++
++- question: "Mary Morgan and Margaret Morrison hold that models are partly independent of both theory and data."
+   type: true-false
+   answer: true
+-  explanation: "Applied ethics domains typically develop in response to novel technological or social challenges that don't fit neatly into traditional ethical categories."
++  explanation: "Morgan and Morrison argue that models are built from several ingredients, including theory, data, analogy and mathematical technique, so no single source fully determines them. This partial independence lets models act as mediators, used both to explore theories and to learn about the world."
+ 
+-- question: "What is the relationship between scientific models & representation and foundational ethical theories like utilitarianism and deontology?"
++- question: "How can a model whose assumptions are known to be false still help explain a real phenomenon?"
+   type: short-answer
+-  answer: "Scientific Models & Representation applies foundational ethical theories to specific contexts, but also reveals tensions and limitations in those theories when applied to complex real-world scenarios."
+-  explanation: "This relationship is bidirectional: foundational theories guide applied ethics, while applied ethics often reveals problems requiring theoretical refinement."
+-
+-- question: "How do differences in moral frameworks (consequentialist vs. deontological) lead to different conclusions in scientific models & representation?"
+-  type: short-answer
+-  answer: "Consequentialist approaches focus on outcomes and consequences, while deontological approaches emphasize duties and rights. In applied contexts, these frameworks often yield different practical recommendations."
+-  explanation: "Understanding how frameworks diverge in applied settings helps clarify what assumptions drive different ethical conclusions."
++  answer: "A model can isolate the factors that make a difference to a phenomenon and show how they produce it, while leaving out details that do not matter for the question. If the result holds across models with different false assumptions, it is likely due to the factors the models represent and not to their falsehoods."
++  explanation: "Philosophers disagree about the details. Some treat idealizations as harmless omissions of factors that make no difference. Others hold that some idealizations cannot be removed, as when physicists treat a system as infinite to derive the sharp behavior of a phase transition. Both views accept that a model's false assumptions do not by themselves block explanation."
+ ```
+ 
+ ## Explainer
+ 
+-Scientific Models & Representation brings together ethical theory and practice in a domain where novel challenges require careful reasoning. Unlike foundational ethics, which establishes abstract principles (utilitarianism, deontology, virtue ethics), applied ethics asks how these principles guide action in specific contexts.
++Your prerequisite on scientific explanation asked what makes an account explanatory. Much of science explains through models: the ideal gas, the Bohr atom, predator-prey equations, climate simulations, the fruit fly studied as a stand-in for other animals. Philosophy of models asks how such things can tell us about the world when they are known to misdescribe it.
++
++Models come in many kinds. Some are physical objects, such as a scale model of a harbor. Some are mathematical, such as the Lotka-Volterra equations for predators and prey. Some are computer simulations, and some are organisms studied in place of others. Mary Morgan and Margaret Morrison argue that models act as mediators: they are built from theory, data, analogy and mathematical convenience together, so they are partly independent of both theory and world, and this lets them serve as tools for exploring both.
+ 
+-The field emerged because technological change, social complexity, and genuine uncertainty create situations where ethical frameworks don't automatically yield clear answers. For example, traditional ethical theory didn't specifically address questions about genetic modification, autonomous weapons, or algorithm bias—yet these issues demand careful moral reasoning.
++Every model idealizes. Michael Weisberg distinguishes idealizations made for tractability, which later work tries to remove, from minimal models that keep only the factors that make a difference to a phenomenon, and from the practice of using several incompatible models for different purposes. On the minimalist view, leaving things out is the point: a model with every detail would be as hard to understand as its target.
+ 
+-A key challenge in applied ethics is that competing frameworks often yield different practical conclusions. A utilitarian might endorse an action that maximizes overall welfare but harms individuals; a deontologist might reject that same action because it violates individual rights. In real-world contexts, decision-makers must navigate these competing frameworks while under time pressure and uncertainty.
++What makes a model represent its target? Similarity accounts, associated with Ronald Giere, hold that a model represents through relevant similarities that its users specify. Structural accounts locate representation in shared mathematical structure, such as an isomorphism between a model and a body of data. Inferential accounts, defended by Mauricio Suárez, hold that a model represents a target when it lets competent users draw sound inferences about it. Each view faces objections. For example, bare similarity and isomorphism are symmetric, while representation is not: a model represents its target, but the target does not represent the model.
+ 
+-Most applied ethics also involves institutional, legal, and professional contexts that add layers of complexity. Medical ethics isn't just about what's morally right—it involves legal requirements (like informed consent), professional codes of conduct, and resource constraints. Environmental ethics isn't just about what we owe nature—it involves economic incentives, political institutions, and scientific uncertainty.
++Learning from a false model needs justification. One strategy is robustness analysis, proposed by Richard Levins: if models with different idealizations yield the same result, the result probably depends on what they share and not on any one falsehood. Thomas Schelling's segregation model shows another use. It produces strongly segregated neighborhoods from mild preferences, which shows how such a pattern could arise without showing that it does arise that way in a given city.
+ 
+-Finally, applied ethics is inherently reflective. As practitioners grapple with specific cases, they often discover limitations in existing frameworks or generate new insights about fundamental principles. This feedback between practice and theory is what makes applied ethics a driving force in ongoing moral philosophy.
++Models can also mislead. Assumptions adopted for convenience can harden into beliefs, and a simulation's output can be mistaken for an observation, though it only computes what a model implies. Judging a model means asking which questions it was built to answer and whether the case at hand is one of them.
+diff --git a/domains/philosophy/philosophy-of-science/values-in-science-ethics.md b/domains/philosophy/philosophy-of-science/values-in-science-ethics.md
+index cd913873e..a9d5120e7 100644
+--- a/domains/philosophy/philosophy-of-science/values-in-science-ethics.md
++++ b/domains/philosophy/philosophy-of-science/values-in-science-ethics.md
+@@ -22,49 +22,58 @@ status: validated
+ The question of values in science asks whether scientific inquiry should be value-free. Traditional philosophy claimed science discovers facts independent of values. Modern philosophy recognizes that values shape science at every stage: determining which questions are worth asking, which theories deserve continued support despite anomalies, how data should be interpreted, and which risks are acceptable. The field asks whether this is a problem or inevitable. Some argue that certain values (empirical adequacy, simplicity) are internal to science itself, while others claim that contextual values (from social and political concerns) legitimately influence research priorities and interpretation.
+ 
+ ## How It's Best Learned
+-Engage with concrete cases and real-world scenarios in this domain. Read primary sources and case studies that illustrate the tensions between ethical frameworks and practical constraints. Discussion with peers working in or affected by the field helps clarify stakes and challenges.
++Read Richard Rudner's short paper arguing that the scientist as scientist makes value judgments, then Richard Jeffrey's reply that scientists should assign probabilities instead of accepting hypotheses. Test both on a case, such as whether a trial gives enough evidence to call a drug's side effect rare. Then sort Kuhn's theory-choice values and some social values into Helen Longino's constitutive and contextual categories.
+ 
+ ## Common Misconceptions
+-- Applied ethics is just applying pre-existing rules; it actually requires developing new frameworks and refining existing ones.
+-- Applied ethics is merely professional advice; it is genuine philosophical inquiry addressing novel moral problems.
++- Any role for values in science is a sign of bias, so the best science has none. (Values properly guide which questions are studied and which methods are ethical. The inductive risk argument holds that judging how much evidence is enough also involves weighing the costs of error. Much of the current debate concerns which roles values may play.)
++- Epistemic values such as simplicity are fixed rules that pick out the best theory. (Kuhn argued that accuracy, consistency, scope, simplicity and fruitfulness guide theory choice without determining it, since scientists can share these values and weigh them differently. Some philosophers also argue that the line between epistemic and social values is less sharp than it looks.)
++- Research ethics concerns only how scientists treat human and animal subjects. (It also covers honesty with data, fair credit for authorship, conflicts of interest, and responsibility for foreseeable uses of research, as in debates over dual-use work that could be misused.)
++- A study funded by an interested company must have false results. (Funding is a reason for added scrutiny, since sponsors can shape which questions are asked, how studies are designed and which results are published. It does not by itself show that a particular result is wrong.)
+ 
+ ## Questions
+ 
+ ```yaml
+-- question: "Which of the following best characterizes the main tension in Values in Science & Scientific Ethics?"
++- question: "Richard Rudner argued that the scientist, as scientist, makes value judgments. What was his main reason?"
+   type: multiple-choice
+   options:
+-    - "Balancing individual autonomy with collective welfare"
+-    - "Determining which ethical framework applies in this domain"
+-    - "Navigating between competing moral principles and practical constraints"
+-    - "Establishing universal rules versus context-dependent decisions"
++    - "Whether evidence suffices to accept a hypothesis depends on how bad an error would be"
++    - "Scientists pick research topics that reflect their personal interests and those of their funders"
++    - "Scientific laws state how nature ought to behave as well as how it does behave"
++    - "Every observation is shaped by the theories and culture of the person who makes it"
++  answer: 0
++  explanation: "Rudner's argument concerns acceptance. No evidence makes a hypothesis certain, so accepting one means judging the evidence sufficient, and how much is sufficient depends on the cost of being wrong. He contrasted a hypothesis that a toxic ingredient of a drug is not present in a lethal quantity with one that a batch of belt buckles is not defective. Topic choice and funding are other ways values enter science, and the theory-ladenness of observation is a separate thesis."
++
++- question: "Helen Longino distinguishes constitutive values, which come from the goals of science, from contextual values, which come from the social and cultural setting. Which of the following is a contextual value at work in research?"
++  type: multiple-choice
++  options:
++    - "Preferring a theory that accurately predicts new and surprising observations"
++    - "Requiring that a theory not contradict itself or established results"
++    - "Prioritizing research on diseases that affect a country's own population"
++    - "Rejecting a model because its predictions fail to fit the data"
+   answer: 2
+-  explanation: "Most advanced ethics topics involve navigating competing principles and practical constraints. The correct answer identifies this structural tension."
++  explanation: "Accuracy, consistency and fit with data serve the aim of producing true or empirically adequate theories, so they count as constitutive. Prioritizing diseases that affect one's own population reflects social concerns, so it is contextual. Longino argues that contextual values can also enter less visibly, through the background assumptions that connect evidence to hypotheses."
+ 
+-- question: "The field of values in science & scientific ethics emerged primarily because existing ethical frameworks proved insufficient for addressing novel dilemmas."
++- question: "The value-free ideal, as usually stated, allows values to guide which problems scientists choose to study."
+   type: true-false
+   answer: true
+-  explanation: "Applied ethics domains typically develop in response to novel technological or social challenges that don't fit neatly into traditional ethical categories."
++  explanation: "Defenders of the value-free ideal distinguish stages of research. Values may shape which problems are studied, set ethical limits on methods and guide how results are applied. The ideal excludes non-epistemic values only from assessing evidence and accepting claims. The inductive risk argument targets this last stage."
+ 
+-- question: "What is the relationship between values in science & scientific ethics and foundational ethical theories like utilitarianism and deontology?"
++- question: "What responsibility do scientists have for the foreseeable uses of their research, and why is dual-use research a hard case?"
+   type: short-answer
+-  answer: "Values in Science & Scientific Ethics applies foundational ethical theories to specific contexts, but also reveals tensions and limitations in those theories when applied to complex real-world scenarios."
+-  explanation: "This relationship is bidirectional: foundational theories guide applied ethics, while applied ethics often reveals problems requiring theoretical refinement."
+-
+-- question: "How do differences in moral frameworks (consequentialist vs. deontological) lead to different conclusions in values in science & scientific ethics?"
+-  type: short-answer
+-  answer: "Consequentialist approaches focus on outcomes and consequences, while deontological approaches emphasize duties and rights. In applied contexts, these frameworks often yield different practical recommendations."
+-  explanation: "Understanding how frameworks diverge in applied settings helps clarify what assumptions drive different ethical conclusions."
++  answer: "Many philosophers, Heather Douglas among them, argue that scientists share the ordinary duty to consider the reasonably foreseeable consequences of their choices, including the risks of error and misuse. Dual-use research is hard because the same knowledge, such as how a pathogen could become more transmissible, can help prepare defenses and can also be used to cause harm, so neither publishing nor withholding is clearly right."
++  explanation: "An older view held that scientists answer for the truth of their claims and leave uses to others. Douglas replies that the general duty to avoid recklessness and negligence still applies to scientists in their work. Disputes in the 2010s over experiments that made avian influenza more transmissible between mammals turned on weighing preparedness against the risks of accident and misuse."
+ ```
+ 
+ ## Explainer
+ 
+-Values in Science & Scientific Ethics brings together ethical theory and practice in a domain where novel challenges require careful reasoning. Unlike foundational ethics, which establishes abstract principles (utilitarianism, deontology, virtue ethics), applied ethics asks how these principles guide action in specific contexts.
++Your prerequisite on the demarcation problem asked what separates science from non-science. A related traditional idea holds that science is marked off from politics and ideology by keeping values out of its conclusions: science reports what is, while ethics and politics decide what ought to be. This is the value-free ideal. The study of values in science asks whether the ideal can be met, and whether it should be.
++
++Nearly everyone agrees that values enter science at some stages. They shape which problems are studied and which get funded. They set ethical limits on methods, as in rules for research on human subjects. They guide how results are applied. Defenders of the value-free ideal accept all this. Their claim is narrower: when scientists assess evidence and accept a hypothesis, only epistemic considerations should count.
+ 
+-The field emerged because technological change, social complexity, and genuine uncertainty create situations where ethical frameworks don't automatically yield clear answers. For example, traditional ethical theory didn't specifically address questions about genetic modification, autonomous weapons, or algorithm bias—yet these issues demand careful moral reasoning.
++The inductive risk argument challenges that narrower claim. Richard Rudner argued in 1953 that since no evidence makes a hypothesis certain, accepting one means judging the evidence sufficient, and sufficiency depends on how bad a mistake would be. We demand more evidence before declaring a drug free of a lethal dose of a toxic ingredient than before declaring a batch of belt buckles sound. Richard Jeffrey replied that scientists should assign probabilities and leave acceptance to decision-makers. Critics answer that choosing methods, models and statistical thresholds involves similar judgments. Heather Douglas has developed the argument, distinguishing a direct role for values, as reasons to accept a claim, from an indirect role, in setting how much evidence is enough.
+ 
+-A key challenge in applied ethics is that competing frameworks often yield different practical conclusions. A utilitarian might endorse an action that maximizes overall welfare but harms individuals; a deontologist might reject that same action because it violates individual rights. In real-world contexts, decision-makers must navigate these competing frameworks while under time pressure and uncertainty.
++Not all values are alike. Kuhn listed accuracy, consistency, scope, simplicity and fruitfulness as values scientists share, and argued that they guide theory choice without fixing it, since scientists weigh them differently. Helen Longino calls values that come from the goals of science constitutive and contrasts them with contextual values from the surrounding society. She argues that contextual values can enter through the background assumptions that link evidence to hypotheses. Whether a clear line separates epistemic from social values is itself debated.
+ 
+-Most applied ethics also involves institutional, legal, and professional contexts that add layers of complexity. Medical ethics isn't just about what's morally right—it involves legal requirements (like informed consent), professional codes of conduct, and resource constraints. Environmental ethics isn't just about what we owe nature—it involves economic incentives, political institutions, and scientific uncertainty.
++Scientific ethics covers the conduct of research. Robert Merton described norms of communalism, universalism, disinterestedness and organized skepticism. Current concerns include fabrication and falsification of data, credit for authorship, conflicts of interest from industry funding, the treatment of research subjects, and responsibility for foreseeable misuse. These concerns return to the question the value-free ideal raised: how science can stay trustworthy when it is done by people with interests and commitments.
+ 
+-Finally, applied ethics is inherently reflective. As practitioners grapple with specific cases, they often discover limitations in existing frameworks or generate new insights about fundamental principles. This feedback between practice and theory is what makes applied ethics a driving force in ongoing moral philosophy.
++Current debate centers on which values may play which roles, and on who should decide.
