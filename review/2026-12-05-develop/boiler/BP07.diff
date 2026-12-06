@@ -1,0 +1,698 @@
+diff --git a/domains/philosophy/philosophy-of-science/feminist-philosophy-of-science.md b/domains/philosophy/philosophy-of-science/feminist-philosophy-of-science.md
+index 73ac53a60..789a32a8d 100644
+--- a/domains/philosophy/philosophy-of-science/feminist-philosophy-of-science.md
++++ b/domains/philosophy/philosophy-of-science/feminist-philosophy-of-science.md
+@@ -22,49 +22,56 @@ status: validated
+ Feminist philosophy of science examines how gender shapes scientific knowledge production and content. It documents cases where male-centered perspectives have distorted science: primatology misinterpreting female behavior because researchers assumed male dominance, medical research excluding women from trials then overgeneralizing results. The field asks whether science can or should be 'gender-neutral' and explores standpoint epistemology—the idea that marginalized perspectives can provide unique epistemic advantages. It examines how scientific authority intersects with gender, race, and class, and how value pluralism in science can improve both diversity and quality of knowledge.
+ 
+ ## How It's Best Learned
+-Engage with concrete cases and real-world scenarios in this domain. Read primary sources and case studies that illustrate the tensions between ethical frameworks and practical constraints. Discussion with peers working in or affected by the field helps clarify stakes and challenges.
++Start with Emily Martin's essay "The Egg and the Sperm" and list the verbs the textbooks she quotes use for each cell. Then read Helen Longino's Science as Social Knowledge on how background assumptions link evidence to hypotheses. Finish by comparing Sandra Harding's strong objectivity with the idea of positioned knowledge from your feminist epistemology prerequisite.
+ 
+ ## Common Misconceptions
+-- Applied ethics is just applying pre-existing rules; it actually requires developing new frameworks and refining existing ones.
+-- Applied ethics is merely professional advice; it is genuine philosophical inquiry addressing novel moral problems.
++- Feminist philosophy of science rejects objectivity and treats science as male opinion. (Most feminist philosophers of science aim to improve objectivity. Harding argues that starting inquiry from the lives of marginalized groups yields a stronger objectivity, and Longino locates objectivity in a community's practices of criticism.)
++- Gender bias comes from careless individuals, so stricter method will always remove it. (Stricter method fixes some cases, such as unrepresentative trial samples. Longino argues that other background assumptions are shared across a whole community, so its members tend not to notice them; criticism from people with different assumptions is needed.)
++- Standpoint theory says that members of an oppressed group automatically know better than others. (Standpoint theorists distinguish a social location from a standpoint. A standpoint is achieved through critical, often collective, reflection on that location; group membership alone does not supply it.)
++- Feminist philosophy of science is only about how many women work in science. (It also examines the content of science: which questions get asked, which hypotheses seem plausible, and how data are described, as in studies of primate behavior and of fertilization.)
+ 
+ ## Questions
+ 
+ ```yaml
+-- question: "Which of the following best characterizes the main tension in Feminist Philosophy of Science?"
++- question: "Emily Martin examined how biology textbooks described fertilization. What did her analysis show?"
+   type: multiple-choice
+   options:
+-    - "Balancing individual autonomy with collective welfare"
+-    - "Determining which ethical framework applies in this domain"
+-    - "Navigating between competing moral principles and practical constraints"
+-    - "Establishing universal rules versus context-dependent decisions"
++    - "Researchers had falsified data on fertilization so that their results would fit common beliefs about men and women"
++    - "Male and female biologists obtained systematically different experimental results on fertilization"
++    - "Accounts cast the egg as passive and the sperm as heroic, and the imagery shaped how new findings were reported"
++    - "Fertilization cannot be studied objectively at all, because every scientific description of it is a metaphor"
+   answer: 2
+-  explanation: "Most advanced ethics topics involve navigating competing principles and practical constraints. The correct answer identifies this structural tension."
++  explanation: "Martin showed that textbook accounts drew on cultural stereotypes of male and female roles: the sperm penetrates while the egg is swept along. When newer research showed the egg's surface actively binding the sperm, she found that writers often recast the egg in another stereotyped role instead of dropping the imagery. Her point concerns how metaphors shape description and questions. She did not allege fraud or sex differences in results, and she did not claim that fertilization is beyond objective study."
+ 
+-- question: "The field of feminist philosophy of science emerged primarily because existing ethical frameworks proved insufficient for addressing novel dilemmas."
++- question: "On Helen Longino's account, what makes the knowledge a scientific community produces more objective?"
++  type: multiple-choice
++  options:
++    - "Each of its scientists manages to set aside all personal and political values before collecting data"
++    - "It follows one fixed method that leaves no room for individual judgment at any stage"
++    - "Most experts in the field come to agree on the result after reviewing the evidence"
++    - "It has public venues for criticism, uptake of criticism, shared standards and tempered equality of intellectual authority"
++  answer: 3
++  explanation: "Longino holds that data count as evidence only in light of background assumptions, so no individual can be free of them. Objectivity comes from how a community handles criticism: recognized venues for it, real uptake of it, publicly shared standards, and tempered equality of intellectual authority among those taking part. Agreement among experts is not enough if the experts share unexamined assumptions."
++
++- question: "Sandra Harding's 'strong objectivity' holds that the usual ideal of objectivity is too weak, because it screens out individual biases but leaves unexamined the assumptions a whole scientific community shares."
+   type: true-false
+   answer: true
+-  explanation: "Applied ethics domains typically develop in response to novel technological or social challenges that don't fit neatly into traditional ethical categories."
+-
+-- question: "What is the relationship between feminist philosophy of science and foundational ethical theories like utilitarianism and deontology?"
+-  type: short-answer
+-  answer: "Feminist Philosophy of Science applies foundational ethical theories to specific contexts, but also reveals tensions and limitations in those theories when applied to complex real-world scenarios."
+-  explanation: "This relationship is bidirectional: foundational theories guide applied ethics, while applied ethics often reveals problems requiring theoretical refinement."
++  explanation: "Harding keeps objectivity as a goal and raises the standard. Strong objectivity asks inquirers to start from the lives of marginalized groups and to examine critically the social assumptions of their own research community. It is a demand for more scrutiny, so it should not be read as giving up objectivity on the ground that knowledge is situated."
+ 
+-- question: "How do differences in moral frameworks (consequentialist vs. deontological) lead to different conclusions in feminist philosophy of science?"
++- question: "For decades many clinical trials enrolled mostly men, and the results were applied to women. Why do feminist philosophers of science count this as a failure of objectivity as well as of fairness?"
+   type: short-answer
+-  answer: "Consequentialist approaches focus on outcomes and consequences, while deontological approaches emphasize duties and rights. In applied contexts, these frameworks often yield different practical recommendations."
+-  explanation: "Understanding how frameworks diverge in applied settings helps clarify what assumptions drive different ethical conclusions."
++  answer: "Generalizing from a mostly male sample to women assumes that male bodies are the norm and that sex differences do not matter for the outcome. That assumption was a background belief that the trials never tested, so the evidence did not support the conclusions as applied to women."
++  explanation: "The case shows how a background assumption can link evidence to a conclusion without anyone examining it. Correcting it, by enrolling women and analyzing results by sex, improves the evidential support for medical claims. This is why feminist critics argue that attending to gender can make science more objective."
+ ```
+ 
+ ## Explainer
+ 
+-Feminist Philosophy of Science brings together ethical theory and practice in a domain where novel challenges require careful reasoning. Unlike foundational ethics, which establishes abstract principles (utilitarianism, deontology, virtue ethics), applied ethics asks how these principles guide action in specific contexts.
++Your prerequisite on feminist epistemology introduced the idea that knowers are positioned: what a person notices and asks depends partly on their social location. Feminist philosophy of science applies that idea to the methods and content of the sciences.
+ 
+-The field emerged because technological change, social complexity, and genuine uncertainty create situations where ethical frameworks don't automatically yield clear answers. For example, traditional ethical theory didn't specifically address questions about genetic modification, autonomous weapons, or algorithm bias—yet these issues demand careful moral reasoning.
++The field began with case studies. Early primate field studies often treated male dominance hierarchies as the backbone of troop life and gave females less attention; when researchers watched females as closely, they found females competing, choosing mates and shaping group life. Many clinical trials enrolled mostly men and applied the results to everyone. Emily Martin showed that textbooks described an active sperm and a passive egg, and that the imagery persisted as research revealed the egg's active part in fertilization. These biases did not come from fraud. They came from assumptions that seemed too obvious to test.
+ 
+-A key challenge in applied ethics is that competing frameworks often yield different practical conclusions. A utilitarian might endorse an action that maximizes overall welfare but harms individuals; a deontologist might reject that same action because it violates individual rights. In real-world contexts, decision-makers must navigate these competing frameworks while under time pressure and uncertainty.
++Sandra Harding sorted feminist responses into three positions. Feminist empiricism treats such biases as errors that better method can correct. Standpoint theory holds that research starting from the lives of marginalized groups can reveal what dominant perspectives miss. Postmodern approaches doubt that any single unified account of knowledge is possible. Harding developed standpoint theory into the ideal of strong objectivity: inquiry should examine the assumptions shared by a whole research community, as well as the errors of individuals. A standpoint, on this view, is achieved through critical reflection; group membership alone does not supply it.
+ 
+-Most applied ethics also involves institutional, legal, and professional contexts that add layers of complexity. Medical ethics isn't just about what's morally right—it involves legal requirements (like informed consent), professional codes of conduct, and resource constraints. Environmental ethics isn't just about what we owe nature—it involves economic incentives, political institutions, and scientific uncertainty.
++Helen Longino takes a different route. On her contextual empiricism, data count as evidence for a hypothesis only in light of background assumptions, and those assumptions can carry social values. Since no individual can step outside all assumptions, objectivity belongs to communities. A community is more objective when it has public venues for criticism, takes criticism up, shares standards and grants tempered equality of intellectual authority to its members. Diversity matters because people with different assumptions can see what others take for granted. In this way value pluralism can improve both who does science and the quality of what it finds. Donna Haraway makes a related point: she rejects the god trick of seeing everything from nowhere and argues that responsible knowledge is partial, situated and accountable.
+ 
+-Finally, applied ethics is inherently reflective. As practitioners grapple with specific cases, they often discover limitations in existing frameworks or generate new insights about fundamental principles. This feedback between practice and theory is what makes applied ethics a driving force in ongoing moral philosophy.
++These positions remain debated. Critics worry that admitting social values invites wishful thinking and that standpoint claims are hard to test. Defenders reply that values already shape science through unexamined assumptions, and that stating them openly exposes them to criticism. The open question is which ways of admitting values make science more reliable and which make it less so.
+diff --git a/domains/philosophy/philosophy-of-science/objectivity-in-science.md b/domains/philosophy/philosophy-of-science/objectivity-in-science.md
+index 8fe89b56c..458295247 100644
+--- a/domains/philosophy/philosophy-of-science/objectivity-in-science.md
++++ b/domains/philosophy/philosophy-of-science/objectivity-in-science.md
+@@ -22,49 +22,58 @@ status: validated
+ Objectivity in science examines a central scientific ideal: can science be objective, and what would objectivity mean? Traditional views treated objectivity as independence from values, context, and observer perspective. Modern philosophy recognizes that science is always conducted by human agents with commitments and interests. The field distinguishes between objectivity and neutrality, examining how values influence science at stages from theory choice to funding priorities. Yet science remains remarkably reliable despite human involvement. Understanding scientific objectivity requires examining the social structures (peer review, replication, diversity of perspectives) that enable reliable knowledge despite individual bias.
+ 
+ ## How It's Best Learned
+-Engage with concrete cases and real-world scenarios in this domain. Read primary sources and case studies that illustrate the tensions between ethical frameworks and practical constraints. Discussion with peers working in or affected by the field helps clarify stakes and challenges.
++Start with the inductive risk argument: take a toxicology study and ask how much evidence should be required before calling a chemical safe, and what each kind of error would cost. Then compare Heather Douglas's direct and indirect roles for values with Helen Longino's view that objectivity belongs to communities. Daston and Galison's Objectivity shows how the ideal itself has changed.
+ 
+ ## Common Misconceptions
+-- Applied ethics is just applying pre-existing rules; it actually requires developing new frameworks and refining existing ones.
+-- Applied ethics is merely professional advice; it is genuine philosophical inquiry addressing novel moral problems.
++- Objective science is value-free science, so any role for values makes a result biased. (Values shape which questions are studied and how much evidence is enough before a claim is accepted. Heather Douglas and others argue that objectivity depends on how values act: they may guide such choices but may not stand in for evidence.)
++- Objectivity is a trait of individual scientists who manage to be impartial. (On social accounts such as Longino's, objectivity comes from a community's practices of criticism. Individuals cannot see all their own assumptions, so criticism from people with different ones does work that personal impartiality cannot.)
++- Being objective means being neutral and taking no side. (Neutrality is a stance toward competing values, while objectivity concerns whether a claim is supported by evidence and open to checking. A scientist can favor a policy and still report evidence objectively, and a neutral report can still rest on weak evidence.)
++- Objectivity has always meant the same thing in science. (Lorraine Daston and Peter Galison trace how ideals for scientific images moved from truth-to-nature, to mechanical objectivity, which tried to remove the observer's hand, to trained judgment. The newer ideals joined the older ones instead of replacing them outright.)
+ 
+ ## Questions
+ 
+ ```yaml
+-- question: "Which of the following best characterizes the main tension in Objectivity in Science?"
++- question: "A regulatory scientist must decide whether the evidence is strong enough to declare a chemical safe at a given dose. What does the inductive risk argument conclude about this decision?"
+   type: multiple-choice
+   options:
+-    - "Balancing individual autonomy with collective welfare"
+-    - "Determining which ethical framework applies in this domain"
+-    - "Navigating between competing moral principles and practical constraints"
+-    - "Establishing universal rules versus context-dependent decisions"
+-  answer: 2
+-  explanation: "Most advanced ethics topics involve navigating competing principles and practical constraints. The correct answer identifies this structural tension."
+-
+-- question: "The field of objectivity in science emerged primarily because existing ethical frameworks proved insufficient for addressing novel dilemmas."
+-  type: true-false
+-  answer: true
+-  explanation: "Applied ethics domains typically develop in response to novel technological or social challenges that don't fit neatly into traditional ethical categories."
++    - "Scientists should report only probabilities and should never accept or reject a hypothesis"
++    - "Judging how much evidence is enough depends partly on the costs of a wrong verdict, which is a value judgment"
++    - "Once the stakes are high enough, values may replace evidence in deciding whether the chemical is safe"
++    - "Whether the chemical is in fact toxic depends on the values of the community that studies it"
++  answer: 1
++  explanation: "Empirical evidence does not make a hypothesis certain, so accepting one means risking error. Declaring a toxic chemical safe and declaring a safe chemical toxic have different costs, and deciding how much evidence is enough requires weighing them. Reporting only probabilities is a reply some philosophers have made to the argument, not its conclusion. The argument concerns how values set the bar for evidence; it does not let values replace evidence or make toxicity itself depend on values."
+ 
+-- question: "What is the relationship between objectivity in science and foundational ethical theories like utilitarianism and deontology?"
+-  type: short-answer
+-  answer: "Objectivity in Science applies foundational ethical theories to specific contexts, but also reveals tensions and limitations in those theories when applied to complex real-world scenarios."
+-  explanation: "This relationship is bidirectional: foundational theories guide applied ethics, while applied ethics often reveals problems requiring theoretical refinement."
++- question: "Heather Douglas distinguishes a direct role for values, as reasons in themselves to accept or reject a claim, from an indirect role, in weighing whether evidence is sufficient given the consequences of error. Which use of values would she count as illegitimate when assessing a study's results?"
++  type: multiple-choice
++  options:
++    - "Rejecting a well-supported finding because its policy implications are unwelcome"
++    - "Choosing to study a disease because it causes great suffering"
++    - "Requiring stronger evidence before calling a drug safe, because a false verdict of safety would harm patients"
++    - "Declining to use an experimental method that would harm human subjects"
++  answer: 0
++  explanation: "Douglas allows values a direct role in choosing research problems and in ruling out unethical methods, as in studying a disease because of the suffering it causes or protecting subjects from harm. When evidence is being assessed, values may play only an indirect role, as in setting a higher bar before declaring a drug safe. Rejecting a finding because its implications are unwelcome uses values as a direct reason at the stage of assessing evidence, which she rejects."
+ 
+-- question: "How do differences in moral frameworks (consequentialist vs. deontological) lead to different conclusions in objectivity in science?"
++- question: "A researcher who personally favors banning a pesticide cannot report objective evidence about the pesticide's effects on bees."
++  type: true-false
++  answer: false
++  explanation: "Objectivity concerns whether a claim is supported by evidence and open to checking by others; it does not require the researcher to have no view. A policy preference is compatible with objective reporting, provided the preference does not substitute for evidence and the methods and data can be scrutinized. This is the gap between objectivity and neutrality."
++
++- question: "Why might peer review and replication within a community whose members share the same background assumptions fail to detect some biases, and what do social accounts of objectivity recommend?"
+   type: short-answer
+-  answer: "Consequentialist approaches focus on outcomes and consequences, while deontological approaches emphasize duties and rights. In applied contexts, these frameworks often yield different practical recommendations."
+-  explanation: "Understanding how frameworks diverge in applied settings helps clarify what assumptions drive different ethical conclusions."
++  answer: "Peer review and replication catch errors that individuals make on their own, but an assumption that everyone shares will pass every check because no reviewer questions it. Social accounts such as Longino's recommend including people with different perspectives and giving their criticism real uptake, so that shared assumptions are exposed."
++  explanation: "Replicating a study that rests on a flawed assumption reproduces the flaw. Criticism works only when someone can see an assumption as an assumption, which is easier for those who do not share it. This is why diversity of perspectives counts as an epistemic resource on these accounts, beside its value for fairness."
+ ```
+ 
+ ## Explainer
+ 
+-Objectivity in Science brings together ethical theory and practice in a domain where novel challenges require careful reasoning. Unlike foundational ethics, which establishes abstract principles (utilitarianism, deontology, virtue ethics), applied ethics asks how these principles guide action in specific contexts.
++Your prerequisite on values in science showed that values enter research at many points: which problems get funded, which methods are permitted, how results are framed. If values are present throughout science, in what sense can science be objective?
++
++The word has several senses. It can describe a product: a claim that gets the world right. It can describe a process: a method that gives the same result whoever applies it. It can also describe a community whose practices expose and correct errors. Lorraine Daston and Peter Galison add that the ideal has a history. In scientific atlases, the older aim of truth-to-nature was joined in the nineteenth century by mechanical objectivity, which tried to remove the observer's hand through photographs and self-recording instruments, and later by trained judgment.
+ 
+-The field emerged because technological change, social complexity, and genuine uncertainty create situations where ethical frameworks don't automatically yield clear answers. For example, traditional ethical theory didn't specifically address questions about genetic modification, autonomous weapons, or algorithm bias—yet these issues demand careful moral reasoning.
++The traditional ideal treated objectivity as freedom from values. The inductive risk argument, pressed by Richard Rudner in the 1950s, challenges it. Empirical evidence does not make a hypothesis certain, so accepting a hypothesis means risking error. When errors carry social costs, as in declaring a chemical safe, deciding how much evidence is enough requires weighing those costs. Heather Douglas allows values a direct role in choosing problems and setting ethical limits on methods. When scientists assess evidence, she holds, values should play only an indirect role, setting how much evidence is enough, and should not serve as reasons in themselves to accept or reject a claim.
+ 
+-A key challenge in applied ethics is that competing frameworks often yield different practical conclusions. A utilitarian might endorse an action that maximizes overall welfare but harms individuals; a deontologist might reject that same action because it violates individual rights. In real-world contexts, decision-makers must navigate these competing frameworks while under time pressure and uncertainty.
++Social accounts move objectivity from individuals to groups. Helen Longino argues that evidence supports a hypothesis only against background assumptions, which individuals often cannot see in themselves. Objectivity then depends on criticism: public venues for it, uptake of it, shared standards, and tempered equality of authority among participants. Peer review and replication fit this picture, but they work only as well as the range of perspectives in the community. A community that shares an assumption is unlikely to catch it.
+ 
+-Most applied ethics also involves institutional, legal, and professional contexts that add layers of complexity. Medical ethics isn't just about what's morally right—it involves legal requirements (like informed consent), professional codes of conduct, and resource constraints. Environmental ethics isn't just about what we owe nature—it involves economic incentives, political institutions, and scientific uncertainty.
++Objectivity also differs from neutrality. A neutral report takes no side among competing values; an objective report is well supported and open to checking. A scientist can favor a policy and still report evidence objectively.
+ 
+-Finally, applied ethics is inherently reflective. As practitioners grapple with specific cases, they often discover limitations in existing frameworks or generate new insights about fundamental principles. This feedback between practice and theory is what makes applied ethics a driving force in ongoing moral philosophy.
++Debates continue. Some philosophers defend a line between epistemic values, such as accuracy and simplicity, and non-epistemic values, such as social goals, and hold that only the first belong in judging evidence. Others argue that the line is blurry. Kuhn noted that even scientists who share values such as accuracy, scope and fruitfulness can weigh them differently, so judgment enters theory choice either way. On most current accounts, science stays reliable through social structures of checking and criticism more than through the impartiality of individuals.
+diff --git a/domains/philosophy/philosophy-of-science/philosophy-of-biology.md b/domains/philosophy/philosophy-of-science/philosophy-of-biology.md
+index ef8f99fb7..336e1d775 100644
+--- a/domains/philosophy/philosophy-of-science/philosophy-of-biology.md
++++ b/domains/philosophy/philosophy-of-science/philosophy-of-biology.md
+@@ -28,49 +28,58 @@ status: validated
+ Philosophy of biology explores questions central to understanding life: what is life? Is teleology (goal-directed behavior) real or merely apparent? How should we understand species, adaptation, and natural selection? The field grapples with issues of reduction (can biology be reduced to chemistry and physics?), emergence (do biological systems exhibit properties that cannot be derived from their parts?), and the uniqueness of biological explanation. It also examines design arguments, the relationship between function and evolution, and whether biology requires special metaphysical categories.
+ 
+ ## How It's Best Learned
+-Engage with concrete cases and real-world scenarios in this domain. Read primary sources and case studies that illustrate the tensions between ethical frameworks and practical constraints. Discussion with peers working in or affected by the field helps clarify stakes and challenges.
++Start from one trait, such as the vertebrate heart, and ask three questions: what its function is, why it evolved, and whether it is an adaptation or a byproduct. Then read Gould and Lewontin's "The Spandrels of San Marco" and list the non-adaptive explanations it offers. Finally, test the biological species concept on bacteria.
+ 
+ ## Common Misconceptions
+-- Applied ethics is just applying pre-existing rules; it actually requires developing new frameworks and refining existing ones.
+-- Applied ethics is merely professional advice; it is genuine philosophical inquiry addressing novel moral problems.
++- Talk of a trait's function means evolution was aiming at a goal. (On the selected-effects account, a trait's function is the effect for which past selection favored it. This grounds function talk in history and needs no foresight or designer.)
++- Every trait is an adaptation shaped by selection for its current use. (Traits can be byproducts of other traits, results of genetic drift, or products of developmental constraint, and some now serve uses they did not evolve for. Gould and Lewontin criticized telling adaptive stories without testing these alternatives.)
++- "Survival of the fittest" is circular, so natural selection explains nothing. (If fitness meant actual survival, the slogan would be empty. On the propensity interpretation, fitness is expected reproductive success given an organism's traits and environment, so citing fitness to explain who survives is not circular.)
++- Each species is defined by a fixed set of traits that all and only its members share. (Species vary internally and change over time. Many philosophers treat species as lineages or historical individuals, and biologists use several species concepts suited to different organisms.)
+ 
+ ## Questions
+ 
+ ```yaml
+-- question: "Which of the following best characterizes the main tension in Philosophy of Biology?"
++- question: "The heart pumps blood and also makes a thumping sound. On the selected-effects account of function, why is pumping blood its function while thumping is not?"
+   type: multiple-choice
+   options:
+-    - "Balancing individual autonomy with collective welfare"
+-    - "Determining which ethical framework applies in this domain"
+-    - "Navigating between competing moral principles and practical constraints"
+-    - "Establishing universal rules versus context-dependent decisions"
++    - "Pumping happens continuously, while the thumping is noticed only occasionally"
++    - "Pumping benefits the organism now, whatever the heart's evolutionary history"
++    - "Ancestral hearts were favored by selection because they pumped blood, not because they thumped"
++    - "Pumping can be measured physically, while the sound depends on a listener"
+   answer: 2
+-  explanation: "Most advanced ethics topics involve navigating competing principles and practical constraints. The correct answer identifies this structural tension."
++  explanation: "The selected-effects (etiological) account says a trait's function is the effect that explains why the trait was selected and kept. Hearts spread because they circulated blood; the sound is a side effect that played no part in that selection. Current benefit is the basis of other accounts of function, and frequency or measurability does not settle what a trait is for."
+ 
+-- question: "The field of philosophy of biology emerged primarily because existing ethical frameworks proved insufficient for addressing novel dilemmas."
++- question: "What was the main target of Gould and Lewontin's critique in 'The Spandrels of San Marco'?"
++  type: multiple-choice
++  options:
++    - "Assuming each trait is an adaptation and accepting a plausible selective story without testing alternatives"
++    - "The theory of natural selection as an explanation of any trait at all"
++    - "The claim that genes, not organisms, are the units on which selection acts"
++    - "The use of mathematical models in population genetics"
++  answer: 0
++  explanation: "Gould and Lewontin accepted natural selection. They objected to an adaptationist program that breaks organisms into traits, explains each as an adaptation, and replaces a failed adaptive story with another one. Their spandrels analogy points to architectural byproducts that were later decorated, as traits can arise as byproducts, through drift or under developmental constraint. The gene's-eye view and population-genetic models were not the target of this paper."
++
++- question: "The biological species concept, which groups organisms by interbreeding and reproductive isolation, gives no clear way to group organisms that reproduce only asexually."
+   type: true-false
+   answer: true
+-  explanation: "Applied ethics domains typically develop in response to novel technological or social challenges that don't fit neatly into traditional ethical categories."
++  explanation: "Organisms that reproduce only asexually do not interbreed, so a concept defined by interbreeding cannot sort them into species. This is one reason biologists also use phylogenetic, ecological and morphological species concepts, and one reason philosophers speak of a species problem."
+ 
+-- question: "What is the relationship between philosophy of biology and foundational ethical theories like utilitarianism and deontology?"
++- question: "Explain the gene's-eye view of natural selection and one reason some philosophers and biologists argue that selection can also act at other levels."
+   type: short-answer
+-  answer: "Philosophy of Biology applies foundational ethical theories to specific contexts, but also reveals tensions and limitations in those theories when applied to complex real-world scenarios."
+-  explanation: "This relationship is bidirectional: foundational theories guide applied ethics, while applied ethics often reveals problems requiring theoretical refinement."
+-
+-- question: "How do differences in moral frameworks (consequentialist vs. deontological) lead to different conclusions in philosophy of biology?"
+-  type: short-answer
+-  answer: "Consequentialist approaches focus on outcomes and consequences, while deontological approaches emphasize duties and rights. In applied contexts, these frameworks often yield different practical recommendations."
+-  explanation: "Understanding how frameworks diverge in applied settings helps clarify what assumptions drive different ethical conclusions."
++  answer: "On the gene's-eye view, genes are the units that persist across generations, and organisms are vehicles that genes build; selection favors genes that leave more copies of themselves. Critics reply that selection acts on the traits of whole organisms, and that when a population is divided into groups, groups with more cooperators can outproduce other groups, so selection can act among groups as well as within them."
++  explanation: "Richard Dawkins and George Williams developed the gene's-eye view. David Hull's notion of the interactor, and Elliott Sober and David Sloan Wilson's multilevel selection, frame the reply. Part of the debate is whether choosing a level is a question of causal fact or of bookkeeping, since the same evolutionary change can often be described at more than one level."
+ ```
+ 
+ ## Explainer
+ 
+-Philosophy of Biology brings together ethical theory and practice in a domain where novel challenges require careful reasoning. Unlike foundational ethics, which establishes abstract principles (utilitarianism, deontology, virtue ethics), applied ethics asks how these principles guide action in specific contexts.
++Your prerequisite on natural selection gave you a mechanism: heritable variation in traits that affect survival and reproduction leads to change across generations. Philosophy of biology asks what that mechanism lets us say about living things and whether biology needs its own concepts.
++
++Start with teleology. Biologists say the heart is for pumping blood and the eye is for seeing. Before Darwin, such talk suggested a designer. The selected-effects account, which grew out of Larry Wright's etiological analysis and was developed by Ruth Millikan and Karen Neander, gives it a naturalistic reading: a trait's function is the effect that explains why past selection favored it. Robert Cummins's rival causal-role account ties function to the contribution a part makes to a capacity of the whole system, whatever its history. The two come apart for a useful new mutation, which has a causal role but no selection history.
+ 
+-The field emerged because technological change, social complexity, and genuine uncertainty create situations where ethical frameworks don't automatically yield clear answers. For example, traditional ethical theory didn't specifically address questions about genetic modification, autonomous weapons, or algorithm bias—yet these issues demand careful moral reasoning.
++Next is adaptation. Stephen Jay Gould and Richard Lewontin criticized an adaptationist program that treats each trait as an adaptation and replaces a failed adaptive story with another. Traits can be byproducts of other traits, products of drift, or results of developmental constraint. Defenders reply that assuming adaptation is a fruitful working hypothesis that can be tested. Both sides accept that selection occurs; they disagree about how readily to assume it explains a given trait.
+ 
+-A key challenge in applied ethics is that competing frameworks often yield different practical conclusions. A utilitarian might endorse an action that maximizes overall welfare but harms individuals; a deontologist might reject that same action because it violates individual rights. In real-world contexts, decision-makers must navigate these competing frameworks while under time pressure and uncertainty.
++Species raise a classification problem tied to your prerequisite on natural kinds. Traditional kinds are defined by essences, but species vary within themselves and evolve. Michael Ghiselin and David Hull argued that species are better seen as individuals, lineages bounded in space and time with a beginning and possibly an end, than as kinds. Of the several species concepts biologists use, Ernst Mayr's biological species concept, based on interbreeding, does not fit asexual organisms, while phylogenetic concepts group organisms by patterns of descent.
+ 
+-Most applied ethics also involves institutional, legal, and professional contexts that add layers of complexity. Medical ethics isn't just about what's morally right—it involves legal requirements (like informed consent), professional codes of conduct, and resource constraints. Environmental ethics isn't just about what we owe nature—it involves economic incentives, political institutions, and scientific uncertainty.
++What does selection act on? Richard Dawkins and George Williams defended a gene's-eye view, on which genes are the units that persist across generations; Dawkins called organisms their vehicles. Elliott Sober and David Sloan Wilson defend multilevel selection, on which selection can act on groups as well as on genes and organisms. Fitness itself needs care: on the propensity interpretation it is expected reproductive success, which keeps survival of the fittest from being an empty slogan.
+ 
+-Finally, applied ethics is inherently reflective. As practitioners grapple with specific cases, they often discover limitations in existing frameworks or generate new insights about fundamental principles. This feedback between practice and theory is what makes applied ethics a driving force in ongoing moral philosophy.
++Genetics is a test case for your prerequisite on reduction and emergence. Molecular biology explains much about genes, but David Hull, Philip Kitcher and others have argued that classical genetics does not reduce cleanly to it, partly because the classical gene does not correspond one-to-one with any single kind of molecular structure. Whether biology is autonomous in this sense remains debated.
+diff --git a/domains/philosophy/philosophy-of-science/philosophy-of-chemistry.md b/domains/philosophy/philosophy-of-science/philosophy-of-chemistry.md
+index cc33cb43c..987a593d4 100644
+--- a/domains/philosophy/philosophy-of-science/philosophy-of-chemistry.md
++++ b/domains/philosophy/philosophy-of-science/philosophy-of-chemistry.md
+@@ -22,49 +22,56 @@ status: validated
+ Philosophy of chemistry examines whether chemistry is merely applied physics or an autonomous science with its own fundamental concepts. Central issues include: what is a chemical bond? Can chemical properties be reduced to quantum mechanics? How should we understand aromaticity, molecular structure, and chemical periodicity? The field addresses questions about emergence (chemical properties emerge from but are not reducible to quantum properties), the level of explanation appropriate for chemistry, and the epistemology of chemical modeling. It also explores the nature of molecular identity and individuation.
+ 
+ ## How It's Best Learned
+-Engage with concrete cases and real-world scenarios in this domain. Read primary sources and case studies that illustrate the tensions between ethical frameworks and practical constraints. Discussion with peers working in or affected by the field helps clarify stakes and challenges.
++Begin with a pair of isomers, such as ethanol and dimethyl ether, which share the formula C2H6O but differ in structure and properties. Ask what quantum mechanics alone says about which structure a set of atoms takes. Then set benzene's structural formula beside its delocalized bonding, using your prerequisite on reduction and emergence as the frame.
+ 
+ ## Common Misconceptions
+-- Applied ethics is just applying pre-existing rules; it actually requires developing new frameworks and refining existing ones.
+-- Applied ethics is merely professional advice; it is genuine philosophical inquiry addressing novel moral problems.
++- Since chemistry obeys quantum mechanics, it is applied physics with nothing philosophically distinctive. (Chemists explain with concepts such as bonds, functional groups and molecular structure that fundamental quantum theory does not define. Whether those concepts reduce to physics, in principle or only approximately, is debated.)
++- A chemical bond is a definite physical object, like the stick drawn between two atoms. (Quantum mechanics has no single quantity that is the bond. A structural conception treats bonds as directed links between particular atoms, while an energetic conception treats bonding as a lowering of energy that can be spread across a molecule, and the two do not always agree.)
++- A glass of water is nothing but a collection of separate H2O molecules. (Liquid water contains hydrogen-bonded networks and small amounts of hydronium and hydroxide ions. Philosophers of chemistry use this to question tidy identities between substances and molecular formulas.)
++- Molecular structure falls straight out of the Schrödinger equation for a molecule. (Standard calculations fix the nuclei in place before solving for the electrons. Some philosophers and chemists argue that structure enters at that step and is not derived from the full quantum description of all the particles.)
+ 
+ ## Questions
+ 
+ ```yaml
+-- question: "Which of the following best characterizes the main tension in Philosophy of Chemistry?"
++- question: "Ethanol and dimethyl ether both have the molecular formula C2H6O. Ethanol is a liquid at room temperature, while dimethyl ether is a gas. What does this pair show for philosophy of chemistry?"
+   type: multiple-choice
+   options:
+-    - "Balancing individual autonomy with collective welfare"
+-    - "Determining which ethical framework applies in this domain"
+-    - "Navigating between competing moral principles and practical constraints"
+-    - "Establishing universal rules versus context-dependent decisions"
+-  answer: 2
+-  explanation: "Most advanced ethics topics involve navigating competing principles and practical constraints. The correct answer identifies this structural tension."
++    - "That a substance's composition fully determines its chemical properties"
++    - "That chemical identity depends on molecular structure as well as on composition"
++    - "That chemistry has now been shown to be irreducible to physics"
++    - "That the two compounds are a single substance in two physical states"
++  answer: 1
++  explanation: "Isomers share their atoms but differ in how the atoms are connected, and those differences produce different properties. Composition therefore does not fix identity; structure matters. This is why the status of molecular structure in quantum mechanics is a central question. The pair alone does not settle whether chemistry reduces to physics, and the two compounds are distinct substances, not phases of one."
+ 
+-- question: "The field of philosophy of chemistry emerged primarily because existing ethical frameworks proved insufficient for addressing novel dilemmas."
+-  type: true-false
+-  answer: true
+-  explanation: "Applied ethics domains typically develop in response to novel technological or social challenges that don't fit neatly into traditional ethical categories."
++- question: "Why do some philosophers of chemistry say that molecular structure is put into standard quantum chemical calculations rather than derived from them?"
++  type: multiple-choice
++  options:
++    - "Because quantum mechanics has never been applied successfully to molecules"
++    - "Because chemists choose molecular structures by convention, with no experimental check"
++    - "Because molecules are too large for quantum effects to matter to their shape"
++    - "Because standard calculations hold the nuclei fixed in an arrangement before solving for the electrons"
++  answer: 3
++  explanation: "Under the Born-Oppenheimer approximation, the nuclei are treated as fixed while the electronic problem is solved, and the equilibrium shape is found by comparing arrangements of the nuclei. The full Hamiltonian for all nuclei and electrons depends only on which particles are present, so isomers such as ethanol and dimethyl ether share it. Structure enters with the approximation. Whether this shows that structure is emergent, or only that the full problem is hard to solve, is debated. The other options are false: quantum chemistry treats molecules with great success, structures are checked by experiments such as X-ray crystallography, and quantum effects govern molecular shape."
+ 
+-- question: "What is the relationship between philosophy of chemistry and foundational ethical theories like utilitarianism and deontology?"
+-  type: short-answer
+-  answer: "Philosophy of Chemistry applies foundational ethical theories to specific contexts, but also reveals tensions and limitations in those theories when applied to complex real-world scenarios."
+-  explanation: "This relationship is bidirectional: foundational theories guide applied ethics, while applied ethics often reveals problems requiring theoretical refinement."
++- question: "Dirac's remark that the physical laws needed for the whole of chemistry were completely known settled that chemistry reduces to physics."
++  type: true-false
++  answer: false
++  explanation: "Dirac added that applying those laws exactly leads to equations far too complicated to solve. Chemists therefore rely on approximations and on concepts such as bonds and structure that the fundamental equations do not define. Whether chemistry reduces to quantum mechanics in principle, and what that would mean given these approximations, remains debated."
+ 
+-- question: "How do differences in moral frameworks (consequentialist vs. deontological) lead to different conclusions in philosophy of chemistry?"
++- question: "Describe the structural and energetic conceptions of the chemical bond, and explain why the difference matters for the question of reduction."
+   type: short-answer
+-  answer: "Consequentialist approaches focus on outcomes and consequences, while deontological approaches emphasize duties and rights. In applied contexts, these frameworks often yield different practical recommendations."
+-  explanation: "Understanding how frameworks diverge in applied settings helps clarify what assumptions drive different ethical conclusions."
++  answer: "On the structural conception, a bond is a localized, directed connection between particular pairs of atoms, as drawn in structural formulas. On the energetic conception, bonding is the lowering of a molecule's energy produced by its electrons, which may be spread over the whole molecule. Quantum mechanics most directly supports the energetic picture, so whether bonds as chemists draw them reduce to physics depends on which conception is in play."
++  explanation: "Benzene is a standard test case: its structural formula is drawn with alternating single and double bonds, but its six carbon-carbon bonds are equal in length and its pi electrons are delocalized around the ring. Chemists use both pictures. Some philosophers conclude that the structural bond is a useful model without an exact quantum counterpart, while others look for quantum quantities, such as features of the electron density, that recover it."
+ ```
+ 
+ ## Explainer
+ 
+-Philosophy of Chemistry brings together ethical theory and practice in a domain where novel challenges require careful reasoning. Unlike foundational ethics, which establishes abstract principles (utilitarianism, deontology, virtue ethics), applied ethics asks how these principles guide action in specific contexts.
++Your prerequisite on reduction and emergence used the relation between thermodynamics and statistical mechanics as the classic case of one science reducing to another. Chemistry looks like an easier case. Molecules are made of nuclei and electrons, and quantum mechanics describes nuclei and electrons very accurately. In 1929 Paul Dirac wrote that the physical laws needed for the whole of chemistry were completely known, and that the difficulty was only that the equations were too complicated to solve. Philosophers of chemistry ask whether that in-principle reduction holds, and what the gap between principle and practice means.
+ 
+-The field emerged because technological change, social complexity, and genuine uncertainty create situations where ethical frameworks don't automatically yield clear answers. For example, traditional ethical theory didn't specifically address questions about genetic modification, autonomous weapons, or algorithm bias—yet these issues demand careful moral reasoning.
++The first issue is molecular structure. Chemists explain a compound's behavior by its structure: which atoms are joined to which, and in what shape. Ethanol and dimethyl ether share the formula C2H6O but behave very differently. Yet the full quantum description of a molecule's nuclei and electrons depends only on which particles are present, so it is the same for both. Standard calculations recover structure through the Born-Oppenheimer approximation, which holds the nuclei fixed while solving for the electrons. Some philosophers, Robin Hendry among them, take this as a case for emergence. Others reply that the approximation is well justified and that structure is reduced in every sense that matters.
+ 
+-A key challenge in applied ethics is that competing frameworks often yield different practical conclusions. A utilitarian might endorse an action that maximizes overall welfare but harms individuals; a deontologist might reject that same action because it violates individual rights. In real-world contexts, decision-makers must navigate these competing frameworks while under time pressure and uncertainty.
++The second issue is the chemical bond. On a structural conception, a bond is a directed link between two atoms, as in a structural formula. On an energetic conception, bonding is a lowering of energy that may be spread across a molecule. Benzene strains the structural picture: its six carbon-carbon bonds are equal in length, and its pi electrons are delocalized around the ring. Aromaticity raises a similar puzzle, since chemists judge it by energetic, structural and magnetic criteria that do not always agree.
+ 
+-Most applied ethics also involves institutional, legal, and professional contexts that add layers of complexity. Medical ethics isn't just about what's morally right—it involves legal requirements (like informed consent), professional codes of conduct, and resource constraints. Environmental ethics isn't just about what we owe nature—it involves economic incentives, political institutions, and scientific uncertainty.
++The third issue is classification. Quantum mechanics explains much of the periodic table through electron configurations, but Eric Scerri has argued that the explanation is approximate in places, such as the order in which orbitals fill. Substances raise questions too. Philosophers often say that water is H2O, but liquid water contains hydrogen-bonded networks and small amounts of ions, so the relation between a substance and its formula is less tidy than the slogan suggests.
+ 
+-Finally, applied ethics is inherently reflective. As practitioners grapple with specific cases, they often discover limitations in existing frameworks or generate new insights about fundamental principles. This feedback between practice and theory is what makes applied ethics a driving force in ongoing moral philosophy.
++These cases give chemists reason to treat their science as having concepts of its own. Whether chemical properties are emergent, reducible in principle but not in practice, or something between is the field's main open question.
+diff --git a/domains/philosophy/philosophy-of-science/philosophy-of-climate-science.md b/domains/philosophy/philosophy-of-science/philosophy-of-climate-science.md
+index ae2b6d02a..d3afb4cbb 100644
+--- a/domains/philosophy/philosophy-of-science/philosophy-of-climate-science.md
++++ b/domains/philosophy/philosophy-of-science/philosophy-of-climate-science.md
+@@ -22,49 +22,58 @@ status: validated
+ Philosophy of climate science examines unique challenges posed by climate research: How reliable are global climate models? Can we predict future climate states from present data when the system is chaotic? How should we interpret past climates when direct measurement is impossible? The field addresses questions about scientific uncertainty (modeling uncertainty, parametric uncertainty, structural uncertainty), how to make predictions about unprecedented conditions, and how to ethically communicate uncertainty to policymakers. It examines the role of consensus in climate science, the social context of climate research, and how scientific evidence should influence policy in the face of irreducible uncertainty.
+ 
+ ## How It's Best Learned
+-Engage with concrete cases and real-world scenarios in this domain. Read primary sources and case studies that illustrate the tensions between ethical frameworks and practical constraints. Discussion with peers working in or affected by the field helps clarify stakes and challenges.
++Start with the difference between forecasting next week's weather and projecting the climate of the 2080s, using the history of climate models from your prerequisite. Then take one multi-model projection, such as a change in regional rainfall, and ask whether agreement among models counts as independent evidence. Finish with how IPCC reports use calibrated terms such as "very likely".
+ 
+ ## Common Misconceptions
+-- Applied ethics is just applying pre-existing rules; it actually requires developing new frameworks and refining existing ones.
+-- Applied ethics is merely professional advice; it is genuine philosophical inquiry addressing novel moral problems.
++- Weather cannot be forecast more than a couple of weeks ahead, so climate decades ahead cannot be predicted either. (A weather forecast targets the exact state of the atmosphere on a given day, which chaos limits. A climate projection targets long-run statistics, such as average temperature and the frequency of extremes, under changing forcing, and these can be constrained even when daily weather cannot.)
++- Climate models are curve fits to past temperature records. (Models are built from physical principles such as conservation of energy, mass and momentum and the physics of radiation. Processes smaller than a grid cell are represented by parameterizations, and some parameters are tuned to observations, which raises real questions about confirmation, but the models are far from fitted trend lines.)
++- If many climate models agree, the projection must be right. (Models share code, parameterizations and assumptions, and they were not sampled at random from all possible models. Their agreement may partly reflect shared errors, so it is weaker evidence than the same number of independent confirmations.)
++- Scientific uncertainty by itself shows that waiting is the safer choice. (Uncertainty runs in both directions, since outcomes may be worse than central estimates as well as better. Some findings, such as warming from added carbon dioxide, are well established while others are less certain, and how to act under uncertainty is a question of values and decision-making as well as science.)
+ 
+ ## Questions
+ 
+ ```yaml
+-- question: "Which of the following best characterizes the main tension in Philosophy of Climate Science?"
++- question: "The atmosphere is chaotic, so small errors in today's measurements grow until daily weather cannot be forecast. Why can climate projections still be informative decades ahead?"
+   type: multiple-choice
+   options:
+-    - "Balancing individual autonomy with collective welfare"
+-    - "Determining which ethical framework applies in this domain"
+-    - "Navigating between competing moral principles and practical constraints"
+-    - "Establishing universal rules versus context-dependent decisions"
++    - "They target long-run statistics, such as average temperature, that respond to changes in forcing"
++    - "Climate models, unlike weather models, contain no chaotic dynamics"
++    - "Climate models are fitted to past temperatures and extend the trend forward"
++    - "Over decades, chaotic effects cancel out to exactly zero"
++  answer: 0
++  explanation: "A projection does not try to say what the weather will be on a given day. It estimates how the distribution of weather, its averages and extremes, shifts when greenhouse gas concentrations and other forcings change. Climate models contain the same kind of chaotic dynamics as weather models, which is why ensembles of runs are used to sample internal variability. Models are built from physical principles, not fitted trend lines, and internal variability does not vanish; it adds uncertainty, especially at regional scales and over a decade or two."
++
++- question: "Thirty climate models from different research centers agree that a region will become drier. Why do philosophers of climate science caution against treating this as thirty independent confirmations?"
++  type: multiple-choice
++  options:
++    - "Models built in different countries use different laws of physics, so they cannot be compared"
++    - "Agreement among models is always a sign that the models have been overfitted"
++    - "The models share code, assumptions and parameterizations, so their errors may be correlated"
++    - "Models can never provide evidence about the future; only observations can"
+   answer: 2
+-  explanation: "Most advanced ethics topics involve navigating competing principles and practical constraints. The correct answer identifies this structural tension."
++  explanation: "Multi-model ensembles are sometimes called ensembles of opportunity: they include whatever models exist, not a random sample from all possible models. Many models also descend from common ancestors and share components. Agreement can raise confidence, but how much depends on how independent the models are, which is hard to measure. The other options overstate: models use the same physics, agreement is not always a sign of overfitting, and models can provide evidence when they have been evaluated for the purpose."
+ 
+-- question: "The field of philosophy of climate science emerged primarily because existing ethical frameworks proved insufficient for addressing novel dilemmas."
++- question: "Paleoclimate reconstructions from proxies such as tree rings and marine sediments are free of theoretical assumptions, because they measure past climate directly."
+   type: true-false
+-  answer: true
+-  explanation: "Applied ethics domains typically develop in response to novel technological or social challenges that don't fit neatly into traditional ethical categories."
++  answer: false
++  explanation: "A proxy records something other than the climate variable of interest, such as ring width or an isotope ratio. Turning it into a temperature or rainfall estimate requires calibration against instrumental records, a dating method, and the assumption that the proxy relationship held in the past. Reconstructions are theory-laden in this sense, and they are reliable to the extent that these assumptions are checked, for example by comparing independent proxies."
+ 
+-- question: "What is the relationship between philosophy of climate science and foundational ethical theories like utilitarianism and deontology?"
++- question: "Wendy Parker proposes evaluating climate models for their adequacy for purpose. Explain the idea and why it suits climate modeling."
+   type: short-answer
+-  answer: "Philosophy of Climate Science applies foundational ethical theories to specific contexts, but also reveals tensions and limitations in those theories when applied to complex real-world scenarios."
+-  explanation: "This relationship is bidirectional: foundational theories guide applied ethics, while applied ethics often reveals problems requiring theoretical refinement."
+-
+-- question: "How do differences in moral frameworks (consequentialist vs. deontological) lead to different conclusions in philosophy of climate science?"
+-  type: short-answer
+-  answer: "Consequentialist approaches focus on outcomes and consequences, while deontological approaches emphasize duties and rights. In applied contexts, these frameworks often yield different practical recommendations."
+-  explanation: "Understanding how frameworks diverge in applied settings helps clarify what assumptions drive different ethical conclusions."
++  answer: "Every climate model simplifies and parameterizes, so none is literally true. The useful question is whether a model is good enough for a specific task, such as projecting global mean temperature or regional rainfall. A model can be adequate for one purpose and inadequate for another."
++  explanation: "This view moves evaluation from truth to fitness for use. A model with coarse resolution may represent the global energy balance well enough to project global warming while being too coarse to project rainfall in a mountain valley. Evaluating models purpose by purpose also clarifies which observations count as tests of which uses."
+ ```
+ 
+ ## Explainer
+ 
+-Philosophy of Climate Science brings together ethical theory and practice in a domain where novel challenges require careful reasoning. Unlike foundational ethics, which establishes abstract principles (utilitarianism, deontology, virtue ethics), applied ethics asks how these principles guide action in specific contexts.
++Your prerequisite on the history of climate science traced the field from Svante Arrhenius's hand calculations of carbon dioxide warming, through the measurements begun at Mauna Loa in 1958, to computer models of the whole climate system. Philosophy of climate science asks what kind of knowledge those models and records provide.
++
++Models come first. A global climate model divides the atmosphere and ocean into grid cells and solves equations for the flow of energy, mass and momentum. Processes smaller than a cell, such as cloud formation, are represented by parameterizations, and some parameters are tuned so that the model reproduces observed features of the climate. That raises a question about confirmation: if observations helped tune a model, can they also confirm it? Some philosophers worry about double counting; others argue that such dual use can be legitimate on a Bayesian analysis. Wendy Parker proposes asking whether a model is adequate for a given purpose, instead of whether it is true.
+ 
+-The field emerged because technological change, social complexity, and genuine uncertainty create situations where ethical frameworks don't automatically yield clear answers. For example, traditional ethical theory didn't specifically address questions about genetic modification, autonomous weapons, or algorithm bias—yet these issues demand careful moral reasoning.
++Uncertainty comes in kinds. Initial-condition uncertainty arises because the system is chaotic, so modelers run ensembles from slightly different starting states. Parametric uncertainty concerns the values of parameters and is explored by varying them within one model. Structural uncertainty concerns the form of the model itself and is explored by comparing models from different centers. Such comparisons help, but models share code and assumptions, so their agreement is not fully independent evidence.
+ 
+-A key challenge in applied ethics is that competing frameworks often yield different practical conclusions. A utilitarian might endorse an action that maximizes overall welfare but harms individuals; a deontologist might reject that same action because it violates individual rights. In real-world contexts, decision-makers must navigate these competing frameworks while under time pressure and uncertainty.
++Chaos limits weather forecasts more than climate projections. A forecast targets the exact state of the atmosphere; a projection targets long-run statistics under changing forcing. Those statistics can be constrained even when daily states cannot, though internal variability still limits regional and decade-scale projections.
+ 
+-Most applied ethics also involves institutional, legal, and professional contexts that add layers of complexity. Medical ethics isn't just about what's morally right—it involves legal requirements (like informed consent), professional codes of conduct, and resource constraints. Environmental ethics isn't just about what we owe nature—it involves economic incentives, political institutions, and scientific uncertainty.
++Past climates are inferred from proxies such as tree rings, ice cores and sediments. Each proxy needs calibration and assumptions about how it responded to climate, so reconstructions are theory-laden. Agreement among independent proxies is one check.
+ 
+-Finally, applied ethics is inherently reflective. As practitioners grapple with specific cases, they often discover limitations in existing frameworks or generate new insights about fundamental principles. This feedback between practice and theory is what makes applied ethics a driving force in ongoing moral philosophy.
++Finally, science meets policy. IPCC reports express uncertainty in calibrated terms; "very likely", for instance, means a probability of 90 to 100 percent. Deciding how much evidence is enough to report a finding involves the value judgments that philosophers discuss under the name inductive risk, and Eric Winsberg and others have argued that values also shape how models are built. Consensus raises its own question: when does broad agreement among experts count as evidence for those who cannot check the work? Where probabilities cannot be assigned with confidence, decision theorists study strategies that perform acceptably across many possible futures.
+diff --git a/domains/philosophy/philosophy-of-science/philosophy-of-mathematics-advanced.md b/domains/philosophy/philosophy-of-science/philosophy-of-mathematics-advanced.md
+index b307c6ec2..c028855af 100644
+--- a/domains/philosophy/philosophy-of-science/philosophy-of-mathematics-advanced.md
++++ b/domains/philosophy/philosophy-of-science/philosophy-of-mathematics-advanced.md
+@@ -22,49 +22,56 @@ status: validated
+ Advanced philosophy of mathematics addresses sophisticated questions about mathematical ontology and epistemology: Do abstract mathematical objects (numbers, sets, functions) exist independently of minds? If so, how do we access knowledge of them (Gödel's puzzle of mathematical intuition)? What is the relationship between pure mathematics and physical reality? The field encompasses Platonism (mathematics describes abstract realm), nominalism (mathematics is useful fiction), structuralism (mathematics concerns abstract structures), and constructivism (mathematics is mental construction). It addresses incompleteness theorems, the applicability of mathematics to physical science, and the foundations of set theory.
+ 
+ ## How It's Best Learned
+-Engage with concrete cases and real-world scenarios in this domain. Read primary sources and case studies that illustrate the tensions between ethical frameworks and practical constraints. Discussion with peers working in or affected by the field helps clarify stakes and challenges.
++Read Paul Benacerraf's two papers in order: "What Numbers Could Not Be" motivates structuralism, and "Mathematical Truth" poses the access problem for Platonism. Work out the Zermelo and von Neumann definitions of the numbers 0 to 3 by hand and check whether 1 is a member of 3 on each. Then compare Hartry Field's reply to the indispensability argument.
+ 
+ ## Common Misconceptions
+-- Applied ethics is just applying pre-existing rules; it actually requires developing new frameworks and refining existing ones.
+-- Applied ethics is merely professional advice; it is genuine philosophical inquiry addressing novel moral problems.
++- Gödel's incompleteness theorems show that some mathematical truths can never be proved by anyone. (The first theorem says that every consistent, effectively axiomatized theory containing enough arithmetic leaves some sentence of its language undecided. That sentence can be proved in a stronger theory, which then has undecided sentences of its own.)
++- Nominalists think mathematicians are making mistakes and should change what they do. (Fictionalists such as Hartry Field hold that sentences asserting that numbers exist are literally false, yet they leave mathematical practice alone. Field argues that mathematics is useful because adding it to a theory about physical things yields no conclusions about physical things that the theory did not already imply.)
++- Structuralism says that numbers are particular sets. (Structuralists hold that a number is a position in a structure, with no nature beyond its relations to other positions. Benacerraf's point that several set-theoretic definitions of the numbers work equally well is a main motivation.)
++- Constructivists reject infinity and most of mathematics. (Intuitionists such as Brouwer accept potentially infinite processes, and much of analysis has been rebuilt on constructive lines. Their main departure is logical: they reject the law of excluded middle as a general law for infinite domains, so proving that something exists requires a way to construct it.)
+ 
+ ## Questions
+ 
+ ```yaml
+-- question: "Which of the following best characterizes the main tension in Philosophy of Mathematics: Advanced Topics?"
++- question: "In Zermelo's definition of the natural numbers, 3 = {2}; in von Neumann's, 3 = {0, 1, 2}. So 1 is a member of 3 on one definition but not on the other, yet both support all of arithmetic. What did Benacerraf conclude?"
+   type: multiple-choice
+   options:
+-    - "Balancing individual autonomy with collective welfare"
+-    - "Determining which ethical framework applies in this domain"
+-    - "Navigating between competing moral principles and practical constraints"
+-    - "Establishing universal rules versus context-dependent decisions"
+-  answer: 2
+-  explanation: "Most advanced ethics topics involve navigating competing principles and practical constraints. The correct answer identifies this structural tension."
++    - "Von Neumann's definition is the correct one, since it is the standard choice in set theory"
++    - "Numbers cannot be identified with any particular sets; arithmetic concerns only the structure they share"
++    - "Arithmetic is inconsistent, since it allows two incompatible answers to one question"
++    - "Numbers are mental constructions, so their set-theoretic form is up to each mathematician"
++  answer: 1
++  explanation: "Benacerraf argued that nothing in arithmetic decides between the two definitions, and nothing else could make one of them the true account of what numbers are. Since a number cannot be two different sets, numbers are not sets at all; he went further and denied that numbers are objects. What matters to arithmetic is the structure that every such progression shares, a conclusion that pointed toward structuralism. Being standard does not make von Neumann's version the fact of the matter, and whether 1 is a member of 3 is not an arithmetical question, so no inconsistency follows."
+ 
+-- question: "The field of philosophy of mathematics: advanced topics emerged primarily because existing ethical frameworks proved insufficient for addressing novel dilemmas."
+-  type: true-false
+-  answer: true
+-  explanation: "Applied ethics domains typically develop in response to novel technological or social challenges that don't fit neatly into traditional ethical categories."
++- question: "The Quine-Putnam indispensability argument says we should believe in mathematical objects because our best scientific theories cannot do without them. How did Hartry Field respond?"
++  type: multiple-choice
++  options:
++    - "He accepted the argument and concluded that numbers exist as abstract objects"
++    - "He argued that scientific theories are false, so their commitments carry no weight"
++    - "He argued that mathematics is known by a special faculty of intuition, not through science"
++    - "He reformulated Newtonian gravitation without numbers and argued that mathematics is useful without being true"
++  answer: 3
++  explanation: "In Science Without Numbers, Field gave a nominalistic version of Newtonian gravitational theory that quantifies over space-time points and regions instead of numbers. He argued that mathematics is conservative: adding it to a nominalistic theory yields no nominalistic conclusions that the theory did not already imply, so mathematics serves as a convenient shortcut that need not be true. Critics question whether the program extends to quantum mechanics and whether space-time points are acceptable to a nominalist."
+ 
+-- question: "What is the relationship between philosophy of mathematics: advanced topics and foundational ethical theories like utilitarianism and deontology?"
+-  type: short-answer
+-  answer: "Philosophy of Mathematics: Advanced Topics applies foundational ethical theories to specific contexts, but also reveals tensions and limitations in those theories when applied to complex real-world scenarios."
+-  explanation: "This relationship is bidirectional: foundational theories guide applied ethics, while applied ethics often reveals problems requiring theoretical refinement."
++- question: "Gödel's first incompleteness theorem shows that there is a single arithmetical sentence that is true but cannot be proved in any consistent formal system."
++  type: true-false
++  answer: false
++  explanation: "The theorem is relative to a system: for each consistent, effectively axiomatized theory containing enough arithmetic, there is a sentence that theory cannot decide. That sentence can be proved in a stronger theory, for example by adding it as an axiom, and the stronger theory then has an undecided sentence of its own. No true arithmetical sentence is unprovable in every consistent system."
+ 
+-- question: "How do differences in moral frameworks (consequentialist vs. deontological) lead to different conclusions in philosophy of mathematics: advanced topics?"
++- question: "State Benacerraf's dilemma about mathematical truth and explain why it puts pressure on Platonism."
+   type: short-answer
+-  answer: "Consequentialist approaches focus on outcomes and consequences, while deontological approaches emphasize duties and rights. In applied contexts, these frameworks often yield different practical recommendations."
+-  explanation: "Understanding how frameworks diverge in applied settings helps clarify what assumptions drive different ethical conclusions."
++  answer: "A good account of mathematical truth should treat mathematical sentences like other sentences, which suggests they are true because of the objects they refer to, abstract objects for the Platonist. A good account of knowledge seems to require some connection between knowers and what they know, but abstract objects are outside space and time and causally inert. Platonism secures the semantics but leaves our knowledge unexplained."
++  explanation: "Benacerraf framed the epistemic side with a causal theory of knowledge that many now reject, but Hartry Field restated the problem as a demand to explain why mathematicians' beliefs reliably match the mathematical facts. Platonists have answered with Gödel's appeal to mathematical intuition, with accounts of knowledge of structures, and with the indispensability argument, which ties mathematical knowledge to the success of science."
+ ```
+ 
+ ## Explainer
+ 
+-Philosophy of Mathematics: Advanced Topics brings together ethical theory and practice in a domain where novel challenges require careful reasoning. Unlike foundational ethics, which establishes abstract principles (utilitarianism, deontology, virtue ethics), applied ethics asks how these principles guide action in specific contexts.
++Your prerequisite on abstract entities introduced Platonism, the view that numbers and sets exist outside space and time, independent of minds. Advanced philosophy of mathematics tests that view against two problems, one about knowledge and one about identity, and develops rivals to it.
+ 
+-The field emerged because technological change, social complexity, and genuine uncertainty create situations where ethical frameworks don't automatically yield clear answers. For example, traditional ethical theory didn't specifically address questions about genetic modification, autonomous weapons, or algorithm bias—yet these issues demand careful moral reasoning.
++The knowledge problem comes from Paul Benacerraf's "Mathematical Truth". Mathematical sentences look like other sentences, so the simplest semantics says they are true because of the objects they describe. But if those objects are abstract and causally inert, it is unclear how anyone could know about them. Gödel's appeal to mathematical intuition is the best-known Platonist answer: he held that we have something like a perception of the objects of set theory, shown in the way some axioms force themselves on us as true. Critics find this faculty mysterious.
+ 
+-A key challenge in applied ethics is that competing frameworks often yield different practical conclusions. A utilitarian might endorse an action that maximizes overall welfare but harms individuals; a deontologist might reject that same action because it violates individual rights. In real-world contexts, decision-makers must navigate these competing frameworks while under time pressure and uncertainty.
++The identity problem comes from Benacerraf's "What Numbers Could Not Be". Zermelo's definition makes each number after 0 the set whose only member is its predecessor, so 3 = {2}. Von Neumann's makes each number the set of all smaller numbers, so 3 = {0, 1, 2}. Both support all of arithmetic, yet they disagree on whether 1 is a member of 3. Benacerraf concluded that numbers are not sets. Structuralists take the next step: a number is a position in a structure, and mathematics studies structures. Stewart Shapiro treats structures as abstract objects, while Geoffrey Hellman's modal structuralism speaks of what would hold in any possible system of the right kind.
+ 
+-Most applied ethics also involves institutional, legal, and professional contexts that add layers of complexity. Medical ethics isn't just about what's morally right—it involves legal requirements (like informed consent), professional codes of conduct, and resource constraints. Environmental ethics isn't just about what we owe nature—it involves economic incentives, political institutions, and scientific uncertainty.
++Nominalists deny that mathematical objects exist. Their main challenge is the Quine-Putnam indispensability argument: our best science quantifies over numbers and functions, so we should believe in them. Hartry Field replied by reformulating Newtonian gravitation without numbers and arguing that mathematics is conservative, adding no new conclusions about physical things. On this fictionalist view, mathematics is useful without being true. Constructivists take another route. Brouwer's intuitionism treats mathematics as mental construction and rejects the law of excluded middle for infinite domains, so an existence proof must show how to construct the object.
+ 
+-Finally, applied ethics is inherently reflective. As practitioners grapple with specific cases, they often discover limitations in existing frameworks or generate new insights about fundamental principles. This feedback between practice and theory is what makes applied ethics a driving force in ongoing moral philosophy.
++Results in logic sharpen these debates. Gödel's first incompleteness theorem shows that every consistent, effectively axiomatized theory containing enough arithmetic leaves some sentence undecided; the second shows that such a theory, under mild further conditions, cannot prove its own consistency. The continuum hypothesis is independent of ZFC, the standard axioms of set theory: Gödel showed it cannot be disproved from them and Cohen that it cannot be proved, assuming ZFC is consistent. Realists hold that it still has a truth value, while pluralists about set theory doubt this. Eugene Wigner's puzzle about the unreasonable effectiveness of mathematics in physics remains open for every position.
+diff --git a/domains/philosophy/philosophy-of-science/philosophy-of-medicine.md b/domains/philosophy/philosophy-of-science/philosophy-of-medicine.md
+index a4daf1ab2..edaaa419f 100644
+--- a/domains/philosophy/philosophy-of-science/philosophy-of-medicine.md
++++ b/domains/philosophy/philosophy-of-science/philosophy-of-medicine.md
+@@ -20,49 +20,58 @@ status: validated
+ Philosophy of medicine examines the conceptual foundations of medical science and practice: what is disease? Is disease an objective biological category or a value-laden social construction? How should medicine distinguish disease from disability or natural variation? The field addresses explanatory questions about health and illness, the role of statistical norms versus functional ability, and whether mental illness is fundamentally different from physical illness. It examines medical reductionism (reducing illness to molecular pathology) versus holistic approaches, the evidence standards appropriate for medicine, and how medicine balances explanation with treatment and care. It also explores the medical model's dominance despite competing frameworks.
+ 
+ ## How It's Best Learned
+-Engage with concrete cases and real-world scenarios in this domain. Read primary sources and case studies that illustrate the tensions between ethical frameworks and practical constraints. Discussion with peers working in or affected by the field helps clarify stakes and challenges.
++Work through a set of contested cases: drapetomania, the American Psychiatric Association's 1973 removal of homosexuality from its list of disorders, and ordinary grief. For each, ask what Christopher Boorse's biostatistical theory and Jerome Wakefield's harmful dysfunction analysis would say, and where values enter. Then set Boorse beside Canguilhem's view of health as the capacity to adopt new norms.
+ 
+ ## Common Misconceptions
+-- Applied ethics is just applying pre-existing rules; it actually requires developing new frameworks and refining existing ones.
+-- Applied ethics is merely professional advice; it is genuine philosophical inquiry addressing novel moral problems.
++- Whether a condition is a disease is a purely biological fact, settled by laboratory tests. (Naturalists such as Boorse aim for a value-free definition, but normativists point to past diagnoses such as drapetomania, applied to enslaved people who fled, as evidence that values shape disease categories. Hybrid views such as Wakefield's require both a biological dysfunction and a harm judged by social standards.)
++- Anything statistically unusual is a disease. (Rare traits such as left-handedness are not diseases, and common conditions such as tooth decay can be. Boorse's theory concerns subnormal function relative to a reference class of age and sex, which differs from the rarity of a trait.)
++- If disease categories involve values, then diseases are not real. (Saying that the concept of disease involves values does not make tumors or infections unreal. The debate concerns which conditions count as diseases and why; both sides accept that the underlying biology is real.)
++- A well-run randomized trial tells a doctor what a drug will do for this patient. (A trial estimates an average effect in its study population. Applying it to an individual, or to a population unlike the trial's, requires further evidence that the cases are similar, including knowledge of mechanisms.)
+ 
+ ## Questions
+ 
+ ```yaml
+-- question: "Which of the following best characterizes the main tension in Philosophy of Medicine?"
++- question: "On Christopher Boorse's biostatistical theory, what makes a condition a disease?"
+   type: multiple-choice
+   options:
+-    - "Balancing individual autonomy with collective welfare"
+-    - "Determining which ethical framework applies in this domain"
+-    - "Navigating between competing moral principles and practical constraints"
+-    - "Establishing universal rules versus context-dependent decisions"
++    - "The person who has it finds it undesirable and seeks treatment"
++    - "It is rare in the population, whatever its effects on the body"
++    - "It impairs a part's function below the typical level for the person's age and sex"
++    - "The medical profession has agreed to classify and treat it"
+   answer: 2
+-  explanation: "Most advanced ethics topics involve navigating competing principles and practical constraints. The correct answer identifies this structural tension."
++  explanation: "Boorse defines normal function as a part's statistically typical contribution to survival and reproduction within a reference class, such as an age group of one sex. A disease is an internal state that impairs such function below typical efficiency. His account is naturalist, so undesirability and medical practice do not enter it, and rarity alone is not enough, since a rare trait may impair no function."
+ 
+-- question: "The field of philosophy of medicine emerged primarily because existing ethical frameworks proved insufficient for addressing novel dilemmas."
+-  type: true-false
+-  answer: true
+-  explanation: "Applied ethics domains typically develop in response to novel technological or social challenges that don't fit neatly into traditional ethical categories."
++- question: "A person feels intense sadness for several weeks after the death of a spouse, and it causes real distress. How would Jerome Wakefield's harmful dysfunction analysis most likely classify a typical grief reaction like this?"
++  type: multiple-choice
++  options:
++    - "As a disorder, because the sadness causes significant harm to the person"
++    - "As not a disorder, because the harm comes from sadness mechanisms working as they were selected to work"
++    - "As a disorder, because intense sadness lasting weeks is statistically unusual"
++    - "As not a disorder, because whether something is a disorder depends only on cultural values"
++  answer: 1
++  explanation: "Wakefield requires two elements: a harm, judged by social values, and a dysfunction, meaning a failure of some mechanism to perform the function for which it was naturally selected. A typical grief reaction is harmful but involves no dysfunction, so it is not a disorder on his account. He has used this point to criticize diagnostic criteria that can count normal sadness as depression. A purely value-based classification is the normativist view, which his hybrid analysis rejects."
+ 
+-- question: "What is the relationship between philosophy of medicine and foundational ethical theories like utilitarianism and deontology?"
+-  type: short-answer
+-  answer: "Philosophy of Medicine applies foundational ethical theories to specific contexts, but also reveals tensions and limitations in those theories when applied to complex real-world scenarios."
+-  explanation: "This relationship is bidirectional: foundational theories guide applied ethics, while applied ethics often reveals problems requiring theoretical refinement."
++- question: "A well-conducted randomized controlled trial showing that a drug lowers average blood pressure in the trial population establishes, by itself, that the drug will lower blood pressure in any particular patient."
++  type: true-false
++  answer: false
++  explanation: "A trial estimates an average effect in the population it studied. Individuals vary, and some may not respond or may respond differently. Applying the result to a particular patient, or to a population unlike the trial's, requires further reasons to think the cases are similar, such as knowledge of the drug's mechanism. Philosophers of medicine discuss this as the problem of external validity."
+ 
+-- question: "How do differences in moral frameworks (consequentialist vs. deontological) lead to different conclusions in philosophy of medicine?"
++- question: "In 1851 a physician proposed 'drapetomania', a supposed disease that caused enslaved people to flee. Explain how normativists use this case against naturalist accounts of disease, and how a naturalist could reply."
+   type: short-answer
+-  answer: "Consequentialist approaches focus on outcomes and consequences, while deontological approaches emphasize duties and rights. In applied contexts, these frameworks often yield different practical recommendations."
+-  explanation: "Understanding how frameworks diverge in applied settings helps clarify what assumptions drive different ethical conclusions."
++  answer: "Normativists argue that the case shows disease labels can encode the values and interests of those in power, so judgments about what counts as disease are value-laden. A naturalist can reply that drapetomania was never a disease because no biological function was impaired; the case shows bad science and so supports a value-free biological criterion."
++  explanation: "The exchange shows the shape of the debate. Normativists hold that a disease is a condition judged bad, while naturalists such as Boorse hold that disease is a biological fact about impaired function. Hybrid views like Wakefield's accept the naturalist's dysfunction requirement and add a value-laden harm requirement."
+ ```
+ 
+ ## Explainer
+ 
+-Philosophy of Medicine brings together ethical theory and practice in a domain where novel challenges require careful reasoning. Unlike foundational ethics, which establishes abstract principles (utilitarianism, deontology, virtue ethics), applied ethics asks how these principles guide action in specific contexts.
++Medicine is both a science and a practice of care, and philosophy of medicine studies how the two fit. Its central question is conceptual: what is disease?
++
++Naturalists answer with biology. Christopher Boorse's biostatistical theory defines normal function as a part's statistically typical contribution to survival and reproduction within a reference class, such as an age group of one sex. A disease is an internal state that reduces such function below typical efficiency. On this view disease is a fact that biology can discover, and values enter only later, when we ask whether a disease makes someone ill or calls for treatment.
+ 
+-The field emerged because technological change, social complexity, and genuine uncertainty create situations where ethical frameworks don't automatically yield clear answers. For example, traditional ethical theory didn't specifically address questions about genetic modification, autonomous weapons, or algorithm bias—yet these issues demand careful moral reasoning.
++Normativists reply that disease is partly a value judgment: a condition counts as a disease because it is judged bad for the person who has it. They point to history. In 1851 a physician described drapetomania, a supposed disease that made enslaved people flee. Nineteenth-century doctors treated masturbation as a disease. The American Psychiatric Association listed homosexuality as a mental disorder until 1973. Naturalists answer that these were scientific errors that a biological criterion would have caught.
+ 
+-A key challenge in applied ethics is that competing frameworks often yield different practical conclusions. A utilitarian might endorse an action that maximizes overall welfare but harms individuals; a deontologist might reject that same action because it violates individual rights. In real-world contexts, decision-makers must navigate these competing frameworks while under time pressure and uncertainty.
++Jerome Wakefield's harmful dysfunction analysis combines the two. A disorder must involve a dysfunction, the failure of some mechanism to do what natural selection shaped it to do, and a harm judged by social standards. Wakefield has argued on this basis that ordinary grief, though painful, is not a disorder. Georges Canguilhem offered an older alternative to statistical definitions. He argued that health is the capacity to adopt new norms when conditions change, and that disease is a narrower, more constrained norm of life.
+ 
+-Most applied ethics also involves institutional, legal, and professional contexts that add layers of complexity. Medical ethics isn't just about what's morally right—it involves legal requirements (like informed consent), professional codes of conduct, and resource constraints. Environmental ethics isn't just about what we owe nature—it involves economic incentives, political institutions, and scientific uncertainty.
++These questions bear on mental illness and disability. Thomas Szasz argued that mental illness is a myth, since in the literal sense only bodies can be diseased; critics reply that a dysfunction need not be visible in tissue. Elizabeth Barnes argues that physical disability is a mere difference, not bad in itself, which challenges the assumption that every departure from typical function is a defect.
+ 
+-Finally, applied ethics is inherently reflective. As practitioners grapple with specific cases, they often discover limitations in existing frameworks or generate new insights about fundamental principles. This feedback between practice and theory is what makes applied ethics a driving force in ongoing moral philosophy.
++Philosophy of medicine also studies evidence. Evidence-based medicine ranks randomized trials and their meta-analyses near the top of a hierarchy. Philosophers ask how far a trial's average result applies to a patient or population unlike those studied, and some argue that causal claims in medicine need evidence of mechanisms as well as of correlation. George Engel's biopsychosocial model challenged the view of illness as molecular pathology alone, though critics find the model too vague to guide treatment. Each of these debates remains open.
+diff --git a/domains/philosophy/philosophy-of-science/philosophy-of-neuroscience.md b/domains/philosophy/philosophy-of-science/philosophy-of-neuroscience.md
+index 746bd39e7..d690e423a 100644
+--- a/domains/philosophy/philosophy-of-science/philosophy-of-neuroscience.md
++++ b/domains/philosophy/philosophy-of-science/philosophy-of-neuroscience.md
+@@ -24,49 +24,56 @@ status: validated
+ Philosophy of neuroscience examines questions about consciousness, neural explanation, and the relationship between brain and mind that emerge from neuroscience research. Core issues include: do neural correlates of consciousness constitute a full explanation of consciousness, or does consciousness involve something beyond neural activity? How should we interpret neuroimaging studies linking brain activity to mental states? The field addresses reductionism in neuroscience, the concept of localization, neural plasticity, and whether neuroscience can explain subjective experience. It also explores the ethics of neurotechnology and brain enhancement.
+ 
+ ## How It's Best Learned
+-Engage with concrete cases and real-world scenarios in this domain. Read primary sources and case studies that illustrate the tensions between ethical frameworks and practical constraints. Discussion with peers working in or affected by the field helps clarify stakes and challenges.
++Take one neuroimaging headline, such as a claim that a brain region "lights up" for love or fear, and trace the inference: the task contrast, the signal measured, and the step from region to mental state. Then compare a mechanistic explanation of spatial memory, from hippocampal place cells to synaptic change, with the question of why any of it is experienced.
+ 
+ ## Common Misconceptions
+-- Applied ethics is just applying pre-existing rules; it actually requires developing new frameworks and refining existing ones.
+-- Applied ethics is merely professional advice; it is genuine philosophical inquiry addressing novel moral problems.
++- When a region lights up in a brain scan, that region is where the mental function happens. (fMRI measures changes in blood oxygenation, an indirect sign of neural activity, relative to a comparison task. Most regions take part in many functions, so inferring a mental process from activation is weak unless the region responds selectively to that process.)
++- Finding the neural correlates of consciousness would explain consciousness. (A correlate tells us which neural activity goes along with an experience. Whether that would also explain why the activity is experienced at all is the contested question David Chalmers calls the hard problem.)
++- If neuroscience explains behavior, psychology and everyday mental concepts become obsolete. (Eliminativists and ruthless reductionists expect something close to this, but many philosophers hold that explanations in neuroscience span levels, linking cognitive capacities to cellular and molecular mechanisms without discarding the higher levels. The question remains open.)
++- Each mental function has one fixed home in the brain. (Damage to particular areas can impair particular abilities, as Broca's patients showed for speech production. But many functions rely on distributed networks, and the brain can reorganize, as when visual cortex in people blind from early life responds during Braille reading.)
+ 
+ ## Questions
+ 
+ ```yaml
+-- question: "Which of the following best characterizes the main tension in Philosophy of Neuroscience?"
++- question: "A study finds that the amygdala is more active when people watch political ads than when they watch neutral clips, and concludes that the ads make people afraid. Why is this inference weak?"
+   type: multiple-choice
+   options:
+-    - "Balancing individual autonomy with collective welfare"
+-    - "Determining which ethical framework applies in this domain"
+-    - "Navigating between competing moral principles and practical constraints"
+-    - "Establishing universal rules versus context-dependent decisions"
++    - "Brain scanners cannot record activity in deep structures such as the amygdala, only at the surface"
++    - "Mental states such as fear have no connection to brain activity"
++    - "The amygdala responds in many states besides fear, so its activation is weak evidence of fear in particular"
++    - "Comparing activity across two tasks can never reveal anything about what a brain region does"
+   answer: 2
+-  explanation: "Most advanced ethics topics involve navigating competing principles and practical constraints. The correct answer identifies this structural tension."
++  explanation: "This is a reverse inference: reasoning from activation in a region to the presence of a mental process. Its strength depends on how selectively the region responds to that process. The amygdala also responds to novel, salient and rewarding stimuli, so its activation does not single out fear. Scanners do measure amygdala activity, and task comparisons are informative when the inference runs from a manipulated task to brain activity."
+ 
+-- question: "The field of philosophy of neuroscience emerged primarily because existing ethical frameworks proved insufficient for addressing novel dilemmas."
+-  type: true-false
+-  answer: true
+-  explanation: "Applied ethics domains typically develop in response to novel technological or social challenges that don't fit neatly into traditional ethical categories."
++- question: "On the mechanistic view of neuroscientific explanation, developed by Carl Craver and others, how is a capacity such as spatial memory explained?"
++  type: multiple-choice
++  options:
++    - "By describing components and activities at several levels, from hippocampal circuits to synaptic change, that together produce it"
++    - "By deriving the laws of psychology from the laws of physics through bridge laws"
++    - "By locating the single brain region in which spatial memory is stored"
++    - "By replacing talk of memory with talk of neurons, since memory is a folk concept"
++  answer: 0
++  explanation: "Craver's central example is spatial memory, explained by a hierarchy of mechanisms: the hippocampus and its role in navigation, long-term potentiation at synapses, and molecular processes involving NMDA receptors. Each level is a mechanism whose parts are mechanisms at the level below. This differs from classical reduction by bridge laws, from strict localization, and from eliminativism, since the higher-level capacity remains what is explained."
+ 
+-- question: "What is the relationship between philosophy of neuroscience and foundational ethical theories like utilitarianism and deontology?"
+-  type: short-answer
+-  answer: "Philosophy of Neuroscience applies foundational ethical theories to specific contexts, but also reveals tensions and limitations in those theories when applied to complex real-world scenarios."
+-  explanation: "This relationship is bidirectional: foundational theories guide applied ethics, while applied ethics often reveals problems requiring theoretical refinement."
++- question: "If a type of conscious experience is always accompanied by a specific pattern of neural activity, this correlation by itself shows that the activity causes the experience."
++  type: true-false
++  answer: false
++  explanation: "A correlation fits several relations. The activity might be a prerequisite of the experience, such as general arousal, or a consequence of it, such as preparing to report what was seen, or both might share a common cause. Research on neural correlates of consciousness tries to separate these, for example by comparing trials where the stimulus is the same but awareness differs. Even a causal link would leave open whether the activity explains why the experience feels as it does."
+ 
+-- question: "How do differences in moral frameworks (consequentialist vs. deontological) lead to different conclusions in philosophy of neuroscience?"
++- question: "Explain the explanatory gap between neural activity and conscious experience, and summarize why some philosophers think neuroscience will close it while others do not."
+   type: short-answer
+-  answer: "Consequentialist approaches focus on outcomes and consequences, while deontological approaches emphasize duties and rights. In applied contexts, these frameworks often yield different practical recommendations."
+-  explanation: "Understanding how frameworks diverge in applied settings helps clarify what assumptions drive different ethical conclusions."
++  answer: "Even a full account of which neural processes accompany an experience seems to leave unexplained why those processes are accompanied by experience at all. David Chalmers holds that this hard problem will not yield to functional explanation; Patricia Churchland and Daniel Dennett argue that the sense of a gap reflects current ignorance or confused concepts and will fade as neuroscience explains more."
++  explanation: "Joseph Levine introduced the term explanatory gap, and Chalmers distinguished the hard problem from the easy problems of explaining functions such as discrimination and report. Deflationists reply that once all the functions are explained, nothing further will need explaining. The disagreement is unresolved, and it shapes how researchers interpret findings about neural correlates."
+ ```
+ 
+ ## Explainer
+ 
+-Philosophy of Neuroscience brings together ethical theory and practice in a domain where novel challenges require careful reasoning. Unlike foundational ethics, which establishes abstract principles (utilitarianism, deontology, virtue ethics), applied ethics asks how these principles guide action in specific contexts.
++Your prerequisites on reduction and emergence and on levels of organization asked whether higher-level sciences reduce to lower ones. Neuroscience is where that question becomes most personal, because the higher level is the mind. Philosophy of neuroscience examines how neuroscience explains, what its methods can show, and what it might say about consciousness.
+ 
+-The field emerged because technological change, social complexity, and genuine uncertainty create situations where ethical frameworks don't automatically yield clear answers. For example, traditional ethical theory didn't specifically address questions about genetic modification, autonomous weapons, or algorithm bias—yet these issues demand careful moral reasoning.
++Start with explanation. Patricia Churchland's Neurophilosophy argued that philosophy of mind should be informed by brain science, and Patricia and Paul Churchland defended eliminative materialism: everyday concepts such as belief may be replaced by a mature neuroscience. John Bickle's ruthless reductionism holds that the real explanations of cognition are cellular and molecular. Carl Craver and other mechanists see a different structure. Neuroscience explains a capacity such as spatial memory by a hierarchy of mechanisms, from hippocampal circuits to synaptic potentiation to receptor molecules, and no single level does all the work. On this view the levels are integrated and none is eliminated.
+ 
+-A key challenge in applied ethics is that competing frameworks often yield different practical conclusions. A utilitarian might endorse an action that maximizes overall welfare but harms individuals; a deontologist might reject that same action because it violates individual rights. In real-world contexts, decision-makers must navigate these competing frameworks while under time pressure and uncertainty.
++Methods raise their own questions. Functional MRI measures changes in blood oxygenation, an indirect and delayed sign of neural activity, and reports activation relative to a comparison task. Inferring a mental process from activation, called reverse inference, is only as strong as the region's selectivity, and most regions take part in many functions. Statistical choices matter too: without correction for the many comparisons made across a brain, scans can show apparent activity where there is none. Localization claims face similar limits. Broca's patients linked a region to speech production, but many functions rely on distributed networks, and plasticity lets the brain reorganize after injury.
+ 
+-Most applied ethics also involves institutional, legal, and professional contexts that add layers of complexity. Medical ethics isn't just about what's morally right—it involves legal requirements (like informed consent), professional codes of conduct, and resource constraints. Environmental ethics isn't just about what we owe nature—it involves economic incentives, political institutions, and scientific uncertainty.
++Consciousness is the hardest case. Research on neural correlates of consciousness looks for the minimal neural activity that goes with a given experience, often by holding a stimulus fixed while awareness varies. A correlate is not yet an explanation. Joseph Levine called the remaining puzzle the explanatory gap, and David Chalmers separated the hard problem, why processing is experienced at all, from the easy problems of explaining functions such as report and discrimination. Churchland and Daniel Dennett argue that the gap reflects ignorance or confused concepts. The debate is open.
+ 
+-Finally, applied ethics is inherently reflective. As practitioners grapple with specific cases, they often discover limitations in existing frameworks or generate new insights about fundamental principles. This feedback between practice and theory is what makes applied ethics a driving force in ongoing moral philosophy.
++Philosophers also examine what M. R. Bennett and P. M. S. Hacker call the mereological fallacy: saying that the brain sees or decides when only the whole person does. Finally, neuroethics asks how to use technologies such as deep brain stimulation, brain-computer interfaces and cognitive enhancement, and whether brain data should count as evidence in court.

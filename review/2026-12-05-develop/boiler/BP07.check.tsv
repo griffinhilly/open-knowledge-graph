@@ -1,0 +1,59 @@
+file	part	claims	wrong	action	note
+domains/philosophy/philosophy-of-science/feminist-philosophy-of-science.md	how	3	0	ok	Martin's "The Egg and the Sperm"; Longino, Science as Social Knowledge; Harding's strong objectivity
+domains/philosophy/philosophy-of-science/feminist-philosophy-of-science.md	mis	8	0	ok	Standpoint as achieved, not given by social location; Longino on community-wide shared assumptions
+domains/philosophy/philosophy-of-science/feminist-philosophy-of-science.md	q0	4	0	ok	Key 2 solved. Martin: egg passive and swept along; when newer research showed the egg binding the sperm, writers recast the egg in another stereotyped role (aggressor)
+domains/philosophy/philosophy-of-science/feminist-philosophy-of-science.md	q1	4	0	ok	Key 3 solved; Longino's four norms correct (venues, uptake, public standards, tempered equality)
+domains/philosophy/philosophy-of-science/feminist-philosophy-of-science.md	q2	3	0	ok	True is right: Harding says weak objectivity removes only biases that vary between individuals, not those the whole community shares
+domains/philosophy/philosophy-of-science/feminist-philosophy-of-science.md	q3	3	0	ok	Male-only trial samples as an untested background assumption
+domains/philosophy/philosophy-of-science/feminist-philosophy-of-science.md	ex	16	0	ok	Harding's three-way sort (1986) right; contextual empiricism; Haraway's "god trick of seeing everything from nowhere" is her wording; debate kept open
+domains/philosophy/philosophy-of-science/objectivity-in-science.md	how	4	0	ok	Inductive risk with a toxicology case fits Douglas's own dioxin example; Daston and Galison, Objectivity
+domains/philosophy/philosophy-of-science/objectivity-in-science.md	mis	8	0	ok	Daston and Galison: truth-to-nature, mechanical objectivity, trained judgment; they say new ideals joined older ones
+domains/philosophy/philosophy-of-science/objectivity-in-science.md	q0	4	0	ok	Key 1 solved; probabilities-only reply (Jeffrey) correctly left as a reply, not the conclusion
+domains/philosophy/philosophy-of-science/objectivity-in-science.md	q1	5	0	ok	Key 0 solved; Douglas allows a direct role in problem choice and methods, only an indirect role in assessing evidence
+domains/philosophy/philosophy-of-science/objectivity-in-science.md	q2	2	0	ok	False is unambiguous
+domains/philosophy/philosophy-of-science/objectivity-in-science.md	q3	3	0	ok
+domains/philosophy/philosophy-of-science/objectivity-in-science.md	ex	18	2	fixed	(1) Prerequisite described as showing "which problems get funded, which methods are permitted, how results are framed"; aligned with what the prerequisite's Core Idea says: which questions are worth asking, how data are interpreted, which risks are acceptable. (2) "On most current accounts" overstated; now "many". Rudner 1953, Kuhn's shared values weighed differently, both verified
+domains/philosophy/philosophy-of-science/philosophy-of-biology.md	how	3	0	ok	Gould and Lewontin, "The Spandrels of San Marco"
+domains/philosophy/philosophy-of-science/philosophy-of-biology.md	mis	8	0	ok	Propensity interpretation of fitness; species as lineages or historical individuals
+domains/philosophy/philosophy-of-science/philosophy-of-biology.md	q0	3	0	ok	Key 2 solved; heart pumping vs thumping is the standard selected-effects example
+domains/philosophy/philosophy-of-science/philosophy-of-biology.md	q1	4	0	ok	Key 0 solved; spandrels as architectural byproducts later decorated
+domains/philosophy/philosophy-of-science/philosophy-of-biology.md	q2	2	0	ok	True is right: biological species concept has no grip on obligately asexual organisms
+domains/philosophy/philosophy-of-science/philosophy-of-biology.md	q3	5	0	ok	Dawkins and Williams gene's-eye view; Hull's interactor (1980); Sober and Wilson multilevel selection; bookkeeping debate
+domains/philosophy/philosophy-of-science/philosophy-of-biology.md	ex	18	0	ok	Wright (1973) etiological, developed by Millikan and Neander; Cummins causal role; Ghiselin and Hull species-as-individuals; Mayr BSC; Hull and Kitcher on classical genetics' many-many mapping
+domains/philosophy/philosophy-of-science/philosophy-of-chemistry.md	old:core	1	1	fixed	old:core. Core Idea stated as settled that chemical properties "emerge from but are not reducible to" quantum properties; this is a live debate (Hendry for emergence; others hold reduction in principle). Now "whether chemical properties emerge from quantum properties without being reducible to them"
+domains/philosophy/philosophy-of-science/philosophy-of-chemistry.md	how	3	0	ok	Ethanol and dimethyl ether both C2H6O
+domains/philosophy/philosophy-of-science/philosophy-of-chemistry.md	mis	8	0	ok	Hendry's structural vs energetic bond conceptions; water's H-bond networks and autoionization; Born-Oppenheimer clamping (Woolley's argument)
+domains/philosophy/philosophy-of-science/philosophy-of-chemistry.md	q0	4	0	ok	Key 1 solved; ethanol liquid (bp 78 C), dimethyl ether gas (bp -24 C)
+domains/philosophy/philosophy-of-science/philosophy-of-chemistry.md	q1	6	0	ok	Key 3 solved; isomers share the full Coulomb Hamiltonian; emergence vs hard-to-solve kept as debated
+domains/philosophy/philosophy-of-science/philosophy-of-chemistry.md	q2	3	0	ok	False is unambiguous; Dirac 1929 paraphrase accurate (laws for "the whole of chemistry" known; equations too complicated to solve)
+domains/philosophy/philosophy-of-science/philosophy-of-chemistry.md	q3	5	0	ok	Benzene six equal C-C bonds, delocalized pi electrons; electron-density (QTAIM-style) recovery of bonds noted as a rival view
+domains/philosophy/philosophy-of-science/philosophy-of-chemistry.md	ex	14	0	ok	Prerequisite does use thermodynamics/statistical mechanics as the paradigm case; Hendry for emergence of structure; Scerri on orbital filling order; aromaticity criteria disagree
+domains/philosophy/philosophy-of-science/philosophy-of-climate-science.md	how	3	0	ok
+domains/philosophy/philosophy-of-science/philosophy-of-climate-science.md	mis	9	0	ok	Models not random samples of model space; parameterization and tuning
+domains/philosophy/philosophy-of-science/philosophy-of-climate-science.md	q0	5	0	ok	Key 0 solved
+domains/philosophy/philosophy-of-science/philosophy-of-climate-science.md	q1	4	0	ok	Key 2 solved; "ensembles of opportunity" is the standard term
+domains/philosophy/philosophy-of-science/philosophy-of-climate-science.md	q2	4	0	ok	False is unambiguous
+domains/philosophy/philosophy-of-science/philosophy-of-climate-science.md	q3	3	0	ok	Parker's adequacy-for-purpose view correctly credited
+domains/philosophy/philosophy-of-science/philosophy-of-climate-science.md	ex	17	0	ok	Prerequisite does cover Arrhenius (1896) and Keeling at Mauna Loa (1958); IPCC "very likely" = 90-100%; Winsberg on values in model building; Bayesian dual-use defense left unattributed
+domains/philosophy/philosophy-of-science/philosophy-of-mathematics-advanced.md	old:core	1	1	fixed	old:core. Core Idea called the access problem "Gödel's puzzle of mathematical intuition". The problem is Benacerraf's ("Mathematical Truth", 1973); Gödel's intuition is a Platonist answer. Now "the access problem, usually credited to Benacerraf; Gödel's appeal to mathematical intuition is one proposed answer"
+domains/philosophy/philosophy-of-science/philosophy-of-mathematics-advanced.md	how	4	0	ok	Benacerraf 1965 then 1973; on Zermelo 3 = {2} so 1 is not in 3; on von Neumann 1 is in 3
+domains/philosophy/philosophy-of-science/philosophy-of-mathematics-advanced.md	mis	9	2	fixed	(1) "Field argues that mathematics is useful because" it is conservative: conservativeness explains why math can be used without being true; usefulness also needs that it eases derivations. Now says both. (2) Brouwer's "main departure is logical" overstated for Brouwer, who put mental construction first and whose analysis contradicts classical results; now "best-known departure". First incompleteness theorem conditions correct
+domains/philosophy/philosophy-of-science/philosophy-of-mathematics-advanced.md	q0	5	0	ok	Key 1 solved; Benacerraf did conclude numbers are not objects at all
+domains/philosophy/philosophy-of-science/philosophy-of-mathematics-advanced.md	q1	5	0	ok	Key 3 solved; Science Without Numbers, space-time points and regions; critics on QM extension (Malament) and substantivalism
+domains/philosophy/philosophy-of-science/philosophy-of-mathematics-advanced.md	q2	3	0	ok	False is unambiguous; theorem is relative to each theory
+domains/philosophy/philosophy-of-science/philosophy-of-mathematics-advanced.md	q3	5	0	ok	Field's reliability restatement correctly credited; causal theory of knowledge noted as widely rejected
+domains/philosophy/philosophy-of-science/philosophy-of-mathematics-advanced.md	ex	18	0	ok	Gödel's "something like a perception" of set-theoretic objects paraphrased accurately; Shapiro ante rem, Hellman modal structuralism; second theorem "under mild further conditions"; CH: Gödel not disprovable, Cohen not provable, assuming ZFC consistent; Wigner
+domains/philosophy/philosophy-of-science/philosophy-of-medicine.md	how	4	0	ok	APA board vote December 1973; Canguilhem's health as normative capacity
+domains/philosophy/philosophy-of-science/philosophy-of-medicine.md	mis	8	0	ok	Drapetomania applied to enslaved people who fled; Boorse reference class of age and sex
+domains/philosophy/philosophy-of-science/philosophy-of-medicine.md	q0	3	0	ok	Key 2 solved; Boorse's reference class is "an age group of a sex of a species"
+domains/philosophy/philosophy-of-science/philosophy-of-medicine.md	q1	4	0	ok	Key 1 solved; Wakefield (with Horwitz) on normal sadness and depression criteria
+domains/philosophy/philosophy-of-science/philosophy-of-medicine.md	q2	3	0	ok	False is unambiguous
+domains/philosophy/philosophy-of-science/philosophy-of-medicine.md	q3	3	0	ok	Cartwright 1851 left unnamed as "a physician"; fine
+domains/philosophy/philosophy-of-science/philosophy-of-medicine.md	ex	18	0	ok	Boorse disease vs illness; masturbation diagnosis; Szasz; Barnes's mere-difference view limited to physical disability as she does; Engel's biopsychosocial model and vagueness critique
+domains/philosophy/philosophy-of-science/philosophy-of-neuroscience.md	how	2	0	ok
+domains/philosophy/philosophy-of-science/philosophy-of-neuroscience.md	mis	8	0	ok	BOLD signal; Broca; visual cortex active in early-blind Braille readers (Sadato et al. finding, uncited)
+domains/philosophy/philosophy-of-science/philosophy-of-neuroscience.md	q0	4	0	ok	Key 2 solved; reverse inference and amygdala non-selectivity
+domains/philosophy/philosophy-of-science/philosophy-of-neuroscience.md	q1	3	0	ok	Key 0 solved; Craver's spatial memory hierarchy (hippocampus, LTP, NMDA receptors) matches Explaining the Brain
+domains/philosophy/philosophy-of-science/philosophy-of-neuroscience.md	q2	3	0	ok	False is unambiguous
+domains/philosophy/philosophy-of-science/philosophy-of-neuroscience.md	q3	4	0	ok	Levine's explanatory gap; Chalmers hard and easy problems; Churchland and Dennett as deflationists
+domains/philosophy/philosophy-of-science/philosophy-of-neuroscience.md	ex	17	0	fixed	Clarity only, not an error: "Churchland and Daniel Dennett" was ambiguous after both Churchlands were named; now "Patricia Churchland", matching q3. Neurophilosophy (1986), Bickle's ruthless reductionism, Bennett and Hacker's mereological fallacy all verified
