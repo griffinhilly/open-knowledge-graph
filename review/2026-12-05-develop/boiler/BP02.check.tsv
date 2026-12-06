@@ -1,0 +1,64 @@
+file	part	claims	wrong	action	note
+domains/philosophy/applied-ethics/disability-ethics.md	how	3	0	ok	Barnes, The Minority Body, on mere vs bad difference is right; Feminist Phenomenology title matches prereq.
+domains/philosophy/applied-ethics/disability-ethics.md	mis	7	0	ok	Impairment/disability split (UPIAS lineage) right; disability paradox (better QoL than outsiders predict) is documented; Asch was pro-choice and a critic of selective testing.
+domains/philosophy/applied-ethics/disability-ethics.md	q0	3	0	ok	Solved: key 1 (impairment vs exclusion by steps) is the only social-model answer; explanation agrees.
+domains/philosophy/applied-ethics/disability-ethics.md	q1	3	0	ok	Solved: key 3 (selection signals lives not worth living) is the expressivist objection; Asch's support for abortion rights stated correctly; debate left open.
+domains/philosophy/applied-ethics/disability-ethics.md	q2	3	0	ok	False is unambiguous: statement describes the bad-difference view. Barnes's gay/woman analogy is hers.
+domains/philosophy/applied-ethics/disability-ethics.md	q3	2	0	ok	Model answer sound; Shakespeare's critique of the strong social model correctly attributed.
+domains/philosophy/applied-ethics/disability-ethics.md	ex	14	0	ok	Social model from 1970s British activism (UPIAS) right; ADA reasonable accommodation; Young's Throwing Like a Girl point fits; Shakespeare, Barnes, Asch expressivist objection and "Nothing about us without us" all right; difference/deficit debate left contested.
+domains/philosophy/applied-ethics/distributive-justice-applied.md	how	2	0	ok	Ventilator case and criteria; Distributive Justice and Moral Reasoning and Justification titles match prereqs.
+domains/philosophy/applied-ethics/distributive-justice-applied.md	mis	5	0	ok	Equality-of-what disagreement; difference principle permits inequality benefiting least advantaged; Nozick's minimal state (force, theft, fraud) and target of redistributive tax right; lottery defense (e.g. Broome) stated as some philosophers.
+domains/philosophy/applied-ethics/distributive-justice-applied.md	q0	3	0	ok	Solved: key 2 (lottery) is the only option treating equal claims as equal; younger-patient option correctly called maximizing.
+domains/philosophy/applied-ethics/distributive-justice-applied.md	q1	5	0	ok	Solved: key 0 (Nozick). Taxation of earnings on a par with forced labor is Nozick's; Rawls, sufficientarian and luck-egalitarian distractors each false as stated.
+domains/philosophy/applied-ethics/distributive-justice-applied.md	q2	2	0	ok	True is unambiguous; matches Rawls's difference principle.
+domains/philosophy/applied-ethics/distributive-justice-applied.md	q3	3	0	ok	Both sides given (fair equality of opportunity vs merit/individual treatment); diversity argument correctly placed as benefit-based. Presented as contested.
+domains/philosophy/applied-ethics/distributive-justice-applied.md	ex	14	0	ok	Theory list matches prereq content (Rawls, Nozick, Frankfurt, Cohen); luck egalitarian brute/option split right; COVID-era disability objections to SOFA-type triage scores are real; theories presented as rival, none declared winner.
+domains/philosophy/applied-ethics/end-of-life-ethics.md	how	2	0	ok	Rachels's Smith/Jones cases (NEJM 1975) described correctly.
+domains/philosophy/applied-ethics/end-of-life-ethics.md	mis	7	0	ok	Withholding/withdrawing equivalence is the mainstream view; double effect and palliative opioids; Oregon permits only self-administration (assisted suicide); autonomy debate shown as contested.
+domains/philosophy/applied-ethics/end-of-life-ethics.md	q0	4	0	ok	Solved: key 3; "bare difference between killing and letting die" is Rachels's own formulation; Jones's accidental-drowning detail right; reply from defenders included.
+domains/philosophy/applied-ethics/end-of-life-ethics.md	q1	3	0	ok	Solved: key 1 (intend relief, foresee risk); DDE conditions stated correctly (three of four, none misstated).
+domains/philosophy/applied-ethics/end-of-life-ethics.md	q2	2	0	ok	False is unambiguous.
+domains/philosophy/applied-ethics/end-of-life-ethics.md	q3	2	0	ok	Model answer sound; both frameworks shown usable on either side.
+domains/philosophy/applied-ethics/end-of-life-ethics.md	ex	15	0	ok	Voluntary/non-voluntary/involuntary definitions standard; Rachels cases right; sanctity-of-life view accepting refusal of burdensome treatment right; slippery-slope evidence marked as disputed; euthanasia left contested.
+domains/philosophy/applied-ethics/environmental-ethics-foundations.md	how	2	0	ok	Routley's last man (1973) described correctly; prereq titles match.
+domains/philosophy/applied-ethics/environmental-ethics-foundations.md	mis	4	0	ok	Instrumental arguments can be strong; intrinsic value is defeasible weight; animal vs environmental ethics conflict (Callicott's point) is real.
+domains/philosophy/applied-ethics/environmental-ethics-foundations.md	q0	3	0	ok	Solved: key 0 is the case's point; distractors wrong.
+domains/philosophy/applied-ethics/environmental-ethics-foundations.md	q1	4	0	ok	Solved: key 2 (biocentrism). Stem rules out human use and sentient harm, so sentientist and utilitarian options fail; ecocentrism noted in explanation, not an option.
+domains/philosophy/applied-ethics/environmental-ethics-foundations.md	q2	2	0	ok	True is unambiguous.
+domains/philosophy/applied-ethics/environmental-ethics-foundations.md	q3	3	0	ok	Scope of concern and discounting; philosophers' objection to pure time preference and economists' growth/uncertainty grounds stated right.
+domains/philosophy/applied-ethics/environmental-ethics-foundations.md	ex	12	0	ok	Paul Taylor biocentrism (Respect for Nature) and Leopold land ethic as ecocentrism right; Routley; non-identity puzzle alluded to correctly.
+domains/philosophy/applied-ethics/ethics-of-care-applied.md	how	3	0	ok	Tronto's four phases (caring about, taking care of, care-giving, care-receiving) paraphrased correctly; Virtue Ethics title matches prereq.
+domains/philosophy/applied-ethics/ethics-of-care-applied.md	mis	4	0	ok	Responsiveness vs compliance; Tronto/Held/Kittay do take care ethics into institutions and policy (Held discusses health care and education markets); relational autonomy.
+domains/philosophy/applied-ethics/ethics-of-care-applied.md	q0	3	0	ok	Solved: key 2; Kittay's dependency workers and derivative dependency stated right.
+domains/philosophy/applied-ethics/ethics-of-care-applied.md	q1	3	0	ok	Solved: key 3; distractors each false of care ethics.
+domains/philosophy/applied-ethics/ethics-of-care-applied.md	q2	3	0	ok	False is unambiguous; Slote (virtue-based sentimentalism) vs Held (caring relation, care as practice and value) both right.
+domains/philosophy/applied-ethics/ethics-of-care-applied.md	q3	2	0	ok	Relational autonomy defined right; coercion caveat included.
+domains/philosophy/applied-ethics/ethics-of-care-applied.md	ex	12	0	ok	Fisher and Tronto's maintain/continue/repair definition paraphrased (no quote marks); phase qualities (attentiveness, responsibility, competence, responsiveness); Noddings on schools; Kittay; global care chains; objections presented.
+domains/philosophy/applied-ethics/ethics-of-risk.md	how	2	0	ok	Expected value, maximin, precaution; prereq titles match.
+domains/philosophy/applied-ethics/ethics-of-risk.md	mis	4	0	ok	Rio Principle 15 paraphrased correctly (serious or irreversible damage; lack of full scientific certainty; cost-effective measures); risk vs uncertainty is the Knight/Luce-Raiffa distinction.
+domains/philosophy/applied-ethics/ethics-of-risk.md	q0	3	0	ok	Solved: key 1; Sunstein's Laws of Fear argument (risks on all sides, so strong PP forbids what it requires) stated right.
+domains/philosophy/applied-ethics/ethics-of-risk.md	q1	2	0	ok	Solved: key 0; other options false by stipulation.
+domains/philosophy/applied-ethics/ethics-of-risk.md	q2	2	0	ok	True is unambiguous: 0.001 x 1000 = 1 expected death.
+domains/philosophy/applied-ethics/ethics-of-risk.md	q3	3	0	ok	Rights theory's paralysis problem; Hansson's fair reciprocal risk-exposure response correctly attributed.
+domains/philosophy/applied-ethics/ethics-of-risk.md	ex	13	1	fixed	"The precautionary principle belongs to this family [maximin]" overstated: weak versions such as Rio are not maximin rules. Now: some philosophers read it as a version of maximin for deep uncertainty, though its formulations differ.
+domains/philosophy/applied-ethics/feminist-bioethics.md	how	2	0	ok	Sherwin, No Longer Patient (1992), right; Bioethics: Foundations title matches prereq.
+domains/philosophy/applied-ethics/feminist-bioethics.md	mis	4	0	ok	Scope beyond reproduction; consent shaped by conditions; feminists divided on surrogacy. All real confusions.
+domains/philosophy/applied-ethics/feminist-bioethics.md	q0	3	0	ok	Solved: key 3; zolpidem dose for women lowered (FDA 2013, slower clearance) right.
+domains/philosophy/applied-ethics/feminist-bioethics.md	q1	2	0	ok	Solved: key 2; distractors each misdescribe relational autonomy.
+domains/philosophy/applied-ethics/feminist-bioethics.md	q2	2	0	ok	True is unambiguous; Sherwin's relational approach correctly attributed.
+domains/philosophy/applied-ethics/feminist-bioethics.md	q3	3	0	ok	Model answer sound; pain-dismissal example is documented.
+domains/philosophy/applied-ethics/feminist-bioethics.md	ex	14	0	ok	FDA 1977 guideline excluding women of childbearing potential from early trials after thalidomide; NIH Revitalization Act 1993; Buck v. Bell upheld Virginia's law; field's internal disagreements presented.
+domains/philosophy/applied-ethics/food-ethics-agriculture.md	how	1	0	ok	Meal-tracing method; prereq titles match.
+domains/philosophy/applied-ethics/food-ethics-agriculture.md	mis	5	0	ok	Organic yield gap (more land) and USDA label not covering labor are right; food-justice structural factors.
+domains/philosophy/applied-ethics/food-ethics-agriculture.md	q0	4	0	ok	Solved: key 0; beef's per-kg footprint far above chicken's and many more birds per kg of meat, both right.
+domains/philosophy/applied-ethics/food-ethics-agriculture.md	q1	4	0	ok	Solved: key 1; Singer equal consideration vs Regan subjects-of-a-life rights right; Regan's view rules out more than food use.
+domains/philosophy/applied-ethics/food-ethics-agriculture.md	q2	3	0	ok	False is unambiguous; Kagan's triggering/expected-effect argument (Do I Make a Difference?, 2011) right; debate left open.
+domains/philosophy/applied-ethics/food-ethics-agriculture.md	q3	2	0	ok	Model answer sound; consistency standard.
+domains/philosophy/applied-ethics/food-ethics-agriculture.md	ex	14	0	ok	Singer, Regan, Carson's Silent Spring on pesticides, monoculture, food sovereignty, Kagan all right; inefficacy debate presented with both sides.
+domains/philosophy/applied-ethics/genetic-engineering-ethics.md	how	3	0	ok	Ex vivo editing of blood stem cells for sickle cell is somatic (approved therapy exists); Sandel's The Case Against Perfection and Savulescu's procreative beneficence right.
+domains/philosophy/applied-ethics/genetic-engineering-ethics.md	mis	4	0	ok	Somatic vs germline; historical eugenics coercive and state-run vs liberal proposals; gene drives.
+domains/philosophy/applied-ethics/genetic-engineering-ethics.md	q0	3	0	ok	Solved: key 2; other options false.
+domains/philosophy/applied-ethics/genetic-engineering-ethics.md	q1	4	0	ok	Solved: key 0; Sandel's giftedness, humility/responsibility/solidarity, and his rejection of the consent objection (no one chooses their genes) all right.
+domains/philosophy/applied-ethics/genetic-engineering-ethics.md	q2	2	0	ok	True is unambiguous; matches Savulescu 2001 and the "significant moral reason" wording of later work; disability critique noted.
+domains/philosophy/applied-ethics/genetic-engineering-ethics.md	q3	3	0	ok	Daniels's normal species functioning baseline right; line between therapy and enhancement shown as contested.
+domains/philosophy/applied-ethics/genetic-engineering-ethics.md	ex	16	0	ok	He Jiankui 2018 twins, condemnation and Chinese prison sentence right; Habermas's undivided-authorship argument (The Future of Human Nature) right; liberal eugenics term; enhancement debate left contested.

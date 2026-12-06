@@ -1,0 +1,783 @@
+diff --git a/domains/philosophy/applied-ethics/disability-ethics.md b/domains/philosophy/applied-ethics/disability-ethics.md
+index e3ab7aec4..6746eb3eb 100644
+--- a/domains/philosophy/applied-ethics/disability-ethics.md
++++ b/domains/philosophy/applied-ethics/disability-ethics.md
+@@ -24,49 +24,56 @@ status: validated
+ Disability ethics examines the moral status of disability and obligations toward disabled individuals. The social model views disability as created by societal barriers rather than individual deficits; the medical model treats it as individual deficit requiring treatment. The field addresses accessibility, employment discrimination, the ethics of prenatal and therapeutic interventions, and whether disability is a difference or a deficit.
+ 
+ ## How It's Best Learned
+-Engage with concrete cases and real-world scenarios in this domain. Read primary sources and case studies that illustrate the tensions between ethical frameworks and practical constraints. Discussion with peers working in or affected by the field helps clarify stakes and challenges.
++Start with one case, such as a deaf employee in a job built around spoken meetings, and list what the medical and social models each say should change. Then read Elizabeth Barnes's *The Minority Body* on mere difference versus bad difference. Finally, use the lived-body approach of Feminist Phenomenology to read a first-person account of disability.
+ 
+ ## Common Misconceptions
+-- Applied ethics is just applying pre-existing rules; it actually requires developing new frameworks and refining existing ones.
+-- Applied ethics is merely professional advice; it is genuine philosophical inquiry addressing novel moral problems.
++- The social model denies that impairments are real or ever cause hardship. (It distinguishes impairment, a feature of a person's body or mind, from disability, the disadvantage produced by barriers and exclusion. Many of its defenders accept that some impairments bring pain or limits that no redesign removes.)
++- A disabled person's life must go worse than a nondisabled life, so preventing disability is obviously a benefit. (Many disabled people report a good quality of life, often better than nondisabled observers predict, and whether disability is a bad difference or a mere difference is a live philosophical debate.)
++- Making buildings and jobs accessible is a favor or charity to disabled people. (On the social model, barriers such as steps reflect design choices built around typical bodies, and removing them is a matter of equal access. Laws requiring reasonable accommodation treat it as a duty.)
++- Opposing prenatal selection against disability means opposing abortion rights. (Some disability critics of selective testing, Adrienne Asch among them, supported a right to abortion while objecting to selection based on a single trait.)
+ 
+ ## Questions
+ 
+ ```yaml
+-- question: "Which of the following best characterizes the main tension in Disability Ethics & Social Justice?"
++- question: "A wheelchair user cannot enter a public library because its only entrance has steps. How does the social model of disability describe this situation?"
+   type: multiple-choice
+   options:
+-    - "Balancing individual autonomy with collective welfare"
+-    - "Determining which ethical framework applies in this domain"
+-    - "Navigating between competing moral principles and practical constraints"
+-    - "Establishing universal rules versus context-dependent decisions"
+-  answer: 2
+-  explanation: "Most advanced ethics topics involve navigating competing principles and practical constraints. The correct answer identifies this structural tension."
++    - "The person's impairment is the disability, and the remedy is medical rehabilitation"
++    - "The person has an impairment, but the disability is the exclusion caused by a steps-only entrance"
++    - "The library has no duty to change, because the social model concerns attitudes rather than buildings"
++    - "The exclusion is a private misfortune, and help with access is a matter of charity"
++  answer: 1
++  explanation: "The social model separates impairment, a feature of the person's body, from disability, the disadvantage produced when the environment is built only for typical bodies. Here the barrier is a design choice, so the duty to remove it falls on those who control the building. Locating the problem in the person's body is the medical model, treating access as charity misses the model's claim that exclusion is a matter of justice, and the model covers physical barriers as well as attitudes."
+ 
+-- question: "The field of disability ethics & social justice emerged primarily because existing ethical frameworks proved insufficient for addressing novel dilemmas."
+-  type: true-false
+-  answer: true
+-  explanation: "Applied ethics domains typically develop in response to novel technological or social challenges that don't fit neatly into traditional ethical categories."
++- question: "Adrienne Asch and other disability scholars raised the expressivist objection to prenatal testing. What is its central claim?"
++  type: multiple-choice
++  options:
++    - "Prenatal tests are too unreliable to support any decision about a pregnancy"
++    - "Abortion is wrong in every case, so abortion after testing is wrong as well"
++    - "Parents have a duty to have the healthiest child they can, so prenatal testing should be required by law"
++    - "Selecting against a fetus for one trait can signal that lives with that trait are not worth living"
++  answer: 3
++  explanation: "The expressivist objection concerns the message that selection sends: a single trait comes to stand for a whole future life, and existing disabled people may read the practice as a judgment on their own lives. It does not depend on opposing abortion in general, and Asch herself supported abortion rights. Defenders of testing reply that parents' choices can reflect their own circumstances rather than any verdict on others, and the debate remains open."
+ 
+-- question: "What is the relationship between disability ethics & social justice and foundational ethical theories like utilitarianism and deontology?"
+-  type: short-answer
+-  answer: "Disability Ethics & Social Justice applies foundational ethical theories to specific contexts, but also reveals tensions and limitations in those theories when applied to complex real-world scenarios."
+-  explanation: "This relationship is bidirectional: foundational theories guide applied ethics, while applied ethics often reveals problems requiring theoretical refinement."
++- question: "On the mere-difference view of disability, being disabled is by itself bad for a person, though social prejudice can make it worse."
++  type: true-false
++  answer: false
++  explanation: "That statement describes the bad-difference view. The mere-difference view, defended by Elizabeth Barnes, holds that being disabled is not by itself bad for a person, much as being gay or being a woman is not, even though a disability can bring particular hardships and much of the disadvantage disabled people face comes from social arrangements. Which view is right is a live debate."
+ 
+-- question: "How do differences in moral frameworks (consequentialist vs. deontological) lead to different conclusions in disability ethics & social justice?"
++- question: "How does the distinction between impairment and disability change the question of what a society owes disabled people?"
+   type: short-answer
+-  answer: "Consequentialist approaches focus on outcomes and consequences, while deontological approaches emphasize duties and rights. In applied contexts, these frameworks often yield different practical recommendations."
+-  explanation: "Understanding how frameworks diverge in applied settings helps clarify what assumptions drive different ethical conclusions."
++  answer: "If disability is only an individual deficit, obligations look like cure, treatment or charity. If much of the disadvantage comes from barriers and exclusion, obligations become duties of justice to redesign buildings, workplaces and institutions so that people with impairments have equal access."
++  explanation: "The distinction moves responsibility from the individual body to shared social arrangements. Critics such as Tom Shakespeare note that some impairments bring pain or limits that no redesign removes, so many theorists combine attention to barriers with attention to impairment itself."
+ ```
+ 
+ ## Explainer
+ 
+-Disability Ethics & Social Justice brings together ethical theory and practice in a domain where novel challenges require careful reasoning. Unlike foundational ethics, which establishes abstract principles (utilitarianism, deontology, virtue ethics), applied ethics asks how these principles guide action in specific contexts.
++Introduction to Applied Ethics showed how moral theories are tested against concrete problems. Disability ethics asks two linked questions: what disability is, and what a just society owes disabled people. The answer to the first shapes the answer to the second.
+ 
+-The field emerged because technological change, social complexity, and genuine uncertainty create situations where ethical frameworks don't automatically yield clear answers. For example, traditional ethical theory didn't specifically address questions about genetic modification, autonomous weapons, or algorithm bias—yet these issues demand careful moral reasoning.
++The **medical model** locates disability in the individual. A disability is a deficit of body or mind, and the right response is diagnosis, treatment and, where possible, cure. The **social model**, which grew out of British disability activism in the 1970s, separates two things the medical model runs together. An **impairment** is a feature of a person's body or mind, such as being unable to walk. **Disability** is the disadvantage that follows when buildings, workplaces and institutions are designed only for typical bodies. On this view, a wheelchair user facing a staircase is disabled by the stairs. The duty to respond shifts from the individual to society, and access becomes a matter of justice rather than charity. Legal duties of reasonable accommodation, such as those in the Americans with Disabilities Act, reflect this thinking.
+ 
+-A key challenge in applied ethics is that competing frameworks often yield different practical conclusions. A utilitarian might endorse an action that maximizes overall welfare but harms individuals; a deontologist might reject that same action because it violates individual rights. In real-world contexts, decision-makers must navigate these competing frameworks while under time pressure and uncertainty.
++Feminist Phenomenology supplies a further tool. Iris Marion Young argued that bodily experience is shaped by how a culture treats a body. Disability theorists make a parallel point: much of what is felt as the limit of an impaired body comes from stares, assumptions and environments built for others. Critics, Tom Shakespeare among them, warn that a strict social model can hide real features of impairment, such as chronic pain, that no redesign removes. Many theorists now combine the two models.
+ 
+-Most applied ethics also involves institutional, legal, and professional contexts that add layers of complexity. Medical ethics isn't just about what's morally right—it involves legal requirements (like informed consent), professional codes of conduct, and resource constraints. Environmental ethics isn't just about what we owe nature—it involves economic incentives, political institutions, and scientific uncertainty.
++A second debate asks whether disability is a **difference** or a **deficit**. Elizabeth Barnes defends a mere-difference view: being disabled is not, by itself, bad for a person, much as being gay or being a woman is not, even if it brings particular hardships. The opposing bad-difference view holds that disability makes a life go worse in itself, even in a fully accessible society. Surveys suggest that many disabled people rate their own quality of life much higher than nondisabled people predict, which gives reason to doubt outsiders' judgments.
+ 
+-Finally, applied ethics is inherently reflective. As practitioners grapple with specific cases, they often discover limitations in existing frameworks or generate new insights about fundamental principles. This feedback between practice and theory is what makes applied ethics a driving force in ongoing moral philosophy.
++These positions shape practice. Adrienne Asch argued that selecting against a fetus because of one trait can express the judgment that lives with that trait are not worth living; this is the expressivist objection to prenatal testing. Defenders of testing reply that parents' choices can reflect their own circumstances rather than a verdict on anyone else's life. Debates over quality-of-life measures in medicine and over employment rights turn on the same questions. The disability rights slogan "Nothing about us without us" adds a demand about process: disabled people should have a voice in the decisions that affect them.
+diff --git a/domains/philosophy/applied-ethics/distributive-justice-applied.md b/domains/philosophy/applied-ethics/distributive-justice-applied.md
+index b61080f8a..1954df47f 100644
+--- a/domains/philosophy/applied-ethics/distributive-justice-applied.md
++++ b/domains/philosophy/applied-ethics/distributive-justice-applied.md
+@@ -24,49 +24,56 @@ status: validated
+ Distributive justice in practice addresses how societies should allocate scarce resources—healthcare, education, wealth, opportunity. This requires choosing criteria (need, merit, equality, contribution) and designing institutions that reflect chosen criteria. Applied questions include progressive taxation, universal healthcare, affirmative action, and resource allocation during crises.
+ 
+ ## How It's Best Learned
+-Engage with concrete cases and real-world scenarios in this domain. Read primary sources and case studies that illustrate the tensions between ethical frameworks and practical constraints. Discussion with peers working in or affected by the field helps clarify stakes and challenges.
++Take one allocation problem, such as who gets the last ventilator during a surge, and test each criterion from Distributive Justice against it: a lottery for equality, need, expected benefit, and social contribution. Then move to an institutional case such as progressive taxation, and use the coherence checks from Moral Reasoning and Justification to see whether your verdicts in both cases rest on the same principle.
+ 
+ ## Common Misconceptions
+-- Applied ethics is just applying pre-existing rules; it actually requires developing new frameworks and refining existing ones.
+-- Applied ethics is merely professional advice; it is genuine philosophical inquiry addressing novel moral problems.
++- Equality means giving everyone exactly the same amount of each good. (Egalitarians disagree about what should be equal, such as resources, welfare, opportunity or capabilities, and equal shares of one good can leave people with different needs unequally well off.)
++- Rawls's difference principle demands as much equality as possible. (It permits inequalities that work to the greatest benefit of the least advantaged, so it can prefer an unequal distribution to strict equality.)
++- A libertarian must oppose every tax. (Nozick's entitlement theory accepts a minimal state that protects people against force, theft and fraud; its target is taxation for redistribution.)
++- Using a lottery to allocate a scarce good is a way of dodging moral judgment. (When claimants have equal claims and the good cannot be divided, a lottery gives each an equal chance, which some philosophers defend as the fairest method available.)
+ 
+ ## Questions
+ 
+ ```yaml
+-- question: "Which of the following best characterizes the main tension in Distributive Justice: Applied Questions?"
++- question: "A hospital has one ventilator and two patients with the same medical need and the same short-term prognosis. Which method best respects the view that each has an equal claim to it?"
+   type: multiple-choice
+   options:
+-    - "Balancing individual autonomy with collective welfare"
+-    - "Determining which ethical framework applies in this domain"
+-    - "Navigating between competing moral principles and practical constraints"
+-    - "Establishing universal rules versus context-dependent decisions"
++    - "Give it to the patient with the stronger record of contribution to society"
++    - "Give it to the younger patient, since that is likely to save more life-years"
++    - "Hold a lottery, so that each patient has the same chance of receiving it"
++    - "Give it to the patient whose insurance covers the full cost of treatment"
+   answer: 2
+-  explanation: "Most advanced ethics topics involve navigating competing principles and practical constraints. The correct answer identifies this structural tension."
++  explanation: "When claims are equal and the good cannot be divided, a lottery gives each claimant the same chance, which treats them as equals. Ranking by social contribution appeals to merit, favoring the younger patient applies a maximizing criterion that treats the claims as unequal, and ranking by insurance makes ability to pay decisive. Each of these may be defended on other grounds, but none treats the two claims as equal."
+ 
+-- question: "The field of distributive justice: applied questions emerged primarily because existing ethical frameworks proved insufficient for addressing novel dilemmas."
++- question: "A progressive income tax funds universal healthcare. Which theory of distributive justice raises the strongest objection in principle?"
++  type: multiple-choice
++  options:
++    - "Nozick's entitlement theory, because taxing justly acquired holdings for redistribution violates rights"
++    - "Rawls's justice as fairness, because the difference principle forbids transfers from the better-off"
++    - "Sufficientarianism, because it holds that healthcare should be distributed by merit alone"
++    - "Luck egalitarianism, because it treats all illness as the result of people's own choices"
++  answer: 0
++  explanation: "Nozick holds that holdings acquired and transferred justly belong to their owners, and he compared taxation of earnings for redistribution to forced labor. The difference principle permits, and often supports, transfers that improve the position of the least advantaged. Sufficientarianism aims to bring everyone up to a threshold, such as basic healthcare, rather than to reward merit. Luck egalitarianism treats much illness as brute luck, which it aims to compensate."
++
++- question: "Rawls's difference principle can permit an unequal distribution of income if the inequality leaves the worst-off group better off than it would be under strict equality."
+   type: true-false
+   answer: true
+-  explanation: "Applied ethics domains typically develop in response to novel technological or social challenges that don't fit neatly into traditional ethical categories."
+-
+-- question: "What is the relationship between distributive justice: applied questions and foundational ethical theories like utilitarianism and deontology?"
+-  type: short-answer
+-  answer: "Distributive Justice: Applied Questions applies foundational ethical theories to specific contexts, but also reveals tensions and limitations in those theories when applied to complex real-world scenarios."
+-  explanation: "This relationship is bidirectional: foundational theories guide applied ethics, while applied ethics often reveals problems requiring theoretical refinement."
++  explanation: "The difference principle allows social and economic inequalities when they work to the greatest benefit of the least advantaged. Higher pay that draws people into productive work, for example, can raise the position of the worst-off above what strict equality would give them. Rawls therefore does not demand equal shares as such."
+ 
+-- question: "How do differences in moral frameworks (consequentialist vs. deontological) lead to different conclusions in distributive justice: applied questions?"
++- question: "Affirmative action in university admissions is defended and attacked with different distributive criteria. Name one criterion used on each side and explain it briefly."
+   type: short-answer
+-  answer: "Consequentialist approaches focus on outcomes and consequences, while deontological approaches emphasize duties and rights. In applied contexts, these frameworks often yield different practical recommendations."
+-  explanation: "Understanding how frameworks diverge in applied settings helps clarify what assumptions drive different ethical conclusions."
++  answer: "Supporters appeal to fair equality of opportunity: grades and test scores partly reflect unequal schools and past discrimination, so admissions that ignore this entrench disadvantage. Critics appeal to merit or desert, holding that places should go to the applicants with the strongest records, and to treating applicants as individuals rather than as members of groups."
++  explanation: "The disagreement turns largely on what merit measures and on whether opportunity is already equal before admission. Other arguments, such as the educational value of a diverse student body, appeal to benefit rather than to fairness among applicants."
+ ```
+ 
+ ## Explainer
+ 
+-Distributive Justice: Applied Questions brings together ethical theory and practice in a domain where novel challenges require careful reasoning. Unlike foundational ethics, which establishes abstract principles (utilitarianism, deontology, virtue ethics), applied ethics asks how these principles guide action in specific contexts.
++Distributive Justice laid out the main theories of fair allocation: strict equality, utilitarianism, Rawls's difference principle, libertarian entitlement, sufficientarianism and luck egalitarianism. Applied questions begin where those theories meet real scarcity. Someone must decide who receives the kidney, the school place, the tax credit or the ventilator, and the theories often point in different directions.
+ 
+-The field emerged because technological change, social complexity, and genuine uncertainty create situations where ethical frameworks don't automatically yield clear answers. For example, traditional ethical theory didn't specifically address questions about genetic modification, autonomous weapons, or algorithm bias—yet these issues demand careful moral reasoning.
++A useful first step is to separate the **criteria** a distribution can use. **Equality** gives everyone the same share or the same chance. **Need** directs goods to those who lack them most. **Merit** or desert rewards effort, achievement or contribution. **Efficiency** sends goods where they produce the most benefit. Real institutions mix these. A transplant system may weigh medical urgency, expected benefit and time spent waiting.
+ 
+-A key challenge in applied ethics is that competing frameworks often yield different practical conclusions. A utilitarian might endorse an action that maximizes overall welfare but harms individuals; a deontologist might reject that same action because it violates individual rights. In real-world contexts, decision-makers must navigate these competing frameworks while under time pressure and uncertainty.
++Each theory favors some criteria over others. A utilitarian looks for the allocation that produces the most total well-being, which tends to favor efficiency. A Rawlsian asks how institutions affect the least advantaged, so progressive taxation and public healthcare can be defended as raising their position. A libertarian such as Robert Nozick asks whether holdings were acquired and transferred justly, and treats taxation for redistribution as a violation of people's rights over what they hold. A sufficientarian wants everyone to reach a threshold, such as access to basic healthcare, and cares less about inequality above it. A luck egalitarian separates disadvantages people chose from those due to brute luck, such as a genetic disease, and aims to compensate only the second.
+ 
+-Most applied ethics also involves institutional, legal, and professional contexts that add layers of complexity. Medical ethics isn't just about what's morally right—it involves legal requirements (like informed consent), professional codes of conduct, and resource constraints. Environmental ethics isn't just about what we owe nature—it involves economic incentives, political institutions, and scientific uncertainty.
++Crisis allocation shows the stakes. When a hospital has fewer ventilators than patients, many triage protocols give priority to patients more likely to survive, which seems efficient. Disability advocates have objected that some survival scores count chronic conditions against patients in ways that look like discrimination. When candidates have equal claims, some philosophers argue that a lottery is the fairest method, because it gives each an equal chance. Affirmative action raises a similar conflict in another setting: supporters appeal to fair equality of opportunity and to correcting entrenched disadvantage, while critics appeal to merit and to treating applicants as individuals.
+ 
+-Finally, applied ethics is inherently reflective. As practitioners grapple with specific cases, they often discover limitations in existing frameworks or generate new insights about fundamental principles. This feedback between practice and theory is what makes applied ethics a driving force in ongoing moral philosophy.
++The methods from Moral Reasoning and Justification help here. Test a criterion against several cases and check whether your verdicts cohere. If you favor need in healthcare, ask whether you also favor need in university admissions, and if not, what makes the cases differ. Applied questions also depend on empirical facts: how taxes affect work, what a program costs to run, and who in fact benefits. Two people who share a theory can still disagree about a policy because they disagree about those facts.
+diff --git a/domains/philosophy/applied-ethics/end-of-life-ethics.md b/domains/philosophy/applied-ethics/end-of-life-ethics.md
+index ec4909aa4..ebebcc93e 100644
+--- a/domains/philosophy/applied-ethics/end-of-life-ethics.md
++++ b/domains/philosophy/applied-ethics/end-of-life-ethics.md
+@@ -26,49 +26,58 @@ status: validated
+ End-of-life ethics addresses decisions to withhold, withdraw, or hasten death when individuals face terminal illness or permanent unconsciousness. Central questions include: the distinction between killing and letting die, the role of patient consent, the ethics of physician-assisted death, and how to balance autonomy against the sanctity of life.
+ 
+ ## How It's Best Learned
+-Engage with concrete cases and real-world scenarios in this domain. Read primary sources and case studies that illustrate the tensions between ethical frameworks and practical constraints. Discussion with peers working in or affected by the field helps clarify stakes and challenges.
++Begin with James Rachels's paired cases of Smith, who drowns his young cousin for an inheritance, and Jones, who lets the cousin drown for the same reason. Decide whether the difference between killing and letting die carries moral weight. Then test your answer on a patient's request to stop a ventilator and on a request for a lethal prescription.
+ 
+ ## Common Misconceptions
+-- Applied ethics is just applying pre-existing rules; it actually requires developing new frameworks and refining existing ones.
+-- Applied ethics is merely professional advice; it is genuine philosophical inquiry addressing novel moral problems.
++- Withdrawing a life-sustaining treatment is killing, while never starting it is only letting die. (Most bioethicists treat withholding and withdrawing as morally equivalent, since in both the patient's right to refuse applies and the illness takes its course, even though clinicians often find withdrawal harder.)
++- Giving pain medication that may shorten life is a form of euthanasia. (On the doctrine of double effect, relieving pain with a foreseen but unintended risk of earlier death differs from intending death, and such palliative care is generally accepted even where euthanasia is illegal.)
++- Physician-assisted suicide and euthanasia are the same thing. (In assisted suicide the patient takes the final action, such as swallowing a prescribed drug; in euthanasia the doctor administers it. Some jurisdictions, such as Oregon, permit only the first.)
++- Respect for autonomy settles the debate in favor of assisted death. (Opponents raise concerns about pressure on vulnerable patients, the role of doctors, and whether choices are free when good care is lacking, so autonomy is one value among several in the debate.)
+ 
+ ## Questions
+ 
+ ```yaml
+-- question: "Which of the following best characterizes the main tension in End-of-Life Ethics & Euthanasia?"
++- question: "James Rachels compared Smith, who drowns his young cousin for an inheritance, with Jones, who means to do the same but instead watches the cousin drown by accident without helping. What conclusion did Rachels draw?"
+   type: multiple-choice
+   options:
+-    - "Balancing individual autonomy with collective welfare"
+-    - "Determining which ethical framework applies in this domain"
+-    - "Navigating between competing moral principles and practical constraints"
+-    - "Establishing universal rules versus context-dependent decisions"
+-  answer: 2
+-  explanation: "Most advanced ethics topics involve navigating competing principles and practical constraints. The correct answer identifies this structural tension."
+-
+-- question: "The field of end-of-life ethics & euthanasia emerged primarily because existing ethical frameworks proved insufficient for addressing novel dilemmas."
+-  type: true-false
+-  answer: true
+-  explanation: "Applied ethics domains typically develop in response to novel technological or social challenges that don't fit neatly into traditional ethical categories."
++    - "Jones acted worse than Smith, because failing to help shows a deeper vice"
++    - "Killing is wrong only when the person killed has not consented to it"
++    - "Doctors should never withdraw treatment from a patient who could survive"
++    - "The bare difference between killing and letting die makes no moral difference"
++  answer: 3
++  explanation: "The two cases match in motive and outcome and differ only in whether the agent acts or refrains. Rachels judged Jones no better than Smith and concluded that the distinction between killing and letting die carries no moral weight in itself. He used this to argue that if letting a patient die is sometimes permitted, active euthanasia cannot be ruled out on that ground alone. Defenders of the distinction reply that medical cases differ, since withdrawing treatment lets the disease cause the death."
+ 
+-- question: "What is the relationship between end-of-life ethics & euthanasia and foundational ethical theories like utilitarianism and deontology?"
+-  type: short-answer
+-  answer: "End-of-Life Ethics & Euthanasia applies foundational ethical theories to specific contexts, but also reveals tensions and limitations in those theories when applied to complex real-world scenarios."
+-  explanation: "This relationship is bidirectional: foundational theories guide applied ethics, while applied ethics often reveals problems requiring theoretical refinement."
++- question: "A dying patient receives morphine at the dose needed to control severe pain, with some foreseen risk of shortening life. On the doctrine of double effect, why can this be permitted when a lethal injection is not?"
++  type: multiple-choice
++  options:
++    - "Because the patient consented to the morphine but would not consent to an injection"
++    - "Because the doctor intends pain relief, and the risk of earlier death is foreseen, not intended"
++    - "Because morphine given at clinical doses cannot shorten a patient's life"
++    - "Because relieving pain produces more total well-being than ending the patient's life"
++  answer: 1
++  explanation: "The doctrine of double effect permits an act with a bad side effect when the agent intends only the good effect, the bad effect is not the means to the good, and the good is proportionate to the risk. A lethal injection aims at death as the means of ending suffering, so it fails the test. Consent and total well-being matter in other theories, but the doctrine turns on the difference between intending and foreseeing."
+ 
+-- question: "How do differences in moral frameworks (consequentialist vs. deontological) lead to different conclusions in end-of-life ethics & euthanasia?"
++- question: "Most bioethicists hold that stopping a ventilator that is already in use is morally worse than never starting it."
++  type: true-false
++  answer: false
++  explanation: "Most bioethicists treat withholding and withdrawing life-sustaining treatment as morally equivalent: in both, the patient's right to refuse applies and the underlying illness takes its course. Many clinicians feel that withdrawal is harder, but treating it as worse can discourage trials of treatment that might help, since doctors may fear they could never stop them."
++
++- question: "How would a consequentialist and a virtue ethicist each approach a competent, terminally ill patient's request for help in dying?"
+   type: short-answer
+-  answer: "Consequentialist approaches focus on outcomes and consequences, while deontological approaches emphasize duties and rights. In applied contexts, these frameworks often yield different practical recommendations."
+-  explanation: "Understanding how frameworks diverge in applied settings helps clarify what assumptions drive different ethical conclusions."
++  answer: "A consequentialist weighs outcomes: relief of suffering and respect for the patient's wishes against possible harms such as pressure on vulnerable patients or loss of trust in medicine, often judged at the level of policy. A virtue ethicist asks what a compassionate, honest and wise doctor would do, which some take to permit assistance and others take to require excellent palliative care instead."
++  explanation: "Neither framework fixes a single verdict. Each can be used on either side of the debate, and they differ mainly in what they treat as decisive: results for the consequentialist, the character the act expresses for the virtue ethicist."
+ ```
+ 
+ ## Explainer
+ 
+-End-of-Life Ethics & Euthanasia brings together ethical theory and practice in a domain where novel challenges require careful reasoning. Unlike foundational ethics, which establishes abstract principles (utilitarianism, deontology, virtue ethics), applied ethics asks how these principles guide action in specific contexts.
++Medical Ethics & Patient Autonomy established that a competent patient may refuse treatment, even treatment that would save their life. End-of-life ethics asks how far that principle extends. If a patient may refuse a ventilator, may they also ask a doctor to help them die?
++
++Some distinctions help. **Withholding** treatment means not starting it; **withdrawing** means stopping it once begun. Most bioethicists treat the two as morally equivalent, since both let the underlying illness take its course. **Euthanasia** is the deliberate ending of a life to relieve suffering. It is **voluntary** when the patient requests it, **non-voluntary** when the patient cannot express a wish, as in permanent unconsciousness, and **involuntary** when it is done to a patient who could consent but has not. In **physician-assisted suicide** the doctor provides the means, but the patient takes the final step.
+ 
+-The field emerged because technological change, social complexity, and genuine uncertainty create situations where ethical frameworks don't automatically yield clear answers. For example, traditional ethical theory didn't specifically address questions about genetic modification, autonomous weapons, or algorithm bias—yet these issues demand careful moral reasoning.
++The central debate concerns **killing and letting die**. Traditional medical ethics permits letting a patient die but forbids killing. James Rachels challenged this with paired cases. Smith drowns his young cousin to gain an inheritance. Jones plans to do the same, but when the child slips, hits his head and drowns, Jones watches and does nothing. Rachels argued that Jones is no better than Smith, so the bare difference between acting and refraining carries no moral weight. Defenders of the distinction reply that the cause of death differs: when treatment is withdrawn the disease kills, while a lethal injection makes the doctor the cause.
+ 
+-A key challenge in applied ethics is that competing frameworks often yield different practical conclusions. A utilitarian might endorse an action that maximizes overall welfare but harms individuals; a deontologist might reject that same action because it violates individual rights. In real-world contexts, decision-makers must navigate these competing frameworks while under time pressure and uncertainty.
++The **doctrine of double effect** draws a related line. A doctor may give morphine to control severe pain while foreseeing some risk of earlier death, provided the aim is relief and the risk is proportionate to the benefit. Critics question whether the doctor's intention can carry this much moral weight.
+ 
+-Most applied ethics also involves institutional, legal, and professional contexts that add layers of complexity. Medical ethics isn't just about what's morally right—it involves legal requirements (like informed consent), professional codes of conduct, and resource constraints. Environmental ethics isn't just about what we owe nature—it involves economic incentives, political institutions, and scientific uncertainty.
++Consequentialist Frameworks put the question in terms of outcomes. Assisted death can end suffering that palliative care cannot relieve. A consequentialist must also count possible harms of a policy, such as pressure on elderly, disabled or poor patients to choose death. Whether such harms occur where assisted death is legal is disputed, and each side reads the evidence differently.
+ 
+-Finally, applied ethics is inherently reflective. As practitioners grapple with specific cases, they often discover limitations in existing frameworks or generate new insights about fundamental principles. This feedback between practice and theory is what makes applied ethics a driving force in ongoing moral philosophy.
++Virtue Ethics asks what a compassionate, honest and wise doctor would do. Some answer that compassion can call for helping a patient die. Others hold that a healer's role excludes killing and that the virtuous response is excellent palliative care. Many who defend the **sanctity of life** accept that a patient may refuse burdensome treatment while rejecting any intentional killing. Autonomy, outcomes and character all pull on these cases, and no single principle settles every one.
+diff --git a/domains/philosophy/applied-ethics/environmental-ethics-foundations.md b/domains/philosophy/applied-ethics/environmental-ethics-foundations.md
+index aec3bbec7..c5d348cf5 100644
+--- a/domains/philosophy/applied-ethics/environmental-ethics-foundations.md
++++ b/domains/philosophy/applied-ethics/environmental-ethics-foundations.md
+@@ -24,49 +24,57 @@ status: validated
+ Environmental ethics extends moral consideration beyond humans to the natural world—animals, ecosystems, future generations. It grapples with whether nature has intrinsic value (worthy of moral consideration independent of human use) or merely instrumental value (valuable because it serves human interests), and how to weigh short-term human benefit against long-term ecological stability.
+ 
+ ## How It's Best Learned
+-Engage with concrete cases and real-world scenarios in this domain. Read primary sources and case studies that illustrate the tensions between ethical frameworks and practical constraints. Discussion with peers working in or affected by the field helps clarify stakes and challenges.
++Start with Richard Routley's last man thought experiment, in which the last human alive destroys every remaining plant and animal. If that seems wrong, ask what the wrongness rests on, since no human is harmed. Then sort anthropocentric, sentience-based, life-centered and ecosystem-centered views by what each counts, and test each on one case, such as draining a wetland for farmland.
+ 
+ ## Common Misconceptions
+-- Applied ethics is just applying pre-existing rules; it actually requires developing new frameworks and refining existing ones.
+-- Applied ethics is merely professional advice; it is genuine philosophical inquiry addressing novel moral problems.
++- If nature has only instrumental value, there is little reason to protect it. (Anthropocentric arguments can support strong protection, since ecosystems supply clean water, food, medicine and a stable climate to present and future people; the debate over intrinsic value concerns the grounds for protection more than its strength.)
++- Saying that nature has intrinsic value means it can never be traded off against human needs. (Intrinsic value gives something moral weight of its own, but most theories still allow that weight to be balanced against other values, including human well-being.)
++- Environmental ethics is the same as animal ethics. (Animal ethics usually focuses on individual sentient creatures, while environmental ethics also asks about species, ecosystems and non-sentient life, and holistic views can conflict with animal-centered ones, as when an invasive species is culled.)
+ 
+ ## Questions
+ 
+ ```yaml
+-- question: "Which of the following best characterizes the main tension in Environmental Ethics: Foundations?"
++- question: "In Richard Routley's last man thought experiment, the last human alive destroys every remaining plant and animal. What is the case meant to show?"
+   type: multiple-choice
+   options:
+-    - "Balancing individual autonomy with collective welfare"
+-    - "Determining which ethical framework applies in this domain"
+-    - "Navigating between competing moral principles and practical constraints"
+-    - "Establishing universal rules versus context-dependent decisions"
++    - "That nature has value beyond human use, since the act seems wrong yet harms no human"
++    - "That humans have a duty to reproduce so that someone remains to make use of nature"
++    - "That only sentient animals matter, since plants feel nothing at all when they are destroyed"
++    - "That harms to nature are wrong only when they reduce the welfare of future people"
++  answer: 0
++  explanation: "No human is harmed by the last man's act, because no human will exist afterward. If the act still seems wrong, anthropocentrism, which values nature only through its effects on people, cannot explain why. The case argues for some value in nature beyond human use. It does not argue for a duty to reproduce, and it gives no reason to limit moral concern to sentient beings or to future human welfare."
++
++- question: "A company plans to destroy the last population of a rare moss that has no known use to humans and whose loss would harm no sentient creature. Which view gives the most direct reason to object?"
++  type: multiple-choice
++  options:
++    - "Anthropocentrism, because every species might have some future economic value to people"
++    - "Sentientism, because the moss forms part of the habitat of sentient animals"
++    - "Biocentrism, because each living thing has a good of its own"
++    - "Classical utilitarianism, because destroying the moss lowers the total of pleasure"
+   answer: 2
+-  explanation: "Most advanced ethics topics involve navigating competing principles and practical constraints. The correct answer identifies this structural tension."
++  explanation: "Biocentrism counts every living organism, so the destruction of the moss matters directly. Anthropocentrism can object only indirectly, by speculating about human uses that the case says are unknown. Sentientism and classical utilitarianism count pleasure and pain, and the case states that no sentient creature is harmed. An ecocentric view could also object, on behalf of the species or the ecosystem."
+ 
+-- question: "The field of environmental ethics: foundations emerged primarily because existing ethical frameworks proved insufficient for addressing novel dilemmas."
++- question: "A view that gives nature only instrumental value can still support strong environmental protection."
+   type: true-false
+   answer: true
+-  explanation: "Applied ethics domains typically develop in response to novel technological or social challenges that don't fit neatly into traditional ethical categories."
++  explanation: "Ecosystems supply clean water, food, medicine, flood control and a stable climate to present and future people, so an anthropocentric view can justify protecting them strongly. The debate over intrinsic value concerns the grounds of protection and the cases where human and ecological interests diverge."
+ 
+-- question: "What is the relationship between environmental ethics: foundations and foundational ethical theories like utilitarianism and deontology?"
++- question: "When a consequentialist weighs short-term human benefit against long-term ecological stability, which two choices most shape the result?"
+   type: short-answer
+-  answer: "Environmental Ethics: Foundations applies foundational ethical theories to specific contexts, but also reveals tensions and limitations in those theories when applied to complex real-world scenarios."
+-  explanation: "This relationship is bidirectional: foundational theories guide applied ethics, while applied ethics often reveals problems requiring theoretical refinement."
+-
+-- question: "How do differences in moral frameworks (consequentialist vs. deontological) lead to different conclusions in environmental ethics: foundations?"
+-  type: short-answer
+-  answer: "Consequentialist approaches focus on outcomes and consequences, while deontological approaches emphasize duties and rights. In applied contexts, these frameworks often yield different practical recommendations."
+-  explanation: "Understanding how frameworks diverge in applied settings helps clarify what assumptions drive different ethical conclusions."
++  answer: "First, whose welfare counts: humans only, all sentient beings, or more. Second, whether and how far future effects are discounted. A high discount rate makes long-term ecological damage count for little, while giving future harms equal weight makes it count heavily."
++  explanation: "Consequentialism alone does not settle environmental questions, because the scope of moral concern and the treatment of time are separate decisions. Many philosophers argue that the mere date of a harm should not reduce its weight, while economists often discount for uncertainty and for expected growth in wealth."
+ ```
+ 
+ ## Explainer
+ 
+-Environmental Ethics: Foundations brings together ethical theory and practice in a domain where novel challenges require careful reasoning. Unlike foundational ethics, which establishes abstract principles (utilitarianism, deontology, virtue ethics), applied ethics asks how these principles guide action in specific contexts.
++Introduction to Applied Ethics showed how moral theories are brought to concrete problems. Environmental ethics begins with a prior question: who or what counts morally? Most traditional theories were built around human beings, and environmental ethics asks whether that focus is justified.
++
++The organizing distinction is between **instrumental value**, value as a means to something else, and **intrinsic value**, value in itself. A forest has instrumental value as timber, as a water filter and as a place for recreation. The question is whether it also matters for its own sake.
+ 
+-The field emerged because technological change, social complexity, and genuine uncertainty create situations where ethical frameworks don't automatically yield clear answers. For example, traditional ethical theory didn't specifically address questions about genetic modification, autonomous weapons, or algorithm bias—yet these issues demand careful moral reasoning.
++Views differ in how wide a circle of moral concern they draw. **Anthropocentrism** counts only humans, so nature matters through its effects on people. This can still support strong protection, since present and future people depend on stable ecosystems. **Sentientism** counts every creature that can feel pleasure and pain. **Biocentrism** counts every living thing, on the grounds that each organism has a good of its own; Paul Taylor developed a well-known version. **Ecocentrism** counts wholes such as species and ecosystems, as in Aldo Leopold's land ethic.
+ 
+-A key challenge in applied ethics is that competing frameworks often yield different practical conclusions. A utilitarian might endorse an action that maximizes overall welfare but harms individuals; a deontologist might reject that same action because it violates individual rights. In real-world contexts, decision-makers must navigate these competing frameworks while under time pressure and uncertainty.
++Richard Routley's "last man" thought experiment tests anthropocentrism. Imagine that the last human alive sets out to destroy every remaining plant and animal. No human is harmed. If the act still seems wrong, its wrongness must rest on something other than human interests.
+ 
+-Most applied ethics also involves institutional, legal, and professional contexts that add layers of complexity. Medical ethics isn't just about what's morally right—it involves legal requirements (like informed consent), professional codes of conduct, and resource constraints. Environmental ethics isn't just about what we owe nature—it involves economic incentives, political institutions, and scientific uncertainty.
++Consequentialist Frameworks enter in two ways. First, a consequentialist must decide whose welfare counts. Classical utilitarianism counts sentient beings, so it can condemn cruelty to animals but struggles to explain what is lost when a non-sentient species disappears. Second, many environmental harms arrive slowly. Soil erosion, species loss and climate change impose costs decades or centuries later. Economists often apply a **discount rate** that gives future costs less weight. Many philosophers object that a harm is no less bad for coming later, though discounting for uncertainty or for future wealth is easier to defend.
+ 
+-Finally, applied ethics is inherently reflective. As practitioners grapple with specific cases, they often discover limitations in existing frameworks or generate new insights about fundamental principles. This feedback between practice and theory is what makes applied ethics a driving force in ongoing moral philosophy.
++Wider circles bring new conflicts. A holistic view may support culling an invasive species to protect an ecosystem, while an animal-centered view counts each animal killed as a serious wrong. Future generations raise further puzzles, since our choices affect which people will exist at all. No single theory settles these tensions. The task is to make clear what one counts, why, and how one weighs short-term human benefit against long-term ecological stability.
+diff --git a/domains/philosophy/applied-ethics/ethics-of-care-applied.md b/domains/philosophy/applied-ethics/ethics-of-care-applied.md
+index 0de0a55ff..b6f52d041 100644
+--- a/domains/philosophy/applied-ethics/ethics-of-care-applied.md
++++ b/domains/philosophy/applied-ethics/ethics-of-care-applied.md
+@@ -24,49 +24,57 @@ status: validated
+ Care ethics emphasizes relationships, interdependence, and responsiveness to context rather than abstract universal principles. Applied to healthcare, education, and social policy, care ethics prioritizes attending to the needs and voices of particular others. It challenges the autonomy-centered framework of liberal ethics and highlights the ethics of dependency, vulnerability, and maintenance work.
+ 
+ ## How It's Best Learned
+-Engage with concrete cases and real-world scenarios in this domain. Read primary sources and case studies that illustrate the tensions between ethical frameworks and practical constraints. Discussion with peers working in or affected by the field helps clarify stakes and challenges.
++Start with Joan Tronto's phases of care: noticing a need, taking responsibility for it, doing the care work, and checking how it is received. Trace them through one case, such as discharging a frail patient to an exhausted family carer. Then compare with Virtue Ethics: is care a trait of a good person, or a relationship and a practice?
+ 
+ ## Common Misconceptions
+-- Applied ethics is just applying pre-existing rules; it actually requires developing new frameworks and refining existing ones.
+-- Applied ethics is merely professional advice; it is genuine philosophical inquiry addressing novel moral problems.
++- Care ethics tells caregivers to give the cared-for person whatever they want. (Care ethicists distinguish responsiveness from compliance: good care attends to real needs, and the carer's own needs also make moral claims.)
++- Care ethics applies only to private family life. (Joan Tronto, Virginia Held and Eva Kittay apply it to health systems, schools and social policy, asking how societies organize and support care work.)
++- Care ethics rejects autonomy. (Many care ethicists defend relational autonomy, which treats self-direction as something developed and sustained through relationships.)
+ 
+ ## Questions
+ 
+ ```yaml
+-- question: "Which of the following best characterizes the main tension in Ethics of Care in Practice?"
++- question: "A society expects family members to care full-time for disabled relatives without pay, training or respite. Which claim, associated with Eva Kittay, best expresses the care ethics objection?"
+   type: multiple-choice
+   options:
+-    - "Balancing individual autonomy with collective welfare"
+-    - "Determining which ethical framework applies in this domain"
+-    - "Navigating between competing moral principles and practical constraints"
+-    - "Establishing universal rules versus context-dependent decisions"
++    - "Dependents have a duty to repay their carers once they are able to"
++    - "Care work should go to whichever relative has the most free time"
++    - "Carers become dependent in turn, and the wider society owes them support"
++    - "Carers should stay emotionally detached so that their judgment is not biased"
+   answer: 2
+-  explanation: "Most advanced ethics topics involve navigating competing principles and practical constraints. The correct answer identifies this structural tension."
++  explanation: "Kittay argues that people who care for dependents, whom she calls dependency workers, take on a dependency of their own, because care work limits their ability to earn and to look after their own interests. A just society must therefore support carers as well as those they care for. Repayment by dependents is often impossible, assigning care by free time ignores the injustice, and detachment conflicts with the responsiveness that care ethics values."
+ 
+-- question: "The field of ethics of care in practice emerged primarily because existing ethical frameworks proved insufficient for addressing novel dilemmas."
+-  type: true-false
+-  answer: true
+-  explanation: "Applied ethics domains typically develop in response to novel technological or social challenges that don't fit neatly into traditional ethical categories."
++- question: "How does care ethics challenge the standard liberal picture of the moral agent?"
++  type: multiple-choice
++  options:
++    - "It denies that people have any moral rights against one another"
++    - "It holds that moral agents should follow emotion and set reason aside"
++    - "It argues that only women can be good caregivers"
++    - "It treats people as interdependent, not as independent equals who choose their ties"
++  answer: 3
++  explanation: "The liberal picture often starts from independent adults who enter relationships by choice. Care ethics points out that everyone begins life dependent and that many important relationships are unchosen and unequal, so moral theory should start from interdependence. Care ethicists do not reject rights wholesale, they treat emotion as part of moral understanding rather than a replacement for reasoning, and they hold that anyone can care."
+ 
+-- question: "What is the relationship between ethics of care in practice and foundational ethical theories like utilitarianism and deontology?"
+-  type: short-answer
+-  answer: "Ethics of Care in Practice applies foundational ethical theories to specific contexts, but also reveals tensions and limitations in those theories when applied to complex real-world scenarios."
+-  explanation: "This relationship is bidirectional: foundational theories guide applied ethics, while applied ethics often reveals problems requiring theoretical refinement."
++- question: "Care ethicists agree that care ethics is a branch of virtue ethics in which care is one virtue among others."
++  type: true-false
++  answer: false
++  explanation: "There is no such agreement. Michael Slote develops care ethics within a virtue-based, sentimentalist framework, while Virginia Held argues that care ethics takes the caring relation, rather than the individual's character, as its focus, and treats care as a practice as well as a value. How the two traditions relate remains debated."
+ 
+-- question: "How do differences in moral frameworks (consequentialist vs. deontological) lead to different conclusions in ethics of care in practice?"
++- question: "What is relational autonomy, and how might it change the way a clinician approaches a patient who wants family involved in a treatment decision?"
+   type: short-answer
+-  answer: "Consequentialist approaches focus on outcomes and consequences, while deontological approaches emphasize duties and rights. In applied contexts, these frameworks often yield different practical recommendations."
+-  explanation: "Understanding how frameworks diverge in applied settings helps clarify what assumptions drive different ethical conclusions."
++  answer: "Relational autonomy is the view that people develop and exercise self-direction through relationships and social conditions. A clinician who holds it would not treat family involvement as a threat to autonomy by default, but would support the patient in deciding with people they trust while checking that the patient is not being pressured."
++  explanation: "Standard models often picture the autonomous patient as deciding alone. Care ethics and feminist bioethics argue that this picture is unrealistic and can isolate patients, while still recognizing that relationships can also be coercive."
+ ```
+ 
+ ## Explainer
+ 
+-Ethics of Care in Practice brings together ethical theory and practice in a domain where novel challenges require careful reasoning. Unlike foundational ethics, which establishes abstract principles (utilitarianism, deontology, virtue ethics), applied ethics asks how these principles guide action in specific contexts.
++Virtue Ethics showed that moral life involves character and context as well as rules. Feminist Bioethics & Gender showed that standard bioethics often pictures the patient as an isolated, rational chooser and leaves out bodies, emotions and power. Care ethics builds on both lessons. It starts from the fact that every person depends on others in infancy, and most do again in illness, disability or old age.
++
++The liberal picture of moral and political life often treats people as independent equals who enter relationships by choice. Care ethicists reply that many of our most important relationships are unchosen and unequal, such as those between parent and child or nurse and patient. Joan Tronto and Berenice Fisher described care broadly, as the whole range of activity by which people maintain and repair the world they live in. Tronto divided caring into phases: noticing a need, taking responsibility for meeting it, doing the care work, and attending to how the care is received. Each phase calls for its own quality, such as attentiveness or competence.
+ 
+-The field emerged because technological change, social complexity, and genuine uncertainty create situations where ethical frameworks don't automatically yield clear answers. For example, traditional ethical theory didn't specifically address questions about genetic modification, autonomous weapons, or algorithm bias—yet these issues demand careful moral reasoning.
++In **healthcare**, care ethics questions models in which the clinician's main task is to present options and record a choice. Many care ethicists defend **relational autonomy**, the view that people form and exercise self-direction through their relationships. On this view, a patient who wants to decide together with family is no less autonomous for doing so.
+ 
+-A key challenge in applied ethics is that competing frameworks often yield different practical conclusions. A utilitarian might endorse an action that maximizes overall welfare but harms individuals; a deontologist might reject that same action because it violates individual rights. In real-world contexts, decision-makers must navigate these competing frameworks while under time pressure and uncertainty.
++In **education**, Nel Noddings argued that schools should treat caring relations between teachers and students as a central aim, rather than a by-product of instruction.
+ 
+-Most applied ethics also involves institutional, legal, and professional contexts that add layers of complexity. Medical ethics isn't just about what's morally right—it involves legal requirements (like informed consent), professional codes of conduct, and resource constraints. Environmental ethics isn't just about what we owe nature—it involves economic incentives, political institutions, and scientific uncertainty.
++In **social policy**, Eva Kittay argued that people who care for dependents, whom she called dependency workers, become dependent in turn, because care work limits their ability to earn and compete. A just society therefore owes support to carers as well as to those they care for. Care ethicists also note that much care work is unpaid or low-paid and falls disproportionately on women, and that much paid care work is done by migrant women working far from their own families.
+ 
+-Finally, applied ethics is inherently reflective. As practitioners grapple with specific cases, they often discover limitations in existing frameworks or generate new insights about fundamental principles. This feedback between practice and theory is what makes applied ethics a driving force in ongoing moral philosophy.
++Care ethics faces objections. Critics ask how it handles obligations to strangers and distant people, since its central cases are close relationships. Some worry that it can idealize self-sacrifice by carers, a concern many care ethicists share. Others ask whether it is a complete moral theory or a correction to existing ones, and whether care is best understood as a virtue, as Virtue Ethics would suggest, or as a practice and a relationship. Its defenders reply that a society planned around independent adults will keep failing those, dependent or caregiving, whose lives do not fit that model.
+diff --git a/domains/philosophy/applied-ethics/ethics-of-risk.md b/domains/philosophy/applied-ethics/ethics-of-risk.md
+index b677ea5af..ee861bf54 100644
+--- a/domains/philosophy/applied-ethics/ethics-of-risk.md
++++ b/domains/philosophy/applied-ethics/ethics-of-risk.md
+@@ -24,49 +24,57 @@ status: validated
+ Risk ethics examines moral obligations when outcomes are uncertain. The precautionary principle suggests we should avoid actions with potentially catastrophic consequences even if unlikely. But extreme precaution would paralyze action. The field addresses how to allocate risks fairly (who bears the risk?), acceptable risk levels, and how uncertainty should shape decision-making.
+ 
+ ## How It's Best Learned
+-Engage with concrete cases and real-world scenarios in this domain. Read primary sources and case studies that illustrate the tensions between ethical frameworks and practical constraints. Discussion with peers working in or affected by the field helps clarify stakes and challenges.
++Take one decision, such as whether to approve a pesticide with a small chance of serious harm, and work it three ways: expected value from Consequentialist Frameworks, a worst-case (maximin) rule, and a precautionary rule. Then ask who bears the risk, who gains, and whether those exposed consented. Note where the methods agree and where they split.
+ 
+ ## Common Misconceptions
+-- Applied ethics is just applying pre-existing rules; it actually requires developing new frameworks and refining existing ones.
+-- Applied ethics is merely professional advice; it is genuine philosophical inquiry addressing novel moral problems.
++- The precautionary principle means banning anything that might cause harm. (Strong versions read that way, but weaker versions, such as the one in the 1992 Rio Declaration, say only that lack of full scientific certainty should not be a reason to postpone cost-effective measures against serious or irreversible damage.)
++- If the expected harm of an activity is small, imposing it on others raises no moral issue. (A small risk can still be unfair if it falls on people who did not consent and receive none of the benefits; who bears a risk matters as well as its size.)
++- Risk and uncertainty mean the same thing. (In decision theory, risk means the probabilities of outcomes are known, as with a fair die, while uncertainty means they are not; expected-value reasoning works most cleanly under risk.)
+ 
+ ## Questions
+ 
+ ```yaml
+-- question: "Which of the following best characterizes the main tension in Ethics of Risk & Uncertainty?"
++- question: "Critics such as Cass Sunstein argue that a strong precautionary principle defeats itself. What is the basis of this objection?"
+   type: multiple-choice
+   options:
+-    - "Balancing individual autonomy with collective welfare"
+-    - "Determining which ethical framework applies in this domain"
+-    - "Navigating between competing moral principles and practical constraints"
+-    - "Establishing universal rules versus context-dependent decisions"
+-  answer: 2
+-  explanation: "Most advanced ethics topics involve navigating competing principles and practical constraints. The correct answer identifies this structural tension."
+-
+-- question: "The field of ethics of risk & uncertainty emerged primarily because existing ethical frameworks proved insufficient for addressing novel dilemmas."
++    - "Scientists can always estimate the probabilities of harm precisely, so precaution is never needed"
++    - "Every option carries risks, so blocking one action can create harms the principle also forbids"
++    - "The principle applies only to environmental harms, so it cannot guide decisions about public health"
++    - "The principle conflicts with the right of firms to sell any product that buyers want"
++  answer: 1
++  explanation: "Strong precaution says to avoid actions that might cause serious harm. But refusing or delaying an action is also a choice with risks: delaying a new drug guards against its side effects while costing the lives it would have saved. If every option carries possible serious harm, a strong principle forbids all of them. Weaker versions avoid this by asking only that uncertainty not be used as a reason to delay reasonable protective measures."
++
++- question: "Two plans have the same expected number of deaths. Plan A spreads a small risk across the whole population; Plan B places a larger risk on one neighborhood that gains nothing from the project. Why might Plan B be worse?"
++  type: multiple-choice
++  options:
++    - "Because B places the burden on people who gain nothing and never agreed to it"
++    - "Because expected-value reasoning always favors the plan that spreads a risk most evenly"
++    - "Because a risk spread thinly over more people is always smaller in total"
++    - "Because a concentrated risk always has a higher expected number of deaths than a spread one"
++  answer: 0
++  explanation: "By stipulation the expected harm is equal, so expected-value reasoning alone is indifferent between the plans, and neither has a larger expected toll. The difference lies in distribution and consent: Plan B concentrates the burden on people who receive none of the benefits and had no say. Many accounts of fair risk imposition treat that as a separate wrong."
++
++- question: "On expected-value reasoning, a one-in-a-thousand chance of causing 1,000 deaths counts the same as causing one death for certain."
+   type: true-false
+   answer: true
+-  explanation: "Applied ethics domains typically develop in response to novel technological or social challenges that don't fit neatly into traditional ethical categories."
++  explanation: "Expected value multiplies each outcome by its probability, so a 1-in-1,000 chance of 1,000 deaths gives one expected death, the same as one certain death. Many people think this misses something, because catastrophic and irreversible outcomes seem to deserve extra weight. That worry motivates maximin and precautionary approaches."
+ 
+-- question: "What is the relationship between ethics of risk & uncertainty and foundational ethical theories like utilitarianism and deontology?"
++- question: "Why do rights-based theories have trouble with risk, and how might they respond?"
+   type: short-answer
+-  answer: "Ethics of Risk & Uncertainty applies foundational ethical theories to specific contexts, but also reveals tensions and limitations in those theories when applied to complex real-world scenarios."
+-  explanation: "This relationship is bidirectional: foundational theories guide applied ethics, while applied ethics often reveals problems requiring theoretical refinement."
+-
+-- question: "How do differences in moral frameworks (consequentialist vs. deontological) lead to different conclusions in ethics of risk & uncertainty?"
+-  type: short-answer
+-  answer: "Consequentialist approaches focus on outcomes and consequences, while deontological approaches emphasize duties and rights. In applied contexts, these frameworks often yield different practical recommendations."
+-  explanation: "Understanding how frameworks diverge in applied settings helps clarify what assumptions drive different ethical conclusions."
++  answer: "If each person has a right not to be harmed, it seems to follow that they have a right not to be put at risk of harm. Since nearly every action, such as driving, imposes some risk on others, this would forbid almost everything. Common responses allow risks that belong to a fair system of mutual benefit, or that come with consent or compensation."
++  explanation: "The problem shows that rights theories need an account of which risk impositions are acceptable, a question Sven Ove Hansson and others have discussed at length. The responses draw on fairness and reciprocity: ordinary traffic is acceptable partly because each driver both imposes and bears similar risks and shares in the benefits."
+ ```
+ 
+ ## Explainer
+ 
+-Ethics of Risk & Uncertainty brings together ethical theory and practice in a domain where novel challenges require careful reasoning. Unlike foundational ethics, which establishes abstract principles (utilitarianism, deontology, virtue ethics), applied ethics asks how these principles guide action in specific contexts.
++Consequentialist Frameworks evaluate actions by their outcomes. Most real decisions, though, are made before outcomes are known. Building a dam, approving a drug and driving to work each carry some chance of harm. The ethics of risk asks what we owe one another when we cannot be sure what our actions will do.
++
++Decision theory separates **risk**, where the probabilities of outcomes are known, from **uncertainty**, where they are not. Under risk, a consequentialist can compute **expected value**: multiply the value of each outcome by its probability and add the results. A one-in-a-million chance of a death then counts for far less than a one-in-ten chance.
+ 
+-The field emerged because technological change, social complexity, and genuine uncertainty create situations where ethical frameworks don't automatically yield clear answers. For example, traditional ethical theory didn't specifically address questions about genetic modification, autonomous weapons, or algorithm bias—yet these issues demand careful moral reasoning.
++Expected value has limits. It treats a small chance of catastrophe the same as a certain small loss of equal expected size, yet many people think catastrophic and irreversible outcomes deserve extra weight. Under deep uncertainty there may be no reliable probabilities to multiply. One alternative is **maximin**: choose the option whose worst outcome is least bad. The **precautionary principle** belongs to this family. Strong versions forbid actions that might cause serious harm until they are shown to be safe. Critics such as Cass Sunstein argue that strong precaution defeats itself, because risks lie on every side: delaying a new drug guards against its side effects but costs the lives it would have saved. Weaker versions say only that a lack of full scientific certainty should not be a reason to delay reasonable measures against serious or irreversible harm.
+ 
+-A key challenge in applied ethics is that competing frameworks often yield different practical conclusions. A utilitarian might endorse an action that maximizes overall welfare but harms individuals; a deontologist might reject that same action because it violates individual rights. In real-world contexts, decision-makers must navigate these competing frameworks while under time pressure and uncertainty.
++Outcomes alone also miss questions of **distribution and consent**. A chemical plant may impose a tiny expected harm, but if that harm falls on a poor neighborhood that receives none of the benefits, many judge it unfair. Risks that people take on voluntarily, such as rock climbing, are usually judged differently from risks imposed on them.
+ 
+-Most applied ethics also involves institutional, legal, and professional contexts that add layers of complexity. Medical ethics isn't just about what's morally right—it involves legal requirements (like informed consent), professional codes of conduct, and resource constraints. Environmental ethics isn't just about what we owe nature—it involves economic incentives, political institutions, and scientific uncertainty.
++Rights-based theories face their own problem. If each person has a right not to be harmed, do they also have a right not to be put at risk? If so, nearly every action, including driving, violates someone's rights. Common responses allow risks that belong to a fair system of mutual benefit, or that come with consent or compensation.
+ 
+-Finally, applied ethics is inherently reflective. As practitioners grapple with specific cases, they often discover limitations in existing frameworks or generate new insights about fundamental principles. This feedback between practice and theory is what makes applied ethics a driving force in ongoing moral philosophy.
++The methods of Moral Reasoning and Justification help here. Test a proposed rule for acceptable risk against cases such as vaccines, nuclear power and traffic, and check whether your verdicts stay consistent. Much of the field is a search for principles that neither ignore small risks nor forbid all action.
+diff --git a/domains/philosophy/applied-ethics/feminist-bioethics.md b/domains/philosophy/applied-ethics/feminist-bioethics.md
+index d8c35daed..ae08a071f 100644
+--- a/domains/philosophy/applied-ethics/feminist-bioethics.md
++++ b/domains/philosophy/applied-ethics/feminist-bioethics.md
+@@ -22,49 +22,57 @@ status: validated
+ Feminist bioethics brings gender analysis to medical and biological ethics. It critiques how bioethics frameworks abstract away embodiment, emotion, and social context. Concerns include reproductive coercion, gendered medical research gaps (women historically excluded from clinical trials), and how power shapes consent and autonomy.
+ 
+ ## How It's Best Learned
+-Engage with concrete cases and real-world scenarios in this domain. Read primary sources and case studies that illustrate the tensions between ethical frameworks and practical constraints. Discussion with peers working in or affected by the field helps clarify stakes and challenges.
++Start from a case of the kind studied in Bioethics: Foundations, such as consent to sterilization, and ask what a four-principles analysis leaves out: who holds power in the room, what options the patient really has, and whose bodies the evidence came from. Then read Susan Sherwin's *No Longer Patient* on how oppression shapes health care.
+ 
+ ## Common Misconceptions
+-- Applied ethics is just applying pre-existing rules; it actually requires developing new frameworks and refining existing ones.
+-- Applied ethics is merely professional advice; it is genuine philosophical inquiry addressing novel moral problems.
++- Feminist bioethics is only about reproduction. (Reproduction is a major topic, but the field also examines research design, the doctor-patient relationship, care work, disability, aging, and how race and class interact with gender in health care.)
++- If a woman signs a consent form, her choice is fully autonomous and the ethical question is settled. (Feminist bioethicists argue that consent can be shaped by economic pressure, family power or a lack of options, and many defend relational accounts of autonomy that examine those conditions.)
++- Feminist bioethicists all take the same side on issues such as surrogacy or prenatal sex selection. (Feminists disagree sharply: some see commercial surrogacy as exploiting women's bodies, while others defend it as an exercise of women's reproductive choice.)
+ 
+ ## Questions
+ 
+ ```yaml
+-- question: "Which of the following best characterizes the main tension in Feminist Bioethics & Gender?"
++- question: "A drug is tested mainly in men and is later found to need a lower dose for women. Which point from feminist bioethics does this case best illustrate?"
+   type: multiple-choice
+   options:
+-    - "Balancing individual autonomy with collective welfare"
+-    - "Determining which ethical framework applies in this domain"
+-    - "Navigating between competing moral principles and practical constraints"
+-    - "Establishing universal rules versus context-dependent decisions"
++    - "Women's decisions to stay out of trials should be respected as autonomous choices"
++    - "Sex differences in drug response are usually too small to change clinical practice"
++    - "The ethics of research depends only on whether each participant gave informed consent"
++    - "Leaving women out of research moves the risk from the trial to ordinary prescribing"
++  answer: 3
++  explanation: "When women are underrepresented in trials, doctors have less evidence about how a drug acts in women's bodies, so the risk appears later in ordinary prescribing, where it is less closely watched. The sleep drug zolpidem is an example: its recommended dose for women was lowered after evidence that women clear it more slowly. The case shows that who is included in research raises a question of justice as well as of consent."
++
++- question: "What does a relational account of autonomy add to the standard bioethics account of respect for autonomy?"
++  type: multiple-choice
++  options:
++    - "It hands the patient's decision to the family, who then decide together as a group"
++    - "It ranks autonomy below beneficence whenever the two conflict in a medical decision"
++    - "It asks whether a person's social conditions leave them real options to choose among"
++    - "It holds that only people without close personal ties can be fully autonomous"
+   answer: 2
+-  explanation: "Most advanced ethics topics involve navigating competing principles and practical constraints. The correct answer identifies this structural tension."
++  explanation: "Relational autonomy holds that self-direction is developed and exercised within relationships and social conditions. Respecting it means asking whether a patient had real options, information and freedom from pressure, as well as whether they signed a form. It does not hand decisions to families, rank autonomy below beneficence, or treat close ties as a threat to autonomy."
+ 
+-- question: "The field of feminist bioethics & gender emerged primarily because existing ethical frameworks proved insufficient for addressing novel dilemmas."
++- question: "Feminist bioethicists argue that a choice can be formally voluntary and still be shaped by oppressive conditions that limit a person's real options."
+   type: true-false
+   answer: true
+-  explanation: "Applied ethics domains typically develop in response to novel technological or social challenges that don't fit neatly into traditional ethical categories."
++  explanation: "A woman who agrees to sterilization because she cannot afford other contraception has consented, but poverty narrowed her options. Feminist bioethicists such as Susan Sherwin argue that respecting autonomy requires attention to these conditions, which a focus on signed consent forms can miss."
+ 
+-- question: "What is the relationship between feminist bioethics & gender and foundational ethical theories like utilitarianism and deontology?"
++- question: "Why do feminist bioethicists say that standard bioethics abstracts away embodiment and social context? Give one example of what is lost."
+   type: short-answer
+-  answer: "Feminist Bioethics & Gender applies foundational ethical theories to specific contexts, but also reveals tensions and limitations in those theories when applied to complex real-world scenarios."
+-  explanation: "This relationship is bidirectional: foundational theories guide applied ethics, while applied ethics often reveals problems requiring theoretical refinement."
+-
+-- question: "How do differences in moral frameworks (consequentialist vs. deontological) lead to different conclusions in feminist bioethics & gender?"
+-  type: short-answer
+-  answer: "Consequentialist approaches focus on outcomes and consequences, while deontological approaches emphasize duties and rights. In applied contexts, these frameworks often yield different practical recommendations."
+-  explanation: "Understanding how frameworks diverge in applied settings helps clarify what assumptions drive different ethical conclusions."
++  answer: "Standard approaches often picture the patient as an isolated, rational chooser dealing with a doctor as an equal. This leaves out how bodies differ, how gender, race and class shape options and treatment, and how power works between doctors and patients. For example, a consent-based analysis of a sterilization request may miss that the woman is under pressure from poverty or a partner."
++  explanation: "Other good examples include clinical research built mainly on men's bodies, or concerns that women's reports of pain are taken less seriously. The point is that ethical analysis must look at the conditions under which choices are made, as well as at the choices themselves."
+ ```
+ 
+ ## Explainer
+ 
+-Feminist Bioethics & Gender brings together ethical theory and practice in a domain where novel challenges require careful reasoning. Unlike foundational ethics, which establishes abstract principles (utilitarianism, deontology, virtue ethics), applied ethics asks how these principles guide action in specific contexts.
++Bioethics: Foundations introduced the principles of respect for autonomy, beneficence, non-maleficence and justice. Feminist bioethics asks what those principles miss when they are applied without attention to gender and power.
++
++The first criticism concerns **abstraction**. Standard bioethics often pictures the patient as an isolated, rational chooser who weighs options and signs a consent form. Feminist bioethicists such as Susan Sherwin argue that real patients have bodies that differ, emotions that shape their choices, and social positions that limit their options. A woman who agrees to sterilization because she cannot afford other contraception has consented, but under constraint.
+ 
+-The field emerged because technological change, social complexity, and genuine uncertainty create situations where ethical frameworks don't automatically yield clear answers. For example, traditional ethical theory didn't specifically address questions about genetic modification, autonomous weapons, or algorithm bias—yet these issues demand careful moral reasoning.
++Many feminist bioethicists respond with **relational autonomy**. On this view, people develop and exercise the capacity for self-direction through relationships and social conditions. Respecting autonomy then requires more than a signature. It requires asking whether a person had real options, adequate information and freedom from pressure.
+ 
+-A key challenge in applied ethics is that competing frameworks often yield different practical conclusions. A utilitarian might endorse an action that maximizes overall welfare but harms individuals; a deontologist might reject that same action because it violates individual rights. In real-world contexts, decision-makers must navigate these competing frameworks while under time pressure and uncertainty.
++The second concern is **research**. For decades women were underrepresented in clinical trials. Partly in response to the birth defects caused by thalidomide, US regulators in 1977 advised excluding women who could become pregnant from early drug trials. The rule aimed to protect possible fetuses, but it left less evidence about how drugs act in women's bodies. The sleep drug zolpidem, for example, later had its recommended dose for women lowered after evidence that women clear it more slowly. In the United States, the NIH Revitalization Act of 1993 required that women and minorities be included in NIH-funded clinical research.
+ 
+-Most applied ethics also involves institutional, legal, and professional contexts that add layers of complexity. Medical ethics isn't just about what's morally right—it involves legal requirements (like informed consent), professional codes of conduct, and resource constraints. Environmental ethics isn't just about what we owe nature—it involves economic incentives, political institutions, and scientific uncertainty.
++The third concern is **reproduction and coercion**. In the twentieth century, many women, often poor, disabled or from minority groups, were sterilized without real consent, and the US Supreme Court upheld a state sterilization law in Buck v. Bell. Feminist bioethicists treat this history as a reason to watch how power works in reproductive medicine, including pressure toward or away from abortion, prenatal testing or contraception.
+ 
+-Finally, applied ethics is inherently reflective. As practitioners grapple with specific cases, they often discover limitations in existing frameworks or generate new insights about fundamental principles. This feedback between practice and theory is what makes applied ethics a driving force in ongoing moral philosophy.
++Feminist bioethics is not a single position. Feminists disagree about commercial surrogacy, egg sales and prenatal sex selection. Some see these practices as exploiting women's bodies; others defend them as extensions of women's choices. Many also stress that gender interacts with race, class and disability, so that one group of women's experience cannot stand for all. What unites the field is a method: ask who is affected, who holds power, and whose bodies the evidence came from.
+diff --git a/domains/philosophy/applied-ethics/food-ethics-agriculture.md b/domains/philosophy/applied-ethics/food-ethics-agriculture.md
+index e954bcb36..a33a7b821 100644
+--- a/domains/philosophy/applied-ethics/food-ethics-agriculture.md
++++ b/domains/philosophy/applied-ethics/food-ethics-agriculture.md
+@@ -24,49 +24,55 @@ status: validated
+ Food ethics examines moral questions about production and consumption of food. Issues include factory farming (treatment of animals), monoculture (ecological impact), pesticides (health and environmental effects), food justice (access and distribution), and the ethics of food choice (vegetarianism, cultural practices, tradition).
+ 
+ ## How It's Best Learned
+-Engage with concrete cases and real-world scenarios in this domain. Read primary sources and case studies that illustrate the tensions between ethical frameworks and practical constraints. Discussion with peers working in or affected by the field helps clarify stakes and challenges.
++Take one meal, such as a chicken sandwich, and trace it backward: how the bird was raised, what the feed crops required, who did the work, and who could afford the result. At each step, ask which view from Animal Rights & Moral Status or Environmental Ethics: Foundations applies. Then work through the objection that one shopper's purchases make no difference.
+ 
+ ## Common Misconceptions
+-- Applied ethics is just applying pre-existing rules; it actually requires developing new frameworks and refining existing ones.
+-- Applied ethics is merely professional advice; it is genuine philosophical inquiry addressing novel moral problems.
++- Food ethics is only about whether to eat meat. (It also concerns farmworker conditions, pesticide exposure, the ecological effects of monoculture, and who has access to healthy, affordable food.)
++- Organic food is ethically better in every respect. (Organic methods limit synthetic pesticides, but they often need more land for the same yield, and the organic label does not address farm labor conditions; comparisons depend on which values are at stake.)
++- Poor diets in low-income areas show that people there have chosen to eat badly. (Food justice scholars point to structural factors, such as income, distance to grocery stores, transport and time, that limit what people can choose.)
+ 
+ ## Questions
+ 
+ ```yaml
+-- question: "Which of the following best characterizes the main tension in Food Ethics & Agricultural Systems?"
++- question: "Someone switches from eating beef to eating chicken for ethical reasons. Why does this choice create a conflict between environmental and animal-welfare reasoning?"
+   type: multiple-choice
+   options:
+-    - "Balancing individual autonomy with collective welfare"
+-    - "Determining which ethical framework applies in this domain"
+-    - "Navigating between competing moral principles and practical constraints"
+-    - "Establishing universal rules versus context-dependent decisions"
+-  answer: 2
+-  explanation: "Most advanced ethics topics involve navigating competing principles and practical constraints. The correct answer identifies this structural tension."
++    - "Chicken emits less per kilogram, but far more birds are raised for the same meat"
++    - "Chicken farming produces more greenhouse gas per kilogram of meat than beef farming"
++    - "Chickens are not sentient, so animal-welfare views give their treatment no weight at all"
++    - "Cattle are always raised in better conditions than chickens, so animal welfare favors beef"
++  answer: 0
++  explanation: "Beef generally has a much higher greenhouse footprint per kilogram than chicken, so the switch helps on environmental grounds. But a chicken yields far less meat than a cow, so the same amount of meat requires many more animals, most of them raised in intensive conditions. Chickens are sentient, and the claim that cattle always fare better is false. The case shows that environmental and animal-welfare arguments can point in different directions."
+ 
+-- question: "The field of food ethics & agricultural systems emerged primarily because existing ethical frameworks proved insufficient for addressing novel dilemmas."
+-  type: true-false
+-  answer: true
+-  explanation: "Applied ethics domains typically develop in response to novel technological or social challenges that don't fit neatly into traditional ethical categories."
++- question: "Peter Singer and Tom Regan both oppose factory farming. How do their grounds differ?"
++  type: multiple-choice
++  options:
++    - "Singer appeals to animals' rights as subjects of a life, while Regan appeals to reducing total suffering"
++    - "Singer weighs like suffering equally across species, while Regan gives some animals rights that others' gains cannot override"
++    - "Singer opposes every use of animals for any purpose, while Regan opposes only their use as food"
++    - "Both rest their case on the ecological damage of livestock farming rather than on animals' interests"
++  answer: 1
++  explanation: "Singer is a utilitarian who applies equal consideration of interests: animal suffering counts as much as similar human suffering, and factory farming causes suffering that its benefits do not justify. Regan argues that animals who are subjects of a life have inherent value and rights, so using them as resources is wrong even if it would increase overall welfare. Swapping the two views gets each one wrong, Regan's rights view rules out more than food use, and both thinkers focus on animals rather than ecology."
+ 
+-- question: "What is the relationship between food ethics & agricultural systems and foundational ethical theories like utilitarianism and deontology?"
+-  type: short-answer
+-  answer: "Food Ethics & Agricultural Systems applies foundational ethical theories to specific contexts, but also reveals tensions and limitations in those theories when applied to complex real-world scenarios."
+-  explanation: "This relationship is bidirectional: foundational theories guide applied ethics, while applied ethics often reveals problems requiring theoretical refinement."
++- question: "Because one shopper's purchase rarely changes how many animals a supplier orders, expected-value reasoning implies that individual purchases have no moral significance."
++  type: true-false
++  answer: false
++  explanation: "Suppliers adjust orders in batches, so most purchases change nothing, but some purchase tips the order for a whole batch. Shelly Kagan and others argue that a small chance of triggering a large change gives each purchase an expected effect comparable to a direct one-for-one impact. Others reject the expected-value approach or ground the duty in not taking part in wrongdoing, so the debate continues."
+ 
+-- question: "How do differences in moral frameworks (consequentialist vs. deontological) lead to different conclusions in food ethics & agricultural systems?"
++- question: "How can respect for cultural food traditions conflict with arguments from animal welfare, and how might the conflict be approached?"
+   type: short-answer
+-  answer: "Consequentialist approaches focus on outcomes and consequences, while deontological approaches emphasize duties and rights. In applied contexts, these frameworks often yield different practical recommendations."
+-  explanation: "Understanding how frameworks diverge in applied settings helps clarify what assumptions drive different ethical conclusions."
++  answer: "Many traditions center on meat, hunting or particular methods of slaughter, which carry identity and community value, while animal-welfare arguments may condemn some of these practices. One approach weighs the importance of a practice to a community against the harm to animals, and applies the same standards to majority and minority practices so that criticism does not single out minority cultures."
++  explanation: "Cultural value is a real moral consideration, but it does not by itself settle whether a practice is permissible. Applying standards consistently guards against using animal welfare as cover for prejudice against a minority group."
+ ```
+ 
+ ## Explainer
+ 
+-Food Ethics & Agricultural Systems brings together ethical theory and practice in a domain where novel challenges require careful reasoning. Unlike foundational ethics, which establishes abstract principles (utilitarianism, deontology, virtue ethics), applied ethics asks how these principles guide action in specific contexts.
++Environmental Ethics: Foundations asked what in nature has moral value, and Animal Rights & Moral Status asked how much weight animals' interests carry. Food ethics brings both questions to an activity people take part in several times a day. Each meal is the end of a chain of choices about animals, land, water, labor and money.
+ 
+-The field emerged because technological change, social complexity, and genuine uncertainty create situations where ethical frameworks don't automatically yield clear answers. For example, traditional ethical theory didn't specifically address questions about genetic modification, autonomous weapons, or algorithm bias—yet these issues demand careful moral reasoning.
++The most debated link is **industrial animal farming**. Large operations raise animals at high density, which keeps prices low but restricts movement and natural behavior. A utilitarian in the tradition of Peter Singer asks whether the benefits of cheap meat outweigh the suffering, giving equal weight to equal suffering whatever the species. A rights theorist in the tradition of Tom Regan holds that animals who are subjects of a life have rights that cannot be overridden because others would gain, which rules out raising them for food. A utilitarian could in principle accept humane farming; Regan's view rejects it.
+ 
+-A key challenge in applied ethics is that competing frameworks often yield different practical conclusions. A utilitarian might endorse an action that maximizes overall welfare but harms individuals; a deontologist might reject that same action because it violates individual rights. In real-world contexts, decision-makers must navigate these competing frameworks while under time pressure and uncertainty.
++Agriculture also raises **ecological** questions. Monoculture, the growing of one crop over large areas, gives high yields but reduces biodiversity and can leave a food supply open to a single pest or disease. Pesticides protect harvests but can harm farmworkers, nearby communities and non-target species, a concern Rachel Carson brought to wide attention in *Silent Spring*. Livestock farming adds to greenhouse emissions and land clearing. These arguments do not always align with animal-welfare arguments: switching from beef to chicken cuts emissions per kilogram of meat but raises the number of animals killed.
+ 
+-Most applied ethics also involves institutional, legal, and professional contexts that add layers of complexity. Medical ethics isn't just about what's morally right—it involves legal requirements (like informed consent), professional codes of conduct, and resource constraints. Environmental ethics isn't just about what we owe nature—it involves economic incentives, political institutions, and scientific uncertainty.
++**Food justice** asks who has access to healthy, affordable food and who bears the costs of producing it. Some low-income neighborhoods lack grocery stores, and farm and slaughterhouse workers often face low pay and dangerous conditions. Food sovereignty movements argue that communities should control their own food systems rather than depend on global markets.
+ 
+-Finally, applied ethics is inherently reflective. As practitioners grapple with specific cases, they often discover limitations in existing frameworks or generate new insights about fundamental principles. This feedback between practice and theory is what makes applied ethics a driving force in ongoing moral philosophy.
++Then there is **individual choice**. A common objection is that one shopper cannot change how many animals are raised. Shelly Kagan and others reply with expected-value reasoning: suppliers adjust orders in batches, so each purchase has a small chance of tipping an order, and that chance multiplied by the size of the change can be significant. Others argue that one should not take part in a wrongful practice whatever the effect. Food also carries culture and identity, so critics of traditional practices should apply the same standards to majority and minority customs.
+diff --git a/domains/philosophy/applied-ethics/genetic-engineering-ethics.md b/domains/philosophy/applied-ethics/genetic-engineering-ethics.md
+index dcb111266..10dda582c 100644
+--- a/domains/philosophy/applied-ethics/genetic-engineering-ethics.md
++++ b/domains/philosophy/applied-ethics/genetic-engineering-ethics.md
+@@ -24,49 +24,59 @@ status: validated
+ Genetic engineering ethics examines the moral permissibility of altering genes in somatic (body) cells or germline (reproductive) cells. Key concerns include distinguishing therapy (correcting disease) from enhancement (improving beyond normal function), the spectre of eugenics, justice in access, ecological effects, and whether creating genetically modified organisms or humans treats them as objects rather than persons.
+ 
+ ## How It's Best Learned
+-Engage with concrete cases and real-world scenarios in this domain. Read primary sources and case studies that illustrate the tensions between ethical frameworks and practical constraints. Discussion with peers working in or affected by the field helps clarify stakes and challenges.
++Compare three cases: editing a patient's blood stem cells to treat sickle cell disease, editing an embryo to prevent the same disease, and editing an embryo to raise expected height. Ask which lines each case crosses, somatic or germline and therapy or enhancement. Then read Michael Sandel's *The Case Against Perfection* against Julian Savulescu's defense of procreative beneficence.
+ 
+ ## Common Misconceptions
+-- Applied ethics is just applying pre-existing rules; it actually requires developing new frameworks and refining existing ones.
+-- Applied ethics is merely professional advice; it is genuine philosophical inquiry addressing novel moral problems.
++- Editing a patient's blood stem cells is germline editing, because stem cells pass their changes on. (Germline editing targets eggs, sperm or embryos, whose changes can be inherited by offspring. Blood stem cells pass edits only to the patient's own blood cells, so editing them is somatic.)
++- Any genetic selection or editing is eugenics in the same sense as the sterilization programs of the twentieth century. (Those programs were often state-run and coercive, while current proposals usually leave choices to parents. Critics argue that market pressure and social norms can still produce discriminatory effects.)
++- Genetic engineering ethics concerns only humans. (It also covers genetically modified crops and gene drives, which could spread an engineered trait through a wild population and raise ecological questions.)
+ 
+ ## Questions
+ 
+ ```yaml
+-- question: "Which of the following best characterizes the main tension in Genetic Engineering & Modification Ethics?"
++- question: "Which feature of germline editing most sets its ethical problems apart from those of somatic gene therapy?"
+   type: multiple-choice
+   options:
+-    - "Balancing individual autonomy with collective welfare"
+-    - "Determining which ethical framework applies in this domain"
+-    - "Navigating between competing moral principles and practical constraints"
+-    - "Establishing universal rules versus context-dependent decisions"
++    - "Germline editing can be used only for enhancement and never for therapy"
++    - "Germline editing affects only the patient who receives the treatment"
++    - "Germline changes are inherited by future generations, who cannot consent to them"
++    - "Germline editing is cheap, so it raises no questions about fair access"
+   answer: 2
+-  explanation: "Most advanced ethics topics involve navigating competing principles and practical constraints. The correct answer identifies this structural tension."
++  explanation: "Germline edits change eggs, sperm or embryos, so they pass to the resulting person and to that person's descendants. Those people cannot consent, and errors could carry across generations. Somatic edits affect only the treated patient, who can consent. Germline editing could in principle be used for therapy, such as preventing an inherited disease, and questions of access arise for both kinds."
+ 
+-- question: "The field of genetic engineering & modification ethics emerged primarily because existing ethical frameworks proved insufficient for addressing novel dilemmas."
++- question: "Which statement best captures Michael Sandel's objection to genetic enhancement?"
++  type: multiple-choice
++  options:
++    - "The drive to master children's traits erodes humility and our sense of life as a gift"
++    - "Enhancement is wrong because its expected harms will always exceed its expected benefits for the child"
++    - "Enhancement is wrong only because a child cannot consent to genetic changes made before birth"
++    - "Enhancement is acceptable only when the state makes it equally available to every citizen"
++  answer: 0
++  explanation: "Sandel argues that the desire to design children reflects a drive to mastery that threatens an appreciation of life as a gift, and with it the humility, responsibility and solidarity that this appreciation supports. He does not rest his case on a cost-benefit calculation, and he argues that consent cannot be the main objection, since no child consents to the genes that chance gives it. Fair access is a separate concern raised by other critics."
++
++- question: "Julian Savulescu's principle of procreative beneficence holds that prospective parents have moral reason to select, among the children they could have, the one expected to have the best life."
+   type: true-false
+   answer: true
+-  explanation: "Applied ethics domains typically develop in response to novel technological or social challenges that don't fit neatly into traditional ethical categories."
++  explanation: "Savulescu argues that parents choosing among embryos, for example after genetic testing, have significant moral reason to choose the one with the best expected life, based on the information available. Critics argue that the principle could reinforce prejudice against disabled people and that it treats children as products to be optimized."
+ 
+-- question: "What is the relationship between genetic engineering & modification ethics and foundational ethical theories like utilitarianism and deontology?"
++- question: "Why is the line between therapy and enhancement hard to draw, and why does it matter for policy?"
+   type: short-answer
+-  answer: "Genetic Engineering & Modification Ethics applies foundational ethical theories to specific contexts, but also reveals tensions and limitations in those theories when applied to complex real-world scenarios."
+-  explanation: "This relationship is bidirectional: foundational theories guide applied ethics, while applied ethics often reveals problems requiring theoretical refinement."
+-
+-- question: "How do differences in moral frameworks (consequentialist vs. deontological) lead to different conclusions in genetic engineering & modification ethics?"
+-  type: short-answer
+-  answer: "Consequentialist approaches focus on outcomes and consequences, while deontological approaches emphasize duties and rights. In applied contexts, these frameworks often yield different practical recommendations."
+-  explanation: "Understanding how frameworks diverge in applied settings helps clarify what assumptions drive different ethical conclusions."
++  answer: "Therapy is usually defined as restoring or protecting normal functioning, and enhancement as going beyond it, but normal functioning varies with age and population, and some interventions, such as raising resistance to a virus, fit neither category neatly. The line matters because many policies and arguments permit therapy while restricting enhancement, so a blurred line makes those rules hard to apply."
++  explanation: "Some philosophers, such as Norman Daniels, define the baseline by normal species functioning. Critics argue that this baseline is hard to fix, and some defenders of enhancement deny that the line has moral weight at all."
+ ```
+ 
+ ## Explainer
+ 
+-Genetic Engineering & Modification Ethics brings together ethical theory and practice in a domain where novel challenges require careful reasoning. Unlike foundational ethics, which establishes abstract principles (utilitarianism, deontology, virtue ethics), applied ethics asks how these principles guide action in specific contexts.
++Bioethics: Foundations introduced the principles that govern medicine and research. Genetic engineering tests them in new ways, because tools such as CRISPR-Cas9 let scientists change DNA with far more precision than earlier methods.
++
++Two distinctions organize the field. The first is between **somatic** and **germline** editing. Somatic edits change cells in a patient's body, such as blood stem cells, and are not inherited. The patient can consent, and the risks fall mainly on that patient. Germline edits change eggs, sperm or embryos, so the change can pass to every cell of the resulting person and to their descendants. Those future people cannot consent, and mistakes could carry across generations. In 2018 the scientist He Jiankui announced the birth of twin girls from embryos he had edited. The work was widely condemned, and a Chinese court later sentenced him to prison. Many countries prohibit germline editing for reproduction.
++
++The second distinction is between **therapy**, which treats or prevents disease, and **enhancement**, which improves traits beyond the normal range. Many people accept therapy but doubt enhancement. The line is hard to draw. Is raising resistance to HIV a therapy or an enhancement? What about slowing normal aging?
+ 
+-The field emerged because technological change, social complexity, and genuine uncertainty create situations where ethical frameworks don't automatically yield clear answers. For example, traditional ethical theory didn't specifically address questions about genetic modification, autonomous weapons, or algorithm bias—yet these issues demand careful moral reasoning.
++Consequentialist Frameworks offer one way to weigh these questions. Julian Savulescu's principle of **procreative beneficence** holds that parents have moral reason to choose, among the children they could have, the one expected to have the best life. A consequentialist also counts risks: unknown side effects, wider inequality if only the rich can pay, and social pressure on parents to enhance.
+ 
+-A key challenge in applied ethics is that competing frameworks often yield different practical conclusions. A utilitarian might endorse an action that maximizes overall welfare but harms individuals; a deontologist might reject that same action because it violates individual rights. In real-world contexts, decision-makers must navigate these competing frameworks while under time pressure and uncertainty.
++Some critics argue that outcomes miss the point. Michael Sandel argues that the drive to master our children's traits erodes our sense of life as a gift, and with it humility and solidarity. Jürgen Habermas argues that a person whose genes others chose may not see themselves as the sole author of their own life. Defenders of enhancement reply that parents already shape children through schooling and upbringing.
+ 
+-Most applied ethics also involves institutional, legal, and professional contexts that add layers of complexity. Medical ethics isn't just about what's morally right—it involves legal requirements (like informed consent), professional codes of conduct, and resource constraints. Environmental ethics isn't just about what we owe nature—it involves economic incentives, political institutions, and scientific uncertainty.
++The history of **eugenics** shadows the debate. In the twentieth century, governments sterilized many thousands of people judged unfit. Most current proposals leave choices to parents, a position some call liberal eugenics. Critics, including many disability scholars, argue that individual choices can still express and reinforce prejudice against disabled people.
+ 
+-Finally, applied ethics is inherently reflective. As practitioners grapple with specific cases, they often discover limitations in existing frameworks or generate new insights about fundamental principles. This feedback between practice and theory is what makes applied ethics a driving force in ongoing moral philosophy.
++Genetic engineering also extends beyond humans. Genetically modified crops and gene drives, which spread an engineered trait through a wild population, raise questions of ecological risk, the consent of affected communities, and who controls the technology.
