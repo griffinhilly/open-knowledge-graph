@@ -1,0 +1,858 @@
+diff --git a/domains/philosophy/continental-philosophy/african-philosophy-ubuntu.md b/domains/philosophy/continental-philosophy/african-philosophy-ubuntu.md
+index 90dbadf20..305f1840b 100644
+--- a/domains/philosophy/continental-philosophy/african-philosophy-ubuntu.md
++++ b/domains/philosophy/continental-philosophy/african-philosophy-ubuntu.md
+@@ -20,49 +20,55 @@ status: validated
+ African philosophy, particularly the Ubuntu philosophy prominent in southern African thought, emphasizes community, interdependence, and humanness as relational. Ubuntu—'I am because we are'—contests Western individualism by prioritizing collective identity and mutual obligation. The philosophy emphasizes harmony in community, respect for elders and ancestors, and the understanding that individual flourishing depends on community flourishing. African philosophy challenges European philosophical categories and offers alternative frameworks for understanding personhood, ethics, epistemology, and politics. It encompasses diverse traditions (from ancient Egypt to contemporary African thinkers) and engages with modernity and globalization. Ubuntu specifically has been influential in South Africa's Truth and Reconciliation Commission and contemporary debates about distributive justice, though critics worry about its romantic deployment.
+ 
+ ## How It's Best Learned
+-Engage with concrete cases and real-world scenarios in this domain. Read primary sources and case studies that illustrate the tensions between ethical frameworks and practical constraints. Discussion with peers working in or affected by the field helps clarify stakes and challenges.
++Start with the Nguni saying umuntu ngumuntu ngabantu, usually rendered "a person is a person through other persons", and set it beside Descartes' "I think, therefore I am". Then read Ifeanyi Menkiti's account of personhood as something achieved in community alongside Kwame Gyekye's reply, which defends individual rights. Ask how each view would judge the Truth and Reconciliation Commission's aim of restoring relationships.
+ 
+ ## Common Misconceptions
+-- Applied ethics is just applying pre-existing rules; it actually requires developing new frameworks and refining existing ones.
+-- Applied ethics is merely professional advice; it is genuine philosophical inquiry addressing novel moral problems.
++- Ubuntu says the individual counts for nothing and must dissolve into the group. (Its defenders hold that persons are formed through relations with others, and Kwame Gyekye's moderate communitarianism argues that individual dignity and rights belong within that picture.)
++- Ubuntu is a single doctrine that all Africans share. (Africa holds many philosophical traditions, and Paulin Hountondji criticized ethnophilosophy for presenting a whole people's worldview as one unanimous philosophy.)
++- Ubuntu is another word for kindness. (It is first a claim about what a person is: one's humanity is realized through relations of recognition and mutual obligation, and its ethical demands follow from that.)
+ 
+ ## Questions
+ 
+ ```yaml
+-- question: "Which of the following best characterizes the main tension in African Philosophy: Ubuntu & Community?"
++- question: "Which statement best captures the view of personhood expressed in ubuntu thought?"
+   type: multiple-choice
+   options:
+-    - "Balancing individual autonomy with collective welfare"
+-    - "Determining which ethical framework applies in this domain"
+-    - "Navigating between competing moral principles and practical constraints"
+-    - "Establishing universal rules versus context-dependent decisions"
++    - "Persons are self-sufficient individuals who join communities by agreement to serve their own interests"
++    - "Personhood is fixed at birth by lineage and cannot be gained or lost through conduct"
++    - "A person's identity and moral standing take shape through relationships with others"
++    - "Individuals have moral worth only to the extent that they are useful to the group"
+   answer: 2
+-  explanation: "Most advanced ethics topics involve navigating competing principles and practical constraints. The correct answer identifies this structural tension."
++  explanation: "Ubuntu holds that a person becomes a person through other persons: identity and moral standing take shape in relations of mutual recognition and obligation. The contract picture treats the self as prior to community, which is the individualism ubuntu contests. Fixing personhood by lineage ignores the role that conduct plays in many accounts. Reducing worth to usefulness misreads ubuntu, whose defenders stress the dignity of each person within community."
+ 
+-- question: "The field of african philosophy: ubuntu & community emerged primarily because existing ethical frameworks proved insufficient for addressing novel dilemmas."
++- question: "Kwame Gyekye defends a 'moderate' communitarianism against the stronger view he finds in Ifeanyi Menkiti. What does the moderate view add?"
++  type: multiple-choice
++  options:
++    - "Individuals keep rights and a capacity for self-direction that the community should respect"
++    - "Community plays no real part in shaping a person's identity, values or sense of duty"
++    - "Full personhood is reached only after death, when a person joins the ancestors"
++    - "The ubuntu maxim should be dropped because it was invented under colonial rule"
++  answer: 0
++  explanation: "Gyekye agrees that persons are shaped by community, but he argues that a radical communitarianism leaves too little room for individual rights and choice. His moderate view holds that the community should recognize individual rights alongside duties. Denying any role to community would abandon communitarianism altogether. The claims about ancestors and colonial invention are not part of Gyekye's position."
++
++- question: "Paulin Hountondji criticized ethnophilosophy for presenting African philosophy as a single, unanimous worldview held by a whole people."
+   type: true-false
+   answer: true
+-  explanation: "Applied ethics domains typically develop in response to novel technological or social challenges that don't fit neatly into traditional ethical categories."
+-
+-- question: "What is the relationship between african philosophy: ubuntu & community and foundational ethical theories like utilitarianism and deontology?"
+-  type: short-answer
+-  answer: "African Philosophy: Ubuntu & Community applies foundational ethical theories to specific contexts, but also reveals tensions and limitations in those theories when applied to complex real-world scenarios."
+-  explanation: "This relationship is bidirectional: foundational theories guide applied ethics, while applied ethics often reveals problems requiring theoretical refinement."
++  explanation: "Hountondji argued that works in the style of Placide Tempels' Bantu Philosophy attributed one collective, implicit philosophy to entire peoples. He held that philosophy consists of explicit arguments by individual thinkers who can disagree with one another. His critique is a reason to treat ubuntu as one strand among many African traditions rather than as the whole of African philosophy."
+ 
+-- question: "How do differences in moral frameworks (consequentialist vs. deontological) lead to different conclusions in african philosophy: ubuntu & community?"
++- question: "How does ubuntu's view of the self challenge individualism, and what worry do its critics raise?"
+   type: short-answer
+-  answer: "Consequentialist approaches focus on outcomes and consequences, while deontological approaches emphasize duties and rights. In applied contexts, these frameworks often yield different practical recommendations."
+-  explanation: "Understanding how frameworks diverge in applied settings helps clarify what assumptions drive different ethical conclusions."
++  answer: "Ubuntu holds that one becomes a person through relations of recognition and mutual obligation, so the self is formed in community rather than standing prior to it. Critics worry that this emphasis can justify conformity or deference to elders, and that the idea is romanticized when used as a political slogan."
++  explanation: "Individualist pictures start from a self-sufficient individual who then enters social relations; ubuntu reverses that order. The worry about conformity drives Gyekye's moderate communitarianism, and the worry about romantic use appears in debates over how ubuntu was invoked during South Africa's transition from apartheid."
+ ```
+ 
+ ## Explainer
+ 
+-African Philosophy: Ubuntu & Community brings together ethical theory and practice in a domain where novel challenges require careful reasoning. Unlike foundational ethics, which establishes abstract principles (utilitarianism, deontology, virtue ethics), applied ethics asks how these principles guide action in specific contexts.
++Much of Western moral and political philosophy begins with the individual. Descartes grounds knowledge in a single thinking self, and social contract theories picture separate persons who agree to form a society. Ubuntu, a concept from the Nguni languages of southern Africa, starts elsewhere. The saying umuntu ngumuntu ngabantu, a person is a person through other persons, treats relationship as the medium in which a self comes to exist. John Mbiti's formulation of the idea, I am because we are, is often read as a reversal of Descartes' cogito.
+ 
+-The field emerged because technological change, social complexity, and genuine uncertainty create situations where ethical frameworks don't automatically yield clear answers. For example, traditional ethical theory didn't specifically address questions about genetic modification, autonomous weapons, or algorithm bias—yet these issues demand careful moral reasoning.
++On this view personhood has a moral side. Ifeanyi Menkiti argued that in many African traditions personhood is something a human being grows into by taking up obligations within a community, so that one can fall short of being a person in the full sense. Kwame Gyekye replied that such a radical communitarianism leaves too little room for individual rights and choice. His moderate communitarianism holds that persons are shaped by community and also have dignity and rights that the community must respect. The exchange between them remains one of the main debates in African ethics.
+ 
+-A key challenge in applied ethics is that competing frameworks often yield different practical conclusions. A utilitarian might endorse an action that maximizes overall welfare but harms individuals; a deontologist might reject that same action because it violates individual rights. In real-world contexts, decision-makers must navigate these competing frameworks while under time pressure and uncertainty.
++Ubuntu also names an ethic of harmony. On many readings, right action builds and repairs relationships of shared identity and mutual care, and wrong action damages them. Thaddeus Metz has worked this idea into a moral theory centered on relationships of shared identity and goodwill.
+ 
+-Most applied ethics also involves institutional, legal, and professional contexts that add layers of complexity. Medical ethics isn't just about what's morally right—it involves legal requirements (like informed consent), professional codes of conduct, and resource constraints. Environmental ethics isn't just about what we owe nature—it involves economic incentives, political institutions, and scientific uncertainty.
++This ethic shaped how many South Africans understood the end of apartheid. The closing section of the 1993 interim constitution, on national unity and reconciliation, named ubuntu. Desmond Tutu, who chaired the Truth and Reconciliation Commission, appealed to it to explain why the commission sought to restore relationships rather than to punish. The Constitutional Court also drew on ubuntu when it struck down the death penalty.
+ 
+-Finally, applied ethics is inherently reflective. As practitioners grapple with specific cases, they often discover limitations in existing frameworks or generate new insights about fundamental principles. This feedback between practice and theory is what makes applied ethics a driving force in ongoing moral philosophy.
++Critics raise two kinds of worry. Some argue that stress on harmony and respect for elders can justify conformity, hierarchy or the silencing of dissent. Others, following Paulin Hountondji's critique of ethnophilosophy, warn against treating ubuntu as the single worldview of a continent, or using it as a romantic slogan that hides real disagreement. Ubuntu is best read as one strand within a varied body of African philosophy, which runs from ancient Egyptian texts to contemporary academic work.
+diff --git a/domains/philosophy/continental-philosophy/agamben-bare-life.md b/domains/philosophy/continental-philosophy/agamben-bare-life.md
+index 5845c4fda..0afa93143 100644
+--- a/domains/philosophy/continental-philosophy/agamben-bare-life.md
++++ b/domains/philosophy/continental-philosophy/agamben-bare-life.md
+@@ -22,49 +22,55 @@ status: validated
+ Giorgio Agamben's concept of 'bare life' (vita nuda) describes a condition of human life stripped of legal rights and political status. Building on Foucault's biopolitics, Agamben argues that sovereign power ultimately rests on the capacity to decide who counts as fully human and who can be killed without murder (the state of exception). The concentration camp becomes the paradigm for understanding modern politics: a zone where certain humans become 'bare life'—disposable, killable, excluded from legal protection. This condition is not exceptional but increasingly normalized: refugees, undocumented migrants, and the incarcerated experience reduced status. Agamben's work illuminates how states govern through inclusion and exclusion, who gets protection and who doesn't, and how emergency powers normalize exception.
+ 
+ ## How It's Best Learned
+-Engage with concrete cases and real-world scenarios in this domain. Read primary sources and case studies that illustrate the tensions between ethical frameworks and practical constraints. Discussion with peers working in or affected by the field helps clarify stakes and challenges.
++Read Agamben after the last part of Foucault's History of Sexuality, Volume 1, and keep two columns: where Agamben follows Foucault and where he departs from him. Then work through the opening of Homo Sacer, which sets the Greek words zoē and bios against each other, and its chapter on the camp. Test the terms on a concrete case, such as asylum seekers held in an airport transit zone.
+ 
+ ## Common Misconceptions
+-- Applied ethics is just applying pre-existing rules; it actually requires developing new frameworks and refining existing ones.
+-- Applied ethics is merely professional advice; it is genuine philosophical inquiry addressing novel moral problems.
++- Bare life is the same as natural, biological life before politics. (For Agamben bare life is produced when sovereign power strips life of its political form and exposes it to death; it is life caught in the exception, distinct from both zoē and bios.)
++- Calling the camp the paradigm of modern politics means every modern state is a death camp. (Agamben uses the camp to name a structure, the space that opens when the exception becomes the rule; critics argue that the paradigm still blurs real differences between regimes, and the point is debated.)
++- Agamben repeats Foucault's account of biopolitics. (He revises it: Foucault presented biopolitics as a modern shift, while Agamben argues that producing bare life is the original activity of sovereign power.)
+ 
+ ## Questions
+ 
+ ```yaml
+-- question: "Which of the following best characterizes the main tension in Agamben: Sovereignty & Bare Life?"
++- question: "In Agamben's reading, the homo sacer of archaic Roman law was a person who:"
+   type: multiple-choice
+   options:
+-    - "Balancing individual autonomy with collective welfare"
+-    - "Determining which ethical framework applies in this domain"
+-    - "Navigating between competing moral principles and practical constraints"
+-    - "Establishing universal rules versus context-dependent decisions"
+-  answer: 2
+-  explanation: "Most advanced ethics topics involve navigating competing principles and practical constraints. The correct answer identifies this structural tension."
++    - "was consecrated to the gods and so protected from all violence by human hands"
++    - "could be killed without the killing counting as homicide, yet could not be sacrificed"
++    - "held the power to suspend the law and rule by decree during an emergency"
++    - "was a foreign resident granted some but not all of the rights of citizens"
++  answer: 1
++  explanation: "Agamben draws on an ancient definition of homo sacer as someone who could be killed with impunity but not offered in sacrifice. This double exclusion, from human law and from divine law, makes the figure his model of bare life. The power to suspend the law belongs to the sovereign, the figure's counterpart. Consecration as protection and partial civic rights describe other statuses."
+ 
+-- question: "The field of agamben: sovereignty & bare life emerged primarily because existing ethical frameworks proved insufficient for addressing novel dilemmas."
+-  type: true-false
+-  answer: true
+-  explanation: "Applied ethics domains typically develop in response to novel technological or social challenges that don't fit neatly into traditional ethical categories."
++- question: "How does Agamben's account of biopolitics differ from Foucault's?"
++  type: multiple-choice
++  options:
++    - "Agamben denies that modern states take the health and life of whole populations as their object"
++    - "Agamben holds that biopolitics came to an end with the fall of the totalitarian regimes"
++    - "Agamben studies prisons and disciplinary institutions, while Foucault concentrates on sovereign power"
++    - "Agamben ties bare life to sovereignty from the start, while Foucault treats biopolitics as a modern shift"
++  answer: 3
++  explanation: "Foucault described biopolitics as a modern form of power over the life of populations that took hold alongside the older sovereign right over death. Agamben argues instead that sovereignty has always worked by including life in politics through its exclusion, so biopolitics reaches back to the origin of sovereign power. Agamben does not deny modern population management or claim that biopolitics has ended, and it is Foucault who is known for his studies of prisons and discipline."
+ 
+-- question: "What is the relationship between agamben: sovereignty & bare life and foundational ethical theories like utilitarianism and deontology?"
+-  type: short-answer
+-  answer: "Agamben: Sovereignty & Bare Life applies foundational ethical theories to specific contexts, but also reveals tensions and limitations in those theories when applied to complex real-world scenarios."
+-  explanation: "This relationship is bidirectional: foundational theories guide applied ethics, while applied ethics often reveals problems requiring theoretical refinement."
++- question: "For Agamben, the state of exception is a space wholly outside the legal order, where law plays no role at all."
++  type: true-false
++  answer: false
++  explanation: "Agamben describes the state of exception as a zone of indistinction between inside and outside the law. The law suspends itself by its own authority, so the exception is produced by the legal order and stays bound to it. This is why he can say that bare life is included in politics through its very exclusion."
+ 
+-- question: "How do differences in moral frameworks (consequentialist vs. deontological) lead to different conclusions in agamben: sovereignty & bare life?"
++- question: "Why does Agamben treat the camp as the paradigm of modern politics?"
+   type: short-answer
+-  answer: "Consequentialist approaches focus on outcomes and consequences, while deontological approaches emphasize duties and rights. In applied contexts, these frameworks often yield different practical recommendations."
+-  explanation: "Understanding how frameworks diverge in applied settings helps clarify what assumptions drive different ethical conclusions."
++  answer: "For Agamben the camp is the space that opens when the state of exception becomes the normal rule. In it law is suspended and people are held as bare life, stripped of political status. He treats it as a structure that can reappear wherever such a suspension is made lasting, and not only as a past historical event."
++  explanation: "Agamben argues that the camp reveals the hidden logic of sovereignty: deciding on the exception and exposing life to unprotected power. Some critics find the lens useful for detention sites and refugee holding zones; others argue that it blurs the differences between liberal democracies and totalitarian states."
+ ```
+ 
+ ## Explainer
+ 
+-Agamben: Sovereignty & Bare Life brings together ethical theory and practice in a domain where novel challenges require careful reasoning. Unlike foundational ethics, which establishes abstract principles (utilitarianism, deontology, virtue ethics), applied ethics asks how these principles guide action in specific contexts.
++Foucault showed that modern power does more than forbid and punish. In the modern period, states took the life of whole populations as their object, managing births, health and hygiene. Foucault called this biopolitics and set it against the older sovereign right to take life. Giorgio Agamben's Homo Sacer (1995) takes up Foucault's term but rewrites its history.
+ 
+-The field emerged because technological change, social complexity, and genuine uncertainty create situations where ethical frameworks don't automatically yield clear answers. For example, traditional ethical theory didn't specifically address questions about genetic modification, autonomous weapons, or algorithm bias—yet these issues demand careful moral reasoning.
++Agamben opens with two Greek words for life. Zoē names the bare fact of living that all living beings share; bios names a qualified life, the way of life of a person or group. Politics, on the classical picture, concerns bios. Agamben argues that sovereign power has always worked by capturing zoē and including it in the political order through its exclusion. The result is bare life: life stripped of political form and exposed to death without legal protection. Some classicists dispute whether Greek usage supports so sharp a split between the two words, but the distinction structures his argument.
+ 
+-A key challenge in applied ethics is that competing frameworks often yield different practical conclusions. A utilitarian might endorse an action that maximizes overall welfare but harms individuals; a deontologist might reject that same action because it violates individual rights. In real-world contexts, decision-makers must navigate these competing frameworks while under time pressure and uncertainty.
++His model is the homo sacer, a figure from archaic Roman law who could be killed with impunity but could not be sacrificed. Excluded from both human and divine law, this figure mirrors the sovereign. Agamben takes his account of sovereignty from Carl Schmitt, who defined the sovereign as the one who decides on the exception. In the state of exception the law suspends itself, opening a zone where the line between law and fact blurs. Bare life is what is caught in that zone.
+ 
+-Most applied ethics also involves institutional, legal, and professional contexts that add layers of complexity. Medical ethics isn't just about what's morally right—it involves legal requirements (like informed consent), professional codes of conduct, and resource constraints. Environmental ethics isn't just about what we owe nature—it involves economic incentives, political institutions, and scientific uncertainty.
++From here Agamben revises Foucault. If sovereignty has always rested on producing bare life, then biopolitics reaches back to the origin of sovereign power. What changes in modernity is that the exception tends to become the rule. The camp, for Agamben, is the space that opens when this happens, and he treats it as the hidden paradigm of modern political space. He extends the analysis to refugees and stateless people, drawing on Hannah Arendt's account of people who lose their citizenship and with it any effective rights. His later book State of Exception reads emergency measures taken after 2001 in the same light.
+ 
+-Finally, applied ethics is inherently reflective. As practitioners grapple with specific cases, they often discover limitations in existing frameworks or generate new insights about fundamental principles. This feedback between practice and theory is what makes applied ethics a driving force in ongoing moral philosophy.
++Agamben's claims are contested. Critics argue that the camp paradigm blurs real differences between democratic and totalitarian states, and that treating refugees and detainees as bare life overlooks their own political action. Defenders reply that the concept exposes a logic that legal protections can hide.
+diff --git a/domains/philosophy/continental-philosophy/arendt-human-condition.md b/domains/philosophy/continental-philosophy/arendt-human-condition.md
+index 0e50ce08f..5fcb76de3 100644
+--- a/domains/philosophy/continental-philosophy/arendt-human-condition.md
++++ b/domains/philosophy/continental-philosophy/arendt-human-condition.md
+@@ -20,49 +20,55 @@ status: validated
+ Hannah Arendt's 'The Human Condition' examines the fundamentally human activities of labor, work, and action in the public realm. She argues that modernity has obscured the vita activa (active life) through overemphasis on fabrication and consumption (work and labor) at the expense of genuine political action. For Arendt, authentic human dignity emerges in public action and speech—the capacity to initiate something new and disclose who one is to others. She distinguishes between work (making objects), labor (biological necessity), and action (political engagement). Her analysis challenges both Marxist privileging of labor and modern society's marginalization of public action. She explores natality (human capacity for new beginnings) and plurality (the fundamental human condition of living with distinct others), providing a political philosophy rooted in the human condition itself.
+ 
+ ## How It's Best Learned
+-Engage with concrete cases and real-world scenarios in this domain. Read primary sources and case studies that illustrate the tensions between ethical frameworks and practical constraints. Discussion with peers working in or affected by the field helps clarify stakes and challenges.
++Sort a day's activities into Arendt's three categories: cooking and cleaning are labor, building a bookshelf is work, and speaking at a town meeting is action. Note what each leaves behind: nothing lasting, a durable object, a story. Then read the chapter on action in The Human Condition and check your sorting against her claims about plurality and unpredictability.
+ 
+ ## Common Misconceptions
+-- Applied ethics is just applying pre-existing rules; it actually requires developing new frameworks and refining existing ones.
+-- Applied ethics is merely professional advice; it is genuine philosophical inquiry addressing novel moral problems.
++- Labor and work mean the same thing. (Arendt separates them: labor meets the body's recurring needs and its products are soon consumed, while work fabricates durable things that together make up a shared world.)
++- Building something useful, like a bridge, is a form of action. (For Arendt that is work, guided by a plan and ending in a product; action is speech and deeds among other people, with no finished product.)
++- Arendt thinks labor is worthless. (She ties labor to life itself; her worry is that when laboring and consuming dominate, the public space for action shrinks.)
+ 
+ ## Questions
+ 
+ ```yaml
+-- question: "Which of the following best characterizes the main tension in Arendt: Human Condition & Action?"
++- question: "A farmer harvesting crops that will soon be eaten, a carpenter building a table, and citizens debating in an assembly illustrate, in Arendt's terms:"
+   type: multiple-choice
+   options:
+-    - "Balancing individual autonomy with collective welfare"
+-    - "Determining which ethical framework applies in this domain"
+-    - "Navigating between competing moral principles and practical constraints"
+-    - "Establishing universal rules versus context-dependent decisions"
++    - "labor, work and action"
++    - "work, labor and action"
++    - "action, work and labor"
++    - "labor, action and work"
++  answer: 0
++  explanation: "Harvesting food that will be consumed meets a recurring biological need, so it is labor. Building a table produces a durable object that outlasts the making, so it is work. Debating in an assembly is speech among plural equals in public, so it is action. The other orderings swap labor and work or treat fabrication as action."
++
++- question: "Why does Arendt connect action with the faculties of promising and forgiving?"
++  type: multiple-choice
++  options:
++    - "They turn action into a kind of fabrication with a planned end product"
++    - "They let labor produce lasting goods instead of things that are consumed"
++    - "They answer action's unpredictability and its irreversibility"
++    - "They confine action to the private household, where it is safe"
+   answer: 2
+-  explanation: "Most advanced ethics topics involve navigating competing principles and practical constraints. The correct answer identifies this structural tension."
++  explanation: "Because action enters a web of relations among other people, its consequences cannot be foreseen or undone. Promising binds an uncertain future, and forgiving releases people from what they have done. The other options misplace action: Arendt opposes modeling it on fabrication, does not link these faculties to labor, and places action in public rather than in the household."
+ 
+-- question: "The field of arendt: human condition & action emerged primarily because existing ethical frameworks proved insufficient for addressing novel dilemmas."
++- question: "For Arendt, a person can act in the full sense alone, without others present, as long as the act is free."
+   type: true-false
+-  answer: true
+-  explanation: "Applied ethics domains typically develop in response to novel technological or social challenges that don't fit neatly into traditional ethical categories."
+-
+-- question: "What is the relationship between arendt: human condition & action and foundational ethical theories like utilitarianism and deontology?"
+-  type: short-answer
+-  answer: "Arendt: Human Condition & Action applies foundational ethical theories to specific contexts, but also reveals tensions and limitations in those theories when applied to complex real-world scenarios."
+-  explanation: "This relationship is bidirectional: foundational theories guide applied ethics, while applied ethics often reveals problems requiring theoretical refinement."
++  answer: false
++  explanation: "Arendt ties action to the condition of plurality: it happens between people and needs others to see and hear it. Isolation removes the space of appearance in which action discloses who someone is."
+ 
+-- question: "How do differences in moral frameworks (consequentialist vs. deontological) lead to different conclusions in arendt: human condition & action?"
++- question: "What does Arendt mean when she says that action and speech disclose who someone is?"
+   type: short-answer
+-  answer: "Consequentialist approaches focus on outcomes and consequences, while deontological approaches emphasize duties and rights. In applied contexts, these frameworks often yield different practical recommendations."
+-  explanation: "Understanding how frameworks diverge in applied settings helps clarify what assumptions drive different ethical conclusions."
++  answer: "In acting and speaking before others, a person reveals a unique identity, who they are, as distinct from what they are, such as their talents or social role. This disclosure happens only among others and is often clearer to them than to the actor."
++  explanation: "Arendt separates the 'who' from the 'what'. Qualities and skills can be listed and shared with others; the 'who' appears only in deeds and words in public and is later preserved in stories. This is why she links action with plurality: without others to witness it, the disclosure cannot happen."
+ ```
+ 
+ ## Explainer
+ 
+-Arendt: Human Condition & Action brings together ethical theory and practice in a domain where novel challenges require careful reasoning. Unlike foundational ethics, which establishes abstract principles (utilitarianism, deontology, virtue ethics), applied ethics asks how these principles guide action in specific contexts.
++Hannah Arendt's The Human Condition (1958) asks what we are doing when we are active. She divides the active life, the vita activa, into three activities, each tied to a basic condition of human existence.
+ 
+-The field emerged because technological change, social complexity, and genuine uncertainty create situations where ethical frameworks don't automatically yield clear answers. For example, traditional ethical theory didn't specifically address questions about genetic modification, autonomous weapons, or algorithm bias—yet these issues demand careful moral reasoning.
++Labor answers to life itself. Eating, cleaning and growing food meet needs that return every day, and their products are consumed almost as soon as they appear. Arendt calls the human being as laborer animal laborans. Work answers to worldliness. The maker, homo faber, produces durable things such as tables, buildings and tools that can outlast their makers and together form a stable human world. Work follows a model: a plan comes first, and the process ends in a finished product. Action answers to plurality, the fact that people live on the earth as many distinct individuals. Action is speech and deeds carried out among others, and it needs no material go-between.
+ 
+-A key challenge in applied ethics is that competing frameworks often yield different practical conclusions. A utilitarian might endorse an action that maximizes overall welfare but harms individuals; a deontologist might reject that same action because it violates individual rights. In real-world contexts, decision-makers must navigate these competing frameworks while under time pressure and uncertainty.
++Two features of action follow. Action discloses who someone is, a unique identity that others see and later tell as a story. And action is a beginning. Arendt links this to natality: each birth brings someone new into the world, and each person can start something that no one could predict. Because action enters a web of other people's actions, its results are unpredictable and cannot be undone. Arendt names two faculties that answer these features: promising binds the future, and forgiving releases the past.
+ 
+-Most applied ethics also involves institutional, legal, and professional contexts that add layers of complexity. Medical ethics isn't just about what's morally right—it involves legal requirements (like informed consent), professional codes of conduct, and resource constraints. Environmental ethics isn't just about what we owe nature—it involves economic incentives, political institutions, and scientific uncertainty.
++Her historical claim is that the modern age overturned the old ranking of these activities. Fabrication rose with modern science and technology, and then labor came to dominate, as society turned into a vast household concerned with producing and consuming. She argues that Marx shared this outlook when he treated labor as the defining human activity and blurred the line between labor and work. The cost, for Arendt, is the shrinking of the public space where citizens appear to one another and act together.
+ 
+-Finally, applied ethics is inherently reflective. As practitioners grapple with specific cases, they often discover limitations in existing frameworks or generate new insights about fundamental principles. This feedback between practice and theory is what makes applied ethics a driving force in ongoing moral philosophy.
++Readers dispute how far to accept her account. Some critics see nostalgia for the Greek city-state, whose public life rested on the exclusion of women and slaves from politics. Feminist readers ask whether placing care and household needs outside politics hides real political questions. Others find in her work a lasting defense of politics as shared action among equals, which they set against the reduction of politics to administration.
+diff --git a/domains/philosophy/continental-philosophy/asian-philosophy-overview.md b/domains/philosophy/continental-philosophy/asian-philosophy-overview.md
+index ad7011903..40efabc2e 100644
+--- a/domains/philosophy/continental-philosophy/asian-philosophy-overview.md
++++ b/domains/philosophy/continental-philosophy/asian-philosophy-overview.md
+@@ -20,49 +20,55 @@ status: validated
+ Asian philosophical traditions—encompassing Confucianism, Taoism, Buddhism, Hindu philosophy, and many others—offer distinct approaches to fundamental questions. Unlike Western philosophy's emphasis on abstract rationality and subject-object dualism, many Asian traditions emphasize harmony, balance, relationality, and the integration of theory with practice and ethics. Confucianism emphasizes proper relationships and ritual; Taoism seeks alignment with the Way; Buddhism analyzes suffering and liberation; Vedantic philosophy explores the relationship between Brahman and Atman. These traditions engage with metaphysics, epistemology, ethics, and aesthetics but with different starting assumptions and priorities. Contemporary philosophy increasingly recognizes these as philosophical traditions, not merely religious or cultural systems. Asian philosophy enriches global philosophy by offering alternative conceptual frameworks, questioning Western assumptions, and providing resources for addressing contemporary problems.
+ 
+ ## How It's Best Learned
+-Engage with concrete cases and real-world scenarios in this domain. Read primary sources and case studies that illustrate the tensions between ethical frameworks and practical constraints. Discussion with peers working in or affected by the field helps clarify stakes and challenges.
++Read short passages side by side: a few sayings from the Analects on ritual and humaneness, then the opening chapters of the Daodejing and the story of Cook Ding in the Zhuangzi. For each, ask what a good life looks like and how one gets there. Then compare Mencius and Xunzi on whether human nature is good, to see that Confucianism contains real internal debate.
+ 
+ ## Common Misconceptions
+-- Applied ethics is just applying pre-existing rules; it actually requires developing new frameworks and refining existing ones.
+-- Applied ethics is merely professional advice; it is genuine philosophical inquiry addressing novel moral problems.
++- Wu wei means doing nothing. (It means acting without forcing or strain, in accord with the way things are; Cook Ding works hard at his craft, yet his skill flows without struggle.)
++- Confucianism is rigid rule-following and blind obedience to authority. (The Analects treats ritual without humaneness as empty, and Mencius argued that a ruler who abandons humaneness and rightness is no true ruler.)
++- Asian philosophy is mystical insight with no logic or argument. (Several traditions built detailed theories of argument and inference, including the Mohists in China, the Nyaya school in India and Buddhist logicians such as Dignaga and Dharmakirti.)
+ 
+ ## Questions
+ 
+ ```yaml
+-- question: "Which of the following best characterizes the main tension in Asian Philosophy: Confucianism & Taoism?"
++- question: "In the Zhuangzi, Cook Ding carves oxen so skillfully that his knife stays sharp for many years. What Daoist idea does the story illustrate?"
+   type: multiple-choice
+   options:
+-    - "Balancing individual autonomy with collective welfare"
+-    - "Determining which ethical framework applies in this domain"
+-    - "Navigating between competing moral principles and practical constraints"
+-    - "Establishing universal rules versus context-dependent decisions"
+-  answer: 2
+-  explanation: "Most advanced ethics topics involve navigating competing principles and practical constraints. The correct answer identifies this structural tension."
++    - "Ritual propriety performed correctly for its own sake"
++    - "Withdrawal from work and social roles into solitude"
++    - "Mastery gained by memorizing the rules of a craft"
++    - "Effortless action that follows the natural structure of things"
++  answer: 3
++  explanation: "Cook Ding's knife passes through the natural joints and spaces of the ox, so it meets no resistance and does not dull. The story shows wu wei: skilled action that follows the grain of things without strain. Ding does not withdraw from work, and his skill goes beyond rules he could state. Ritual propriety is a Confucian concern rather than the point of this Daoist story."
+ 
+-- question: "The field of asian philosophy: confucianism & taoism emerged primarily because existing ethical frameworks proved insufficient for addressing novel dilemmas."
++- question: "Mencius and Xunzi both count as Confucians. What is the main point on which they disagree?"
++  type: multiple-choice
++  options:
++    - "Whether ritual has any proper role in forming a person's moral character"
++    - "Whether human nature tends toward goodness or must be reshaped by ritual and effort"
++    - "Whether Confucius deserves to be honored as a model teacher of the Way"
++    - "Whether rulers should seek to govern their people through moral example"
++  answer: 1
++  explanation: "Mencius held that human nature contains sprouts of goodness, such as the alarm and compassion anyone feels on seeing a child about to fall into a well. Xunzi held that human nature left to itself leads to conflict, and that goodness comes from deliberate effort shaped by ritual and teachers. Both valued ritual, honored Confucius and wanted rulers to govern through virtue."
++
++- question: "The Analects treats ritual carried out without humaneness behind it as empty."
+   type: true-false
+   answer: true
+-  explanation: "Applied ethics domains typically develop in response to novel technological or social challenges that don't fit neatly into traditional ethical categories."
+-
+-- question: "What is the relationship between asian philosophy: confucianism & taoism and foundational ethical theories like utilitarianism and deontology?"
+-  type: short-answer
+-  answer: "Asian Philosophy: Confucianism & Taoism applies foundational ethical theories to specific contexts, but also reveals tensions and limitations in those theories when applied to complex real-world scenarios."
+-  explanation: "This relationship is bidirectional: foundational theories guide applied ethics, while applied ethics often reveals problems requiring theoretical refinement."
++  explanation: "Confucius asks what a person who lacks humaneness (ren) could have to do with ritual (li). Ritual gives humaneness a shape, and humaneness gives ritual its point. This is why Confucianism is more than rule-following: correct forms matter because they express and train real care for others."
+ 
+-- question: "How do differences in moral frameworks (consequentialist vs. deontological) lead to different conclusions in asian philosophy: confucianism & taoism?"
++- question: "How does the Daodejing respond to the Confucian program of cultivating virtue through ritual and learning?"
+   type: short-answer
+-  answer: "Consequentialist approaches focus on outcomes and consequences, while deontological approaches emphasize duties and rights. In applied contexts, these frameworks often yield different practical recommendations."
+-  explanation: "Understanding how frameworks diverge in applied settings helps clarify what assumptions drive different ethical conclusions."
++  answer: "The Daodejing suggests that named virtues and rules of ritual arise only after the Dao has been lost, so stressing them treats a symptom. It urges a return to simplicity and to action without forcing."
++  explanation: "Confucians hold that ritual, study and right relationships shape people into exemplary persons. The Daodejing reads the need for such teachings as a sign of decline from a simpler accord with the Dao. Its ideal ruler governs lightly, and its image of water, soft yet able to wear away what is hard, praises yielding over force."
+ ```
+ 
+ ## Explainer
+ 
+-Asian Philosophy: Confucianism & Taoism brings together ethical theory and practice in a domain where novel challenges require careful reasoning. Unlike foundational ethics, which establishes abstract principles (utilitarianism, deontology, virtue ethics), applied ethics asks how these principles guide action in specific contexts.
++The title of this topic names two Chinese traditions, Confucianism and Daoism (also spelled Taoism), but the wider field of Asian philosophy includes Buddhist thought, the schools of Indian philosophy such as Vedanta, and much else. These traditions take up questions that Western philosophy also asks, about the good life, knowledge and what is real, often from different starting points and with a close tie between theory and practice.
+ 
+-The field emerged because technological change, social complexity, and genuine uncertainty create situations where ethical frameworks don't automatically yield clear answers. For example, traditional ethical theory didn't specifically address questions about genetic modification, autonomous weapons, or algorithm bias—yet these issues demand careful moral reasoning.
++Confucianism grows from the Analects, a collection of sayings of Confucius and his disciples compiled after his death. Its central virtue is ren, often translated as humaneness or benevolence. Ren takes shape through li, the rituals and proprieties that govern relations between parent and child, ruler and subject, friend and friend. The goal is to become a junzi, an exemplary person whose conduct sets a pattern for others. The Analects treats filial piety and respect for elder siblings as the root of humaneness. Later Confucians disagreed sharply. Mencius held that human nature has sprouts of goodness that need cultivating, while Xunzi held that goodness comes from deliberate effort guided by ritual and teachers.
+ 
+-A key challenge in applied ethics is that competing frameworks often yield different practical conclusions. A utilitarian might endorse an action that maximizes overall welfare but harms individuals; a deontologist might reject that same action because it violates individual rights. In real-world contexts, decision-makers must navigate these competing frameworks while under time pressure and uncertainty.
++Daoism draws on the Daodejing, traditionally attributed to Laozi, whose historical existence scholars debate, and on the Zhuangzi. The Dao, or Way, is the source and pattern of all things, and the Daodejing opens by saying that the Dao that can be spoken of is not the constant Dao. The Daoist ideal is wu wei, action without forcing, which follows the grain of things as water flows around obstacles. Daoist texts often treat Confucian virtues as signs that the Way has been lost. The Zhuangzi adds playful doubt about fixed viewpoints, as in the story of Zhuangzi dreaming he was a butterfly and waking unsure which of the two he was.
+ 
+-Most applied ethics also involves institutional, legal, and professional contexts that add layers of complexity. Medical ethics isn't just about what's morally right—it involves legal requirements (like informed consent), professional codes of conduct, and resource constraints. Environmental ethics isn't just about what we owe nature—it involves economic incentives, political institutions, and scientific uncertainty.
++The two traditions are often described as complements in Chinese culture: Confucianism for public life and duty, Daoism for spontaneity and retreat.
+ 
+-Finally, applied ethics is inherently reflective. As practitioners grapple with specific cases, they often discover limitations in existing frameworks or generate new insights about fundamental principles. This feedback between practice and theory is what makes applied ethics a driving force in ongoing moral philosophy.
++Contemporary philosophy has moved toward reading these works as philosophy in their own right, with arguments and positions, rather than only as religion or custom. Comparative work also links them to Western thought. Virtue ethicists compare Confucius with Aristotle, and Heidegger's interest in Daoist texts is documented, though how much they shaped his thinking is debated.
+diff --git a/domains/philosophy/continental-philosophy/badiou-event-truth.md b/domains/philosophy/continental-philosophy/badiou-event-truth.md
+index 49bf8e06d..61c294adc 100644
+--- a/domains/philosophy/continental-philosophy/badiou-event-truth.md
++++ b/domains/philosophy/continental-philosophy/badiou-event-truth.md
+@@ -20,49 +20,55 @@ status: validated
+ Alain Badiou's philosophy centers on the event as a rupture in established order that creates possibility for truth. Against postmodern skepticism about grand narratives, Badiou argues that authentic truths exist—but only emerge through radical events (political revolutions, scientific discoveries, artistic innovations, love) that exceed the situation's existing categories. An event is unpresentable within normal order; it declares what was previously impossible possible. Subjects come into being through fidelity to events—commitment to realizing the possibilities an event opens. This theory resists both cynical relativism and fixed dogmatism: truth is neither impossible nor settled but emerges through ongoing fidelity to events that transform situations. Badiou's work provides a philosophy of rupture and transformation against incrementalism, offering resources for revolutionary thought.
+ 
+ ## How It's Best Learned
+-Engage with concrete cases and real-world scenarios in this domain. Read primary sources and case studies that illustrate the tensions between ethical frameworks and practical constraints. Discussion with peers working in or affected by the field helps clarify stakes and challenges.
++Begin with Badiou's Ethics, which sets out event, fidelity and subject in plain prose, before turning to the set theory of Being and Event. Pick one case, such as falling in love or the start of a political movement, and trace it through his stages: the situation, the event, the naming of it, and the decision to stay faithful. Then ask what betraying it would look like.
+ 
+ ## Common Misconceptions
+-- Applied ethics is just applying pre-existing rules; it actually requires developing new frameworks and refining existing ones.
+-- Applied ethics is merely professional advice; it is genuine philosophical inquiry addressing novel moral problems.
++- Any big or surprising happening counts as an event. (An event in Badiou's sense exceeds the categories of its situation and takes effect only through the fidelity it calls forth; many shocks are changes that the existing order already knows how to classify.)
++- For Badiou, a truth is a statement that matches the facts. (He treats a truth as a process, begun by an event and carried by fidelity, that the situation's established knowledge cannot classify.)
++- Badiou's use of set theory is a metaphor or an illustration. (He claims that mathematics is ontology: set theory states what can be said of being as pure multiplicity, which is why Being and Event builds on it.)
+ 
+ ## Questions
+ 
+ ```yaml
+-- question: "Which of the following best characterizes the main tension in Badiou: Event & Truth?"
++- question: "Why, for Badiou, can a situation's established order not recognize an event as belonging to it?"
+   type: multiple-choice
+   options:
+-    - "Balancing individual autonomy with collective welfare"
+-    - "Determining which ethical framework applies in this domain"
+-    - "Navigating between competing moral principles and practical constraints"
+-    - "Establishing universal rules versus context-dependent decisions"
++    - "Events take place outside history altogether, in a timeless realm of pure ideas"
++    - "Events are illusions that later, careful analysis exposes as ordinary changes"
++    - "The event exceeds the categories the situation uses to count and classify what belongs to it"
++    - "Only the state of the situation has the authority to declare that an event occurred"
+   answer: 2
+-  explanation: "Most advanced ethics topics involve navigating competing principles and practical constraints. The correct answer identifies this structural tension."
++  explanation: "An event, for Badiou, is undecidable from inside the situation because nothing in the situation's existing categories counts it. Its belonging must be decided by an intervention that names it, and its consequences unfold through fidelity. Events occur in concrete situations, so they are not timeless; they are not illusions; and the state of the situation is the very order that fails to register them."
+ 
+-- question: "The field of badiou: event & truth emerged primarily because existing ethical frameworks proved insufficient for addressing novel dilemmas."
+-  type: true-false
+-  answer: true
+-  explanation: "Applied ethics domains typically develop in response to novel technological or social challenges that don't fit neatly into traditional ethical categories."
++- question: "In Badiou's Ethics, what does the 'simulacrum' of a truth name?"
++  type: multiple-choice
++  options:
++    - "Fidelity to a false event whose claims are addressed to a closed, particular community"
++    - "The slow fading of an event from public memory over time"
++    - "Giving up fidelity to a real event under pressure or from fatigue"
++    - "An attempt to force a truth to name and control everything in a situation"
++  answer: 0
++  explanation: "Badiou names three forms of evil, each a corruption of a truth process. The simulacrum imitates the form of an event but addresses only a particular group, as when a regime claims a revolution for one nation or race. Giving up fidelity is betrayal, and forcing a truth to name everything is disaster. Fading from memory is not one of his categories."
+ 
+-- question: "What is the relationship between badiou: event & truth and foundational ethical theories like utilitarianism and deontology?"
+-  type: short-answer
+-  answer: "Badiou: Event & Truth applies foundational ethical theories to specific contexts, but also reveals tensions and limitations in those theories when applied to complex real-world scenarios."
+-  explanation: "This relationship is bidirectional: foundational theories guide applied ethics, while applied ethics often reveals problems requiring theoretical refinement."
++- question: "For Badiou, a subject exists before the event and then decides whether to pay attention to it."
++  type: true-false
++  answer: false
++  explanation: "Badiou holds that a subject is constituted by fidelity to an event. An individual becomes part of a subject by committing to an event's consequences and working them out in the situation. Before the event there is no subject in his sense, only individuals within the existing order."
+ 
+-- question: "How do differences in moral frameworks (consequentialist vs. deontological) lead to different conclusions in badiou: event & truth?"
++- question: "How does Badiou distinguish truth from knowledge?"
+   type: short-answer
+-  answer: "Consequentialist approaches focus on outcomes and consequences, while deontological approaches emphasize duties and rights. In applied contexts, these frameworks often yield different practical recommendations."
+-  explanation: "Understanding how frameworks diverge in applied settings helps clarify what assumptions drive different ethical conclusions."
++  answer: "Knowledge names and classifies what a situation already presents, using its established categories. A truth is a process begun by an event and carried forward by fidelity; it gathers elements the existing knowledge cannot classify and is addressed to everyone."
++  explanation: "Badiou calls a truth generic: no property recognized by established knowledge can single it out. This is why truths can change a situation instead of confirming it. It also explains his claim that truths are universal, since they do not belong to any particular group's categories."
+ ```
+ 
+ ## Explainer
+ 
+-Badiou: Event & Truth brings together ethical theory and practice in a domain where novel challenges require careful reasoning. Unlike foundational ethics, which establishes abstract principles (utilitarianism, deontology, virtue ethics), applied ethics asks how these principles guide action in specific contexts.
++Alain Badiou built his philosophy against two trends. One is the view, which he later called democratic materialism, that there are only bodies and languages, with no truths beyond them. The other is the dogmatic view that the truth is already settled. His answer, set out in Being and Event (1988) and Logics of Worlds (2006), is that truths exist but are rare. They are produced rather than found, and each begins with an event.
+ 
+-The field emerged because technological change, social complexity, and genuine uncertainty create situations where ethical frameworks don't automatically yield clear answers. For example, traditional ethical theory didn't specifically address questions about genetic modification, autonomous weapons, or algorithm bias—yet these issues demand careful moral reasoning.
++Badiou starts from an unusual thesis: mathematics is ontology. Set theory, in which every object is a set built from other sets starting from the empty set, is for him the science of being as pure multiplicity. A situation is any structured multiple, such as a society, a field of science or an artistic tradition. The situation counts certain things as belonging to it. Over this sits the state of the situation, which groups and represents those elements and tends to keep things as they are. Established knowledge classifies everything according to these counts.
+ 
+-A key challenge in applied ethics is that competing frameworks often yield different practical conclusions. A utilitarian might endorse an action that maximizes overall welfare but harms individuals; a deontologist might reject that same action because it violates individual rights. In real-world contexts, decision-makers must navigate these competing frameworks while under time pressure and uncertainty.
++An event is a happening that exceeds this structure. It occurs at a marginal point where the situation's count has a blind spot, and whether it belongs to the situation cannot be decided from within. Someone must intervene, name the event and wager that it happened. Badiou's examples include political revolutions, breakthroughs in mathematics, new artistic forms and a love encounter. These four fields, politics, science, art and love, are where truths arise. Philosophy, in his view, produces no truths of its own; it thinks together the truths these fields produce.
+ 
+-Most applied ethics also involves institutional, legal, and professional contexts that add layers of complexity. Medical ethics isn't just about what's morally right—it involves legal requirements (like informed consent), professional codes of conduct, and resource constraints. Environmental ethics isn't just about what we owe nature—it involves economic incentives, political institutions, and scientific uncertainty.
++A truth is the process by which the consequences of an event are worked out across the situation. Badiou calls this process fidelity, and those who carry it out form a subject. The subject does not exist before the event; fidelity brings it into being. In love the subject is the couple formed by the encounter, and in politics it is the group of militants who carry a cause forward. Because a truth is generic, gathering elements that no existing category picks out, it is universal and addressed to all.
+ 
+-Finally, applied ethics is inherently reflective. As practitioners grapple with specific cases, they often discover limitations in existing frameworks or generate new insights about fundamental principles. This feedback between practice and theory is what makes applied ethics a driving force in ongoing moral philosophy.
++Badiou's Ethics draws an ethics from this account. Evil, for him, is a corruption of a truth process: the simulacrum, a false event addressed to a closed group; betrayal, giving up fidelity; and disaster, forcing a truth to name everything. Some critics ask whether the event is a secular miracle beyond argument, and whether a stress on rupture can account for gradual change. Defenders reply that fidelity is slow, patient work within the situation.
+diff --git a/domains/philosophy/continental-philosophy/benjamin-work-of-art.md b/domains/philosophy/continental-philosophy/benjamin-work-of-art.md
+index 599af570a..b188868d0 100644
+--- a/domains/philosophy/continental-philosophy/benjamin-work-of-art.md
++++ b/domains/philosophy/continental-philosophy/benjamin-work-of-art.md
+@@ -22,49 +22,57 @@ status: validated
+ Walter Benjamin's essay 'The Work of Art in the Age of Mechanical Reproduction' argues that technological reproduction transforms art's fundamental nature. Traditional art possesses 'aura'—authenticity, uniqueness, presence in time and space, embedded in ritual. Mechanical reproduction (photography, film) destroys aura; copies are indistinguishable from originals. This loss seems catastrophic until Benjamin recognizes liberatory potential: mass reproducibility democratizes art, freeing it from elite control and ritual contexts. Reproduced art engages masses politically rather than individually contemplatively. Yet Benjamin worries about how this democratization is appropriated—fascism uses mass media to mystify and mobilize. His work remains essential for understanding how technology transforms cultural production, authenticity, and politics in the age of digital reproduction.
+ 
+ ## How It's Best Learned
+-Engage with concrete cases and real-world scenarios in this domain. Read primary sources and case studies that illustrate the tensions between ethical frameworks and practical constraints. Discussion with peers working in or affected by the field helps clarify stakes and challenges.
++Read the essay's sections on aura and on film beside Adorno's 1936 letter replying to it, a starting point for the Frankfurt School debate over mass culture. Then test the concepts on a case: a painting seen in its museum and the same painting as a phone background. Ask what happens to its cult value, its exhibition value and the viewer's attention.
+ 
+ ## Common Misconceptions
+-- Applied ethics is just applying pre-existing rules; it actually requires developing new frameworks and refining existing ones.
+-- Applied ethics is merely professional advice; it is genuine philosophical inquiry addressing novel moral problems.
++- Benjamin mourns the loss of aura and condemns reproduction. (His stance is ambivalent: he sees in the decline of aura a release of art from ritual and new political uses, while warning that fascism can exploit the same media.)
++- Aura means artistic quality or beauty. (Aura names the work's unique existence in one time and place, with the distance and authority that come from its place in tradition and ritual; a plain devotional object can have an aura that a photograph of a masterpiece lacks.)
++- Benjamin and Adorno shared one view of mass culture because both belonged to the Frankfurt School circle. (Adorno objected that Benjamin overrated film's progressive potential and underrated autonomous art, a disagreement that runs through critical theory.)
+ 
+ ## Questions
+ 
+ ```yaml
+-- question: "Which of the following best characterizes the main tension in Benjamin: Art, Aura & Reproducibility?"
++- question: "According to Benjamin, what does technical reproduction weaken in a work of art?"
+   type: multiple-choice
+   options:
+-    - "Balancing individual autonomy with collective welfare"
+-    - "Determining which ethical framework applies in this domain"
+-    - "Navigating between competing moral principles and practical constraints"
+-    - "Establishing universal rules versus context-dependent decisions"
+-  answer: 2
+-  explanation: "Most advanced ethics topics involve navigating competing principles and practical constraints. The correct answer identifies this structural tension."
+-
+-- question: "The field of benjamin: art, aura & reproducibility emerged primarily because existing ethical frameworks proved insufficient for addressing novel dilemmas."
++    - "Its technical quality, since every copy blurs some of the original's fine detail"
++    - "Its unique here and now, and the authority that tradition gives it"
++    - "Its market price, since cheap copies compete with originals for buyers"
++    - "Its power to carry political content to a large audience"
++  answer: 1
++  explanation: "Benjamin argues that reproduction detaches the work from the domain of tradition. A copy can meet the viewer anywhere, so the original's here and now, and the authority tied to it, lose their hold. His concern is not image quality or price, and he thinks reproduction increases art's political reach rather than weakening it."
++
++- question: "Benjamin contrasts cult value with exhibition value. Which change best illustrates the shift he describes?"
++  type: multiple-choice
++  options:
++    - "A painter gives up oil paint and begins working in watercolor instead"
++    - "A museum raises ticket prices for its most famous painting"
++    - "A collector chooses to buy an original canvas rather than a print"
++    - "A statue once kept hidden in a temple becomes an image anyone can view"
++  answer: 3
++  explanation: "Cult value belongs to works whose importance lies in their ritual existence, sometimes kept out of view, such as images reserved for priests. Exhibition value belongs to works made to be seen, and reproduction pushes art toward it. A change of medium, a price change or a collector's purchase does not involve this shift from ritual presence to display."
++
++- question: "Benjamin's essay ends by contrasting fascism's aestheticizing of politics with communism's politicizing of art."
+   type: true-false
+   answer: true
+-  explanation: "Applied ethics domains typically develop in response to novel technological or social challenges that don't fit neatly into traditional ethical categories."
++  explanation: "In the epilogue Benjamin argues that fascism lets the masses express themselves while leaving property relations untouched, and that it turns politics into spectacle, ending in the glorification of war. Communism, he says, responds by politicizing art. The contrast shows that his account of reproduction is a political argument as well as an aesthetic one."
+ 
+-- question: "What is the relationship between benjamin: art, aura & reproducibility and foundational ethical theories like utilitarianism and deontology?"
++- question: "Why did Adorno object to Benjamin's argument about reproduction and film?"
+   type: short-answer
+-  answer: "Benjamin: Art, Aura & Reproducibility applies foundational ethical theories to specific contexts, but also reveals tensions and limitations in those theories when applied to complex real-world scenarios."
+-  explanation: "This relationship is bidirectional: foundational theories guide applied ethics, while applied ethics often reveals problems requiring theoretical refinement."
+-
+-- question: "How do differences in moral frameworks (consequentialist vs. deontological) lead to different conclusions in benjamin: art, aura & reproducibility?"
+-  type: short-answer
+-  answer: "Consequentialist approaches focus on outcomes and consequences, while deontological approaches emphasize duties and rights. In applied contexts, these frameworks often yield different practical recommendations."
+-  explanation: "Understanding how frameworks diverge in applied settings helps clarify what assumptions drive different ethical conclusions."
++  answer: "Adorno thought Benjamin was too hopeful that film and mass reproduction would produce critical, politically awake audiences, and too quick to treat autonomous art as merely auratic. For Adorno, products of the culture industry tend to train audiences in conformity, while demanding autonomous art can keep a critical distance."
++  explanation: "This disagreement is a central debate in Frankfurt School critical theory. Adorno's 1936 letter to Benjamin pressed these points, and his later work with Horkheimer on the culture industry developed them. Benjamin's essay is more open to the political uses of new media, though it too warns that fascism can exploit them."
+ ```
+ 
+ ## Explainer
+ 
+-Benjamin: Art, Aura & Reproducibility brings together ethical theory and practice in a domain where novel challenges require careful reasoning. Unlike foundational ethics, which establishes abstract principles (utilitarianism, deontology, virtue ethics), applied ethics asks how these principles guide action in specific contexts.
++Walter Benjamin's essay on the work of art, first published in 1936 and revised in several versions, asks what happens to art when machines can reproduce it. Art has always been copied, by pupils, by forgers and, in ancient Greece, by founding and stamping. Photography and film change the situation, because reproduction is now built into the medium. From a photographic negative one can make any number of prints, and asking for the authentic print makes little sense.
++
++Benjamin's key term is aura. A traditional work has a unique existence in one place and time, and its history of ownership and physical change belongs to it. This here and now grounds its authenticity and its authority. Benjamin also describes aura through natural experience: the unique appearance of a distance, however close the thing may be, as when one follows a mountain range on the horizon on a summer afternoon. He traces aura to art's origins in ritual, first magical and then religious. Even when beauty became the object of a secular cult, art kept traces of that ritual function.
+ 
+-The field emerged because technological change, social complexity, and genuine uncertainty create situations where ethical frameworks don't automatically yield clear answers. For example, traditional ethical theory didn't specifically address questions about genetic modification, autonomous weapons, or algorithm bias—yet these issues demand careful moral reasoning.
++Reproduction weakens aura. A copy can meet the viewer halfway, in a home, a magazine or a cinema, and the original's authority as a singular presence loses its hold. Benjamin links this to a desire of the modern masses to bring things closer. Art's value shifts from cult value, rooted in ritual existence, to exhibition value, rooted in being seen.
+ 
+-A key challenge in applied ethics is that competing frameworks often yield different practical conclusions. A utilitarian might endorse an action that maximizes overall welfare but harms individuals; a deontologist might reject that same action because it violates individual rights. In real-world contexts, decision-makers must navigate these competing frameworks while under time pressure and uncertainty.
++Benjamin's stance is ambivalent. Freed from ritual, art can come to rest on politics. Film also trains a new kind of perception. The camera reveals details the naked eye misses, an optical unconscious, and the audience takes up the camera's testing attitude toward what it sees. Benjamin contrasts the concentration of a viewer absorbed by a painting with the distracted reception of film and architecture, through which new habits of perception form.
+ 
+-Most applied ethics also involves institutional, legal, and professional contexts that add layers of complexity. Medical ethics isn't just about what's morally right—it involves legal requirements (like informed consent), professional codes of conduct, and resource constraints. Environmental ethics isn't just about what we owe nature—it involves economic incentives, political institutions, and scientific uncertainty.
++The danger appears in the epilogue. Fascism, Benjamin argues, aestheticizes politics: it gives the masses a chance to express themselves instead of their rights, and turns politics into spectacle whose end is war. Communism answers by politicizing art.
+ 
+-Finally, applied ethics is inherently reflective. As practitioners grapple with specific cases, they often discover limitations in existing frameworks or generate new insights about fundamental principles. This feedback between practice and theory is what makes applied ethics a driving force in ongoing moral philosophy.
++Benjamin was linked to the Institute for Social Research, and Adorno answered the essay in a 1936 letter. Adorno held that Benjamin overrated film's critical promise and underrated autonomous art. Their debate continues in arguments about digital media, where images circulate without limit while originals still draw crowds.
+diff --git a/domains/philosophy/continental-philosophy/continental-philosophy-of-religion.md b/domains/philosophy/continental-philosophy/continental-philosophy-of-religion.md
+index 865f42011..e1cb8198d 100644
+--- a/domains/philosophy/continental-philosophy/continental-philosophy-of-religion.md
++++ b/domains/philosophy/continental-philosophy/continental-philosophy-of-religion.md
+@@ -22,49 +22,55 @@ status: validated
+ Continental philosophy of religion applies phenomenological and hermeneutic approaches to religion, treating it seriously as human phenomenon requiring interpretation beyond theological or naturalistic reduction. Rather than asking whether God exists, continental approaches examine how religion structures experience, community, ethics, and meaning. Philosophers like Hegel, Nietzsche, Heidegger, Levinas, and Derrida engage with theological categories to illuminate philosophical problems. The field examines faith, revelation, prayer, and the sacred from philosophical perspective. It explores how secularization transforms but doesn't eliminate religious concerns. Continental philosophy of religion rejects modernist attempts to eliminate religion through reason while avoiding fundamentalism. It engages resources from theology and religious traditions for philosophical thinking about transcendence, obligation, and meaning, recognizing that even ostensibly secular philosophy inherits religious concepts and concerns.
+ 
+ ## How It's Best Learned
+-Engage with concrete cases and real-world scenarios in this domain. Read primary sources and case studies that illustrate the tensions between ethical frameworks and practical constraints. Discussion with peers working in or affected by the field helps clarify stakes and challenges.
++Start from Husserl's bracketing of existence claims and ask what a description of prayer or ritual looks like when the question of God's existence is set aside. Then read short texts in order: Nietzsche's madman passage in The Gay Science, Heidegger on onto-theology, and Levinas on the face. Finish with the debate between Janicaud and Marion over phenomenology's theological turn.
+ 
+ ## Common Misconceptions
+-- Applied ethics is just applying pre-existing rules; it actually requires developing new frameworks and refining existing ones.
+-- Applied ethics is merely professional advice; it is genuine philosophical inquiry addressing novel moral problems.
++- Continental philosophy of religion tries to prove or disprove that God exists. (It mostly sets that question aside and studies how faith, the sacred, revelation and religious texts shape experience and meaning; arguments for and against God's existence are more central to analytic philosophy of religion.)
++- Nietzsche's "God is dead" is a claim to have refuted God. (It is a diagnosis of European culture: belief in God has lost the power to ground shared values, and the consequences have not yet been faced.)
++- Bringing God into phenomenology is an accepted part of the method. (Janicaud argued that the turn to God in French phenomenology broke the method's neutrality; Marion and others reply that phenomenology must allow for appearances that exceed what consciousness can grasp. The debate remains open.)
+ 
+ ## Questions
+ 
+ ```yaml
+-- question: "Which of the following best characterizes the main tension in Continental Philosophy of Religion?"
++- question: "Dominique Janicaud criticized the 'theological turn' of French phenomenology mainly because he held that it:"
+   type: multiple-choice
+   options:
+-    - "Balancing individual autonomy with collective welfare"
+-    - "Determining which ethical framework applies in this domain"
+-    - "Navigating between competing moral principles and practical constraints"
+-    - "Establishing universal rules versus context-dependent decisions"
++    - "brought theological commitments into a method meant to describe only what appears"
++    - "ignored religious experience and treated faith as a private feeling"
++    - "relied on analytic proofs of God's existence instead of description"
++    - "reduced religion to the economic and social forces that produce it"
++  answer: 0
++  explanation: "Janicaud argued that thinkers such as Levinas and Marion used phenomenology to open a path toward transcendence, which he saw as theology entering a method bound to describe what appears. He did not charge them with ignoring religion, using analytic proofs or offering economic reductions; his complaint was that they brought in too much theology."
++
++- question: "What does Heidegger's critique of 'onto-theology' object to in the metaphysical tradition?"
++  type: multiple-choice
++  options:
++    - "It denies that beings have any first cause or ground, leaving God out of the picture"
++    - "It describes religious feelings in detail but offers no arguments about God"
++    - "It reduces God to the highest being and the first cause of all beings"
++    - "It makes faith depend on scripture alone and rejects philosophical reasoning"
+   answer: 2
+-  explanation: "Most advanced ethics topics involve navigating competing principles and practical constraints. The correct answer identifies this structural tension."
++  explanation: "Heidegger argues that metaphysics folds the question of Being into a highest being that grounds all others, the God of the philosophers understood as self-caused cause. He remarks that no one can pray or sacrifice to such a God. The critique opened space for later thinkers to separate the God of faith from the God of metaphysics. The other options misdescribe both the tradition and Heidegger's objection."
+ 
+-- question: "The field of continental philosophy of religion emerged primarily because existing ethical frameworks proved insufficient for addressing novel dilemmas."
++- question: "Nietzsche's announcement that God is dead is mainly a diagnosis of European culture rather than a logical disproof of God's existence."
+   type: true-false
+   answer: true
+-  explanation: "Applied ethics domains typically develop in response to novel technological or social challenges that don't fit neatly into traditional ethical categories."
+-
+-- question: "What is the relationship between continental philosophy of religion and foundational ethical theories like utilitarianism and deontology?"
+-  type: short-answer
+-  answer: "Continental Philosophy of Religion applies foundational ethical theories to specific contexts, but also reveals tensions and limitations in those theories when applied to complex real-world scenarios."
+-  explanation: "This relationship is bidirectional: foundational theories guide applied ethics, while applied ethics often reveals problems requiring theoretical refinement."
++  explanation: "In The Gay Science, the madman says that we have killed God and that people do not yet grasp what they have done. The point concerns the collapse of belief as the ground of shared values and meaning. Nietzsche's worry is what follows, including the threat of nihilism, once that ground is gone."
+ 
+-- question: "How do differences in moral frameworks (consequentialist vs. deontological) lead to different conclusions in continental philosophy of religion?"
++- question: "How does a phenomenological approach to religion differ from asking whether God exists?"
+   type: short-answer
+-  answer: "Consequentialist approaches focus on outcomes and consequences, while deontological approaches emphasize duties and rights. In applied contexts, these frameworks often yield different practical recommendations."
+-  explanation: "Understanding how frameworks diverge in applied settings helps clarify what assumptions drive different ethical conclusions."
++  answer: "It sets the existence question aside and describes how the sacred, prayer, revelation or faith show up in experience and shape meaning, community and obligation. The aim is to understand religious life as it is lived, rather than to prove or refute its object."
++  explanation: "Husserl's method brackets claims about whether things exist so that their mode of appearing can be studied. Applied to religion, this lets philosophers describe faith or the call of the other person without first settling metaphysical disputes. Critics such as Janicaud question whether the bracketing holds once thinkers start describing God."
+ ```
+ 
+ ## Explainer
+ 
+-Continental Philosophy of Religion brings together ethical theory and practice in a domain where novel challenges require careful reasoning. Unlike foundational ethics, which establishes abstract principles (utilitarianism, deontology, virtue ethics), applied ethics asks how these principles guide action in specific contexts.
++Continental philosophy of religion takes religion seriously as a human phenomenon that calls for interpretation. It does not treat religion only as a set of claims to be proved or refuted, and it does not reduce religion to psychology or social function. It asks how religion shapes experience, community, ethics and meaning.
+ 
+-The field emerged because technological change, social complexity, and genuine uncertainty create situations where ethical frameworks don't automatically yield clear answers. For example, traditional ethical theory didn't specifically address questions about genetic modification, autonomous weapons, or algorithm bias—yet these issues demand careful moral reasoning.
++The approach has roots in nineteenth-century thought. Hegel treated religion as presenting in images and stories the same truth that philosophy grasps in concepts. Kierkegaard insisted that faith is a passionate, individual commitment that reason cannot secure, and he used the story of Abraham and Isaac to press the point. Nietzsche's madman, announcing that God is dead, diagnosed a culture whose highest values had lost their ground.
+ 
+-A key challenge in applied ethics is that competing frameworks often yield different practical conclusions. A utilitarian might endorse an action that maximizes overall welfare but harms individuals; a deontologist might reject that same action because it violates individual rights. In real-world contexts, decision-makers must navigate these competing frameworks while under time pressure and uncertainty.
++Phenomenology gave the field its method. Husserl taught that philosophers should bracket the question of whether things exist and describe how they appear. Applied to religion, this lets one study prayer, ritual or the sense of the holy as experiences with their own structure. Heidegger's early lectures examined the lived experience of the first Christian communities, and his later critique of onto-theology attacked metaphysics for turning God into the highest being and first cause. That critique invited later thinkers to separate the God of faith from the God of the philosophers.
+ 
+-Most applied ethics also involves institutional, legal, and professional contexts that add layers of complexity. Medical ethics isn't just about what's morally right—it involves legal requirements (like informed consent), professional codes of conduct, and resource constraints. Environmental ethics isn't just about what we owe nature—it involves economic incentives, political institutions, and scientific uncertainty.
++In France this led to what Dominique Janicaud called a theological turn. Levinas described the face of the other person as a demand that comes from beyond what I can grasp, and he linked this demand to the trace of God. Jean-Luc Marion developed an account of saturated phenomena, appearances that overflow any concept, with revelation as a central case. Janicaud objected that this smuggled theology into a method meant to stay neutral. Defenders reply that phenomenology must describe what is given wherever it leads. The debate remains open.
+ 
+-Finally, applied ethics is inherently reflective. As practitioners grapple with specific cases, they often discover limitations in existing frameworks or generate new insights about fundamental principles. This feedback between practice and theory is what makes applied ethics a driving force in ongoing moral philosophy.
++Derrida engaged religion in a different register. He wrote of a messianic hope for a justice to come, detached from any particular tradition's messiah, and John Caputo read this as a religion without religion. Others trace how secular modernity inherits religious concepts. Carl Schmitt argued that the central concepts of the modern theory of the state are secularized theological concepts. On such readings, secularization transforms religious concerns more than it ends them.
+diff --git a/domains/philosophy/continental-philosophy/disability-phenomenology.md b/domains/philosophy/continental-philosophy/disability-phenomenology.md
+index 638cfa4ab..0b2b87770 100644
+--- a/domains/philosophy/continental-philosophy/disability-phenomenology.md
++++ b/domains/philosophy/continental-philosophy/disability-phenomenology.md
+@@ -22,49 +22,57 @@ status: validated
+ Disability phenomenology applies phenomenological analysis to disability experience, challenging medical models that treat disability as individual deficit. Phenomenological approaches examine how disability transforms lived experience, embodiment, and world-engagement. Disabled phenomenologists describe distinctive ways of relating to space (accessibility shapes how space is navigable), time (chronic illness involves different temporal experience), and bodies (living in a body that doesn't conform to norms involves particular existential situation). Rather than treating disability as tragedy or difference to accommodate, disability phenomenology explores its lived reality and the meanings it carries. This work contests normative assumptions about able-bodiedness and questions what capacities and functionings count as essential or deficient. It provides philosophical grounding for the social model of disability while acknowledging disability's embodied reality.
+ 
+ ## How It's Best Learned
+-Engage with concrete cases and real-world scenarios in this domain. Read primary sources and case studies that illustrate the tensions between ethical frameworks and practical constraints. Discussion with peers working in or affected by the field helps clarify stakes and challenges.
++Begin with the distinction from disability ethics between impairment and disabling barriers. Then read Merleau-Ponty's passage on the blind person's cane next to a first-person account, such as S. Kay Toombs on living with multiple sclerosis. Map a familiar route as a wheelchair user lives it: which surfaces become obstacles, which detours stretch the time, and where stares change the experience.
+ 
+ ## Common Misconceptions
+-- Applied ethics is just applying pre-existing rules; it actually requires developing new frameworks and refining existing ones.
+-- Applied ethics is merely professional advice; it is genuine philosophical inquiry addressing novel moral problems.
++- Disability phenomenology is mostly a catalogue of suffering. (Many accounts describe adaptation, skill and new ways of inhabiting the world; Havi Carel, for example, argues that well-being remains possible within illness.)
++- The social model means impairments themselves do not matter. (It separates impairment from disabling barriers; phenomenologists and critics such as Tom Shakespeare and Susan Wendell argue that pain, fatigue and other effects of impairment belong to lived experience too.)
++- A disabled body is a standard body minus some capacities. (Phenomenology describes a reorganized way of being in the world: habits and tools such as a cane or wheelchair become part of how space is perceived and reached.)
+ 
+ ## Questions
+ 
+ ```yaml
+-- question: "Which of the following best characterizes the main tension in Disability Phenomenology?"
++- question: "Disability phenomenologists often cite Merleau-Ponty's example of a blind person's cane. What does the example show?"
+   type: multiple-choice
+   options:
+-    - "Balancing individual autonomy with collective welfare"
+-    - "Determining which ethical framework applies in this domain"
+-    - "Navigating between competing moral principles and practical constraints"
+-    - "Establishing universal rules versus context-dependent decisions"
+-  answer: 2
+-  explanation: "Most advanced ethics topics involve navigating competing principles and practical constraints. The correct answer identifies this structural tension."
+-
+-- question: "The field of disability phenomenology emerged primarily because existing ethical frameworks proved insufficient for addressing novel dilemmas."
++    - "Losing one sense causes the remaining senses to grow sharper in order to compensate"
++    - "Tools remain external objects that the mind must represent and interpret one by one"
++    - "Perception without sight is incomplete, so a blind person perceives less of the world"
++    - "A cane used through habit joins the body schema, so touch is felt at its tip"
++  answer: 3
++  explanation: "Merleau-Ponty argues that with practice the cane stops being an object the person attends to and becomes an extension of the body's reach. Sensation is felt at the tip, in the world, rather than in the hand. Disability phenomenologists use this to show that bodies can take aids into themselves and form new, competent ways of perceiving. The other options either misstate the example or assume the deficit view it is used to resist."
++
++- question: "Rosemarie Garland-Thomson's concept of a 'misfit' locates disability in:"
++  type: multiple-choice
++  options:
++    - "an individual's medical diagnosis and the prognosis that comes with it"
++    - "the mismatch between a particular body and the world it encounters"
++    - "society's attitudes alone, apart from any feature of the body"
++    - "a person's failure to adapt to the ordinary surroundings everyone else uses"
++  answer: 1
++  explanation: "Garland-Thomson describes a misfit as an encounter in which the shape of a body and the shape of its environment do not match, as with a wheelchair and a flight of stairs. Disability on this view is relational: it involves both body and world. A purely medical account puts it in the body alone, a purely attitudinal account ignores the body, and blaming a failure to adapt reverses the relation she describes."
++
++- question: "Drew Leder argues that a body functioning smoothly tends to recede from awareness, while pain or dysfunction makes it stand out."
+   type: true-false
+   answer: true
+-  explanation: "Applied ethics domains typically develop in response to novel technological or social challenges that don't fit neatly into traditional ethical categories."
++  explanation: "In The Absent Body, Leder describes how the body disappears from attention in ordinary use and reappears as a problem when something goes wrong, which he calls dys-appearance. Disability phenomenology uses this idea while noting that a disabled body can also recede in skilled, habitual use, so standing out is not built into disability itself."
+ 
+-- question: "What is the relationship between disability phenomenology and foundational ethical theories like utilitarianism and deontology?"
++- question: "How can phenomenology both support and qualify the social model of disability?"
+   type: short-answer
+-  answer: "Disability Phenomenology applies foundational ethical theories to specific contexts, but also reveals tensions and limitations in those theories when applied to complex real-world scenarios."
+-  explanation: "This relationship is bidirectional: foundational theories guide applied ethics, while applied ethics often reveals problems requiring theoretical refinement."
+-
+-- question: "How do differences in moral frameworks (consequentialist vs. deontological) lead to different conclusions in disability phenomenology?"
+-  type: short-answer
+-  answer: "Consequentialist approaches focus on outcomes and consequences, while deontological approaches emphasize duties and rights. In applied contexts, these frameworks often yield different practical recommendations."
+-  explanation: "Understanding how frameworks diverge in applied settings helps clarify what assumptions drive different ethical conclusions."
++  answer: "It supports the model by showing how built space, social norms and other people's looks shape how disabled people live their bodies, so disability appears in the relation between body and world. It qualifies the model by describing effects of impairment, such as pain, fatigue and unpredictability, that persist even when barriers are removed."
++  explanation: "The social model places disability in barriers rather than in bodies. First-person descriptions confirm that many limits come from the environment, yet they also record bodily experiences that removing barriers does not change. This is why writers such as Susan Wendell and Havi Carel keep both the social and the bodily in view."
+ ```
+ 
+ ## Explainer
+ 
+-Disability Phenomenology brings together ethical theory and practice in a domain where novel challenges require careful reasoning. Unlike foundational ethics, which establishes abstract principles (utilitarianism, deontology, virtue ethics), applied ethics asks how these principles guide action in specific contexts.
++Disability ethics introduces two models. The medical model treats disability as a defect in an individual body, to be cured or managed. The social model, developed by disabled activists in Britain, separates impairment, a feature of the body, from disability, the exclusion produced by a society built for other bodies. Disability phenomenology adds a third angle. It asks what living with a disability is like from the inside, using the tools of phenomenology.
++
++Merleau-Ponty supplies many of those tools. He describes the body as the subject of perception, organized by a body schema, a practical sense of what one can do. Habits reshape this schema, and tools can join it, as when a blind person feels the world at the tip of a cane. On this view a disabled body has its own organization of abilities, which opens its own ways of perceiving and moving.
+ 
+-The field emerged because technological change, social complexity, and genuine uncertainty create situations where ethical frameworks don't automatically yield clear answers. For example, traditional ethical theory didn't specifically address questions about genetic modification, autonomous weapons, or algorithm bias—yet these issues demand careful moral reasoning.
++Disabled phenomenologists have described how this plays out. S. Kay Toombs, writing from her experience of multiple sclerosis, described how losing the ability to walk changes the lived meaning of space and of meeting others. Havi Carel, writing about her own lung disease, described bodily doubt, a loss of the tacit trust that the body will carry out what one intends. Others write of crip time, the altered rhythms of a life organized around fatigue, medical schedules and inaccessible environments.
+ 
+-A key challenge in applied ethics is that competing frameworks often yield different practical conclusions. A utilitarian might endorse an action that maximizes overall welfare but harms individuals; a deontologist might reject that same action because it violates individual rights. In real-world contexts, decision-makers must navigate these competing frameworks while under time pressure and uncertainty.
++Drew Leder observed that a body working smoothly tends to recede from awareness and reappears when something goes wrong. Disability phenomenology uses this insight while questioning its default. A disabled body can also recede in skilled, habitual use, and the moments when it stands out are often caused by other people's stares or by buildings that shut it out.
+ 
+-Most applied ethics also involves institutional, legal, and professional contexts that add layers of complexity. Medical ethics isn't just about what's morally right—it involves legal requirements (like informed consent), professional codes of conduct, and resource constraints. Environmental ethics isn't just about what we owe nature—it involves economic incentives, political institutions, and scientific uncertainty.
++Rosemarie Garland-Thomson's concept of a misfit gathers these threads. A misfit occurs when the shape of a body and the shape of its world fail to match: a wheelchair and a staircase, a deaf student and a lecture without captions. Disability is located in the relation, which supports the social model's claim that the environment matters.
+ 
+-Finally, applied ethics is inherently reflective. As practitioners grapple with specific cases, they often discover limitations in existing frameworks or generate new insights about fundamental principles. This feedback between practice and theory is what makes applied ethics a driving force in ongoing moral philosophy.
++The approach also qualifies the social model. Writers such as Susan Wendell and Tom Shakespeare argue that pain, fatigue and illness belong to the experience of many disabled people even when every barrier is removed. Phenomenology lets those experiences be described without returning to the medical model's picture of disability as tragedy or deficit.
+diff --git a/domains/philosophy/continental-philosophy/eco-phenomenology.md b/domains/philosophy/continental-philosophy/eco-phenomenology.md
+index fa8ad0fa4..8755b447c 100644
+--- a/domains/philosophy/continental-philosophy/eco-phenomenology.md
++++ b/domains/philosophy/continental-philosophy/eco-phenomenology.md
+@@ -22,49 +22,57 @@ status: validated
+ Eco-phenomenology applies phenomenological methods to our environmental relationships and embodied existence in natural world. It challenges the Western philosophical tradition's subject-object dualism and disembodied rationality that has enabled environmental exploitation. Eco-phenomenology emphasizes our bodily immersion in natural environments and interdependence with non-human nature. Our embodied existence connects us to animals, plants, and ecological systems in ways that transcend instrumental relationships. The approach questions the reduction of nature to resource and explores a pre-theoretical intimacy with the living world. Merleau-Ponty's work on embodiment is foundational; contemporary eco-phenomenology engages climate change, animal philosophy, and indigenous relationships with nature. It offers philosophical resources for understanding environmental crisis as rooted in how we've conceived ourselves as separate from nature.
+ 
+ ## How It's Best Learned
+-Engage with concrete cases and real-world scenarios in this domain. Read primary sources and case studies that illustrate the tensions between ethical frameworks and practical constraints. Discussion with peers working in or affected by the field helps clarify stakes and challenges.
++Describe a familiar outdoor place in the first person, setting aside scientific and economic categories. Then redescribe it as a stock of resources, and compare the two accounts with Heidegger's discussion of the Rhine in The Question Concerning Technology. Ask which description leaves room for value beyond human use. Follow with the opening chapters of David Abram's The Spell of the Sensuous.
+ 
+ ## Common Misconceptions
+-- Applied ethics is just applying pre-existing rules; it actually requires developing new frameworks and refining existing ones.
+-- Applied ethics is merely professional advice; it is genuine philosophical inquiry addressing novel moral problems.
++- Eco-phenomenology rejects natural science. (It questions science's claim to give the only true account of nature and, following Husserl, traces scientific concepts back to the lived world they come from; many eco-phenomenologists draw on ecology.)
++- Describing nature as it is experienced makes nature subjective or mind-dependent. (Phenomenology studies how things show themselves, including as independent of us and exceeding our grasp; it rejects the split between an inner mind and an outer world rather than placing nature inside the mind.)
++- Eco-phenomenology is environmental ethics under another name. (Environmental ethics asks what has moral standing and why; eco-phenomenology asks how nature appears in lived experience, which some argue must be understood before value can be assigned.)
+ 
+ ## Questions
+ 
+ ```yaml
+-- question: "Which of the following best characterizes the main tension in Eco-Phenomenology & Nature?"
++- question: "Eco-phenomenologists often draw on Heidegger's account of modern technology because it describes how nature comes to appear as:"
+   type: multiple-choice
+   options:
+-    - "Balancing individual autonomy with collective welfare"
+-    - "Determining which ethical framework applies in this domain"
+-    - "Navigating between competing moral principles and practical constraints"
+-    - "Establishing universal rules versus context-dependent decisions"
++    - "a sacred presence that people must worship"
++    - "a set of raw sense data with no meaning of its own"
++    - "standing-reserve, a stock of resources on call for use"
++    - "a living flesh that the perceiver shares"
+   answer: 2
+-  explanation: "Most advanced ethics topics involve navigating competing principles and practical constraints. The correct answer identifies this structural tension."
++  explanation: "Heidegger argues that modern technology reveals beings as standing-reserve: the river becomes a supplier of water power, the soil a mineral deposit. Eco-phenomenologists use this to show how a way of seeing, before any policy, frames nature as resource. Shared flesh is Merleau-Ponty's idea and points the other way, and the sacred and sense-data options do not describe Heidegger's claim."
+ 
+-- question: "The field of eco-phenomenology & nature emerged primarily because existing ethical frameworks proved insufficient for addressing novel dilemmas."
+-  type: true-false
+-  answer: true
+-  explanation: "Applied ethics domains typically develop in response to novel technological or social challenges that don't fit neatly into traditional ethical categories."
++- question: "What does Merleau-Ponty's late concept of 'flesh' contribute to eco-phenomenology?"
++  type: multiple-choice
++  options:
++    - "Perceiver and perceived share one sensible fabric, so the seeing body is also visible"
++    - "A proof that only human beings truly perceive, while other animals merely react to stimuli"
++    - "A method for reducing natural things to quantities that physics can measure"
++    - "The claim that the living body is a machine directed by a separate mind"
++  answer: 0
++  explanation: "In The Visible and the Invisible, Merleau-Ponty describes the body as both touching and touchable, seeing and visible. Flesh names the shared sensible element that makes this reversibility possible. Eco-phenomenologists read it as placing human perceivers inside the natural world rather than above it. The other options describe mechanistic or reductive views that Merleau-Ponty rejected."
+ 
+-- question: "What is the relationship between eco-phenomenology & nature and foundational ethical theories like utilitarianism and deontology?"
+-  type: short-answer
+-  answer: "Eco-Phenomenology & Nature applies foundational ethical theories to specific contexts, but also reveals tensions and limitations in those theories when applied to complex real-world scenarios."
+-  explanation: "This relationship is bidirectional: foundational theories guide applied ethics, while applied ethics often reveals problems requiring theoretical refinement."
++- question: "Eco-phenomenologists argue that first-person description of experience should replace ecological science."
++  type: true-false
++  answer: false
++  explanation: "Eco-phenomenology questions the idea that science alone gives the true picture of nature, and it argues that scientific concepts grow out of the lived world. It does not ask that science be abandoned. Many writers in the field combine phenomenological description with ecological knowledge."
+ 
+-- question: "How do differences in moral frameworks (consequentialist vs. deontological) lead to different conclusions in eco-phenomenology & nature?"
++- question: "Why do some critics say eco-phenomenology faces a problem of anthropocentrism, and how might a defender reply?"
+   type: short-answer
+-  answer: "Consequentialist approaches focus on outcomes and consequences, while deontological approaches emphasize duties and rights. In applied contexts, these frameworks often yield different practical recommendations."
+-  explanation: "Understanding how frameworks diverge in applied settings helps clarify what assumptions drive different ethical conclusions."
++  answer: "Phenomenology describes how things appear to human experience, so critics doubt that it can reach nature apart from us or give non-human beings standing of their own. A defender can reply that experience itself shows things as exceeding our grasp, and that phenomenology can also describe how other animals inhabit their own worlds."
++  explanation: "The objection targets the method's starting point in human experience. The reply draws on two points: phenomenology describes the otherness of what appears, and work on animal life extends description beyond the human case. The debate remains open."
+ ```
+ 
+ ## Explainer
+ 
+-Eco-Phenomenology & Nature brings together ethical theory and practice in a domain where novel challenges require careful reasoning. Unlike foundational ethics, which establishes abstract principles (utilitarianism, deontology, virtue ethics), applied ethics asks how these principles guide action in specific contexts.
++Environmental ethics asks what in nature has moral standing and why: individual animals, species, ecosystems or the land as a whole. Eco-phenomenology steps back to an earlier question. Before we assign value to nature, how does nature show up in our experience at all? Its answer draws on phenomenology, the study of experience as it is lived.
++
++Husserl's late work argued that modern science, beginning with Galileo's mathematization of nature, came to treat the measured world as the real one and lost sight of the lifeworld from which all measuring starts. Eco-phenomenologists take this as a diagnosis. A view of nature as matter in motion, set over against a mind that knows it, makes it easy to treat the natural world as raw material. Heidegger sharpened the point. In his essay on technology he argued that modern technology reveals beings as standing-reserve, so that a river appears as a supplier of hydroelectric power and soil as a mineral deposit.
+ 
+-The field emerged because technological change, social complexity, and genuine uncertainty create situations where ethical frameworks don't automatically yield clear answers. For example, traditional ethical theory didn't specifically address questions about genetic modification, autonomous weapons, or algorithm bias—yet these issues demand careful moral reasoning.
++Merleau-Ponty offers the main positive resource. For him the body is the subject of perception, and perception is an exchange between a living body and its surroundings rather than a mind receiving data. In his late work he described the body as both seeing and visible, touching and touchable, and he named the shared sensible element flesh. Read ecologically, this places human perceivers inside nature, as one kind of sensing body among others.
+ 
+-A key challenge in applied ethics is that competing frameworks often yield different practical conclusions. A utilitarian might endorse an action that maximizes overall welfare but harms individuals; a deontologist might reject that same action because it violates individual rights. In real-world contexts, decision-makers must navigate these competing frameworks while under time pressure and uncertainty.
++David Abram's The Spell of the Sensuous develops this line, describing perception as participation with what he calls the more-than-human world. He argues that oral cultures tend to experience the land as animate and expressive, and that alphabetic writing turned attention away from the land toward human signs. Other writers apply the method to animals, to place and dwelling, and to Indigenous ways of relating to land.
+ 
+-Most applied ethics also involves institutional, legal, and professional contexts that add layers of complexity. Medical ethics isn't just about what's morally right—it involves legal requirements (like informed consent), professional codes of conduct, and resource constraints. Environmental ethics isn't just about what we owe nature—it involves economic incentives, political institutions, and scientific uncertainty.
++Climate change poses a special challenge. It cannot be perceived as a single thing. It is spread across the globe and across decades, and shows up only in scattered signs such as a warm winter or a long drought. Some eco-phenomenologists argue that this is part of why its urgency is hard to feel.
+ 
+-Finally, applied ethics is inherently reflective. As practitioners grapple with specific cases, they often discover limitations in existing frameworks or generate new insights about fundamental principles. This feedback between practice and theory is what makes applied ethics a driving force in ongoing moral philosophy.
++The approach faces objections. Critics ask whether a method grounded in human experience can do justice to nature on its own terms, and whether talk of intimacy with the land romanticizes it. Defenders reply that experience shows things as exceeding us, and that changing how we perceive nature is part of changing how we treat it.
+diff --git a/domains/philosophy/continental-philosophy/judith-butler-gender-performativity.md b/domains/philosophy/continental-philosophy/judith-butler-gender-performativity.md
+index 9839d52e8..3493b4b09 100644
+--- a/domains/philosophy/continental-philosophy/judith-butler-gender-performativity.md
++++ b/domains/philosophy/continental-philosophy/judith-butler-gender-performativity.md
+@@ -22,49 +22,55 @@ status: validated
+ Judith Butler's theory of gender performativity argues that gender is not an essential identity or attribute but an effect of repeated performative acts. We are not born with gender identities that we then express; rather, we constitute ourselves as gendered through stylized, repeated performances—ways of walking, dressing, speaking. Gender appears natural and essential precisely because the performative constitution is naturalized and concealed. This insight opens political possibilities: if gender is performatively constituted, it can be constituted otherwise. Butler's work challenges biological determinism and enables understanding of non-normative gender expressions as creative variations on performativity rather than pathologies. Her theory has been foundational for queer theory and trans politics, though it remains contested whether performativity adequately accounts for gender's material and embodied dimensions.
+ 
+ ## How It's Best Learned
+-Engage with concrete cases and real-world scenarios in this domain. Read primary sources and case studies that illustrate the tensions between ethical frameworks and practical constraints. Discussion with peers working in or affected by the field helps clarify stakes and challenges.
++Start from Austin's performatives, such as naming a ship or saying "I do" at a wedding, and list what makes them work: convention, repetition and the right setting. Then read the passages on drag in Gender Trouble and the later clarifications in Bodies That Matter, where Butler separates performativity from a chosen performance. Compare a one-off costume with the daily, unchosen repetition of norms for walking, sitting and speaking.
+ 
+ ## Common Misconceptions
+-- Applied ethics is just applying pre-existing rules; it actually requires developing new frameworks and refining existing ones.
+-- Applied ethics is merely professional advice; it is genuine philosophical inquiry addressing novel moral problems.
++- Performativity means gender is a performance you choose each morning, like an outfit. (Butler separates performativity from voluntary performance: norms come before the subject and compel the repetition, so there is no free chooser standing behind it.)
++- Butler denies that bodies or biology are real. (She argues that access to sex is always shaped by norms, and Bodies That Matter examines how bodies come to matter through those norms; her claim concerns how bodies become intelligible.)
++- Butler holds that drag is always subversive. (She uses drag to expose the imitative structure of all gender, but she notes that drag can also confirm the norms it parodies.)
+ 
+ ## Questions
+ 
+ ```yaml
+-- question: "Which of the following best characterizes the main tension in Judith Butler: Gender & Performativity?"
++- question: "Butler borrows the idea of the performative from J. L. Austin's speech act theory. What feature of performatives makes them a useful model for gender?"
+   type: multiple-choice
+   options:
+-    - "Balancing individual autonomy with collective welfare"
+-    - "Determining which ethical framework applies in this domain"
+-    - "Navigating between competing moral principles and practical constraints"
+-    - "Establishing universal rules versus context-dependent decisions"
+-  answer: 2
+-  explanation: "Most advanced ethics topics involve navigating competing principles and practical constraints. The correct answer identifies this structural tension."
++    - "They express a speaker's inner feelings sincerely and directly"
++    - "They bring about what they name through conventional, repeated forms"
++    - "They can be judged true or false by checking them against the facts"
++    - "They gain their force from a single authority acting only once"
++  answer: 1
++  explanation: "Austin's performatives, such as a promise or a wedding vow, do something rather than describe something, and they work through conventions that must be repeatable. Butler, drawing also on Derrida's stress on repetition, treats gender as produced by repeated acts. Performatives are not judged true or false, and they do not rely on inner sincerity or a one-time act."
+ 
+-- question: "The field of judith butler: gender & performativity emerged primarily because existing ethical frameworks proved insufficient for addressing novel dilemmas."
+-  type: true-false
+-  answer: true
+-  explanation: "Applied ethics domains typically develop in response to novel technological or social challenges that don't fit neatly into traditional ethical categories."
++- question: "On Butler's account, where does the possibility of changing gender norms lie?"
++  type: multiple-choice
++  options:
++    - "In stepping outside all norms to recover a natural self"
++    - "In a single public declaration that rejects one's assigned gender"
++    - "In scientific discovery of the true biological basis of gender"
++    - "In variations, failures and shifts within the repeated performance of norms"
++  answer: 3
++  explanation: "Because norms exist only by being repeated, each repetition can go slightly differently. Butler locates agency in these gaps, where repetition can fail or be turned in a new direction. She denies that there is a natural self outside norms to return to, and her account does not rest on a single act or on biology."
+ 
+-- question: "What is the relationship between judith butler: gender & performativity and foundational ethical theories like utilitarianism and deontology?"
+-  type: short-answer
+-  answer: "Judith Butler: Gender & Performativity applies foundational ethical theories to specific contexts, but also reveals tensions and limitations in those theories when applied to complex real-world scenarios."
+-  explanation: "This relationship is bidirectional: foundational theories guide applied ethics, while applied ethics often reveals problems requiring theoretical refinement."
++- question: "Butler treats the distinction between biological sex and cultural gender as secure, questioning only gender."
++  type: true-false
++  answer: false
++  explanation: "Butler questions the sex/gender distinction itself. If sex is only ever known through gendered norms and categories, then sex cannot serve as a neutral, natural base on which gender is built. Gender Trouble suggests that sex may have been gender all along, a line of thought Butler develops in Bodies That Matter."
+ 
+-- question: "How do differences in moral frameworks (consequentialist vs. deontological) lead to different conclusions in judith butler: gender & performativity?"
++- question: "What does Butler mean by saying there is no gender identity behind the expressions of gender?"
+   type: short-answer
+-  answer: "Consequentialist approaches focus on outcomes and consequences, while deontological approaches emphasize duties and rights. In applied contexts, these frameworks often yield different practical recommendations."
+-  explanation: "Understanding how frameworks diverge in applied settings helps clarify what assumptions drive different ethical conclusions."
++  answer: "Gestures, styles and acts do not express a gender core that exists first. Their repetition produces the appearance of an inner identity, which is then mistaken for their cause."
++  explanation: "The ordinary picture runs from inner identity to outward expression. Butler reverses it: the expressions come first and generate the sense of a stable inner self. This is why gender looks natural, since the repeated acts hide their own history and present their effect as a cause."
+ ```
+ 
+ ## Explainer
+ 
+-Judith Butler: Gender & Performativity brings together ethical theory and practice in a domain where novel challenges require careful reasoning. Unlike foundational ethics, which establishes abstract principles (utilitarianism, deontology, virtue ethics), applied ethics asks how these principles guide action in specific contexts.
++Simone de Beauvoir wrote that one is not born a woman but becomes one. Judith Butler's Gender Trouble (1990) pushes that idea further. On Butler's reading, Beauvoir still assumed a subject who takes on a gender; Butler asks whether there is any subject behind gender at all.
+ 
+-The field emerged because technological change, social complexity, and genuine uncertainty create situations where ethical frameworks don't automatically yield clear answers. For example, traditional ethical theory didn't specifically address questions about genetic modification, autonomous weapons, or algorithm bias—yet these issues demand careful moral reasoning.
++Butler's answer draws on J. L. Austin's theory of speech acts. Some utterances, which Austin called performatives, bring about what they name: saying "I promise" in the right setting makes a promise. They work only through conventions that can be repeated, and Butler, following Derrida, stresses that this repeatability gives performatives their force. She proposes that gender works the same way. It is produced by a stylized repetition of acts, ways of walking, dressing, speaking and desiring, performed again and again under social norms.
+ 
+-A key challenge in applied ethics is that competing frameworks often yield different practical conclusions. A utilitarian might endorse an action that maximizes overall welfare but harms individuals; a deontologist might reject that same action because it violates individual rights. In real-world contexts, decision-makers must navigate these competing frameworks while under time pressure and uncertainty.
++The central move is to reverse cause and effect. We usually think an inner gender identity is expressed in outward behavior. Butler argues that the behavior comes first. Its repetition produces the appearance of an inner core, which is then taken to be the cause of the very acts that produced it. Gender looks natural because the history of its production is hidden. Butler extends the argument to sex itself: if bodies are always known through gendered norms, sex cannot serve as a neutral base beneath gender.
+ 
+-Most applied ethics also involves institutional, legal, and professional contexts that add layers of complexity. Medical ethics isn't just about what's morally right—it involves legal requirements (like informed consent), professional codes of conduct, and resource constraints. Environmental ethics isn't just about what we owe nature—it involves economic incentives, political institutions, and scientific uncertainty.
++Performativity should not be confused with performance. A performance suggests an actor who chooses a role and could step out of it. For Butler the norms come before the subject, and the subject is formed by repeating them. Yet repetition opens room for change. Because norms must be repeated to persist, each repetition can go slightly wrong or be turned in a new direction. Drag, in Butler's analysis, exposes the imitative structure of all gender, though she later stressed that drag can also reinforce the norms it parodies.
+ 
+-Finally, applied ethics is inherently reflective. As practitioners grapple with specific cases, they often discover limitations in existing frameworks or generate new insights about fundamental principles. This feedback between practice and theory is what makes applied ethics a driving force in ongoing moral philosophy.
++Butler's work became foundational for queer theory and has informed trans politics. It has also drawn criticism. Martha Nussbaum argued that the theory offers parody in place of concrete political reform. Others, including some trans writers, argue that it does not account for the felt, embodied sense of gender or for the material realities of bodies. Bodies That Matter (1993) was in part Butler's reply on the question of materiality. These debates remain open.
