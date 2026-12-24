@@ -25,47 +25,60 @@ status: validated
 # Air Pressure and Wind
 
 ## Core Idea
-Air pressure is the force of air molecules pushing on everything around them due to gravity. At sea level, the atmosphere presses on every surface with a force of about 14.7 pounds per square inch (101.3 kPa) — we do not feel it because our bodies push back equally. Warm air is lighter and rises, creating areas of low pressure. Cool air is heavier and sinks, creating areas of high pressure. Wind is air flowing from high-pressure areas to low-pressure areas to equalize the difference. The greater the pressure difference, the stronger the wind.
+Air has weight, and all the air above us presses on everything. This is **air pressure**. It presses from all sides, so we do not feel it. Higher up there is less air above you, and the pressure is lower. The sun warms land and water unevenly. Warm air is lighter and rises, which makes low pressure on the ground below. Cool air is heavier and sinks, which makes high pressure. **Wind** is air that moves from high toward low pressure. The bigger the difference, the stronger the wind.
 
 ## How It's Best Learned
-Place a ruler hanging over the edge of a table with a full sheet of newspaper over the part on the table — try to flip the ruler by pressing the overhanging end. The newspaper is surprisingly hard to lift because air pressure pushes down on its entire surface. Use a candle under a pinwheel or near a gap under a door to demonstrate convection currents. Weather maps showing H (high) and L (low) pressure systems with wind arrows make the concept visual and practical.
+1. Fill a plastic cup to the brim and lay a stiff card on it. Turn it over above a tub and let go of the card. What holds the water up?
+2. Hang a strip of tissue in the gap of a door between a warm and a cool room, low down, then high up. Turn off fans and blowing heat, wait ten seconds after opening the door, and breathe away from the strip. Which way does the air go?
+3. Find H and L on a weather map with a grown-up. Draw arrows from H toward L, then check them with the wind outside. It may blow at a slant, because the spin of the Earth bends its path.
+
+Stuck? Think of a tire with a hole. Where is more pressure, and which way does the air go?
+
+**Fire.** No candle and no flame for this; tissue and paper burn at once. Tissue scraps: not for a child who mouths things.
+
+**Water.** For the grown-up: stay beside the child at the water; empty every tub, bowl and cup at once after: a small child can drown even in a little water. Wipe the wet floor; not near plugs or phones. Plastic cup, not glass.
+
+**Doors.** Only a grown-up reaches for the top of the door; no child on a chair; mind fingers in doors.
 
 ## Common Misconceptions
-- We do not feel air pressure because it is too weak. We do not feel it because pressure pushes equally from all directions and our bodies push back — not because it is weak. It is actually very powerful.
-- Wind is caused by the Earth's rotation. Earth's rotation deflects wind direction (the Coriolis effect), but the actual driving force is pressure differences caused by uneven heating of Earth's surface.
-- Air pressure is the same everywhere. It varies with altitude, temperature, and weather patterns — these variations are what create wind and drive weather.
+- Still air does not press. (It does, hard, from all sides. You do not feel it because your body pushes back just as hard.)
+- High pressure is high up. (Going up, the pressure gets lower. High means that the air presses more.)
+- Wind blows from low to high pressure. (From high to low, like air out of a tire.)
+- The spinning Earth or waving trees make the wind. (Differences in pressure start it. The spin only bends its path.)
 
 ## Questions
 
 ```yaml
-- question: "What causes wind?"
+- question: "What makes the wind blow?"
   type: multiple-choice
   options:
-    - "Earth's rotation pushes air around the planet"
-    - "Trees and buildings redirect air flow to create wind"
-    - "Air flows from areas of high pressure to areas of low pressure to equalize the difference"
-    - "The Sun blows air across Earth's surface"
+    - "The spinning Earth pushes the air along"
+    - "Trees and tall buildings stir the air"
+    - "Air moves from high toward low pressure"
+    - "Clouds drag the air behind them"
   answer: 2
-  explanation: "Wind is fundamentally caused by differences in air pressure. When the Sun heats the ground unevenly, warm air rises (creating low pressure) and cool air sinks (creating high pressure). Air flows from high-pressure zones toward low-pressure zones to equalize the difference. The greater the pressure difference over a given distance, the stronger the wind."
+  explanation: "The sun warms some places more than others, and that gives high and low pressure. Air moves from high toward low. The bigger the difference, the stronger the wind. The spin of the Earth only bends its path."
 
 - question: "Why does warm air create low pressure and cool air create high pressure?"
   type: short-answer
-  answer: "Warm air molecules move faster and spread apart, making warm air less dense. This lighter air rises, leaving fewer air molecules near the surface — which means less pressure pushing down (low pressure). Cool air molecules move slower and pack closer together, making cool air denser. This heavier air sinks, creating more molecules near the surface pushing down (high pressure)."
-  explanation: "This density difference is the engine of atmospheric circulation. Uneven heating of Earth's surface by the Sun creates warm and cool areas, which create pressure differences, which create wind. This convection process drives weather patterns from sea breezes to global wind systems."
+  answer: "Warm air spreads out, so the same room holds less of it. It is lighter and rises. Less air presses on the ground: low pressure. Cool air is packed closer. It is heavier and sinks. More presses on the ground: high pressure."
+  explanation: "The sun warms land and water unevenly. That makes high and low pressure side by side, and air moves from high to low: wind."
 
 - question: "Air pressure increases as you go higher in altitude."
   type: true-false
   answer: false
-  explanation: "Air pressure decreases with altitude. At the surface, you have the entire weight of the atmosphere above you pressing down. As you climb higher, there is less atmosphere above you, so the pressure drops. This is why your ears pop on an airplane — the pressure outside decreases as the plane climbs, and your ears adjust to equalize the pressure."
+  explanation: "The higher you go, the less air is above you, so it presses less. That is why your ears can pop on a mountain road or in a plane."
 ```
 
 ## Explainer
-You might not realize it, but right now the atmosphere is pressing on every square centimeter of your body. At sea level, that pressure is about **101,325 pascals** — roughly the weight of a one-kilogram object on every square centimeter. We do not feel it because the pressure pushes equally from all directions — up, down, sideways — and our bodies have adapted to push back with the same force. But this invisible pressure is the driving force behind all wind and weather.
+Air looks like nothing, but it is heavy stuff. Picture one square inch of ground. The column of air above it, up to the edge of space, weighs nearly 15 pounds. (That is about 1 kilogram on a square centimeter.)
 
-**Air pressure** is simply the weight of all the air molecules above a given point, pulled downward by gravity. At sea level, you have the full column of atmosphere — over 100 kilometers of air — sitting above you. Climb a mountain, and there is less air above you, so the pressure drops. This is why your ears pop on an airplane and why climbers at high altitudes struggle to breathe — there are fewer air molecules in each breath.
+So why does nobody feel squashed? The air presses from above, from below and from the sides, and your body pushes back. A suction cup shows the push. Still air outside holds it on.
 
-The key to understanding wind is **uneven heating**. The Sun does not heat Earth's surface evenly — land heats faster than water, dark surfaces absorb more heat than light surfaces, and the equator receives more solar energy than the poles. Where the ground is warm, it heats the air above it. This warm air expands, becomes less dense (lighter), and rises. As it rises, it leaves behind a zone of **low pressure** — there are fewer air molecules pressing down at the surface. Meanwhile, where the ground is cool, the air above it is denser (heavier) and sinks, creating a zone of **high pressure** — more molecules pressing down.
+Now climb a mountain. Some of the air is below you, so less is left on top. The pressure drops. Your ears may pop, and a closed bag of chips puffs up.
 
-**Wind** is simply air flowing from high pressure to low pressure, trying to equalize the difference. Think of letting air out of a balloon — the high-pressure air inside rushes toward the lower-pressure air outside. The atmosphere works the same way, just on an enormous scale. The greater the pressure difference between two locations, the faster the air flows and the stronger the wind. This is why weather maps show pressure systems — the spacing of the pressure lines (isobars) tells you how strong the wind will be. Closely packed lines mean steep pressure gradients and strong winds; widely spaced lines mean gentle breezes.
+The sun warms the ground unevenly. On a sunny day, land gets warmer than the sea. The air over the land spreads out, gets lighter and rises. It presses less on the ground. That is **low pressure**, marked L on a weather map. Cool air is packed closer, so it is heavier and sinks. That is **high pressure**, marked H.
 
-This simple principle — air heated unevenly creates pressure differences, and pressure differences create wind — is the engine that drives everything from a gentle afternoon sea breeze to the planet's great wind belts and violent hurricanes.
+Air moves from H toward L, like air out of a tire with a hole. Nothing pulls it. It is pushed. At the beach on a sunny day, cool air blows from the sea to the land. At night the land cools faster, and the wind can turn around.
+
+A big difference over a short way makes a strong wind. A hurricane has very low pressure in its middle. High pressure often brings clear, calm days. Low pressure often brings clouds and rain, because rising air cools. The spinning Earth does not make the wind, but it bends its path.

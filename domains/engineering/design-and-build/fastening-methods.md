@@ -24,45 +24,71 @@ status: validated
 # Fastening: Glue, Tape, Screws, and Nails
 
 ## Core Idea
-Fastening is how engineers join pieces together, and different fasteners are best for different jobs. Glue creates a strong bond between surfaces but takes time to dry and is hard to undo. Tape is quick and easy but weaker than most other methods. Screws clamp pieces together with strong, removable force. Nails are fast to drive but harder to remove. Engineers choose fasteners based on the materials being joined, how strong the joint needs to be, whether the joint needs to be taken apart later, and how quickly the project needs to be assembled.
+Fastening means joining parts. Glue holds where two surfaces touch all over. It needs time, and it is hard to undo. Tape is quick and often comes off again. It lets go when it is wet or warm, or when something pulls on it for a long time. A nail goes in fast and is hard to take out whole. A screw bites into the wood, is hard to pull out and can be turned out again. To pick a join, ask five things. What are the parts made of? What pulls at them? Will it get wet? How long must it last? Must it come apart again?
 
 ## How It's Best Learned
-Set up testing stations: have students join two craft sticks using different methods (white glue, hot glue, masking tape, duct tape, rubber bands, paper clips, brads). After the joints dry, test each one by pulling the sticks apart and rating the strength. Then discuss: which joints are permanent? Which are removable? Which were fastest to make? Have students match fasteners to scenarios: "You are building a birdhouse that will be outside in the rain — what fastener would you use?" This builds the habit of choosing fasteners thoughtfully rather than grabbing whatever is closest.
+1. Cut eight strips of thin cardboard, all the same size.
+2. Join them two and two, each pair in another way: white glue, masking tape, a paper clip, slots cut into each other.
+3. Glue dull side to dull side, so turn one strip over. Put baking paper above and below, and press them under a book until the next day.
+4. Pull each pair slowly, then bend it, then twist it. Write down which let go first, and where.
+5. Make each kind a second time, to see if it was luck.
+6. Walk through your home and find five joins. Only look: open nothing, pull at nothing and climb on nothing. Ask of each: Must it open again? Will it get wet? What pulls at it?
+
+Not sure which to choose? Ask three things: Must it come apart, how long must it hold, will it get wet? Glue does not hold? Use it thinner and cleaner, press the pieces together and give it more time.
+
+Use cardboard, not wood sticks: sticks can splinter and fly into an eye.
+
+Your own tools are the ruler, tape measure, pencil, masking tape, white glue, glue stick, and scissors with round tips. Use the scissors sitting down, with a grown-up in the room.
+
+Use these only with a grown-up within arm's reach, both of you with safety glasses: hammer, screwdriver, wrench, pliers, clamp, hand drill that you crank, small hand saw. With the hammer, the grown-up starts the nail and takes both hands away before you hit. If the hammer falls, step back and do not catch it. With the saw, the grown-up picks the wood, clamps it and starts the cut. The wood is never held by hand or knee, and your other hand stays well away from the line.
+
+These are only for a grown-up: utility knife (box cutter), craft knife, loose blades, chisel, hot glue gun (the low-heat kind too), super glue, power tools, ladder, spray paint.
+
+Hot glue on the skin: call a grown-up, hold it under cool running water at once, aim for 20 minutes, and leave on what sticks. A doctor or nurse is asked about any burn. Hot glue in an eye: rinse with cool water at once and go for medical help straight away. Super glue on fingers: do not pull them apart, tell a grown-up, soak them in warm water. Super glue on an eye: do not force it open, rinse at once with lukewarm running water for at least 20 minutes, and the grown-up calls Poison Help 1-800-222-1222 at once.
+
+A hammer hit your finger: call a grown-up, and hold a cold pack wrapped in a cloth on it. See a doctor at once if the finger is bent, cut open or numb, if its tip does not move, or if the nail is loose.
 
 ## Common Misconceptions
-- More glue makes a stronger joint. (Too much glue actually weakens many joints because the glue layer is thick and flexible instead of thin and rigid. A thin, even coat of glue on both surfaces usually makes the strongest bond.)
-- Tape is just as strong as glue for permanent projects. (Tape is convenient for temporary or light-duty connections, but it weakens over time — especially with heat, moisture, or stress. For permanent structures, glue, screws, or nails are much stronger.)
-- Screws and nails do the same thing. (Screws have threads that grip the material, making them much stronger at resisting pulling-out forces. Nails rely on friction. Screws are stronger and removable but slower to install. Nails are faster but weaker against pull-out.)
+- More glue holds better. Spread it thin, all over, and press the pieces close.
+- It feels dry, so it is ready. The inside dries last. Wait as long as the label says.
+- Nails and screws do the same. A screw is much harder to pull straight out and can be taken out again. A nail is quicker and bends before it breaks.
+- One screw is enough. A part can turn round it, so use two.
+- The strongest join is always the best. A lid, a jacket and a battery door must open again.
+- Super glue is just a small glue. It sticks skin in a moment. Only a grown-up uses it.
 
 ## Questions
 
 ```yaml
-- question: "You need to join two pieces of wood for an outdoor birdhouse. Which fastener is the best choice?"
+- question: "You need to join the walls of a wooden birdhouse that will hang in the rain. What holds best?"
   type: multiple-choice
-  options: ["Masking tape — it is easy to use", "White school glue — it works on paper", "Waterproof wood glue and screws — they resist rain and hold strongly", "Rubber bands — they are flexible"]
+  options: ["White school glue, two thick coats", "Masking tape, wound round it twice", "Waterproof wood glue, plus screws", "Staples and a coat of white glue"]
   answer: 2
-  explanation: "An outdoor birdhouse faces rain, wind, and temperature changes. Masking tape would peel off when wet. White school glue dissolves in water. Rubber bands would stretch and rot. Waterproof wood glue creates a permanent, water-resistant bond, and screws provide strong mechanical clamping that does not weaken when wet."
+  explanation: "School glue gets soft in water and masking tape peels off. Waterproof wood glue holds in the rain, and screws keep hold even if the glue lets go. A grown-up helps with the screws."
 
-- question: "Using more glue generally makes a joint stronger."
+- question: "A gap between two pieces of wood is mended best with a lot of glue."
   type: true-false
   answer: false
-  explanation: "A thin, even layer of glue on both surfaces creates the strongest bond because it maximizes surface contact and dries rigid. A thick glob of glue creates a weak, flexible layer between the pieces. In woodworking, excess glue that squeezes out when pieces are pressed together is actually a sign of a good joint — the surfaces are close together with a thin adhesive layer."
+  explanation: "Glue holds best in a thin layer between surfaces that touch. So make the pieces fit first. A little glue that is squeezed out can be wiped away."
 
-- question: "What is one advantage screws have over nails, and one advantage nails have over screws?"
+- question: "What can a screw do better than a nail, and what can a nail do better than a screw?"
   type: short-answer
-  answer: "Screws are stronger at resisting pull-out forces because their threads grip the material, and they can be removed and reused. Nails are faster to install — you can hammer a nail in seconds, while driving a screw takes longer."
-  explanation: "Screws and nails are both common fasteners, but they serve different purposes. Screws are preferred when strength and removability matter (furniture, decks). Nails are preferred when speed matters and the joint does not need to come apart (framing houses, where hundreds of joints are needed quickly)."
+  answer: "A screw bites into the wood with its ridges, so it is hard to pull out, and it can be turned out again. A nail goes in faster, and it often bends where a thin screw would snap."
+  explanation: "So builders use both: many nails in the frame of a house, screws in furniture that may be taken apart."
 ```
 
 ## Explainer
-You have measured and cut your pieces. Now you need to join them together. The way you connect pieces — called **fastening** — is just as important as the pieces themselves. A structure is only as strong as its weakest joint, and choosing the wrong fastener can turn a great design into a wobbly mess.
+A thing is only as good as its weakest join. So how do you make a good one?
 
-**Tape** is the fastest option. Stick it on and you are done. But tape has real limitations. It weakens over time, especially in heat or moisture. It does not grip irregular surfaces well. And it is not very strong compared to other options. Tape is great for temporary connections, quick prototypes, and light-duty jobs — holding a poster to a wall, bundling papers together. For anything that needs to last or carry significant force, you need something stronger.
+With glue, spread a thin layer all over, press, then wait. White glue is for paper, cardboard and wood that stays dry. Wood that sits out in the rain needs waterproof wood glue. Glued pieces are hard to slide apart and easier to peel open from an edge, so let them overlap.
 
-**Glue** creates a permanent bond by chemically adhering to both surfaces. White school glue works well on paper and wood but dissolves in water. Hot glue sets quickly and bonds many materials but can be brittle. Wood glue creates very strong, water-resistant bonds on wood. Super glue bonds almost anything but is permanent and unforgiving — you get one chance to position the pieces. The general rule with glue: a **thin, even layer** on both surfaces is stronger than a thick blob on one surface. Press the pieces together firmly and hold them until the glue sets.
+Tape is good for trying things out.
 
-**Nails** are metal pins hammered through pieces of material. They are fast — a carpenter can drive a nail in a few seconds — and they hold pieces together through friction between the nail and the surrounding material. Nails are excellent for framing houses, where hundreds of joints need to be assembled quickly. Their weakness is **pull-out resistance**: a nail relies on friction, so a steady pulling force can gradually work it loose.
+A nail stays in because the wood squeezes it and the rubbing holds it. A screw has ridges called threads. A small hole made first keeps thin wood from splitting. One nail or screw lets a part turn around it, and two hold it still. A nut and bolt go right through and squeeze from both sides.
 
-**Screws** have spiral threads that grip the material as they are driven in. This threading gives screws much greater pull-out resistance than nails — the material has to break around the threads for the screw to come out. Screws can also be removed and reused by turning them backward. They are slower to install than nails but create stronger, more precise, and reversible joints. Furniture, decks, and cabinets typically use screws.
+Cloth is joined with thread. Many small stitches share the pull, and the cloth still bends. Some joins need no fastener at all, such as slots, folds and tabs in cardboard.
 
-The engineering skill is **matching the fastener to the job**. Ask: How much force will this joint face? Will it need to come apart later? Will it get wet? How fast do I need to assemble it? What materials am I joining? These questions point to the right fastener every time.
+Is the strongest join always the best? A battery lid has to open again, so sometimes a weaker join wins.
+
+How It's Best Learned says which tools are yours. A hot glue gun, also the low-heat kind, and super glue are for a grown-up only. A hot glue gun can burn at any setting, and super glue sticks skin to skin.
+
+Something flew into an eye: do not rub, call a grown-up at once. Something stuck in the eye stays in, nobody presses on it, and you go for medical help at once.

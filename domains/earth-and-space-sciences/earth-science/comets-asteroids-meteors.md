@@ -26,47 +26,64 @@ status: validated
 # Comets, Asteroids, and Meteors
 
 ## Core Idea
-Besides planets and moons, the solar system contains billions of smaller objects. Asteroids are rocky or metallic bodies, mostly found in the asteroid belt between Mars and Jupiter, ranging from a few meters to hundreds of kilometers across. Comets are icy bodies from the outer solar system that develop glowing tails when they approach the Sun and their ice vaporizes. Meteors are streaks of light ("shooting stars") caused by small particles burning up in Earth's atmosphere. If a piece survives to reach the ground, it is called a meteorite. These small bodies are leftovers from the formation of the solar system 4.6 billion years ago.
+Besides planets and moons, billions of small lumps go round the sun. They were left over when the planets were made. An **asteroid** is rock or metal. Most are between Mars and Jupiter. A **comet** is ice, dust and rock from the cold far out. Near the sun some of the ice turns to gas, and it grows a long tail. A **meteor** is the streak of light when a bit of space rock races through our air. It is also called a shooting star. A **meteorite** is a piece that lands on the ground.
 
 ## How It's Best Learned
-Use a dirty snowball (ice mixed with dirt and gravel) to model a comet — blow a hair dryer on it to show how solar heat creates a vapor "tail." Compare rock samples: a regular Earth rock, a piece of iron (representing an iron meteorite), and a piece of pumice (representing the porous texture of some asteroids). Watch a meteor shower if timing permits. Discuss the Chicxulub impact that killed the dinosaurs as a dramatic example of why these small bodies matter.
+1. Make a comet from a ball of foil with short paper strips. Walk it round a flashlight. The tail always points away from the light.
+2. Tell the story of one rock with its names: in space, a streak in the air, a stone on the ground.
+3. Stand up straight with your face well back, and drop a stone into a tray of sand from two heights. Keep hands and feet away. Which crater is wider?
+4. On a clear night about August 12 or December 13, look for meteors with a grown-up.
+
+Stuck on the names? Ask: where is it now, in space, in our air or on the ground? Does it have ice?
+
+No hair dryer near ice or water.
+
+**Comet game.** Clear floor, walk, no running, no spinning. Strips never round a neck; put them away after.
+
+**Craters.** Drop stones, never throw; faces back; keep sand out of eyes. No soil or sand from beside old painted walls or busy roads (lead), or places cats and dogs use; wash hands after. Walnut-sized stones: choking risk for a child under 3 or one who mouths things.
+
+**Night.** A grown-up beside you, away from roads, water and drops; warm clothes. Thunder or lightning: go in at once, into a building or a closed car with a metal roof, and wait until 30 minutes after the last thunder; never under a tree; indoors stay away from windows, doors, taps, bath and plugged-in things.
 
 ## Common Misconceptions
-- Shooting stars are actual stars. Meteors are tiny particles (often grain-of-sand sized) burning up in Earth's atmosphere. They have nothing to do with stars.
-- The asteroid belt is a dense field of rocks that would be dangerous to fly through. The asteroid belt is mostly empty space — the total mass of all asteroids is less than 4% of Earth's Moon.
-- Comets are on fire. The tail is not fire — it is gas and dust released as the comet's ice sublimates (goes directly from solid to gas) when heated by the Sun. Comet tails always point away from the Sun, pushed by solar wind and radiation pressure.
+- Shooting stars are stars. (No. They are mostly grains as small as sand that make a streak of light in our air.)
+- The asteroid belt is crowded. (No. It is mostly empty. All asteroids together weigh less than 4 percent of the moon.)
+- Comets are on fire. (No. Near the sun their ice turns to gas and takes dust along. Sunlight and a stream of tiny bits from the sun push the tail away from the sun.)
 
 ## Questions
 
 ```yaml
-- question: "What is the difference between a meteor, a meteoroid, and a meteorite?"
+- question: "A rock from space makes a streak of light, and a piece of it lands in a field. What is the piece in the field called?"
   type: multiple-choice
   options:
-    - "They are three different names for the same thing"
-    - "A meteoroid is a small rocky body in space; a meteor is the streak of light when it enters the atmosphere; a meteorite is the piece that reaches the ground"
-    - "A meteor is in space; a meteoroid is in the atmosphere; a meteorite is on the ground"
-    - "Meteors are made of ice; meteoroids of rock; meteorites of metal"
+    - "A meteor"
+    - "A meteorite"
+    - "A comet"
+    - "A falling star"
   answer: 1
-  explanation: "The same object has three different names depending on where it is. In space, it is a meteoroid. When it enters Earth's atmosphere and creates a streak of light (a shooting star), it becomes a meteor. If any piece survives the fiery trip through the atmosphere and lands on Earth's surface, that piece is a meteorite."
+  explanation: "In space a small rock is a meteoroid. The streak of light in our air is a meteor. The piece that lands is a meteorite. A comet is made mostly of ice and goes round the sun."
 
 - question: "Why do comet tails always point away from the Sun, even when the comet is moving away from it?"
   type: short-answer
-  answer: "Comet tails are pushed away from the Sun by solar wind (a stream of charged particles from the Sun) and radiation pressure (the pressure of sunlight itself). The direction of the tail has nothing to do with the comet's direction of travel — it always points away from the Sun. When a comet is moving away from the Sun, its tail actually leads the way."
-  explanation: "This was an early clue about the existence of the solar wind. Comets actually have two tails: a dust tail (pushed by radiation pressure, slightly curved) and an ion tail (pushed by solar wind, straight and directly away from the Sun). Both point generally away from the Sun regardless of the comet's motion."
+  answer: "Sunlight and a stream of tiny bits from the sun push the gas and dust away from the sun. It does not matter which way the comet flies. When it flies away from the sun, the tail goes first."
+  explanation: "A smoke trail hangs behind because of the air. In space there is no air, only the push from the sun."
 
 - question: "Asteroids and comets are leftovers from the formation of the solar system."
   type: true-false
   answer: true
-  explanation: "Asteroids and comets are remnants of the solar nebula — the disk of gas and dust that formed the solar system 4.6 billion years ago. Asteroids are rocky and metallic pieces that never accumulated into a planet (Jupiter's gravity prevented it in the asteroid belt). Comets are icy remnants preserved in the cold outer reaches of the solar system. Studying them gives scientists a window into the conditions and materials present when the solar system was born."
+  explanation: "They were left over when the planets were made, about 4.6 billion years ago. Asteroids are rock and metal. Comets kept their ice in the cold far out. So scientists study them to learn how it all began."
 ```
 
 ## Explainer
-The solar system is not just planets and moons. Billions of smaller objects orbit the Sun — remnants of the material that built the planets 4.6 billion years ago. Understanding the differences between asteroids, comets, and meteors is simpler than it seems once you know the key distinctions.
+The sun has more than planets going round it. There are also billions of small lumps, left over from the time when the planets were made, about 4.6 billion years ago.
 
-**Asteroids** are rocky and metallic bodies that orbit the Sun. Most live in the **asteroid belt** between Mars and Jupiter — a region where Jupiter's immense gravity prevented the material from ever assembling into a planet. Asteroids range from Ceres (about 950 km in diameter — large enough to be classified as a dwarf planet) to rocks only a few meters across. Despite their numbers, the asteroid belt is not the dense, dangerous debris field shown in movies. The total mass of all known asteroids is less than 4% of Earth's Moon, and they are separated by vast distances. Spacecraft routinely pass through the belt without issue.
+**Asteroids** are rock or metal. Most are between Mars and Jupiter. They range from Vesta, 330 miles wide, down to a few yards. Jupiter's pull kept them from joining into a planet. They are far apart, so spacecraft fly through without a hit.
 
-**Comets** are icy bodies from the far outer solar system — often described as "dirty snowballs" or "icy dirt balls." They are made of water ice, frozen gases, dust, and rock. Most of the time, comets are small, dark, and invisible, orbiting in the cold outer reaches of the solar system. But when a comet's elliptical orbit brings it close to the Sun, something spectacular happens. Solar heat causes the ice to **sublimate** — go directly from solid to gas — releasing gas and dust that form a glowing cloud around the comet (the **coma**) and two long **tails** that can stretch millions of kilometers. The tails always point away from the Sun, pushed by solar wind and radiation pressure, regardless of which direction the comet is moving.
+**Comets** are lumps of ice, dust and rock, a few miles wide, from the cold beyond Neptune. Most of the time they are dark and frozen. Near the sun, ice turns straight to gas. A bright cloud forms, and a tail that is often millions of miles long.
 
-**Meteors** are the streaks of light you see in the night sky — "shooting stars." They are caused by tiny particles (meteoroids), often no bigger than a grain of sand, entering Earth's atmosphere at tremendous speed (11-72 km per second). Friction with the atmosphere heats the particle and the air around it to thousands of degrees, producing the glowing streak. Most meteoroids burn up completely. If a piece survives all the way to the ground, it is called a **meteorite**. Meteorites are scientifically valuable because they are actual samples of solar system material that fall directly into our hands. **Meteor showers** (like the Perseids in August) happen when Earth passes through a trail of debris left by a comet, encountering many particles at once.
+The tail is not fire. Sunlight and a stream of tiny bits from the sun push it, so it always points away from the sun. When the comet flies away, the tail goes first.
 
-These small bodies are not just curiosities — they have shaped Earth's history. The most famous example is the **Chicxulub impact** 66 million years ago, when an asteroid about 10 km in diameter struck what is now Mexico's Yucatan Peninsula, triggering the mass extinction that killed the non-avian dinosaurs. Understanding and tracking near-Earth asteroids is now an active area of science and planetary defense.
+A comet moves slowly with the stars and can be seen for many nights. A **meteor** is gone in a second. It happens when a grain of dust hits our air at many miles a second. The grain squeezes the air in front of it, and that air gets so hot that it glows. People call it a shooting star, but no star falls. Every August, about the 12th, Earth crosses the dust of a comet, and we see many.
+
+**Meteorites** are pieces that land. They have a dark crust, and you can touch some in museums. About 48 tons fall each day, nearly all dust.
+
+About 66 million years ago an asteroid about 6 miles wide hit what is now Mexico. Most scientists think that dust and gas from it darkened and cooled the Earth, and that this ended the big dinosaurs. Such hits are very, very rare, and scientists watch the sky for them.

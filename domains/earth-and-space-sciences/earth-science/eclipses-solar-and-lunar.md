@@ -24,47 +24,63 @@ status: validated
 # Eclipses — Solar and Lunar
 
 ## Core Idea
-An eclipse occurs when the Sun, Moon, and Earth line up so that one body casts its shadow on another. In a solar eclipse, the Moon passes between the Sun and Earth, casting its shadow on Earth's surface and briefly blocking the Sun for observers in that shadow. In a lunar eclipse, Earth passes between the Sun and Moon, and Earth's shadow falls on the Moon, often giving it a reddish color. Eclipses do not happen every month because the Moon's orbit is tilted about 5 degrees relative to Earth's orbit around the Sun, so the three bodies usually do not line up precisely enough.
+An eclipse is a shadow. It happens when the sun, moon and Earth stand in one line. In a **solar eclipse** the moon is in the middle. It hides the sun for the people in its shadow. In a **lunar eclipse** the Earth is in the middle. Its shadow falls on the moon, which often turns red. Eclipses do not come every month, because the moon's path is tilted. The moon mostly passes a bit above or below the line. Never look at the sun without eclipse glasses marked ISO 12312-2 that a grown-up has checked, also not when most of it is covered. A lunar eclipse is safe for bare eyes.
 
 ## How It's Best Learned
-Use a lamp (Sun), basketball (Earth), and tennis ball (Moon) in a darkened room to demonstrate both types of eclipses by moving the tennis ball into the light path. This hands-on model makes the geometry clear immediately. Show videos of total solar eclipses (the corona becoming visible, daytime darkness) and lunar eclipses (the Moon slowly turning red). Discuss why the Moon appears almost exactly the same size as the Sun in the sky — a coincidence of distance and diameter that makes total solar eclipses possible.
+**Safety first.** Never look at the sun, also not when most of it is covered: it can burn the eye for good, and that does not hurt while it happens. Only through eclipse glasses or a viewer marked ISO 12312-2, with no scratch, tear or hole, that a grown-up has checked; the grown-up stays beside the child the whole time. Not safe: sunglasses, smoked glass, film, X-ray pictures. Never through a camera, phone, binoculars or telescope, also not with eclipse glasses on. Safest: back to the sun, and look at its picture on paper through a pinhole, never through the hole. Totality is the few minutes when the sun is wholly covered. Only inside the path of a total eclipse, and only in those minutes, may the glasses come off, and a grown-up who knows the times decides. Glasses go back on at once when the first bright bit shows. A ring or partial eclipse needs them the whole time. A child who is alone never takes them off.
+
+1. In a dim room use a lamp, a big ball and a small ball. Put the small one between lamp and big ball for a solar eclipse. Put it behind the big ball for a lunar one. The lamp is hot and bright; do not touch or stare.
+2. Say who is in the middle and who goes dark.
+3. Carry the small ball round on a tilted path. Most rounds bring no eclipse.
+4. On a sunny day make a pinhole picture of the sun, with your back to it, so you will be ready. A grown-up makes the hole and puts the pin away.
+5. When the next lunar eclipse comes to your place, look up with a grown-up and watch it. That is safe.
+
+Stuck on the names? The name tells which one goes dark.
+
+If somebody has looked at the sun and sees a spot or a blur: tell a grown-up, see an eye doctor the same day.
 
 ## Common Misconceptions
-- Solar eclipses are dangerous because the Sun is more powerful during one. The Sun is no different — the danger is that during partial phases, people look directly at the Sun when they normally would not.
-- Lunar eclipses only happen during a full moon. This is actually true (they require a full moon), but students often confuse which phase goes with which eclipse. Solar eclipses happen during a new moon.
-- Eclipses happen every month. The Moon's orbital tilt of about 5 degrees means that most new moons and full moons pass above or below the alignment needed for an eclipse.
+- When most of the sun is covered, it is safe to look. (Never. The thin bright edge can burn your eyes for good, and it does not hurt. Use eclipse glasses that a grown-up has checked, or a pinhole picture.)
+- Sunglasses are enough. (No sunglasses are dark enough.)
+- An eclipse comes every month. (The moon's path is tilted, so it mostly passes above or below the line.)
+- The phases of the moon are eclipses. (A phase takes days; we see more or less of the lit side. An eclipse is a shadow and is over in hours.)
+- A solar eclipse sends out bad rays. (It is a shadow. The sun is the same as on any other day, and on no day is it safe to look at it.)
 
 ## Questions
 
 ```yaml
-- question: "Why don't eclipses happen every month, even though we have a new moon and full moon every month?"
+- question: "There is a new moon and a full moon every month. Why is there not an eclipse each time?"
   type: multiple-choice
   options:
-    - "The Moon is sometimes too far away"
-    - "The Moon's orbit is tilted about 5 degrees relative to Earth's orbit, so the Sun, Moon, and Earth usually do not line up precisely enough"
-    - "Eclipses are too rare and random to follow a pattern"
-    - "Earth's atmosphere blocks most eclipses from being visible"
+    - "The moon is too far away in most months"
+    - "The moon mostly passes above or below the line"
+    - "The sun is too bright to be covered"
+    - "Clouds hide most of the eclipses"
   answer: 1
-  explanation: "The Moon's orbit around Earth is tilted about 5 degrees relative to Earth's orbit around the Sun. This means that most of the time, the Moon passes slightly above or below the Sun-Earth line. Eclipses only happen when the Moon crosses this plane (at points called nodes) at the same time it is in the new moon or full moon phase — which occurs only 2 to 5 times per year."
+  explanation: "The moon's path is tilted by about 5 degrees. Most months it passes a little above or below, and no shadow hits. NASA counts four to seven eclipses a year, solar and lunar together, and many are only partial or very faint."
 
 - question: "During a total lunar eclipse, the Moon often appears reddish rather than disappearing completely. Why?"
   type: short-answer
-  answer: "Even when Earth blocks direct sunlight from reaching the Moon, some sunlight bends (refracts) through Earth's atmosphere. The atmosphere filters out blue light (scattering it away, which is why our sky is blue) and lets red light pass through. This red-filtered sunlight reaches the Moon and illuminates it with a dim reddish glow — the same physics that makes sunsets red."
-  explanation: "If Earth had no atmosphere, the Moon would disappear completely during a total lunar eclipse — it would be totally dark. The red color is essentially the light from every sunrise and sunset on Earth simultaneously projected onto the Moon."
+  answer: "A little sunlight goes round the edge of the Earth, through its air. The air bends it into the shadow. It takes out most of the blue and lets red through, as at sunset. This dim red light falls on the moon."
+  explanation: "Without air round the Earth the moon would go nearly black. The red is light from all the sunrises and sunsets on Earth at that moment."
 
 - question: "A solar eclipse occurs during a full moon phase."
   type: true-false
   answer: false
-  explanation: "A solar eclipse occurs during a new moon, when the Moon is between the Sun and Earth. During a full moon, Earth is between the Sun and Moon — that is the geometry for a lunar eclipse. Remembering which is which: solar eclipse = new moon (Moon blocks Sun), lunar eclipse = full moon (Earth's shadow falls on Moon)."
+  explanation: "A solar eclipse can happen only at new moon, when the moon is between the sun and the Earth. At full moon the Earth is in the middle. Then there can be a lunar eclipse."
 ```
 
 ## Explainer
-Eclipses are among the most spectacular events in astronomy, and they happen because of simple geometry — the Sun, Moon, and Earth occasionally line up precisely enough for one to cast a shadow on another.
+An **eclipse** is a shadow. It happens when the sun, the moon and the Earth stand in one line.
 
-A **solar eclipse** happens when the Moon passes directly between the Sun and Earth during a new moon. The Moon's shadow falls on a small area of Earth's surface, and observers in that shadow see the Sun partially or totally blocked. A **total solar eclipse** — when the Moon completely covers the Sun — is breathtaking: the sky goes dark in the middle of the day, stars become visible, and the Sun's outer atmosphere (corona) glows around the Moon's dark silhouette. This is only possible because of an extraordinary coincidence: the Sun is about 400 times larger than the Moon but also about 400 times farther away, so they appear almost exactly the same size in our sky. The Moon's shadow on Earth is small (only about 100 miles wide during a total eclipse), which is why total solar eclipses are rare at any given location — typically once every few hundred years.
+In a **solar eclipse** the moon is in the middle. Its shadow falls on a small part of the Earth, and there the sun is hidden. It can happen only at new moon. Where all of the sun is covered, it gets dark by day for a few minutes. Birds go quiet, and a pale ring of light shows round the dark moon. The moon can hide the sun because the sun is about 400 times as wide and about 400 times as far away. Sometimes the moon is a bit too far, and a bright ring of sun is left. You need protection for all of that ring eclipse.
 
-A **lunar eclipse** happens when Earth passes between the Sun and Moon during a full moon. Earth's shadow falls on the Moon, and the Moon darkens. But something beautiful happens during a total lunar eclipse — instead of going completely dark, the Moon turns a deep reddish color. This is because Earth's atmosphere bends some sunlight around the planet's edge and filters it. The atmosphere scatters away blue light (the same reason the sky is blue) but lets red light pass through. This dim red light reaches the Moon and illuminates it — the Moon is literally lit by the light of every sunrise and sunset on Earth at once. This is why total lunar eclipses are sometimes called "blood moons."
+**Never look at the sun without eclipse glasses marked ISO 12312-2, with no scratch, tear or hole, that a grown-up has checked, not even when only a thin edge is left. No sunglasses, no camera or telescope. Or turn your back and look at a pinhole picture on paper.**
 
-If the Moon orbits Earth every month, why do not we get eclipses every month? Because the Moon's orbit is **tilted about 5 degrees** relative to Earth's orbit around the Sun. Most months, the new moon passes slightly above or below the Sun from our perspective, and the full moon passes slightly above or below Earth's shadow. Eclipses only occur when the Moon happens to be at a **node** — one of the two points where its tilted orbit crosses Earth's orbital plane — at the same time it is in the new moon or full moon phase. This alignment happens 2 to 5 times per year, producing a mix of solar and lunar eclipses.
+Only inside the path of a total eclipse, and only in the short minutes when the sun is wholly covered, may people look without them. A grown-up who knows the exact times decides if and when. As soon as the first bit of bright sun shows again, glasses go back on at once. A child who is alone never does this.
 
-One final difference: lunar eclipses are visible from anywhere on the night side of Earth (because the Moon itself is changing appearance), so they are relatively common to observe. Solar eclipses are visible only from the narrow path of the Moon's shadow, making them much rarer at any specific location. This is why total solar eclipses draw people from around the world to the path of totality — it is a once-in-a-lifetime event for most places.
+In a **lunar eclipse** the Earth is in the middle, and its big shadow falls on the full moon. The moon turns dark red, since the air bends a little red sunlight round the Earth. Everybody on the night side can see it for hours, and bare eyes are safe.
+
+Why not every month? The moon's path is tilted, so it mostly passes above or below. There are about four to seven eclipses a year, most of them not total. One place waits about 300 to 400 years for a total solar eclipse, on average. Some places wait far longer, some far shorter.
+
+An eclipse is not a phase. A phase takes days.

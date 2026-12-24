@@ -20,60 +20,86 @@ status: validated
 # Electrical Safety Basics
 
 ## Core Idea
-Household electricity runs at 120V or 240V — voltages that can cause fatal shocks or fires if mishandled. The core safety rule is always cut power at the breaker before working on any outlet, switch, or fixture, then verify the circuit is dead with a non-contact voltage tester before touching wires. Water and electricity must never coexist: wet hands near outlets, flooded basements, and damaged cords near water sources are all serious hazards.
+Electricity in a home can kill and can start fires. In North America it is 120 or 240 volts, and in most other countries about 230 volts at every outlet. Elsewhere the TEST button may be on a switch in the panel, and you use your own emergency number. A grown-up with no training can look at cords and outlets, unplug, press the TEST button on safety outlets once a month, label the breakers and reset a tripped breaker once. A child looks and tells. A licensed electrician does anything with bare wires, new or changed outlets and switches, and everything behind the metal cover of the panel. Rules on who may do what differ from place to place. A breaker guards the wires, not you. Keep water and electricity apart with dry hands and a dry floor, and never step into a flooded room.
 
 ## How It's Best Learned
-Buy a non-contact voltage tester ($15–$20) and use it every time you approach any wiring. Practice locating and labeling your home's breaker panel so you can cut power to specific circuits quickly.
+You learn this on paper. You notice a fault, tell a grown-up and keep away. You touch no plug, cord, outlet or panel.
 
+1. Draw a room with faults and be the inspector. Good cords are whole, cool, dry and not under a rug. Good outlets are cool, tight and quiet.
+2. Read a grown-up's test notes. TEST must turn the lamp off, and RESET must turn it on again.
+3. Draw a panel with four switches. Read which lamp went dark each time, and write the list.
+
+**What a grown-up does.** Once a month, a grown-up plugs a lamp into kitchen, bath, garage and outdoor outlets and presses TEST and RESET. A grown-up opens only the small door of the panel, switches one breaker off at a time and writes the list. For a tripped breaker, a grown-up unplugs what was running, then switches it fully off and on, once. If it trips again, the grown-up leaves it off and calls an electrician. The grown-up has dry hands and a dry floor, and holds the plug and not the cord. Nobody opens an outlet, a switch or the metal cover. In a rented home, a grown-up tells the landlord about a fault the same day.
+
+If a cord is damaged, or a cord or plug is in or near water, nobody touches the cord or the plug. A grown-up with dry hands on a dry floor switches off its breaker first, then unplugs it and throws a damaged cord out. If there is no dry way, or nobody is sure which breaker it is, everybody leaves it alone and a grown-up calls an electrician.
+
+**Sparks or a burning smell.** If there is smoke or fire, if sparks or sizzling go on, or if a burning smell stays or has no clear source, everyone gets out and calls 911 from outside. If it stopped at once, or an outlet is only warm or brown, nobody touches it. A grown-up with dry hands on a dry floor switches off its breaker and gets an electrician the same day.
+
+**A shock.** Do not touch a person who is touching electricity. Stay back, shout for a grown-up and call 911.
+
+**Smoke or fire.** Everybody gets out at once, takes nothing and shuts doors behind them. Feel a shut door with the back of your hand. If it is hot or has smoke behind it, it stays shut: use another way out. If there is no other way out, stay behind the shut door, call 911 and signal at the window. Crawl low under smoke only if that is the only way out. Go to the meeting place, call 911 from outside and never go back in.
+
+**A power line.** Everybody stays at least 35 feet away from a fallen or hanging power line and calls 911 and the power company. A kite or a branch on a power line is for the power company.
+
+**A generator.** A grown-up runs it outdoors only, 20 feet or more from the house, with its exhaust pointing away, never in a garage or on a porch.
+
+Outside the US, use your own emergency number.
+
+Not sure whose job it is? If a cover has to come off, it is for an electrician.
 ## Common Misconceptions
-- 'The breaker will trip before I get hurt' — the breaker protects the wiring, not necessarily the person touching it.
-- Low-voltage devices (USB chargers, doorbells) are completely safe — damaged low-voltage wiring can still start fires.
+- You may think the breaker trips before anyone is hurt. It guards the wires, and far less current than it lets through can stop a heart.
+- You may think a breaker switched off proves the line is dead. Labels can be wrong, and a box can have two circuits.
+- You may think a silent tester pen proves it. The pen can fail; electricians try it on a live outlet before and after, and use a second kind of meter.
+- You may think low voltage means no risk. A damaged charger or cord can still start a fire.
+- You may think an extension cord is a permanent outlet. It is for a short time, and never goes under a rug.
 
 ## Questions
 
 ```yaml
-- question: "You need to replace an outlet. You find the breaker labeled 'bedroom' and flip it to off. What should you do before touching any wires?"
+- question: "An electrician switches off the breaker marked bedroom before opening an outlet. Why does the electrician still test for power?"
   type: multiple-choice
   options:
-    - "Start working immediately — the breaker is off so it's safe"
-    - "Put on rubber gloves, then start working"
-    - "Verify the circuit is actually dead using a non-contact voltage tester before touching any wires"
-    - "Nothing extra — a tripped breaker is all the safety you need"
-  answer: 2
-  explanation: "Flipping the breaker is the first step, not the last. Breakers can be mislabeled, and some boxes have multiple circuits — meaning one breaker off doesn't guarantee the outlet is dead. A non-contact voltage tester ($15–$20) independently confirms the circuit carries no live voltage. Skipping verification is the most common cause of DIY electrical injury."
+    - "The label could be wrong"
+    - "Testing makes the wires cooler"
+    - "The breaker switches itself back on"
+    - "The law says to test twice a day"
+  answer: 0
+  explanation: "Labels can be wrong, and one box can hold wires from two circuits. Electricians test, and check the tester on a live outlet before and after, because a tester can fail too. Opening an outlet is not a job for a beginner."
 
 - question: "A homeowner gets a shock while working on a circuit, even though the breaker did not trip. Why didn't the breaker protect her?"
   type: multiple-choice
   options:
-    - "The breaker must have been faulty or mislabeled"
-    - "She must not have been grounded properly"
-    - "Circuit breakers protect the wiring, not the person — a dangerous shock can occur at currents far below the breaker's trip threshold"
-    - "Breakers only protect against fires, not shocks of any kind"
+    - "The breaker must have been broken"
+    - "She must have worn the wrong shoes"
+    - "A breaker guards the wires, not people"
+    - "A breaker works only at night"
   answer: 2
-  explanation: "A 15-amp breaker trips when 15+ amps flow through the circuit wire — its job is to prevent the wiring from overheating and starting a fire. But cardiac arrest can occur at currents as low as 0.1 amps through the chest. The homeowner could receive a fatal shock and the breaker would never trip. This is the core misconception: 'the breaker will save me.' It will not."
+  explanation: "A 15 amp breaker trips when too much current could overheat the wires. A small part of that, about a tenth of an amp through the chest, can stop a heart, and the breaker does not notice."
 
 - question: "A 15-amp circuit breaker will trip before you receive a dangerous electric shock."
   type: true-false
   answer: false
-  explanation: "This is the most dangerous misconception in DIY electrical work. Breakers are designed to protect wiring — they trip at 15 amps to prevent the wire insulation from melting. A dangerous or fatal shock can occur at 0.1 amps, which is 150 times below the 15-amp trip point. The breaker will never activate during a shock at these levels. This is why you must always verify the circuit is dead with a voltage tester."
+  explanation: "Breakers keep wires from overheating. About 0.1 amps through the chest can stop a heart, 150 times less than 15 amps. So do not count on a breaker, and leave open wires to an electrician. Safety outlets with TEST and RESET buttons do react to small leaks."
 
-- question: "Water near an outlet is especially dangerous because it lowers the body's resistance, causing more current to flow if a shock occurs."
+- question: "Water makes an electric shock more dangerous because wet skin lets more current through."
   type: true-false
   answer: true
-  explanation: "Electricity flows along the lowest-resistance path to ground. Water dramatically reduces the resistance of your body and surroundings, meaning more current passes through you if contact occurs. This is why kitchens and bathrooms require GFCI outlets — Ground Fault Circuit Interrupters that detect tiny current imbalances and cut power in milliseconds, fast enough to prevent injury."
+  explanation: "Dry skin holds back some current, wet skin much less, so more flows through the body. Kitchens and baths should have outlets with TEST and RESET buttons, called GFCI. They cut the power in a small part of a second when current leaks. They can stop a shock from killing, but you may still feel it, so keep plugged-in things away from water."
 
-- question: "Why is it not enough to just flip the circuit breaker off before working on wiring? What second step is required, and why?"
+- question: "Why is switching off a breaker not proof that an outlet is dead?"
   type: short-answer
-  answer: "Breakers can be mislabeled, and multi-circuit wiring can leave a box energized even when one breaker is off. The second step is to verify the circuit is dead using a non-contact voltage tester — a pen-shaped tool that beeps when it detects live voltage without touching the wire. This independent check catches cases where the breaker label was wrong or where another circuit is feeding the same box."
-  explanation: "The two-step protocol (cut power, then verify) addresses two distinct failure modes. Cutting the breaker removes the intended power source. The voltage tester catches everything the breaker label might have missed. Neither step alone is sufficient — together they eliminate the most common cause of DIY electrical injury."
+  answer: "The label may be wrong, or the box may hold wires from a second circuit. A tester can also fail, so a silent tester is not full proof either."
+  explanation: "Electricians use several checks: the breaker is off and locked, and the tester is tried on a live outlet, then on this one, then on the live one again. A grown-up with no training may switch off a breaker to cut power in a hurry, and leaves opening the box to an electrician. A child does neither."
 ```
 
 ## Explainer
 
-Household electricity is invisible, odorless, and fast enough to injure or kill before your body can react. The two voltages in a typical North American home — **120V** for standard outlets and **240V** for heavy appliances like dryers and ranges — are both far above the threshold for cardiac arrest (which can occur at currents well below 1 amp). Understanding why electricity is dangerous helps you respect it without being paralyzed by it.
+Household electricity is invisible, odorless, and fast enough to injure or kill before your body can react. The two voltages in a typical North American home — **120V** for standard outlets and **240V** for heavy appliances like dryers and ranges — can both drive enough current through a body to stop the heart; far less than 1 amp is enough. Understanding why electricity is dangerous helps you respect it without being paralyzed by it.
 
-The core hazard is **current through the body**. Electricity always wants to find the lowest-resistance path to ground. If you touch a live wire while standing on a grounded surface (concrete floor, damp ground), your body becomes that path. The **breaker panel** protects the wiring in your walls from overloads, but it does not protect you — a 15-amp breaker trips when 15+ amps flow through the circuit wire, but as little as 0.1 amps through your chest can stop your heart. The breaker will not save you from a shock; it may not even trip before serious injury occurs.
+The danger is **current through the body**. Electricity flows along every path it finds back to its source or to the ground, and you can be one of those paths, for example with a hand on a live wire and feet on a damp floor. A breaker does not protect you. A 15 amp breaker trips to keep wires from overheating, while about 0.1 amps through the chest can stop a heart.
 
-The two-step safety protocol — **cut power at the breaker, then verify with a non-contact voltage tester** — addresses both failure modes. Cutting the breaker removes the source of current. But breakers can be mislabeled, and multi-circuit wiring can leave a box energized even when one circuit is off. A non-contact voltage tester (a small pen-shaped tool that beeps when it detects live voltage without touching the wire) provides independent confirmation that the circuit is actually dead. Never skip the verification step; $15 worth of tool eliminates the most common cause of DIY electrical injury.
+Switching off a breaker is how you **cut power in a hurry**, for example to an outlet that sparked once and stopped, if the floor and your hands are dry. That is a job for a grown-up. If there is smoke or fire, if sparks or sizzling go on, or if a burning smell stays or has no clear source, everyone gets out and calls 911 from outside. A breaker that is off is not proof that a wire is dead, because labels can be wrong and a box can hold two circuits. A pen-shaped tester lights up near a live wire, but silence is not proof: the battery may be weak, the insulation thick or the air damp. Electricians try the tester on a live outlet, then on the line, then on the live outlet again. Opening outlets, switches and the panel is for a licensed electrician. Behind the panel's metal cover some parts stay live even with the main breaker off.
 
-**Water and electricity** are dangerous together because water dramatically lowers the resistance of the path to ground — meaning more current flows through you if you're wet or standing in water. This is why kitchens and bathrooms require **GFCI outlets** (those with Test/Reset buttons): a Ground Fault Circuit Interrupter detects even tiny current imbalances and trips in milliseconds, fast enough to prevent injury. Test your GFCI outlets periodically — press the Test button, verify the outlet goes dead, then press Reset. If a GFCI outlet does not trip when tested, replace it.
+**Water and electricity** are dangerous together because wet skin lets far more current through. Kitchens, baths, garages and outdoor outlets should have **GFCI protection**: outlets with TEST and RESET buttons, or a special breaker. A grown-up tests them once a month with a lamp plugged in. TEST turns it off and RESET turns it on. If not, nobody uses that outlet until an electrician has replaced it.
+
+If something plugged in falls into water, do not reach for it. A child calls a grown-up, who cuts the power first at the breaker, with dry hands on a dry floor. If there is water on the floor of a room with outlets or the panel, everybody stays out, and a grown-up calls the power company.

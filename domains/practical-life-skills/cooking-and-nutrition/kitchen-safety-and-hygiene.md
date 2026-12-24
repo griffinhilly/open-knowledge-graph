@@ -28,41 +28,66 @@ status: validated
 Kitchen safety combines preventing burns, cuts, and fires with food hygiene practices that prevent illness. Key rules include washing hands before and after handling food, keeping raw meat separate from other ingredients, maintaining clean surfaces, and understanding fire safety near stovetops. These foundational habits underpin every other cooking skill.
 
 ## How It's Best Learned
-Practice handwashing technique and learn to identify hazards in a real kitchen before attempting any cooking. Walk through the kitchen and categorize each appliance by its risk level. Review foodborne illness statistics to motivate hygiene habits.
+You learn this with soap, cocoa, paper and a table. A grown-up does the cooking.
+
+1. Wash your hands: wet, soap, rub for 20 seconds, rinse, dry. Do it before cooking, after raw meat, raw egg and raw flour, and after the toilet, the nose, a pet or the trash. Taste with a clean spoon each time. If you have been sick to your stomach, let others make the food until 2 days after it has stopped.
+2. See how germs travel. Press your hands into a spoon of plain cocoa, open the refrigerator and look for spots.
+3. Plan a meal with one board: salad first, raw meat last, then hot soapy water for board, knife, counter and hands. Raw meat is for a grown-up, who does not rinse it.
+4. Play a pan fire at a table, with a paper circle as the pan and cardboard as the lid. The grown-up acts it out: burner off, lid on from the side, and the lid stays on. You step back, shout and get out.
+
+If you are stuck on whether something is clean, ask what it touched before.
 
 ## Common Misconceptions
-- Rinsing raw chicken under water is safer — it actually spreads bacteria via splash.
-- 'It smells fine' is a reliable test for food safety — many dangerous pathogens produce no odor.
+- You may think rinsing raw chicken makes it cleaner. It splashes germs about, and heat is what kills them: 165°F (74°C) in the thickest part.
+- You may trust your nose. Many germs have no smell, so ask how long the food was warm.
+- You may think gloves are always clean. They carry germs like hands.
+- You may think only meat is a danger. Raw egg and raw flour can carry germs too, so do not taste dough or batter.
+- You may want to pour water on burning oil. It throws the fire about. A grown-up turns the burner off if it can be reached safely and slides a lid on from the side. A child gets out and shouts.
+- You may think a child should put a fire out. The child gets out and gets help.
 
 ## Questions
 
 ```yaml
-- question: "Which practice most effectively prevents cross-contamination when preparing a meal that includes raw chicken and salad vegetables?"
+- question: "A grown-up makes a salad and raw chicken with one cutting board. Which is safe?"
   type: multiple-choice
-  options: ["Rinse the raw chicken thoroughly under running water before cutting it", "Use the same cutting board for chicken and vegetables but wash it with soap between uses", "Cut the vegetables first, then use a separate cutting board for the raw chicken", "Keep raw chicken refrigerated until just before cooking"]
-  answer: 2
-  explanation: "Cutting vegetables first (before any contact with raw chicken) and using a separate board eliminates the path for bacteria to transfer. Rinsing chicken (option A) actually spreads bacteria via water splash. Washing the same board between uses (option B) risks residual contamination. Refrigerating until last minute (option D) is good practice but doesn't address the cutting-board cross-contamination risk."
+  options:
+    - "Chicken first, then wipe the board with a paper towel"
+    - "Salad first, chicken last, then hot soapy water"
+    - "Rinse the chicken well, then use the board for both"
+    - "Turn the board over for the salad"
+  answer: 1
+  explanation: "Food that nobody cooks comes first and raw chicken last. Then board, knife, counter and hands are washed with soap. Two boards are good too. Wiping and turning leave germs behind, and rinsing chicken splashes them about."
 
 - question: "If a cooked dish smells and looks normal, it is safe to eat even if it has been left at room temperature for five hours."
   type: true-false
   answer: false
-  explanation: "Many of the most dangerous foodborne pathogens — including Salmonella and Staphylococcus aureus toxins — produce no detectable smell or visible change. The 'danger zone' (40–140°F / 4–60°C) allows rapid bacterial growth; food left in this range for more than two hours should be discarded regardless of appearance or smell."
+  explanation: "The limit is 2 hours, or 1 hour when it is hotter than 90°F (32°C). Between 40 and 140°F (4 and 60°C) germs grow fast. Most have no smell, and some leave a poison that heating again does not remove. Throw it out."
 
-- question: "Why is handwashing considered the single most important kitchen hygiene practice, even when gloves are available?"
+- question: "A cook wears gloves. Why is washing hands still so important?"
   type: short-answer
-  answer: "Hands are the primary vector transferring bacteria between surfaces, raw ingredients, and cooked food. Gloves can harbor bacteria if not changed between tasks; handwashing with soap mechanically removes pathogens from skin and resets contamination risk regardless of what was touched before."
-  explanation: "Unlike gloves, which can create a false sense of security if worn continuously across tasks, handwashing provides a reliable reset point. Soap disrupts bacterial cell membranes and the friction of scrubbing physically removes microbes — a simple intervention that breaks the contamination chain at its most common link."
+  answer: "Gloves pick up germs just like hands do, and they carry them to the next thing. Soap, rubbing and water take the germs away."
+  explanation: "Take the gloves off and wash after raw meat, egg or flour. Rub for 20 seconds with soap, then rinse and dry. The water may be warm or cold."
 ```
 
 ## Explainer
 
-Kitchen safety might seem like common sense, but the habits that prevent foodborne illness and kitchen accidents are specific and sometimes counterintuitive. Millions of people get sick from food they prepared at home every year, and the causes are almost always the same: bacteria transferred from raw ingredients to ready-to-eat food, or food left at temperatures where bacteria multiply rapidly. Understanding the *why* behind each safety rule makes the habits stick.
+Raw meat, raw egg and raw flour can carry germs that make people ill. Germs are too small to see, and most of the time you cannot smell them.
 
-The concept of cross-contamination is central. Raw animal proteins — chicken, beef, fish, eggs — carry bacteria like Salmonella and E. coli that are harmless once heat-killed but dangerous if transferred to food that won't be cooked again. The transfer path is usually your hands or a surface (cutting board, knife, countertop). The fix is simple: treat raw meat as contaminated, keep it isolated, and wash everything it touches before it touches anything else. Critically, rinsing raw chicken under the tap does not make it safer — the water splashes bacteria onto surrounding surfaces in a three-foot radius.
+Heat kills them. A grown-up measures the middle of the food. Poultry needs 165°F (74°C). Ground meat and egg dishes need 160°F (71°C). Fish and whole cuts of meat need 145°F (63°C), and whole cuts then rest 3 minutes.
 
-Temperature is the other major variable. Bacteria double in number roughly every 20 minutes when food sits between 40°F and 140°F (4–60°C). A dish left on the counter for two hours has gone through six doubling cycles — from a small initial count to a potentially dangerous one. This is why the "two-hour rule" exists: refrigerate or discard perishable food within two hours of cooking. The smell test fails here because bacterial load has no reliable sensory signal at dangerous levels.
+The trouble is food that nobody cooks, such as salad and bread. Germs ride there on hands, gloves, boards, knives, spoons and cloths. So wash what touched raw food before it touches anything else. A grown-up does not rinse raw chicken, because the water splashes germs about.
 
-Fire and heat hazards complete the picture. Grease fires cannot be extinguished with water — water vaporizes instantly and disperses the burning oil, spreading the fire. The correct response is to cover the pan with a lid to cut off oxygen, or use a class-K fire extinguisher. Similarly, steam burns are underestimated: steam at 212°F carries far more heat energy per gram than boiling water, so lifting a pot lid away from you and using oven mitts are non-negotiable habits around any boiling liquid.
+Time matters too. When food is warm, some germs can double in 20 minutes: 1, 2, 4, 8 in one hour. Food goes into the cold within 2 hours, or 1 hour when it is hotter than 90°F (32°C). Cooked rice goes in within 1 hour if you can, never more than 2 (1 when it is hotter than 90°F, 32°C). Food that was out longer than the limit gets thrown out.
 
-These rules have no exceptions for "just this once." The reason kitchen safety is taught before every other cooking skill is that the consequences of skipping it — illness, burns, fires — aren't reversible. Once you internalize the underlying logic (bacteria spread by contact and thrive at room temperature; heat and grease are dangerous), the specific rules follow naturally rather than feeling like an arbitrary list to memorize.
+Fire needs air, so a lid or a closed oven door can stop it. Water sinks under burning oil, turns to steam and throws the oil about. Flour can burn too, so never throw it on a fire.
+
+For a small fire in a pan, a grown-up turns the burner off if it can be reached safely, slides a lid or a baking sheet on from the side, and leaves it on until the pan is cold. Never use water and never carry the pan. For a fire in the oven, a grown-up turns the heat off and keeps the door closed. A child does not fight a fire: they get out, shout and get help. If no grown-up comes at once, everyone leaves the home and calls 911 from outside.
+
+If the fire does not go out at once, is bigger, or nobody is sure: Everybody gets out at once, takes nothing and shuts doors behind them. Feel a shut door with the back of your hand. If it is hot or has smoke behind it, it stays shut: use another way out. If there is no other way out, stay behind the shut door, call 911 and signal at the window. Crawl low under smoke only if that is the only way out. Go to the meeting place, call 911 from outside and never go back in. Outside the US, use your own emergency number.
+
+A spray from a fire extinguisher can throw burning oil around, so only a trained grown-up uses one on a pan. A grown-up stays with the pan and turns the burner off if oil smokes. The grown-up also lifts a hot lid away from the face, with dry mitts.
+
+**A burn.** Get away from the heat and shout for a grown-up. Hold the burn under cool running water at once, for 20 minutes. Use no ice, butter, oil or cream. Rings, watch and clothes near it come off, but what sticks stays on. Then cover it loosely with something clean, and open no blisters. A grown-up asks a doctor or nurse about any burn on a child. Call 911 if it is large or deep, on the face or private parts, from electricity or a chemical, or if smoke was breathed in.
+
+Everyone makes mistakes in the kitchen. When you do, stop, wash and start again.
 

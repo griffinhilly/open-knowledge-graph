@@ -23,43 +23,62 @@ status: validated
 # Seasonal Home Maintenance
 
 ## Core Idea
-Homes require seasonal maintenance because weather cycles create predictable stress points. Fall tasks prepare for winter: clean gutters, reverse ceiling fans to push warm air down, drain outdoor hoses, check furnace filters. Spring tasks address winter damage: inspect roof and flashing for lifted shingles, check foundation for cracks, service air conditioning. Preventive maintenance costs a fraction of emergency repairs — a $5 furnace filter change avoids a $3,000 furnace replacement.
+Weather strains a home in the same way each year, so you can plan for it. Before frost, a grown-up takes off and drains the garden hose, closes the inside valve to the outdoor faucet and has the furnace checked. A grown-up also turns ceiling fans to blow up on low and has the gutters cleared. After winter, a grown-up looks at the roof from the ground, looks for new cracks near the ground and has the cooling checked. Every month, a grown-up tests smoke and carbon monoxide alarms and looks at the filter. Roof, gas, chimney and high gutters are for trained people. Planned care usually costs less than a repair in a hurry.
 
 ## How It's Best Learned
-Create a home-specific seasonal checklist and schedule it as a calendar event. Keep a home maintenance log recording what was inspected, replaced, or repaired and when — this record is valuable when selling and when troubleshooting recurring issues.
+Work at a table. A grown-up does the real jobs, and trained people do the roof, gas, chimney and high gutters.
+
+1. Draw a house from outside and put in a few faults, such as a gutter that spills over and a branch on a power line. Be the inspector: what is wrong, and who does something about it?
+2. Write the steps of one job on slips, such as the outdoor faucet before frost: take off the hose, close the inside valve, open the faucet, leave it open. Mix them and put them in order. Why is it left open?
+3. Make a calendar. Put the tasks for every month first: alarms, filter and drips under sinks. Then add the yearly ones, no more than two in a month, each with a name: who does it, or whom the grown-up calls.
+
+In a rented home, much is the landlord's job.
+
+Outside, keep well away from ice, loose gutters and any wire that hangs or lies, and tell a grown-up. The grown-up stays at least 35 feet (11 meters) away from the wire and calls 911 and the power company.
+
+In a winter power cut, a grown-up keeps the generator outdoors, at least 20 feet from the house, with its exhaust pointing away from every building, never in a garage or on a porch. Nobody uses a grill indoors, and a grown-up keeps snow off the vents outside.
+
+When the family is away in winter, the heat stays at 55 degrees Fahrenheit (13 Celsius) or more. Only a grown-up deals with a frozen pipe. The grown-up opens the faucet and lays towels soaked in hot water on the pipe. No blowtorch or other flame is used, and a hair dryer only on a dry floor with no drip. If the pipe has split, the grown-up closes the main water valve if the way is dry, then calls a plumber. A space heater stands at least 3 feet from people, beds, curtains and anything else that can burn. A grown-up plugs it straight into the wall, and turns it off before leaving the room or going to sleep.
+
+**Carbon monoxide alarm:** Everyone goes out to fresh air at once, also when nobody feels ill. Then call 911 from outside. Go back only when the responders say so.
+
+Stuck, and the list is too long? Put first what keeps people safe.
 
 ## Common Misconceptions
-- Modern homes require less maintenance than older homes — newer homes have more complex systems (HVAC zones, smart thermostats, composite materials) with their own maintenance requirements.
-- Skipping one season's maintenance has no lasting consequence — deferred maintenance compounds: a missed gutter cleaning leads to ice damming, which leads to roof leaks and interior water damage.
+- You may think a new home needs no care. It has alarms, filters and drains like any other.
+- You may think a look at the roof means climbing on it. Look from the ground or call a roofer.
+- You may think clean gutters prevent ice at the roof edge. The main cause is warm air that leaks into the attic; clear gutters matter for rain.
+- You may think a garage with an open door is safe for a generator. The exhaust kills there too.
+- You may think skipping a year does nothing. That is often true, until a small leak has had a year to grow.
 
 ## Questions
 
 ```yaml
-- question: "A homeowner skips fall gutter cleaning. According to the principle of compounding deferred maintenance, which sequence of consequences is most likely?"
+- question: "A homeowner does not have the gutters cleared in fall. What is the most likely trouble in the next heavy rains?"
   type: multiple-choice
-  options: ["Roof shingles lift, leading to window seal failures", "Ice dams form, leading to roof leaks and interior water damage", "Foundation cracks appear, leading to HVAC failure", "Ceiling fan reversal is blocked, raising heating costs"]
+  options: ["The furnace filter clogs", "Water spills over and soaks the wall", "The ceiling fan turns the wrong way", "The smoke alarm goes off"]
   answer: 1
-  explanation: "Clogged gutters trap water at the roofline. In freezing temperatures, this water backs up under shingles as ice dams and eventually leaks into the interior. This classic chain illustrates how one deferred task creates a cascade of much costlier damage."
+  explanation: "Leaves block the gutter, so water runs over the edge and down the wall, and may stand beside the house. Ice at the roof edge is another matter: it comes mostly from warm air that leaks into the attic. Gutters that need a ladder are a job for a service."
 
-- question: "Newer homes with modern materials and smart systems generally require less routine seasonal maintenance than older homes."
+- question: "A brand-new home needs no seasonal care for the first ten years."
   type: true-false
   answer: false
-  explanation: "Modern homes have more complex systems — HVAC zoning, smart thermostats, composite cladding, tankless water heaters — each with its own maintenance schedule. Complexity adds maintenance requirements; it does not reduce them."
+  explanation: "A new home also has alarms to test, filters to change, a hose to drain and gutters that fill with leaves. Warranties often ask for proof of care."
 
-- question: "Why is preventive seasonal maintenance described as far cheaper than emergency repairs, even when the upfront tasks feel unnecessary?"
+- question: "Why is preventive seasonal maintenance described as cheaper than emergency repairs?"
   type: short-answer
-  answer: "Preventive maintenance catches small failures before they cascade. A $5 furnace filter prevents a $3,000 furnace replacement; a $20 tube of caulk prevents water intrusion that requires $5,000 in remediation. Emergency repairs also carry premium labor costs and disruption that scheduled maintenance avoids."
-  explanation: "The cost asymmetry is driven by two factors: failure cascade (small problems create bigger ones when ignored) and emergency pricing (reactive repairs cost more than scheduled maintenance for the same physical work)."
+  answer: "Small faults are found before they grow, and you can choose the day and compare prices. A repair in a hurry often costs more, and by then other parts may be damaged too."
+  explanation: "For example, a cracked line of caulk lets water in, and wet wood rots. An outdoor faucet that freezes can burst a pipe. There is no fixed ratio, and some faults come in spite of good care."
 ```
 
 ## Explainer
 
 Your home experiences the same weather cycle every year, and that cycle creates predictable stress on predictable systems. Gutters fill with leaves in fall and overflow in winter; furnace filters clog as heating season begins; roof flashing loosens over a freeze-thaw cycle; air conditioning coils accumulate dust over a cooling season. Because these stresses are predictable, the repairs can be scheduled in advance — and scheduled work is dramatically cheaper than emergency work.
 
-The fall checklist addresses winter preparation: clean gutters so snowmelt has a clear path off the roof, reverse ceiling fans clockwise to push warm air down from the ceiling, drain and disconnect outdoor hoses before the first freeze to prevent burst pipes, and replace the furnace filter before heating season begins. Each task takes minutes and costs a few dollars. The consequences of skipping them — ice dams, pipe bursts, furnace failures — cost thousands of dollars and happen at the worst possible time.
+Fall tasks get the home ready for winter. Have the gutters cleared once the leaves are down, so that rain runs off away from the wall; a service does it if it takes a ladder. A grown-up takes off hoses and drains them, closes the inside valve to the outdoor faucet, then opens the faucet outside and leaves it open, because water that freezes can burst the pipe. A grown-up switches the ceiling fan off, waits until it stands still and sets it to turn clockwise, seen from below, on low. This brings warm air down along the walls. A grown-up also puts in a new filter with the system off, and has a professional check the furnace. A grown-up tests smoke and carbon monoxide alarms, and has flashlights ready for a power cut.
 
-The spring checklist addresses winter recovery: walk the roofline looking for lifted shingles or damaged flashing, inspect the foundation perimeter for new cracks (which expand under freeze-thaw pressure), and service the air conditioning before the first heat wave. The spring inspection is also when you discover whether any fall tasks were skipped — ice dam damage becomes visible as water stains on interior ceilings.
+In spring, a grown-up looks at the roof from the ground, with binoculars or a camera, for lifted or missing shingles and bent metal. Never point binoculars or a camera at the sun, because it can burn your eyes for good. Never climb up; a roofer does the rest. The grown-up walks along the foundation and looks for new cracks and water that stands. Look at ceilings inside for new water stains. After an icy winter they may come from ice at the roof edge, whose main cause is warm air leaking into the attic, so ask about sealing and insulation. Have the air conditioning checked before the first heat.
 
-The most important conceptual shift is thinking of maintenance as an investment rather than a cost. A $5 furnace filter, replaced every three months, extends furnace life by years. A $20 tube of exterior caulk, applied to gaps around windows and door frames, prevents water infiltration that leads to mold remediation costing thousands. The ratio of preventive cost to repair cost is often 1:100 or more. This is why home maintenance logs matter: they let you track what was done and when, catch patterns before they become failures, and document the home's condition for future sale.
+It helps to think of planned care as money spent early to spend less later, though how much less differs from home to home. A clean filter saves energy and spares the blower, and sound caulk outside keeps rain out of the wall. Write a log with the date, what was done, who did it and a photo. The log shows what repeats, and it helps when you sell or talk to a landlord.
 
-A common mistake is assuming that newer homes need less maintenance. In reality, modern homes have more complex systems — multi-zone HVAC, smart thermostats, composite siding, tankless water heaters, solar panels — each with its own service requirements. The maintenance burden is different, not smaller. Building a seasonal checklist specific to your home's actual systems, and scheduling it as a recurring calendar event, transforms maintenance from a reactive scramble into a manageable routine.
+New homes need care too: filters, alarms, drains, and extras such as a tankless water heater, each with its own manual. Older homes have older parts, and paint from before 1978 may hold lead. So make the list for what your home really has, and put it on a calendar that comes round again.

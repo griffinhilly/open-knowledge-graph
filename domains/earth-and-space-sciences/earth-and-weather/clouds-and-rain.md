@@ -25,46 +25,73 @@ status: validated
 # Clouds and Rain
 
 ## Core Idea
-Clouds form when water vapor rises, cools, and condenses into tiny droplets around microscopic particles in the air. Different types of clouds bring different weather. Fluffy white cumulus clouds usually mean fair weather. Flat gray stratus clouds often bring steady drizzle. Tall dark cumulonimbus clouds bring thunderstorms with heavy rain. Rain falls when cloud droplets grow large enough to overcome the air's resistance and drop to the ground.
+Air holds water as a gas that nobody can see, called water vapor. When the air rises it cools, and the gas turns into tiny drops on bits of dust: a cloud. Different types of clouds bring different weather. Fluffy white cumulus clouds usually mean fair weather. Flat gray stratus clouds bring dull weather and sometimes light drizzle. Thin, high cirrus clouds are made of ice and often come before a change. Tall dark cumulonimbus clouds bring thunderstorms with heavy rain. Rain falls when cloud drops or ice crystals grow so heavy that the rising air can no longer hold them up.
 
 ## How It's Best Learned
-Go outside and observe clouds, naming basic types (cumulus, stratus, cirrus). Keep a cloud journal alongside a weather journal and look for connections between cloud types and subsequent weather. Use cotton balls at different heights and densities on blue paper to model cloud types. Make a cloud in a jar using hot water, ice, and hairspray (as condensation nuclei).
+1. Look at the sky each day for a week, with your back to the sun. Draw the clouds. Name them if you can: heaps, a flat sheet, high wisps, a giant tower.
+2. Write a guess, dry or rain, and check it later. Which cloud was a good hint?
+3. Spray fine drops on a tilted plastic lid. Add more and watch small ones join until a big one runs. So rain begins.
+4. Shine a flashlight through one sheet of white paper onto a wall, then through more and more sheets. Look at the wall, not into the light. The spot gets darker. That is why thick clouds are dark below.
+
+Stuck on a name? Ask three things. Is it high or low? Is it a heap, a sheet or a wisp? Do things on the ground still have sharp shadows?
+
+Do not make a cloud with hot water, matches or hairspray.
+
+**Sun and storms.** Never look at the sun, also not through cloud or sunglasses. Thunder or lightning: go in at once, into a building or a closed car with a metal roof, and wait until 30 minutes after the last thunder; never under a tree; indoors stay away from windows, doors, taps, bath and plugged-in things.
+
+**Window.** Window: closed or guarded, no climbing.
+
+**Light and water.** Flashlight not into eyes; clear floor in a dim room; no hot lamp near paper. Plain water only in the spray bottle, not a bottle that held a cleaner; not into faces; wipe the floor.
 
 ## Common Misconceptions
 - All clouds produce rain. Most clouds are made of droplets far too small to fall -- only certain cloud types and conditions produce precipitation.
-- Clouds are empty space filled with water. Clouds have physical structure -- they are collections of billions of tiny water droplets or ice crystals.
+- Clouds are like cotton, or like smoke. They are tiny water drops or bits of ice with a lot of air between them. Fog is a cloud on the ground, and you can walk through it.
 - Dark clouds are dirty. Dark clouds appear dark because they are thick and block more sunlight from passing through, not because they contain dirt.
 
 ## Questions
 
 ```yaml
-- question: "Why do some clouds look white and fluffy while others are dark and heavy-looking?"
+- question: "You look up at a cloud with a dark gray bottom. Why is it dark?"
   type: multiple-choice
   options:
-    - "Dark clouds are older than white clouds"
-    - "White clouds are thin and let sunlight pass through; dark clouds are thick and tall, blocking more sunlight"
-    - "Dark clouds are made of a different kind of water"
-    - "The sun changes the color of clouds based on the time of day"
+    - "It is full of dust and dirt"
+    - "It is thick, so little sunlight comes out below"
+    - "It is made of another kind of water"
+    - "It is older than the white clouds"
   answer: 1
-  explanation: "All clouds are made of water droplets (or ice crystals). The difference in appearance is about thickness. Thin clouds let sunlight scatter through them, appearing white and bright. Thick, tall clouds block most sunlight from passing through, so their bottoms appear dark gray. The darker the cloud base, the taller and water-packed the cloud usually is -- and the more likely it is to produce rain."
+  explanation: "All clouds are tiny drops or ice. In a thick cloud most sunlight is sent back up or to the sides, so the bottom looks dark. From a plane above, the same cloud is shining white. A thick cloud also holds more water, so rain is more likely."
 
 - question: "Every cloud you see will eventually produce rain."
   type: true-false
   answer: false
-  explanation: "Most clouds never produce rain. The tiny droplets in many clouds are too small and light to fall -- they stay suspended in the air. Only when conditions cause droplets to grow large and heavy (by colliding and merging with other droplets) does rain fall. Many fair-weather cumulus clouds form and evaporate without ever producing a single raindrop."
+  explanation: "Most clouds never rain. Their drops are too tiny and light to fall. Drops must bump and join, or ice crystals must grow, until they are heavy. Many small white clouds dry up into the air again without one drop."
 
 - question: "You see tall, dark clouds building in the sky. What type of weather might they bring, and why?"
   type: short-answer
-  answer: "Tall, dark clouds are likely cumulonimbus clouds, which bring thunderstorms with heavy rain, lightning, and sometimes strong winds or hail. They are dark because they are so tall and thick that they block most sunlight. Their height means they contain a huge amount of water, which is why they produce the heaviest rain."
-  explanation: "Connecting cloud appearance to expected weather is the practical payoff of learning about cloud types. Being able to look at the sky and predict what is coming is one of the most useful skills in observational weather science."
+  answer: "A thunderstorm is likely, with heavy rain, lightning, strong wind and sometimes hail. The cloud is called cumulonimbus. It is dark below because it is so thick that little sunlight gets through."
+  explanation: "Such a tower holds a great deal of water. Go into a building before it is near, never under a tree."
 ```
 
 ## Explainer
 
-You already know that clouds are made of tiny water droplets and that rain falls from clouds. Now let's look more closely at **how** clouds form and **why** only some of them produce rain.
+How does a cloud form? It takes three steps.
 
-Clouds form through a three-step process. First, the sun heats water on Earth's surface, causing some of it to evaporate into invisible water vapor. Second, the warm, moist air rises because warm air is lighter than cool air. Third, as the air rises higher, it cools down, and the water vapor **condenses** -- turns back into tiny liquid droplets -- around microscopic particles (dust, pollen, salt) floating in the atmosphere. Those billions of tiny droplets together make a visible cloud.
+1. Water dries up into the air as a gas nobody can see, called water vapor.
+2. The air rises. It may be warm and light, or wind may push it up a mountain.
+3. Rising air cools, and the gas turns to tiny drops on bits of dust. We say it **condenses**. Now you see a cloud.
 
-Not all clouds look the same, and the way a cloud looks tells you a lot about the weather it might bring. **Cumulus** clouds are the puffy, white clouds that look like cotton balls scattered across a blue sky. They usually form on sunny days and mean fair weather. **Stratus** clouds are flat, gray layers that cover the whole sky like a blanket. They often bring light, steady drizzle or an overcast day. **Cirrus** clouds are thin, wispy streaks high in the sky, made of ice crystals -- they usually mean fair weather now but may signal a change coming. **Cumulonimbus** clouds are the giants -- towering columns of cloud that reach high into the atmosphere. They are dark at the bottom because they are so thick that sunlight cannot get through. These are the thunderstorm clouds that bring heavy rain, lightning, and sometimes hail.
+Clouds have different shapes, and each shape is a hint.
 
-Most clouds never produce rain. The droplets inside them are incredibly small -- about 100 times thinner than a human hair. Droplets this tiny are so light that the air holds them up. Rain only happens when droplets collide with each other and **merge** into larger, heavier drops. When a drop gets big enough -- roughly a million times the volume of a cloud droplet -- it is too heavy for the air to support, and it falls. That is rain.
+**Cumulus** clouds are white heaps with blue sky between them. They mostly mean fair weather, and they fade toward evening. One that keeps growing can become a thunderstorm.
+
+**Stratus** is a flat, low, gray sheet. It makes a dull day, sometimes with drizzle. When it lies on the ground, it is fog.
+
+**Cirrus** clouds are thin, high wisps of ice. The weather is often fair now, but a change may come.
+
+**Cumulonimbus** is a giant tower with a dark base. It is so thick that it is dark below. It brings heavy rain, lightning and sometimes hail. The top may spread out flat like an anvil.
+
+If you see one growing or hear thunder, get into a building or a closed car with a metal roof at once, and stay until 30 minutes after the last thunder. Never go under a tree.
+
+Most clouds never rain. Their drops are tiny, much thinner than a hair. Rising air holds them up, and many clouds dry up again.
+
+So how does rain start? Drops bump and join, or ice crystals grow. About a million cloud drops make one raindrop. Then it is too heavy, and it falls.

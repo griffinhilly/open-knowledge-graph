@@ -20,60 +20,95 @@ status: validated
 # Power Tool Safety and Basic Use
 
 ## Core Idea
-Power tools — drills, circular saws, jigsaws — amplify human effort but also amplify risk. Safe use requires eye and ear protection, securing workpieces so they don't move, knowing where the blade or bit will exit the material, and keeping fingers clear of cutting paths. Before any cut or drill, double-check for hidden pipes or electrical wires using a stud finder or wire detector.
+
+Power tools such as drills, saws and sanders have a motor. They work fast, and they hurt fast. They are for trained grown-ups. At 7 to 11 you do not switch one on, also not for a moment. While one runs, you are in another room. A grown-up keeps these rules: glasses and ear protection, wood clamped, clothes and hair tied back, guard on, plug or battery out before anything is changed. Before a hole goes into a wall, the grown-up checks for wires and pipes. You know the rules, notice what is wrong before the start and tell the grown-up.
 
 ## How It's Best Learned
-Start with a corded drill — the most universally useful power tool — and practice drilling holes in scrap wood at controlled depths. Graduate to more specialized tools only as specific projects require them.
+
+Who does what: a trained grown-up does everything with a motor. You plan, choose, ask and tell. You do not touch a power tool, also not when it is off, and you stay in another room while one runs. Nobody takes a guard off, holds the wood by hand or changes a blade with the plug in. When you are older, a trained grown-up can teach you, side by side. Some youth clubs do.
+
+1. Make a power tool from a box, with a string as the cord. Play inspector at a table: glasses, ears, clothes, clamps, floor, cord. What must change before the start?
+2. For three jobs, decide: hand or motor? Who does it?
+3. Pick one rule and tell somebody what happens without it.
+4. Draw a checklist that a grown-up can hang by the workbench.
+
+If you notice a power tool lying about, leave it and tell a grown-up. If a grown-up is working with one, do not go in. Wait in another room until the noise stops.
+
+Cut: Put down what you hold, press a clean cloth on the cut and shout for a grown-up. If it bleeds heavily, call 911 at once, keep pressing, do not lift the cloth to look, and put more cloth on top.
+
+Shock: Do not touch a person who is touching electricity. Stay back, shout for a grown-up and call 911.
+
+Stuck, not sure whether something is safe? Tell a grown-up before the start. One word from you is enough.
 
 ## Common Misconceptions
-- Power tools are inherently more dangerous than hand tools; with proper technique and PPE the risk is manageable.
-- 'A dull blade is safer' — dull blades require more force and are more likely to bind or kick back.
+- The motor is off, so the blade is safe. (Many blades turn on for some seconds. A grown-up waits until it stands still and the plug is out. You never touch it.)
+- A dull blade is safer. (It gets stuck and can jump back.)
+- I can hold the wood with my hand. (The bit can spin it round. It is clamped.)
+- Gloves protect at the drill. (The bit can catch them and pull the hand in.)
+- Only the one who works needs glasses. (Chips fly far.)
+- The wall looks empty. (Wires and pipes run behind it.)
 
 ## Questions
 
 ```yaml
-- question: "You're cutting a board with a circular saw. The board rests on two sawhorses with the intended cut positioned in the middle, so both ends of the board are supported. What hazard does this create?"
+- question: "A grown-up saws a long board. It sinks in the middle. What can the saw do?"
   type: multiple-choice
   options:
-    - "The cut will be uneven because the supports are spaced too far apart"
-    - "As the cut deepens, the board will sag and pinch the blade, which can cause violent kickback toward the operator"
-    - "No hazard — supporting both sides is the safest possible setup"
-    - "The board may fall after the cut and injure someone below"
+    - "Cut faster"
+    - "Get pinched and jump back"
+    - "Turn itself off"
+    - "Bend the board straight"
   answer: 1
-  explanation: "When both sides of a cut are supported, the offcut cannot fall freely. As the cut deepens, gravity pulls the board down, closing on the blade. The blade binds, and the saw can kick back violently toward the operator. Safe setup: support the side that stays fixed and let the offcut hang free or fall clear so nothing can squeeze the blade during the cut."
+  explanation: "When the cut closes on the blade, the saw can jump at the person. The grown-up supports the board so that the cut stays open."
 
-- question: "Which statement about blade sharpness is correct?"
+- question: "Which blade is safer in trained hands?"
   type: multiple-choice
   options:
-    - "A dull blade is safer because it cuts more slowly and the operator has more time to react"
-    - "A sharp blade is safer because it cuts cleanly, requires less force, and is less likely to bind"
-    - "Blade sharpness affects cut quality but has no significant effect on safety"
-    - "Sharper blades are more dangerous because they move through material faster and give less reaction time"
-  answer: 1
-  explanation: "This is counterintuitive but critical. A dull blade drags rather than cuts — it requires more operator force to push through, is more likely to catch and bind in the material, and produces unpredictable kickback. A sharp blade slices cleanly with minimal force, reduces binding risk, and gives the operator more control. Dull blades are more dangerous, not less."
+    - "An old, rusty one"
+    - "A dull one"
+    - "A bent one"
+    - "A sharp one"
+  answer: 3
+  explanation: "A sharp blade needs little push. Dull ones get stuck. Bent or cracked ones are thrown away."
 
-- question: "Before drilling into a wall, floor, or ceiling, you should scan for hidden electrical wires and plumbing using a stud finder or combination detector."
+- question: "Before a grown-up drills into a wall, they find out where wires and pipes run."
   type: true-false
   answer: true
-  explanation: "Walls conceal electrical wiring and sometimes plumbing that is invisible from the surface. Drilling into a live wire can cause electric shock or start a fire; hitting a water pipe causes flooding. A detector takes seconds to use and prevents accidents that are serious, expensive, and completely avoidable. When in doubt about what's inside a wall, also turn off the relevant circuit breaker before drilling."
+  explanation: "A drill that hits a wire can shock or start a fire. One that hits a pipe floods the room. If nobody is sure, nobody drills."
 
-- question: "Using a dull blade is safer than a sharp one because it cuts more slowly, giving the operator more time to react to problems."
+- question: "When the switch is off, you may touch the blade."
   type: true-false
   answer: false
-  explanation: "Dull blades are more dangerous. They require more force to push through material, making binding and kickback more likely. They also generate more heat and can crack or shatter. A sharp blade cuts cleanly and predictably with minimal force — predictability is what makes power tools controllable and safe. The 'dull = slow = safe' logic is a persistent myth that causes accidents."
+  explanation: "Many blades go on turning. Nobody touches one until it stands still and the plug or battery is out. And you do not touch it at all."
 
-- question: "Why is securing the workpiece before cutting or drilling the most important safety step when using power tools?"
+- question: "Why is the wood clamped and not held by hand?"
   type: short-answer
-  answer: "A workpiece that shifts or binds during a cut becomes unpredictable — the tool can grab it, the blade can bind and kick back, and neither the cut nor any resulting injury is controllable. A clamped, stable workpiece ensures the tool does exactly what you intend."
-  explanation: "Power tools are safe when they do controlled work. The motor applies force in a fixed direction — but if the material moves unexpectedly, that force redirects unpredictably. A spinning drill bit that grabs an unsecured piece of wood can wrench your wrist or throw the wood. A circular saw that binds in pinched material can reverse violently. Securing the workpiece is what converts a potentially dangerous tool into a predictable one."
+  answer: "The drill or saw can spin the wood or throw it. A clamp holds it still and keeps the hands away."
+  explanation: "That is a rule for grown-ups too."
 ```
 
 ## Explainer
 
-From your work with hand tools, you understand the basic principle: a controlled tool does controlled work. Power tools extend that principle by adding a motor — and that motor changes the risk profile in a specific way. A hand saw requires continuous effort and can be stopped instantly by releasing pressure; a circular saw blade spins at 5,000 RPM and cannot stop instantly. The energy stored in that spinning blade is what makes power tools so much faster and also what makes them require a different category of respect.
+With a hand tool you are the motor. When you stop, it stops.
 
-The foundation of power tool safety is the concept of **controlling the workpiece**. A piece of wood that shifts, spins, or binds during a cut is the most common cause of tool-related injuries. Always clamp or secure what you're cutting or drilling before you start — never rely on your hands to hold the material steady against a spinning bit or blade. Before making any cut, ask: where does this blade exit? Material that is supported on both sides of a cut will pinch the blade as it sags; the blade can bind and **kick back** — reversing direction violently toward the operator. Always cut with the material supported so the offcut falls away freely, not so both sides are supported.
+A power tool has its own motor. It is quick and strong, and it does not notice a finger.
 
-**Personal protective equipment (PPE)** is non-negotiable for two specific hazards: eyes and ears. A power tool throws debris — wood chips, dust, fragments of broken blades — at high velocity. Safety glasses must be worn before the tool is running, not after you realize chips are flying. Hearing protection matters because power tools consistently operate in the 85–100 dB range, and cumulative noise exposure causes permanent hearing loss; this is gradual and irreversible, so the damage is done before you notice it. A sharp blade is safer than a dull one because it cuts cleanly with less force and is less likely to bind — counterintuitive but true.
+So there is one clear rule. At your age you do not switch a power tool on. A trained grown-up does.
 
-Before any cut or drilling into a wall, floor, or ceiling, scan for hidden hazards with a **stud finder** or a combination detector that identifies electrical wires and plumbing. Drilling into a live wire or a water pipe is a serious hazard that is completely preventable. When in doubt about what's inside a wall, turn off the circuit breaker for that area before drilling. The habit to build is: before the tool runs, check five things — workpiece secured, blade path clear, exit side supported or hanging free, PPE on, hidden hazards confirmed absent. Five seconds of preparation before every cut is what separates safe power tool use from dangerous power tool use.
+You still have real work. You can plan, choose, write the list and notice what lies in the way.
+
+Before the start the grown-up gets ready. Glasses and ear protection go on. Sleeves and hair are tied back. No gloves are worn near a turning bit, the pointed part of a drill. The floor is cleared.
+
+The wood is clamped, or it will spin. The guard, a cover over the blade, stays on. The board lies so that the cut stays open, because a pinched blade can jump back at the person.
+
+A sharp blade is safer than a dull one.
+
+Before a hole goes into a wall, someone asks where the wires and pipes are.
+
+Before a bit or a blade is changed, the plug or the battery comes out.
+
+When the switch is off, a blade can still turn. Everyone waits.
+
+Loud noise harms ears for good, so you go to another room.
+
+Before the start you may always say stop. While a tool runs, you stay out until it is quiet.

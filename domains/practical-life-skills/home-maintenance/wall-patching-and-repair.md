@@ -20,60 +20,93 @@ status: validated
 # Wall Patching and Drywall Repair
 
 ## Core Idea
-Nail holes and small dings are filled with lightweight spackling compound applied with a putty knife, allowed to dry, and sanded flush. Larger holes (up to 6 inches) require a backing method — either a mesh patch kit or a California patch cut from drywall — secured with joint compound applied in multiple thin coats. Each coat must dry completely before the next is applied; rushing produces cracks and uneven surfaces.
+
+First somebody asks how old the paint is. If it is from before 1978, or nobody knows, it may hold lead. Nobody sands, scrapes or cuts it until it is tested, and trained people do the work. Bumpy ceilings, old floor tiles, old pipe wrap and old wall filler may hold asbestos. Nobody touches or sweeps them, and a trained person tests them. In a newer home, known to be from 1978 or later, a grown-up mends the wall in this order: fill, scrape flat, dry, smooth, prime, paint. A big hole gets a patch first, then thin layers. You ask the questions, practice on cardboard and stay away from the dust.
 
 ## How It's Best Learned
-Small holes are ideal practice — fill a few nail holes in a spare room and paint over them to see the final result. The 'feathering' motion with a wide putty knife is what produces invisible repairs.
+
+Who does what: you ask the questions, practice on cardboard and stay out until the dust is wiped up. A grown-up does all work on a real wall in a home known to be from 1978 or later. In an older home, or when nobody knows, trained people do it.
+
+1. Play the builder with a clipboard. What do you ask before anybody starts? How old is the paint? Is it wet or dry? What is behind it?
+2. Practice on cardboard with playdough from a shop: fill, scrape flat with an old plastic card and feel the edge with a finger.
+3. Test thick and thin layers of cornstarch paste on two plastic lids for some days. Which cracks?
+4. Put the steps of a real repair in order: fill, scrape flat, dry, smooth, prime, paint. Who does each step?
+
+Home built before 1978, or age not known: old paint may hold lead; no sanding, scraping or cutting until it is tested; treat it as lead paint if nobody knows; a lead-safe certified contractor does the work; children and pregnant women stay away from the work and the clean-up; other countries have other years, so ask.
+
+Bumpy ceilings, old floor tiles, old pipe wrap and old wall filler may hold asbestos. Nobody can tell by looking. Do not touch, sweep, vacuum, sand, scrape or drill them. A trained and accredited professional takes samples.
+
+What a grown-up does: smooths the dry filler with a damp sponge, wipes the dust up wet and keeps filler away from mouth and eyes.
+
+If you notice a hole with a wire in it, a damp spot or paint that peels, keep away and tell a grown-up.
+
+Stuck? Cracks mean too thick, a dull spot means no primer and a damp spot means a leak.
 
 ## Common Misconceptions
-- One thick coat of joint compound is faster and equivalent to multiple thin coats — thick coats crack and shrink as they dry.
-- You can skip priming the patch before painting — unprimed joint compound absorbs paint differently and will show as a dull spot even after painting.
+- A wall is a wall; you can just start. (Ask the year first. Old paint can hold lead.)
+- You can see whether old paint or a ceiling is dangerous. (No. It needs a test.)
+- One thick layer is quicker. (It shrinks and cracks. Thin layers win.)
+- White at the edge means dry. (The middle dries last. Dark and cool means wet.)
+- Paint covers everything. (Without primer the patch shows as a dull spot. A leak comes back.)
+- Only dust from old paint is bad. (Any fine dust harms eyes and lungs. A grown-up smooths it damp.)
 
 ## Questions
 
 ```yaml
-- question: "You apply one thick coat of joint compound to a 3-inch hole repair. Two days later, the patch has cracked and the surface is uneven. What caused this?"
+- question: "A hole was filled with one thick lump. Two days later it has cracks. Why?"
   type: multiple-choice
   options:
-    - "The mesh patch backing was the wrong type for a hole this size"
-    - "Joint compound contains approximately 50% water; as it dries, the water evaporates and the compound shrinks, causing a thick coat to crack and pull apart"
-    - "You should have used spackling compound instead of joint compound for holes larger than 1 inch"
-    - "The compound dried too quickly — you needed to keep it wet with a spray bottle"
+    - "The wall was too clean"
+    - "The lump shrank as it dried"
+    - "The paint was the wrong color"
+    - "The hole was too small"
   answer: 1
-  explanation: "Joint compound is roughly half water by weight. As that water evaporates during drying, the compound shrinks significantly. A thick coat dries unevenly — the surface skins over while the interior is still wet — creating internal stresses that result in cracking and surface irregularity. Multiple thin coats each dry uniformly and form stable layers. This is the central physics principle behind the multi-coat technique."
+  explanation: "Water leaves the filler as it dries, and it shrinks. Several thin layers crack less."
 
-- question: "You've sanded a wall patch perfectly smooth and flat. What must you do before applying finish paint?"
+- question: "A house was built in 1955. What must happen before anybody sands a wall there?"
   type: multiple-choice
   options:
-    - "Apply a second coat of joint compound as a sealer"
-    - "Wet the patch lightly so the paint adheres better"
-    - "Prime the patch with drywall primer, because joint compound is highly porous and will absorb paint differently than the surrounding wall"
-    - "Nothing — sanded joint compound is ready for paint"
-  answer: 2
-  explanation: "Joint compound is far more porous than the surrounding painted drywall. Paint applied directly to unprimed compound soaks in aggressively, producing a dull, flat spot that remains visible even after multiple coats of finish paint. Drywall primer seals the compound's pores, equalizing its absorption rate to match the surrounding wall so the finish paint looks uniform. Skipping this step is the single most common reason patches remain visible after painting."
+    - "The room is warmed"
+    - "The wall is washed"
+    - "The children help to clear up"
+    - "The paint is tested for lead"
+  answer: 3
+  explanation: "Dust from lead paint can harm children for life. If nobody knows the year, treat it the same way. Trained people do the work."
 
-- question: "Applying one thick coat of joint compound and waiting for it to dry is equivalent to applying three thin coats — it just takes one step."
+- question: "One thick layer of filler is as good as three thin ones."
   type: true-false
   answer: false
-  explanation: "False. The physics of drying make thick and thin coats behave very differently. A thick coat traps moisture in its interior while the surface dries, creating shrinkage stresses that cause cracking. Three thin coats each dry uniformly from surface to depth, with each coat becoming a stable, flat base for the next. There is no shortcut that replicates this process."
+  explanation: "The outside of a thick layer dries first, the middle is still wet, and it cracks. Thin layers dry evenly."
 
-- question: "A California patch is considered stronger than a mesh patch kit because the paper flanges from the patch piece bond directly to the existing wall surface."
+- question: "A big hole needs a patch before the filler goes on."
   type: true-false
   answer: true
-  explanation: "True. A California patch is cut so that the gypsum core is removed from its edges, leaving only paper flanges that overlap onto the existing wall. Paper bonded to paper creates a strong, continuous surface. A mesh patch, while convenient, rests on top of the hole edges and relies entirely on joint compound adhesion for structural support, which is somewhat weaker. For important repairs, a California patch or a wood-backed drywall insert provides superior results."
+  explanation: "Filler needs something to hold on to. It cannot hang in the air."
 
-- question: "Why does priming a wall patch matter even after the compound is fully sanded smooth and level with the surrounding wall?"
+- question: "The patch is smooth and dry. Why does primer go on before the paint?"
   type: short-answer
-  answer: "Joint compound is highly porous — it absorbs paint much more aggressively than the surrounding painted drywall surface. Without primer, finish paint soaks into the compound unevenly and dries with less sheen, leaving a dull spot that's visible at virtually any angle. Drywall primer seals the compound's pores so it absorbs paint at the same rate as the surrounding wall, making the patch invisible under finish paint."
-  explanation: "The repair being smooth and level addresses the geometric problem (no bumps or divots) but not the porosity problem (different absorption rate). Both must be solved for an invisible result. Many DIYers skip priming and are puzzled when the patch remains faintly visible even after two or three coats of paint — priming is the step that actually solves this."
+  answer: "Dry filler soaks up paint. Primer stops that, so the spot looks like the rest of the wall."
+  explanation: "Without it you often see a dull spot, also after two coats."
 ```
 
 ## Explainer
 
-Drywall is a sandwich: gypsum plaster core between two layers of paper facing. The paper is what gives drywall its structural integrity in tension — the gypsum itself is brittle. When a hole is punched through drywall, the paper facing is torn, the gypsum crumbles at the edges, and the continuous surface is interrupted. The goal of any repair is to restore that continuous surface: structurally supported, dimensionally flush with the surrounding wall, and with a texture and porosity that accepts paint the same way the undamaged wall does.
+Many walls are made of drywall. It is a white, chalky board between two sheets of paper, and it is easy to dent.
 
-For **small holes** (nail holes, small dings, holes up to about 1/2 inch), **lightweight spackling compound** applied with a putty knife is sufficient. Spackling is pre-mixed to a consistency that fills small voids, adheres to the surrounding paper and gypsum, and sands easily once dry. Apply a small amount, press it into the hole, and scrape the surface flush in one stroke. After it dries — which takes anywhere from 30 minutes to a few hours depending on depth and humidity — sand lightly with fine-grit sandpaper (120-150 grit) until the surface is flush. Spackling shrinks slightly as water evaporates during drying, so a second thin skim coat may be needed for deeper holes before the surface is truly flat.
+Before anybody mends a dent, somebody asks how old the home is. In the US, paint from before 1978 may hold lead, a metal that harms children's brains. If nobody knows the year, treat the paint as lead paint. Other countries have other years, so ask there. Nobody sands, scrapes or cuts it until it is tested, and a contractor with a lead-safe certificate does the work. Children and pregnant women stay away from the work and from the clean-up. Old paint that is whole is usually not a problem.
 
-For **larger holes** (1 inch to about 6 inches), the primary challenge is that joint compound has nothing to bond to across the void. The solution is always the same regardless of method: create a backing. A **mesh patch kit** (a self-adhesive aluminum mesh square) provides a base for compound to grip across the gap. A **California patch** (a piece of drywall slightly larger than the hole, with the gypsum scored and removed from the edges so only paper flanges remain) creates an even stronger repair because the flanges of paper bond to the existing wall surface. Either method is then finished identically: apply joint compound in multiple thin coats (typically 3), feathering each coat 2-4 inches wider than the previous to blend into the surrounding wall. The **feathering** stroke — tapering the compound to a thin, nearly invisible edge — is the skill that separates invisible repairs from visible patches.
+Old wall filler, bumpy ceilings, old floor tiles and old pipe wrap may hold asbestos. Nobody touches, sweeps, vacuums, sands, scrapes or drills them. A trained and accredited professional takes samples.
 
-The multi-coat requirement exists because of drying physics. **Joint compound** (sometimes called "mud") is approximately 50% water by weight. As it dries, that water evaporates and the compound shrinks. A single thick coat dries with internal stresses that cause cracking and surface unevenness. Thin coats dry uniformly, each becoming a stable base for the next. The final coat should be a thin skim — almost translucent — over the entire repair area. After sanding smooth, **prime before painting**: joint compound is highly porous and absorbs paint aggressively, producing a dull flat spot even under multiple paint coats. A single coat of drywall primer seals the compound and equalizes its absorption rate to match the surrounding wall, making the repair invisible under any finish paint.
+You cannot see lead or asbestos. So keep away, tell a grown-up and let trained people do it.
+
+In a home known to be from 1978 or later, a nail hole is easy for a grown-up. The grown-up presses in a little filler, scrapes it flat and waits.
+
+A bigger hole is different, because filler needs something to hold on to. A patch goes over the hole, or a piece of board goes behind it.
+
+Then come thin layers. Each one is a little wider, so that the edge fades out, and each must dry before the next.
+
+Why thin? Filler holds water. When it dries, it shrinks. A thick lump cracks, like mud in a puddle. Filler is dry when it is white and the middle no longer feels cool.
+
+A grown-up smooths it with a damp sponge, because dust is bad for eyes and lungs. Then comes primer, a first coat that goes under paint, and after that the paint. Without primer a dull spot shows.
+
+A wet spot is not a hole to fill. Somebody has to find the leak. If there is a wire in a hole, keep away and tell a grown-up.

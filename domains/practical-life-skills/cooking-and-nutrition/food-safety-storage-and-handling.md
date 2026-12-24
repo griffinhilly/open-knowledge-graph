@@ -21,53 +21,86 @@ status: validated
 # Keeping Food Fresh and Safe
 
 ## Core Idea
-Food safety means keeping food clean and at the correct temperature to prevent harmful bacteria from growing. Children learn where to store different foods, how long they last, and how to prevent cross-contamination.
+Food safety means keeping food clean and at the correct temperature to prevent harmful bacteria from growing. You learn where to store different foods, how long they last, and how to prevent cross-contamination.
+
+## How It's Best Learned
+1. Leave a thermometer without glass or mercury in a cup of water on the middle shelf of the refrigerator overnight. It should read 40°F (4°C) or lower. If not, a grown-up turns the dial.
+2. Draw a refrigerator and write foods on slips. Raw meat goes lowest, in a dish. Eggs go on a shelf, not in the door. Cut fruit is covered.
+3. Let lukewarm water play the soup: one cup in a tall plastic cup, one cup in a flat plastic dish, both in the refrigerator for 20 minutes. Which is cooler?
+4. Write the last day on a box of leftovers: cooked leftovers 3 to 4 days, boiled eggs 1 week. UK advice for rice is 1 day.
+
+At the next real meal, you note the time. A grown-up puts leftovers in flat boxes and into the refrigerator within 2 hours, or 1 hour when it is hotter than 90°F (32°C). Cooked rice goes in within 1 hour if you can.
+
+A grown-up handles raw meat, hot pots and hot soup.
+
+**Burn:** Get away from the heat and shout for a grown-up. Hold the burn under cool running water at once, for 20 minutes. Use no ice, butter, oil or cream. Rings, watch and clothes near it come off, but what sticks stays on. Then cover it loosely with something clean, and open no blisters. A grown-up asks a doctor or nurse about any burn on a child. Call 911 if it is large or deep, on the face or private parts, from electricity or a chemical, or if smoke was breathed in.
+
+If you are stuck between eating and throwing out, ask how long the food was warm. Do not taste to find out.
+
+## Common Misconceptions
+- You may trust your nose. Germs that make people ill often have no smell, so ask how long the food was warm.
+- You may think boiling again makes all food safe. Some germs leave a poison that heat does not remove, and rice left out is the best-known case.
+- You may think cold or freezing kills germs. It only slows or stops them.
+- You may think only meat spoils. Cooked rice, pasta, beans and cut melon do too.
+- You may wait until hot food is cold before you put it away. Small, flat amounts can go in warm.
+- You may throw away dry pasta or a whole apple that stood out. They do not need the cold. A closed jar keeps in the cupboard until it is opened.
+- You may think you can cut the mold off soft food. Soft food with mold goes away whole, since mold reaches deeper than you see.
 
 ## Questions
 
 ```yaml
-- question: "Maria cooks a large pot of soup and leaves it on the counter overnight to cool before refrigerating it in the morning. She thinks this is safe because 'cooking kills all the bacteria.' What is wrong with her reasoning?"
+- question: "Maria leaves a pot of soup on the counter overnight. She says cooking has killed all germs. What should happen to the soup?"
   type: multiple-choice
   options:
-    - "Nothing — fully cooked soup is safe at room temperature for up to 24 hours"
-    - "Cooking kills bacteria present at that moment, but the soup then spends hours in the danger zone (40–140°F) while cooling, allowing new bacteria to multiply to dangerous levels"
-    - "She should have boiled the soup a second time in the morning to make it safe again"
-    - "Only soups containing meat are unsafe at room temperature; vegetable soup is fine overnight"
+    - "Eat it, it was cooked"
+    - "Throw it out"
+    - "Boil it well and eat it"
+    - "Eat it if there is no meat in it"
   answer: 1
-  explanation: "Cooking kills most bacteria present at the time, but it does not sterilize food permanently. Once the temperature drops below 140°F, bacteria from the environment can colonize the food again. Room temperature (roughly 68–72°F) is squarely in the danger zone, so soup cooling on the counter for 8+ hours spends nearly all of that time in ideal bacterial growth conditions. The safe practice is to divide hot food into shallow containers and refrigerate promptly."
+  explanation: "Cooking kills most germs, but some survive as spores and others fall in later. Between 40 and 140°F (4 and 60°C) they grow fast all night, and some leave a poison that boiling does not remove. This goes for vegetable soup too. Next time, use flat boxes and refrigerate within 2 hours."
 
 - question: "Why should raw meat be stored on the bottom shelf of the refrigerator, below ready-to-eat foods?"
   type: multiple-choice
   options:
-    - "Because the bottom shelf is coldest and raw meat requires more refrigeration than other foods"
-    - "Because any drips from raw meat fall downward — storing it on the bottom means drips land on surfaces that will be cooked, not on food eaten raw above"
-    - "Because raw meat absorbs odors from other foods if placed above them in the refrigerator"
-    - "Because it is harder to reach on the bottom shelf, reducing the chance of accidental contact"
+    - "The lowest shelf is always warmest"
+    - "Drips cannot fall on other food"
+    - "Meat takes on smells higher up"
+    - "It is harder to reach there"
   answer: 1
-  explanation: "Gravity is the key here. Packages of raw meat can leak or drip, and those drips carry bacteria. If raw meat is stored on an upper shelf, drips fall onto ready-to-eat foods below — foods that will never be cooked to kill the bacteria. Keeping raw meat on the bottom ensures that any drips land on shelves or items that will be cooked before eating."
+  explanation: "Juice of raw meat can carry germs. On the lowest shelf, in a dish with a rim, it cannot drip on food that is eaten without cooking."
 
 - question: "Refrigerating food keeps it safe because cold temperatures kill harmful bacteria."
   type: true-false
   answer: false
-  explanation: "Refrigeration does not kill bacteria — it dramatically slows their reproduction. Bacteria survive cold storage; they are dormant rather than dead. This is why food kept too long in the refrigerator eventually becomes unsafe even though it was never warm: slow growth over days can still accumulate to dangerous levels. High heat (cooking above 140°F) is what kills bacteria; cold only slows them."
+  explanation: "Cold slows germs down, but it does not kill them. A few kinds, such as Listeria, even grow slowly in the refrigerator, so leftovers have a last day. Heat kills germs when the middle is hot enough: 165°F (74°C) for poultry and leftovers, 160°F (71°C) for ground meat, and 145°F (63°C) for fish and whole cuts of beef or pork, which then rest 3 minutes. A heat of 140°F (60°C) only keeps hot food hot."
 
-- question: "Food that smells and looks normal can still carry enough harmful bacteria to cause illness."
+- question: "Food can look and smell fine and still make you ill."
   type: true-false
   answer: true
-  explanation: "This is the reason for the principle 'when in doubt, throw it out.' The bacteria most responsible for foodborne illness — Salmonella, E. coli, Listeria — often produce no noticeable odor, color change, or texture difference at dangerous concentrations. Relying on smell or appearance alone is not a reliable safety check."
+  explanation: "Many germs that make people ill have no smell, and food with them can look normal. So ask how long it was warm, and do not taste to find out. When in doubt, throw it out."
 
-- question: "What is the temperature danger zone, and why is it important to move hot food through it quickly when cooling?"
+- question: "Why should a pot of hot soup cool down fast, and how do you do it?"
   type: short-answer
-  answer: "The temperature danger zone is approximately 40°F to 140°F (4°C to 60°C) — the range where harmful bacteria multiply most rapidly. When hot food cools slowly through this range (for example, a pot of soup sitting on a counter), bacteria have hours to reach dangerous levels. Moving food through quickly — by dividing into shallow containers, using an ice bath, or refrigerating promptly — limits the time bacteria have to multiply before the food reaches a safe cold temperature."
-  explanation: "The danger zone concept explains most specific food safety rules: why leftovers should be refrigerated within 2 hours, why you should not thaw meat on the counter, and why large roasts need a thermometer to confirm the interior reached a safe temperature. The goal is always to spend as little time as possible in the 40–140°F range."
+  answer: "Germs grow fast between 40 and 140°F (4 and 60°C), and a big pot stays that warm for hours. A grown-up pours the soup into flat boxes, and they go into the refrigerator within 2 hours."
+  explanation: "Make it 1 hour when it is hotter than 90°F (32°C). Small, flat amounts may go in warm. For the same reason, meat is not thawed on the counter."
 ```
 
 ## Explainer
 
-Bacteria are microscopic organisms that exist naturally in the environment, on our hands, and on food surfaces. Most are harmless, but certain species — like Salmonella, E. coli, and Listeria — can cause serious illness if they reach high enough numbers in the food you eat. The core insight of food safety is that bacteria grow fastest in the **temperature danger zone**: roughly 40°F to 140°F (4°C to 60°C). Below 40°F, bacterial growth slows dramatically. Above 140°F, most harmful bacteria are killed. Your refrigerator should sit at or below 40°F, and your freezer at 0°F — these temperatures don't kill bacteria, but they stop them from multiplying at dangerous rates.
+Germs are living things too small to see. Some make people ill when food holds many of them.
 
-Proper **storage** is about keeping food in the right environment for the right duration. Raw meat, poultry, and seafood should be stored on the lowest shelves of the refrigerator — beneath ready-to-eat foods — so that any drips fall downward onto surfaces that will be cooked, not onto food you will eat raw. Different foods have different safe windows: cooked leftovers are generally safe for 3–4 days in the fridge; raw ground meat should be cooked or frozen within 1–2 days; canned goods can last years unopened. When in doubt, the rule "when in doubt, throw it out" exists because the bacteria that cause illness often don't produce detectable odors — food can smell and look fine while still carrying dangerous pathogen levels.
+Germs grow fast between 40 and 140°F (4 and 60°C), such as on a counter or in a warm car. Cold slows them and freezing stops them, but neither kills them all. Strong heat kills most of them.
 
-**Cross-contamination** is how bacteria travel from one food or surface to another. The classic example: you cut raw chicken on a cutting board, then use the same board (without washing it) to chop vegetables for a salad. The raw chicken carried bacteria; the vegetables carry those bacteria to your table uncooked. The defenses are straightforward: use separate cutting boards for meat and produce, wash your hands thoroughly with soap after handling raw proteins, and wash surfaces and utensils with hot soapy water between uses. The reason restaurants use color-coded cutting boards (red for meat, green for vegetables) is to make this separation automatic and consistent.
+In the middle, measured by a grown-up, poultry and leftovers need 165°F (74°C). Ground meat needs 160°F (71°C). Fish and whole cuts of meat need 145°F (63°C), and whole cuts then rest 3 minutes.
 
-**Cooling and reheating** are two moments where food safety is especially critical. When you cook a large pot of soup and leave it on the counter to cool, it passes through the danger zone slowly — spending hours in the ideal bacterial growth range. The safe practice is to divide large amounts of hot food into shallow containers so they cool quickly (or use an ice bath), then refrigerate promptly. When reheating, bring food to at least 165°F (74°C) throughout to kill any bacteria that grew during storage. These habits — chill fast, reheat hot, keep raw and cooked separate — form a simple system that dramatically reduces foodborne illness risk.
+A grown-up puts raw meat lowest in the refrigerator, in a dish with a rim. Then nothing drips on food that nobody cooks. Raw ground meat is cooked or frozen within 1 to 2 days.
+
+A grown-up throws out a can that bulges, leaks, or is badly dented or rusty, without opening or tasting it. Food from an open can goes into a box with a lid.
+
+Germs travel on hands and knives. A grown-up uses one board for raw meat and one for food nobody cooks, or washes the board with hot soapy water in between. Wash your hands with soap for 20 seconds.
+
+A big pot stays warm for hours. A grown-up pours hot soup into flat boxes, about 2 inches (5 cm) deep. They go into the refrigerator within 2 hours, or 1 hour when it is hotter than 90°F (32°C). You can write the label. Cooked rice goes in within 1 hour if you can, never more than 2 (1 when it is hotter than 90°F, 32°C).
+
+A grown-up heats leftovers until they steam all through. Heating does not save food that was out too long, because some germs leave a poison behind. Throw it out.
+
+In a power cut, keep the refrigerator door closed. It stays cold for about 4 hours. After that, a grown-up throws out meat, fish, eggs, milk and leftovers. Nobody tastes them.
