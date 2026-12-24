@@ -21,61 +21,79 @@ status: validated
 # Reading and Interpreting Scaled Graphs
 
 ## Core Idea
-When a graph uses a scale (e.g., each square represents 5 people), the reader must multiply to find actual values. If a bar reaches '2' on a scale of 1:5, the actual count is 2 × 5 = 10. Misreading scales is a common error.
+In many graphs one step is worth more than 1, such as 5 people for one square. If you count squares, multiply: 2 squares of 5 are 10. If you read a number printed at the side, it is the amount already, so do not multiply again. Find out first what one step is worth.
 
 ## How It's Best Learned
-Before reading any value, identify the scale by examining the axis labels and the gap between them. Practice with graphs that use different scales (2, 5, 10) so scale-checking becomes automatic.
+1. Get squared paper, a ruler and a pencil. Keep pencil points away from faces.
+2. Write 0, 5, 10, 15, 20 at the side, one number on each line.
+3. Draw a bar 3 squares high.
+4. Way one: count the squares, 3 × 5 = 15.
+5. Way two: read the printed number level with the top, which is 15.
+6. Both ways must agree. If you get 75, you used the step twice.
+7. Cover the numbers. Now you must count squares and know the step.
+8. Draw the same bar with steps of 10. It has the same height and shows another amount, 30.
+9. Make a picture graph with a key of 10. Turn it into a bar graph with squares of 5. 3 stars become 6 squares.
+
+If you get stuck, write what each line is worth, one after the other, up to the top of the bar.
 
 ## Common Misconceptions
-- Treating scale values as counts of 1 (reading a bar that reaches "6" on a ×5 scale as 6 instead of 30).
-- Misidentifying which axis carries the scale.
-- Forgetting to apply the scale when comparing two bars.
+- You may multiply a printed number. A bar at the printed 15 shows 15, whatever the step is.
+- You may count squares and stop there. 3 squares of 5 are 15, not 3.
+- You may compare two graphs by height. 4 squares of 10 are more than 6 squares of 5, so work out both numbers.
+- You may forget the step in a difference. 3 squares more, 10 each, are 30 more.
+- You may take the first number for the step without looking. Find the difference of two printed numbers next to each other, such as 20 and 25.
 
 ## Questions
 
 ```yaml
-- question: "A bar graph uses a scale where each unit on the vertical axis represents 5 students. A bar reaches up to position 4 on the axis. How many students does this bar represent?"
+- question: "In a bar graph each square stands for 5 students. No numbers are printed at the side. A bar is 4 squares high. How many students is that?"
   type: multiple-choice
   options:
-    - "4 — that is the number where the bar ends"
-    - "9 — because 4 + 5 = 9"
-    - "20 — because 4 units × 5 students per unit = 20"
-    - "5 — because the scale is 5"
+    - "4"
+    - "9"
+    - "20"
+    - "5"
   answer: 2
-  explanation: "When a graph has a scale, you multiply: graph position × scale factor = actual value. The bar reaches position 4, and each unit represents 5 students, so 4 × 5 = 20. Option A is exactly the misconception being tested — reading the axis position as the actual count without applying the scale factor. This mistake makes the answer five times too small."
+  explanation: "The squares were counted, so multiply: 4 × 5 = 20. 4 counts only squares and 9 adds. If numbers were printed at the side, 20 would stand level with the top of the bar."
 
-- question: "Two bars in a scaled graph (scale factor = 10) reach axis positions '3' and '6'. How many MORE students does the second category have than the first?"
+- question: "In a bar graph each square stands for 10 students. One bar is 3 squares high, another is 6 squares high. How many more students does the higher bar show?"
   type: multiple-choice
   options:
-    - "3 — the difference in axis positions"
-    - "30 — apply scale to the difference: (6 − 3) × 10"
-    - "6 — the axis position of the second bar"
-    - "60 — the scaled value of the second bar alone"
+    - "3"
+    - "30"
+    - "6"
+    - "60"
   answer: 1
-  explanation: "Apply the scale before comparing. Bar 1 = 3 × 10 = 30; Bar 2 = 6 × 10 = 60. Difference = 60 − 30 = 30. Equivalently, the difference in axis positions is 3 units, and 3 × 10 = 30. Option A is the error of comparing axis positions without scaling — it gives an answer 10 times too small. Option D correctly scales one bar but doesn't find the difference."
+  explanation: "6 × 10 = 60 and 3 × 10 = 30, and 60 − 30 = 30. You can also take 3 squares more, each worth 10. 3 counts only squares, and 60 is the higher bar alone."
 
 - question: "The first step before reading any value from a scaled graph is to identify the scale factor."
   type: true-false
   answer: true
-  explanation: "Without knowing the scale, you cannot interpret any bar height or data point correctly. The scale is found by examining the axis: find two consecutive labeled values and note the difference — that is the scale factor. Every read after that is: axis position × scale factor = actual value. Skipping this step produces systematically wrong answers."
+  explanation: "True. To find the step, take the difference of two printed numbers next to each other, such as 5 and 10. With it you can count squares and multiply, and read lines without a number. A printed number is the amount already."
 
-- question: "On a graph where each unit represents 5, a bar reaching '8' on the axis means there are 8 items in that category."
+- question: "The numbers at the side of a graph go 0, 5, 10, 15, 20. A bar ends at the printed 15. Since each step is 5, the bar shows 15 × 5 = 75."
   type: true-false
   answer: false
-  explanation: "With a scale factor of 5, each unit on the axis represents 5 real items. A bar at position 8 means 8 × 5 = 40 items — not 8. Reading 8 as the actual count ignores the scale entirely. This is the most common and consequential error with scaled graphs: treating the axis position as a direct count rather than a scaled position."
+  explanation: "The bar shows 15, because the printed number is the amount already. Multiply only if you counted squares: 3 squares of 5 are 15 as well."
 
-- question: "A graph's vertical axis shows the values 0, 2, 4, 6, 8, 10. A bar reaches the mark labeled '6'. How do you find the actual count, and what error would a student who ignores the scale make?"
+- question: "At the side of a graph stand 0, 2, 4, 6, 8, 10, one number on each line. A bar ends at the line with the 6. How many does it show? Lee says 12, Kim says 3. What did each of them do?"
   type: short-answer
-  answer: "First identify the scale: consecutive values differ by 2, so each unit represents 2. The bar at position 6 means 6 × 2 = 12 actual items. A student who ignores the scale reads 6 as the answer, getting half the real value."
-  explanation: "This problem illustrates why checking the scale is non-negotiable. A scale of 2 is subtle — the axis looks like it counts by ones if you're not paying attention. The habit of reading the scale before reading any data value is what separates reliable graph readers from those who get caught by unfamiliar scales."
+  answer: "It shows 6, because the number 6 is printed there. Lee took 6 times the step of 2, but the 6 is the amount already. Kim counted lines, and it is the third line, but each line is worth 2: 3 × 2 = 6."
+  explanation: "There are two right ways: read the printed number, or count lines and multiply by the step. Use the step once."
 ```
 
 ## Explainer
 
-You already know how to read a bar graph where each square means 1. You've also worked with picture graphs that have a key — where one picture might stand for 2 or 5 real items. Scaled graphs are the same idea applied to any graph: instead of each unit on the axis representing 1, it represents some larger number. That number is the **scale**, and it tells you the multiplier.
+Think of a graph about 200 students. It cannot have 200 squares. So one square stands for more, such as 10. What one step is worth is called the scale.
 
-The first habit to build is always reading the scale before you read any data. Look at the axis that has numbers on it — in most bar graphs, that's the vertical axis. Find two consecutive labeled values (say, 0 and 5, or 0 and 10) and note the difference. That difference is your scale factor. Every time you read a bar or picture value, you're reading how many "scale units" tall it is, and you multiply by the scale factor to get the real value.
+To find it, look at two printed numbers next to each other, such as 10 and 15. The difference is 5, so the step is 5.
 
-For example, if a bar graph's y-axis goes 0, 5, 10, 15, 20 and a bar reaches up to the 3rd line, you're at 15 — not 3. If you forget the scale, you'd read 3, which is five times too small. The multiplication is always the same: **graph position × scale factor = actual value**. For picture graphs, the key does this for you: "each symbol = 5" means you count symbols and multiply by 5.
+There are two ways to read a bar. Way one: look for the printed number level with the top of the bar. If it says 15, the bar means 15. Way two is for when there is no number there. Count the squares and multiply. 3 squares of 5 are 15. Use the step once. If you take 15 × 5 = 75, you have used it twice.
 
-Scaled graphs are used because real-world data often involves big numbers that wouldn't fit on a graph with a scale of 1. A survey of 200 students couldn't be shown with 200 individual squares. A scale of 10 compresses the graph to 20 squares — much more practical. Understanding scales lets you read charts in newspapers, textbooks, and scientific reports, where authors always choose a scale appropriate to the size of their data.
+A picture graph has a key. The key tells what one picture is worth. Count the pictures and multiply. Half a picture is worth half as much.
+
+To compare two bars in one graph, find both amounts. Bars of 6 squares and 3 squares, with 10 for each square, show 60 and 30. That is 60 − 30 = 30 more.
+
+Two graphs can trick you. 4 squares of 10 are 40. 6 squares of 5 are only 30. The lower bar shows more. So look at both scales first.
+
+The same facts fit a picture graph and a bar graph. 3 stars worth 10 each are the same as 6 squares worth 5 each. Make it a habit: find the scale first, then read the bars.

@@ -1,0 +1,147 @@
+{
+ "title": "A, an, the or nothing",
+ "intro": "Your child is learning to choose a, an, the or no article. Before each noun the question is whether the listener can tell which one is meant, and a or an goes by the first sound of the next word.",
+ "errors": {
+  "goes-by-the-letter": {
+   "means": "Your child may be looking at the letter and not listening.",
+   "next": "Say the word aloud and ask, \"Does your voice begin with a vowel sound?\""
+  },
+  "goes-by-the-noun": {
+   "means": "Your child may be skipping the word in between.",
+   "next": "Ask, \"Which word comes right after?\""
+  },
+  "wrong-group": {
+   "means": "Your child may be guessing, or the groups may not be clear yet.",
+   "next": "Do two together and say the reason aloud each time."
+  },
+  "the-for-all": {
+   "means": "Your child may come from a language that does this, or from a rule that each noun needs a word.",
+   "next": "Ask, \"Which ones?\" If the answer is all, use nothing."
+  },
+  "a-with-many-or-uncounted": {
+   "means": "Your child may not notice that a means one.",
+   "next": "Say one in its place and ask, \"One dogs? One water?\""
+  },
+  "treats-known-as-new": {
+   "means": "Your child may not be thinking of what the listener knows.",
+   "next": "Ask, \"Can we tell which one?\""
+  },
+  "leaves-it-out": {
+   "means": "Your child may speak a language that has no articles. The thinking can be sound.",
+   "next": "Say it back with the small word in."
+  },
+  "treats-new-as-known": {
+   "means": "Your child may not be thinking of what the listener knows.",
+   "next": "Ask, \"Would I know which one you mean?\""
+  },
+  "the-with-the-wrong-names": {
+   "means": "These are habits of the language, name by name.",
+   "next": "Learn the article with the name: Lake Erie, the Nile."
+  },
+  "adds-one-after-by": {
+   "means": "Your child may be using the rule that one thing needs a small word. Mostly it does.",
+   "next": "Learn the pair: by bus, by train. But we say on the bus."
+  }
+ },
+ "tasks": {
+  "a-or-an": {
+   "title": "A or an?",
+   "about": "This checks whether your child can choose a or an by the sound of the next word."
+  },
+  "one-known-or-all": {
+   "title": "One, known or all",
+   "about": "This checks whether your child can choose a, an, the or nothing in a short text."
+  },
+  "bring-me-a-the": {
+   "title": "A spoon, the spoon",
+   "materials": "You need {many} and {one}.",
+   "setup": "Lay out {many} and {one}.",
+   "say": "Say, \"Give me the {c}.\" Then, \"Give me a {s}.\" Then, \"Give me the {s}.\" After the last one ask, \"What is wrong with my order?\" Answer: there are three, so nobody can tell which one. Your child mends the order with more words, such as the one on the left. Then your child gives the orders, and slips in one that you cannot follow.",
+   "watch": [
+    {
+     "see": "Asks, \"Which one?\"",
+     "means": "Your child may feel what the tells the listener.",
+     "next": "Ask, \"How could the be right here?\""
+    },
+    {
+     "see": "Hands over any of the three.",
+     "means": "That is kind, and it often works in real life.",
+     "next": "Ask, \"How did you know that I meant this one?\""
+    },
+    {
+     "see": "Says, \"The one you looked at.\"",
+     "means": "That is right. A look or a finger can tell which one.",
+     "next": "Close your eyes and say it again."
+    },
+    {
+     "see": "Leaves out the small words in the orders.",
+     "means": "Your child may speak a language that has none.",
+     "next": "Say it back with the small word in, and go on."
+    }
+   ]
+  },
+  "the-short-headline": {
+   "title": "The short headline",
+   "materials": "Paper and a pencil.",
+   "setup": "Write this headline: {h}",
+   "say": "Say, \"Headlines leave small words out to save space.\" Your child writes it as a full sentence, \"as you would tell it to a friend.\" One way: {ex}. For each small word ask, \"Why this one? Could another be right too?\" Then your child shortens a sentence of yours into a headline.",
+   "watch": [
+    {
+     "see": "Gives a reason such as \"there is only one.\"",
+     "means": "Your child may be choosing by what the listener knows.",
+     "next": "Ask, \"When would a be right there?\""
+    },
+    {
+     "see": "Chooses another article with a good story behind it.",
+     "means": "That is right too. It depends on what the listener knows.",
+     "next": "Ask, \"What does the reader know then?\""
+    },
+    {
+     "see": "Writes a before every noun.",
+     "means": "Your child may see each one as new.",
+     "next": "Ask, \"How many suns do we have in our sky?\""
+    },
+    {
+     "see": "Asks about finds and found.",
+     "means": "Headlines often tell what is past in the present form.",
+     "next": "Either is fine here."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "sound": "Which one goes in the gap, a or an? Say it aloud. Tap one. Then tap the check mark.",
+  "sound.a": "The next word begins with a consonant sound.",
+  "sound.an": "The next word begins with a vowel sound.",
+  "sound.you": "It begins with the letter u or e, but with the sound of you. So it takes a.",
+  "sound.won": "One begins with the sound of won, a consonant sound. So it takes a.",
+  "sound.h": "The h is silent, so you hear a vowel sound first.",
+  "sound.let": "You say the name of the letter, and that begins with the sound e.",
+  "fit.wolves": "What goes in the gap? Tap one. Then tap the check mark.",
+  "fit.wolves.why": "All dogs everywhere are meant, so there is no article.",
+  "fit.plants": "What goes in the gap? Tap one. Then tap the check mark.",
+  "fit.plants.why": "Water of any kind is meant, and it is not counted. So there is no article.",
+  "fit.movie": "What goes in the gap? Tap one. Then tap the check mark.",
+  "fit.movie.why": "You know by now which movie: the one from last night.",
+  "fit.door": "What goes in the gap? Tap one. Then tap the check mark.",
+  "fit.door.why": "There is only one door here, so the listener can tell which.",
+  "fit.truck": "What goes in the gap? Tap one. Then tap the check mark.",
+  "fit.truck.why": "No special truck is meant, just one of them.",
+  "fit.nurse": "What goes in the gap? Tap one. Then tap the check mark.",
+  "fit.nurse.why": "She is one of many. In English, a job takes a or an.",
+  "fit.spanish": "What goes in the gap? Tap one. Then tap the check mark.",
+  "fit.spanish.why": "The name of a language stands alone.",
+  "fit.erie": "What goes in the gap? Tap one. Then tap the check mark.",
+  "fit.erie.why": "The name of one lake stands alone.",
+  "fit.nile": "What goes in the gap? Tap one. Then tap the check mark.",
+  "fit.nile.why": "The names of rivers take the.",
+  "fit.bus": "What goes in the gap? Tap one. Then tap the check mark.",
+  "fit.bus.why": "After by, ways to travel stand alone: by bus, by train, by boat.",
+  "fit.other": "What goes in the gap? Tap one. Then tap the check mark.",
+  "fit.other.why": "There are two. When one is taken away, only one is left, so we know which.",
+  "fit.owl": "What goes in the gap? Tap one. Then tap the check mark.",
+  "fit.owl.why": "It is one owl, new to the listener, and owl begins with a vowel sound.",
+  "fit.best": "What goes in the gap? Tap one. Then tap the check mark.",
+  "fit.best.why": "Only one can be the best of them all, so we know which."
+ }
+}

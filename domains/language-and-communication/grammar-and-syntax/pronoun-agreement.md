@@ -23,60 +23,81 @@ status: validated
 # Pronoun-Antecedent Agreement
 
 ## Core Idea
-A pronoun must agree with its antecedent in number, person, and gender. Errors arise with collective nouns (the team … they/it?), indefinite pronoun antecedents (everyone … their/his?), and compound antecedents joined by or/nor. Modern usage increasingly accepts singular 'they' as the standard pronoun for indefinite and gender-neutral antecedents.
+A pronoun matches what it stands for. For one thing, we use *it* and *its*. For many, we use *they, them* and *their*. *Mei and I* takes *we* and *our*. *You and Sam* takes *you* and *your*. *Their* also fits one person, as in *Somebody left their lunch*, and a person who uses *they*. For a person, use the pronoun that the person uses. If you do not know it, use *they* or the name.
 
 ## How It's Best Learned
-Focus on the trickiest categories: indefinite pronouns (anyone, each, everybody) and collective nouns. Revise sentences with errors, then justify each correction with the applicable rule.
+1. Take a tiny story about one goat. Tell it again with three goats. What changes? Look for *its* and *their*, *it* and *they*, *was* and *were*.
+2. Tell it with you as the hero.
+3. Find what a pronoun stands for. In *The tree with yellow leaves lost its top*, is it one or many?
+4. Say it with *is* and *are*. *The scissors are*, so we say *them*. *The news is*, so we say *it*.
+5. Look at *Everybody forgot their hat.* People say it, and books accept it.
+
+If you are stuck, put the noun back in place of the pronoun. Does it fit?
 
 ## Common Misconceptions
-- Applying subject-verb agreement rules to pronoun agreement without distinguishing the two.
-- Rejecting singular 'they' as nonstandard when it is widely accepted and appears in major style guides.
+- You go by the word next to it. In *The tree with yellow leaves lost its top*, the word is *its*, not *their*.
+- You go by the *s* at the end. *The news is good*, so we say *it*.
+- You think *their* is only for many. It fits in *Somebody left their lunch*.
+- You guess *he* or *she* from a name or a job. Ask, use *they*, or use the name.
+- You jump from one to another: *If you want to swim, they need a towel.* Stay with *you*.
 
 ## Questions
 
 ```yaml
-- question: "Everyone on the team finished ____ homework before practice. Which pronoun best fills the blank according to modern standard usage?"
+- question: "Somebody forgot ___ own birthday. What goes in the gap?"
   type: multiple-choice
   options:
-    - "his"
-    - "his or her"
+    - "its"
+    - "it's"
+    - "our"
+    - "their"
+  answer: 3
+  explanation: "It is one person, and we do not know who. English has used their for that for hundreds of years."
+
+- question: "The tree with yellow leaves lost ___ top in the storm. What goes in the gap?"
+  type: multiple-choice
+  options:
     - "their"
     - "its"
-  answer: 2
-  explanation: "'Everyone' is an indefinite pronoun. Traditionally it was treated as grammatically singular (requiring 'his' or 'his or her'), but this produces awkward phrasing and carries gender assumptions. Modern style guides — including Chicago, APA, and MLA — now endorse singular 'they' as the standard solution for indefinite antecedents. 'Its' (option D) is used for non-human referents and would be incorrect here."
+    - "them"
+    - "it's"
+  answer: 1
+  explanation: "The top belongs to the tree, and that is one, so its. It's means it is."
 
-- question: "Neither the players nor the coach brought ____ notes to the meeting. Which pronoun is correct?"
-  type: multiple-choice
-  options:
-    - "their — agreeing with the plural 'players'"
-    - "his or her — using both genders since it's a mixed group"
-    - "her — agreeing with the closest antecedent, 'coach'"
-    - "its — using neuter for the group as a whole"
-  answer: 2
-  explanation: "When antecedents are joined by 'or' or 'nor,' the pronoun agrees with the closest antecedent — the one immediately before the verb. Here 'coach' (singular) is closest, so the pronoun is singular: 'her' (or 'his' if the coach is male, or 'their' for gender-neutral). This proximity rule is counterintuitive because students expect agreement with the whole compound, but 'or/nor' presents alternatives, not combinations."
-
-- question: "The sentence 'Everyone forgot their lunch' is grammatically incorrect because 'everyone' is singular and must take a singular pronoun like 'his' or 'her.'"
+- question: "Everybody forgot their hat is a mistake, since everybody is one word."
   type: true-false
   answer: false
-  explanation: "Singular 'they' is now widely accepted as the standard pronoun for indefinite antecedents like 'everyone,' 'someone,' and 'each.' Major style guides (Chicago, APA, MLA) endorse it. Moreover, singular 'they' has a long history in English — Shakespeare used it. The insistence on 'his' or 'his or her' reflects older prescriptive grammar, not current standard usage."
+  explanation: "People have said and written it for hundreds of years. To please a strict reader, write: All the children forgot their hats."
 
-- question: "In American English, the sentence 'The committee submitted their report' would typically be revised to 'The committee submitted its report.'"
+- question: "The team won its game and The team won their game are both used in English."
   type: true-false
   answer: true
-  explanation: "Collective nouns (team, committee, jury, class) are grammatically singular in American English and take singular pronouns: 'its.' In British English, collective nouns often take plural pronouns ('their'), so 'The committee submitted their report' is standard there. Neither is wrong in its dialect — but American writers should default to 'its' for collective nouns, and consistency within a document is essential."
+  explanation: "In America people mostly say its, and in Britain often their. Stay with one in a text."
 
-- question: "Why has singular 'they' become the standard pronoun for indefinite antecedents like 'everyone' or 'someone'? What problem does it solve?"
+- question: "A goat lost its bell. It was sad. Now tell it with three goats. What changes?"
   type: short-answer
-  answer: "Indefinite pronouns like 'everyone' are grammatically singular but refer to people of any gender. The traditional workaround ('his or her') is cumbersome and breaks down in sentences with multiple indefinite pronouns. Singular 'they' solves this by providing a gender-neutral singular pronoun that is both natural in speech and now endorsed by major style guides. It also avoids the gender assumption embedded in default 'he.'"
-  explanation: "The shift to singular 'they' reflects descriptive grammar — the recognition that 'they' has always been used as a singular in informal English ('someone left their umbrella') and that formal usage should align with natural speech rather than enforce an awkward alternative. Understanding this helps students apply the rule correctly without either rejecting 'they' as wrong or ignoring the grammatical issue entirely."
+  answer: "Three goats lost their bells. They were sad. Goat, its, bell, it and was all change."
+  explanation: "Pronouns and verbs change together with the number."
 ```
 
 ## Explainer
 
-You already understand subject-verb agreement — the rule that a verb must match its subject in number ("she runs," not "she run"). Pronoun-antecedent agreement is a parallel constraint, but it governs a different pairing: the **pronoun** must match its **antecedent** (the noun it refers back to) in number, person, and gender. When you write "The doctor finished her rounds," the pronoun "her" must agree with "the doctor." Change the antecedent to "the doctors" and the pronoun must change to "their." The principle is simple; the difficulty lies in the cases where the antecedent's number is genuinely ambiguous.
+The dog wagged its tail. There is one dog. The dogs wagged their tails. There are more dogs.
 
-The trickiest cases involve **indefinite pronouns** — words like "everyone," "someone," "each," "nobody," "either," and "any." Despite their apparent plural feel (everyone means "all people"), these pronouns are grammatically singular in traditional formal grammar: "Everyone brought *his or her* lunch." The awkwardness of "his or her" in every sentence is one reason singular "they" has become the standard solution: "Everyone brought *their* lunch." Modern style guides including the Chicago Manual of Style, the APA, and the MLA now endorse this usage. Singular "they" has a long history in English — Shakespeare used it — and its acceptance reflects description of actual language use rather than a new invention.
+A pronoun matches what it stands for. Mei and I lost *our* way. You and Sam forgot *your* bags.
 
-**Collective nouns** create a different challenge. Words like "team," "committee," "class," and "jury" name a group but are grammatically singular in American English. "The team won *its* championship" uses a singular pronoun. However, in British English, collective nouns frequently take plural pronouns: "The team won *their* championship." Neither is wrong in its own dialect, but you should apply the convention consistently within a document. The confusion arises when writers shift between singular and plural mid-passage: "The committee submitted *its* report, and then *they* adjourned" — pick one and stay with it.
+*Is* and *are* help. *These scissors are dull*, so we say *them*. *The bread is old*, so we say *it*.
 
-**Compound antecedents** follow a simple rule with a surprising exception. Antecedents joined by "and" take a plural pronoun: "Maria and James brought *their* laptops." But antecedents joined by "or" or "nor" follow the **proximity rule** — the pronoun agrees with the antecedent closest to it: "Neither the students nor the teacher had *her* notes" (teacher, singular, is closest). This feels counterintuitive at first, but the logic is that "or" and "nor" present alternatives rather than combinations, so only the nearest referent is grammatically active for agreement. When applying this rule produces an awkward sentence, rewrite rather than force the agreement.
+Look for the right noun. In *The tree with yellow leaves lost its top*, it is the top of the tree.
+
+For persons, use the word that the person uses. Alex uses *they*: Alex forgot their coat.
+
+Maybe you do not know who it is: Somebody left their lunch. English has done that for more than 600 years.
+
+*Everybody forgot their hat.* Old school books wanted *his*. Today many style books accept *their*. A test may ask for *his or her*. You can also write: All the children forgot their hats.
+
+With *team, class* and *band*, Americans mostly say *its*. In Britain people often say *their*. Choose one and stay with it.
+
+A sentence with *neither the cat nor the dogs* can sound odd with a pronoun. If it does, write it another way.
+
+Stay with one: If you want to swim, you need a towel.

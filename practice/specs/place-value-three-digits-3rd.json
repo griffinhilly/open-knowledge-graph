@@ -1,0 +1,587 @@
+{
+ "topic": "place-value-three-digits-3rd",
+ "understand": {
+  "place": "the same digit is worth 4, 40 or 400, by its place",
+  "full": "when a place is full at 9, one more goes into the next place to the left; so ten more can change the hundreds",
+  "zero": "a 0 keeps its place; without it the other digits move",
+  "compare": "look at the hundreds first; to see which number is closest, look at how far away each one is, on both sides"
+ },
+ "can": {
+  "compare": {
+   "claim": "recognize",
+   "does": "compares numbers with three digits"
+  },
+  "step": {
+   "claim": "produce",
+   "does": "adds or takes away one, ten or a hundred, also past a full place"
+  },
+  "close": {
+   "claim": "transfer",
+   "does": "builds the number that lies closest to another"
+  },
+  "clue": {
+   "claim": "explain",
+   "does": "finds a hidden number from clues about digits and places"
+  },
+  "swap": {
+   "claim": "explain",
+   "does": "says how much a number changes when two digits trade places"
+  }
+ },
+ "errors": {
+  "sign-the-other-way": {
+   "looks": "the sign points the wrong way",
+   "suggests": "may know which is larger and mix up the signs, or may go by the ones digit",
+   "next": "ask first: which is larger? then: where does the wide end go?"
+  },
+  "calls-them-equal": {
+   "looks": "uses = for two different numbers",
+   "suggests": "may have compared only one digit",
+   "next": "compare hundreds first, then tens, then ones"
+  },
+  "misses-equal": {
+   "looks": "uses < or > for two equal numbers",
+   "suggests": "may think that one side must be larger",
+   "next": "read both numbers aloud"
+  },
+  "changes-another-place": {
+   "looks": "changes the wrong place",
+   "suggests": "may not be sure which place is meant",
+   "next": "say the number as hundreds, tens and ones first"
+  },
+  "forgets-the-next-place": {
+   "looks": "changes the digit and leaves the place to its left",
+   "suggests": "may work with one digit alone",
+   "next": "lay it out with hundreds, tens and ones: what happens when there are ten tens?"
+  },
+  "goes-the-other-way": {
+   "looks": "goes up for less, or down for more",
+   "suggests": "may have missed the word",
+   "next": "say in your own words: should it be larger or smaller?"
+  },
+  "stops-at-the-same-first-digit": {
+   "looks": "takes a number with the same first digit, though another is closer",
+   "suggests": "may think that the hundreds must be the same",
+   "next": "work out how far each one is: 498 is closer to 500 than 550"
+  },
+  "has-the-digits-in-another-order": {
+   "looks": "takes a number that lies farther away",
+   "suggests": "may not have tried all the orders",
+   "next": "write all six numbers and find the distance for each"
+  }
+ },
+ "lines": {
+  "step": "add or take away one, ten or a hundred; what is the new number?",
+  "close": "use all three digits, each one once",
+  "step.n397more10": "what is ten more?",
+  "step.n397more10.why": "the place was full with 9, so the next place to the left goes up: 397 + 10 = 407",
+  "step.n604less10": "what is ten less?",
+  "step.n604less10.why": "there was a 0 to take from, so the next place to the left gives one up: 604 − 10 = 594",
+  "step.n299more1": "what is one more?",
+  "step.n299more1.why": "the ones and the tens were full with 9, so both start again at 0 and the hundreds go up: 299 + 1 = 300",
+  "step.n500less1": "what is one less?",
+  "step.n500less1.why": "no ones and no tens to take from, so a hundred is opened: 500 − 1 = 499",
+  "step.n380more100": "what is one hundred more?",
+  "step.n380more100.why": "only the hundreds digit changes: 480",
+  "step.n195more10": "what is ten more?",
+  "step.n195more10.why": "the place was full with 9, so the next place to the left goes up: 195 + 10 = 205",
+  "step.n308less10": "what is ten less?",
+  "step.n308less10.why": "there was a 0 to take from, so the next place to the left gives one up: 308 − 10 = 298",
+  "step.n710less100": "what is one hundred less?",
+  "step.n710less100.why": "only the hundreds digit changes: 610",
+  "step.n469more1": "what is one more?",
+  "step.n469more1.why": "the place was full with 9, so the next place to the left goes up: 469 + 1 = 470",
+  "step.n800less10": "what is ten less?",
+  "step.n800less10.why": "there was a 0 to take from, so the next place to the left gives one up: 800 − 10 = 790",
+  "step.n291more10": "what is ten more?",
+  "step.n291more10.why": "the place was full with 9, so the next place to the left goes up: 291 + 10 = 301",
+  "step.n630less1": "what is one less?",
+  "step.n630less1.why": "there was a 0 to take from, so the next place to the left gives one up: 630 − 1 = 629",
+  "step.n593more10": "what is ten more?",
+  "step.n593more10.why": "the place was full with 9, so the next place to the left goes up: 593 + 10 = 603",
+  "step.n402less10": "what is ten less?",
+  "step.n402less10.why": "there was a 0 to take from, so the next place to the left gives one up: 402 − 10 = 392",
+  "step.n699more1": "what is one more?",
+  "step.n699more1.why": "the ones and the tens were full with 9, so both start again at 0 and the hundreds go up: 699 + 1 = 700",
+  "step.n148more100": "what is one hundred more?",
+  "step.n148more100.why": "only the hundreds digit changes: 248",
+  "close.d274t500": "which number is closest to 500?",
+  "close.d274t500.why": "472 is only 28 away from 500; the next best, 427, is 73 away",
+  "close.d381t300": "which number is closest to 300?",
+  "close.d381t300.why": "318 is only 18 away from 300; the next best, 381, is 81 away",
+  "close.d659t600": "which number is closest to 600?",
+  "close.d659t600.why": "596 is only 4 away from 600; the next best, 569, is 31 away",
+  "close.d149t400": "which number is closest to 400?",
+  "close.d149t400.why": "419 is only 19 away from 400; the next best, 491, is 91 away",
+  "close.d728t800": "which number is closest to 800?",
+  "close.d728t800.why": "782 is only 18 away from 800; the next best, 827, is 27 away",
+  "close.d536t400": "which number is closest to 400?",
+  "close.d536t400.why": "365 is only 35 away from 400; the next best, 356, is 44 away",
+  "close.d291t200": "which number is closest to 200?",
+  "close.d291t200.why": "192 is only 8 away from 200; the next best, 219, is 19 away",
+  "close.d486t700": "which number is closest to 700?",
+  "close.d486t700.why": "684 is only 16 away from 700; the next best, 648, is 52 away",
+  "close.d375t600": "which number is closest to 600?",
+  "close.d375t600.why": "573 is only 27 away from 600; the next best, 537, is 63 away",
+  "close.d168t200": "which number is closest to 200?",
+  "close.d168t200.why": "186 is only 14 away from 200; the next best, 168, is 32 away",
+  "close.d925t900": "which number is closest to 900?",
+  "close.d925t900.why": "925 is only 25 away from 900; the next best, 952, is 52 away",
+  "close.d437t400": "which number is closest to 400?",
+  "close.d437t400.why": "374 is only 26 away from 400; the next best, 437, is 37 away",
+  "close.d852t500": "which number is closest to 500?",
+  "close.d852t500.why": "528 is only 28 away from 500; the next best, 582, is 82 away",
+  "close.d173t700": "which number is closest to 700?",
+  "close.d173t700.why": "713 is only 13 away from 700; the next best, 731, is 31 away"
+ },
+ "tasks": [
+  {
+   "id": "which-is-more",
+   "can": "compare",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "compareSign",
+   "params": {
+    "size": [
+     3,
+     3
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "one-ten-or-a-hundred-more",
+   "can": "step",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "step",
+    "items": [
+     {
+      "id": "n397more10",
+      "show": "397",
+      "a": "407",
+      "no": {
+       "307": "forgets-the-next-place",
+       "398": "changes-another-place"
+      }
+     },
+     {
+      "id": "n604less10",
+      "show": "604",
+      "a": "594",
+      "no": {
+       "504": "changes-another-place",
+       "694": "forgets-the-next-place"
+      }
+     },
+     {
+      "id": "n299more1",
+      "show": "299",
+      "a": "300",
+      "no": {
+       "309": "changes-another-place",
+       "399": "changes-another-place"
+      }
+     },
+     {
+      "id": "n500less1",
+      "show": "500",
+      "a": "499",
+      "no": {
+       "400": "changes-another-place",
+       "490": "changes-another-place"
+      }
+     },
+     {
+      "id": "n380more100",
+      "show": "380",
+      "a": "480",
+      "no": {
+       "381": "changes-another-place",
+       "390": "changes-another-place"
+      }
+     },
+     {
+      "id": "n195more10",
+      "show": "195",
+      "a": "205",
+      "no": {
+       "105": "forgets-the-next-place",
+       "196": "changes-another-place"
+      }
+     },
+     {
+      "id": "n308less10",
+      "show": "308",
+      "a": "298",
+      "no": {
+       "208": "changes-another-place",
+       "398": "forgets-the-next-place"
+      }
+     },
+     {
+      "id": "n710less100",
+      "show": "710",
+      "a": "610",
+      "no": {
+       "700": "changes-another-place",
+       "709": "changes-another-place"
+      }
+     },
+     {
+      "id": "n469more1",
+      "show": "469",
+      "a": "470",
+      "no": {
+       "479": "changes-another-place",
+       "569": "changes-another-place"
+      }
+     },
+     {
+      "id": "n800less10",
+      "show": "800",
+      "a": "790",
+      "no": {
+       "700": "changes-another-place",
+       "890": "forgets-the-next-place"
+      }
+     },
+     {
+      "id": "n291more10",
+      "show": "291",
+      "a": "301",
+      "no": {
+       "201": "forgets-the-next-place",
+       "391": "changes-another-place"
+      }
+     },
+     {
+      "id": "n630less1",
+      "show": "630",
+      "a": "629",
+      "no": {
+       "631": "goes-the-other-way",
+       "639": "forgets-the-next-place"
+      }
+     },
+     {
+      "id": "n593more10",
+      "show": "593",
+      "a": "603",
+      "no": {
+       "503": "forgets-the-next-place",
+       "594": "changes-another-place"
+      }
+     },
+     {
+      "id": "n402less10",
+      "show": "402",
+      "a": "392",
+      "no": {
+       "302": "changes-another-place",
+       "492": "forgets-the-next-place"
+      }
+     },
+     {
+      "id": "n699more1",
+      "show": "699",
+      "a": "700",
+      "no": {
+       "709": "changes-another-place",
+       "799": "changes-another-place"
+      }
+     },
+     {
+      "id": "n148more100",
+      "show": "148",
+      "a": "248",
+      "no": {
+       "149": "changes-another-place",
+       "158": "changes-another-place"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "as-close-as-you-can",
+   "can": "close",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "close",
+    "items": [
+     {
+      "id": "d274t500",
+      "show": "Digits: 2, 7, 4",
+      "a": "472",
+      "no": {
+       "274": "has-the-digits-in-another-order",
+       "427": "has-the-digits-in-another-order"
+      }
+     },
+     {
+      "id": "d381t300",
+      "show": "Digits: 3, 8, 1",
+      "a": "318",
+      "no": {
+       "183": "has-the-digits-in-another-order",
+       "381": "stops-at-the-same-first-digit"
+      }
+     },
+     {
+      "id": "d659t600",
+      "show": "Digits: 6, 5, 9",
+      "a": "596",
+      "no": {
+       "659": "stops-at-the-same-first-digit",
+       "695": "stops-at-the-same-first-digit"
+      }
+     },
+     {
+      "id": "d149t400",
+      "show": "Digits: 1, 4, 9",
+      "a": "419",
+      "no": {
+       "149": "has-the-digits-in-another-order",
+       "194": "has-the-digits-in-another-order"
+      }
+     },
+     {
+      "id": "d728t800",
+      "show": "Digits: 7, 2, 8",
+      "a": "782",
+      "no": {
+       "728": "has-the-digits-in-another-order",
+       "827": "stops-at-the-same-first-digit"
+      }
+     },
+     {
+      "id": "d536t400",
+      "show": "Digits: 5, 3, 6",
+      "a": "365",
+      "no": {
+       "536": "has-the-digits-in-another-order",
+       "563": "has-the-digits-in-another-order"
+      }
+     },
+     {
+      "id": "d291t200",
+      "show": "Digits: 2, 9, 1",
+      "a": "192",
+      "no": {
+       "219": "stops-at-the-same-first-digit",
+       "291": "stops-at-the-same-first-digit"
+      }
+     },
+     {
+      "id": "d486t700",
+      "show": "Digits: 4, 8, 6",
+      "a": "684",
+      "no": {
+       "468": "has-the-digits-in-another-order",
+       "648": "has-the-digits-in-another-order"
+      }
+     },
+     {
+      "id": "d375t600",
+      "show": "Digits: 3, 7, 5",
+      "a": "573",
+      "no": {
+       "735": "has-the-digits-in-another-order",
+       "753": "has-the-digits-in-another-order"
+      }
+     },
+     {
+      "id": "d168t200",
+      "show": "Digits: 1, 6, 8",
+      "a": "186",
+      "no": {
+       "168": "has-the-digits-in-another-order",
+       "618": "has-the-digits-in-another-order"
+      }
+     },
+     {
+      "id": "d925t900",
+      "show": "Digits: 9, 2, 5",
+      "a": "925",
+      "no": {
+       "592": "has-the-digits-in-another-order",
+       "952": "stops-at-the-same-first-digit"
+      }
+     },
+     {
+      "id": "d437t400",
+      "show": "Digits: 4, 3, 7",
+      "a": "374",
+      "no": {
+       "437": "stops-at-the-same-first-digit",
+       "473": "stops-at-the-same-first-digit"
+      }
+     },
+     {
+      "id": "d852t500",
+      "show": "Digits: 8, 5, 2",
+      "a": "528",
+      "no": {
+       "258": "has-the-digits-in-another-order",
+       "285": "has-the-digits-in-another-order"
+      }
+     },
+     {
+      "id": "d173t700",
+      "show": "Digits: 1, 7, 3",
+      "a": "713",
+      "no": {
+       "371": "has-the-digits-in-another-order",
+       "731": "stops-at-the-same-first-digit"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "hidden-number",
+   "can": "clue",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "472",
+      "g": "427",
+      "r": "3 digits are in it, 1 in the right place",
+      "g2": "732",
+      "r2": "2 digits are in it, 1 in the right place"
+     },
+     {
+      "n": "305",
+      "g": "350",
+      "r": "3 digits are in it, 1 in the right place",
+      "g2": "385",
+      "r2": "2 digits are in it, both in the right place"
+     },
+     {
+      "n": "861",
+      "g": "168",
+      "r": "3 digits are in it, 1 in the right place",
+      "g2": "864",
+      "r2": "2 digits are in it, both in the right place"
+     }
+    ]
+   },
+   "materials": "paper and pencil for two",
+   "setup": "write {n} on a slip and hide it | your child does not see it | in this number no digit comes twice",
+   "ask": "say: I have hidden a number with three different digits; guess it | after each guess say two things: how many of its digits are in my number, and how many of them stand in the right place | example: for the guess {g} say: {r}; for {g2} say: {r2} | your child writes each guess with your answer | ask now and then: what do you know for sure now? | then change places: your child hides one",
+   "watch": [
+    {
+     "see": "guesses at random, answers are not used",
+     "means": "may not see yet what an answer tells",
+     "next": "ask: which digits can we cross out?"
+    },
+    {
+     "see": "repeats a digit that is ruled out",
+     "means": "may lose track",
+     "next": "write the digits 0 to 9 and cross out"
+    },
+    {
+     "see": "moves a digit to another place on purpose",
+     "means": "may use the answer about places",
+     "next": "ask: why did you move that one?"
+    },
+    {
+     "see": "guesses the hundreds first, then the rest",
+     "means": "a plan of its own, and it works",
+     "next": "ask: could one guess test two things at once?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "two-digits-trade-places",
+   "can": "swap",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "347",
+      "s": "3 and the 4",
+      "m": "437",
+      "d": "90",
+      "w": "the 3 loses 270 and the 4 gains 360",
+      "o": "the 4 and the 7: 374, 27 more"
+     },
+     {
+      "n": "526",
+      "s": "2 and the 6",
+      "m": "562",
+      "d": "36",
+      "w": "the 6 gains 54 and the 2 loses 18",
+      "o": "the 5 and the 2: 256, 270 less"
+     },
+     {
+      "n": "409",
+      "s": "4 and the 9",
+      "m": "904",
+      "d": "495",
+      "w": "the 9 gains 891 and the 4 loses 396",
+      "o": "the 4 and the 0: 049, which is just 49, 360 less"
+     }
+    ]
+   },
+   "materials": "paper and pencil | a calculator to check",
+   "setup": "write {n}",
+   "ask": "ask: what happens if the {s} trade places? will the number be larger or smaller? | guess how much, then write the new number and work it out | ask: why so much? how much was each digit worth before, and how much now? | answer: {m}, which is {d} more: {w} | then try {o}",
+   "watch": [
+    {
+     "see": "says it stays the same because the digits are the same",
+     "means": "may not go by places",
+     "next": "ask: which would you rather have in dollars?"
+    },
+    {
+     "see": "says how each digit changed in worth",
+     "means": "may see place value at work",
+     "next": "ask: which trade would change the number most?"
+    },
+    {
+     "see": "gives only larger or smaller",
+     "means": "a first step",
+     "next": "ask: about how much? more than ten? more than a hundred?"
+    },
+    {
+     "see": "works it out by taking away",
+     "means": "right",
+     "next": "ask: can you see it from the places too?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "what a digit is worth; tens inside a number": "place-value-hundreds-2nd",
+  "putting parts together; writing numbers by ear": "place-value-hundreds"
+ },
+ "sources": [
+  "https://www.oise.utoronto.ca/robertson/blog/using-clinical-interviews-uncover-students-place-value-misconceptions-2022-08-29"
+ ]
+}

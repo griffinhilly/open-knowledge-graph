@@ -23,10 +23,21 @@ status: validated
 Three-digit numbers have hundreds, tens, and ones places. 347 = 3 hundreds + 4 tens + 7 ones = 300 + 40 + 7. Understanding place value is essential for operations and rounding.
 
 ## How It's Best Learned
-Use base-ten blocks (flats, rods, units). Write numbers in expanded form.
+1. Get paper and a pencil.
+2. Write 347. Under each digit write its worth: 300, 40 and 7.
+3. Write 374. Which digits changed their worth? How much more is it? It is 27 more.
+4. Write 397 and count ten more. The tens are full at 9, so you get 407. Do the same with 604 and ten less: 594.
+5. Write three digits, such as 2, 4 and 7. Make the number closest to 500. Look below and above: it is 472.
+6. Play a game. One person hides a number with three different digits, and the other guesses. After each guess, say how many digits are in the number and how many stand in the right place. Then change places.
+
+If you get stuck, draw squares for hundreds, lines for tens and dots for ones. Ten lines make a square.
 
 ## Common Misconceptions
-Confusing digit with place value; not understanding regrouping; misplacing values.
+- You may say the 3 in 347 is worth 3. Read the number aloud: three hundred forty-seven.
+- You may compare the ones first. 402 is more than 398, so look at the hundreds first.
+- You may leave out the 0. 305 without it is 35. The 0 says there are no tens.
+- You may go from 397 to 307 for ten more. Ten tens are a new hundred, so the answer is 407.
+- You may look only at numbers with the same first digit when asked for the closest. 596 is closer to 600 than 659 is.
 
 ## Questions
 
@@ -34,12 +45,12 @@ Confusing digit with place value; not understanding regrouping; misplacing value
 - question: "In the number 347, what is the value of the digit 3?"
   type: multiple-choice
   options:
-    - "3 — that is the digit itself"
-    - "30 — it is the second-largest digit in the number"
-    - "300 — it is in the hundreds place"
-    - "3,000 — there are three digits following it"
+    - "3, because the digit is a 3"
+    - "30, because it stands in the tens place"
+    - "300, because it stands in the hundreds place"
+    - "3,000, because the number has three digits in it"
   answer: 2
-  explanation: "The digit 3 is in the hundreds place, so its value is 3 × 100 = 300. This is the core idea of a positional number system: the same digit has a different value depending on its position. The digit 3 in 347 contributes 300 to the total, not 3."
+  explanation: "From the right, the places are ones, tens and hundreds. The 3 stands third, so it means 3 hundreds, or 300. 347 = 300 + 40 + 7."
 
 - question: "Which correctly represents 305 in expanded form?"
   type: multiple-choice
@@ -69,10 +80,16 @@ Confusing digit with place value; not understanding regrouping; misplacing value
 
 ## Explainer
 
-You already understand that two-digit numbers are made of tens and ones. The number 47 means 4 tens and 7 ones — not 47 separate objects, but a bundled structure. Three-digit numbers extend that same idea by adding one more level: **hundreds**. Just as 10 ones bundle into 1 ten, 10 tens bundle into 1 hundred. The system keeps going by the same rule at every level.
+The number 347 is 3 hundreds, 4 tens and 7 ones. You can write it as 300 + 40 + 7. Ten ones make a ten, and ten tens make a hundred.
 
-So the number 347 isn't just "three-four-seven." It means: 3 groups of one hundred, 4 groups of ten, and 7 ones. **Expanded form** makes this visible: 347 = 300 + 40 + 7. That's a powerful notation because it shows the value each digit actually contributes. The digit 3 in 347 is worth 300 — not 3. Its position (the hundreds place) is what gives it that value. This is the essential idea of a **positional number system**: the same digit has different values depending on where it sits.
+In 444 the same digit is worth 400, 40 and 4. The place decides what a digit is worth. A 0 keeps a place. 305 has no tens. Without the 0 it would be 35.
 
-With base-ten blocks, a hundreds flat is a square of 100 small cubes. To show 347, you'd lay out 3 flats, 4 rods, and 7 unit cubes. Notice that 3 flats + 4 rods + 7 units is the same total as 347 loose unit cubes — just organized. This bundling is what makes arithmetic manageable; operating on 3 organized groups of 100 is much easier than counting 300 individual cubes.
+One more, ten more or a hundred more changes one place. From 347 you get 348, 357 or 447.
 
-Understanding three-digit place value also means recognizing zeros as placeholders. The number 305 has a 0 in the tens place — meaning there are 0 tens, just 3 hundreds and 5 ones. Without that zero, 305 would collapse to 35, an entirely different number. The zero's job is to hold the position so the 3 stays in the hundreds place and the 5 stays in the ones place. This will become critical when you start adding and subtracting multi-digit numbers, where regrouping moves value between these exact positions.
+A place is full at 9. So be careful with 397 and ten more. The answer is 407. The tens start again at 0 and the hundreds go up. Now take ten less than 604. There are no tens to take from. So one hundred gives ten tens, and you get 594.
+
+To compare two numbers, look at the hundreds first, then the tens, then the ones. That is how you know 402 is more than 398.
+
+Digits can trade places. Swap the 3 and the 4 in 347 and you get 437. It is 90 more, since the 4 gains 360 and the 3 loses 270.
+
+Which number is closest to another one? Look at how far away each one is, both below and above. Say you want to be close to 600. 596 is 4 away from 600, and 659 is 59 away. So 596 is closer.

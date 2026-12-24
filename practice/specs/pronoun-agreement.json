@@ -1,0 +1,511 @@
+{
+ "topic": "pronoun-agreement",
+ "understand": {
+  "match": "a pronoun matches what it stands for: one thing: it, its; many: they, their; the speaker and others: we, our; the listener: you, your",
+  "they": "their is right for one person too: when you do not know who (somebody left their lunch), and when a person uses they",
+  "choose": "a name does not tell you he, she or they; the person does",
+  "every": "everybody forgot their hat is good English; an old school rule wanted his; some tests ask for his or her; you can also write: all the children forgot their hats",
+  "team": "the team won its game or their game: American school English mostly its, British English both; stay with one in a text",
+  "far": "the word next to the pronoun is not always the one it stands for: the tree with yellow leaves lost its top",
+  "stay": "do not jump: if you want to swim, you need a towel"
+ },
+ "can": {
+  "fit": {
+   "claim": "recognize",
+   "does": "chooses the pronoun that matches"
+  },
+  "find": {
+   "claim": "recognize",
+   "does": "finds the noun a pronoun matches by one or many"
+  },
+  "hero": {
+   "claim": "produce",
+   "does": "changes one hero into three and changes all that goes with it"
+  },
+  "every": {
+   "claim": "explain",
+   "does": "explains everybody ... their to somebody who calls it wrong"
+  },
+  "team": {
+   "claim": "transfer",
+   "does": "sees how its and their show a team as one or as many"
+  }
+ },
+ "errors": {
+  "one-for-many": {
+   "looks": "uses it, its or one person's word for many",
+   "suggests": "may look at one of them",
+   "next": "ask: how many are meant?"
+  },
+  "someone-else": {
+   "looks": "changes who is meant: my or your in place of our",
+   "suggests": "may lose track of who speaks",
+   "next": "ask: who is it about? is the speaker one of them?"
+  },
+  "apostrophe-for-owning": {
+   "looks": "writes it's for something owned",
+   "suggests": "knows Ana's hat",
+   "next": "say it long: it is tail?"
+  },
+  "person-as-a-thing": {
+   "looks": "uses its for a person",
+   "suggests": "may have learned that their is only for many",
+   "next": "say: somebody left their hat; one person, and their fits"
+  },
+  "many-for-one": {
+   "looks": "uses them or their for one thing",
+   "suggests": "may think of what it is made of, or of its ending",
+   "next": "say: is or are? that tells one or many"
+  },
+  "takes-the-other-noun": {
+   "looks": "taps the other noun",
+   "suggests": "may go by nearness, or by what is first",
+   "next": "its goes with one, their with many: which noun is that?"
+  },
+  "taps-another-word": {
+   "looks": "taps a word beside the right one",
+   "suggests": "may be guessing",
+   "next": "read the sentence aloud without that word: what is lost?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-one-matches",
+   "can": "fit",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "fit",
+    "items": [
+     {
+      "id": "twins",
+      "show": "The twins tied ___ own shoes.",
+      "a": "their",
+      "no": {
+       "its": "one-for-many",
+       "your": "someone-else"
+      }
+     },
+     {
+      "id": "tail",
+      "show": "The dog wagged ___ tail.",
+      "a": "its",
+      "no": {
+       "it's": "apostrophe-for-owning",
+       "our": "someone-else"
+      }
+     },
+     {
+      "id": "lunch",
+      "show": "Somebody forgot ___ own birthday.",
+      "a": "their",
+      "no": {
+       "its": "person-as-a-thing",
+       "our": "someone-else"
+      }
+     },
+     {
+      "id": "mei",
+      "show": "Mei and I lost ___ way in the fog.",
+      "a": "our",
+      "no": {
+       "their": "someone-else",
+       "its": "person-as-a-thing"
+      }
+     },
+     {
+      "id": "sam",
+      "show": "You and Sam must carry ___ own bags.",
+      "a": "your",
+      "no": {
+       "their": "someone-else",
+       "its": "person-as-a-thing"
+      }
+     },
+     {
+      "id": "keys",
+      "show": "I looked for the keys, but I did not find ___.",
+      "a": "them",
+      "no": {
+       "it": "one-for-many",
+       "us": "someone-else"
+      }
+     },
+     {
+      "id": "scissors",
+      "show": "These scissors are dull. Do not use ___.",
+      "a": "them",
+      "no": {
+       "it": "one-for-many",
+       "this": "one-for-many"
+      }
+     },
+     {
+      "id": "news",
+      "show": "The news was good, and everybody talked about ___.",
+      "a": "it",
+      "no": {
+       "them": "many-for-one",
+       "those": "many-for-one"
+      }
+     },
+     {
+      "id": "alex",
+      "show": "Alex uses they and them. Alex packed ___ own bag.",
+      "a": "their",
+      "no": {
+       "its": "person-as-a-thing",
+       "our": "someone-else"
+      }
+     },
+     {
+      "id": "swim",
+      "show": "If you want to swim, ___ need a towel.",
+      "a": "you",
+      "no": {
+       "he": "someone-else",
+       "it": "person-as-a-thing"
+      }
+     },
+     {
+      "id": "bread",
+      "show": "The bread was old, so we gave ___ to the hens.",
+      "a": "it",
+      "no": {
+       "them": "many-for-one",
+       "they": "many-for-one"
+      }
+     },
+     {
+      "id": "box",
+      "show": "Each box on the shelf has ___ own lid.",
+      "a": "its",
+      "no": {
+       "it's": "apostrophe-for-owning",
+       "your": "someone-else"
+      }
+     },
+     {
+      "id": "tired",
+      "show": "When people are tired, ___ make mistakes.",
+      "a": "they",
+      "no": {
+       "it": "one-for-many",
+       "he": "one-for-many"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-or-many",
+   "can": "find",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "tapWord",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "noun",
+    "items": [
+     {
+      "s": "The leaves of that old tree lost THEIR color.",
+      "a": "leaves",
+      "no": {
+       "tree": "takes-the-other-noun"
+      }
+     },
+     {
+      "s": "The tree with yellow leaves lost ITS top.",
+      "a": "tree",
+      "no": {
+       "leaves": "takes-the-other-noun"
+      }
+     },
+     {
+      "s": "The birds near this lake built THEIR nests.",
+      "a": "birds",
+      "no": {
+       "lake": "takes-the-other-noun",
+       "nests": "takes-the-other-noun"
+      }
+     },
+     {
+      "s": "The lake with many birds has ITS own island.",
+      "a": "lake",
+      "no": {
+       "birds": "takes-the-other-noun",
+       "island": "takes-the-other-noun"
+      }
+     },
+     {
+      "s": "The shop sells pies, and ITS door is blue.",
+      "a": "shop",
+      "no": {
+       "pies": "takes-the-other-noun",
+       "door": "takes-the-other-noun"
+      }
+     },
+     {
+      "s": "In that shop the pies have THEIR own shelf.",
+      "a": "pies",
+      "no": {
+       "shop": "takes-the-other-noun",
+       "shelf": "takes-the-other-noun"
+      }
+     },
+     {
+      "s": "My bike has new wheels, but ITS bell broke.",
+      "a": "bike",
+      "no": {
+       "wheels": "takes-the-other-noun",
+       "bell": "takes-the-other-noun"
+      }
+     },
+     {
+      "s": "On my bike the wheels lost THEIR shine.",
+      "a": "wheels",
+      "no": {
+       "bike": "takes-the-other-noun",
+       "shine": "takes-the-other-noun"
+      }
+     },
+     {
+      "s": "The cups on this tray have lost THEIR handles.",
+      "a": "cups",
+      "no": {
+       "tray": "takes-the-other-noun",
+       "handles": "takes-the-other-noun"
+      }
+     },
+     {
+      "s": "Under those cups the tray has lost ITS paint.",
+      "a": "tray",
+      "no": {
+       "cups": "takes-the-other-noun",
+       "paint": "takes-the-other-noun"
+      }
+     },
+     {
+      "s": "Beside the hills a river changed ITS path.",
+      "a": "river",
+      "no": {
+       "hills": "takes-the-other-noun",
+       "path": "takes-the-other-noun"
+      }
+     },
+     {
+      "s": "Along the river two towns light THEIR lamps.",
+      "a": "towns",
+      "no": {
+       "river": "takes-the-other-noun",
+       "lamps": "takes-the-other-noun"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-goat-three-goats",
+   "can": "hero",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "A goat lost its bell. It was sad, and it looked under its bed.",
+      "r": "Three goats lost their bells. They were sad, and they looked under their beds"
+     },
+     {
+      "s": "The robot oils its knee. It hums, for it is happy with itself.",
+      "r": "The robots oil their knees. They hum, for they are happy with themselves"
+     },
+     {
+      "s": "A crow has hidden its nut. Now it wants it back.",
+      "r": "Three crows have hidden their nuts. Now they want them back"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write or read: {s}",
+   "ask": "say: now there are three of them; child tells or writes it again and changes all that must change | one way: {r} | ring each word that changed | ask: which ones are pronouns? what else had to change? | last: tell it so that you are the hero",
+   "watch": [
+    {
+     "see": "changes pronouns and verbs together",
+     "means": "may feel that they belong together",
+     "next": "try it with you as the hero"
+    },
+    {
+     "see": "leaves one its behind",
+     "means": "easy to miss",
+     "next": "child reads it aloud, a finger on each small word"
+    },
+    {
+     "see": "leaves one bell for all three goats",
+     "means": "a fine other story",
+     "next": "ask: do they share it? then their bell"
+    },
+    {
+     "see": "changes the nouns only",
+     "means": "has seen the start of it",
+     "next": "ask: whose bells? the goats' ... ?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "everybody-forgot",
+   "can": "every",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "Everybody forgot their hat.",
+      "x": "All the children forgot their hats"
+     },
+     {
+      "l": "Somebody left their bike in the rain.",
+      "x": "There is a bike out in the rain; whose is it?"
+     },
+     {
+      "l": "Each player brought their own ball.",
+      "x": "All the players brought their own balls"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "say: somebody told me that this is wrong, since it is about one: {l}",
+   "ask": "ask: are they right? what would you tell them? | facts: English has used they for one person for more than 600 years; many style books accept it; in old school books it had to be his; some tests want his or her | ask: how could one write it so that nobody objects? | one way: {x}",
+   "watch": [
+    {
+     "see": "says who might object, and why",
+     "means": "may see that rules have a history",
+     "next": "ask: which would you write in a test? which to a friend?"
+    },
+    {
+     "see": "says that it sounds right, so it is right",
+     "means": "the ear is with most speakers",
+     "next": "add the fact: it is old, and in dictionaries"
+    },
+    {
+     "see": "prefers his or her",
+     "means": "right too, a little long; it leaves out people who use neither",
+     "next": "say it with three in one sentence: how does it sound?"
+    },
+    {
+     "see": "was taught that it is wrong",
+     "means": "many were; the advice in books has changed",
+     "next": "ask: what do your own school papers say?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "one-team-or-many-players",
+   "can": "team",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "The team won its first game",
+      "b": "The team won their first game"
+     },
+     {
+      "a": "The band has lost its drum",
+      "b": "The band have lost their drum"
+     },
+     {
+      "a": "The class is proud of its garden",
+      "b": "The class are proud of their garden"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write both: {a} | {b}",
+   "ask": "ask: which would you say? what do you see in your head: one group, or many people? | say: in American schools the first is asked for; in Britain both are common | child writes three sentences about such a group and stays with one way all through",
+   "watch": [
+    {
+     "see": "sees one group and many people",
+     "means": "may see that both make sense",
+     "next": "ask: which verb goes with each?"
+    },
+    {
+     "see": "says that one is wrong",
+     "means": "right for the tests at your place; not for all English",
+     "next": "look at a sports page from Britain"
+    },
+    {
+     "see": "jumps from its to they in the text",
+     "means": "very common",
+     "next": "read it aloud: pick one"
+    },
+    {
+     "see": "writes the players in place of the team",
+     "means": "a neat way out",
+     "next": "ask: what did that solve?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "neither the cat nor the dogs ... their": "even grown-ups avoid it; the lesson says: write it another way",
+  "he and she": "a name does not tell a pronoun"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Singular_they",
+  "https://en.wikipedia.org/wiki/Collective_noun",
+  "https://en.wikipedia.org/wiki/Comparison_of_American_and_British_English"
+ ],
+ "lines": {
+  "fit.twins": "what goes in the gap?",
+  "fit.twins.why": "the twins are two: their",
+  "fit.tail": "what goes in the gap?",
+  "fit.tail.why": "one dog: its; it's means it is; for a dog you know, his or her is fine too",
+  "fit.lunch": "what goes in the gap?",
+  "fit.lunch.why": "one person, and we do not know who: their",
+  "fit.mei": "what goes in the gap?",
+  "fit.mei.why": "the speaker is one of them: our",
+  "fit.sam": "what goes in the gap?",
+  "fit.sam.why": "the listener is one of them: your",
+  "fit.keys": "what goes in the gap?",
+  "fit.keys.why": "the keys are more than one: them",
+  "fit.scissors": "what goes in the gap?",
+  "fit.scissors.why": "we say these scissors are, so them",
+  "fit.news": "what goes in the gap?",
+  "fit.news.why": "we say the news was, so it, though there is an s at the end",
+  "fit.alex": "what goes in the gap?",
+  "fit.alex.why": "Alex uses they, so their, for one person",
+  "fit.swim": "what goes in the gap?",
+  "fit.swim.why": "the sentence speaks to you from the start; stay with you",
+  "fit.bread": "what goes in the gap?",
+  "fit.bread.why": "bread is not counted: we say the bread was, so it",
+  "fit.box": "what goes in the gap?",
+  "fit.box.why": "each looks at one box at a time: its",
+  "fit.tired": "what goes in the gap?",
+  "fit.tired.why": "people are many: they",
+  "noun": "tap the noun that the word in capitals stands for",
+  "noun.why": "ITS goes with one thing, THEIR with more than one: find the noun that matches"
+ }
+}

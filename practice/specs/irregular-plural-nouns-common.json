@@ -1,0 +1,669 @@
+{
+ "topic": "irregular-plural-nouns-common",
+ "understand": {
+  "most": "most nouns add -s or -es; a small number of very common ones do not",
+  "kinds": "vowel changes: foot, feet; mouse, mice; same form: one sheep, two sheep; f to ves: leaf, leaves; -en: child, children; ox, oxen",
+  "single": "each belongs to one word: goose, geese, but moose, moose; mouse, mice, but house, houses",
+  "once": "feet is more than one already: no extra -s; the coats of the children: the children's coats",
+  "why": "the short old words kept their old forms, since people say them every day; new words add -s",
+  "sound": "foots and mouses follow the main rule: a clever guess, not a careless one",
+  "borrowed": "some words from Latin and Greek kept their own: crisis, crises; for cactus both cacti and cactuses are in the dictionary"
+ },
+ "can": {
+  "kind": {
+   "claim": "recognize",
+   "does": "knows which way a word goes, also among look-alikes"
+  },
+  "form": {
+   "claim": "recognize",
+   "does": "finds the right form in a sentence, also by the verb"
+  },
+  "reason": {
+   "claim": "explain",
+   "does": "says what rule a wrong form follows"
+  },
+  "look": {
+   "claim": "transfer",
+   "does": "looks up a doubtful plural and finds that two may be right"
+  },
+  "play": {
+   "claim": "produce",
+   "does": "writes nonsense with rhyming pairs"
+  }
+ },
+ "errors": {
+  "follows-the-look-alike": {
+   "looks": "makes meese from moose, or hice from house",
+   "suggests": "uses a pattern from another word",
+   "next": "each of these belongs to one word; look it up"
+  },
+  "f-rule-too-far": {
+   "looks": "makes rooves, or leafs",
+   "suggests": "some words with f change, some do not; a few do both",
+   "next": "keep a short list: leaf, loaf, wolf, shelf, knife"
+  },
+  "adds-s-as-usual": {
+   "looks": "makes foots or gooses",
+   "suggests": "uses the main rule, a sound guess",
+   "next": "say both aloud; which have you heard in stories?"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "do two together and say the reason aloud each time"
+  },
+  "marks-it-twice": {
+   "looks": "makes feets or childrens",
+   "suggests": "may feel that more than one needs an s",
+   "next": "ask: is feet one or more already?"
+  },
+  "counts-one-for-many": {
+   "looks": "takes is for many sheep, or are for one",
+   "suggests": "may go by the look of the word",
+   "next": "look for a number, a or this"
+  },
+  "no-change-seen": {
+   "looks": "leaves the word as it is",
+   "suggests": "may think of sheep",
+   "next": "say: one ..., two ..."
+  },
+  "apostrophe-left-out": {
+   "looks": "writes childrens coats without the apostrophe",
+   "suggests": "may hear the s and not know what it tells",
+   "next": "ask: whose coats? the apostrophe goes between children and the s"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-way-does-it-go",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "way",
+    "groups": {
+     "s": "adds -s or -es",
+     "v": "a vowel sound changes inside",
+     "z": "stays the same",
+     "f": "f turns to v, and -s or -es"
+    },
+    "items": [
+     {
+      "t": "boot",
+      "g": "s",
+      "e": {
+       "v": "follows-the-look-alike"
+      }
+     },
+     {
+      "t": "house",
+      "g": "s",
+      "e": {
+       "v": "follows-the-look-alike"
+      }
+     },
+     {
+      "t": "book",
+      "g": "s",
+      "e": {
+       "v": "follows-the-look-alike"
+      }
+     },
+     {
+      "t": "human",
+      "g": "s",
+      "e": {
+       "v": "follows-the-look-alike"
+      }
+     },
+     {
+      "t": "goat",
+      "g": "s",
+      "e": {
+       "v": "follows-the-look-alike"
+      }
+     },
+     {
+      "t": "chef",
+      "g": "s",
+      "e": {
+       "f": "f-rule-too-far"
+      }
+     },
+     {
+      "t": "roof",
+      "g": "s",
+      "e": {
+       "f": "f-rule-too-far"
+      }
+     },
+     {
+      "t": "spoon",
+      "g": "s",
+      "e": {
+       "v": "follows-the-look-alike"
+      }
+     },
+     {
+      "t": "foot",
+      "g": "v",
+      "e": {
+       "s": "adds-s-as-usual"
+      }
+     },
+     {
+      "t": "tooth",
+      "g": "v",
+      "e": {
+       "s": "adds-s-as-usual"
+      }
+     },
+     {
+      "t": "goose",
+      "g": "v",
+      "e": {
+       "s": "adds-s-as-usual"
+      }
+     },
+     {
+      "t": "man",
+      "g": "v",
+      "e": {
+       "s": "adds-s-as-usual"
+      }
+     },
+     {
+      "t": "woman",
+      "g": "v",
+      "e": {
+       "s": "adds-s-as-usual"
+      }
+     },
+     {
+      "t": "mouse (the animal)",
+      "g": "v",
+      "e": {
+       "s": "adds-s-as-usual"
+      }
+     },
+     {
+      "t": "snowman",
+      "g": "v",
+      "e": {
+       "s": "adds-s-as-usual"
+      }
+     },
+     {
+      "t": "sheep",
+      "g": "z",
+      "e": {
+       "s": "adds-s-as-usual"
+      }
+     },
+     {
+      "t": "deer",
+      "g": "z",
+      "e": {
+       "s": "adds-s-as-usual"
+      }
+     },
+     {
+      "t": "moose",
+      "g": "z",
+      "e": {
+       "v": "follows-the-look-alike",
+       "s": "adds-s-as-usual"
+      }
+     },
+     {
+      "t": "bison",
+      "g": "z",
+      "e": {
+       "s": "adds-s-as-usual"
+      }
+     },
+     {
+      "t": "aircraft",
+      "g": "z",
+      "e": {
+       "s": "adds-s-as-usual",
+       "f": "f-rule-too-far"
+      }
+     },
+     {
+      "t": "species",
+      "g": "z",
+      "e": {
+       "s": "adds-s-as-usual"
+      }
+     },
+     {
+      "t": "spacecraft",
+      "g": "z",
+      "e": {
+       "s": "adds-s-as-usual",
+       "f": "f-rule-too-far"
+      }
+     },
+     {
+      "t": "leaf",
+      "g": "f",
+      "e": {
+       "s": "f-rule-too-far"
+      }
+     },
+     {
+      "t": "wolf",
+      "g": "f",
+      "e": {
+       "s": "f-rule-too-far"
+      }
+     },
+     {
+      "t": "shelf",
+      "g": "f",
+      "e": {
+       "s": "f-rule-too-far"
+      }
+     },
+     {
+      "t": "loaf",
+      "g": "f",
+      "e": {
+       "s": "f-rule-too-far"
+      }
+     },
+     {
+      "t": "knife",
+      "g": "f",
+      "e": {
+       "s": "f-rule-too-far"
+      }
+     },
+     {
+      "t": "half",
+      "g": "f",
+      "e": {
+       "s": "f-rule-too-far"
+      }
+     },
+     {
+      "t": "calf (a young cow)",
+      "g": "f",
+      "e": {
+       "s": "f-rule-too-far"
+      }
+     },
+     {
+      "t": "wife",
+      "g": "f",
+      "e": {
+       "s": "f-rule-too-far"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-is-two-are",
+   "can": "form",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "fit",
+    "items": [
+     {
+      "id": "feet",
+      "show": "My shoes are wet, and so are both my ___.",
+      "a": "feet",
+      "no": {
+       "foots": "adds-s-as-usual",
+       "feets": "marks-it-twice"
+      }
+     },
+     {
+      "id": "children",
+      "show": "One child sang, and then two ___ danced.",
+      "a": "children",
+      "no": {
+       "childs": "adds-s-as-usual",
+       "childrens": "marks-it-twice"
+      }
+     },
+     {
+      "id": "coats",
+      "show": "The coats of the children hang here. These are the ___ coats.",
+      "a": "children's",
+      "no": {
+       "childrens": "apostrophe-left-out",
+       "childs'": "adds-s-as-usual"
+      }
+     },
+     {
+      "id": "mice",
+      "show": "The cat ran after two ___.",
+      "a": "mice",
+      "no": {
+       "mouses": "adds-s-as-usual",
+       "mices": "marks-it-twice"
+      }
+     },
+     {
+      "id": "geese",
+      "show": "A flock of ___ flew over the lake.",
+      "a": "geese",
+      "no": {
+       "gooses": "adds-s-as-usual",
+       "geeses": "marks-it-twice"
+      }
+     },
+     {
+      "id": "moose",
+      "show": "Two big ___ stood in the river.",
+      "a": "moose",
+      "no": {
+       "meese": "follows-the-look-alike",
+       "moosen": "follows-the-look-alike"
+      }
+     },
+     {
+      "id": "sheep",
+      "show": "Ten of them wait at the gate. The sheep ___ hungry.",
+      "a": "are",
+      "no": {
+       "is": "counts-one-for-many",
+       "am": "counts-one-for-many"
+      }
+     },
+     {
+      "id": "deer",
+      "show": "Look, a deer! This deer ___ alone.",
+      "a": "is",
+      "no": {
+       "are": "counts-one-for-many",
+       "were": "counts-one-for-many"
+      }
+     },
+     {
+      "id": "oxen",
+      "show": "The cart was pulled by two ___.",
+      "a": "oxen",
+      "no": {
+       "ox": "no-change-seen",
+       "oxens": "marks-it-twice"
+      }
+     },
+     {
+      "id": "houses",
+      "show": "Our street has nine ___.",
+      "a": "houses",
+      "no": {
+       "hice": "follows-the-look-alike",
+       "house": "no-change-seen"
+      }
+     },
+     {
+      "id": "loaves",
+      "show": "We baked two ___ of bread.",
+      "a": "loaves",
+      "no": {
+       "loafs": "f-rule-too-far",
+       "loaf": "no-change-seen"
+      }
+     },
+     {
+      "id": "women",
+      "show": "One woman spoke, and three ___ listened.",
+      "a": "women",
+      "no": {
+       "womans": "adds-s-as-usual",
+       "womens": "marks-it-twice"
+      }
+     },
+     {
+      "id": "teeth",
+      "show": "The baby has two ___.",
+      "a": "teeth",
+      "no": {
+       "tooths": "adds-s-as-usual",
+       "teeths": "marks-it-twice"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-clever-mistake",
+   "can": "reason",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "foots",
+      "r": "most words add -s: boots, roots",
+      "f": "feet"
+     },
+     {
+      "w": "meese",
+      "r": "goose, geese",
+      "f": "moose"
+     },
+     {
+      "w": "hice",
+      "r": "mouse, mice",
+      "f": "houses"
+     },
+     {
+      "w": "feets",
+      "r": "feet is taken for one, and most words add -s",
+      "f": "feet"
+     },
+     {
+      "w": "sheeps",
+      "r": "most words add -s: jeeps, beeps",
+      "f": "sheep"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "say: a robot is learning English. it says: two {w}",
+   "ask": "ask: how did the robot come to that? which word may it have thought of? | answer: {r} | what people say: {f} | ask: how would you teach the robot without a rule? | then child makes a new clever mistake, and you find the reason",
+   "watch": [
+    {
+     "see": "finds the rule behind the mistake",
+     "means": "may see that such forms are thought out",
+     "next": "ask: did you say such words when you were small?"
+    },
+    {
+     "see": "only says the right form",
+     "means": "knows it by ear",
+     "next": "ask: but why did the robot not say something quite wild?"
+    },
+    {
+     "see": "finds another reason that works",
+     "means": "fine: there can be two",
+     "next": "ask: which other words would it get wrong then?"
+    },
+    {
+     "see": "says the wrong form too",
+     "means": "the main rule is strong; that passes with hearing and reading",
+     "next": "put the right one into a silly rhyme"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "two-in-the-dictionary",
+   "can": "look",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "cactus",
+      "a": "cactuses or cacti"
+     },
+     {
+      "w": "octopus",
+      "a": "octopuses; octopi is common too; octopodes is rare"
+     },
+     {
+      "w": "fish",
+      "a": "fish mostly; fishes for different kinds"
+     },
+     {
+      "w": "hoof",
+      "a": "hooves or hoofs"
+     },
+     {
+      "w": "dwarf",
+      "a": "dwarfs or dwarves"
+     }
+    ]
+   },
+   "materials": "a dictionary, a printed one or one online that a grown-up opens",
+   "setup": "write: one {w}, two ...",
+   "ask": "child guesses first and says why | then looks it up | what you may find: {a} | ask: if two are right, which will you use? will you stay with it in one text? | child finds a word where the dictionary surprises you",
+   "watch": [
+    {
+     "see": "finds two forms and is not troubled",
+     "means": "may see that a dictionary tells what people use",
+     "next": "ask: which one did you hear more?"
+    },
+    {
+     "see": "wants to know which is really right",
+     "means": "both, if the dictionary gives both",
+     "next": "pick one and keep to it in one text"
+    },
+    {
+     "see": "dictionaries differ",
+     "means": "they do at times",
+     "next": "write down which one said what"
+    },
+    {
+     "see": "cannot find the plural",
+     "means": "many leave it out when it is the main rule",
+     "next": "so nothing given mostly means: add -s or -es"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "the-silly-pairs",
+   "can": "play",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "goose",
+      "b": "moose"
+     },
+     {
+      "a": "mouse",
+      "b": "house"
+     },
+     {
+      "a": "foot",
+      "b": "boot"
+     },
+     {
+      "a": "tooth",
+      "b": "booth"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write: one {a}, one {b}",
+   "ask": "child writes two lines that rhyme, or two lines of nonsense, with more than one of both | first with the right forms, then with the wrong ones on purpose | read both to somebody and let them find the wrong ones",
+   "watch": [
+    {
+     "see": "keeps right and wrong apart and enjoys it",
+     "means": "may hold the forms well",
+     "next": "try man and fan, sheep and jeep"
+    },
+    {
+     "see": "mixes them up on the way",
+     "means": "the wrong ones stick too",
+     "next": "end with the right one, said aloud three times"
+    },
+    {
+     "see": "the lines do not rhyme",
+     "means": "no matter",
+     "next": "nonsense is enough"
+    },
+    {
+     "see": "would rather draw it",
+     "means": "fine",
+     "next": "write the words under the picture"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "fish in the sorting game": "fishes is right too, for kinds of fish",
+  "data, criteria, phenomena": "for older learners; named in the lesson",
+  "computer mouse": "people say mice and mouses"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/English_plurals",
+  "https://www.cambridge.org/core/journals/journal-of-child-language/article/childrens-overregularization-of-english-plurals-a-quantitative-analysis/5A9691188483BF84874D19237989D110"
+ ],
+ "lines": {
+  "way": "how does this word go when there are two?",
+  "way.s": "it takes the main rule, like most words",
+  "way.v": "the sound in the middle changes and no s is added: foot, feet; man, men; mouse, mice",
+  "way.z": "one or two, the word is the same; the number tells",
+  "way.f": "like leaf, leaves and knife, knives",
+  "fit.feet": "what goes in the gap in school English?",
+  "fit.feet.why": "one foot, two feet; feet is more than one already",
+  "fit.children": "what goes in the gap in school English?",
+  "fit.children.why": "one child, two children; no s is added",
+  "fit.coats": "what goes in the gap in school English?",
+  "fit.coats.why": "here the s with its apostrophe tells whose coats; it does not count the children",
+  "fit.mice": "what goes in the gap in school English?",
+  "fit.mice.why": "one mouse, two mice",
+  "fit.geese": "what goes in the gap in school English?",
+  "fit.geese.why": "one goose, two geese",
+  "fit.moose": "what goes in the gap in school English?",
+  "fit.moose.why": "moose does not go like goose: one moose, two moose",
+  "fit.sheep": "what goes in the gap in school English?",
+  "fit.sheep.why": "ten of them: the word stays the same, and the verb shows that there are many",
+  "fit.deer": "what goes in the gap in school English?",
+  "fit.deer.why": "a and this tell that there is one",
+  "fit.oxen": "what goes in the gap in school English?",
+  "fit.oxen.why": "one ox, two oxen, as in child, children",
+  "fit.houses": "what goes in the gap in school English?",
+  "fit.houses.why": "house does not go like mouse: it adds an s",
+  "fit.loaves": "what goes in the gap in school English?",
+  "fit.loaves.why": "one loaf, two loaves, like leaf and leaves",
+  "fit.women": "what goes in the gap in school English?",
+  "fit.women.why": "one woman, two women; the vowel changes, and you hear it in the first part too",
+  "fit.teeth": "what goes in the gap in school English?",
+  "fit.teeth.why": "one tooth, two teeth"
+ }
+}

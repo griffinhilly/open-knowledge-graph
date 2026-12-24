@@ -29,34 +29,46 @@ status: validated
 Partitioning means dividing a shape into equal parts, where each part has the same area. Rectangles and circles can be partitioned into halves, thirds, fourths, sixths, and eighths. Each part is named by its fraction (one-sixth, one-eighth). Students practice drawing partition lines and shading specified fractions of the shape.
 
 ## How It's Best Learned
-Use folding and cutting activities — fold paper rectangles and circles into equal parts. Comparing shapes partitioned into different numbers of parts reinforces that more parts means smaller parts.
+1. Get thin paper, a pencil, a round plate or lid to trace, and blunt scissors. Use the scissors sitting down.
+2. Fold a strip in half, then in half again. Open it. You have 4 equal parts.
+3. Before each new fold, say how many parts there will be.
+4. Fold another strip into thirds, then in half. You get 3 × 2 = 6 parts, and each is 1/6.
+5. Trace a circle and cut it out. Fold it in half twice to find the center.
+6. Write 12, 3, 6 and 9 where the folds end, then the other clock numbers between them. Lines from the center to 12, 4 and 8 make thirds.
+7. Cut the parts out and lay them on each other. Do they fit?
+8. Cut a rectangle both ways from corner to corner. The four triangles look different in pairs. Cut each in half, from the point where the two cuts crossed straight to the middle of the outer edge. Flip a bit over if needed. All eight bits fit on each other, so all four were equal.
+
+If you get stuck, fold before you draw. For thirds, roll the strip loosely into three layers, then press.
 
 ## Common Misconceptions
-- Students may draw unequal parts and still name them as fractions. Emphasize that equal area is required.
-- Partitioning a circle into thirds is harder to draw than halves or fourths; students may not space the sections evenly.
+- You may count the parts and not look at their size. Lay one on another. Three unequal parts are not thirds.
+- You may think equal parts must look alike. Cut one up and lay the bits on the other. The same amount is what counts.
+- You may cut a circle into thirds with two upright lines. The middle part is then larger. Draw from the center.
+- You may cut once more and add. Thirds cut in two are sixths, 3 × 2, not fifths.
+- You may think more parts are larger parts. Put 1/4 and 1/8 of the same strip side by side.
 
 ## Questions
 
 ```yaml
-- question: "A rectangle is divided into 4 parts — two large triangles and two small triangles. A student labels each part 'one-fourth.' Is this correct?"
+- question: "A square is cut in half. Then one half is cut in half again. Now there are 3 parts. Lee calls each part one-third. Is that right?"
   type: multiple-choice
   options:
-    - "Yes, because there are 4 parts total"
-    - "No, because the parts are different shapes"
-    - "No, because the parts are not equal in area and therefore cannot be called fourths"
-    - "Yes, because fractions only require counting the number of parts"
+    - "Yes, because there are 3 parts"
+    - "No, because a square cannot be cut into thirds"
+    - "No, because the parts are not equal in size"
+    - "Yes, because only the number of parts counts"
   answer: 2
-  explanation: "One-fourth means each part is exactly 1/4 of the whole area. If some parts are larger and others are smaller, they cannot all be 1/4 — the fraction name does not apply. Equal area is the requirement, not equal count or equal shape. This is why partitioning specifically means dividing into equal-area parts."
+  explanation: "The uncut half is as large as the two small parts together. The parts are one half and two fourths. Thirds must all cover the same amount. Parts may look different, but they must be equally large."
 
-- question: "A square and a circle are the same size. The square is divided into 4 equal parts and the circle is divided into 6 equal parts. Which shape has smaller individual pieces?"
+- question: "Two paper squares are the same size. One is cut into 4 equal parts, the other into 6 equal parts. Which one has the smaller parts?"
   type: multiple-choice
   options:
-    - "The square, because squares have more area"
-    - "The circle, because it is divided into more pieces"
-    - "They are the same size since both shapes are equal"
-    - "The square, because fourths are bigger than sixths"
+    - "The one cut into 4, because 4 is less than 6"
+    - "The one cut into 6, because it is shared among more parts"
+    - "Both are the same, because the two squares are the same size"
+    - "You cannot tell without a ruler"
   answer: 1
-  explanation: "When the whole is the same size, more equal pieces means each piece is smaller. The circle divided into 6 equal pieces produces sixths (each 1/6 of the total). The square divided into 4 equal pieces produces fourths (each 1/4 of the total). Since 1/6 < 1/4, the circle's pieces are smaller. The pattern: more parts always means smaller parts, when the whole stays the same."
+  explanation: "The wholes are the same. More equal parts means smaller parts, so 1/6 is less than 1/4."
 
 - question: "When a rectangle is partitioned into 8 equal columns, each column represents one-eighth of the rectangle."
   type: true-false
@@ -66,7 +78,7 @@ Use folding and cutting activities — fold paper rectangles and circles into eq
 - question: "Two parts of a shape cannot be equal if they look different from each other."
   type: true-false
   answer: false
-  explanation: "This is the key misconception about equal parts. 'Equal' means equal in area — not equal in appearance. For example, a square can be cut diagonally into two right triangles that look different from the horizontal-cut rectangles you might expect, yet both triangles have exactly the same area (half the square). Equal parts must cover the same amount, but their shape can differ."
+  explanation: "False. Equal means covering the same amount. Cut a square in half. Cut one half into two strips and the other half into two squares. All four parts are fourths of the square, though strips and squares look different."
 
 - question: "Why is it not enough to just count the number of parts when naming a fraction? What else must be true?"
   type: short-answer
@@ -76,10 +88,16 @@ Use folding and cutting activities — fold paper rectangles and circles into eq
 
 ## Explainer
 
-You already know about halves, quarters, and thirds as fraction names from your prerequisites. **Partitioning** is the geometric side of the same idea: when you draw lines to divide a shape into equal parts, each part represents one fraction of the whole. The critical word is *equal* — if the parts have different sizes, they can't be named as unit fractions of the whole.
+Equal parts of a shape cover the same amount. When all the parts are equal, you can give them a name.
 
-When you partition a rectangle into 4 equal parts, each part is one-fourth (1/4) of the whole rectangle. You could draw the lines vertically (4 tall columns), horizontally (4 wide rows), or in an L-shape — as long as all 4 parts have the same area, each one is still 1/4. This shows something important: the shape of each part doesn't have to look identical, but the area must be the same. This surprises many students who think "equal" means "same shape."
+The name tells how many equal parts fill the whole. 3 thirds fill it, or 4 fourths, 6 sixths or 8 eighths. One of them is 1/3, 1/4, 1/6 or 1/8.
 
-As you partition into more parts, each part gets smaller. Sixths are smaller than fourths, which are smaller than thirds. The bigger the denominator, the more pieces the whole has been divided into, and therefore the smaller each piece. A rectangle cut into 8 equal columns gives eighths — each one is only 1/8 of the total area, visibly smaller than the 1/4 columns you'd get from cutting it into four. You can see this comparison directly by drawing both side by side.
+Counting the parts is not enough. A square may be cut into one half and two fourths. That makes three parts, but they are not thirds.
 
-Partitioning is the foundation for everything you'll do with fractions later. When you add fractions, you need both to be parts of the same whole divided into the same number of equal parts — that's what finding a common denominator is. When you compare fractions, you're asking which partition produces bigger pieces. Every fraction concept builds on the simple act of dividing a shape into equal parts and naming each piece. Getting this geometric picture right — especially the requirement for equal area — prevents the most common fraction errors.
+Equal parts may look different. A rectangle cut both ways from corner to corner has four equal parts. So do some squares cut into strips and small squares. To test them, lay one part on another, or cut up a part and fit the bits on the other.
+
+With a circle, cut from the center. For thirds, cut to the clock numbers 12, 4 and 8. For sixths, cut to 12, 2, 4, 6, 8 and 10. Upright lines, evenly spaced, make equal parts of a rectangle. They do not make equal parts of a circle.
+
+You can cut parts again. Cut a shape into halves, then cut each half into 3. You get 2 × 3 = 6 parts. What if you cut only one half into 3? Each small piece is still 1/6 of the whole. Think how many of them would fill all of it.
+
+More equal parts of the same whole means smaller parts.

@@ -1,0 +1,159 @@
+{
+ "title": "Four kinds of sentences",
+ "intro": "Your child is learning to tell a statement, a question, a command and an exclamation by the way each is built. What the speaker wants can differ from the build.",
+ "errors": {
+  "question-word-means-question": {
+   "means": "Your child may be going by the word.",
+   "next": "Ask, \"Does the speaker wait for an answer? Is the order that of a question?\""
+  },
+  "wrong-group": {
+   "means": "Your child may be guessing, or the groups may not be clear yet.",
+   "next": "Do two together and say the reason aloud each time."
+  },
+  "what-how-means-question": {
+   "means": "What and how do two jobs.",
+   "next": "Look at the order. How cold is this lake asks, and how cold this lake is exclaims."
+  },
+  "command-not-seen": {
+   "means": "Your child may hear only the feeling.",
+   "next": "Ask, \"Is somebody told to do something?\""
+  },
+  "takes-the-words-only": {
+   "means": "The words do say that.",
+   "next": "Ask, \"What does the speaker hope for?\""
+  },
+  "hears-an-order": {
+   "means": "The build is that of a command.",
+   "next": "Ask, \"Who gains from it?\""
+  },
+  "first-word-means-exclamation": {
+   "means": "Your child may be going by the first word.",
+   "next": "Read on to the end. What she said is only what the sentence is about. Then we are told that it was true."
+  }
+ },
+ "tasks": {
+  "four-kinds-no-marks": {
+   "title": "Four kinds, no marks",
+   "about": "This checks whether your child can tell the four kinds of sentence by their build, without marks."
+  },
+  "what-is-wanted": {
+   "title": "What is wanted?",
+   "about": "This checks whether your child can tell what the speaker is doing with a sentence."
+  },
+  "one-idea-four-ways": {
+   "title": "One idea, four ways",
+   "materials": "Paper cut into slips and a pencil.",
+   "setup": "Give your child the idea: {i}.",
+   "say": "Say, \"Make four sentences about it. One tells, one asks, one says what to do, and one begins with what or how.\" For example: {ex} Your child writes each on a slip without its mark. Mix the slips and let somebody sort them. Ask, \"Which words moved?\"",
+   "watch": [
+    {
+     "see": "Makes all four, and others can sort them.",
+     "means": "Your child may have the four builds.",
+     "next": "Try a sad idea, and then a silly one."
+    },
+    {
+     "see": "Writes \"We love the drum!\" for the last one.",
+     "means": "That is a statement with feeling. Some school books call it exclamatory.",
+     "next": "Ask, \"Can you begin with what or how too?\""
+    },
+    {
+     "see": "Asks with the voice only: The drum is loud?",
+     "means": "People do that.",
+     "next": "Ask, \"How would you ask it so that one sees it without a voice?\""
+    },
+    {
+     "see": "Is stuck with the command.",
+     "means": "Your child may not see whom one could tell to do something.",
+     "next": "Ask, \"What should somebody do about the drum?\""
+    }
+   ],
+   "values": {
+    "the drum is loud; is the drum loud?; play the drum softly; how loud the drum is!": "The drum is loud. Is the drum loud? Play the drum softly. How loud the drum is!",
+    "the tree is tall; how tall is the tree?; look at the tree; what a tall tree that is!": "The tree is tall. How tall is the tree? Look at the tree. What a tall tree that is!",
+    "the soup is cold; why is the soup cold?; warm up the soup, please; how cold the soup is!": "The soup is cold. Why is the soup cold? Warm up the soup, please. How cold the soup is!",
+    "the bus is slow; is the bus always so slow?; take another bus; what a slow bus this is!": "The bus is slow. Is the bus always so slow? Take another bus. What a slow bus this is!"
+   }
+  },
+  "answer-the-robot": {
+   "title": "Answer the robot",
+   "materials": "You need nothing.",
+   "setup": "Play it. A person says: \"{h}\" The robot answers: \"{r}\"",
+   "say": "Ask, \"What did the robot get right? What did it miss?\" What was meant: {m}. Your child explains to the robot what people do with such sentences. Then your child plays the robot, and you must find words that even a robot cannot get wrong.",
+   "watch": [
+    {
+     "see": "Tells the build from the wish behind it.",
+     "means": "Your child may see both layers.",
+     "next": "Ask, \"Why do people not just say it straight?\""
+    },
+    {
+     "see": "Sides with the robot.",
+     "means": "The words do say that.",
+     "next": "Ask, \"Is the person content with the answer?\""
+    },
+    {
+     "see": "Says that such talk is polite.",
+     "means": "It often is, and it differs from family to family.",
+     "next": "Ask, \"When is it better to say it straight?\" One time is when there is danger."
+    },
+    {
+     "see": "Takes words literally in daily life too.",
+     "means": "Some people do. Plain words help them.",
+     "next": "Agree on plain words between you."
+    }
+   ]
+  },
+  "count-the-kinds": {
+   "title": "Count the kinds",
+   "materials": "Two texts, paper and a pencil.",
+   "setup": "Take {a}, and {b}.",
+   "say": "Say, \"First guess which kind will come up most in each.\" Then your child marks ten sentences in each text and counts the ones that tell, ask, command, or begin with what or how. Ask, \"Why does this text need so many of that kind?\" Then swap one sentence for another kind, read it again and ask, \"What happens?\"",
+   "watch": [
+    {
+     "see": "Explains the count by what the text is for.",
+     "means": "Your child may read like a writer.",
+     "next": "Ask, \"What would a sign use?\""
+    },
+    {
+     "see": "Finds sentences that fit nowhere, such as \"Ouch!\" or \"Not me.\"",
+     "means": "These are pieces, and they are common in talk.",
+     "next": "Give them a box of their own."
+    },
+    {
+     "see": "Counts one differently from you.",
+     "means": "Some can be read both ways.",
+     "next": "Each of you says what you went by."
+    },
+    {
+     "see": "Finds hardly any with what or how.",
+     "means": "They are rare in print.",
+     "next": "Look in a play or a comic."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "kind": "What kind of sentence is this? The end mark is left out. Tap one. Then tap the check mark.",
+  "kind.s": "It tells something, and who or what it is about comes before the verb.",
+  "kind.q": "It waits for an answer. The verb or a helper such as is, did or can comes before the subject, or who or what is the subject.",
+  "kind.c": "It tells somebody to do something. It begins with the plain verb, perhaps with please or do not in front.",
+  "kind.e": "It begins with what or how, and then the subject comes before its verb. We say that day was, not was that day.",
+  "want.salt": "What is the speaker doing? Tap one. Then tap the check mark.",
+  "want.salt.why": "It is built as a question, and it works as a friendly request.",
+  "want.door": "What is the speaker doing? Tap one. Then tap the check mark.",
+  "want.door.why": "It is built as a statement, and it works as a hint.",
+  "want.late": "What is the speaker doing? Tap one. Then tap the check mark.",
+  "want.late.why": "It is built as a question, but the speaker knows the time.",
+  "want.socks": "What is the speaker doing? Tap one. Then tap the check mark.",
+  "want.socks.why": "It is built as a question, and it works as a statement. No answer is needed.",
+  "want.soup": "What is the speaker doing? Tap one. Then tap the check mark.",
+  "want.soup.why": "It is built as a command, and it works as an offer. You may say no, thank you.",
+  "want.well": "What is the speaker doing? Tap one. Then tap the check mark.",
+  "want.well.why": "It is built as a command, and it works as a wish.",
+  "want.water": "What is the speaker doing? Tap one. Then tap the check mark.",
+  "want.water.why": "It is built as a statement, and it works as a request.",
+  "want.ate": "What is the speaker doing? Tap one. Then tap the check mark.",
+  "want.ate.why": "The order is that of a statement. The voice and the mark make it a question.",
+  "want.game": "What is the speaker doing? Tap one. Then tap the check mark.",
+  "want.game.why": "It is built as a question, and it works as an invitation."
+ }
+}

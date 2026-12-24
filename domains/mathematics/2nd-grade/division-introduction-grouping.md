@@ -24,12 +24,22 @@ status: validated
 Division by grouping answers: 'How many groups of this size can I make?' For example, 12 ÷ 4 asks 'How many groups of 4 are in 12?' The answer is 3 groups. This is the inverse of multiplication: 3 × 4 = 12, so 12 ÷ 4 = 3.
 
 ## How It's Best Learned
-Make equal-sized groups until all objects are used, counting how many groups were made. Use arrays rotated to show grouping. Emphasize the connection to multiplication.
+1. Give your child 12 small things. Your child takes 4 away and lays them aside, again and again, until none are left. How often? 3 times.
+2. Do the same on a line from 0 to 12. Your child stands a finger on 12 and hops back by 4 until it is on 0. Count the hops.
+3. Write it: 12 → 8 → 4 → 0, and 12 ÷ 4 = 3.
+4. Guess first, then hop: 24 back by 3, then by 6. The hops are twice as long and half as many: 8 and 4.
+5. Find the slip: 24 → 18 → 12 → 6 → 0, so 24 ÷ 6 = 5. The numbers were counted, not the hops. It is 4.
+6. Try the quick way: ? × 6 = 24. A times fact tells the answer.
+7. If your child is stuck, draw each hop as an arc and number the arcs.
+
+Small pieces are a choking risk for a child under 3 or one who mouths things. Count them out and back in.
 
 ## Common Misconceptions
-- Confusing the grouping model with the sharing model.
-- Miscounting the number of groups created.
-- Not recognizing that division undoes multiplication.
+- Your child counts the numbers, not the hops, so the answer is one too many. Put a finger on each arrow.
+- Your child stops one hop early, with the last group still there. Ask, "Is anything left?"
+- Your child takes the group away one time and stops. Say that 12 ÷ 4 is not 12 − 4, and go on until nothing is left.
+- Your child gives the size of the group as the answer: 12 ÷ 4 = 4. Ask how often you took 4 away.
+- The hops are of different length. Say that each hop must take the same amount.
 
 ## Questions
 
@@ -74,7 +84,7 @@ Make equal-sized groups until all objects are used, counting how many groups wer
 
 You've learned that multiplication is repeated addition: 3 × 4 means "three groups of four," which equals 12. Division using the **grouping model** asks the reverse question: if you have 12 objects and want groups of 4, how many groups can you make? It's the same relationship, just run backwards — you start with the total and the group size, and find out how many groups fit.
 
-Imagine you have 12 tiles and you want to make rows of 4. You lay out one row of 4, then a second, then a third — and you've used all 12 tiles in exactly 3 rows. You just showed that 12 ÷ 4 = 3. This is also called the **repeated subtraction** model: each time you subtract a group of 4 from your pile (12 → 8 → 4 → 0), you count one more group. When nothing remains, the count of groups is your quotient.
+Imagine you have 12 tiles and you want to make rows of 4. You lay out one row of 4, then a second, then a third — and you've used all 12 tiles in exactly 3 rows. You just showed that 12 ÷ 4 = 3. This is also called the **repeated subtraction** model: each arrow in 12 → 8 → 4 → 0 takes one group of 4 away. Count the arrows, not the numbers: 3 arrows, 3 groups. When nothing remains, the count of groups is your quotient.
 
 This grouping model is different from the **sharing model**, where you distribute objects one at a time into a fixed number of groups. In sharing, you know how many groups you want; in grouping, you know how big each group is. Both are valid division — they just answer different questions. Here you're asking "how many groups of this size?" rather than "how many in each group?"
 

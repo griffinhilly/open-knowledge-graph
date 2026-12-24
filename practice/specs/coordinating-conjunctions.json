@@ -1,0 +1,537 @@
+{
+ "topic": "coordinating-conjunctions",
+ "understand": {
+  "what": "and, but, or, so, yet, for, nor join two things of the same rank: two words, two groups of words, or two whole sentences",
+  "fan": "the first letters make FANBOYS: for, and, nor, but, or, yet, so",
+  "mean": "each says how the two belong together: and adds; but and yet turn the other way, yet with surprise; or gives a choice; so tells what came of it; for gives the reason; nor adds one more no",
+  "comma": "school rule: a comma before the joining word when a whole sentence stands on each side; none when it joins only words or parts",
+  "who": "read both sides alone: a comma only when each side has its own who or what with its verb; Ana and her two cousins ran home: the second side could stand, Ana could not",
+  "start": "a sentence may begin with and, but or so; good writers do it; some teachers and some formal texts avoid it"
+ },
+ "can": {
+  "word": {
+   "claim": "recognize",
+   "does": "chooses the joining word that fits the meaning"
+  },
+  "comma": {
+   "claim": "recognize",
+   "does": "tells a joined pair of sentences from a joined pair of parts"
+  },
+  "ends": {
+   "claim": "produce",
+   "does": "ends one beginning in three ways with three joining words"
+  },
+  "hint": {
+   "claim": "explain",
+   "does": "tells what and, but and so make the listener think"
+  }
+ },
+ "errors": {
+  "does-not-follow": {
+   "looks": "takes a word that does not show how the two belong together",
+   "suggests": "may be guessing",
+   "next": "say both sentences alone, then ask: does the second add, turn, choose or follow?"
+  },
+  "loses-the-choice": {
+   "looks": "uses and or but where only one of the two is possible",
+   "suggests": "may hear a list",
+   "next": "ask: can both be had?"
+  },
+  "loses-the-second-no": {
+   "looks": "does not choose nor after a no",
+   "suggests": "nor is rare in talk",
+   "next": "say both as whole sentences: she did not call; she did not write"
+  },
+  "result-for-reason": {
+   "looks": "takes so for for, or the other way round",
+   "suggests": "may know that one makes the other happen, but not which",
+   "next": "ask: which came first?"
+  },
+  "loses-the-turn": {
+   "looks": "uses so or and where the second part goes against what you expect",
+   "suggests": "may not feel the turn",
+   "next": "ask: did you expect that?"
+  },
+  "overlooks-the-second-sentence": {
+   "looks": "sees no need for a comma between two sentences",
+   "suggests": "may not see the new who or what after the joining word",
+   "next": "ask: who does the second thing? is that named again?"
+  },
+  "comma-before-every-one": {
+   "looks": "puts a comma before each joining word",
+   "suggests": "may have learned: comma before and",
+   "next": "read each side alone, before and after: is each one a sentence?"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "do two together and say the reason aloud each time"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-one-joins",
+   "can": "word",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "join",
+    "items": [
+     {
+      "id": "rain",
+      "show": "We had no umbrella, ___ we ran home in the rain and got very wet.",
+      "a": "so",
+      "no": {
+       "or": "does-not-follow",
+       "nor": "does-not-follow"
+      }
+     },
+     {
+      "id": "juice",
+      "show": "You may have only one. Do you want tea ___ juice?",
+      "a": "or",
+      "no": {
+       "and": "loses-the-choice",
+       "but": "loses-the-choice"
+      }
+     },
+     {
+      "id": "call",
+      "show": "She did not call, ___ did she write.",
+      "a": "nor",
+      "no": {
+       "and": "loses-the-second-no",
+       "but": "loses-the-second-no"
+      }
+     },
+     {
+      "id": "ill",
+      "show": "He stayed in bed, ___ he was ill.",
+      "a": "for",
+      "no": {
+       "so": "result-for-reason",
+       "yet": "does-not-follow"
+      }
+     },
+     {
+      "id": "line",
+      "show": "She practiced for weeks, ___ she forgot the first line. What a surprise!",
+      "a": "yet",
+      "no": {
+       "so": "loses-the-turn",
+       "or": "does-not-follow"
+      }
+     },
+     {
+      "id": "bag",
+      "show": "The bag is small ___ heavy. I did not expect that.",
+      "a": "but",
+      "no": {
+       "so": "loses-the-turn",
+       "or": "does-not-follow"
+      }
+     },
+     {
+      "id": "bread",
+      "show": "We packed bread ___ cheese. Then we ate both.",
+      "a": "and",
+      "no": {
+       "or": "loses-the-choice",
+       "but": "does-not-follow"
+      }
+     },
+     {
+      "id": "bridge",
+      "show": "The bridge was closed, ___ we had to take the boat.",
+      "a": "so",
+      "no": {
+       "for": "result-for-reason",
+       "or": "does-not-follow"
+      }
+     },
+     {
+      "id": "hurry",
+      "show": "Hurry, ___ we will miss the bus!",
+      "a": "or",
+      "no": {
+       "and": "loses-the-choice",
+       "yet": "does-not-follow"
+      }
+     },
+     {
+      "id": "soup",
+      "show": "I like most soups, ___ I cannot stand this one.",
+      "a": "but",
+      "no": {
+       "so": "loses-the-turn",
+       "nor": "does-not-follow"
+      }
+     },
+     {
+      "id": "fish",
+      "show": "I do not eat fish, ___ do I eat meat.",
+      "a": "nor",
+      "no": {
+       "but": "loses-the-second-no",
+       "or": "loses-the-second-no"
+      }
+     },
+     {
+      "id": "lamp",
+      "show": "We lit a lamp, ___ it was getting dark.",
+      "a": "for",
+      "no": {
+       "so": "result-for-reason",
+       "or": "does-not-follow"
+      }
+     },
+     {
+      "id": "both",
+      "show": "Ana ___ her brother carried the sofa together.",
+      "a": "and",
+      "no": {
+       "or": "loses-the-choice",
+       "but": "does-not-follow"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "comma-or-none",
+   "can": "comma",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "comma",
+    "groups": {
+     "c": "yes, a comma",
+     "n": "no comma"
+    },
+    "items": [
+     {
+      "t": "The dog barked all night AND nobody could sleep.",
+      "g": "c",
+      "e": {
+       "n": "overlooks-the-second-sentence"
+      }
+     },
+     {
+      "t": "We looked everywhere BUT the keys were gone.",
+      "g": "c",
+      "e": {
+       "n": "overlooks-the-second-sentence"
+      }
+     },
+     {
+      "t": "You can take the bus OR my uncle can drive you.",
+      "g": "c",
+      "e": {
+       "n": "overlooks-the-second-sentence"
+      }
+     },
+     {
+      "t": "It rained all morning SO the game was called off.",
+      "g": "c",
+      "e": {
+       "n": "overlooks-the-second-sentence"
+      }
+     },
+     {
+      "t": "She practiced every day YET she lost the race.",
+      "g": "c",
+      "e": {
+       "n": "overlooks-the-second-sentence"
+      }
+     },
+     {
+      "t": "The bread is old BUT the soup is fresh.",
+      "g": "c",
+      "e": {
+       "n": "overlooks-the-second-sentence"
+      }
+     },
+     {
+      "t": "My brother cooks AND I wash the dishes.",
+      "g": "c",
+      "e": {
+       "n": "overlooks-the-second-sentence"
+      }
+     },
+     {
+      "t": "The cat ran out AND the door fell shut.",
+      "g": "c",
+      "e": {
+       "n": "overlooks-the-second-sentence"
+      }
+     },
+     {
+      "t": "The shop is small BUT it has good bread.",
+      "g": "c",
+      "e": {
+       "n": "overlooks-the-second-sentence"
+      }
+     },
+     {
+      "t": "We came early SO we sat on the steps.",
+      "g": "c",
+      "e": {
+       "n": "overlooks-the-second-sentence"
+      }
+     },
+     {
+      "t": "The dog barked all night AND ran in circles.",
+      "g": "n",
+      "e": {
+       "c": "comma-before-every-one"
+      }
+     },
+     {
+      "t": "The stone was small BUT much too heavy for me.",
+      "g": "n",
+      "e": {
+       "c": "comma-before-every-one"
+      }
+     },
+     {
+      "t": "You can take the early bus OR the slow night train.",
+      "g": "n",
+      "e": {
+       "c": "comma-before-every-one"
+      }
+     },
+     {
+      "t": "She lost the first race AND won the second one.",
+      "g": "n",
+      "e": {
+       "c": "comma-before-every-one"
+      }
+     },
+     {
+      "t": "The path was steep YET easy to walk.",
+      "g": "n",
+      "e": {
+       "c": "comma-before-every-one"
+      }
+     },
+     {
+      "t": "The bread is old BUT still very good with soup.",
+      "g": "n",
+      "e": {
+       "c": "comma-before-every-one"
+      }
+     },
+     {
+      "t": "My brother cooks AND washes the dishes.",
+      "g": "n",
+      "e": {
+       "c": "comma-before-every-one"
+      }
+     },
+     {
+      "t": "The cat ran out AND hid under the old car.",
+      "g": "n",
+      "e": {
+       "c": "comma-before-every-one"
+      }
+     },
+     {
+      "t": "We need two loaves AND a big pot of soup.",
+      "g": "n",
+      "e": {
+       "c": "comma-before-every-one"
+      }
+     },
+     {
+      "t": "Ana AND her two cousins ran home.",
+      "g": "n",
+      "e": {
+       "c": "comma-before-every-one"
+      },
+      "w": "names"
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-ends",
+   "can": "ends",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "b": "I was hungry",
+      "so": "so I made soup",
+      "but": "but the bread was gone",
+      "or": "and my feet hurt",
+      "w": "and"
+     },
+     {
+      "b": "The gate was open",
+      "so": "so the goats got out",
+      "but": "but nobody went in",
+      "or": "and the lamp was on",
+      "w": "and"
+     },
+     {
+      "b": "We can walk there",
+      "so": "so we do not need the bus",
+      "but": "but it takes an hour",
+      "or": "or we can take the boat",
+      "w": "or"
+     },
+     {
+      "b": "The robot has one wheel",
+      "so": "so it falls over",
+      "but": "but it is very fast",
+      "or": "and it has no arms",
+      "w": "and"
+     }
+    ]
+   },
+   "materials": "none; paper if you like",
+   "setup": "say: {b}",
+   "ask": "child ends it with so, then with but, then with {w} | for example: {so} | {but} | {or} | ask: what did each small word promise the listener? | then child gives you a beginning and picks your word",
+   "watch": [
+    {
+     "see": "ends all three so that the word fits",
+     "means": "may feel what each word promises",
+     "next": "try yet, and for in the sense of because"
+    },
+    {
+     "see": "says nearly the same after so and but",
+     "means": "may join without thinking of how",
+     "next": "ask: did you expect that? then but; did it come from the first part? then so"
+    },
+    {
+     "see": "begins the end with because",
+     "means": "gives the reason, a good thought",
+     "next": "ask: what came of it? that is so"
+    },
+    {
+     "see": "tells a long story with and, and, and",
+     "means": "many people talk like that",
+     "next": "ask: where could so or but tell more?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "one-small-word",
+   "can": "hint",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "He is quiet",
+      "b": "he has many friends",
+      "n": "but hints that quiet people mostly have few friends; that is not so"
+     },
+     {
+      "a": "The soup is hot",
+      "b": "it is good",
+      "n": "but hints that hot soup is seldom good, or that you should be careful"
+     },
+     {
+      "a": "She is seven",
+      "b": "she plays chess",
+      "n": "but or yet hints that a seven-year-old mostly cannot; many can"
+     },
+     {
+      "a": "It is an old bike",
+      "b": "it is fast",
+      "n": "but hints that old bikes are slow"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "say twice, with and and with but: {a}, and {b} | {a}, but {b}",
+   "ask": "ask: what does the one who says but seem to think? | one answer: {n} | ask: is that thought fair? | then try so in the same place: what does it claim now? | child makes a pair of their own",
+   "watch": [
+    {
+     "see": "finds the hidden thought",
+     "means": "may hear more than the words say",
+     "next": "listen for a but in an advertisement"
+    },
+    {
+     "see": "says that both mean the same",
+     "means": "the facts are the same; the hint is not",
+     "next": "ask: which one sounds surprised?"
+    },
+    {
+     "see": "agrees with the hint",
+     "means": "many people think so",
+     "next": "ask: do you know somebody who is different?"
+    },
+    {
+     "see": "turns the two parts round",
+     "means": "a fine test: the end sounds stronger",
+     "next": "say both: which half stays in your ear?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "comma before the last and in a list": "schools differ",
+  "two very short sentences": "the comma is often left out there",
+  "so that": "another kind of joining word",
+  "starting with and": "prepositions-and-conjunctions has a card on it"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Conjunction_(grammar)",
+  "https://en.wikipedia.org/wiki/Independent_clause"
+ ],
+ "lines": {
+  "join.rain": "which word fits?",
+  "join.rain.why": "no umbrella came first, and that is why we ran: so tells what came of it",
+  "join.juice": "which word fits?",
+  "join.juice.why": "only one can be had: or gives a choice",
+  "join.call": "which word fits?",
+  "join.call.why": "she did neither: nor adds one more no",
+  "join.ill": "the second part gives the reason. which word says so?",
+  "join.ill.why": "being ill is the reason, and for gives a reason, as because does",
+  "join.line": "which word fits?",
+  "join.line.why": "you would expect the opposite: yet shows the surprise",
+  "join.bag": "which word fits?",
+  "join.bag.why": "heavy goes against what small makes you expect",
+  "join.bread": "which word fits?",
+  "join.bread.why": "they had both: and adds",
+  "join.bridge": "which word fits?",
+  "join.bridge.why": "the closed bridge came first, and the boat came of it",
+  "join.hurry": "which word fits?",
+  "join.hurry.why": "one of the two will happen: we hurry, or we miss it",
+  "join.soup": "which word fits?",
+  "join.soup.why": "the second part turns against the first",
+  "join.fish": "which word fits?",
+  "join.fish.why": "neither of the two: nor adds one more no",
+  "join.lamp": "the second part gives the reason. which word says so?",
+  "join.lamp.why": "the dark is the reason for the lamp, and for gives a reason",
+  "join.both": "which word fits?",
+  "join.both.why": "together means that both did it: and adds",
+  "comma": "by the school rule, does a comma go in front of the word in capitals?",
+  "comma.c": "a whole sentence stands on each side: the second part has its own who or what and its own verb",
+  "comma.n": "what follows could not stand alone: nobody new is named with a verb",
+  "comma.names": "and joins two names here: Ana alone is no sentence, so there are not two sentences"
+ }
+}

@@ -1,0 +1,123 @@
+{
+ "title": "Division: what the answer counts",
+ "intro": "Your child is learning that one division can ask how many groups, or how many are in each. The answer needs a word after the number.",
+ "errors": {
+  "takes-it-for-the-total": {
+   "means": "Your child may not have the three numbers apart.",
+   "next": "Ask, \"Which number tells how many there are altogether?\""
+  },
+  "mixes-up-groups-and-size": {
+   "means": "Your child may read the numbers without what they count.",
+   "next": "Draw what the story tells: one full group, or the row of empty groups."
+  },
+  "goes-by-the-total": {
+   "means": "Your child may be leaving out the size of the groups.",
+   "next": "Draw both and count the groups."
+  },
+  "does-not-count-the-groups": {
+   "means": "Your child may have slipped, or guessed.",
+   "next": "Hop up to the amount by the size of the group, and count the hops."
+  },
+  "bigger-groups-seem-more": {
+   "means": "Your child may take a large number for \"more\".",
+   "next": "Pack 12 things in twos, then in sixes."
+  }
+ },
+ "tasks": {
+  "what-does-the-answer-count": {
+   "title": "What does it count?",
+   "about": "This checks whether your child knows what the answer of a division counts in a story."
+  },
+  "who-gets-more-groups": {
+   "title": "More groups?",
+   "about": "This checks whether your child can tell which division makes more groups."
+  },
+  "every-box-must-be-full": {
+   "title": "Every box full",
+   "materials": "24 small things of one kind, such as buttons or paper squares, and paper and a pencil.",
+   "setup": "Lay out {n} things.",
+   "say": "Say, \"These must go into boxes. Every box holds the same number and every box is full.\" Ask, \"How many can go into one box? Find all the ways and write each one with ÷. What happens with {x} in a box? What if there were {m} things?\" Answer: {a} in a box work. {x} does not work, since some are left over. With {m}, only {y} work.",
+   "watch": [
+    {
+     "see": "Finds pairs, such as {v}.",
+     "means": "Your child sees that two answers come together.",
+     "next": "Ask, \"How do you know that you have them all?\""
+    },
+    {
+     "see": "Takes boxes that are not all full.",
+     "means": "Your child may be forgetting the rule.",
+     "next": "Ask, \"Which box is not full? Does that fit the rule?\""
+    },
+    {
+     "see": "Leaves out 1 and {n}.",
+     "means": "They feel strange, and they fit.",
+     "next": "Ask, \"Could there be one single box?\""
+    },
+    {
+     "see": "Mixes up boxes and things in a box when writing it down.",
+     "means": "Your child may not know yet what the answer counts.",
+     "next": "Write a word behind each number."
+    }
+   ],
+   "safety": "Small pieces are a choking risk for a child under 3 or one who mouths things. Count them out and back in."
+  },
+  "how-many-were-there": {
+   "title": "How many were there?",
+   "materials": "Paper and a pencil.",
+   "setup": "Tell this: somebody packed {t}, {s} in each of the {b}. Now there are {k} full {b} and {r} loose {t}.",
+   "say": "Ask, \"How many {t} were there at first? How do you know?\" Your child draws it or works it out. Then ask, \"How many more {t} would fill one more?\" Then your child makes such a riddle for you. Answer: {k} × {s} = {n0}, and {r} make {n}. Then {f} more would fill one more.",
+   "watch": [
+    {
+     "see": "Works out the packed ones, then adds the loose ones.",
+     "means": "Your child may see that packing can be undone.",
+     "next": "Ask, \"Which division belongs to it?\""
+    },
+    {
+     "see": "Adds the three numbers.",
+     "means": "Your child may not see that each number counts something else.",
+     "next": "Draw one full pack and ask, \"How many are in it?\""
+    },
+    {
+     "see": "Forgets the loose ones.",
+     "means": "Your child may stop after the first step.",
+     "next": "Ask, \"Is everything counted that was there?\""
+    },
+    {
+     "see": "Counts one by one in a drawing.",
+     "means": "It is a safe way.",
+     "next": "Ask, \"Could you count by the pack?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "many": "All groups are full. Which one makes more groups? Tap one. Then tap the check mark.",
+  "many.a": "See how often the group fits. The first has more groups.",
+  "many.b": "See how often the group fits. The second has more groups.",
+  "many.same": "See how often the group fits. Both make equally many.",
+  "means.t0": "What does the 4 count? Tap one. Then tap the check mark.",
+  "means.t0.why": "The story says how many are in one group. So 4 counts boxes.",
+  "means.t1": "What does the 4 count? Tap one. Then tap the check mark.",
+  "means.t1.why": "The story says how many groups. So 4 counts pens for each person.",
+  "means.t2": "What does the 3 count? Tap one. Then tap the check mark.",
+  "means.t2.why": "The story says how many are in one group. So 3 counts shelves.",
+  "means.t3": "What does the 3 count? Tap one. Then tap the check mark.",
+  "means.t3.why": "The story says how many groups. So 3 counts books on each shelf.",
+  "means.t4": "What does the 5 count? Tap one. Then tap the check mark.",
+  "means.t4.why": "The story says how many are in one group. So 5 counts vases.",
+  "means.t5": "What does the 5 count? Tap one. Then tap the check mark.",
+  "means.t5.why": "The story says how many groups. So 5 counts flowers in each vase.",
+  "means.t6": "What does the 2 count? Tap one. Then tap the check mark.",
+  "means.t6.why": "The story says how many are in one group. So 2 counts teams.",
+  "means.t7": "What does the 2 count? Tap one. Then tap the check mark.",
+  "means.t7.why": "The story says how many groups. So 2 counts players in each team.",
+  "means.t8": "What does the 6 count? Tap one. Then tap the check mark.",
+  "means.t8.why": "The story says how many are in one group. So 6 counts songs.",
+  "means.t9": "What does the 6 count? Tap one. Then tap the check mark.",
+  "means.t9.why": "The story says how many groups. So 6 counts minutes for each song.",
+  "means.t10": "What does the 4 count? Tap one. Then tap the check mark.",
+  "means.t10.why": "The story says how many are in one group. So 4 counts weeks.",
+  "means.t11": "What does the 4 count? Tap one. Then tap the check mark.",
+  "means.t11.why": "The story says how many groups. So 4 counts tiles in each row."
+ }
+}

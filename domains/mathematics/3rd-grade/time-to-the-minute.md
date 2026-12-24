@@ -19,15 +19,25 @@ status: validated
 # Telling Time to the Minute
 
 ## Core Idea
-Students read time to the nearest minute using hour and minute hands. The hour hand points between numbers; the minute hand points to a number representing 5 minutes. Times like 3:17 and 3:47 require recognizing minutes past and before the hour.
+You can read time to the nearest minute from both hands. The hour hand tells the hour it has passed last. The minute hand tells the minutes: five for each number and one for each small mark. After half past, you can say a time in two ways: 3:47 is also 13 minutes to 4.
 
 ## How It's Best Learned
-Start from a time learners can already read, such as 3:15, then move the minute hand one tick at a time and say each time aloud: 3:16, 3:17. At first, a clock face with 5, 10, 15 and so on written outside the numbers helps; remove it once counting on from the landmarks is quick. Then name the same times as minutes past and minutes to: 3:47 is 13 minutes to 4.
+1. Get a drawn dial with small marks, and a short and a long paper hand. Lay the hands on. Small paper hands are a choking risk for a child under 3 or one who mouths things.
+2. Set 3:47 and say it: three forty-seven.
+3. Count the marks from the long hand on to the 12. There are 13. Say it: 13 minutes to 4.
+4. 47 and 13 make 60. Check this each time.
+5. Set other times after half past and say them both ways.
+6. Now plan. The bus leaves at 8:05 and it is 7:58. Go to 8:00 first: 2 minutes, then 5 more. You have 7 minutes left.
+7. Plan backward. The film begins at 4:10 and the way takes 18 minutes. When must you leave? Go 10 back to 4:00, then 8 more: 3:52.
+
+If you get stuck, draw a line with the full hour in the middle and hop to it first.
 
 ## Common Misconceptions
 - At 3:50 the hour hand is almost at the 4, so the time is 4:50. (The hour is the number the hour hand has most recently passed, so the time is still 3:50.)
 - The minute hand pointing at the 4 means 4 minutes. (Each number marks 5 minutes, so the 4 means 20 minutes.)
 - Two ticks past the 3 is 16 minutes, counting 15 as the first tick. (Start at 15 and count each tick after it: 16, 17. Two ticks past the 3 is 17 minutes.)
+- 3:47 is 13 minutes to 3. (With to you name the hour that is coming, so it is 13 minutes to 4.)
+- 3:47 is 53 minutes to 4, since 47 and 53 make 100. (An hour has 60 minutes. 47 and 13 make 60.)
 
 ## Questions
 
@@ -36,7 +46,7 @@ Start from a time learners can already read, such as 3:15, then move the minute 
   type: multiple-choice
   options:
     - "15 — the minute hand just passed the 3"
-    - "17 — start at the 3's value (15) and count 2 ticks forward"
+    - "17 — count on 2 marks from 15"
     - "20 — the minute hand is close to the 4"
     - "32 — multiply the tick count by the nearby number"
   answer: 1
@@ -46,11 +56,11 @@ Start from a time learners can already read, such as 3:15, then move the minute 
   type: multiple-choice
   options:
     - "5:47 — the hour hand is almost at 5, so the hour must be 5"
-    - "4:47 — the hour hand has not yet passed 5, so the hour is still 4"
+    - "4:47 — the hour hand has not passed the 5"
     - "4:53 — it is 13 minutes before 5 o'clock"
     - "You cannot read the hour because the hand is between numbers"
   answer: 1
-  explanation: "The hour hand reads the number it has most recently passed — not the nearest number. Even when the hand is very close to the 5, if it hasn't crossed the 5, the hour is 4. At 4:47, the hour hand has traveled about 78% of the way from 4 to 5, which is why it appears close to 5. Option C mixes up the two ways of saying the time: 4:47 is 13 minutes to 5, but 4:53 is only 7 minutes to 5, a different time. Option A is the classic trap — proximity to a number is not the same as having passed it."
+  explanation: "The hour is the number the hour hand has passed last, which is 4. At 4:47 it has gone more than three quarters of the way from the 4 to the 5, so it looks close to the 5. 4:47 is 13 minutes to 5, while 4:53 is only 7 minutes to 5, another time. Close to a number is not the same as past it."
 
 - question: "The hour hand on an analog clock moves continuously and is between two numbers for most of each hour, not just at the exact o'clock position."
   type: true-false
@@ -70,10 +80,16 @@ Start from a time learners can already read, such as 3:15, then move the minute 
 
 ## Explainer
 
-You already know how to read time at 5-minute intervals — when the minute hand lands on one of the twelve numbers, you multiply that number by 5 to get the minutes. Reading time to the minute builds on exactly that skill. The clock face does not change; you are now counting the small tick marks *between* the numbers to find the exact minute.
+To read a clock, start with the short hand. The hour is the number it passed last. Then read the long hand. Count the minutes by fives, then count the small marks.
 
-The clock face is divided into 60 equal minutes. The twelve numbers split it into twelve 5-minute sections, which is why you could already read times like 3:15, 3:30, and 3:45. Within each section there are 5 tick marks representing individual minutes. To read to the minute, identify which 5-minute landmark the **minute hand** has passed most recently, then count forward one tick at a time. If the minute hand is between the 3 (15 minutes) and the 4 (20 minutes) and is 2 ticks past the 3, the time is 17 minutes past the hour.
+Between two numbers are 4 small marks. From one number to the next it is 5 minutes. So 2 marks past the 3 is 17 minutes past.
 
-The **hour hand** requires careful reading at this precision. At exactly 3:00, the hour hand points directly at the 3. But by 3:30, it has moved halfway to the 4. By 3:50, it is very close to — but not yet at — the 4. This means you cannot simply read the nearest number; you must read the number the hour hand has *most recently passed*. If the hour hand is between 3 and 4, no matter how close it is to 4, the hour is still 3.
+After half past, people often look ahead. 3:47 is 13 minutes to 4. Both name the same moment. The minutes past and the minutes to make 60 together: 47 + 13. With to, you name the hour that is coming.
 
-A useful strategy for times in the second half of an hour is to think about **minutes to** the next hour rather than minutes past the current one. 3:47 is 13 minutes before 4:00. Both descriptions are correct, and some clocks are easier to read one way or the other. Whether you say "three forty-seven" or "thirteen minutes to four," you are naming the same moment. Practicing both phrasings builds flexible number sense about the 60-minute cycle that underlies elapsed time — the next concept you will study.
+You can also go the way back. What is 8 minutes to 7? It is not 7 yet. 60 − 8 = 52, so it is 6:52.
+
+Which way of saying it helps more? If dinner is at 7, then 4 minutes to 7 tells how long is left. If you write down when a train came, 9:41 is good.
+
+How long is it from 7:58 to 8:05? Go 2 minutes to 8:00 and then 5 more. That is 7 minutes. If there is no full hour between, you can take away: from 4:08 to 4:31 is 31 − 8 = 23. But do not take 8:05 minus 7:58 like ordinary numbers, since an hour has 60 minutes.
+
+To find when to leave, go back from the time you must be there. Add a few minutes to spare.

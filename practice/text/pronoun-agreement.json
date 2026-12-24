@@ -1,0 +1,163 @@
+{
+ "title": "Pronouns that match",
+ "intro": "Your child is learning that a pronoun matches what it stands for, such as its for one thing and their for many. Their also fits one person who is not known or who uses they.",
+ "errors": {
+  "one-for-many": {
+   "means": "Your child may be looking at one of them.",
+   "next": "Ask, \"How many are meant?\""
+  },
+  "someone-else": {
+   "means": "Your child may lose track of who speaks.",
+   "next": "Ask, \"Who is it about? Is the speaker one of them?\""
+  },
+  "apostrophe-for-owning": {
+   "means": "Your child knows Ana's hat, where the apostrophe is right.",
+   "next": "Say it long: it is tail?"
+  },
+  "person-as-a-thing": {
+   "means": "Your child may have learned that their is only for many.",
+   "next": "Say, \"Somebody left their hat.\" It is one person, and their fits."
+  },
+  "many-for-one": {
+   "means": "Your child may be thinking of what it is made of, or of its ending.",
+   "next": "Ask, \"Is or are?\" That tells one or many."
+  },
+  "takes-the-other-noun": {
+   "means": "Your child may be going by nearness, or by what is first.",
+   "next": "Its goes with one and their with many. Ask, \"Which noun is that?\""
+  },
+  "taps-another-word": {
+   "means": "Your child may be guessing.",
+   "next": "Read the sentence aloud without that word and ask, \"What is lost?\""
+  }
+ },
+ "tasks": {
+  "which-one-matches": {
+   "title": "Which one matches?",
+   "about": "This checks whether your child can choose the pronoun that matches."
+  },
+  "one-or-many": {
+   "title": "One or many?",
+   "about": "This checks whether your child can find the noun a pronoun matches by one or many."
+  },
+  "one-goat-three-goats": {
+   "title": "One goat, three goats",
+   "materials": "Paper and a pencil.",
+   "setup": "Write or read this: {s}",
+   "say": "Say, \"Now there are three of them. Tell it again and change all that must change.\" One way: {r}. Ring each word that changed. Ask, \"Which ones are pronouns? What else had to change?\" Last, your child tells it with themselves as the hero.",
+   "watch": [
+    {
+     "see": "Changes pronouns and verbs together.",
+     "means": "Your child may feel that they belong together.",
+     "next": "Try it with your child as the hero."
+    },
+    {
+     "see": "Leaves one its behind.",
+     "means": "That is easy to miss.",
+     "next": "Your child reads it aloud, with a finger on each small word."
+    },
+    {
+     "see": "Leaves one bell for all three goats.",
+     "means": "That makes a fine other story.",
+     "next": "Ask, \"Do they share it?\" If so, it is their bell."
+    },
+    {
+     "see": "Changes the nouns only.",
+     "means": "Your child has seen the start of it.",
+     "next": "Ask, \"Whose bells are they? The goats' or somebody else's?\""
+    }
+   ]
+  },
+  "everybody-forgot": {
+   "title": "Everybody forgot",
+   "materials": "You need nothing.",
+   "setup": "Say, \"Somebody told me that this is wrong, since it is about one: {l}\"",
+   "say": "Ask, \"Are they right? What would you tell them?\" The facts: English has used they for one person for more than 600 years, and many style books accept it. In old school books it had to be his. Some tests want his or her. Ask, \"How could one write it so that nobody objects?\" One way: {x}",
+   "watch": [
+    {
+     "see": "Says who might object, and why.",
+     "means": "Your child may see that rules have a history.",
+     "next": "Ask, \"Which would you write in a test? Which to a friend?\""
+    },
+    {
+     "see": "Says that it sounds right, so it is right.",
+     "means": "The ear is with most speakers.",
+     "next": "Add the fact that it is old, and in dictionaries."
+    },
+    {
+     "see": "Prefers his or her.",
+     "means": "That is right too, and a little long. It leaves out people who use neither.",
+     "next": "Say it with three in one sentence and ask, \"How does it sound?\""
+    },
+    {
+     "see": "Was taught that it is wrong.",
+     "means": "Many people were. The advice in books has changed.",
+     "next": "Ask, \"What do your own school papers say?\""
+    }
+   ],
+   "values": {
+    "All the children forgot their hats": "All the children forgot their hats.",
+    "There is a bike out in the rain; whose is it?": "There is a bike out in the rain. Whose is it?",
+    "All the players brought their own balls": "All the players brought their own balls."
+   }
+  },
+  "one-team-or-many-players": {
+   "title": "One team, many players",
+   "materials": "Paper and a pencil.",
+   "setup": "Write both sentences: {a}. {b}.",
+   "say": "Ask, \"Which would you say? What do you see in your head, one group or many people?\" Say, \"In American schools the first is asked for. In Britain both are common.\" Your child writes three sentences about such a group and stays with one way all through.",
+   "watch": [
+    {
+     "see": "Sees one group and many people.",
+     "means": "Your child may see that both make sense.",
+     "next": "Ask, \"Which verb goes with each?\""
+    },
+    {
+     "see": "Says that one is wrong.",
+     "means": "That may be right for the tests where you live. It is not right for all English.",
+     "next": "Look at a sports page from Britain."
+    },
+    {
+     "see": "Jumps from its to they in the text.",
+     "means": "That is very common.",
+     "next": "Read it aloud and pick one."
+    },
+    {
+     "see": "Writes the players in place of the team.",
+     "means": "That is a neat way out.",
+     "next": "Ask, \"What did that solve?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "fit.twins": "What goes in the gap? Tap one. Then tap the check mark.",
+  "fit.twins.why": "The twins are two, so it is their.",
+  "fit.tail": "What goes in the gap? Tap one. Then tap the check mark.",
+  "fit.tail.why": "There is one dog, so its. It's means it is. For a dog you know, his or her is fine too.",
+  "fit.lunch": "What goes in the gap? Tap one. Then tap the check mark.",
+  "fit.lunch.why": "It is one person, and we do not know who. So it is their.",
+  "fit.mei": "What goes in the gap? Tap one. Then tap the check mark.",
+  "fit.mei.why": "The speaker is one of them, so it is our.",
+  "fit.sam": "What goes in the gap? Tap one. Then tap the check mark.",
+  "fit.sam.why": "The listener is one of them, so it is your.",
+  "fit.keys": "What goes in the gap? Tap one. Then tap the check mark.",
+  "fit.keys.why": "The keys are more than one, so it is them.",
+  "fit.scissors": "What goes in the gap? Tap one. Then tap the check mark.",
+  "fit.scissors.why": "We say these scissors are, so it is them.",
+  "fit.news": "What goes in the gap? Tap one. Then tap the check mark.",
+  "fit.news.why": "We say the news was, so the word is it. The s at the end does not count.",
+  "fit.alex": "What goes in the gap? Tap one. Then tap the check mark.",
+  "fit.alex.why": "Alex uses they, so it is their, for one person.",
+  "fit.swim": "What goes in the gap? Tap one. Then tap the check mark.",
+  "fit.swim.why": "The sentence speaks to you from the start. Stay with you.",
+  "fit.bread": "What goes in the gap? Tap one. Then tap the check mark.",
+  "fit.bread.why": "Bread is not counted. We say the bread was, so the word is it.",
+  "fit.box": "What goes in the gap? Tap one. Then tap the check mark.",
+  "fit.box.why": "Each looks at one box at a time, so the word is its.",
+  "fit.tired": "What goes in the gap? Tap one. Then tap the check mark.",
+  "fit.tired.why": "People are many, so it is they.",
+  "noun": "Tap the noun that the word in capitals stands for. Tap one. Then tap the check mark.",
+  "noun.why": "Its goes with one thing, and their goes with more than one. Find the noun that matches."
+ }
+}

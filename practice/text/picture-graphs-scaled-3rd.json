@@ -1,0 +1,153 @@
+{
+ "title": "Picture graphs with a key",
+ "intro": "Your child is learning that the key tells what one picture is worth. A row is worth the number of pictures times the key.",
+ "errors": {
+  "counts-the-pictures": {
+   "means": "Your child may not be looking at what one star is worth.",
+   "next": "Point to the key and ask, \"How many does one star stand for?\""
+  },
+  "adds-instead": {
+   "means": "Your child may hear the word more and add.",
+   "next": "Cover what both rows have. Ask, \"What is still in sight?\""
+  },
+  "reads-one-row": {
+   "means": "Your child may stop after reading one row.",
+   "next": "Read the other row too, then compare."
+  },
+  "one-picture-off": {
+   "means": "Your child may have lost count.",
+   "next": "Count the stars again, a finger on each."
+  },
+  "leaves-a-row-out": {
+   "means": "Your child may be skipping a row.",
+   "next": "Tick each row when it is added."
+  },
+  "counts-a-half-as-whole": {
+   "means": "Your child may miss that a half is worth half as much.",
+   "next": "Cover all but the half star and ask, \"How many is that?\""
+  },
+  "leaves-the-half-out": {
+   "means": "Your child may think a half does not count.",
+   "next": "Cover the whole ones and ask, \"What is the half worth?\""
+  },
+  "leaves-a-rest": {
+   "means": "Your child may be checking one number only.",
+   "next": "Divide each of the three numbers by the key."
+  },
+  "draws-more-than-needed": {
+   "means": "Your child may stop at the first number that works.",
+   "next": "Ask, \"Is there a larger number that also goes into all three?\""
+  }
+ },
+ "tasks": {
+  "threes-fours-and-dozens": {
+   "title": "Read the picture graph",
+   "about": "This checks whether your child compares and adds rows with keys of 3, 4 and 12."
+  },
+  "the-best-key": {
+   "title": "The best key",
+   "about": "This checks whether your child chooses a key for given numbers."
+  },
+  "big-suns-small-suns": {
+   "title": "Big suns, small suns",
+   "materials": "Paper and a pencil.",
+   "setup": "Draw two rows on one sheet: {r}. Write the key: one sun is {k}.",
+   "say": "At first sight ask, \"Which day had more sunshine?\" Then ask your child to look again and work it out. Ask, \"Why did it look different? How should it be drawn?\" Your child draws it so that nobody can be fooled. Answer: {a}. Note that {w}.",
+   "watch": [
+    {
+     "see": "Goes by the length of the row.",
+     "means": "Your child may be reading it like a bar.",
+     "next": "Ask, \"What is one sun worth, large or small?\""
+    },
+    {
+     "see": "Counts the suns and uses the key.",
+     "means": "Your child may trust the key more than the look.",
+     "next": "Ask, \"When does a longer row really mean more?\""
+    },
+    {
+     "see": "Says a large sun is worth more.",
+     "means": "Nothing in the key says so.",
+     "next": "Read the key again together."
+    },
+    {
+     "see": "Counts the suns and forgets the key.",
+     "means": "Your child may be reading it as one for one.",
+     "next": "Ask, \"How many hours is that?\""
+    }
+   ],
+   "values": {
+    "Monday: 3 large suns that fill the whole width | Tuesday: 5 small suns, close together at the left": "for Monday, 3 large suns that fill the whole width; for Tuesday, 5 small suns, close together at the left",
+    "Monday: 4 suns with wide gaps | Tuesday: 6 suns of the same size, close together, so that the row is shorter": "for Monday, 4 suns with wide gaps; for Tuesday, 6 suns of the same size, close together, so that the row is shorter",
+    "Monday: 5 suns that begin in the middle of the sheet | Tuesday: 5 suns of the same size that begin at the left edge": "for Monday, 5 suns that begin in the middle of the sheet; for Tuesday, 5 suns of the same size that begin at the left edge"
+   }
+  },
+  "mend-the-picture-graph": {
+   "title": "Mend the picture graph",
+   "materials": "Paper and a pencil.",
+   "setup": "Write these numbers: {d}. Draw this graph with small circles: {g}.",
+   "say": "Say, \"Somebody made this graph from these numbers.\" Ask, \"Could a person who sees only the graph find the numbers? What would you change?\" Your child mends it. Ask, \"How do you think it happened?\" Answer: {a}.",
+   "watch": [
+    {
+     "see": "Finds the fault at once and mends it.",
+     "means": "Your child may read a graph as a stranger would.",
+     "next": "Ask, \"Is there another key that would work too?\""
+    },
+    {
+     "see": "Changes the numbers so that they fit the graph.",
+     "means": "Your child may not see that the count comes first.",
+     "next": "Ask, \"Which came first, counting or drawing?\""
+    },
+    {
+     "see": "Says it is fine because the numbers stand beside it.",
+     "means": "Your child may be reading the list, not the graph.",
+     "next": "Cover the numbers and ask again."
+    },
+    {
+     "see": "Redraws it with one circle for each piece of fruit.",
+     "means": "That is also right, with more work.",
+     "next": "Ask, \"How many circles is that? How could you do it with fewer?\""
+    }
+   ],
+   "values": {
+    "key: one circle is 6 | apples 2 circles, pears 3, plums 6": "key: one circle is 6; apples 2 circles, pears 3, plums 6",
+    "key: one circle is 4 | apples 2 circles and a half, pears 3 circles, plums 1": "key: one circle is 4; apples 2 circles and a half, pears 3 circles, plums 1",
+    "key: one circle is 8 | apples 2 circles, pears 3, plums 1, and no names at the rows": "key: one circle is 8; apples 2 circles, pears 3, plums 1, and no names at the rows"
+   }
+  }
+ },
+ "lines": {
+  "key": "Which key gives whole pictures only, and as few pictures as can be? Tap one. Then tap the check mark.",
+  "key.k12-18-30": "One picture is worth how many people? Tap one. Then tap the check mark.",
+  "key.k12-18-30.why": "With 6, the rows have 2, 3 and 5 pictures. No larger number goes into all three without a rest.",
+  "key.k10-25-40": "One picture is worth how many people? Tap one. Then tap the check mark.",
+  "key.k10-25-40.why": "With 5, the rows have 2, 5 and 8 pictures. No larger number goes into all three without a rest.",
+  "key.k20-30-50": "One picture is worth how many people? Tap one. Then tap the check mark.",
+  "key.k20-30-50.why": "With 10, the rows have 2, 3 and 5 pictures. No larger number goes into all three without a rest.",
+  "key.k8-12-20": "One picture is worth how many people? Tap one. Then tap the check mark.",
+  "key.k8-12-20.why": "With 4, the rows have 2, 3 and 5 pictures. No larger number goes into all three without a rest.",
+  "key.k9-15-21": "One picture is worth how many people? Tap one. Then tap the check mark.",
+  "key.k9-15-21.why": "With 3, the rows have 3, 5 and 7 pictures. No larger number goes into all three without a rest.",
+  "key.k14-21-35": "One picture is worth how many people? Tap one. Then tap the check mark.",
+  "key.k14-21-35.why": "With 7, the rows have 2, 3 and 5 pictures. No larger number goes into all three without a rest.",
+  "key.k16-24-40": "One picture is worth how many people? Tap one. Then tap the check mark.",
+  "key.k16-24-40.why": "With 8, the rows have 2, 3 and 5 pictures. No larger number goes into all three without a rest.",
+  "key.k18-27-45": "One picture is worth how many people? Tap one. Then tap the check mark.",
+  "key.k18-27-45.why": "With 9, the rows have 2, 3 and 5 pictures. No larger number goes into all three without a rest.",
+  "key.k20-40-60": "One picture is worth how many people? Tap one. Then tap the check mark.",
+  "key.k20-40-60.why": "With 20, the rows have 1, 2 and 3 pictures. No larger number goes into all three without a rest.",
+  "key.k24-36-60": "One picture is worth how many people? Tap one. Then tap the check mark.",
+  "key.k24-36-60.why": "With 12, the rows have 2, 3 and 5 pictures. No larger number goes into all three without a rest.",
+  "key.k6-10-14": "One picture is worth how many people? Tap one. Then tap the check mark.",
+  "key.k6-10-14.why": "With 2, the rows have 3, 5 and 7 pictures. No larger number goes into all three without a rest.",
+  "key.k30-45-75": "One picture is worth how many people? Tap one. Then tap the check mark.",
+  "key.k30-45-75.why": "With 15, the rows have 2, 3 and 5 pictures. No larger number goes into all three without a rest.",
+  "key.k12-20-28": "One picture is worth how many people? Tap one. Then tap the check mark.",
+  "key.k12-20-28.why": "With 4, the rows have 3, 5 and 7 pictures. No larger number goes into all three without a rest.",
+  "key.k15-35-50": "One picture is worth how many people? Tap one. Then tap the check mark.",
+  "key.k15-35-50.why": "With 5, the rows have 3, 7 and 10 pictures. No larger number goes into all three without a rest.",
+  "key.k40-60-100": "One picture is worth how many people? Tap one. Then tap the check mark.",
+  "key.k40-60-100.why": "With 20, the rows have 2, 3 and 5 pictures. No larger number goes into all three without a rest.",
+  "key.k12-24-36": "One picture is worth how many people? Tap one. Then tap the check mark.",
+  "key.k12-24-36.why": "With 12, the rows have 1, 2 and 3 pictures. No larger number goes into all three without a rest."
+ }
+}

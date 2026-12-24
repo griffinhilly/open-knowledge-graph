@@ -26,12 +26,21 @@ status: validated
 12 inches equals 1 foot. To convert, multiply feet by 12 to get inches, or divide inches by 12 to get feet. For example, 2 feet = 24 inches.
 
 ## How It's Best Learned
-Lay 12-inch rulers end to end along a hallway and keep a running count of inches as each ruler is added: 12, 24, 36. Record the counts in a table of feet and inches. Then measure an object longer than one ruler, such as a desk, and write the length both ways, for example 2 feet 6 inches and 30 inches.
+1. Your child makes three paper strips, each 12 inches long, and tapes them end to end: a tape of 3 feet. Use newspaper, wrapping paper or an opened paper bag, since a usual sheet has only 11 inches.
+2. Your child numbers every inch up to 36 and draws a longer line at 12, 24 and 36.
+3. Find 1 foot 6 inches. Go to the line at 12, then 6 more: 18.
+4. Now use numbers only: 2 feet 6 inches is 24 and 6, which is 30 inches.
+5. Go the other way with 30 inches. Take 12, 24, then 6 are left: 2 feet 6 inches.
+6. Use it: does a board of 40 inches fit into a space of 3 feet? Put both into inches.
+7. If your child is stuck, write 12, 24, 36, 48 and below them 1, 2, 3, 4 feet.
+
+Use blunt scissors, sitting down. Small pieces are a choking risk for a child under 3 or one who mouths things. Count them out and back in.
 
 ## Common Misconceptions
-- To change feet to inches, add 12. (Each foot is 12 inches, so 3 feet is 3 groups of 12, which is 36 inches, not 15.)
-- 2 feet 6 inches is 26 inches. (2 feet is 24 inches, so 2 feet 6 inches is 24 + 6 = 30 inches.)
-- The bigger number is always the longer length, so 30 inches is longer than 3 feet. (3 feet is 36 inches, which is longer than 30 inches.)
+- Your child says 3 feet are 15 inches, since 12 was added once. Lay three rulers or strips and count 12, 24, 36.
+- Your child says 2 feet 6 inches are 26 inches. Say that feet and inches are not tens and ones, and 2 feet are 24.
+- Your child says 40 inches are 4 feet. A foot has 12 inches, not 10, so it is 3 feet 4 inches.
+- Your child says 30 inches are longer than 3 feet since 30 is more than 3. Put both into inches: 3 feet are 36.
 
 ## Questions
 

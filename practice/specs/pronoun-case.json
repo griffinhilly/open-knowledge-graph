@@ -1,0 +1,509 @@
+{
+ "topic": "pronoun-case",
+ "understand": {
+  "two": "most of these words have two forms: I and me, he and him, she and her, we and us, they and them; you and it stay the same",
+  "subject": "I, he, she, we, they: the subject of the verb, also when it is not the doer: she was seen by the guard",
+  "object": "me, him, her, us, them: after the verb and after words such as to, for, with, between, behind",
+  "pair": "two people change nothing: leave out the other one and listen: my brother and I went; I went",
+  "over": "between you and I comes from trying to be extra right; school English: between you and me",
+  "talk": "me and Sam built it is what many people say to friends, and it has its own long use; in school writing: Sam and I built it",
+  "itsme": "it's me is what nearly everybody says; it is I sounds very formal",
+  "whom": "whom goes with him and them: to whom?; in talk most people say who"
+ },
+ "can": {
+  "ime": {
+   "claim": "recognize",
+   "does": "chooses I or me in a pair"
+  },
+  "form": {
+   "claim": "recognize",
+   "does": "chooses the form for others too"
+  },
+  "drop": {
+   "claim": "explain",
+   "does": "shows with the drop-one test why a form fits"
+  },
+  "place": {
+   "claim": "transfer",
+   "does": "chooses words for a friend and for a school report"
+  }
+ },
+ "errors": {
+  "me-in-front-of-the-verb": {
+   "looks": "chooses me where the pair is the subject",
+   "suggests": "may speak that way at home, where it is quite usual",
+   "next": "leave the other one out: me made soup? in school writing: I made soup"
+  },
+  "and-i-is-always-right": {
+   "looks": "chooses I after a verb or after to, for, between",
+   "suggests": "was often told: say Ben and I",
+   "next": "leave Ben out: she called I?"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "do two together and say the reason aloud each time"
+  },
+  "object-form-in-front": {
+   "looks": "chooses him, her or them as the subject",
+   "suggests": "may speak that way at home",
+   "next": "leave the other one out and listen"
+  },
+  "owner-form": {
+   "looks": "chooses his, their or my, though nothing is owned",
+   "suggests": "may be guessing",
+   "next": "ask: his what?"
+  },
+  "subject-form-after": {
+   "looks": "chooses he, she or they after a verb or a small word such as with",
+   "suggests": "may think it sounds more correct",
+   "next": "leave the other one out and listen"
+  }
+ },
+ "tasks": [
+  {
+   "id": "i-or-me",
+   "can": "ime",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "ime",
+    "groups": {
+     "i": "I",
+     "m": "me"
+    },
+    "items": [
+     {
+      "t": "My brother and ___ went home.",
+      "g": "i",
+      "e": {
+       "m": "me-in-front-of-the-verb"
+      }
+     },
+     {
+      "t": "Rosa and ___ can swim across the lake.",
+      "g": "i",
+      "e": {
+       "m": "me-in-front-of-the-verb"
+      }
+     },
+     {
+      "t": "Our friends were cold, and so were Ana and ___.",
+      "g": "i",
+      "e": {
+       "m": "me-in-front-of-the-verb"
+      }
+     },
+     {
+      "t": "When Sam and ___ met, it was raining.",
+      "g": "i",
+      "e": {
+       "m": "me-in-front-of-the-verb"
+      }
+     },
+     {
+      "t": "Did Omar and ___ win?",
+      "g": "i",
+      "e": {
+       "m": "me-in-front-of-the-verb"
+      }
+     },
+     {
+      "t": "Behind the shed Ana and ___ found a frog.",
+      "g": "i",
+      "e": {
+       "m": "me-in-front-of-the-verb"
+      }
+     },
+     {
+      "t": "You ran, and so did Kim and ___.",
+      "g": "i",
+      "e": {
+       "m": "me-in-front-of-the-verb"
+      }
+     },
+     {
+      "t": "You and ___ know why.",
+      "g": "i",
+      "e": {
+       "m": "me-in-front-of-the-verb"
+      }
+     },
+     {
+      "t": "Where can Leo and ___ sit?",
+      "g": "i",
+      "e": {
+       "m": "me-in-front-of-the-verb"
+      }
+     },
+     {
+      "t": "She left before Ben and ___ came.",
+      "g": "i",
+      "e": {
+       "m": "me-in-front-of-the-verb"
+      }
+     },
+     {
+      "t": "She called Ana and ___.",
+      "g": "m",
+      "e": {
+       "i": "and-i-is-always-right"
+      }
+     },
+     {
+      "t": "Wait for Ben and ___ at the gate.",
+      "g": "m",
+      "e": {
+       "i": "and-i-is-always-right"
+      }
+     },
+     {
+      "t": "This secret is between you and ___.",
+      "g": "m",
+      "e": {
+       "i": "and-i-is-always-right"
+      }
+     },
+     {
+      "t": "The dog ran after Kim and ___ all day.",
+      "g": "m",
+      "e": {
+       "i": "and-i-is-always-right"
+      }
+     },
+     {
+      "t": "Grandma made Leo and ___ some soup.",
+      "g": "m",
+      "e": {
+       "i": "and-i-is-always-right"
+      }
+     },
+     {
+      "t": "Give Rosa and ___ a turn.",
+      "g": "m",
+      "e": {
+       "i": "and-i-is-always-right"
+      }
+     },
+     {
+      "t": "Between you and ___ sat a cat.",
+      "g": "m",
+      "e": {
+       "i": "and-i-is-always-right"
+      }
+     },
+     {
+      "t": "It was hard for Omar and ___ to stop.",
+      "g": "m",
+      "e": {
+       "i": "and-i-is-always-right"
+      }
+     },
+     {
+      "t": "Mom drove Sam and ___ home.",
+      "g": "m",
+      "e": {
+       "i": "and-i-is-always-right"
+      }
+     },
+     {
+      "t": "They gave my brother and ___ a map.",
+      "g": "m",
+      "e": {
+       "i": "and-i-is-always-right"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-others-too",
+   "can": "form",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "form",
+    "items": [
+     {
+      "id": "sing",
+      "show": "Ana and ___ sing well.",
+      "a": "he",
+      "no": {
+       "him": "object-form-in-front",
+       "his": "owner-form"
+      }
+     },
+     {
+      "id": "leo",
+      "show": "I sat behind Leo and ___.",
+      "a": "her",
+      "no": {
+       "she": "subject-form-after",
+       "they": "subject-form-after"
+      }
+     },
+     {
+      "id": "prize",
+      "show": "The prize goes to ___ and Kim.",
+      "a": "them",
+      "no": {
+       "they": "subject-form-after",
+       "their": "owner-form"
+      }
+     },
+     {
+      "id": "we",
+      "show": "___ two are the last ones left. You and I must hurry.",
+      "a": "We",
+      "no": {
+       "Us": "object-form-in-front",
+       "Me": "object-form-in-front"
+      }
+     },
+     {
+      "id": "thanks",
+      "show": "We won! The coach is proud of ___ all.",
+      "a": "us",
+      "no": {
+       "we": "subject-form-after",
+       "our": "owner-form"
+      }
+     },
+     {
+      "id": "cat",
+      "show": "___ and her cat live upstairs.",
+      "a": "She",
+      "no": {
+       "Her": "object-form-in-front",
+       "Them": "object-form-in-front"
+      }
+     },
+     {
+      "id": "uncle",
+      "show": "My uncle took ___ and Mei along.",
+      "a": "him",
+      "no": {
+       "he": "subject-form-after",
+       "his": "owner-form"
+      }
+     },
+     {
+      "id": "cook",
+      "show": "What did ___ and the twins cook?",
+      "a": "they",
+      "no": {
+       "them": "object-form-in-front",
+       "their": "owner-form"
+      }
+     },
+     {
+      "id": "letter",
+      "show": "The letter is from Rosa and ___.",
+      "a": "her",
+      "no": {
+       "she": "subject-form-after",
+       "we": "subject-form-after"
+      }
+     },
+     {
+      "id": "guard",
+      "show": "Omar and ___ were seen by the guard.",
+      "a": "she",
+      "no": {
+       "her": "object-form-in-front",
+       "him": "object-form-in-front"
+      }
+     },
+     {
+      "id": "ball",
+      "show": "Near the dog and ___ lay a ball.",
+      "a": "him",
+      "no": {
+       "he": "subject-form-after",
+       "they": "subject-form-after"
+      }
+     },
+     {
+      "id": "noon",
+      "show": "At noon Kim and ___ left the house.",
+      "a": "they",
+      "no": {
+       "them": "object-form-in-front",
+       "their": "owner-form"
+      }
+     },
+     {
+      "id": "told",
+      "show": "Who told you and ___ about it?",
+      "a": "them",
+      "no": {
+       "they": "subject-form-after",
+       "he": "subject-form-after"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "leave-one-out",
+   "can": "drop",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "Please give it to Sarah and I",
+      "a": "please give it to me; so: to Sarah and me"
+     },
+     {
+      "l": "Her and Tom built a raft",
+      "a": "she built a raft; so: she and Tom built a raft"
+     },
+     {
+      "l": "The bus left without Ben and I",
+      "a": "the bus left without me; so: without Ben and me"
+     },
+     {
+      "l": "My cousin and I found a fossil",
+      "a": "I found a fossil; so it is school English as it stands"
+     }
+    ]
+   },
+   "materials": "paper, pencil, a strip of paper",
+   "setup": "write: {l}",
+   "ask": "say: would a school book write it so? | child covers the other person and the word and, reads what is left aloud, and decides | answer: {a} | ask: why is it so much easier with one person? | then child writes one for you, right or not",
+   "watch": [
+    {
+     "see": "uses the test without being told",
+     "means": "may have a tool for new sentences",
+     "next": "try we or us with a noun: us kids"
+    },
+    {
+     "see": "the short form sounds fine too: her built a raft",
+     "means": "may be the way your family speaks; it has its own rules",
+     "next": "say: at home so; a school book has she built"
+    },
+    {
+     "see": "changes all to I, to be on the safe side",
+     "means": "that is how between you and I began",
+     "next": "ask: would you say: give it to I?"
+    },
+    {
+     "see": "wants to put the other person first",
+     "means": "a matter of being polite, not of grammar",
+     "next": "both orders are possible"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "friend-or-report",
+   "can": "place",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "you tell a friend that you and Sam built a tower",
+      "a": "to a friend many say me and Sam built it; in a report: Sam and I built it"
+     },
+     {
+      "s": "you knock, and somebody asks who is there",
+      "a": "nearly everybody says it's me; it is I sounds like a king in a play"
+     },
+     {
+      "s": "you ask who got the letter",
+      "a": "most say who did you give it to?; very formal: to whom did you give it?"
+     },
+     {
+      "s": "you say that your friend is taller",
+      "a": "most say taller than me; very formal: taller than I am"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "say: {s}",
+   "ask": "child says it as to a good friend, then as for a school report or a king | one answer: {a} | ask: which one would sound odd in the wrong place? | ask: does anybody at home say it in still another way?",
+   "watch": [
+    {
+     "see": "switches with ease",
+     "means": "may hear that speech fits the place",
+     "next": "play it: a king who speaks like a friend"
+    },
+    {
+     "see": "says that the friend's form is wrong",
+     "means": "has learned the school rule; it is not the only one",
+     "next": "ask: do your friends understand it? who says so?"
+    },
+    {
+     "see": "has no form for the report",
+     "means": "hears it less",
+     "next": "use the test: leave Sam out"
+    },
+    {
+     "see": "brings a form from another place or language",
+     "means": "worth hearing",
+     "next": "collect them: who says that, and where?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "than I or than me": "both are in use; only in the card",
+  "who and whom as a game": "most people say who; only in the lesson"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/English_personal_pronouns",
+  "https://en.wikipedia.org/wiki/English_pronouns"
+ ],
+ "lines": {
+  "ime": "which one goes in the gap in school English?",
+  "ime.i": "leave the other one out: I did it; the pair is the subject of the verb",
+  "ime.m": "leave the other one out: she called me, it is for me; the pair comes after a verb or after a word such as for or behind",
+  "form.sing": "what goes in the gap in school English?",
+  "form.sing.why": "leave Ana out: he sings well",
+  "form.leo": "what goes in the gap in school English?",
+  "form.leo.why": "leave Leo out: I sat behind her",
+  "form.prize": "what goes in the gap in school English?",
+  "form.prize.why": "leave Kim out: the prize goes to them",
+  "form.we": "what goes in the gap in school English?",
+  "form.we.why": "leave two out: we are the last ones",
+  "form.thanks": "what goes in the gap in school English?",
+  "form.thanks.why": "leave all out: proud of us",
+  "form.cat": "what goes in the gap in school English?",
+  "form.cat.why": "leave the cat out: she lives upstairs",
+  "form.uncle": "what goes in the gap in school English?",
+  "form.uncle.why": "leave Mei out: my uncle took him along",
+  "form.cook": "what goes in the gap in school English?",
+  "form.cook.why": "leave the twins out: what did they cook?",
+  "form.letter": "what goes in the gap in school English?",
+  "form.letter.why": "leave Rosa out: the letter is from her",
+  "form.guard": "what goes in the gap in school English?",
+  "form.guard.why": "leave Omar out: she was seen; she is the subject, though the guard does the seeing",
+  "form.ball": "what goes in the gap in school English?",
+  "form.ball.why": "the ball lay there; it lay near him",
+  "form.noon": "what goes in the gap in school English?",
+  "form.noon.why": "leave Kim out: they left the house",
+  "form.told": "what goes in the gap in school English?",
+  "form.told.why": "leave you out: who told them?"
+ }
+}

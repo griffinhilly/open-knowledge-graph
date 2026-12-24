@@ -1,0 +1,431 @@
+{
+ "topic": "picture-graphs-scaled-3rd",
+ "understand": {
+  "key": "the key tells what one picture is worth; a row is worth pictures times key",
+  "choose": "a good key goes into every number without a rest and keeps the rows short",
+  "even": "all pictures must be the same size, in line, from the same start; otherwise a row looks like more than it is",
+  "part": "half a picture is half of the key; with a key of 5 half a picture would be two and a half, which makes no sense for people"
+ },
+ "can": {
+  "read": {
+   "claim": "produce",
+   "does": "compares and adds rows with keys of 3, 4 and 12"
+  },
+  "choose": {
+   "claim": "produce",
+   "does": "chooses a key for given numbers"
+  },
+  "fair": {
+   "claim": "explain",
+   "does": "sees through a graph whose pictures are not alike"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "finds and mends what is wrong in a picture graph"
+  }
+ },
+ "errors": {
+  "counts-the-pictures": {
+   "looks": "gives the number of stars",
+   "suggests": "may not look at what one star is worth",
+   "next": "point to the key: how many does one star stand for?"
+  },
+  "adds-instead": {
+   "looks": "adds the two rows when asked how many more",
+   "suggests": "may hear the word more and add",
+   "next": "cover what both rows have; what is still in sight?"
+  },
+  "reads-one-row": {
+   "looks": "gives the larger row only",
+   "suggests": "may stop after reading one row",
+   "next": "read the other row too, then compare"
+  },
+  "one-picture-off": {
+   "looks": "is off by one star",
+   "suggests": "may have lost count",
+   "next": "count the stars again, a finger on each"
+  },
+  "leaves-a-row-out": {
+   "looks": "adds all rows but one",
+   "suggests": "may skip a row",
+   "next": "tick each row when it is added"
+  },
+  "counts-a-half-as-whole": {
+   "looks": "counts half a star as a whole one",
+   "suggests": "may miss that a half is worth half as much",
+   "next": "cover all but the half star: how many is that?"
+  },
+  "leaves-the-half-out": {
+   "looks": "counts the whole pictures, not the half",
+   "suggests": "may think a half does not count",
+   "next": "cover the whole ones: what is the half worth?"
+  },
+  "leaves-a-rest": {
+   "looks": "takes a key that does not go into all the numbers",
+   "suggests": "may check one number only",
+   "next": "divide each of the three numbers by the key"
+  },
+  "draws-more-than-needed": {
+   "looks": "takes a key that works but needs more pictures",
+   "suggests": "may stop at the first number that works",
+   "next": "ask: is there a larger number that also goes into all three?"
+  }
+ },
+ "lines": {
+  "key": "which key gives whole pictures only and as few pictures as can be?",
+  "key.k12-18-30": "one picture is worth how many people?",
+  "key.k12-18-30.why": "with 6 the rows have 2, 3, 5 pictures; no larger number divides all three without a rest",
+  "key.k10-25-40": "one picture is worth how many people?",
+  "key.k10-25-40.why": "with 5 the rows have 2, 5, 8 pictures; no larger number divides all three without a rest",
+  "key.k20-30-50": "one picture is worth how many people?",
+  "key.k20-30-50.why": "with 10 the rows have 2, 3, 5 pictures; no larger number divides all three without a rest",
+  "key.k8-12-20": "one picture is worth how many people?",
+  "key.k8-12-20.why": "with 4 the rows have 2, 3, 5 pictures; no larger number divides all three without a rest",
+  "key.k9-15-21": "one picture is worth how many people?",
+  "key.k9-15-21.why": "with 3 the rows have 3, 5, 7 pictures; no larger number divides all three without a rest",
+  "key.k14-21-35": "one picture is worth how many people?",
+  "key.k14-21-35.why": "with 7 the rows have 2, 3, 5 pictures; no larger number divides all three without a rest",
+  "key.k16-24-40": "one picture is worth how many people?",
+  "key.k16-24-40.why": "with 8 the rows have 2, 3, 5 pictures; no larger number divides all three without a rest",
+  "key.k18-27-45": "one picture is worth how many people?",
+  "key.k18-27-45.why": "with 9 the rows have 2, 3, 5 pictures; no larger number divides all three without a rest",
+  "key.k20-40-60": "one picture is worth how many people?",
+  "key.k20-40-60.why": "with 20 the rows have 1, 2, 3 pictures; no larger number divides all three without a rest",
+  "key.k24-36-60": "one picture is worth how many people?",
+  "key.k24-36-60.why": "with 12 the rows have 2, 3, 5 pictures; no larger number divides all three without a rest",
+  "key.k6-10-14": "one picture is worth how many people?",
+  "key.k6-10-14.why": "with 2 the rows have 3, 5, 7 pictures; no larger number divides all three without a rest",
+  "key.k30-45-75": "one picture is worth how many people?",
+  "key.k30-45-75.why": "with 15 the rows have 2, 3, 5 pictures; no larger number divides all three without a rest",
+  "key.k12-20-28": "one picture is worth how many people?",
+  "key.k12-20-28.why": "with 4 the rows have 3, 5, 7 pictures; no larger number divides all three without a rest",
+  "key.k15-35-50": "one picture is worth how many people?",
+  "key.k15-35-50.why": "with 5 the rows have 3, 7, 10 pictures; no larger number divides all three without a rest",
+  "key.k40-60-100": "one picture is worth how many people?",
+  "key.k40-60-100.why": "with 20 the rows have 2, 3, 5 pictures; no larger number divides all three without a rest",
+  "key.k12-24-36": "one picture is worth how many people?",
+  "key.k12-24-36.why": "with 12 the rows have 1, 2, 3 pictures; no larger number divides all three without a rest"
+ },
+ "tasks": [
+  {
+   "id": "threes-fours-and-dozens",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "starGraph",
+   "params": {
+    "labels": [
+     "cats",
+     "dogs",
+     "birds",
+     "fish",
+     "frogs",
+     "bees",
+     "hens"
+    ],
+    "worth": [
+     3,
+     4,
+     12
+    ],
+    "tall": [
+     1,
+     4
+    ],
+    "asks": [
+     "more",
+     "all"
+    ],
+    "half": true
+   },
+   "items": 8
+  },
+  {
+   "id": "the-best-key",
+   "can": "choose",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "key",
+    "items": [
+     {
+      "id": "k12-18-30",
+      "show": "The rows must show 12, 18 and 30 people.",
+      "a": "6",
+      "no": {
+       "2": "draws-more-than-needed",
+       "3": "draws-more-than-needed"
+      }
+     },
+     {
+      "id": "k10-25-40",
+      "show": "The rows must show 10, 25 and 40 people.",
+      "a": "5",
+      "no": {
+       "4": "leaves-a-rest",
+       "6": "leaves-a-rest"
+      }
+     },
+     {
+      "id": "k20-30-50",
+      "show": "The rows must show 20, 30 and 50 people.",
+      "a": "10",
+      "no": {
+       "12": "leaves-a-rest",
+       "15": "leaves-a-rest"
+      }
+     },
+     {
+      "id": "k8-12-20",
+      "show": "The rows must show 8, 12 and 20 people.",
+      "a": "4",
+      "no": {
+       "2": "draws-more-than-needed",
+       "3": "leaves-a-rest"
+      }
+     },
+     {
+      "id": "k9-15-21",
+      "show": "The rows must show 9, 15 and 21 people.",
+      "a": "3",
+      "no": {
+       "2": "leaves-a-rest",
+       "4": "leaves-a-rest"
+      }
+     },
+     {
+      "id": "k14-21-35",
+      "show": "The rows must show 14, 21 and 35 people.",
+      "a": "7",
+      "no": {
+       "8": "leaves-a-rest",
+       "10": "leaves-a-rest"
+      }
+     },
+     {
+      "id": "k16-24-40",
+      "show": "The rows must show 16, 24 and 40 people.",
+      "a": "8",
+      "no": {
+       "2": "draws-more-than-needed",
+       "4": "draws-more-than-needed"
+      }
+     },
+     {
+      "id": "k18-27-45",
+      "show": "The rows must show 18, 27 and 45 people.",
+      "a": "9",
+      "no": {
+       "3": "draws-more-than-needed",
+       "10": "leaves-a-rest"
+      }
+     },
+     {
+      "id": "k20-40-60",
+      "show": "The rows must show 20, 40 and 60 people.",
+      "a": "20",
+      "no": {
+       "5": "draws-more-than-needed",
+       "10": "draws-more-than-needed"
+      }
+     },
+     {
+      "id": "k24-36-60",
+      "show": "The rows must show 24, 36 and 60 people.",
+      "a": "12",
+      "no": {
+       "6": "draws-more-than-needed",
+       "24": "leaves-a-rest"
+      }
+     },
+     {
+      "id": "k6-10-14",
+      "show": "The rows must show 6, 10 and 14 people.",
+      "a": "2",
+      "no": {
+       "3": "leaves-a-rest",
+       "4": "leaves-a-rest"
+      }
+     },
+     {
+      "id": "k30-45-75",
+      "show": "The rows must show 30, 45 and 75 people.",
+      "a": "15",
+      "no": {
+       "20": "leaves-a-rest",
+       "25": "leaves-a-rest"
+      }
+     },
+     {
+      "id": "k12-20-28",
+      "show": "The rows must show 12, 20 and 28 people.",
+      "a": "4",
+      "no": {
+       "2": "draws-more-than-needed",
+       "3": "leaves-a-rest"
+      }
+     },
+     {
+      "id": "k15-35-50",
+      "show": "The rows must show 15, 35 and 50 people.",
+      "a": "5",
+      "no": {
+       "4": "leaves-a-rest",
+       "6": "leaves-a-rest"
+      }
+     },
+     {
+      "id": "k40-60-100",
+      "show": "The rows must show 40, 60 and 100 people.",
+      "a": "20",
+      "no": {
+       "10": "draws-more-than-needed",
+       "40": "leaves-a-rest"
+      }
+     },
+     {
+      "id": "k12-24-36",
+      "show": "The rows must show 12, 24 and 36 people.",
+      "a": "12",
+      "no": {
+       "6": "draws-more-than-needed",
+       "24": "leaves-a-rest"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "big-suns-small-suns",
+   "can": "fair",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": "Monday: 3 large suns that fill the whole width | Tuesday: 5 small suns, close together at the left",
+      "k": "2 hours of sunshine",
+      "a": "Monday 6 hours, Tuesday 10 hours",
+      "w": "the large suns make Monday look longer"
+     },
+     {
+      "r": "Monday: 4 suns with wide gaps | Tuesday: 6 suns of the same size, close together, so that the row is shorter",
+      "k": "1 hour of sunshine",
+      "a": "Monday 4 hours, Tuesday 6 hours",
+      "w": "the gaps make Monday look longer"
+     },
+     {
+      "r": "Monday: 5 suns that begin in the middle of the sheet | Tuesday: 5 suns of the same size that begin at the left edge",
+      "k": "3 hours of sunshine",
+      "a": "both 15 hours",
+      "w": "Monday reaches farther to the right only because it begins later"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "draw two rows on one sheet: {r} | write the key: one sun is {k}",
+   "ask": "ask at first sight: which day had more sunshine? | then: look again and work it out | ask: why did it look different? how should it be drawn? | your child draws it so that nobody can be fooled | answer: {a} | {w}",
+   "watch": [
+    {
+     "see": "goes by the length of the row",
+     "means": "may read it like a bar",
+     "next": "ask: what is one sun worth, large or small?"
+    },
+    {
+     "see": "counts the suns and uses the key",
+     "means": "may trust the key more than the look",
+     "next": "ask: when does a longer row really mean more?"
+    },
+    {
+     "see": "says a large sun is worth more",
+     "means": "nothing in the key says so",
+     "next": "read the key again together"
+    },
+    {
+     "see": "counts the suns and forgets the key",
+     "means": "may read it as one for one",
+     "next": "ask: how many hours is that?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "mend-the-picture-graph",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "d": "apples 20, pears 15, plums 30",
+      "g": "apples 4 circles, pears 3, plums 6, and no key",
+      "a": "the key is missing: one circle is 5"
+     },
+     {
+      "d": "apples 12, pears 18, plums 6",
+      "g": "key: one circle is 6 | apples 2 circles, pears 3, plums 6",
+      "a": "plums need 1 circle, not 6; somebody wrote the number as circles"
+     },
+     {
+      "d": "apples 10, pears 14, plums 4",
+      "g": "key: one circle is 4 | apples 2 circles and a half, pears 3 circles, plums 1",
+      "a": "pears need 3 circles and a half; the half was left out"
+     },
+     {
+      "d": "apples 16, pears 24, plums 8",
+      "g": "key: one circle is 8 | apples 2 circles, pears 3, plums 1, and no names at the rows",
+      "a": "the numbers are right, but nobody knows which row is which: the names are missing"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write the numbers: {d} | draw this graph with small circles: {g}",
+   "ask": "say: somebody made this graph from these numbers | ask: could a person who sees only the graph find the numbers? what would you change? | your child mends it | ask: how do you think it happened? | answer: {a}",
+   "watch": [
+    {
+     "see": "finds the fault at once and mends it",
+     "means": "may read a graph as a stranger would",
+     "next": "ask: is there another key that would work too?"
+    },
+    {
+     "see": "changes the numbers so that they fit the graph",
+     "means": "may not see that the count comes first",
+     "next": "ask: which came first, counting or drawing?"
+    },
+    {
+     "see": "says it is fine because the numbers stand beside it",
+     "means": "may read the list, not the graph",
+     "next": "cover the numbers and ask again"
+    },
+    {
+     "see": "redraws it with one circle for each piece of fruit",
+     "means": "also right, with more work",
+     "next": "ask: how many circles is that? how could you do it with fewer?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "rounding to whole and half pictures": "scaled-picture-graphs",
+  "numbers that do not fit the key": "picture-graphs-with-scale",
+  "the same stars with a new key": "picture-graphs-3rd"
+ },
+ "sources": [
+  "https://thirdspacelearning.com/us/math-resources/topic-guides/measurement-and-data/pictograph"
+ ]
+}

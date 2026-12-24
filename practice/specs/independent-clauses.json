@@ -1,0 +1,618 @@
+{
+ "topic": "independent-clauses",
+ "understand": {
+  "what": "a clause has a subject and its verb: the bus was late",
+  "alone": "an independent clause can stand alone as a sentence; a dependent one has a subject and a verb too, but a word such as because, when, if or although makes it wait: because the bus was late ...",
+  "phrase": "a phrase lacks the subject or the verb: after a long day; because of the rain",
+  "length": "length says nothing: it snowed is independent; in the middle of the longest night is not",
+  "join": "two independent clauses need more than a comma in school writing: a period, a semicolon, or a comma with and, but, or, so",
+  "style": "some writers join two short ones with a comma on purpose; in school it is marked as a mistake",
+  "talk": "in talk a dependent clause alone is a fine answer: why? because it rained"
+ },
+ "can": {
+  "sort": {
+   "claim": "recognize",
+   "does": "tells an independent clause, a dependent clause and a phrase apart"
+  },
+  "join": {
+   "claim": "recognize",
+   "does": "finds the version that joins or parts two clauses in the school way"
+  },
+  "find": {
+   "claim": "produce",
+   "does": "finds the clauses in a text without marks"
+  },
+  "wait": {
+   "claim": "explain",
+   "does": "finishes a clause that waits, and says what made it wait"
+  }
+ },
+ "errors": {
+  "short-means-unfinished": {
+   "looks": "does not see that it snowed is a whole clause",
+   "suggests": "may go by length",
+   "next": "ask: is there a subject? a verb? does it wait for more?"
+  },
+  "any-verb-will-do": {
+   "looks": "calls because the bus was late independent",
+   "suggests": "has found a subject and a verb, and stopped there",
+   "next": "say it aloud and stop: what does the listener wait for?"
+  },
+  "any-first-word-waits": {
+   "looks": "calls because of the rain, or before noon the rain stopped, a dependent clause",
+   "suggests": "may go by the word because, before or after",
+   "next": "look at what comes right after that word: a subject with its verb, or only a time or a reason?"
+  },
+  "no-verb-found-out": {
+   "looks": "takes a long phrase for a clause",
+   "suggests": "may go by length, or not look for the verb",
+   "next": "ask: who does what? say it in one breath"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "do two together and say the reason aloud each time"
+  },
+  "comma-alone": {
+   "looks": "joins two whole sentences with only a comma",
+   "suggests": "hears a short stop, which is well heard",
+   "next": "read each side alone: two sentences; so use a period, or add and, but or so"
+  },
+  "leaves-a-piece-alone": {
+   "looks": "puts a period or a semicolon after a part that still waits",
+   "suggests": "talk does that all the time",
+   "next": "ask: does the piece with because or when stand alone?"
+  },
+  "nothing-between": {
+   "looks": "runs two sentences together with no mark",
+   "suggests": "may write as fast as they think",
+   "next": "read it aloud and stamp where a new sentence starts"
+  }
+ },
+ "tasks": [
+  {
+   "id": "alone-or-waiting",
+   "can": "sort",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "kind",
+    "groups": {
+     "i": "independent clause: can stand alone",
+     "d": "dependent clause: waits for more",
+     "p": "phrase: subject or verb missing"
+    },
+    "items": [
+     {
+      "t": "because of the rain we stayed in",
+      "g": "i",
+      "e": {
+       "d": "any-first-word-waits"
+      },
+      "w": "start"
+     },
+     {
+      "t": "because of you we won",
+      "g": "i",
+      "e": {
+       "d": "any-first-word-waits"
+      },
+      "w": "start"
+     },
+     {
+      "t": "before noon the rain stopped",
+      "g": "i",
+      "e": {
+       "d": "any-first-word-waits"
+      },
+      "w": "start"
+     },
+     {
+      "t": "before bed we read a story",
+      "g": "i",
+      "e": {
+       "d": "any-first-word-waits"
+      },
+      "w": "start"
+     },
+     {
+      "t": "after lunch we slept",
+      "g": "i",
+      "e": {
+       "d": "any-first-word-waits"
+      },
+      "w": "start"
+     },
+     {
+      "t": "after the storm the goats came back",
+      "g": "i",
+      "e": {
+       "d": "any-first-word-waits"
+      },
+      "w": "start"
+     },
+     {
+      "t": "until noon nobody came",
+      "g": "i",
+      "e": {
+       "d": "any-first-word-waits"
+      },
+      "w": "start"
+     },
+     {
+      "t": "until last week it snowed every day",
+      "g": "i",
+      "e": {
+       "d": "any-first-word-waits"
+      },
+      "w": "start"
+     },
+     {
+      "t": "since Monday my feet have hurt",
+      "g": "i",
+      "e": {
+       "d": "any-first-word-waits"
+      },
+      "w": "start"
+     },
+     {
+      "t": "since last night the lamp has been on",
+      "g": "i",
+      "e": {
+       "d": "any-first-word-waits"
+      },
+      "w": "start"
+     },
+     {
+      "t": "my feet hurt",
+      "g": "i",
+      "e": {
+       "p": "short-means-unfinished",
+       "d": "short-means-unfinished"
+      }
+     },
+     {
+      "t": "the dog slept on the old blue sofa",
+      "g": "i"
+     },
+     {
+      "t": "because the bus was late",
+      "g": "d",
+      "e": {
+       "i": "any-verb-will-do"
+      }
+     },
+     {
+      "t": "because it snowed",
+      "g": "d",
+      "e": {
+       "i": "any-verb-will-do"
+      }
+     },
+     {
+      "t": "before the film ended",
+      "g": "d",
+      "e": {
+       "i": "any-verb-will-do"
+      }
+     },
+     {
+      "t": "before we went home to the house by the lake",
+      "g": "d",
+      "e": {
+       "i": "any-verb-will-do"
+      }
+     },
+     {
+      "t": "after somebody called",
+      "g": "d",
+      "e": {
+       "i": "any-verb-will-do"
+      }
+     },
+     {
+      "t": "after the goats ate all the apples",
+      "g": "d",
+      "e": {
+       "i": "any-verb-will-do"
+      }
+     },
+     {
+      "t": "until somebody came",
+      "g": "d",
+      "e": {
+       "i": "any-verb-will-do"
+      }
+     },
+     {
+      "t": "until the rain stopped",
+      "g": "d",
+      "e": {
+       "i": "any-verb-will-do"
+      }
+     },
+     {
+      "t": "since we had no key",
+      "g": "d",
+      "e": {
+       "i": "any-verb-will-do"
+      }
+     },
+     {
+      "t": "since my best friend moved away to Peru",
+      "g": "d",
+      "e": {
+       "i": "any-verb-will-do"
+      }
+     },
+     {
+      "t": "because of the late bus",
+      "g": "p",
+      "e": {
+       "d": "any-first-word-waits",
+       "i": "no-verb-found-out"
+      }
+     },
+     {
+      "t": "because of the long and very cold winter",
+      "g": "p",
+      "e": {
+       "d": "any-first-word-waits",
+       "i": "no-verb-found-out"
+      }
+     },
+     {
+      "t": "before the big storm",
+      "g": "p",
+      "e": {
+       "d": "any-first-word-waits",
+       "i": "no-verb-found-out"
+      }
+     },
+     {
+      "t": "before the end of the very long film",
+      "g": "p",
+      "e": {
+       "d": "any-first-word-waits",
+       "i": "no-verb-found-out"
+      }
+     },
+     {
+      "t": "after a long day",
+      "g": "p",
+      "e": {
+       "d": "any-first-word-waits",
+       "i": "no-verb-found-out"
+      }
+     },
+     {
+      "t": "after the party in the old barn",
+      "g": "p",
+      "e": {
+       "d": "any-first-word-waits",
+       "i": "no-verb-found-out"
+      }
+     },
+     {
+      "t": "until noon",
+      "g": "p",
+      "e": {
+       "d": "any-first-word-waits",
+       "i": "no-verb-found-out"
+      }
+     },
+     {
+      "t": "until the end of the longest night",
+      "g": "p",
+      "e": {
+       "d": "any-first-word-waits",
+       "i": "no-verb-found-out"
+      }
+     },
+     {
+      "t": "since the last storm",
+      "g": "p",
+      "e": {
+       "d": "any-first-word-waits",
+       "i": "no-verb-found-out"
+      }
+     },
+     {
+      "t": "since last night",
+      "g": "p",
+      "e": {
+       "d": "any-first-word-waits",
+       "i": "no-verb-found-out"
+      }
+     },
+     {
+      "t": "my best friend from school",
+      "g": "p",
+      "e": {
+       "i": "no-verb-found-out"
+      }
+     },
+     {
+      "t": "the dog with the long ears",
+      "g": "p",
+      "e": {
+       "i": "no-verb-found-out"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "join-or-part",
+   "can": "join",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "join",
+    "items": [
+     {
+      "id": "bell",
+      "show": "The bell rang. We ran out.",
+      "a": "The bell rang; we ran out.",
+      "no": {
+       "The bell rang, we ran out.": "comma-alone",
+       "When the bell rang; we ran out.": "leaves-a-piece-alone"
+      }
+     },
+     {
+      "id": "soup",
+      "show": "The soup was hot. We waited.",
+      "a": "The soup was hot, so we waited.",
+      "no": {
+       "The soup was hot, we waited a bit.": "comma-alone",
+       "The soup was hot we waited.": "nothing-between"
+      }
+     },
+     {
+      "id": "late",
+      "show": "It was late. We slept.",
+      "a": "It was late, so we slept.",
+      "no": {
+       "It was late, we just slept.": "comma-alone",
+       "It was late we slept.": "nothing-between"
+      }
+     },
+     {
+      "id": "stayed",
+      "show": "We stayed in. The reason: it rained.",
+      "a": "Because it rained, we stayed in.",
+      "no": {
+       "Because it rained. We stayed in.": "leaves-a-piece-alone",
+       "It rained, we all stayed in there.": "comma-alone"
+      }
+     },
+     {
+      "id": "film",
+      "show": "The film ended. Then we left.",
+      "a": "We left when the film ended.",
+      "no": {
+       "We left. When the film ended.": "leaves-a-piece-alone",
+       "The film ended we left there.": "nothing-between"
+      }
+     },
+     {
+      "id": "drums",
+      "show": "Ana sings. Omar plays the drums.",
+      "a": "Ana sings, and Omar drums.",
+      "no": {
+       "Ana sings, Omar plays the drums.": "comma-alone",
+       "Ana sings Omar plays the drums.": "nothing-between"
+      }
+     },
+     {
+      "id": "door",
+      "show": "The door was open. Nobody was in.",
+      "a": "The door was open, but nobody was in.",
+      "no": {
+       "The door was open, nobody at all was in.": "comma-alone",
+       "The door was open nobody was in.": "nothing-between"
+      }
+     },
+     {
+      "id": "dog",
+      "show": "My dog is old. He runs fast.",
+      "a": "My dog is old, but he runs fast.",
+      "no": {
+       "My dog is old, he still runs very fast.": "comma-alone",
+       "Although my dog is old. He runs fast.": "leaves-a-piece-alone"
+      }
+     },
+     {
+      "id": "cold",
+      "show": "Maybe you are cold. Then shut the window.",
+      "a": "If you are cold, shut the window.",
+      "no": {
+       "If you are cold. Shut the window.": "leaves-a-piece-alone",
+       "You are cold shut the window then.": "nothing-between"
+      }
+     },
+     {
+      "id": "lamp",
+      "show": "The lamp is on. Somebody is home.",
+      "a": "The lamp is on; somebody is home.",
+      "no": {
+       "The lamp is on, somebody is home.": "comma-alone",
+       "Since the lamp is on; somebody is home.": "leaves-a-piece-alone"
+      }
+     },
+     {
+      "id": "gate",
+      "show": "You want to tell about an open gate, and about goats that got out.",
+      "a": "The goats got out. The gate was open.",
+      "no": {
+       "The goats got out, the gate was open.": "comma-alone",
+       "The goats got out. Because the gate was open.": "leaves-a-piece-alone"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "finish-what-waits",
+   "can": "wait",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "when the moon came up",
+      "ex": "when the moon came up, the owls began to call; the owls began to call when the moon came up",
+      "w": "when"
+     },
+     {
+      "p": "because the bridge was closed",
+      "ex": "because the bridge was closed, we took the boat; we took the boat because the bridge was closed",
+      "w": "because"
+     },
+     {
+      "p": "if the robot falls over",
+      "ex": "if the robot falls over, it calls for help; the robot calls for help if it falls over",
+      "w": "if"
+     },
+     {
+      "p": "although it was raining",
+      "ex": "although it was raining, they went for a swim; they went for a swim although it was raining",
+      "w": "although"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "say, and stop as if somebody had called you away: {p} ...",
+   "ask": "child finishes it, once with this part first, once with it last | for example: {ex} | ask: which one word made us wait? | answer: {w} | say it without that word: does it still wait? | then child leaves you hanging",
+   "watch": [
+    {
+     "see": "names the word that makes it wait",
+     "means": "may see what makes a clause dependent",
+     "next": "try while, until, unless"
+    },
+    {
+     "see": "repeats the whole and adds and",
+     "means": "the listener may still be waiting",
+     "next": "ask: what happened when the moon came up?"
+    },
+    {
+     "see": "says that it is a fine answer to a question",
+     "means": "right: why? because the bridge was closed",
+     "next": "ask: what sort of text needs the other half too?"
+    },
+    {
+     "see": "puts it last and asks about the comma",
+     "means": "by the school rule: part that waits first, then a comma; last, mostly none",
+     "next": "read both aloud: where do you stop?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "where-does-it-end",
+   "can": "find",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "the goat ate my hat it was my best one now I need a new one",
+      "n": "three",
+      "a": "the goat ate my hat / it was my best one / now I need a new one"
+     },
+     {
+      "t": "we were lost although we had a map the sun went down then a dog barked",
+      "n": "three",
+      "a": "we were lost although we had a map / the sun went down / then a dog barked"
+     },
+     {
+      "t": "the lamp went out nobody moved because we heard steps it was only the cat",
+      "n": "three",
+      "a": "the lamp went out / nobody moved because we heard steps / it was only the cat"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write it without marks: {t}",
+   "ask": "child reads it aloud and draws a line where one sentence could end and the next begin | answer: {n} parts that can stand alone: {a} | then child writes it properly, at least once with a period and once with and, but or so | ask: could the lines stand somewhere else too?",
+   "watch": [
+    {
+     "see": "tests each part: could it stand alone?",
+     "means": "may have a method and not only an ear",
+     "next": "child makes one for you"
+    },
+    {
+     "see": "cuts in front of although or because",
+     "means": "has seen a clause, but this one waits",
+     "next": "read only that piece aloud: finished?"
+    },
+    {
+     "see": "finds another cut that works",
+     "means": "fine, if each piece can stand alone",
+     "next": "read both: does the meaning change?"
+    },
+    {
+     "see": "puts a comma at each line",
+     "means": "hears the stops; school wants more there",
+     "next": "swap each comma for a period, then for a comma with and"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "however, therefore": "a later topic",
+  "clauses with who and that": "relative clauses are a later topic"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Independent_clause",
+  "https://en.wikipedia.org/wiki/Conjunction_(grammar)"
+ ],
+ "lines": {
+  "kind": "could this stand alone as a sentence? the capital letter, the end mark and any comma are left out",
+  "kind.i": "it has a subject and its verb, and no word at the start makes it wait",
+  "kind.d": "it has a subject and a verb, but its first word makes the listener wait for the rest",
+  "kind.p": "there is no subject with a verb that goes with it",
+  "join.bell": "which one is right in school writing?",
+  "join.bell.why": "a semicolon can stand between two whole sentences that belong together",
+  "join.soup": "which one is right in school writing?",
+  "join.soup.why": "a comma together with so joins two whole sentences",
+  "join.late": "which one is right in school writing?",
+  "join.late.why": "a comma together with so joins two whole sentences",
+  "join.stayed": "which one is right in school writing?",
+  "join.stayed.why": "because it rained waits for the rest, so it stays in the same sentence",
+  "join.film": "which one is right in school writing?",
+  "join.film.why": "when the film ended cannot stand alone",
+  "join.drums": "which one is right in school writing?",
+  "join.drums.why": "a comma together with and joins two whole sentences",
+  "join.door": "which one is right in school writing?",
+  "join.door.why": "a comma together with but joins two whole sentences",
+  "join.dog": "which one is right in school writing?",
+  "join.dog.why": "a comma together with but joins two whole sentences",
+  "join.cold": "which one is right in school writing?",
+  "join.cold.why": "if you are cold waits for the rest, so it stays in the same sentence",
+  "join.lamp": "which one is right in school writing?",
+  "join.lamp.why": "a semicolon can stand between two whole sentences that belong together",
+  "join.gate": "which one is right in school writing?",
+  "join.gate.why": "both parts can stand alone, so a period fits",
+  "kind.start": "the front part only tells when or why; after it come a subject and its verb, and nothing makes them wait"
+ }
+}

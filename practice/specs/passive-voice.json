@@ -1,0 +1,567 @@
+{
+ "topic": "passive-voice",
+ "understand": {
+  "what": "active: the subject does it: Maria threw the ball; passive: the subject has it done to it: the ball was thrown by Maria",
+  "form": "a form of be and the third form of the verb: is thrown, was eaten, will be picked, has been swept",
+  "by": "the doer can be named with by, or left out: our bike was stolen",
+  "same": "what happened stays the same; what the sentence is about changes",
+  "nottest": "was alone does not make a passive: she was happy; my uncle was building a bridge",
+  "use": "good when nobody knows who did it, when it does not matter, or when the one it was done to is the topic; it can also hide who did it",
+  "fine": "it is not a mistake; some teachers ask for fewer, since too many make a text heavy"
+ },
+ "can": {
+  "tell": {
+   "claim": "recognize",
+   "does": "tells a passive sentence from other sentences with is and was"
+  },
+  "turn": {
+   "claim": "recognize",
+   "does": "keeps track of who does what when the sentence is turned"
+  },
+  "hide": {
+   "claim": "explain",
+   "does": "sees who is left out, and whether that is fair"
+  },
+  "view": {
+   "claim": "transfer",
+   "does": "chooses the form by what the text is about"
+  },
+  "how": {
+   "claim": "produce",
+   "does": "writes how a thing is made without naming a maker"
+  }
+ },
+ "errors": {
+  "nobody-named-so-active": {
+   "looks": "misses a passive because no doer is named",
+   "suggests": "may look for by",
+   "next": "add by somebody: does it fit?"
+  },
+  "was-means-passive": {
+   "looks": "calls each sentence with is or was passive",
+   "suggests": "may have learned to look for was",
+   "next": "ask: is something done to the subject? by whom?"
+  },
+  "by-means-passive": {
+   "looks": "calls a sentence with by the lake passive",
+   "suggests": "may look for by",
+   "next": "ask: does by tell who did it, or where?"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "do two together and say the reason aloud each time"
+  },
+  "things-turned-over": {
+   "looks": "makes the thing do it to the person",
+   "suggests": "may swap the words and not the verb",
+   "next": "draw it: does that happen?"
+  },
+  "first-one-does-it": {
+   "looks": "takes the first one named for the doer",
+   "suggests": "true for most sentences, so the ear expects it",
+   "next": "look at the verb: was chased, or chased?"
+  },
+  "changes-the-time": {
+   "looks": "turns the sentence and changes when it happens",
+   "suggests": "may keep the pattern was ...ed for all",
+   "next": "ask: has it happened already?"
+  },
+  "makes-up-the-doer": {
+   "looks": "names a doer the sentence does not name",
+   "suggests": "fills the gap, as listeners do",
+   "next": "point to the word that says so; is there one?"
+  },
+  "misses-the-doer": {
+   "looks": "says that nobody is named, though the one after by is",
+   "suggests": "may stop reading at the verb",
+   "next": "read on past the verb: who stands after by?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "done-to-it",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "pass",
+    "groups": {
+     "p": "yes, passive",
+     "n": "no, not passive"
+    },
+    "items": [
+     {
+      "t": "The cake was eaten by the twins.",
+      "g": "p"
+     },
+     {
+      "t": "Our bike was stolen last night.",
+      "g": "p",
+      "e": {
+       "n": "nobody-named-so-active"
+      }
+     },
+     {
+      "t": "The letter was sent on Monday.",
+      "g": "p",
+      "e": {
+       "n": "nobody-named-so-active"
+      }
+     },
+     {
+      "t": "The winner will be picked tomorrow.",
+      "g": "p",
+      "e": {
+       "n": "nobody-named-so-active"
+      }
+     },
+     {
+      "t": "This bridge was built by my uncle.",
+      "g": "p"
+     },
+     {
+      "t": "The dog is fed twice a day.",
+      "g": "p",
+      "e": {
+       "n": "nobody-named-so-active"
+      }
+     },
+     {
+      "t": "The cups were washed and dried.",
+      "g": "p",
+      "e": {
+       "n": "nobody-named-so-active"
+      }
+     },
+     {
+      "t": "I was bitten by a goose.",
+      "g": "p"
+     },
+     {
+      "t": "The mail is brought at noon.",
+      "g": "p",
+      "e": {
+       "n": "nobody-named-so-active"
+      }
+     },
+     {
+      "t": "The road has been swept.",
+      "g": "p",
+      "e": {
+       "n": "nobody-named-so-active"
+      }
+     },
+     {
+      "t": "The song was sung by a choir.",
+      "g": "p"
+     },
+     {
+      "t": "The twins were eating cake.",
+      "g": "n",
+      "e": {
+       "p": "was-means-passive"
+      }
+     },
+     {
+      "t": "She was happy and very proud.",
+      "g": "n",
+      "e": {
+       "p": "was-means-passive"
+      },
+      "w": "be"
+     },
+     {
+      "t": "My uncle was building a bridge.",
+      "g": "n",
+      "e": {
+       "p": "was-means-passive"
+      }
+     },
+     {
+      "t": "The dog was by the door.",
+      "g": "n",
+      "e": {
+       "p": "by-means-passive"
+      },
+      "w": "be"
+     },
+     {
+      "t": "A goose has bitten me.",
+      "g": "n"
+     },
+     {
+      "t": "Somebody stole our bike.",
+      "g": "n"
+     },
+     {
+      "t": "We sat by the lake.",
+      "g": "n",
+      "e": {
+       "p": "by-means-passive"
+      },
+      "w": "by"
+     },
+     {
+      "t": "The bus was late again.",
+      "g": "n",
+      "e": {
+       "p": "was-means-passive"
+      },
+      "w": "be"
+     },
+     {
+      "t": "He is singing by the fire.",
+      "g": "n",
+      "e": {
+       "p": "by-means-passive"
+      },
+      "w": "by"
+     },
+     {
+      "t": "The mail comes at noon.",
+      "g": "n"
+     },
+     {
+      "t": "The lake was cold and deep.",
+      "g": "n",
+      "e": {
+       "p": "was-means-passive"
+      },
+      "w": "be"
+     },
+     {
+      "t": "The children will wash the cups.",
+      "g": "n"
+     }
+    ]
+   }
+  },
+  {
+   "id": "turn-it-and-keep-it",
+   "can": "turn",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "turn",
+    "items": [
+     {
+      "id": "ball",
+      "show": "Maria threw the ball.",
+      "a": "The ball was thrown by Maria.",
+      "no": {
+       "Maria was thrown by the ball.": "things-turned-over",
+       "The ball threw Maria.": "things-turned-over"
+      }
+     },
+     {
+      "id": "goat",
+      "show": "The goat followed the boy.",
+      "a": "The boy was followed by the goat.",
+      "no": {
+       "The goat was followed by the boy.": "first-one-does-it",
+       "The boy followed the goat.": "first-one-does-it"
+      }
+     },
+     {
+      "id": "king",
+      "show": "The king was fooled by the cook.",
+      "a": "The cook fooled the king.",
+      "no": {
+       "The king fooled the cook.": "first-one-does-it",
+       "The cook was fooled by the king.": "first-one-does-it"
+      }
+     },
+     {
+      "id": "owl",
+      "show": "The owl was woken by the fox.",
+      "a": "The fox woke the owl.",
+      "no": {
+       "The owl woke the fox.": "first-one-does-it",
+       "The fox was woken by the owl.": "first-one-does-it"
+      }
+     },
+     {
+      "id": "wall",
+      "show": "The girls will paint the wall.",
+      "a": "The wall will be painted by the girls.",
+      "no": {
+       "The wall was painted by the girls last week.": "changes-the-time",
+       "The girls will be painted by the wall.": "things-turned-over"
+      }
+     },
+     {
+      "id": "cat",
+      "show": "Two birds watch the cat every day.",
+      "a": "Every day the cat is watched by two birds.",
+      "no": {
+       "Every day two birds are watched by the cat.": "first-one-does-it",
+       "Every day the cat was watched by two birds.": "changes-the-time"
+      }
+     },
+     {
+      "id": "nurse",
+      "show": "The nurse was thanked by the boy.",
+      "a": "the boy did",
+      "no": {
+       "the nurse did": "first-one-does-it",
+       "it does not say": "misses-the-doer"
+      }
+     },
+     {
+      "id": "gate",
+      "show": "The gate was left open, and the goats got out.",
+      "a": "it does not say",
+      "no": {
+       "the goats did": "makes-up-the-doer",
+       "the gate did": "first-one-does-it"
+      }
+     },
+     {
+      "id": "wolf",
+      "show": "The wolf was seen by the girl before she ran.",
+      "a": "the girl did",
+      "no": {
+       "the wolf did": "first-one-does-it",
+       "it does not say": "misses-the-doer"
+      }
+     },
+     {
+      "id": "letter",
+      "show": "The letter was read twice and put away.",
+      "a": "it does not say",
+      "no": {
+       "the letter did": "first-one-does-it",
+       "the one who wrote it": "makes-up-the-doer"
+      }
+     },
+     {
+      "id": "lion",
+      "show": "The mouse was helped by the lion.",
+      "a": "the lion did",
+      "no": {
+       "the mouse did": "first-one-does-it",
+       "it does not say": "misses-the-doer"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "who-is-hiding",
+   "can": "hide",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "The last cookie was eaten.",
+      "q": "the one who ate it",
+      "v": "fair if you do not know; a way out if it was you"
+     },
+     {
+      "l": "Mistakes were made.",
+      "q": "the one who made them",
+      "v": "mostly a way out; who made them, and what will they do now?"
+     },
+     {
+      "l": "The museum was built in 1900.",
+      "q": "the builders",
+      "v": "fair: the text is about the museum"
+     },
+     {
+      "l": "Your letter has been lost.",
+      "q": "the one who lost it",
+      "v": "open; it helps to know whom to ask"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "say: {l}",
+   "ask": "ask: who is not named here? | answer: {q} | ask: why might the speaker leave that out? is it fair? | one view: {v} | child says it again so that somebody is named, then listens for such a sentence in the news or on a sign",
+   "watch": [
+    {
+     "see": "sees that leaving out can be honest or a way out",
+     "means": "may read what is not said",
+     "next": "ask: when did you last say: it got broken?"
+    },
+    {
+     "see": "says that such sentences are bad",
+     "means": "heard that rule, or dislikes the hiding",
+     "next": "ask: how would you say it if you did not know?"
+    },
+    {
+     "see": "makes up who did it",
+     "means": "listeners like to fill the gap",
+     "next": "ask: which word told you?"
+    },
+    {
+     "see": "tells of something of their own",
+     "means": "hear it out; no trial today",
+     "next": "say: thank you for telling me"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "turn-the-camera",
+   "can": "view",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "e": "a dog chases a ball into a lake",
+      "a": "The dog chased the ball into the lake",
+      "b": "The ball was chased into the lake by a dog"
+     },
+     {
+      "e": "a crowd lifts a singer up high",
+      "a": "The crowd lifted the singer",
+      "b": "The singer was lifted by the crowd"
+     },
+     {
+      "e": "a storm tears the roof off an old barn",
+      "a": "The storm tore the roof off",
+      "b": "The roof was torn off by the storm"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "say: {e}",
+   "ask": "child draws it twice: one picture close to the one who does it, one close to the one it happens to | under each a sentence that begins with what is close | for example: {a} | {b} | ask: a story about the second one: which sentence would you use?",
+   "watch": [
+    {
+     "see": "begins each sentence with what the picture shows",
+     "means": "may use the form to point the camera",
+     "next": "child goes on for two more sentences without changing the camera"
+    },
+    {
+     "see": "writes both in the active form",
+     "means": "often possible: the ball flew into the lake",
+     "next": "ask: can you keep the doer in, after by?"
+    },
+    {
+     "see": "turns the sentence and changes who does it",
+     "means": "the pattern is slippery",
+     "next": "act it out with toys"
+    },
+    {
+     "see": "likes one form much better",
+     "means": "taste; the active form is shorter",
+     "next": "ask: what does the other one do well?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "how-it-is-made",
+   "can": "how",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "a paper boat",
+      "s": "the sheet is folded in half",
+      "p": "any sheet of paper"
+     },
+     {
+      "t": "a paper fan",
+      "s": "the sheet is folded back and forth",
+      "p": "any sheet of paper"
+     },
+     {
+      "t": "a letter that is sent to a friend",
+      "s": "the paper is folded and put in an envelope",
+      "p": "paper and an envelope"
+     }
+    ]
+   },
+   "materials": "{p}, paper and pencil",
+   "setup": "child makes {t}, or pretends to, slowly",
+   "ask": "child then writes in three to five sentences how it is done, without I, you or we | for example: {s} | read it back: does it sound like a museum sign or a science book? | then child writes one step as an order to the reader | ask: which text helps somebody who wants to make one?",
+   "watch": [
+    {
+     "see": "keeps the makers out and it still reads well",
+     "means": "may see what the form is good for",
+     "next": "look for such lines on a package or in a science book"
+    },
+    {
+     "see": "slips back to you or I",
+     "means": "the natural way to tell it",
+     "next": "mark that line and turn it: the sheet is ..."
+    },
+    {
+     "see": "writes orders only",
+     "means": "the usual form for a recipe, and good",
+     "next": "ask: how would a museum tell it?"
+    },
+    {
+     "see": "finds the text stiff",
+     "means": "it is; that is the price",
+     "next": "ask: where would you mix in a person?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "the window was broken": "can mean what it looked like, or what somebody did; named in the lesson",
+  "it got broken": "a passive with get; named in the lesson"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/English_passive_voice"
+ ],
+ "lines": {
+  "pass": "is this sentence passive? is something done to its subject?",
+  "pass.p": "something is done to the subject, and you could add by somebody",
+  "pass.n": "the subject does something or moves",
+  "pass.be": "was or is only links here: it tells what the subject is like; nothing is done to it",
+  "pass.by": "by tells where here, not who did it; the subject does it itself",
+  "turn.ball": "which one tells the same?",
+  "turn.ball.why": "Maria still does it; now the sentence is about the ball",
+  "turn.goat": "which one tells the same?",
+  "turn.goat.why": "the goat walks behind in both",
+  "turn.king": "which one tells the same?",
+  "turn.king.why": "was fooled by: the one after by did it",
+  "turn.owl": "which one tells the same?",
+  "turn.owl.why": "the one after by did it: the fox",
+  "turn.wall": "which one tells the same?",
+  "turn.wall.why": "it has not happened yet: will be painted",
+  "turn.cat": "which one tells the same?",
+  "turn.cat.why": "the birds still watch, and it still goes on: is watched",
+  "turn.nurse": "who said thank you?",
+  "turn.nurse.why": "was thanked by: the one after by did it",
+  "turn.gate": "who left it open?",
+  "turn.gate.why": "was left open, with no by: the sentence keeps quiet about who did it",
+  "turn.wolf": "who saw somebody?",
+  "turn.wolf.why": "was seen by: the one after by did the seeing",
+  "turn.letter": "who read it?",
+  "turn.letter.why": "no by, so the reader is not named",
+  "turn.lion": "who gave help?",
+  "turn.lion.why": "was helped by: the one after by gave help"
+ }
+}

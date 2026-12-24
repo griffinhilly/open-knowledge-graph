@@ -1,0 +1,644 @@
+{
+ "topic": "prepositions-location-time-direction",
+ "understand": {
+  "jobs": "a preposition can tell where something is (under the bed), when it happens (during lunch), or which way it goes (into the box)",
+  "same": "one word can do several jobs: across the street is where the bus stop is, or which way she ran; ask what the sentence tells",
+  "time": "for time: at a clock time, noon, night; on a day or a date; in a longer stretch: the morning, May, summer, 1999",
+  "fixed": "much is habit: at night but in the evening; on Friday morning, since the day counts",
+  "places": "people differ by place: on the weekend in America, at the weekend in Britain; on Monday or just Monday; nobody is wrong",
+  "pairs": "small changes matter: in and into, to and toward, across and through",
+  "alone": "at times nothing follows: she went up; come in"
+ },
+ "can": {
+  "job": {
+   "claim": "recognize",
+   "does": "tells where, when and which way apart, by the sentence and not by the word"
+  },
+  "time": {
+   "claim": "recognize",
+   "does": "chooses in, on or at for time"
+  },
+  "route": {
+   "claim": "produce",
+   "does": "guides a toy along a path with exact words"
+  },
+  "draw": {
+   "claim": "explain",
+   "does": "shows by drawing what one small word changes"
+  },
+  "invite": {
+   "claim": "transfer",
+   "does": "writes an invitation with day, time and place"
+  }
+ },
+ "errors": {
+  "place-and-way": {
+   "looks": "mixes up where something is and which way it goes",
+   "suggests": "may not have asked if anything moves",
+   "next": "act it out: does it stay or go?"
+  },
+  "word-has-one-job": {
+   "looks": "goes by the word: across is always a way, over is always a place",
+   "suggests": "may have learned a list",
+   "next": "ask of the whole sentence: does something move? does it tell when?"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "do two together and say the reason aloud each time"
+  },
+  "the-day-counts": {
+   "looks": "uses in for Friday morning, or on for the morning",
+   "suggests": "knows in the morning, or on Friday",
+   "next": "is a day named? then on"
+  },
+  "big-stretch-small-point": {
+   "looks": "uses in for a clock time, or at for a month",
+   "suggests": "may not have the three yet",
+   "next": "at for a point, on for a day, in for a longer stretch"
+  },
+  "night-goes-alone": {
+   "looks": "uses in or on with night",
+   "suggests": "follows in the evening",
+   "next": "at night is a fixed pair; say it five times"
+  }
+ },
+ "tasks": [
+  {
+   "id": "where-when-which-way",
+   "can": "job",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "job",
+    "groups": {
+     "w": "where something is",
+     "t": "when it happens",
+     "d": "which way it goes"
+    },
+    "items": [
+     {
+      "t": "The keys are IN the drawer.",
+      "g": "w",
+      "e": {
+       "d": "place-and-way"
+      }
+     },
+     {
+      "t": "We live NEAR the lake.",
+      "g": "w",
+      "e": {
+       "d": "place-and-way"
+      }
+     },
+     {
+      "t": "The cat sleeps UNDER the bed.",
+      "g": "w",
+      "e": {
+       "d": "place-and-way"
+      }
+     },
+     {
+      "t": "A picture hangs OVER the sofa.",
+      "g": "w",
+      "e": {
+       "d": "place-and-way"
+      }
+     },
+     {
+      "t": "The bus stop is ACROSS the street.",
+      "g": "w",
+      "e": {
+       "d": "word-has-one-job"
+      }
+     },
+     {
+      "t": "She stood AT the gate.",
+      "g": "w",
+      "e": {
+       "t": "word-has-one-job"
+      }
+     },
+     {
+      "t": "The milk is BEHIND the juice.",
+      "g": "w",
+      "e": {
+       "d": "place-and-way"
+      }
+     },
+     {
+      "t": "There is a hole IN my sock.",
+      "g": "w",
+      "e": {
+       "d": "place-and-way"
+      }
+     },
+     {
+      "t": "We met IN June.",
+      "g": "t",
+      "e": {
+       "w": "word-has-one-job"
+      }
+     },
+     {
+      "t": "It rained DURING lunch.",
+      "g": "t"
+     },
+     {
+      "t": "The bell rings AT noon.",
+      "g": "t",
+      "e": {
+       "w": "word-has-one-job"
+      }
+     },
+     {
+      "t": "The shop opens ON Monday.",
+      "g": "t",
+      "e": {
+       "w": "word-has-one-job"
+      }
+     },
+     {
+      "t": "I waited UNTIL dark.",
+      "g": "t"
+     },
+     {
+      "t": "They have been away SINCE May.",
+      "g": "t"
+     },
+     {
+      "t": "We worked THROUGH the night.",
+      "g": "t",
+      "e": {
+       "d": "word-has-one-job"
+      }
+     },
+     {
+      "t": "Come back AFTER the game.",
+      "g": "t"
+     },
+     {
+      "t": "We walked TOWARD the hill.",
+      "g": "d",
+      "e": {
+       "w": "place-and-way"
+      }
+     },
+     {
+      "t": "The cat jumped INTO the box.",
+      "g": "d",
+      "e": {
+       "w": "place-and-way"
+      }
+     },
+     {
+      "t": "She ran ACROSS the street.",
+      "g": "d",
+      "e": {
+       "w": "word-has-one-job"
+      }
+     },
+     {
+      "t": "The train went THROUGH the tunnel.",
+      "g": "d",
+      "e": {
+       "t": "word-has-one-job",
+       "w": "place-and-way"
+      }
+     },
+     {
+      "t": "He climbed OUT of the pool.",
+      "g": "d",
+      "e": {
+       "w": "place-and-way"
+      }
+     },
+     {
+      "t": "The ball rolled DOWN the steps.",
+      "g": "d",
+      "e": {
+       "w": "place-and-way"
+      }
+     },
+     {
+      "t": "Take this TO the kitchen.",
+      "g": "d",
+      "e": {
+       "w": "place-and-way"
+      }
+     },
+     {
+      "t": "The frog hopped ONTO the stone.",
+      "g": "d",
+      "e": {
+       "w": "place-and-way"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "in-on-at",
+   "can": "time",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "time",
+    "groups": {
+     "i": "in",
+     "o": "on",
+     "a": "at"
+    },
+    "items": [
+     {
+      "t": "___ the morning",
+      "g": "i",
+      "e": {
+       "o": "the-day-counts",
+       "a": "big-stretch-small-point"
+      }
+     },
+     {
+      "t": "___ March",
+      "g": "i",
+      "e": {
+       "o": "big-stretch-small-point",
+       "a": "big-stretch-small-point"
+      }
+     },
+     {
+      "t": "___ winter",
+      "g": "i",
+      "e": {
+       "o": "big-stretch-small-point",
+       "a": "big-stretch-small-point"
+      }
+     },
+     {
+      "t": "___ 1999",
+      "g": "i",
+      "e": {
+       "o": "big-stretch-small-point",
+       "a": "big-stretch-small-point"
+      }
+     },
+     {
+      "t": "___ the evening",
+      "g": "i",
+      "e": {
+       "o": "the-day-counts",
+       "a": "big-stretch-small-point"
+      }
+     },
+     {
+      "t": "___ August",
+      "g": "i",
+      "e": {
+       "o": "big-stretch-small-point",
+       "a": "big-stretch-small-point"
+      }
+     },
+     {
+      "t": "___ the last century",
+      "g": "i",
+      "e": {
+       "o": "big-stretch-small-point",
+       "a": "big-stretch-small-point"
+      }
+     },
+     {
+      "t": "___ spring",
+      "g": "i",
+      "e": {
+       "o": "big-stretch-small-point",
+       "a": "big-stretch-small-point"
+      }
+     },
+     {
+      "t": "___ Monday",
+      "g": "o",
+      "e": {
+       "i": "big-stretch-small-point",
+       "a": "big-stretch-small-point"
+      }
+     },
+     {
+      "t": "___ July 4",
+      "g": "o",
+      "e": {
+       "i": "big-stretch-small-point",
+       "a": "big-stretch-small-point"
+      }
+     },
+     {
+      "t": "___ my birthday",
+      "g": "o",
+      "e": {
+       "i": "big-stretch-small-point",
+       "a": "big-stretch-small-point"
+      }
+     },
+     {
+      "t": "___ the day of the race",
+      "g": "o",
+      "e": {
+       "i": "big-stretch-small-point",
+       "a": "big-stretch-small-point"
+      }
+     },
+     {
+      "t": "___ Friday morning",
+      "g": "o",
+      "e": {
+       "i": "the-day-counts",
+       "a": "the-day-counts"
+      }
+     },
+     {
+      "t": "___ Sunday evening",
+      "g": "o",
+      "e": {
+       "i": "the-day-counts",
+       "a": "the-day-counts"
+      }
+     },
+     {
+      "t": "___ the last day of school",
+      "g": "o",
+      "e": {
+       "i": "big-stretch-small-point",
+       "a": "big-stretch-small-point"
+      }
+     },
+     {
+      "t": "___ a cold day in May",
+      "g": "o",
+      "e": {
+       "i": "the-day-counts",
+       "a": "the-day-counts"
+      }
+     },
+     {
+      "t": "___ noon",
+      "g": "a",
+      "e": {
+       "i": "big-stretch-small-point",
+       "o": "big-stretch-small-point"
+      }
+     },
+     {
+      "t": "___ midnight",
+      "g": "a",
+      "e": {
+       "i": "big-stretch-small-point",
+       "o": "big-stretch-small-point"
+      }
+     },
+     {
+      "t": "___ three o'clock",
+      "g": "a",
+      "e": {
+       "i": "big-stretch-small-point",
+       "o": "big-stretch-small-point"
+      }
+     },
+     {
+      "t": "___ half past six",
+      "g": "a",
+      "e": {
+       "i": "big-stretch-small-point",
+       "o": "big-stretch-small-point"
+      }
+     },
+     {
+      "t": "___ sunrise",
+      "g": "a",
+      "e": {
+       "i": "big-stretch-small-point",
+       "o": "big-stretch-small-point"
+      }
+     },
+     {
+      "t": "___ 8:15",
+      "g": "a",
+      "e": {
+       "i": "big-stretch-small-point",
+       "o": "big-stretch-small-point"
+      }
+     },
+     {
+      "t": "___ night",
+      "g": "a",
+      "e": {
+       "i": "night-goes-alone",
+       "o": "night-goes-alone"
+      },
+      "w": "night"
+     },
+     {
+      "t": "___ the start of the day",
+      "g": "a",
+      "e": {
+       "i": "big-stretch-small-point",
+       "o": "big-stretch-small-point"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "guide-the-toy",
+   "can": "route",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "a book to climb, a towel as a river, a box as a cave",
+      "ex": "over the book, across the towel, into the box"
+     },
+     {
+      "p": "two cups as gate posts, a chair, a pillow",
+      "ex": "between the cups, under the chair, onto the pillow"
+     },
+     {
+      "p": "an open tube or two books set up as a tunnel, a strip of paper as a road, a paper plate as a lake",
+      "ex": "through the tunnel, along the road, around the lake"
+     }
+    ]
+   },
+   "materials": "a toy too big to swallow, and: {p}",
+   "setup": "lay out on the floor: {p}",
+   "ask": "child tells you how to move the toy from start to end; you do only what the words say | for example: {ex} | stop halfway and ask: where is it now? | then trade places, and try a way back",
+   "watch": [
+    {
+     "see": "uses exact words and mends them when the toy goes wrong",
+     "means": "may feel what each word does",
+     "next": "add a word: past, toward, from behind"
+    },
+    {
+     "see": "says there and over there",
+     "means": "the finger does the work",
+     "next": "shut your eyes: which words help now?"
+    },
+    {
+     "see": "says in for into",
+     "means": "very common in talk, and mostly clear",
+     "next": "ask: is it in there already, or on its way?"
+    },
+    {
+     "see": "uses words from another language",
+     "means": "the thought is there",
+     "next": "say the English one and go on"
+    }
+   ],
+   "safety": "small toys and parts: choking risk for a child under 3 or one who puts things in the mouth; walkways clear afterward"
+  },
+  {
+   "id": "one-word-two-pictures",
+   "can": "draw",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "She ran in the park",
+      "b": "She ran into the park",
+      "n": "inside all the time; from outside to inside"
+     },
+     {
+      "a": "We walked toward the tower",
+      "b": "We walked to the tower",
+      "n": "that way, and we may not get there; we got there"
+     },
+     {
+      "a": "The bird flew over the bridge",
+      "b": "The bird flew under the bridge",
+      "n": "above it; below it"
+     },
+     {
+      "a": "He swam across the lake",
+      "b": "He swam around the lake",
+      "n": "from one side to the other; along the edge, or here and there in it"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write both: {a} | {b}",
+   "ask": "child draws each with an arrow for the way | a fair answer: {n} | ask: which word made the arrow different? | child finds another pair",
+   "watch": [
+    {
+     "see": "draws two different arrows",
+     "means": "may see what the word adds",
+     "next": "try through and past"
+    },
+    {
+     "see": "draws both alike",
+     "means": "may read past the small word",
+     "next": "act it out with a toy"
+    },
+    {
+     "see": "says the words mean the same in talk",
+     "means": "at times people do use them loosely",
+     "next": "ask: when would it matter? when you explain the way"
+    },
+    {
+     "see": "finds a second meaning",
+     "means": "good reading; around has two",
+     "next": "draw that one too"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "come-to-my-party",
+   "can": "invite",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "e": "a puppet show",
+      "ex": "on Friday, May 3, at four, in the yard; come in through the gate"
+     },
+     {
+      "e": "a race for toy cars",
+      "ex": "on Sunday morning, at ten, on the path in the park, by the bridge"
+     },
+     {
+      "e": "a picnic for bears",
+      "ex": "in the summer, on the first day of July, at noon, under the big tree"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "say: you invite somebody to {e}",
+   "ask": "child writes the invitation: which day, what time, where, and how to get there | for example: {ex} | ask: could somebody who has never been here find it? | ring all the small words for time and place",
+   "watch": [
+    {
+     "see": "has in, on and at in their places",
+     "means": "may have the pattern",
+     "next": "ask: what if it were in winter?"
+    },
+    {
+     "see": "writes Friday without on",
+     "means": "common in American English, and fine",
+     "next": "ask: how would it go with on?"
+    },
+    {
+     "see": "writes at the weekend or on the weekend",
+     "means": "British and American; both right where they are said",
+     "next": "ask: which one do your people say?"
+    },
+    {
+     "see": "leaves out the way",
+     "means": "knows it too well",
+     "next": "read it as a stranger: which way do I go?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "weekend, street, team, line": "in, on or at differ from place to place",
+  "under the bed with a verb of moving": "can mean both where and which way",
+  "ending a sentence with a preposition": "prepositions-and-conjunctions has it"
+ },
+ "sources": [
+  "https://learnenglish.britishcouncil.org/grammar/a1-a2-grammar/prepositions-time",
+  "https://en.wikipedia.org/wiki/English_prepositions"
+ ],
+ "lines": {
+  "job": "what does the word in capitals help to tell here?",
+  "job.w": "nothing goes there: it tells the place where something is or stays",
+  "job.t": "it tells the time: ask when?",
+  "job.d": "something moves, and it tells the way it goes",
+  "time": "something happens then. which small word goes in front?",
+  "time.i": "a longer stretch of time: part of a day, a month, a season, a year",
+  "time.o": "a day or a date; also a part of one named day",
+  "time.a": "a point on the clock, or a short moment of the day",
+  "time.night": "a fixed pair: at night; but in the morning, in the evening"
+ }
+}

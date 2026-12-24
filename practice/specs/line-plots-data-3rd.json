@@ -1,0 +1,617 @@
+{
+ "topic": "line-plots-data-3rd",
+ "understand": {
+  "x": "each X stands for one thing or person that was counted or measured; the number below tells how many or how long",
+  "line": "the number line goes in even steps and keeps its empty places",
+  "two": "two questions: which number came up most often, and how often; one answer stands below, the other is the number of X",
+  "limit": "a plot tells what was in the list; it does not say who it was or why"
+ },
+ "can": {
+  "read": {
+   "claim": "produce",
+   "does": "answers questions about a plot"
+  },
+  "check": {
+   "claim": "recognize",
+   "does": "compares a plot with its list and finds what is missing"
+  },
+  "tell": {
+   "claim": "explain",
+   "does": "tells numbers below from numbers of X"
+  },
+  "make": {
+   "claim": "transfer",
+   "does": "counts something, makes the plot, says what it shows"
+  },
+  "claim": {
+   "claim": "explain",
+   "does": "judges whether the plot can show what somebody says"
+  }
+ },
+ "errors": {
+  "counts-the-mark-itself": {
+   "looks": "counts the X right above the number too",
+   "suggests": "may take more than for at least",
+   "next": "ask: is 5 more than 5?"
+  },
+  "goes-the-wrong-way": {
+   "looks": "counts the X on the other side of the number",
+   "suggests": "may mix up more and fewer",
+   "next": "ask: on which side of the line are the larger numbers?"
+  },
+  "one-off": {
+   "looks": "one or two too many or too few",
+   "suggests": "may have the right X and a slip in counting",
+   "next": "touch each X once and count again"
+  },
+  "counts-the-places": {
+   "looks": "counts places on the line, not X",
+   "suggests": "may take a stack for one thing",
+   "next": "touch each X once"
+  },
+  "counts-the-marks-on-the-line": {
+   "looks": "counts the marks, also those with no X",
+   "suggests": "may take a mark for a thing that was measured",
+   "next": "ask: was anything measured here?"
+  },
+  "reads-the-number-below": {
+   "looks": "gives the number on the line, not how many X",
+   "suggests": "may mix up how long and how many",
+   "next": "ask: is that in inches, or how many?"
+  },
+  "counts-every-cross": {
+   "looks": "counts all X when only one place is asked",
+   "suggests": "may miss the number in the question",
+   "next": "cover all but that place"
+  },
+  "one-mark-off": {
+   "looks": "gives the number of X at the mark beside it",
+   "suggests": "may slip sideways on the way up from the line",
+   "next": "lay a pencil upright on the number"
+  },
+  "loses-track-of-the-list": {
+   "looks": "picks a number that has all its X",
+   "suggests": "may look for a number that is there, not how often",
+   "next": "cross off a number in the list for each X in the plot"
+  },
+  "gives-the-highest-stack": {
+   "looks": "gives the number of X in the highest stack",
+   "suggests": "may mix up how often with which number",
+   "next": "ask: is that a number of X or a number below the line?"
+  },
+  "picks-a-lower-stack": {
+   "looks": "picks a number with fewer X",
+   "suggests": "may not compare the stacks",
+   "next": "draw the stacks one above the other and see which is highest"
+  },
+  "counts-every-x": {
+   "looks": "counts all the X",
+   "suggests": "may read past the words more than",
+   "next": "cover everything up to the number in the question"
+  },
+  "adds-the-numbers-below": {
+   "looks": "adds the numbers under the line",
+   "suggests": "may count the numbers, not the X",
+   "next": "touch each X once and count"
+  },
+  "gives-the-last-number": {
+   "looks": "gives the largest number on the line",
+   "suggests": "may take the end of the line for the answer",
+   "next": "ask: what does one X stand for?"
+  }
+ },
+ "lines": {
+  "miss": "the list is right; one X is missing from the plot; which number needs one more X?",
+  "tells": "what does the plot tell?",
+  "miss.m4-6-6-7-9": "which number needs one more X?",
+  "miss.m4-6-6-7-9.why": "6 stands in the list twice, and the plot shows it once",
+  "miss.m3-8-5-3-3": "which number needs one more X?",
+  "miss.m3-8-5-3-3.why": "3 stands in the list 3 times, and the plot shows it twice",
+  "miss.m2-7-7-4-7-2": "which number needs one more X?",
+  "miss.m2-7-7-4-7-2.why": "2 stands in the list twice, and the plot shows it once",
+  "miss.m10-12-11-12-10": "which number needs one more X?",
+  "miss.m10-12-11-12-10.why": "12 stands in the list twice, and the plot shows it once",
+  "miss.m5-1-5-4-1-5": "which number needs one more X?",
+  "miss.m5-1-5-4-1-5.why": "5 stands in the list 3 times, and the plot shows it twice",
+  "miss.m8-9-6-9-8-7": "which number needs one more X?",
+  "miss.m8-9-6-9-8-7.why": "8 stands in the list twice, and the plot shows it once",
+  "miss.m14-15-13-15-16": "which number needs one more X?",
+  "miss.m14-15-13-15-16.why": "13 stands in the list once, and the plot leaves it out",
+  "miss.m6-2-6-3-2-6": "which number needs one more X?",
+  "miss.m6-2-6-3-2-6.why": "6 stands in the list 3 times, and the plot shows it twice",
+  "miss.m20-18-19-18-21": "which number needs one more X?",
+  "miss.m20-18-19-18-21.why": "21 stands in the list once, and the plot leaves it out",
+  "miss.m1-4-4-1-3-4": "which number needs one more X?",
+  "miss.m1-4-4-1-3-4.why": "1 stands in the list twice, and the plot shows it once",
+  "miss.m9-9-5-7-5-9": "which number needs one more X?",
+  "miss.m9-9-5-7-5-9.why": "5 stands in the list twice, and the plot shows it once",
+  "miss.m11-8-8-10-8-11": "which number needs one more X?",
+  "miss.m11-8-8-10-8-11.why": "10 stands in the list once, and the plot leaves it out",
+  "miss.m7-3-7-5-3-3": "which number needs one more X?",
+  "miss.m7-3-7-5-3-3.why": "3 stands in the list 3 times, and the plot shows it twice",
+  "miss.m12-16-14-16-12-14": "which number needs one more X?",
+  "miss.m12-16-14-16-12-14.why": "14 stands in the list twice, and the plot shows it once",
+  "miss.m2-5-2-5-6-5": "which number needs one more X?",
+  "miss.m2-5-2-5-6-5.why": "6 stands in the list once, and the plot leaves it out",
+  "miss.m17-15-17-16-15-17": "which number needs one more X?",
+  "miss.m17-15-17-16-15-17.why": "17 stands in the list 3 times, and the plot shows it twice",
+  "tells.books-all": "how many readers are in the plot?",
+  "tells.books-all.why": "every X is one: 3 + 5 + 4 + 1 = 13",
+  "tells.books-most": "which number of books came up most often?",
+  "tells.books-most.why": "the most X, 5 of them, stand above 2; the answer is the number below, not the number of X",
+  "tells.books-over": "how many readers have more than 2 books?",
+  "tells.books-over.why": "count the X to the right of 2: 4 + 1 = 5; the X above 2 do not count",
+  "tells.pets-all": "how many homes are in the plot?",
+  "tells.pets-all.why": "every X is one: 6 + 4 + 2 + 1 = 13",
+  "tells.pets-most": "which number of pets came up most often?",
+  "tells.pets-most.why": "the most X, 6 of them, stand above 1; the answer is the number below, not the number of X",
+  "tells.pets-over": "how many homes have more than 1 pet?",
+  "tells.pets-over.why": "count the X to the right of 1: 4 + 2 + 1 = 7; the X above 1 do not count",
+  "tells.goals-all": "how many games are in the plot?",
+  "tells.goals-all.why": "every X is one: 2 + 6 + 3 + 1 = 12",
+  "tells.goals-most": "which number of goals came up most often?",
+  "tells.goals-most.why": "the most X, 6 of them, stand above 3; the answer is the number below, not the number of X",
+  "tells.goals-over": "how many games have more than 3 goals?",
+  "tells.goals-over.why": "count the X to the right of 3: 3 + 1 = 4; the X above 3 do not count",
+  "tells.eggs-all": "how many nests are in the plot?",
+  "tells.eggs-all.why": "every X is one: 1 + 4 + 7 + 3 = 15",
+  "tells.eggs-most": "which number of eggs came up most often?",
+  "tells.eggs-most.why": "the most X, 7 of them, stand above 4; the answer is the number below, not the number of X",
+  "tells.eggs-over": "how many nests have more than 3 eggs?",
+  "tells.eggs-over.why": "count the X to the right of 3: 7 + 3 = 10; the X above 3 do not count",
+  "tells.peas-all": "how many pods are in the plot?",
+  "tells.peas-all.why": "every X is one: 2 + 3 + 5 + 4 = 14",
+  "tells.peas-most": "which number of peas came up most often?",
+  "tells.peas-most.why": "the most X, 5 of them, stand above 7; the answer is the number below, not the number of X",
+  "tells.peas-over": "how many pods have more than 6 peas?",
+  "tells.peas-over.why": "count the X to the right of 6: 5 + 4 = 9; the X above 6 do not count"
+ },
+ "tasks": [
+  {
+   "id": "longer-lines",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "linePlot",
+   "params": {
+    "per": 1,
+    "from": [
+     6,
+     14
+    ],
+    "wholes": 8,
+    "asks": [
+     "count",
+     "longer",
+     "all"
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "one-x-is-missing",
+   "can": "check",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "miss",
+    "items": [
+     {
+      "id": "m4-6-6-7-9",
+      "show": "List: 4, 6, 6, 7, 9. Plot: 4 has 1 X, 6 has 1 X, 7 has 1 X, 9 has 1 X.",
+      "a": "6",
+      "no": {
+       "4": "loses-track-of-the-list",
+       "7": "loses-track-of-the-list"
+      }
+     },
+     {
+      "id": "m3-8-5-3-3",
+      "show": "List: 3, 8, 5, 3, 3. Plot: 3 has 2 X, 5 has 1 X, 8 has 1 X.",
+      "a": "3",
+      "no": {
+       "5": "loses-track-of-the-list",
+       "8": "loses-track-of-the-list"
+      }
+     },
+     {
+      "id": "m2-7-7-4-7-2",
+      "show": "List: 2, 7, 7, 4, 7, 2. Plot: 2 has 1 X, 4 has 1 X, 7 has 3 X.",
+      "a": "2",
+      "no": {
+       "4": "loses-track-of-the-list",
+       "7": "loses-track-of-the-list"
+      }
+     },
+     {
+      "id": "m10-12-11-12-10",
+      "show": "List: 10, 12, 11, 12, 10. Plot: 10 has 2 X, 11 has 1 X, 12 has 1 X.",
+      "a": "12",
+      "no": {
+       "10": "loses-track-of-the-list",
+       "11": "loses-track-of-the-list"
+      }
+     },
+     {
+      "id": "m5-1-5-4-1-5",
+      "show": "List: 5, 1, 5, 4, 1, 5. Plot: 1 has 2 X, 4 has 1 X, 5 has 2 X.",
+      "a": "5",
+      "no": {
+       "1": "loses-track-of-the-list",
+       "4": "loses-track-of-the-list"
+      }
+     },
+     {
+      "id": "m8-9-6-9-8-7",
+      "show": "List: 8, 9, 6, 9, 8, 7. Plot: 6 has 1 X, 7 has 1 X, 8 has 1 X, 9 has 2 X.",
+      "a": "8",
+      "no": {
+       "6": "loses-track-of-the-list",
+       "9": "loses-track-of-the-list"
+      }
+     },
+     {
+      "id": "m14-15-13-15-16",
+      "show": "List: 14, 15, 13, 15, 16. Plot: 13 has no X, 14 has 1 X, 15 has 2 X, 16 has 1 X.",
+      "a": "13",
+      "no": {
+       "14": "loses-track-of-the-list",
+       "15": "loses-track-of-the-list"
+      }
+     },
+     {
+      "id": "m6-2-6-3-2-6",
+      "show": "List: 6, 2, 6, 3, 2, 6. Plot: 2 has 2 X, 3 has 1 X, 6 has 2 X.",
+      "a": "6",
+      "no": {
+       "2": "loses-track-of-the-list",
+       "3": "loses-track-of-the-list"
+      }
+     },
+     {
+      "id": "m20-18-19-18-21",
+      "show": "List: 20, 18, 19, 18, 21. Plot: 18 has 2 X, 19 has 1 X, 20 has 1 X, 21 has no X.",
+      "a": "21",
+      "no": {
+       "18": "loses-track-of-the-list",
+       "20": "loses-track-of-the-list"
+      }
+     },
+     {
+      "id": "m1-4-4-1-3-4",
+      "show": "List: 1, 4, 4, 1, 3, 4. Plot: 1 has 1 X, 3 has 1 X, 4 has 3 X.",
+      "a": "1",
+      "no": {
+       "3": "loses-track-of-the-list",
+       "4": "loses-track-of-the-list"
+      }
+     },
+     {
+      "id": "m9-9-5-7-5-9",
+      "show": "List: 9, 9, 5, 7, 5, 9. Plot: 5 has 1 X, 7 has 1 X, 9 has 3 X.",
+      "a": "5",
+      "no": {
+       "7": "loses-track-of-the-list",
+       "9": "loses-track-of-the-list"
+      }
+     },
+     {
+      "id": "m11-8-8-10-8-11",
+      "show": "List: 11, 8, 8, 10, 8, 11. Plot: 8 has 3 X, 10 has no X, 11 has 2 X.",
+      "a": "10",
+      "no": {
+       "8": "loses-track-of-the-list",
+       "11": "loses-track-of-the-list"
+      }
+     },
+     {
+      "id": "m7-3-7-5-3-3",
+      "show": "List: 7, 3, 7, 5, 3, 3. Plot: 3 has 2 X, 5 has 1 X, 7 has 2 X.",
+      "a": "3",
+      "no": {
+       "5": "loses-track-of-the-list",
+       "7": "loses-track-of-the-list"
+      }
+     },
+     {
+      "id": "m12-16-14-16-12-14",
+      "show": "List: 12, 16, 14, 16, 12, 14. Plot: 12 has 2 X, 14 has 1 X, 16 has 2 X.",
+      "a": "14",
+      "no": {
+       "12": "loses-track-of-the-list",
+       "16": "loses-track-of-the-list"
+      }
+     },
+     {
+      "id": "m2-5-2-5-6-5",
+      "show": "List: 2, 5, 2, 5, 6, 5. Plot: 2 has 2 X, 5 has 3 X, 6 has no X.",
+      "a": "6",
+      "no": {
+       "2": "loses-track-of-the-list",
+       "5": "loses-track-of-the-list"
+      }
+     },
+     {
+      "id": "m17-15-17-16-15-17",
+      "show": "List: 17, 15, 17, 16, 15, 17. Plot: 15 has 2 X, 16 has 1 X, 17 has 2 X.",
+      "a": "17",
+      "no": {
+       "15": "loses-track-of-the-list",
+       "16": "loses-track-of-the-list"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "below-or-above",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "tells",
+    "items": [
+     {
+      "id": "books-all",
+      "show": "Books, one X for each reader. 1: 3 X, 2: 5 X, 4: 4 X, 6: 1 X.",
+      "a": "13",
+      "no": {
+       "4": "counts-the-places",
+       "6": "gives-the-last-number"
+      }
+     },
+     {
+      "id": "books-most",
+      "show": "Books, one X for each reader. 1: 3 X, 2: 5 X, 4: 4 X, 6: 1 X.",
+      "a": "2",
+      "no": {
+       "1": "picks-a-lower-stack",
+       "5": "gives-the-highest-stack"
+      }
+     },
+     {
+      "id": "books-over",
+      "show": "Books, one X for each reader. 1: 3 X, 2: 5 X, 4: 4 X, 6: 1 X.",
+      "a": "5",
+      "no": {
+       "8": "goes-the-wrong-way",
+       "10": "counts-the-mark-itself"
+      }
+     },
+     {
+      "id": "pets-all",
+      "show": "Pets, one X for each home. 1: 6 X, 2: 4 X, 3: 2 X, 5: 1 X.",
+      "a": "13",
+      "no": {
+       "4": "counts-the-places",
+       "14": "one-off"
+      }
+     },
+     {
+      "id": "pets-most",
+      "show": "Pets, one X for each home. 1: 6 X, 2: 4 X, 3: 2 X, 5: 1 X.",
+      "a": "1",
+      "no": {
+       "5": "gives-the-last-number",
+       "6": "gives-the-highest-stack"
+      }
+     },
+     {
+      "id": "pets-over",
+      "show": "Pets, one X for each home. 1: 6 X, 2: 4 X, 3: 2 X, 5: 1 X.",
+      "a": "7",
+      "no": {
+       "3": "counts-the-places",
+       "6": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "goals-all",
+      "show": "Goals, one X for each game. 1: 2 X, 3: 6 X, 4: 3 X, 7: 1 X.",
+      "a": "12",
+      "no": {
+       "13": "one-off",
+       "15": "adds-the-numbers-below"
+      }
+     },
+     {
+      "id": "goals-most",
+      "show": "Goals, one X for each game. 1: 2 X, 3: 6 X, 4: 3 X, 7: 1 X.",
+      "a": "3",
+      "no": {
+       "1": "picks-a-lower-stack",
+       "6": "gives-the-highest-stack"
+      }
+     },
+     {
+      "id": "goals-over",
+      "show": "Goals, one X for each game. 1: 2 X, 3: 6 X, 4: 3 X, 7: 1 X.",
+      "a": "4",
+      "no": {
+       "2": "counts-the-places",
+       "8": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "eggs-all",
+      "show": "Eggs, one X for each nest. 2: 1 X, 3: 4 X, 4: 7 X, 6: 3 X.",
+      "a": "15",
+      "no": {
+       "4": "counts-the-places",
+       "6": "gives-the-last-number"
+      }
+     },
+     {
+      "id": "eggs-most",
+      "show": "Eggs, one X for each nest. 2: 1 X, 3: 4 X, 4: 7 X, 6: 3 X.",
+      "a": "4",
+      "no": {
+       "2": "picks-a-lower-stack",
+       "7": "gives-the-highest-stack"
+      }
+     },
+     {
+      "id": "eggs-over",
+      "show": "Eggs, one X for each nest. 2: 1 X, 3: 4 X, 4: 7 X, 6: 3 X.",
+      "a": "10",
+      "no": {
+       "14": "counts-the-mark-itself",
+       "15": "counts-every-x"
+      }
+     },
+     {
+      "id": "peas-all",
+      "show": "Peas, one X for each pod. 5: 2 X, 6: 3 X, 7: 5 X, 9: 4 X.",
+      "a": "14",
+      "no": {
+       "4": "counts-the-places",
+       "27": "adds-the-numbers-below"
+      }
+     },
+     {
+      "id": "peas-most",
+      "show": "Peas, one X for each pod. 5: 2 X, 6: 3 X, 7: 5 X, 9: 4 X.",
+      "a": "7",
+      "no": {
+       "5": "gives-the-highest-stack",
+       "6": "picks-a-lower-stack"
+      }
+     },
+     {
+      "id": "peas-over",
+      "show": "Peas, one X for each pod. 5: 2 X, 6: 3 X, 7: 5 X, 9: 4 X.",
+      "a": "9",
+      "no": {
+       "2": "counts-the-places",
+       "5": "goes-the-wrong-way"
+      }
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "how-long-are-our-words",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "the first 20 words on a page of a storybook",
+      "o": "the first 20 words on another page of the same book"
+     },
+     {
+      "w": "the first 20 words on a page of a newspaper or a letter",
+      "o": "the first 20 words of a picture book, over more than one page if needed"
+     },
+     {
+      "w": "the last 20 words of a book you both like",
+      "o": "the first 20 words of the same book"
+     }
+    ]
+   },
+   "materials": "a book or paper to read from | paper, ruler, pencil",
+   "setup": "your child counts the letters in {w} and writes the numbers in a list",
+   "ask": "ask: where must the number line begin and end? | your child draws it in even steps and puts one X for each word, straight above each other | count the X: there must be 20 | ask: which length came up most often? how many words are longer than 5 letters? | then guess: what would the plot look like for {o}? do it and compare | there is no one right plot; it must fit your list",
+   "watch": [
+    {
+     "see": "leaves out numbers that no word has",
+     "means": "may think that an empty place is not needed",
+     "next": "ask: how can we see that there is a gap?"
+    },
+    {
+     "see": "there are more or fewer than 20 X",
+     "means": "may have lost the place in the list",
+     "next": "cross off each number as its X is drawn"
+    },
+    {
+     "see": "X of different sizes, so stacks cannot be compared",
+     "means": "may not see that height counts",
+     "next": "use squared paper, one square for each X"
+    },
+    {
+     "see": "says that all books are like that",
+     "means": "one page of 20 words is not enough to know",
+     "next": "ask: how could we find out more?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "can-you-say-that",
+   "can": "claim",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "rainy days in a week, one X for each of 12 weeks: 0 has 2 X, 1 has 5, 2 has 3, 5 has 2",
+      "c": "Most weeks had one rainy day",
+      "a": "no: 5 of 12 weeks is fewer than half; but one rainy day came up most often"
+     },
+     {
+      "p": "cookies eaten, one X for each of 10 people: 1 has 3 X, 2 has 4, 3 has 2, 8 has 1",
+      "c": "The one who ate 8 was very hungry",
+      "a": "the plot does not tell why; it only shows that one person ate 8"
+     },
+     {
+      "p": "jumps over a rope without a slip, one X for each of 11 tries: 4 has 2 X, 5 has 2, 6 has 6, 9 has 1",
+      "c": "More than half of the tries ended at 6",
+      "a": "yes: 6 of 11 tries is more than half"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "draw this plot on a line with even steps: {p}",
+   "ask": "say: somebody looks at the plot and says: {c} | ask: can you say that from this plot? how do you know? | answer: {a} | then your child says one thing that the plot does show",
+   "watch": [
+    {
+     "see": "agrees because it sounds likely",
+     "means": "may not go back to the X",
+     "next": "ask: which X tell you that?"
+    },
+    {
+     "see": "counts the X and compares with all of them",
+     "means": "may read the plot well",
+     "next": "ask: how would you say it so that it is quite true?"
+    },
+    {
+     "see": "mixes up the number of X with the number below",
+     "means": "may need to say what one X stands for",
+     "next": "point to one X: whose is this? what does it say?"
+    },
+    {
+     "see": "gives a likely story as a reason",
+     "means": "a good thought, but the plot does not hold it",
+     "next": "ask: is that in the plot or in your head?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "half and quarter inches": "line-plots-3rd",
+  "choosing the ends of the line": "line-plot-measurements"
+ },
+ "sources": [
+  "https://thirdspacelearning.com/us/math-resources/topic-guides/measurement-and-data/line-plot"
+ ]
+}

@@ -1,0 +1,149 @@
+{
+ "title": "Lines of symmetry",
+ "intro": "Your child is learning that a line of symmetry is a fold line on which both halves meet everywhere. A shape can have none, one, several or, like a circle, no end of them.",
+ "errors": {
+  "any-line-through-the-middle": {
+   "means": "Your child may think that any line through the middle will do.",
+   "next": "Cut the shape out and fold it there."
+  },
+  "cuts-beside-the-middle": {
+   "means": "Your child may be looking at its direction only.",
+   "next": "Measure from the line to both edges."
+  },
+  "folds-corner-to-corner": {
+   "means": "Your child may think that two equal parts are enough.",
+   "next": "Fold a sheet of paper that way. Ask, \"What sticks out?\""
+  },
+  "looks-for-upright-lines-only": {
+   "means": "Your child may be looking for an upright fold only.",
+   "next": "Turn the paper by a quarter and look again."
+  },
+  "wrong-group": {
+   "means": "Your child may be guessing, or may see the shape in another way.",
+   "next": "Draw the shape and show each fold with a ruler."
+  },
+  "misses-a-line": {
+   "means": "Your child may not have a fold in mind.",
+   "next": "Cut the shape out and try."
+  },
+  "stops-too-early": {
+   "means": "Your child may stop after the first ones.",
+   "next": "Try folds that stand, lie and slant."
+  },
+  "takes-equal-halves-for-a-fold": {
+   "means": "Your child may think that equal parts are enough.",
+   "next": "Draw it, cut it out and fold it on that line. Ask, \"What sticks out?\""
+  },
+  "folds-corner-to-corner-too": {
+   "means": "Your child may be treating it like a square.",
+   "next": "Fold a sheet of paper from corner to corner."
+  },
+  "takes-any-line-through-the-middle": {
+   "means": "Your child may think that any line through the middle works.",
+   "next": "Fold one of them and ask, \"Do the edges meet?\""
+  }
+ },
+ "tasks": {
+  "the-fold-that-works": {
+   "title": "Find the fold",
+   "about": "This checks whether your child picks the fold that works, among all kinds of shapes."
+  },
+  "how-many-lines": {
+   "title": "How many lines?",
+   "about": "This checks whether your child knows how many lines a shape has."
+  },
+  "cut-from-the-fold": {
+   "title": "Cut from the fold",
+   "materials": "A few sheets of paper, a pencil and blunt scissors.",
+   "setup": "Fold a sheet {f}. On the folded paper your child draws {c}.",
+   "say": "Before cutting say, \"Draw what it will look like when we open it.\" Ask, \"How many lines of symmetry will you see for sure?\" Your child cuts along the line and opens it. Answer: {a}. Ask, \"Which folds are lines of symmetry? Are there more?\" Fold lines that are surely lines of symmetry: {k}.",
+   "watch": [
+    {
+     "see": "Draws {x}.",
+     "means": "Your child may see only the part in front.",
+     "next": "Open the paper once, slowly, and draw again."
+    },
+    {
+     "see": "Foresees the whole shape.",
+     "means": "Your child may turn a half into a whole in the mind.",
+     "next": "Ask, \"What must I cut to get a square?\""
+    },
+    {
+     "see": "Cuts at the open edges, not at the fold.",
+     "means": "The paper then comes apart in pieces.",
+     "next": "Find the fold with a finger before drawing."
+    },
+    {
+     "see": "Gets the halves a little off.",
+     "means": "That is normal when folding.",
+     "next": "Crease the fold with a fingernail and try again."
+    }
+   ],
+   "safety": "Use blunt scissors, sitting down."
+  },
+  "make-one-with-just-so-many": {
+   "title": "Make one with so many",
+   "materials": "Squared paper, a pencil, a ruler and blunt scissors.",
+   "setup": "Start with nothing drawn.",
+   "say": "Say, \"Draw a shape with {n}, as strange as you like.\" Then test it. {q} Ask, \"Could there be a line you have not found? Turn the paper. Are there more now?\" Shapes like these fit: {e}. A hint if needed: {h}.",
+   "watch": [
+    {
+     "see": "Makes a shape with more or fewer lines than asked.",
+     "means": "Your child may not have tried all folds.",
+     "next": "Ask, \"Which small change would put it right?\""
+    },
+    {
+     "see": "Says that turning the shape gives new lines.",
+     "means": "The lines turn with the shape, and their number stays.",
+     "next": "Mark the lines in color, then turn the paper."
+    },
+    {
+     "see": "Draws a slanting line of symmetry.",
+     "means": "That is fine, and harder.",
+     "next": "Ask, \"How can you check it with the squares?\""
+    },
+    {
+     "see": "Always draws the same easy shape.",
+     "means": "Your child may be playing safe.",
+     "next": "Ask, \"What is the oddest one that still fits?\""
+    }
+   ],
+   "safety": "Use blunt scissors, sitting down.",
+   "values": {
+    "cut it out and try folds in every direction; none may work": "Cut it out and try folds in every direction. None may work.",
+    "your child draws the lines, cuts it out and folds on each line": "Your child draws the lines, cuts it out and folds on each line."
+   }
+  }
+ },
+ "lines": {
+  "many": "How many lines of symmetry does it have? Letters are plain printed capitals. Tap one. Then tap the check mark.",
+  "many.w0": "Z looks the same after half a turn, but no fold makes its halves meet.",
+  "many.w1": "N looks the same after half a turn, but no fold makes its halves meet.",
+  "many.w2": "S looks the same after half a turn, but no fold makes its halves meet.",
+  "many.w3": "The bars of F stick out on one side and are not alike above and below.",
+  "many.w4": "No two sides match, so no fold brings one side onto another.",
+  "many.w5": "Every fold leaves corners sticking out, though a cut through the middle makes equal parts.",
+  "many.w6": "J has its hook on one side only.",
+  "many.w7": "Only the fold straight down the middle works.",
+  "many.w8": "Only the fold straight down the middle works.",
+  "many.w9": "Only the fold straight across works: top bar on bottom bar.",
+  "many.w10": "Only the fold straight across works.",
+  "many.w11": "The fold goes from the corner between the equal sides to the middle of the third side.",
+  "many.w12": "Only the fold through the middle of the flat side works.",
+  "many.w13": "Only the fold from the top corner to the bottom corner works. The other one brings short sides onto long ones.",
+  "many.w14": "The folds through the middles of the sides work. Corner to corner does not.",
+  "many.w15": "One fold down the middle, one straight across.",
+  "many.w16": "One fold down the middle, one straight across.",
+  "many.w17": "One fold the long way, one the short way.",
+  "many.w18": "Both folds from corner to corner work. Folds through the middles of the sides do not.",
+  "many.w19": "One fold down the middle, one straight across.",
+  "many.w20": "It is a long thin rectangle: one fold down the middle, one the long way.",
+  "many.w21": "Four: two through the middles of the sides, two from corner to corner.",
+  "many.w22": "Three: one from each corner to the middle of the side across.",
+  "many.w23": "Every line through the center works, so there is no end of them.",
+  "many.w24": "Eight equal sides and eight equal corners give eight lines.",
+  "many.w25": "Four: up and down, across, and two slanting between the arms.",
+  "many.w26": "Six: three from corner to corner, three through the middles of sides.",
+  "many.w27": "Five: one from each corner to the middle of the side across."
+ }
+}

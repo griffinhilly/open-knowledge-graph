@@ -1,0 +1,162 @@
+{
+ "title": "Unit fractions",
+ "intro": "Your child is learning that a unit fraction is one of the equal parts. The larger the bottom number, the smaller the piece, as long as the whole is the same.",
+ "errors": {
+  "starts-at-the-end": {
+   "means": "Your child may take a larger bottom number for a larger piece, or may have read smallest as largest.",
+   "next": "Fold two equal strips, one into 2 and one into 8 parts, and compare one part of each."
+  },
+  "swaps-two-steps": {
+   "means": "Your child may not be sure with fractions that are close.",
+   "next": "Ask, \"Into how many parts was the bar cut each time?\""
+  },
+  "repeats-the-bottom-number": {
+   "means": "Your child may be guessing from the numbers in sight.",
+   "next": "Draw the bar with all its pieces and color the goal."
+  },
+  "one-piece-off": {
+   "means": "Your child may lose count, or count cuts and not pieces.",
+   "next": "Draw the bar and count the pieces."
+  },
+  "takes-one-piece": {
+   "means": "Your child may be looking at the 1 on top.",
+   "next": "Draw one piece in the bar and ask, \"Is it full?\""
+  },
+  "takes-the-numbers-apart": {
+   "means": "Your child may be looking for a sum to do.",
+   "next": "Draw the bar with all its pieces and color the goal."
+  },
+  "fills-the-whole-bar": {
+   "means": "Your child may forget what was asked.",
+   "next": "Ask, \"How much of the bar do we want?\""
+  },
+  "gives-the-other-part": {
+   "means": "Your child may have taken the wrong pile.",
+   "next": "Ask, \"Which pile did the question want?\""
+  },
+  "takes-away-the-bottom": {
+   "means": "Your child may read the 3 as three things, not as three equal shares.",
+   "next": "Deal the things out into that many piles."
+  },
+  "repeats-a-number": {
+   "means": "Your child may not have caught the question.",
+   "next": "Read only the question again."
+  }
+ },
+ "tasks": {
+  "smallest-piece-first": {
+   "title": "Smallest piece first",
+   "about": "This checks whether your child puts unit fractions in order of size."
+  },
+  "how-many-pieces": {
+   "title": "How many pieces?",
+   "about": "This checks whether your child says how many pieces fill a whole, a half or a third."
+  },
+  "one-part-of-a-number": {
+   "title": "One part of a number",
+   "about": "This checks whether your child takes a fifth to a tenth of a number."
+  },
+  "one-more-fold": {
+   "title": "One more fold",
+   "materials": "A strip of thin paper, about 11 inches long and 1 inch wide, a second strip just like it, and a pencil.",
+   "setup": "Your child folds the first strip {f}, opens it and names one part. Answer: {p}. The second strip stays whole.",
+   "say": "Say, \"Fold it up again, then fold {n}.\" Before each opening ask, \"How many parts will there be? What is one part called? Will it be longer or shorter than before?\" Open, count and compare with the whole strip. Answer: {a}. Each new part is {k} as the one before. Ask, \"The bottom number grew. What happened to the part?\"",
+   "watch": [
+    {
+     "see": "{z}",
+     "means": "Your child may think that a fold adds parts.",
+     "next": "Open it and count. Ask, \"What did the fold do to every part?\""
+    },
+    {
+     "see": "Says that the part gets larger because the number does.",
+     "means": "Your child may take the bottom number for the size.",
+     "next": "Lay one part of each beside the other."
+    },
+    {
+     "see": "Foresees number and name.",
+     "means": "Your child may see that a fold multiplies.",
+     "next": "Ask, \"What would the next fold give?\""
+    },
+    {
+     "see": "Cannot fold the thick paper well anymore.",
+     "means": "That is normal after two or three folds.",
+     "next": "Open it and draw the next lines instead."
+    }
+   ],
+   "values": {
+    "adds the parts: 2, then 4, then 6": "Adds the parts: 2, then 4, then 6.",
+    "adds the parts: 3, then 5, or 3, then 6, then 9": "Adds the parts: 3, then 5, or 3, then 6, then 9.",
+    "adds the parts: 2 and 3 make 5": "Adds the parts: 2 and 3 make 5."
+   }
+  },
+  "same-piece-two-wholes": {
+   "title": "Same piece, two wholes",
+   "materials": "Two paper strips, each {l} long and 1 inch wide, plus paper, a pencil and a ruler. For a ribbon of 12 inches, two sheets taped together.",
+   "setup": "Lay the two strips on the table. They are the same length.",
+   "say": "Say, \"These came from two different ribbons. This one was {f} of its ribbon, and that one was {g} of its ribbon.\" Ask, \"Which ribbon was longer? Why?\" Then ask your child to draw both ribbons as long as they were. Answer: {a}. The longer one is {w}.",
+   "watch": [
+    {
+     "see": "Says that they were the same because the pieces are.",
+     "means": "Your child may be looking at the piece only.",
+     "next": "Ask, \"How many of these make the whole ribbon?\""
+    },
+    {
+     "see": "Picks the one with the smaller bottom number.",
+     "means": "Your child may think that a larger fraction means a larger ribbon.",
+     "next": "Lay the piece again and again until the ribbon is whole."
+    },
+    {
+     "see": "Says how many pieces each ribbon needs.",
+     "means": "Your child may be building the whole from its part.",
+     "next": "Ask, \"What if the piece were 1/100 of a ribbon?\""
+    },
+    {
+     "see": "Is surprised.",
+     "means": "That is good, since the piece is the same and the wholes are not.",
+     "next": "Ask, \"So can 1/6 be as long as 1/3?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "build": "How many of these pieces do you need? Tap one. Then tap the check mark.",
+  "build.p8for1": "How many pieces make a whole bar? Tap one. Then tap the check mark.",
+  "build.p8for1.why": "The bottom number tells it: 8 equal pieces make the whole.",
+  "build.p5for1": "How many pieces make a whole bar? Tap one. Then tap the check mark.",
+  "build.p5for1.why": "The bottom number tells it: 5 equal pieces make the whole.",
+  "build.p8for2": "How many pieces make 1/2 of the bar? Tap one. Then tap the check mark.",
+  "build.p8for2.why": "8 pieces make the whole. 1/2 is one of 2 equal parts, and 8 ÷ 2 = 4.",
+  "build.p6for2": "How many pieces make 1/2 of the bar? Tap one. Then tap the check mark.",
+  "build.p6for2.why": "6 pieces make the whole. 1/2 is one of 2 equal parts, and 6 ÷ 2 = 3.",
+  "build.p6for3": "How many pieces make 1/3 of the bar? Tap one. Then tap the check mark.",
+  "build.p6for3.why": "6 pieces make the whole. 1/3 is one of 3 equal parts, and 6 ÷ 3 = 2.",
+  "build.p12for3": "How many pieces make 1/3 of the bar? Tap one. Then tap the check mark.",
+  "build.p12for3.why": "12 pieces make the whole. 1/3 is one of 3 equal parts, and 12 ÷ 3 = 4.",
+  "build.p8for4": "How many pieces make 1/4 of the bar? Tap one. Then tap the check mark.",
+  "build.p8for4.why": "8 pieces make the whole. 1/4 is one of 4 equal parts, and 8 ÷ 4 = 2.",
+  "build.p12for4": "How many pieces make 1/4 of the bar? Tap one. Then tap the check mark.",
+  "build.p12for4.why": "12 pieces make the whole. 1/4 is one of 4 equal parts, and 12 ÷ 4 = 3.",
+  "build.p10for2": "How many pieces make 1/2 of the bar? Tap one. Then tap the check mark.",
+  "build.p10for2.why": "10 pieces make the whole. 1/2 is one of 2 equal parts, and 10 ÷ 2 = 5.",
+  "build.p9for3": "How many pieces make 1/3 of the bar? Tap one. Then tap the check mark.",
+  "build.p9for3.why": "9 pieces make the whole. 1/3 is one of 3 equal parts, and 9 ÷ 3 = 3.",
+  "build.p12for2": "How many pieces make 1/2 of the bar? Tap one. Then tap the check mark.",
+  "build.p12for2.why": "12 pieces make the whole. 1/2 is one of 2 equal parts, and 12 ÷ 2 = 6.",
+  "build.p10for5": "How many pieces make 1/5 of the bar? Tap one. Then tap the check mark.",
+  "build.p10for5.why": "10 pieces make the whole. 1/5 is one of 5 equal parts, and 10 ÷ 5 = 2.",
+  "build.p12for6": "How many pieces make 1/6 of the bar? Tap one. Then tap the check mark.",
+  "build.p12for6.why": "12 pieces make the whole. 1/6 is one of 6 equal parts, and 12 ÷ 6 = 2.",
+  "build.p4for2": "How many pieces make 1/2 of the bar? Tap one. Then tap the check mark.",
+  "build.p4for2.why": "4 pieces make the whole. 1/2 is one of 2 equal parts, and 4 ÷ 2 = 2.",
+  "build.p10for1": "How many pieces make a whole bar? Tap one. Then tap the check mark.",
+  "build.p10for1.why": "The bottom number tells it: 10 equal pieces make the whole.",
+  "build.p16for4": "How many pieces make 1/4 of the bar? Tap one. Then tap the check mark.",
+  "build.p16for4.why": "16 pieces make the whole. 1/4 is one of 4 equal parts, and 16 ÷ 4 = 4.",
+  "fine": "Pieces of the same bar: put them in order, smallest piece first. Tap them in order. Then tap the check mark.",
+  "fine.why": "More equal pieces from the same bar means smaller pieces. So the largest bottom number is the smallest piece.",
+  "mid": "Pieces of the same bar: put them in order, smallest piece first. Tap them in order. Then tap the check mark.",
+  "mid.why": "More equal pieces from the same bar means smaller pieces. So the largest bottom number is the smallest piece.",
+  "wide": "Pieces of the same bar: put them in order, smallest piece first. Tap them in order. Then tap the check mark.",
+  "wide.why": "More equal pieces from the same bar means smaller pieces. So the largest bottom number is the smallest piece."
+ }
+}

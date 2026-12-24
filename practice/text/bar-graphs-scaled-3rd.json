@@ -1,0 +1,160 @@
+{
+ "title": "Bar graphs with bigger steps",
+ "intro": "Your child is learning to read bar graphs where one line is worth more than 1. The number printed at the top of a bar is already the amount.",
+ "errors": {
+  "counts-the-lines": {
+   "means": "Your child may be taking each line for 1.",
+   "next": "Say what the first line above 0 is worth, then count up by that."
+  },
+  "adds-instead": {
+   "means": "Your child may hear the word more and add.",
+   "next": "Lay a ruler on top of the shorter bar. Ask, \"How far does the other one go past it?\""
+  },
+  "reads-one-bar": {
+   "means": "Your child may stop after the first number.",
+   "next": "Ask, \"And the other one?\""
+  },
+  "reads-the-wrong-bar": {
+   "means": "Your child may be slipping to the next bar.",
+   "next": "Put a finger on the name and go straight up."
+  },
+  "one-line-off": {
+   "means": "Your child may slip while going across from the top of the bar.",
+   "next": "Lay a ruler from the top of the bar to the numbers."
+  },
+  "takes-the-next-number": {
+   "means": "Your child may go to the nearest number in sight.",
+   "next": "Ask, \"Does the bar reach that line?\""
+  },
+  "reads-a-line-as-one": {
+   "means": "Your child may be counting lines by ones.",
+   "next": "Ask, \"How far is it from one printed number to the next? How many steps lead there?\""
+  },
+  "takes-the-number-below": {
+   "means": "Your child may be leaving the blank lines out.",
+   "next": "Ask, \"Does the bar stop there or go on?\""
+  },
+  "gives-a-blank-line-a-full-step": {
+   "means": "Your child may think that every line goes up by the printed step.",
+   "next": "Count on from 0 line by line. Ask, \"Do you land on the next printed number?\""
+  }
+ },
+ "tasks": {
+  "steps-of-six-and-more": {
+   "title": "Read bigger steps",
+   "about": "This checks whether your child reads bars with steps of 6, 25 and 50."
+  },
+  "lines-with-no-number": {
+   "title": "Lines with no number",
+   "about": "This checks whether your child works out a line that has no number."
+  },
+  "one-bar-is-wrong": {
+   "title": "One bar is wrong",
+   "materials": "Squared paper, a ruler and a pencil.",
+   "setup": "Write these numbers: {t}. Draw a bar graph with {s}, a number on every line, and these bars: {b}.",
+   "say": "Say, \"Somebody made this graph from these numbers.\" Ask, \"Is it right? Check every bar. What do you think happened?\" Your child mends it. Answer: {w}. What happened: {h}.",
+   "watch": [
+    {
+     "see": "Looks at the bars only and says it is fine.",
+     "means": "{o}",
+     "next": "{j}"
+    },
+    {
+     "see": "Finds the slip and says how it came about.",
+     "means": "Your child may see what one line is worth.",
+     "next": "Ask, \"How would you explain that to the one who drew it?\""
+    },
+    {
+     "see": "Wants to change the number, not the bar.",
+     "means": "Your child may not see that the count comes first.",
+     "next": "Ask, \"Which of the two did somebody count?\""
+    },
+    {
+     "see": "Says a bar between two lines is always a mistake.",
+     "means": "Your child may think that bars must end on a line.",
+     "next": "Ask, \"Where would 45 have to end?\""
+    }
+   ],
+   "safety": "Keep pencil points away from faces.",
+   "values": {
+    "may not compare with the numbers": "Your child may not be comparing with the numbers.",
+    "right about the bars; may not miss the names": "Your child is right about the bars, and may not miss the names.",
+    "ask: what does this bar say? what should it say?": "Ask, \"What does this bar say? What should it say?\"",
+    "ask: which color is this bar? how would a stranger know?": "Ask, \"Which color is this bar? How would a stranger know?\""
+   }
+  },
+  "the-side-is-covered": {
+   "title": "The side is covered",
+   "materials": "Squared paper, a pencil and a strip of paper as a cover.",
+   "setup": "Draw three bars, each beginning at 0: {b}. On each line at the side write {s}, one number for each square. Cover the numbers with the strip.",
+   "say": "Say, \"The numbers are hidden. Each square is worth the same, and the bars begin at 0.\" Ask, \"What can you still tell? What can you not tell?\" Write both down. Then take the strip off and ask how many there are of each. Still to be seen: {c1}. Not to be seen: how many. With the numbers: {a}.",
+   "watch": [
+    {
+     "see": "Gives the number of squares as the number of animals.",
+     "means": "Your child may take one square for one.",
+     "next": "Ask, \"Who told you what a square is worth?\""
+    },
+    {
+     "see": "Says you cannot tell anything.",
+     "means": "Your child may not see that the bars can still be compared.",
+     "next": "Ask, \"Which bar is the highest? Would new numbers change that?\""
+    },
+    {
+     "see": "Says how many times as high one is.",
+     "means": "Your child may be comparing bars well. This works only because they begin at 0.",
+     "next": "Ask, \"What if the side began at 20?\""
+    },
+    {
+     "see": "Reads the numbers off one by one after the strip is gone.",
+     "means": "Your child may be sure of the step.",
+     "next": "Ask, \"{q}? Can you get that from the squares alone?\" The answer is {d}, and not without the numbers."
+    }
+   ],
+   "safety": "Keep pencil points away from faces.",
+   "values": {
+    "how many more dogs than birds": "How many more dogs than birds",
+    "how many more birds than dogs": "How many more birds than dogs",
+    "how many more cats than birds": "How many more cats than birds"
+   }
+  }
+ },
+ "lines": {
+  "blank": "The numbers at the side stand only on some lines. What is the bar worth? Tap one. Then tap the check mark.",
+  "blank.s20b1at20k1": "What number does the bar show? Tap one. Then tap the check mark.",
+  "blank.s20b1at20k1.why": "1 blank line makes 2 equal steps from one number to the next. 20 ÷ 2 = 10, so each step is 10. 20 + 10 = 30.",
+  "blank.s10b1at30k1": "What number does the bar show? Tap one. Then tap the check mark.",
+  "blank.s10b1at30k1.why": "1 blank line makes 2 equal steps from one number to the next. 10 ÷ 2 = 5, so each step is 5. 30 + 5 = 35.",
+  "blank.s50b1at100k1": "What number does the bar show? Tap one. Then tap the check mark.",
+  "blank.s50b1at100k1.why": "1 blank line makes 2 equal steps from one number to the next. 50 ÷ 2 = 25, so each step is 25. 100 + 25 = 125.",
+  "blank.s100b1at200k1": "What number does the bar show? Tap one. Then tap the check mark.",
+  "blank.s100b1at200k1.why": "1 blank line makes 2 equal steps from one number to the next. 100 ÷ 2 = 50, so each step is 50. 200 + 50 = 250.",
+  "blank.s10b4at20k2": "What number does the bar show? Tap one. Then tap the check mark.",
+  "blank.s10b4at20k2.why": "4 blank lines make 5 equal steps from one number to the next. 10 ÷ 5 = 2, so each step is 2. 20 + 2 × 2 = 24.",
+  "blank.s10b4at40k3": "What number does the bar show? Tap one. Then tap the check mark.",
+  "blank.s10b4at40k3.why": "4 blank lines make 5 equal steps from one number to the next. 10 ÷ 5 = 2, so each step is 2. 40 + 3 × 2 = 46.",
+  "blank.s20b3at40k1": "What number does the bar show? Tap one. Then tap the check mark.",
+  "blank.s20b3at40k1.why": "3 blank lines make 4 equal steps from one number to the next. 20 ÷ 4 = 5, so each step is 5. 40 + 5 = 45.",
+  "blank.s20b3at20k3": "What number does the bar show? Tap one. Then tap the check mark.",
+  "blank.s20b3at20k3.why": "3 blank lines make 4 equal steps from one number to the next. 20 ÷ 4 = 5, so each step is 5. 20 + 3 × 5 = 35.",
+  "blank.s100b3at100k1": "What number does the bar show? Tap one. Then tap the check mark.",
+  "blank.s100b3at100k1.why": "3 blank lines make 4 equal steps from one number to the next. 100 ÷ 4 = 25, so each step is 25. 100 + 25 = 125.",
+  "blank.s100b3at200k3": "What number does the bar show? Tap one. Then tap the check mark.",
+  "blank.s100b3at200k3.why": "3 blank lines make 4 equal steps from one number to the next. 100 ÷ 4 = 25, so each step is 25. 200 + 3 × 25 = 275.",
+  "blank.s25b4at50k2": "What number does the bar show? Tap one. Then tap the check mark.",
+  "blank.s25b4at50k2.why": "4 blank lines make 5 equal steps from one number to the next. 25 ÷ 5 = 5, so each step is 5. 50 + 2 × 5 = 60.",
+  "blank.s50b4at50k3": "What number does the bar show? Tap one. Then tap the check mark.",
+  "blank.s50b4at50k3.why": "4 blank lines make 5 equal steps from one number to the next. 50 ÷ 5 = 10, so each step is 10. 50 + 3 × 10 = 80.",
+  "blank.s40b1at80k1": "What number does the bar show? Tap one. Then tap the check mark.",
+  "blank.s40b1at80k1.why": "1 blank line makes 2 equal steps from one number to the next. 40 ÷ 2 = 20, so each step is 20. 80 + 20 = 100.",
+  "blank.s30b2at30k1": "What number does the bar show? Tap one. Then tap the check mark.",
+  "blank.s30b2at30k1.why": "2 blank lines make 3 equal steps from one number to the next. 30 ÷ 3 = 10, so each step is 10. 30 + 10 = 40.",
+  "blank.s30b2at60k2": "What number does the bar show? Tap one. Then tap the check mark.",
+  "blank.s30b2at60k2.why": "2 blank lines make 3 equal steps from one number to the next. 30 ÷ 3 = 10, so each step is 10. 60 + 2 × 10 = 80.",
+  "blank.s60b2at60k1": "What number does the bar show? Tap one. Then tap the check mark.",
+  "blank.s60b2at60k1.why": "2 blank lines make 3 equal steps from one number to the next. 60 ÷ 3 = 20, so each step is 20. 60 + 20 = 80.",
+  "blank.s12b2at24k1": "What number does the bar show? Tap one. Then tap the check mark.",
+  "blank.s12b2at24k1.why": "2 blank lines make 3 equal steps from one number to the next. 12 ÷ 3 = 4, so each step is 4. 24 + 4 = 28.",
+  "blank.s50b4at150k1": "What number does the bar show? Tap one. Then tap the check mark.",
+  "blank.s50b4at150k1.why": "4 blank lines make 5 equal steps from one number to the next. 50 ÷ 5 = 10, so each step is 10. 150 + 10 = 160."
+ }
+}

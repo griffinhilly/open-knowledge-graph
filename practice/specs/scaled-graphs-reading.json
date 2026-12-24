@@ -1,0 +1,665 @@
+{
+ "topic": "scaled-graphs-reading",
+ "understand": {
+  "step": "first find out what one step is worth: take two printed numbers next to each other and find the difference",
+  "once": "use the step once: if you count squares, multiply; if you read a printed number, it is the amount already",
+  "compare": "bars from two graphs can be compared only by their numbers, not by their height",
+  "same": "a bar graph and a picture graph can hold the same facts"
+ },
+ "can": {
+  "read": {
+   "claim": "produce",
+   "does": "reads bars with steps of 2, 25 and 50"
+  },
+  "once": {
+   "claim": "explain",
+   "does": "tells a counted square from a printed number"
+  },
+  "two": {
+   "claim": "explain",
+   "does": "compares bars from two graphs with different steps"
+  },
+  "change": {
+   "claim": "transfer",
+   "does": "carries the facts of a picture graph over into a bar graph"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "explains to somebody why they must not multiply a printed number"
+  }
+ },
+ "errors": {
+  "counts-the-lines": {
+   "looks": "counts lines, not what they are worth",
+   "suggests": "may take each line for 1",
+   "next": "say what the first line above 0 is worth, then count up by that"
+  },
+  "adds-instead": {
+   "looks": "adds where multiplying or comparing is asked",
+   "suggests": "may put the numbers in sight together",
+   "next": "say it square by square: 5, 10, 15"
+  },
+  "reads-one-bar": {
+   "looks": "gives the taller bar",
+   "suggests": "may stop after the first number",
+   "next": "ask: and the other one?"
+  },
+  "reads-the-wrong-bar": {
+   "looks": "gives the number of another bar",
+   "suggests": "may slip to the next bar",
+   "next": "put a finger on the name and go straight up"
+  },
+  "one-line-off": {
+   "looks": "one line too high or too low",
+   "suggests": "may slip while going across from the top of the bar",
+   "next": "lay a ruler from the top of the bar to the numbers"
+  },
+  "multiplies-a-printed-number": {
+   "looks": "multiplies the printed number by the step",
+   "suggests": "may use the step twice",
+   "next": "ask: who already counted by the step, you or the one who wrote the numbers?"
+  },
+  "counts-the-squares": {
+   "looks": "gives the number of squares",
+   "suggests": "may take one square for one",
+   "next": "ask: how many people is one square?"
+  },
+  "one-step-off": {
+   "looks": "one or two steps too many or too few",
+   "suggests": "may lose count",
+   "next": "count by the step with a finger on each square"
+  },
+  "gives-the-step": {
+   "looks": "gives the step, not the height",
+   "suggests": "may stop after finding the step",
+   "next": "ask: and where does the bar end?"
+  },
+  "goes-by-the-height": {
+   "looks": "takes the bar with more squares",
+   "suggests": "may compare squares, not people",
+   "next": "work out both numbers first"
+  },
+  "does-not-work-it-out": {
+   "looks": "says they are the same",
+   "suggests": "may be guessing",
+   "next": "work out both numbers and write them down"
+  },
+  "goes-by-the-step": {
+   "looks": "takes the graph with the larger step",
+   "suggests": "may look at the step only",
+   "next": "work out both numbers first"
+  }
+ },
+ "lines": {
+  "print": "how many people does the bar stand for?",
+  "two": "two graphs with different steps; which bar stands for more people?",
+  "print.sq5x3": "how many people?",
+  "print.sq5x3.why": "here the squares were counted, so multiply: 3 × 5 = 15",
+  "print.pr5x3": "how many people?",
+  "print.pr5x3.why": "the printed number is the amount already: 15; the step has done its work",
+  "print.sq10x4": "how many people?",
+  "print.sq10x4.why": "here the squares were counted, so multiply: 4 × 10 = 40",
+  "print.pr10x4": "how many people?",
+  "print.pr10x4.why": "the printed number is the amount already: 40; the step has done its work",
+  "print.sq2x7": "how many people?",
+  "print.sq2x7.why": "here the squares were counted, so multiply: 7 × 2 = 14",
+  "print.pr2x7": "how many people?",
+  "print.pr2x7.why": "the printed number is the amount already: 14; the step has done its work",
+  "print.sq20x3": "how many people?",
+  "print.sq20x3.why": "here the squares were counted, so multiply: 3 × 20 = 60",
+  "print.pr20x3": "how many people?",
+  "print.pr20x3.why": "the printed number is the amount already: 60; the step has done its work",
+  "print.sq4x6": "how many people?",
+  "print.sq4x6.why": "here the squares were counted, so multiply: 6 × 4 = 24",
+  "print.pr4x6": "how many people?",
+  "print.pr4x6.why": "the printed number is the amount already: 24; the step has done its work",
+  "print.sq50x3": "how many people?",
+  "print.sq50x3.why": "here the squares were counted, so multiply: 3 × 50 = 150",
+  "print.pr50x3": "how many people?",
+  "print.pr50x3.why": "the printed number is the amount already: 150; the step has done its work",
+  "print.sq25x4": "how many people?",
+  "print.sq25x4.why": "here the squares were counted, so multiply: 4 × 25 = 100",
+  "print.pr25x4": "how many people?",
+  "print.pr25x4.why": "the printed number is the amount already: 100; the step has done its work",
+  "print.sq3x8": "how many people?",
+  "print.sq3x8.why": "here the squares were counted, so multiply: 8 × 3 = 24",
+  "print.pr3x8": "how many people?",
+  "print.pr3x8.why": "the printed number is the amount already: 24; the step has done its work",
+  "two.a": "squares times step gives more for A",
+  "two.b": "squares times step gives more for B",
+  "two.s": "squares times step gives the same number for both"
+ },
+ "tasks": [
+  {
+   "id": "twos-quarters-fifties",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "barGraph",
+   "params": {
+    "labels": [
+     "bus",
+     "train",
+     "car",
+     "bike",
+     "boat",
+     "walking"
+    ],
+    "scale": [
+     2,
+     25,
+     50
+    ],
+    "tall": [
+     2,
+     9
+    ],
+    "asks": [
+     "read",
+     "more"
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "counted-or-printed",
+   "can": "once",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "print",
+    "items": [
+     {
+      "id": "sq5x3",
+      "show": "One square is 5 people. The bar is 3 squares high.",
+      "a": "15",
+      "no": {
+       "3": "counts-the-squares",
+       "8": "adds-instead"
+      }
+     },
+     {
+      "id": "pr5x3",
+      "show": "The numbers at the side go up by 5. The bar ends at the printed number 15.",
+      "a": "15",
+      "no": {
+       "3": "counts-the-squares",
+       "75": "multiplies-a-printed-number"
+      }
+     },
+     {
+      "id": "sq10x4",
+      "show": "One square is 10 people. The bar is 4 squares high.",
+      "a": "40",
+      "no": {
+       "4": "counts-the-squares",
+       "50": "one-step-off"
+      }
+     },
+     {
+      "id": "pr10x4",
+      "show": "The numbers at the side go up by 10. The bar ends at the printed number 40.",
+      "a": "40",
+      "no": {
+       "50": "one-step-off",
+       "400": "multiplies-a-printed-number"
+      }
+     },
+     {
+      "id": "sq2x7",
+      "show": "One square is 2 people. The bar is 7 squares high.",
+      "a": "14",
+      "no": {
+       "16": "one-step-off",
+       "18": "one-step-off"
+      }
+     },
+     {
+      "id": "pr2x7",
+      "show": "The numbers at the side go up by 2. The bar ends at the printed number 14.",
+      "a": "14",
+      "no": {
+       "2": "gives-the-step",
+       "7": "counts-the-squares"
+      }
+     },
+     {
+      "id": "sq20x3",
+      "show": "One square is 20 people. The bar is 3 squares high.",
+      "a": "60",
+      "no": {
+       "3": "counts-the-squares",
+       "23": "adds-instead"
+      }
+     },
+     {
+      "id": "pr20x3",
+      "show": "The numbers at the side go up by 20. The bar ends at the printed number 60.",
+      "a": "60",
+      "no": {
+       "3": "counts-the-squares",
+       "1200": "multiplies-a-printed-number"
+      }
+     },
+     {
+      "id": "sq4x6",
+      "show": "One square is 4 people. The bar is 6 squares high.",
+      "a": "24",
+      "no": {
+       "6": "counts-the-squares",
+       "28": "one-step-off"
+      }
+     },
+     {
+      "id": "pr4x6",
+      "show": "The numbers at the side go up by 4. The bar ends at the printed number 24.",
+      "a": "24",
+      "no": {
+       "28": "one-step-off",
+       "96": "multiplies-a-printed-number"
+      }
+     },
+     {
+      "id": "sq50x3",
+      "show": "One square is 50 people. The bar is 3 squares high.",
+      "a": "150",
+      "no": {
+       "200": "one-step-off",
+       "250": "one-step-off"
+      }
+     },
+     {
+      "id": "pr50x3",
+      "show": "The numbers at the side go up by 50. The bar ends at the printed number 150.",
+      "a": "150",
+      "no": {
+       "3": "counts-the-squares",
+       "50": "gives-the-step"
+      }
+     },
+     {
+      "id": "sq25x4",
+      "show": "One square is 25 people. The bar is 4 squares high.",
+      "a": "100",
+      "no": {
+       "4": "counts-the-squares",
+       "29": "adds-instead"
+      }
+     },
+     {
+      "id": "pr25x4",
+      "show": "The numbers at the side go up by 25. The bar ends at the printed number 100.",
+      "a": "100",
+      "no": {
+       "4": "counts-the-squares",
+       "2500": "multiplies-a-printed-number"
+      }
+     },
+     {
+      "id": "sq3x8",
+      "show": "One square is 3 people. The bar is 8 squares high.",
+      "a": "24",
+      "no": {
+       "8": "counts-the-squares",
+       "27": "one-step-off"
+      }
+     },
+     {
+      "id": "pr3x8",
+      "show": "The numbers at the side go up by 3. The bar ends at the printed number 24.",
+      "a": "24",
+      "no": {
+       "27": "one-step-off",
+       "72": "multiplies-a-printed-number"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "two-graphs-side-by-side",
+   "can": "two",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "two",
+    "groups": {
+     "a": "bar A",
+     "b": "bar B",
+     "s": "both the same"
+    },
+    "items": [
+     {
+      "t": "A: 6 squares of 5. B: 4 squares of 10.",
+      "g": "b",
+      "e": {
+       "a": "goes-by-the-height",
+       "s": "does-not-work-it-out"
+      }
+     },
+     {
+      "t": "A: 4 squares of 10. B: 6 squares of 5.",
+      "g": "a",
+      "e": {
+       "b": "goes-by-the-height",
+       "s": "does-not-work-it-out"
+      }
+     },
+     {
+      "t": "A: 3 squares of 5. B: 8 squares of 2.",
+      "g": "b",
+      "e": {
+       "a": "goes-by-the-step",
+       "s": "does-not-work-it-out"
+      }
+     },
+     {
+      "t": "A: 8 squares of 2. B: 3 squares of 5.",
+      "g": "a",
+      "e": {
+       "b": "goes-by-the-step",
+       "s": "does-not-work-it-out"
+      }
+     },
+     {
+      "t": "A: 3 squares of 20. B: 7 squares of 5.",
+      "g": "a",
+      "e": {
+       "b": "goes-by-the-height",
+       "s": "does-not-work-it-out"
+      }
+     },
+     {
+      "t": "A: 7 squares of 5. B: 3 squares of 20.",
+      "g": "b",
+      "e": {
+       "a": "goes-by-the-height",
+       "s": "does-not-work-it-out"
+      }
+     },
+     {
+      "t": "A: 9 squares of 2. B: 5 squares of 4.",
+      "g": "b",
+      "e": {
+       "a": "goes-by-the-height",
+       "s": "does-not-work-it-out"
+      }
+     },
+     {
+      "t": "A: 5 squares of 4. B: 9 squares of 2.",
+      "g": "a",
+      "e": {
+       "b": "goes-by-the-height",
+       "s": "does-not-work-it-out"
+      }
+     },
+     {
+      "t": "A: 3 squares of 10. B: 8 squares of 5.",
+      "g": "b",
+      "e": {
+       "a": "goes-by-the-step",
+       "s": "does-not-work-it-out"
+      }
+     },
+     {
+      "t": "A: 8 squares of 5. B: 3 squares of 10.",
+      "g": "a",
+      "e": {
+       "b": "goes-by-the-step",
+       "s": "does-not-work-it-out"
+      }
+     },
+     {
+      "t": "A: 8 squares of 10. B: 2 squares of 50.",
+      "g": "b",
+      "e": {
+       "a": "goes-by-the-height",
+       "s": "does-not-work-it-out"
+      }
+     },
+     {
+      "t": "A: 2 squares of 50. B: 8 squares of 10.",
+      "g": "a",
+      "e": {
+       "b": "goes-by-the-height",
+       "s": "does-not-work-it-out"
+      }
+     },
+     {
+      "t": "A: 9 squares of 5. B: 2 squares of 20.",
+      "g": "a",
+      "e": {
+       "b": "goes-by-the-step",
+       "s": "does-not-work-it-out"
+      }
+     },
+     {
+      "t": "A: 2 squares of 20. B: 9 squares of 5.",
+      "g": "b",
+      "e": {
+       "a": "goes-by-the-step",
+       "s": "does-not-work-it-out"
+      }
+     },
+     {
+      "t": "A: 6 squares of 4. B: 2 squares of 10.",
+      "g": "a",
+      "e": {
+       "b": "goes-by-the-step",
+       "s": "does-not-work-it-out"
+      }
+     },
+     {
+      "t": "A: 2 squares of 10. B: 6 squares of 4.",
+      "g": "b",
+      "e": {
+       "a": "goes-by-the-step",
+       "s": "does-not-work-it-out"
+      }
+     },
+     {
+      "t": "A: 4 squares of 5. B: 2 squares of 10.",
+      "g": "s",
+      "e": {
+       "a": "goes-by-the-height",
+       "b": "goes-by-the-step"
+      }
+     },
+     {
+      "t": "A: 10 squares of 2. B: 4 squares of 5.",
+      "g": "s",
+      "e": {
+       "a": "goes-by-the-height",
+       "b": "goes-by-the-step"
+      }
+     },
+     {
+      "t": "A: 6 squares of 10. B: 3 squares of 20.",
+      "g": "s",
+      "e": {
+       "a": "goes-by-the-height",
+       "b": "goes-by-the-step"
+      }
+     },
+     {
+      "t": "A: 5 squares of 4. B: 10 squares of 2.",
+      "g": "s",
+      "e": {
+       "a": "goes-by-the-step",
+       "b": "goes-by-the-height"
+      }
+     },
+     {
+      "t": "A: 2 squares of 50. B: 10 squares of 10.",
+      "g": "s",
+      "e": {
+       "a": "goes-by-the-step",
+       "b": "goes-by-the-height"
+      }
+     },
+     {
+      "t": "A: 3 squares of 10. B: 6 squares of 5.",
+      "g": "s",
+      "e": {
+       "a": "goes-by-the-step",
+       "b": "goes-by-the-height"
+      }
+     },
+     {
+      "t": "A: 4 squares of 25. B: 5 squares of 20.",
+      "g": "s",
+      "e": {
+       "a": "goes-by-the-step",
+       "b": "goes-by-the-height"
+      }
+     },
+     {
+      "t": "A: 8 squares of 5. B: 4 squares of 10.",
+      "g": "s",
+      "e": {
+       "a": "goes-by-the-height",
+       "b": "goes-by-the-step"
+      }
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "did-lee-use-it-twice",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "0, 2, 4, 6, 8, 10",
+      "b": "6",
+      "l": "each step is 2, so it is 6 times 2: 12",
+      "a": "6",
+      "h": "the 6 is printed there; it is the third line, and 3 × 2 = 6"
+     },
+     {
+      "s": "0, 5, 10, 15, 20",
+      "b": "15",
+      "l": "it is the third line, so it is 3",
+      "a": "15",
+      "h": "Lee counted lines and forgot that each is worth 5"
+     },
+     {
+      "s": "0, 10, 20, 30, 40",
+      "b": "30",
+      "l": "it is the third line, and 3 times 10 is 30",
+      "a": "30",
+      "h": "Lee is right; reading the printed 30 gives the same"
+     }
+    ]
+   },
+   "materials": "paper and pencil | squared paper, if you have it",
+   "setup": "draw a side line with {s}, one number on each line | draw a bar that ends at the line with {b}",
+   "ask": "say: Lee looks at this bar and says: {l} | ask: is Lee right? | then: how would you explain it to Lee? | answer: {a}; {h}",
+   "watch": [
+    {
+     "see": "agrees with Lee without looking at the graph",
+     "means": "may trust a sure voice",
+     "next": "ask: which number stands beside the top of the bar?"
+    },
+    {
+     "see": "points to the printed number",
+     "means": "may read the side directly",
+     "next": "ask: and if no numbers were printed, only the step?"
+    },
+    {
+     "see": "says Lee is always wrong",
+     "means": "may expect a trick",
+     "next": "check it line by line"
+    },
+    {
+     "see": "explains when to multiply and when not",
+     "means": "may see that the step is used once",
+     "next": "ask: how is it in a picture graph with a key?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "from-pictures-to-bars",
+   "can": "change",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "key: one star is 10 people | swim 3 stars, run 5, dance 2 and a half",
+      "s": "5",
+      "a": "swim 30, run 50, dance 25",
+      "q": "swim 6 squares, run 10, dance 5"
+     },
+     {
+      "p": "key: one star is 4 people | swim 5 stars, run 2, dance 3 and a half",
+      "s": "2",
+      "a": "swim 20, run 8, dance 14",
+      "q": "swim 10 squares, run 4, dance 7"
+     },
+     {
+      "p": "key: one star is 6 people | swim 2 stars, run 4, dance 1 and a half",
+      "s": "3",
+      "a": "swim 12, run 24, dance 9",
+      "q": "swim 4 squares, run 8, dance 3"
+     }
+    ]
+   },
+   "materials": "squared paper | ruler | pencil",
+   "setup": "draw this picture graph: {p}",
+   "ask": "say: make a bar graph that tells just the same; let one square be worth {s} | your child writes the numbers at the side and draws the bars | then ask: is anything lost? which graph is quicker to read? why does the bar not have as many squares as there were stars? | answer: {a}; {q}",
+   "watch": [
+    {
+     "see": "draws as many squares as there were stars",
+     "means": "may carry over the pictures, not the people",
+     "next": "ask: how many people are three stars? how many squares is that?"
+    },
+    {
+     "see": "works out the people first, then the squares",
+     "means": "may hold on to the amount while the picture changes",
+     "next": "ask: could you skip the middle step?"
+    },
+    {
+     "see": "leaves the half star out",
+     "means": "may think that a half does not count",
+     "next": "ask: what is half a star worth here?"
+    },
+    {
+     "see": "writes only the squares and no numbers at the side",
+     "means": "may think that everybody knows the step",
+     "next": "ask: how will a stranger know?"
+    }
+   ],
+   "safety": "points of pencils away from faces"
+  }
+ ],
+ "left_out": {
+  "lines without a number": "bar-graphs-scaled-3rd",
+  "halves in picture graphs": "scaled-picture-graphs"
+ },
+ "sources": [
+  "https://topdrawer.aamt.edu.au/Patterns/Assessment/Approaches-to-assessment/Analysis-of-student-work/Bar-charts",
+  "https://fpce.uc.pt/iase-web/documents/papers/icots3/BOOK1/A2-5.pdf (summary only)"
+ ]
+}

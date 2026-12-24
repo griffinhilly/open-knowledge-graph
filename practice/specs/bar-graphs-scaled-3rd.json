@@ -1,0 +1,464 @@
+{
+ "topic": "bar-graphs-scaled-3rd",
+ "understand": {
+  "read": "read the number level with the top of the bar; the number printed there is already the amount",
+  "blank": "where a line has no number, find out what one step is worth: the difference of two numbers, divided by the steps between them",
+  "whole": "lines between numbers count too; one blank line makes two steps",
+  "off": "without the numbers you still see which bar is highest, but not how many"
+ },
+ "can": {
+  "read": {
+   "claim": "produce",
+   "does": "reads bars with steps of 6, 25 and 50"
+  },
+  "blank": {
+   "claim": "produce",
+   "does": "works out a line that has no number"
+  },
+  "check": {
+   "claim": "explain",
+   "does": "finds the bar that does not match its number, and says how it went wrong"
+  },
+  "cover": {
+   "claim": "explain",
+   "does": "tells what a graph still says without its numbers"
+  }
+ },
+ "errors": {
+  "counts-the-lines": {
+   "looks": "counts lines, not what they are worth",
+   "suggests": "may take each line for 1",
+   "next": "say what the first line above 0 is worth, then count up by that"
+  },
+  "adds-instead": {
+   "looks": "adds the two bars when asked how many more",
+   "suggests": "may hear the word more and add",
+   "next": "lay a ruler on top of the shorter bar: how far does the other one go past it?"
+  },
+  "reads-one-bar": {
+   "looks": "gives the taller bar",
+   "suggests": "may stop after the first number",
+   "next": "ask: and the other one?"
+  },
+  "reads-the-wrong-bar": {
+   "looks": "gives the number of another bar",
+   "suggests": "may slip to the next bar",
+   "next": "put a finger on the name and go straight up"
+  },
+  "one-line-off": {
+   "looks": "one line too high or too low",
+   "suggests": "may slip while going across from the top of the bar",
+   "next": "lay a ruler from the top of the bar to the numbers"
+  },
+  "takes-the-next-number": {
+   "looks": "gives the next printed number",
+   "suggests": "may go to the nearest number in sight",
+   "next": "ask: does the bar reach that line?"
+  },
+  "reads-a-line-as-one": {
+   "looks": "adds 1 for each blank line",
+   "suggests": "may count lines by ones",
+   "next": "ask: how far is it from one printed number to the next? how many steps lead there?"
+  },
+  "takes-the-number-below": {
+   "looks": "gives the last printed number",
+   "suggests": "may leave the blank lines out",
+   "next": "ask: does the bar stop there or go on?"
+  },
+  "gives-a-blank-line-a-full-step": {
+   "looks": "counts a whole step of the printed numbers for each line",
+   "suggests": "may think that every line goes up by the printed step",
+   "next": "count on from 0 line by line: do you land on the next printed number?"
+  }
+ },
+ "lines": {
+  "blank": "the numbers at the side stand only on some lines; what is the bar worth?",
+  "blank.s20b1at20k1": "what number does the bar show?",
+  "blank.s20b1at20k1.why": "1 blank line makes 2 equal steps from one number to the next; 20 ÷ 2 = 10, so each step is 10; 20 + 10 = 30",
+  "blank.s10b1at30k1": "what number does the bar show?",
+  "blank.s10b1at30k1.why": "1 blank line makes 2 equal steps from one number to the next; 10 ÷ 2 = 5, so each step is 5; 30 + 5 = 35",
+  "blank.s50b1at100k1": "what number does the bar show?",
+  "blank.s50b1at100k1.why": "1 blank line makes 2 equal steps from one number to the next; 50 ÷ 2 = 25, so each step is 25; 100 + 25 = 125",
+  "blank.s100b1at200k1": "what number does the bar show?",
+  "blank.s100b1at200k1.why": "1 blank line makes 2 equal steps from one number to the next; 100 ÷ 2 = 50, so each step is 50; 200 + 50 = 250",
+  "blank.s10b4at20k2": "what number does the bar show?",
+  "blank.s10b4at20k2.why": "4 blank lines make 5 equal steps from one number to the next; 10 ÷ 5 = 2, so each step is 2; 20 + 2 × 2 = 24",
+  "blank.s10b4at40k3": "what number does the bar show?",
+  "blank.s10b4at40k3.why": "4 blank lines make 5 equal steps from one number to the next; 10 ÷ 5 = 2, so each step is 2; 40 + 3 × 2 = 46",
+  "blank.s20b3at40k1": "what number does the bar show?",
+  "blank.s20b3at40k1.why": "3 blank lines make 4 equal steps from one number to the next; 20 ÷ 4 = 5, so each step is 5; 40 + 5 = 45",
+  "blank.s20b3at20k3": "what number does the bar show?",
+  "blank.s20b3at20k3.why": "3 blank lines make 4 equal steps from one number to the next; 20 ÷ 4 = 5, so each step is 5; 20 + 3 × 5 = 35",
+  "blank.s100b3at100k1": "what number does the bar show?",
+  "blank.s100b3at100k1.why": "3 blank lines make 4 equal steps from one number to the next; 100 ÷ 4 = 25, so each step is 25; 100 + 25 = 125",
+  "blank.s100b3at200k3": "what number does the bar show?",
+  "blank.s100b3at200k3.why": "3 blank lines make 4 equal steps from one number to the next; 100 ÷ 4 = 25, so each step is 25; 200 + 3 × 25 = 275",
+  "blank.s25b4at50k2": "what number does the bar show?",
+  "blank.s25b4at50k2.why": "4 blank lines make 5 equal steps from one number to the next; 25 ÷ 5 = 5, so each step is 5; 50 + 2 × 5 = 60",
+  "blank.s50b4at50k3": "what number does the bar show?",
+  "blank.s50b4at50k3.why": "4 blank lines make 5 equal steps from one number to the next; 50 ÷ 5 = 10, so each step is 10; 50 + 3 × 10 = 80",
+  "blank.s40b1at80k1": "what number does the bar show?",
+  "blank.s40b1at80k1.why": "1 blank line makes 2 equal steps from one number to the next; 40 ÷ 2 = 20, so each step is 20; 80 + 20 = 100",
+  "blank.s30b2at30k1": "what number does the bar show?",
+  "blank.s30b2at30k1.why": "2 blank lines make 3 equal steps from one number to the next; 30 ÷ 3 = 10, so each step is 10; 30 + 10 = 40",
+  "blank.s30b2at60k2": "what number does the bar show?",
+  "blank.s30b2at60k2.why": "2 blank lines make 3 equal steps from one number to the next; 30 ÷ 3 = 10, so each step is 10; 60 + 2 × 10 = 80",
+  "blank.s60b2at60k1": "what number does the bar show?",
+  "blank.s60b2at60k1.why": "2 blank lines make 3 equal steps from one number to the next; 60 ÷ 3 = 20, so each step is 20; 60 + 20 = 80",
+  "blank.s12b2at24k1": "what number does the bar show?",
+  "blank.s12b2at24k1.why": "2 blank lines make 3 equal steps from one number to the next; 12 ÷ 3 = 4, so each step is 4; 24 + 4 = 28",
+  "blank.s50b4at150k1": "what number does the bar show?",
+  "blank.s50b4at150k1.why": "4 blank lines make 5 equal steps from one number to the next; 50 ÷ 5 = 10, so each step is 10; 150 + 10 = 160"
+ },
+ "tasks": [
+  {
+   "id": "steps-of-six-and-more",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "barGraph",
+   "params": {
+    "labels": [
+     "maple",
+     "oak",
+     "birch",
+     "pine",
+     "elm",
+     "willow"
+    ],
+    "scale": [
+     6,
+     25,
+     50
+    ],
+    "tall": [
+     2,
+     8
+    ],
+    "asks": [
+     "read",
+     "more"
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "lines-with-no-number",
+   "can": "blank",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "blank",
+    "items": [
+     {
+      "id": "s20b1at20k1",
+      "show": "Numbers at the side: 0, 20, 40 and so on. Blank lines between two numbers: 1. The bar ends on the blank line above 20.",
+      "a": "30",
+      "no": {
+       "20": "takes-the-number-below",
+       "21": "reads-a-line-as-one"
+      }
+     },
+     {
+      "id": "s10b1at30k1",
+      "show": "Numbers at the side: 0, 10, 20 and so on. Blank lines between two numbers: 1. The bar ends on the blank line above 30.",
+      "a": "35",
+      "no": {
+       "31": "reads-a-line-as-one",
+       "40": "takes-the-next-number"
+      }
+     },
+     {
+      "id": "s50b1at100k1",
+      "show": "Numbers at the side: 0, 50, 100 and so on. Blank lines between two numbers: 1. The bar ends on the blank line above 100.",
+      "a": "125",
+      "no": {
+       "100": "takes-the-number-below",
+       "101": "reads-a-line-as-one"
+      }
+     },
+     {
+      "id": "s100b1at200k1",
+      "show": "Numbers at the side: 0, 100, 200 and so on. Blank lines between two numbers: 1. The bar ends on the blank line above 200.",
+      "a": "250",
+      "no": {
+       "200": "takes-the-number-below",
+       "201": "reads-a-line-as-one"
+      }
+     },
+     {
+      "id": "s10b4at20k2",
+      "show": "Numbers at the side: 0, 10, 20 and so on. Blank lines between two numbers: 4. The bar ends on the second blank line above 20.",
+      "a": "24",
+      "no": {
+       "22": "reads-a-line-as-one",
+       "30": "takes-the-next-number"
+      }
+     },
+     {
+      "id": "s10b4at40k3",
+      "show": "Numbers at the side: 0, 10, 20 and so on. Blank lines between two numbers: 4. The bar ends on the third blank line above 40.",
+      "a": "46",
+      "no": {
+       "50": "takes-the-next-number",
+       "70": "gives-a-blank-line-a-full-step"
+      }
+     },
+     {
+      "id": "s20b3at40k1",
+      "show": "Numbers at the side: 0, 20, 40 and so on. Blank lines between two numbers: 3. The bar ends on the first blank line above 40.",
+      "a": "45",
+      "no": {
+       "40": "takes-the-number-below",
+       "41": "reads-a-line-as-one"
+      }
+     },
+     {
+      "id": "s20b3at20k3",
+      "show": "Numbers at the side: 0, 20, 40 and so on. Blank lines between two numbers: 3. The bar ends on the third blank line above 20.",
+      "a": "35",
+      "no": {
+       "23": "reads-a-line-as-one",
+       "40": "takes-the-next-number"
+      }
+     },
+     {
+      "id": "s100b3at100k1",
+      "show": "Numbers at the side: 0, 100, 200 and so on. Blank lines between two numbers: 3. The bar ends on the first blank line above 100.",
+      "a": "125",
+      "no": {
+       "150": "one-line-off",
+       "200": "takes-the-next-number"
+      }
+     },
+     {
+      "id": "s100b3at200k3",
+      "show": "Numbers at the side: 0, 100, 200 and so on. Blank lines between two numbers: 3. The bar ends on the third blank line above 200.",
+      "a": "275",
+      "no": {
+       "200": "takes-the-number-below",
+       "203": "reads-a-line-as-one"
+      }
+     },
+     {
+      "id": "s25b4at50k2",
+      "show": "Numbers at the side: 0, 25, 50 and so on. Blank lines between two numbers: 4. The bar ends on the second blank line above 50.",
+      "a": "60",
+      "no": {
+       "52": "reads-a-line-as-one",
+       "75": "takes-the-next-number"
+      }
+     },
+     {
+      "id": "s50b4at50k3",
+      "show": "Numbers at the side: 0, 50, 100 and so on. Blank lines between two numbers: 4. The bar ends on the third blank line above 50.",
+      "a": "80",
+      "no": {
+       "100": "takes-the-next-number",
+       "200": "gives-a-blank-line-a-full-step"
+      }
+     },
+     {
+      "id": "s40b1at80k1",
+      "show": "Numbers at the side: 0, 40, 80 and so on. Blank lines between two numbers: 1. The bar ends on the blank line above 80.",
+      "a": "100",
+      "no": {
+       "80": "takes-the-number-below",
+       "81": "reads-a-line-as-one"
+      }
+     },
+     {
+      "id": "s30b2at30k1",
+      "show": "Numbers at the side: 0, 30, 60 and so on. Blank lines between two numbers: 2. The bar ends on the first blank line above 30.",
+      "a": "40",
+      "no": {
+       "31": "reads-a-line-as-one",
+       "60": "takes-the-next-number"
+      }
+     },
+     {
+      "id": "s30b2at60k2",
+      "show": "Numbers at the side: 0, 30, 60 and so on. Blank lines between two numbers: 2. The bar ends on the second blank line above 60.",
+      "a": "80",
+      "no": {
+       "90": "takes-the-next-number",
+       "120": "gives-a-blank-line-a-full-step"
+      }
+     },
+     {
+      "id": "s60b2at60k1",
+      "show": "Numbers at the side: 0, 60, 120 and so on. Blank lines between two numbers: 2. The bar ends on the first blank line above 60.",
+      "a": "80",
+      "no": {
+       "60": "takes-the-number-below",
+       "61": "reads-a-line-as-one"
+      }
+     },
+     {
+      "id": "s12b2at24k1",
+      "show": "Numbers at the side: 0, 12, 24 and so on. Blank lines between two numbers: 2. The bar ends on the first blank line above 24.",
+      "a": "28",
+      "no": {
+       "25": "reads-a-line-as-one",
+       "36": "takes-the-next-number"
+      }
+     },
+     {
+      "id": "s50b4at150k1",
+      "show": "Numbers at the side: 0, 50, 100 and so on. Blank lines between two numbers: 4. The bar ends on the first blank line above 150.",
+      "a": "160",
+      "no": {
+       "170": "one-line-off",
+       "200": "takes-the-next-number"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "one-bar-is-wrong",
+   "can": "check",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "red 30, blue 45, green 60, black 15",
+      "s": "steps of 10, from 0 to 70",
+      "b": "red to 30, blue halfway from 40 to 50, green to 60, black to 20, with the color names under the bars",
+      "w": "black: 15 is halfway from 10 to 20",
+      "h": "the bar was drawn up to the next line",
+      "j": "ask: what does this bar say? what should it say?",
+      "o": "may not compare with the numbers"
+     },
+     {
+      "t": "red 20, blue 8, green 12, black 16",
+      "s": "steps of 4, from 0 to 36",
+      "b": "red to the fifth line above 0, blue to the eighth line, green to the third, black to the fourth, with the color names under the bars",
+      "w": "blue: 8 is on the second line",
+      "h": "lines were counted by ones, so 8 became eight lines",
+      "j": "ask: what does this bar say? what should it say?",
+      "o": "may not compare with the numbers"
+     },
+     {
+      "t": "red 75, blue 100, green 25, black 50",
+      "s": "steps of 25, from 0 to 150",
+      "b": "red to 75, blue to 100, green to 25, black to 50, and nothing under the bars",
+      "w": "all bars are right; the names are missing",
+      "h": "without names nobody knows which bar is which",
+      "j": "ask: which color is this bar? how would a stranger know?",
+      "o": "right about the bars; may not miss the names"
+     }
+    ]
+   },
+   "materials": "squared paper | ruler | pencil",
+   "setup": "write the numbers: {t} | draw a bar graph with {s}, a number on every line, and these bars: {b}",
+   "ask": "say: somebody made this graph from these numbers | ask: is it right? check every bar | then: what do you think happened? | your child mends it | answer: {w} | what happened: {h}",
+   "watch": [
+    {
+     "see": "looks at the bars only and says it is fine",
+     "means": "{o}",
+     "next": "{j}"
+    },
+    {
+     "see": "finds the slip and says how it came about",
+     "means": "may see what one line is worth",
+     "next": "ask: how would you explain that to the one who drew it?"
+    },
+    {
+     "see": "wants to change the number, not the bar",
+     "means": "may not see that the count comes first",
+     "next": "ask: which of the two did somebody count?"
+    },
+    {
+     "see": "says a bar between two lines is always a mistake",
+     "means": "may think that bars must end on a line",
+     "next": "ask: where would 45 have to end?"
+    }
+   ],
+   "safety": "points of pencils away from faces"
+  },
+  {
+   "id": "the-side-is-covered",
+   "can": "cover",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "b": "cats 4 squares high, dogs 8, birds 6",
+      "c1": "dogs have the most; twice as many dogs as cats",
+      "s": "10, 20, 30 and so on",
+      "a": "cats 40, dogs 80, birds 60",
+      "q": "how many more dogs than birds",
+      "d": "20"
+     },
+     {
+      "b": "cats 3 squares high, dogs 5, birds 9",
+      "c1": "birds have the most; three times as many birds as cats",
+      "s": "5, 10, 15 and so on",
+      "a": "cats 15, dogs 25, birds 45",
+      "q": "how many more birds than dogs",
+      "d": "20"
+     },
+     {
+      "b": "cats 7 squares high, dogs 7, birds 2",
+      "c1": "as many cats as dogs; birds have the fewest",
+      "s": "20, 40, 60 and so on",
+      "a": "cats 140, dogs 140, birds 40",
+      "q": "how many more cats than birds",
+      "d": "100"
+     }
+    ]
+   },
+   "materials": "squared paper | pencil | a strip of paper as a cover",
+   "setup": "draw three bars, each beginning at 0: {b} | on each line at the side write {s}, one number for each square | cover the numbers with the strip",
+   "ask": "say: the numbers are hidden; each square is worth the same and the bars begin at 0 | ask: what can you still tell? what can you not tell? | write both down | then take the strip off: how many are there of each? | answer: still to be seen: {c1} | not to be seen: how many | with the numbers: {a}",
+   "watch": [
+    {
+     "see": "gives the number of squares as the number of animals",
+     "means": "may take one square for one",
+     "next": "ask: who told you what a square is worth?"
+    },
+    {
+     "see": "says you cannot tell anything",
+     "means": "may not see that the bars can still be compared",
+     "next": "ask: which bar is the highest? would new numbers change that?"
+    },
+    {
+     "see": "says how many times as high one is",
+     "means": "may compare bars well; it works only because they begin at 0",
+     "next": "ask: what if the side began at 20?"
+    },
+    {
+     "see": "reads the numbers off one by one after the strip is gone",
+     "means": "may be sure of the step",
+     "next": "ask: {q}? can you get that from the squares alone? answer: {d}, and not without the numbers"
+    }
+   ],
+   "safety": "points of pencils away from faces"
+  }
+ ],
+ "left_out": {
+  "choosing a step for your own numbers": "scaled-bar-graphs",
+  "a side that does not begin at 0": "interpreting-data-bar-graphs"
+ },
+ "sources": [
+  "https://topdrawer.aamt.edu.au/Patterns/Assessment/Approaches-to-assessment/Analysis-of-student-work/Bar-charts",
+  "https://www.albert.io/blog/bar-graph-worksheets-3rd-grade/ (summary only)"
+ ]
+}

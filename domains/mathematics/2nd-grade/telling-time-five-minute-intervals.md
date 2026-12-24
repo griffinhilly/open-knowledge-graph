@@ -26,31 +26,41 @@ status: validated
 To tell time to the nearest 5 minutes, skip count by 5s starting from 12 as the minute hand moves around the clock (5, 10, 15, 20, ..., 55). Each number on the clock represents 5 minutes of time passing. For example, if the minute hand is on the 3, it's 15 minutes past the hour.
 
 ## How It's Best Learned
-Label a demonstration clock with '5, 10, 15, ..., 55' around the edges. Skip count by 5s while pointing to each number. Practice identifying where the minute hand is pointing and determining the minutes.
+1. Draw 1 to 12 on a circle of paper and write 5, 10, 15 up to 55 outside. Your child counts by fives with a finger.
+2. The long hand on the 3 is 15 minutes, and on the 7 it is 35.
+3. Now the short hand. At 3:35 it is a bit more than halfway from the 3 to the 4. It moves all the time.
+4. Lay two loose paper strips as hands for 3:35, 8:50 and 11:05. Compare with a real clock.
+5. Ask, "Can that be: long hand at the 6, short hand right on the 3?" No, at half past it is halfway.
+6. Use it: it is 4:20 and the film begins at 4:45. Hop by fives: 5 hops, 25 minutes.
+7. If your child is stuck, cover the long hand and ask which hour the short hand has passed last.
+
+Use blunt scissors, sitting down. Small pieces are a choking risk for a child under 3 or one who mouths things. Count them out and back in.
 
 ## Common Misconceptions
-- Reading the minute hand position incorrectly.
-- Not skip counting by 5s accurately.
-- Confusing the hour hand's position when it's moved past the hour mark.
+- Your child reads the long hand on the 3 as 3 minutes. Each number is 5 more: 5, 10, 15.
+- Your child reads 4:50 as 5:50, since the short hand is near the 5. Ask, "Which number has it passed?"
+- Your child sets the short hand right on the hour at half past. Look at a real clock together.
+- The hands are swapped. Write h on the short one and min on the long one.
+- When counting on, your child counts the number where the hand starts too. Count hops, not numbers.
 
 ## Questions
 
 ```yaml
-- question: "On a clock, the minute hand points to the 6 and the hour hand is just past the 3. What time is it?"
+- question: "The long hand is at the 6. The short hand is halfway from the 3 to the 4. What time is it?"
   type: multiple-choice
   options:
-    - "3:06 — the minute hand is on 6, so it's 6 minutes past"
-    - "3:30 — the minute hand on 6 means 30 minutes past"
-    - "6:15 — the minute hand is on 6 and the hour hand is near 3"
-    - "3:16 — count 6 marks starting from 10"
+    - "3:06"
+    - "3:30"
+    - "6:15"
+    - "4:30"
   answer: 1
-  explanation: "Each number on the clock represents 5 minutes. The 6 = 5 × 6 = 30 minutes. The hour hand just past the 3 means it's in the 3 o'clock hour. So the time is 3:30. The most common error (option A) reads the number the minute hand points to as literal minutes — forgetting that each number represents a 5-minute interval."
+  explanation: "Count by fives to the 6: 30 minutes. The short hand has passed the 3 and not reached the 4. 3:06 takes the 6 for minutes. 6:15 swaps the hands. 4:30 takes the hour that is still to come."
 
 - question: "The minute hand points to the 9 and the hour hand is between 4 and 5, closer to the 5. What time is it?"
   type: multiple-choice
   options:
     - "9:45 — the minute hand says 9 and the hour hand is near 5"
-    - "4:45 — skip count to 9: 5, 10, 15, 20, 25, 30, 35, 40, 45; the hour hand last passed 4"
+    - "4:45 — nine fives, and the 4 was passed last"
     - "5:09 — the hour is nearly 5 and the minute is 9"
     - "4:09 — the hour is 4 and the minute is 9"
   answer: 1
@@ -59,7 +69,7 @@ Label a demonstration clock with '5, 10, 15, ..., 55' around the edges. Skip cou
 - question: "When the minute hand points to 3, it means 3 minutes have passed since the last hour."
   type: true-false
   answer: false
-  explanation: "The minute hand on 3 means 15 minutes have passed, not 3. Each number on the clock represents 5 minutes — skip count to 3: 5, 10, 15. The number is a label; the minutes are found by multiplying the number by 5 (or skip counting to it). Reading the number as literal minutes is the most common error when learning to tell time."
+  explanation: "From the 12, count by fives: 5, 10, 15. So 15 minutes have passed."
 
 - question: "The hour hand shows the most recent whole hour it has passed, not the next hour it is approaching."
   type: true-false

@@ -19,62 +19,78 @@ status: validated
 # Interjections and Expletive Constructions
 
 ## Core Idea
-Interjections are words or phrases that express emotion and stand grammatically independent of the sentence (Oh! Wow! Well, that's surprising). They are the only part of speech that has no syntactic connection to the rest of the sentence. Expletive constructions use "it" or "there" as placeholder subjects that carry no meaning of their own (There are three reasons; It is important to listen). In these constructions, the true subject follows the verb. While expletives are grammatically correct and sometimes necessary, overusing them weakens writing by burying the real subject and adding empty words.
+An **interjection** shows a feeling or a reaction and stands outside the sentence: *wow, ouch, oops, well*. Lift it out, and the sentence still works. *There* and *it* can hold the first place open and point to nothing: There is a fly in my soup. It is raining. Grammar books call such a word an **expletive**. In daily talk that means a swear word, but not here. Both are good English.
 
 ## How It's Best Learned
-Identify expletive "it" and "there" by testing whether the word refers to something specific — if it does not, it is an expletive. Practice revising expletive constructions into more direct sentences (There are many students who disagree becomes Many students disagree) and evaluate when the expletive version is genuinely preferable for rhythm or emphasis.
+1. Say *oh* in three ways: you understand, you are let down, you see something beautiful.
+2. Lift the interjection out of *This soup is, well, rather salty.*
+3. Ask of *there*: where? In *Put the box there*, you get an answer. In *There is a fly in my soup*, the word *there* gives none.
+4. Ask of *it*: which thing? In *The kite broke, so we mended it*, the thing is the kite. In *It is raining*, there is none.
+5. Read aloud: *There is a mouse in the kitchen.* *A mouse is in the kitchen.* Which would you shout?
+6. Ring each *there is* in a text of yours. Keep the ones that earn their place.
+
+If you are stuck, put a thing or a place in for the word and read it again.
 
 ## Common Misconceptions
-- Confusing the expletive "it" with the referential pronoun "it"; in "It is raining," "it" is an expletive (no antecedent), while in "I saw the car and it was red," "it" refers to the car.
-- Treating all interjections as informal or juvenile; interjections like "indeed," "alas," and "well" are common in formal and literary writing.
+- You think *there* always means a place. In *There were no seats left*, it does not.
+- You think *it* always stands for a thing. In *It is almost noon*, it does not.
+- You think *there is* is a mistake. It is good English, and only many in a row make a text slow.
+- You think interjections are only for children. *Well, alas* and *oh* stand in serious books.
+- You think that *expletive* must mean a swear word. In grammar it is a word that fills a place.
 
 ## Questions
 
 ```yaml
-- question: "In the sentence 'There are three problems with this plan,' what is the grammatical subject?"
+- question: "In which sentence does there not point to a place?"
   type: multiple-choice
   options:
-    - "'There' — it occupies the subject position at the start of the sentence"
-    - "'three problems' — the word 'there' is an expletive placeholder with no meaning"
-    - "'this plan' — because the sentence is ultimately about the plan"
-    - "'problems' — the head noun of the noun phrase"
+    - "Put your bag there."
+    - "There were no seats left."
+    - "We flew there last year."
+    - "Sit there by the door."
   answer: 1
-  explanation: "'There' is an expletive — it fills the grammatical subject slot but has no semantic content and refers to nothing. The real (logical) subject is 'three problems,' which follows the verb 'are.' This is the defining feature of expletive constructions: the true subject is delayed, and a dummy word fills the front position. Option A is the most tempting wrong answer because 'there' comes first and looks like a subject."
+  explanation: "Ask where? In three of them the word there tells it. In There were no seats left it only holds the place open."
 
-- question: "Which of the following correctly identifies the interjection and explains why it is one?"
+- question: "This soup is, well, rather salty. What does well do here?"
   type: multiple-choice
   options:
-    - "'Well, I suppose you are right' — 'Well' is the interjection because it expresses hesitation and has no grammatical connection to the rest of the sentence"
-    - "'Well, I suppose you are right' — 'Well' is the interjection because it is the first word"
-    - "'Alas, the experiment failed' — 'Alas' is a conjunction connecting the two clauses"
-    - "'Oh! That is remarkable' — 'That' is the interjection because it signals surprise"
+    - "it shows a short wait"
+    - "it tells where the soup was"
+    - "it says that the soup is good"
+    - "it tells how salty the soup is"
   answer: 0
-  explanation: "An interjection is defined by its syntactic independence — it has no grammatical connection (no subject/verb/object relationship) with the surrounding sentence. 'Well' expresses hesitation and, if removed, leaves 'I suppose you are right' as a complete, grammatical sentence. That independence is the test for interjections, not just the word's position or emotional tone."
+  explanation: "The speaker is not sure how to say it. Lift well out and the sentence is still whole."
 
-- question: "In the sentence 'It is raining heavily,' the word 'it' does not refer to any specific thing and is an expletive."
-  type: true-false
-  answer: true
-  explanation: "This is the classic example of expletive 'it.' Ask: what does 'it' refer to? There is no antecedent — it is not pointing to any thing, person, or idea mentioned earlier. The word 'it' is simply filling the grammatical subject position because English requires a subject. This distinguishes it from referential 'it,' as in 'I saw the storm and it was severe,' where 'it' clearly refers to the storm."
-
-- question: "Interjections are always informal and are never appropriate in serious literary or formal writing."
+- question: "In It is raining, you can put the rain in place of it."
   type: true-false
   answer: false
-  explanation: "This is a common misconception. Interjections like 'alas,' 'indeed,' 'well,' 'O,' and 'ah' appear frequently in formal and literary writing, including Shakespeare, classical essays, and speeches. What makes something an interjection is its syntactic independence, not its register. Even 'indeed' — perfectly formal — can function as an interjection when it stands independently to express affirmation."
+  explanation: "The rain is raining sounds odd. This it holds the place in front of the verb."
 
-- question: "How can you tell whether 'it' is an expletive or a referential pronoun? Describe the test you would apply."
+- question: "It is always bad to begin a sentence with There is."
+  type: true-false
+  answer: false
+  explanation: "There is a mouse in the kitchen is what most people would shout. Only many in a row make a text slow."
+
+- question: "I lost my hat. It was red. It was raining. How do the two its differ?"
   type: short-answer
-  answer: "Ask what 'it' refers to. If 'it' points to a specific noun, phrase, or idea mentioned in the text (its antecedent), it is a referential pronoun. If 'it' has no antecedent — nothing it refers to — it is an expletive placeholder. For example, in 'I dropped the vase and it shattered,' 'it' refers to the vase (referential). In 'It is important to study,' 'it' refers to nothing (expletive)."
-  explanation: "The antecedent test is the definitive method. Expletive 'it' can often be revised out: 'It is important to study' becomes 'Studying is important,' making the true subject explicit. If rewriting removes 'it' and produces a cleaner, more direct sentence with no loss of meaning, 'it' was likely an expletive. Referential 'it' cannot be eliminated this way without losing clarity."
+  answer: "The first stands for the hat. The second stands for no thing. It only fills the place."
+  explanation: "Ask: which thing? For the first there is an answer."
 ```
 
 ## Explainer
 
-You've studied how sentences are built — subjects, verbs, objects, and the ways they connect. Most parts of speech slot into that structure: nouns fill subject and object positions, verbs anchor the predicate, adjectives modify nouns. **Interjections** are the exception. They are grammatically free-floating: "Oh! That's surprising" contains two complete units — the interjection "Oh!" and the sentence "That's surprising" — and neither depends on the other. Remove the interjection and the sentence still works perfectly. That syntactic independence is the defining feature of interjections, not their emotional content.
+Wow, that fish is huge! Take *wow* away, and it is still a sentence. *Wow* is an **interjection**. It shows a feeling or a reaction and stands outside the sentence.
 
-This matters because you might encounter interjections embedded mid-sentence: "Well, I suppose you're right" or "Alas, the experiment failed." The word "Well" and "Alas" have no subject, verb, or object relationship with the rest of the sentence. They express attitude — hesitation, regret, surprise — without connecting grammatically to the clause that follows. In writing, interjections are set off with commas or exclamation points precisely to mark this grammatical separation.
+Here are more: *ouch, oops, hooray, yuck, alas, hmm*. So is *well* at the start of an answer. A comma or an exclamation mark sets an interjection off. In *The well is deep*, that *well* is a noun.
 
-**Expletive constructions** are structurally opposite to interjections: they look like meaningful sentence beginnings but are in fact empty placeholders. When you write "There are three problems with this plan," the word "there" has no referent — it does not point to a location or thing. The real subject is "three problems," which comes after the verb. Similarly, "It is important to listen" uses "it" as a placeholder; the actual subject is the infinitive phrase "to listen." These are called **dummy subjects** or expletive subjects because they fill the grammatical subject slot without carrying semantic content.
+Now look at *there*. In *Put the box there*, it is a place. In *There is a fly in my soup*, it is no place. It holds the front open, so that the fly can come after the verb.
 
-Expletive constructions are not errors — they are grammatically well-formed and sometimes the natural choice for rhythm or given-new information flow. "There are several approaches to consider" sounds more natural as an opening than "Several approaches to consider exist." The expletive delays the new information ("several approaches") to a position of natural emphasis. The problem with expletives is overuse: they can become a habit that adds words without adding meaning. "It is the case that many students struggle" can almost always be simplified to "Many students struggle" with no loss of information and a gain in directness.
+*It* can do this too: It is raining. It is late. It is Friday. Which thing? None. Experts still discuss what this *it* is. English likes to have something in front of the verb. Spanish does not need it.
 
-The test for distinguishing expletive "it" from referential "it" is simple: ask what "it" refers to. In "I saw the storm and it was severe," "it" refers to the storm — referential, no problem. In "It seems that he arrived," "it" has no antecedent — it is an expletive, and the sentence could be rewritten as "He seems to have arrived." The same test applies to "there": in "I looked there and found nothing," "there" refers to a place — referential. In "There are twelve students enrolled," "there" refers to nothing — expletive. Identifying expletives is the first step toward deciding whether they are serving your sentence or just occupying space.
+The grammar name for a word that fills a place is **expletive**.
+
+Is or are? School English looks at what comes after: There is one dog. There are two dogs. Many people say *there's two dogs* in talk. In some places people say *it's* or *they's* for *there is*. Home speech has its own rules.
+
+A school test may ask for the subject of *There are two dogs* and want *two dogs*. Other grammar books say that *there* is the subject.
+
+*Once there was a king* brings the king on stage. But *Many children walk to school* is shorter than *There are many children who walk to school*.

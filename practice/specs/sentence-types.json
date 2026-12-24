@@ -1,0 +1,576 @@
+{
+ "topic": "sentence-types",
+ "understand": {
+  "four": "four kinds by their build: a statement tells: the bus is late; a question asks: is the bus late?; a command tells somebody to do something: wait for the bus; an exclamation with what or how: how late the bus is!",
+  "names": "school names: declarative, interrogative, imperative, exclamatory",
+  "order": "the order of the words shows the kind: she can swim; can she swim?",
+  "mark": "the mark does not decide: stop! is a command; we won! is a statement said with feeling; some school books call that one exclamatory",
+  "inside": "a question can hide in a statement: I wonder where she is",
+  "want": "what the speaker wants can differ from the build: can you pass the salt? asks for the salt",
+  "neg": "a statement can be false, or have not in it"
+ },
+ "can": {
+  "build": {
+   "claim": "recognize",
+   "does": "tells the four kinds by their build, without marks"
+  },
+  "want": {
+   "claim": "recognize",
+   "does": "tells what the speaker is doing with a sentence"
+  },
+  "four": {
+   "claim": "produce",
+   "does": "says one idea in four ways"
+  },
+  "count": {
+   "claim": "transfer",
+   "does": "compares the kinds in different texts"
+  },
+  "robot": {
+   "claim": "explain",
+   "does": "explains to a robot what was meant"
+  }
+ },
+ "errors": {
+  "question-word-means-question": {
+   "looks": "calls a statement with where or why a question",
+   "suggests": "may go by the word",
+   "next": "ask: does the speaker wait for an answer? is the order that of a question?"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "do two together and say the reason aloud each time"
+  },
+  "what-how-means-question": {
+   "looks": "mixes up the question and the exclamation that begin with what or how",
+   "suggests": "what and how do two jobs",
+   "next": "look at the order: how cold is this lake asks; how cold this lake is exclaims"
+  },
+  "command-not-seen": {
+   "looks": "takes look what I found for a statement or an exclamation",
+   "suggests": "may hear only the feeling",
+   "next": "ask: is somebody told to do something?"
+  },
+  "takes-the-words-only": {
+   "looks": "answers the words and not the speaker",
+   "suggests": "the words do say that",
+   "next": "ask: what does the speaker hope for?"
+  },
+  "hears-an-order": {
+   "looks": "hears an order in an offer or a wish",
+   "suggests": "the build is that of a command",
+   "next": "ask: who gains from it?"
+  },
+  "first-word-means-exclamation": {
+   "looks": "calls a statement that begins with what or how an exclamation",
+   "suggests": "may go by the first word",
+   "next": "read to the end: what she said is only who or what it is about; then we are told that it was true"
+  }
+ },
+ "tasks": [
+  {
+   "id": "four-kinds-no-marks",
+   "can": "build",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "kind",
+    "groups": {
+     "s": "statement",
+     "q": "question",
+     "c": "command or request",
+     "e": "what or how exclamation"
+    },
+    "items": [
+     {
+      "t": "what she said was true",
+      "g": "s",
+      "e": {
+       "q": "question-word-means-question",
+       "e": "first-word-means-exclamation"
+      }
+     },
+     {
+      "t": "what I want to know is where she is",
+      "g": "s",
+      "e": {
+       "q": "question-word-means-question",
+       "e": "first-word-means-exclamation"
+      }
+     },
+     {
+      "t": "how she did it is a secret",
+      "g": "s",
+      "e": {
+       "q": "question-word-means-question",
+       "e": "first-word-means-exclamation"
+      }
+     },
+     {
+      "t": "how they got in is still a mystery",
+      "g": "s",
+      "e": {
+       "q": "question-word-means-question",
+       "e": "first-word-means-exclamation"
+      }
+     },
+     {
+      "t": "open books lay on the table",
+      "g": "s"
+     },
+     {
+      "t": "help is on the way",
+      "g": "s"
+     },
+     {
+      "t": "rest is good for tired feet",
+      "g": "s"
+     },
+     {
+      "t": "what did she say",
+      "g": "q",
+      "e": {
+       "e": "what-how-means-question"
+      }
+     },
+     {
+      "t": "what big teeth does it have",
+      "g": "q",
+      "e": {
+       "e": "what-how-means-question"
+      }
+     },
+     {
+      "t": "how fast does that bus go",
+      "g": "q",
+      "e": {
+       "e": "what-how-means-question"
+      }
+     },
+     {
+      "t": "how cold is this lake",
+      "g": "q",
+      "e": {
+       "e": "what-how-means-question"
+      }
+     },
+     {
+      "t": "how long was that day",
+      "g": "q",
+      "e": {
+       "e": "what-how-means-question"
+      }
+     },
+     {
+      "t": "have you seen my hat",
+      "g": "q"
+     },
+     {
+      "t": "do bears sleep all winter",
+      "g": "q"
+     },
+     {
+      "t": "have some more soup",
+      "g": "c"
+     },
+     {
+      "t": "do not wake the bear",
+      "g": "c",
+      "e": {
+       "s": "command-not-seen"
+      }
+     },
+     {
+      "t": "open your book",
+      "g": "c"
+     },
+     {
+      "t": "help me with this box",
+      "g": "c",
+      "e": {
+       "s": "command-not-seen"
+      }
+     },
+     {
+      "t": "rest for a minute",
+      "g": "c",
+      "e": {
+       "s": "command-not-seen"
+      }
+     },
+     {
+      "t": "tell me why you left",
+      "g": "c",
+      "e": {
+       "q": "question-word-means-question"
+      }
+     },
+     {
+      "t": "look what I found",
+      "g": "c",
+      "e": {
+       "e": "command-not-seen",
+       "q": "question-word-means-question"
+      }
+     },
+     {
+      "t": "please sit down",
+      "g": "c"
+     },
+     {
+      "t": "what a long day that was",
+      "g": "e",
+      "e": {
+       "q": "what-how-means-question"
+      }
+     },
+     {
+      "t": "what big teeth it has",
+      "g": "e",
+      "e": {
+       "q": "what-how-means-question"
+      }
+     },
+     {
+      "t": "what a mess we made",
+      "g": "e",
+      "e": {
+       "q": "what-how-means-question"
+      }
+     },
+     {
+      "t": "how fast that bus goes",
+      "g": "e",
+      "e": {
+       "q": "what-how-means-question"
+      }
+     },
+     {
+      "t": "how cold this lake is",
+      "g": "e",
+      "e": {
+       "q": "what-how-means-question"
+      }
+     },
+     {
+      "t": "how quickly he eats",
+      "g": "e",
+      "e": {
+       "q": "what-how-means-question"
+      }
+     },
+     {
+      "t": "how loud that drum is",
+      "g": "e",
+      "e": {
+       "q": "what-how-means-question"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-is-wanted",
+   "can": "want",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "want",
+    "items": [
+     {
+      "id": "salt",
+      "show": "At the table somebody says to you: Can you pass the salt?",
+      "a": "they ask for the salt",
+      "no": {
+       "they ask how strong you are": "takes-the-words-only",
+       "they test you": "takes-the-words-only"
+      }
+     },
+     {
+      "id": "door",
+      "show": "You hold the door wide open in winter. Somebody inside says: It is freezing in here!",
+      "a": "they want the door shut",
+      "no": {
+       "they report the weather": "takes-the-words-only",
+       "they ask how cold it is": "takes-the-words-only"
+      }
+     },
+     {
+      "id": "late",
+      "show": "You come home two hours late. At the door somebody says: Do you know what time it is?",
+      "a": "they tell you that you are late",
+      "no": {
+       "they need a clock": "takes-the-words-only",
+       "they want to know the time": "takes-the-words-only"
+      }
+     },
+     {
+      "id": "socks",
+      "show": "Your feet are soaked. A friend laughs: Who likes wet socks?",
+      "a": "they say that nobody does",
+      "no": {
+       "they want names": "takes-the-words-only",
+       "they order you to like them": "hears-an-order"
+      }
+     },
+     {
+      "id": "soup",
+      "show": "You are a guest. The cook smiles: Have some more soup!",
+      "a": "they offer you soup",
+      "no": {
+       "they order you to eat": "hears-an-order",
+       "they ask for soup": "takes-the-words-only"
+      }
+     },
+     {
+      "id": "well",
+      "show": "You are ill in bed. A card says: Get well soon!",
+      "a": "they wish you well",
+      "no": {
+       "they order you to be healthy": "hears-an-order",
+       "they ask how you are": "takes-the-words-only"
+      }
+     },
+     {
+      "id": "water",
+      "show": "A guest says to the waiter: I would like a glass of water.",
+      "a": "they ask for water",
+      "no": {
+       "they tell a story about water": "takes-the-words-only",
+       "they give water": "takes-the-words-only"
+      }
+     },
+     {
+      "id": "ate",
+      "show": "The whole cake is gone. Somebody stares at you: You ate all of it?",
+      "a": "they ask, and are surprised",
+      "no": {
+       "they order you to eat it": "hears-an-order",
+       "they tell you something new": "takes-the-words-only"
+      }
+     },
+     {
+      "id": "game",
+      "show": "You sit alone at recess. A classmate calls: Do you want to play with us?",
+      "a": "they invite you",
+      "no": {
+       "they test what you know": "takes-the-words-only",
+       "they order you to play": "hears-an-order"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-idea-four-ways",
+   "can": "four",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "i": "a loud drum",
+      "ex": "the drum is loud; is the drum loud?; play the drum softly; how loud the drum is!"
+     },
+     {
+      "i": "a tall tree",
+      "ex": "the tree is tall; how tall is the tree?; look at the tree; what a tall tree that is!"
+     },
+     {
+      "i": "cold soup",
+      "ex": "the soup is cold; why is the soup cold?; warm up the soup, please; how cold the soup is!"
+     },
+     {
+      "i": "a slow bus",
+      "ex": "the bus is slow; is the bus always so slow?; take another bus; what a slow bus this is!"
+     }
+    ]
+   },
+   "materials": "paper cut into slips, pencil",
+   "setup": "give the idea: {i}",
+   "ask": "child makes four sentences about it: one that tells, one that asks, one that says what to do, one that begins with what or how | for example: {ex} | write each on a slip without its mark, mix them, and let somebody sort them | ask: which words moved?",
+   "watch": [
+    {
+     "see": "makes all four, and others can sort them",
+     "means": "may have the four builds",
+     "next": "try a sad idea, then a silly one"
+    },
+    {
+     "see": "writes we love the drum! for the last one",
+     "means": "a statement with feeling; some school books call it exclamatory",
+     "next": "ask: can you begin with what or how too?"
+    },
+    {
+     "see": "asks with the voice only: the drum is loud?",
+     "means": "people do that",
+     "next": "ask: how would you ask it so that one sees it without a voice?"
+    },
+    {
+     "see": "is stuck with the command",
+     "means": "whom could one tell to do something?",
+     "next": "ask: what should somebody do about the drum?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "answer-the-robot",
+   "can": "robot",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "h": "Can you tell me your name?",
+      "r": "Yes, I can.",
+      "m": "please tell me your name"
+     },
+     {
+      "h": "Would you like to sit down?",
+      "r": "It is good to know that you ask.",
+      "m": "please sit down"
+     },
+     {
+      "h": "Your shoelace is untied.",
+      "r": "That is true.",
+      "m": "tie it, or you will trip"
+     },
+     {
+      "h": "Do you know where the exit is?",
+      "r": "Yes.",
+      "m": "please tell me the way"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "play it: a person says: {h} | the robot answers: {r}",
+   "ask": "ask: what did the robot get right? what did it miss? | what was meant: {m} | child explains to the robot what people do with such sentences | then child plays the robot, and you must find words that even a robot cannot get wrong",
+   "watch": [
+    {
+     "see": "tells the build from the wish behind it",
+     "means": "may see both layers",
+     "next": "ask: why do people not just say it straight?"
+    },
+    {
+     "see": "sides with the robot",
+     "means": "the words do say that",
+     "next": "ask: is the person content with the answer?"
+    },
+    {
+     "see": "says that such talk is polite",
+     "means": "often so; and it differs from family to family",
+     "next": "ask: when is it better to say it straight? when there is danger"
+    },
+    {
+     "see": "takes words literally in daily life too",
+     "means": "some people do; plain words help them",
+     "next": "agree on plain words between you"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "count-the-kinds",
+   "can": "count",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "a recipe or the rules of a game",
+      "b": "a page of a story"
+     },
+     {
+      "a": "an advertisement",
+      "b": "a page of a science book"
+     },
+     {
+      "a": "a page with people talking",
+      "b": "a page without talk"
+     }
+    ]
+   },
+   "materials": "two texts, paper and pencil",
+   "setup": "take {a}, and {b}",
+   "ask": "child guesses first: which kind will come up most in each? | then marks ten sentences in each text and counts: tells, asks, commands, what or how | ask: why does this text need so many of that kind? | then swap one sentence for another kind and read it again: what happens?",
+   "watch": [
+    {
+     "see": "explains the count by what the text is for",
+     "means": "may read like a writer",
+     "next": "ask: what would a sign use?"
+    },
+    {
+     "see": "finds sentences that fit nowhere, such as Ouch! or Not me",
+     "means": "pieces, and common in talk",
+     "next": "give them a box of their own"
+    },
+    {
+     "see": "two of you count one differently",
+     "means": "some can be read both ways",
+     "next": "say what each of you went by"
+    },
+    {
+     "see": "finds hardly any with what or how",
+     "means": "they are rare in print",
+     "next": "look in a play or a comic"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "long live the king": "a wish form; rare",
+  "simple, compound, complex": "another way to sort sentences; a later topic"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Sentence_function"
+ ],
+ "lines": {
+  "kind": "what kind of sentence is this? the end mark is left out",
+  "kind.s": "it tells something, and who or what it is about comes before the verb",
+  "kind.q": "it waits for an answer; the verb or a helper such as is, did or can comes before the subject, or who or what is the subject",
+  "kind.c": "it tells somebody to do something and begins with the plain verb, perhaps with please or do not",
+  "kind.e": "it begins with what or how, and then the subject comes before its verb: that day was, not was that day",
+  "want.salt": "what is the speaker doing?",
+  "want.salt.why": "it is built as a question, and it works as a friendly request",
+  "want.door": "what is the speaker doing?",
+  "want.door.why": "it is built as a statement, and it works as a hint",
+  "want.late": "what is the speaker doing?",
+  "want.late.why": "it is built as a question, but the speaker knows the time",
+  "want.socks": "what is the speaker doing?",
+  "want.socks.why": "it is built as a question, and it works as a statement; no answer is needed",
+  "want.soup": "what is the speaker doing?",
+  "want.soup.why": "it is built as a command, and it works as an offer; you may say no, thank you",
+  "want.well": "what is the speaker doing?",
+  "want.well.why": "it is built as a command, and it works as a wish",
+  "want.water": "what is the speaker doing?",
+  "want.water.why": "it is built as a statement, and it works as a request",
+  "want.ate": "what is the speaker doing?",
+  "want.ate.why": "the order is that of a statement; the voice and the mark make it a question",
+  "want.game": "what is the speaker doing?",
+  "want.game.why": "it is built as a question, and it works as an invitation"
+ }
+}

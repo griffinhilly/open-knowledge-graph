@@ -1,0 +1,169 @@
+{
+ "title": "Adding and taking away tens",
+ "intro": "Your child is learning to add and take away tens in the head. The ones digit stays the same.",
+ "errors": {
+  "other-sum": {
+   "means": "Your child may have read past the sign.",
+   "next": "Point to the sign and say aloud what it asks."
+  },
+  "smaller-from-larger": {
+   "means": "Your child may turn the two numbers round in one place.",
+   "next": "Say it in tens: 100 − 70 is 10 tens take away 7 tens."
+  },
+  "forgets-the-broken-ten": {
+   "means": "Your child may have opened the hundred and still counted a ten too many.",
+   "next": "Say it in tens: 10 tens take away 7 tens."
+  },
+  "forgets-the-new-ten": {
+   "means": "Your child may leave out the new hundred.",
+   "next": "Ask, \"How many tens are 8 tens and 2 tens?\" Ten tens are a hundred."
+  },
+  "writes-both-digits": {
+   "means": "Your child may write the number of tens and then more digits after it.",
+   "next": "Ask, \"How much are 12 tens?\" Count 100, 110, 120."
+  },
+  "drops-the-ones": {
+   "means": "Your child may work out the tens and stop.",
+   "next": "Ask, \"How many ones were there at the start? Where did they go?\""
+  },
+  "moves-the-ones": {
+   "means": "Your child may read the digit and not its place.",
+   "next": "Say the number of tens: 30 is three tens. Then build it with strips."
+  },
+  "goes-the-other-way": {
+   "means": "Your child may have read past the sign.",
+   "next": "Point to the sign and say aloud what it asks."
+  },
+  "one-ten-off": {
+   "means": "Your child may slip while counting tens.",
+   "next": "Say each ten aloud, for 47 + 30: 57, 67, 77."
+  },
+  "changes-both-places": {
+   "means": "Your child may add the tens to both digits.",
+   "next": "Lay out the strips and ask, \"Do any single squares join?\""
+  },
+  "counts-on-by-one": {
+   "means": "Your child may not be looking at how far it is from one number to the next.",
+   "next": "Ask, \"How much is added each time?\""
+  },
+  "goes-the-wrong-way": {
+   "means": "Your child may have read the row from the right.",
+   "next": "Read it aloud from the left."
+  },
+  "gives-the-step": {
+   "means": "Your child may have answered \"How much is added?\"",
+   "next": "Say, \"Good, that is the step. Now use it.\""
+  }
+ },
+ "tasks": {
+  "tens-and-tens": {
+   "title": "Tens and tens",
+   "about": "This checks whether your child can add and take away whole tens."
+  },
+  "tens-with-ones": {
+   "title": "Tens with ones",
+   "about": "This checks whether your child can add or take away tens from a number that has ones."
+  },
+  "on-by-twenties": {
+   "title": "On by twenties",
+   "about": "This checks whether your child can find the missing number in a row that goes by twenties."
+  },
+  "arrows-instead-of-numbers": {
+   "title": "Arrows for numbers",
+   "materials": "Paper and a pencil.",
+   "setup": "Write what the arrows mean: ↓ ten more, ↑ ten less, → one more, ← one less. Then write {s}, and after it {p}.",
+   "say": "Ask, \"Where do you land? Do it in your head. Which digit does an up or down arrow change? Why not the other one?\" Say, \"Now go from {s} to {t}. Which arrows? Use as few as you can.\" Then your child writes a secret path for you. Answer: {p} ends at {e}. From {s} to {t}: {w}. Other paths can be right too.",
+   "watch": [
+    {
+     "see": "Puts the ten arrows together first.",
+     "means": "Your child may see that the order does not matter.",
+     "next": "Ask, \"How would you say these arrows as one sum?\""
+    },
+    {
+     "see": "Changes the ones for an up or down arrow.",
+     "means": "Your child may mix up ten more and one more.",
+     "next": "Draw {s} as long strips and small squares, then draw one strip more or cross one out."
+    },
+    {
+     "see": "Draws a number chart to follow.",
+     "means": "That is a fine help.",
+     "next": "Ask, \"Can you do the next one with the chart covered?\""
+    },
+    {
+     "see": "Stops where one step changes both digits, as from 49 to 50.",
+     "means": "Crossing a ten by ones is the hard place.",
+     "next": "Ask, \"What is one more than 49? One less than 60?\""
+    }
+   ],
+   "values": {
+    "↑ ↑ → →, or any way that takes away 20 and adds 2": "↑ ↑ → →, or any way that takes away 20 and adds 2"
+   }
+  },
+  "keep-the-score-in-your-head": {
+   "title": "Keep the score",
+   "materials": "Nothing. Paper for you to check.",
+   "setup": "Say, \"In a game you have {a} points.\"",
+   "say": "Read out one after the other: {r}. After each one your child says the new score, with nothing written. Ask at the end, \"Which digit never changed? Why? Which step was the hardest?\" Then your child reads out steps for you. Answer: {x}.",
+   "watch": [
+    {
+     "see": "Names the ones digit that stayed.",
+     "means": "Your child may see what tens do and do not change.",
+     "next": "Ask, \"Which step would change it?\""
+    },
+    {
+     "see": "Gets stuck at the hundred.",
+     "means": "That is the hard place.",
+     "next": "Say, \"Ten tens are a hundred. How many tens do you have now?\""
+    },
+    {
+     "see": "Forgets the score.",
+     "means": "It is too much to hold at once.",
+     "next": "Say the last score again and go on."
+    },
+    {
+     "see": "Says the score and is off by ten.",
+     "means": "It is a slip in counting the tens.",
+     "next": "Say only the tens, such as \"7 tens, take away 2 tens.\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "tens.s47p30": "How much is it? Tap one. Then tap the check mark.",
+  "tens.s47p30.why": "4 tens and 3 tens make 7 tens. The 7 stays: 77.",
+  "tens.s75p40": "How much is it? Tap one. Then tap the check mark.",
+  "tens.s75p40.why": "7 tens and 4 tens make 11 tens. The 5 stays: 115.",
+  "tens.s82m50": "How much is it? Tap one. Then tap the check mark.",
+  "tens.s82m50.why": "8 tens take away 5 tens leaves 3 tens. The 2 stays: 32.",
+  "tens.s68p50": "How much is it? Tap one. Then tap the check mark.",
+  "tens.s68p50.why": "6 tens and 5 tens make 11 tens. The 8 stays: 118.",
+  "tens.s113m40": "How much is it? Tap one. Then tap the check mark.",
+  "tens.s113m40.why": "11 tens take away 4 tens leaves 7 tens. The 3 stays: 73.",
+  "tens.s59p20": "How much is it? Tap one. Then tap the check mark.",
+  "tens.s59p20.why": "5 tens and 2 tens make 7 tens. The 9 stays: 79.",
+  "tens.s94p30": "How much is it? Tap one. Then tap the check mark.",
+  "tens.s94p30.why": "9 tens and 3 tens make 12 tens. The 4 stays: 124.",
+  "tens.s126m60": "How much is it? Tap one. Then tap the check mark.",
+  "tens.s126m60.why": "12 tens take away 6 tens leaves 6 tens. The 6 stays: 66.",
+  "tens.s36p80": "How much is it? Tap one. Then tap the check mark.",
+  "tens.s36p80.why": "3 tens and 8 tens make 11 tens. The 6 stays: 116.",
+  "tens.s71m30": "How much is it? Tap one. Then tap the check mark.",
+  "tens.s71m30.why": "7 tens take away 3 tens leaves 4 tens. The 1 stays: 41.",
+  "tens.s85p90": "How much is it? Tap one. Then tap the check mark.",
+  "tens.s85p90.why": "8 tens and 9 tens make 17 tens. The 5 stays: 175.",
+  "tens.s104m70": "How much is it? Tap one. Then tap the check mark.",
+  "tens.s104m70.why": "10 tens take away 7 tens leaves 3 tens. The 4 stays: 34.",
+  "tens.s63p20": "How much is it? Tap one. Then tap the check mark.",
+  "tens.s63p20.why": "6 tens and 2 tens make 8 tens. The 3 stays: 83.",
+  "tens.s57p60": "How much is it? Tap one. Then tap the check mark.",
+  "tens.s57p60.why": "5 tens and 6 tens make 11 tens. The 7 stays: 117.",
+  "tens.s138m90": "How much is it? Tap one. Then tap the check mark.",
+  "tens.s138m90.why": "13 tens take away 9 tens leaves 4 tens. The 8 stays: 48.",
+  "tens.s98m60": "How much is it? Tap one. Then tap the check mark.",
+  "tens.s98m60.why": "9 tens take away 6 tens leaves 3 tens. The 8 stays: 38.",
+  "tens.s45p50": "How much is it? Tap one. Then tap the check mark.",
+  "tens.s45p50.why": "4 tens and 5 tens make 9 tens. The 5 stays: 95.",
+  "tens.s62p70": "How much is it? Tap one. Then tap the check mark.",
+  "tens.s62p70.why": "6 tens and 7 tens make 13 tens. The 2 stays: 132."
+ }
+}

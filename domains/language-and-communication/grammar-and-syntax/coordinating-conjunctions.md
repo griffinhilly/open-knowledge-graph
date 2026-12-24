@@ -22,60 +22,76 @@ status: validated
 # Coordinating Conjunctions: FANBOYS
 
 ## Core Idea
-The seven coordinating conjunctions — for, and, nor, but, or, yet, so (FANBOYS) — join grammatically equal elements: words to words, phrases to phrases, or independent clauses to independent clauses. When joining two independent clauses, a comma precedes the conjunction (She studied hard, but she still struggled with the test). Each conjunction carries a distinct logical meaning: "and" adds, "but" contrasts, "or" offers alternatives, "so" shows result, "for" explains cause, "yet" introduces surprise, and "nor" negates an additional option.
+*And, but, or, so, yet, for* and *nor* join two words, two parts or two whole sentences. Their first letters make FANBOYS. Each one tells how the two belong together. *And* adds, *but* turns, and *or* gives a choice. *So* tells what came of it, and *for* gives the reason. *Yet* turns with surprise, and *nor* adds one more no. By the school rule, when a whole sentence stands on each side, a comma goes in front of the joining word.
 
 ## How It's Best Learned
-Memorize the FANBOYS acronym, then practice identifying which type of elements each conjunction is joining in real sentences. Pay special attention to whether a comma is needed — it depends on whether full clauses or just words/phrases are being connected.
+1. Take a beginning: *I was hungry.* End it with *so*, with *but* and with *and*.
+2. Say what each small word promises the listener.
+3. Swap the word and hear the meaning change: *He is quiet and has many friends.* *He is quiet but has many friends.*
+4. Now the comma. Look on both sides of the joining word. Can each side stand alone? In *My brother cooks, and I wash the dishes*, both can, so there is a comma. In *Ana and Ben ran home*, *Ben ran home* can, but *Ana* cannot, so there is no comma.
+5. Look for *yet, for* and *nor* in a book. They are rare in talk.
+
+If you are stuck, say the two parts as two sentences. Then ask: does the second one add, turn, choose or follow?
 
 ## Common Misconceptions
-- Using a comma before a coordinating conjunction that joins only two words or phrases (no comma needed in "bread and butter").
-- Confusing "yet" with "but" — both show contrast, but "yet" implies surprise or contradiction with an expectation.
+- You put a comma before every *and*. *Bread and butter* has none.
+- You overlook a second sentence. In *My brother cooks, and I wash the dishes*, *I* is new, so it takes a comma.
+- You mix up *so* and *for*. *So* tells what came of it, and *for* gives the reason.
+- You think that a sentence must not start with *and* or *but*. Good writers do it, though some teachers ask you not to in school texts.
 
 ## Questions
 
 ```yaml
-- question: "A student writes: 'She was tired, and hungry.' Is the comma correct?"
+- question: "Which one follows the school comma rule?"
   type: multiple-choice
   options:
-    - "Yes — a comma always comes before 'and'"
-    - "Yes — the sentence has two ideas, so a comma is needed"
-    - "No — a comma before a coordinating conjunction is only needed when it joins two independent clauses; 'hungry' alone is not a clause"
-    - "No — 'and' never takes a comma under any circumstances"
-  answer: 2
-  explanation: "The comma rule hinges on what the conjunction is joining. 'She was tired and hungry' joins two adjectives — not two independent clauses — so no comma is needed. A comma before a coordinating conjunction is required only when each side can stand alone as a complete sentence (has its own subject and verb). 'Hungry' has neither; it's a single adjective."
+    - "She was tired, and hungry."
+    - "He sang, and I played the drum."
+    - "We need some bread, and a pot of soup."
+    - "Ana, and Ben ran home."
+  answer: 1
+  explanation: "He sang and I played the drum can each stand alone. In the others only words are joined."
 
-- question: "What does 'yet' signal in this sentence: 'She practiced every day, yet she still struggled in the recital'?"
+- question: "She practiced for weeks, yet she forgot her line. What does yet show?"
   type: multiple-choice
   options:
-    - "Addition — it means 'and also'"
-    - "Result — her practicing caused the struggle"
-    - "Contrast with surprise — she practiced and expected to improve, but didn't"
-    - "Cause — it explains why she struggled"
-  answer: 2
-  explanation: "'Yet' is not a synonym for 'but.' Both introduce contrast, but 'yet' carries an additional sense of surprise or contradiction against expectation. She practiced every day and would reasonably expect to improve — 'yet' signals that the expected outcome was violated. 'But' would state a simple contrast; 'yet' adds the feeling of unexpectedness."
+    - "you would expect something else"
+    - "she forgot because she practiced"
+    - "she may choose one of the two"
+    - "both things happened at once"
+  answer: 0
+  explanation: "After weeks of practice you would expect her to know it. But would fit too, with a little less surprise."
 
-- question: "A comma is required before every coordinating conjunction."
+- question: "My brother cooks and washes the dishes needs a comma before and."
   type: true-false
   answer: false
-  explanation: "A comma before a coordinating conjunction (FANBOYS) is only required when the conjunction joins two independent clauses — meaning both sides have a subject and verb and could stand alone as sentences. When a conjunction joins two words ('bread and butter'), two phrases ('tired but happy'), or any non-clause elements, no comma is needed."
+  explanation: "Washes the dishes cannot stand alone, because nobody new is named."
 
-- question: "The acronym FANBOYS stands for: for, and, nor, but, or, yet, so — the seven coordinating conjunctions in English."
+- question: "It is wrong to begin a sentence with But."
   type: true-false
-  answer: true
-  explanation: "FANBOYS is a reliable mnemonic because there are exactly seven coordinating conjunctions and the acronym captures all of them. Each carries a distinct logical meaning: 'for' (reason), 'and' (addition), 'nor' (negative addition), 'but' (contrast), 'or' (alternative), 'yet' (surprised contrast), 'so' (result)."
+  answer: false
+  explanation: "Good writers do it. Some teachers ask for the strict way in school texts."
 
-- question: "How do you decide whether to put a comma before a coordinating conjunction? State the rule and give one example where a comma is needed and one where it is not."
+- question: "How can you find out if you need a comma before and?"
   type: short-answer
-  answer: "Use a comma before a coordinating conjunction when it joins two independent clauses — both sides must have a subject and a verb and be able to stand alone as sentences. Example with comma: 'She studied all night, but she still failed.' Example without comma: 'She studied hard but failed.' The test is: can each part stand alone? If both can, use a comma. If one side is just a word or phrase, skip it."
-  explanation: "The comma is not about the conjunction itself — it's about the grammatical weight of what the conjunction is joining. Two full clauses = comma. Words or phrases = no comma. A quick test is to cover each side of the conjunction and ask 'is this a complete sentence?' If both answers are yes, a comma belongs before the conjunction."
+  answer: "Read what comes after and. If it can stand alone as a sentence, and what comes before it can too, put a comma."
+  explanation: "Compare I called, and nobody came with I called and waited."
 ```
 
 ## Explainer
 
-You already know from your study of prepositions and conjunctions that conjunctions connect elements. **Coordinating conjunctions** take that idea a step further: they join elements that are grammatically equal — the same rank on each side. Think of them as a balance beam. Whatever is on the left side of the conjunction must match the grammatical type of whatever is on the right: a noun joined to a noun, a verb phrase to a verb phrase, or a full independent clause to another independent clause. The FANBOYS acronym (for, and, nor, but, or, yet, so) is a reliable memory device because there are exactly seven, and you need to know all of them.
+Some small words join things. Seven of them are *for, and, nor, but, or, yet* and *so*. Their first letters make **FANBOYS**.
 
-Each conjunction carries a specific logical relationship. **And** adds without tension. **But** introduces contrast or restriction. **Or** presents alternatives. **So** signals that the second clause is a result or consequence of the first. **For** introduces a reason (similar to "because," but more formal). **Yet** contrasts like "but" while also conveying surprise — something happened despite an expectation to the contrary. **Nor** negates an additional option, typically following a negative statement ("She didn't call, nor did she text"). Using the wrong conjunction can subtly or dramatically change your meaning, so precision matters.
+They can join two words: bread and butter. They can join two parts: over the hill or through the woods. They can join two sentences: I called, but nobody came.
 
-The comma rule is the most immediately practical skill. When a coordinating conjunction joins two full **independent clauses** — each with its own subject and verb — place a comma before the conjunction ("She studied all week, but the exam still surprised her"). When the conjunction joins only words or phrases — not full clauses — no comma is needed ("bread and butter," "tired but happy," "slowly or quickly"). A reliable test: can each part stand alone as a complete sentence? If yes to both, use the comma. If no — if one side is just a word or phrase — skip it.
+Each word tells how the two belong together. *And* adds. *Or* gives a choice. *But* turns: small but heavy. *Yet* turns with surprise: She practiced for weeks, yet she forgot her line.
 
-A final nuance worth building into your understanding: coordinating conjunctions are one of three main ways to join clauses (alongside subordinating conjunctions and semicolons), and they signal a specific relationship — one of equality. Neither clause is subordinate to the other. This is fundamentally different from "although," "because," or "while," which establish a main clause and a dependent one. When you choose a coordinating conjunction, you are telling the reader that both ideas carry roughly equal weight.
+*So* tells what came of it: The bridge was closed, so we took the boat. *For* gives a reason, as *because* does. You meet it in old stories: He stayed in bed, for he was ill. *Nor* adds one more no: She did not call, nor did she write.
+
+Now the comma. Read what comes before the joining word and what follows it. Put a comma in front of the joining word only if each one can stand alone as a sentence. Two very short sentences often do without it. In *Ana and Ben ran home*, *Ben ran home* can stand alone, but *Ana* cannot, so there is no comma.
+
+My brother cooks, and I wash the dishes. *I wash the dishes* can stand alone, so there is a comma.
+
+My brother cooks and washes the dishes. *Washes the dishes* cannot stand alone, so there is no comma.
+
+You may start a sentence with *and* or *but*. It is an old belief that this is wrong. If a teacher asks for the strict way, join the two sentences.

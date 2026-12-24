@@ -1,0 +1,549 @@
+{
+ "topic": "interjections-and-expletives",
+ "understand": {
+  "inter": "an interjection shows a feeling or a reaction and stands outside the sentence: wow, ouch, oops, well, alas; lift it out and the sentence still works",
+  "voice": "one interjection can mean many things; the voice decides: oh",
+  "dummy": "there in there is a fly in my soup, and it in it is raining, hold the first place open; they point to nothing; grammar books call this an expletive, which has nothing to do with swearing here",
+  "test": "ask: where? for there; which thing? for it; if there is an answer, it points to something",
+  "use": "there is brings something new on stage and is good English; too many in a row make a text slow",
+  "form": "school English: there is a dog, there are two dogs; many people say there is or there's for many as well; in some home speech, as in parts of the American South, they or it stands in place of there",
+  "open": "what it stands for in it is raining is still discussed by experts"
+ },
+ "can": {
+  "dummy": {
+   "claim": "recognize",
+   "does": "tells there and it that point to something from those that only hold the place"
+  },
+  "lift": {
+   "claim": "recognize",
+   "does": "finds the interjection anywhere in a sentence"
+  },
+  "voice": {
+   "claim": "produce",
+   "does": "says one interjection so that the listener knows the feeling"
+  },
+  "swap": {
+   "claim": "explain",
+   "does": "compares a sentence with there is and one without"
+  },
+  "what": {
+   "claim": "explain",
+   "does": "tests what it could stand for in it is raining"
+  }
+ },
+ "errors": {
+  "there-must-be-a-place": {
+   "looks": "says that there points to a place in there is a fly",
+   "suggests": "knows the other there",
+   "next": "ask: where? is the word there the answer to that?"
+  },
+  "it-must-be-a-thing": {
+   "looks": "says that it points to a thing in it is raining",
+   "suggests": "knows that it mostly stands for something",
+   "next": "ask: which thing? put it in and read"
+  },
+  "overlooks-the-thing": {
+   "looks": "says that it or there points to nothing, though something is meant",
+   "suggests": "may go by the first word of the sentence",
+   "next": "look at the sentence before, or for a place"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "do two together and say the reason aloud each time"
+  },
+  "name-called-out": {
+   "looks": "taps a name that is called",
+   "suggests": "a name also stands outside, but it names somebody",
+   "next": "ask: is it a feeling or a person?"
+  },
+  "strong-word": {
+   "looks": "taps a strong word that belongs to the sentence",
+   "suggests": "may look for feeling only",
+   "next": "lift it out: is something missing now?"
+  },
+  "taps-another-word": {
+   "looks": "taps a word beside the right one",
+   "suggests": "may be guessing",
+   "next": "read the sentence aloud without that word: what is lost?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "points-or-holds-the-place",
+   "can": "dummy",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "dummy",
+    "groups": {
+     "p": "yes, to a thing or a place",
+     "h": "no, it only holds the place open"
+    },
+    "items": [
+     {
+      "t": "THERE is a fly in my soup.",
+      "g": "h",
+      "e": {
+       "p": "there-must-be-a-place"
+      }
+     },
+     {
+      "t": "IT rained all day.",
+      "g": "h",
+      "e": {
+       "p": "it-must-be-a-thing"
+      }
+     },
+     {
+      "t": "I think THERE is a mouse in here.",
+      "g": "h",
+      "e": {
+       "p": "there-must-be-a-place"
+      }
+     },
+     {
+      "t": "We went in when IT began to snow.",
+      "g": "h",
+      "e": {
+       "p": "it-must-be-a-thing"
+      }
+     },
+     {
+      "t": "IT gets dark early in winter.",
+      "g": "h",
+      "e": {
+       "p": "it-must-be-a-thing"
+      }
+     },
+     {
+      "t": "Is THERE any soup left?",
+      "g": "h",
+      "e": {
+       "p": "there-must-be-a-place"
+      }
+     },
+     {
+      "t": "THERE were no seats left.",
+      "g": "h",
+      "e": {
+       "p": "there-must-be-a-place"
+      }
+     },
+     {
+      "t": "Hurry, IT is almost noon.",
+      "g": "h",
+      "e": {
+       "p": "it-must-be-a-thing"
+      }
+     },
+     {
+      "t": "Tomorrow THERE will be cake.",
+      "g": "h",
+      "e": {
+       "p": "there-must-be-a-place"
+      }
+     },
+     {
+      "t": "Is IT Friday today?",
+      "g": "h",
+      "e": {
+       "p": "it-must-be-a-thing"
+      }
+     },
+     {
+      "t": "Was THERE a noise last night?",
+      "g": "h",
+      "e": {
+       "p": "there-must-be-a-place"
+      }
+     },
+     {
+      "t": "Put the box THERE, please.",
+      "g": "p",
+      "e": {
+       "h": "overlooks-the-thing"
+      }
+     },
+     {
+      "t": "I lost my hat. IT was red.",
+      "g": "p",
+      "e": {
+       "h": "overlooks-the-thing"
+      }
+     },
+     {
+      "t": "Peru is far. We flew THERE last year.",
+      "g": "p",
+      "e": {
+       "h": "overlooks-the-thing"
+      }
+     },
+     {
+      "t": "My soup is here. IT is hot.",
+      "g": "p",
+      "e": {
+       "h": "overlooks-the-thing"
+      }
+     },
+     {
+      "t": "THERE he is, behind the tree!",
+      "g": "p",
+      "e": {
+       "h": "overlooks-the-thing"
+      }
+     },
+     {
+      "t": "The bus came, but IT was full.",
+      "g": "p",
+      "e": {
+       "h": "overlooks-the-thing"
+      }
+     },
+     {
+      "t": "My keys are THERE, on the shelf.",
+      "g": "p",
+      "e": {
+       "h": "overlooks-the-thing"
+      }
+     },
+     {
+      "t": "I like this song. IT is funny.",
+      "g": "p",
+      "e": {
+       "h": "overlooks-the-thing"
+      }
+     },
+     {
+      "t": "The cup is THERE, by the door.",
+      "g": "p",
+      "e": {
+       "h": "overlooks-the-thing"
+      }
+     },
+     {
+      "t": "The kite broke, so we mended IT.",
+      "g": "p",
+      "e": {
+       "h": "overlooks-the-thing"
+      }
+     },
+     {
+      "t": "THERE, on the hill, stood a goat.",
+      "g": "p",
+      "e": {
+       "h": "overlooks-the-thing"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "lift-it-out",
+   "can": "lift",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "tapWord",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "lift",
+    "items": [
+     {
+      "s": "Ben, that fish is, wow, huge!",
+      "a": "wow",
+      "no": {
+       "Ben": "name-called-out",
+       "huge": "strong-word"
+      }
+     },
+     {
+      "s": "We lost again, alas, by one point.",
+      "a": "alas",
+      "no": {
+       "lost": "strong-word"
+      }
+     },
+     {
+      "s": "This soup is, well, salty.",
+      "a": "well",
+      "no": {
+       "salty": "strong-word"
+      }
+     },
+     {
+      "s": "Rosa, the bus is here, hooray!",
+      "a": "hooray",
+      "no": {
+       "Rosa": "name-called-out"
+      }
+     },
+     {
+      "s": "Ouch, that stone is sharp!",
+      "a": "Ouch",
+      "no": {
+       "sharp": "strong-word"
+      }
+     },
+     {
+      "s": "The cake fell, oops, on my shoe.",
+      "a": "oops",
+      "no": {
+       "fell": "strong-word"
+      }
+     },
+     {
+      "s": "I think, hmm, we are lost.",
+      "a": "hmm",
+      "no": {
+       "lost": "strong-word"
+      }
+     },
+     {
+      "s": "Yuck, this old milk smells awful!",
+      "a": "Yuck",
+      "no": {
+       "awful": "strong-word"
+      }
+     },
+     {
+      "s": "Omar, nobody came, alas.",
+      "a": "alas",
+      "no": {
+       "Omar": "name-called-out"
+      }
+     },
+     {
+      "s": "We are home, hooray, at last!",
+      "a": "hooray",
+      "no": {
+       "home": "strong-word"
+      }
+     },
+     {
+      "s": "The noise was horrible, phew!",
+      "a": "phew",
+      "no": {
+       "horrible": "strong-word"
+      }
+     },
+     {
+      "s": "Mei, the milk is, oh, all gone!",
+      "a": "oh",
+      "no": {
+       "Mei": "name-called-out",
+       "gone": "strong-word"
+      }
+     },
+     {
+      "s": "The goose is angry, eek!",
+      "a": "eek",
+      "no": {
+       "angry": "strong-word"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-oh-many-voices",
+   "can": "voice",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "oh",
+      "a": "you just understood something",
+      "b": "you are let down",
+      "c": "you see something beautiful"
+     },
+     {
+      "w": "hey",
+      "a": "somebody took your seat",
+      "b": "you meet a friend",
+      "c": "you want somebody to stop"
+     },
+     {
+      "w": "well",
+      "a": "you do not know what to say",
+      "b": "you are waiting for an answer",
+      "c": "you are surprised"
+     },
+     {
+      "w": "ah",
+      "a": "you sink into a warm bath",
+      "b": "you found the mistake",
+      "c": "the baby animal is sweet"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "whisper to child: say only {w}, as if: {a} | {b} | {c}, in any order",
+   "ask": "you guess each time what happened | then trade places | ask: what did the voice do that the word alone cannot? | then child writes one of them into a sentence so that a reader can tell without hearing it",
+   "watch": [
+    {
+     "see": "uses pitch, length and face",
+     "means": "may hear how much a voice carries",
+     "next": "try it with your back turned"
+    },
+    {
+     "see": "says all alike",
+     "means": "may feel watched",
+     "next": "do three yourself, badly, and let child guess"
+    },
+    {
+     "see": "you guess wrong",
+     "means": "no miss: such sounds are open",
+     "next": "ask: what would have helped me?"
+    },
+    {
+     "see": "uses an interjection from another language",
+     "means": "every language has its own",
+     "next": "collect: what does one say there for ouch?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "with-and-without-there",
+   "can": "swap",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "There is a mouse in the kitchen!",
+      "b": "A mouse is in the kitchen!",
+      "v": "most would shout the first: it brings the mouse on stage"
+     },
+     {
+      "a": "There are many children who walk to school.",
+      "b": "Many children walk to school.",
+      "v": "the second is shorter and loses nothing"
+     },
+     {
+      "a": "Once upon a time there was a king.",
+      "b": "Once upon a time a king was.",
+      "v": "the first; the second sounds unfinished"
+     },
+     {
+      "a": "There were three people who helped me.",
+      "b": "Three people helped me.",
+      "v": "the second is shorter; the first leans on how many"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "read both aloud: {a} | {b}",
+   "ask": "ask: which would you say? when might the other be better? | one view: {v} | then look at a text of your child or of your own: ring each there is and there are; which one earns its place?",
+   "watch": [
+    {
+     "see": "chooses by what the listener should notice",
+     "means": "may hear that there is brings in something new",
+     "next": "look for the first sentence of a tale"
+    },
+    {
+     "see": "says that there is is a mistake",
+     "means": "somebody may have said to avoid it; it is good English",
+     "next": "ask: can you say the mouse one better without it?"
+    },
+    {
+     "see": "asks if it is there is two mice",
+     "means": "school English: there are two mice; many people say there's",
+     "next": "say both ways: which one is for a school text?"
+    },
+    {
+     "see": "says it with they or it: it is a mouse in the kitchen",
+     "means": "a home form with rules of its own in some places",
+     "next": "say: at home so, in school English with there"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "what-is-raining",
+   "can": "what",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "it stands for the sky",
+      "t": "the sky is raining: people hardly say so"
+     },
+     {
+      "c": "it stands for the rain",
+      "t": "the rain is raining: odd"
+     },
+     {
+      "c": "it stands for the weather",
+      "t": "the weather is raining: odd too, though it is weather that is meant"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "say: somebody told me that in it is raining, {c}",
+   "ask": "ask: how could we test that? | one test: put it in: {t} | ask: why do we need the word at all? try raining outside, without it | an honest answer: English wants something in front of the verb; what this it means is still discussed by experts | if your family speaks another language: how does one say it there?",
+   "watch": [
+    {
+     "see": "tests by putting words in",
+     "means": "a good way to check a claim",
+     "next": "try it is late, it is five miles"
+    },
+    {
+     "see": "is sure that it means something",
+     "means": "some experts think so too",
+     "next": "ask: what would the best word be?"
+    },
+    {
+     "see": "says that the word is useless",
+     "means": "it does a job: it fills the place",
+     "next": "say the sentence without it: is it a school sentence?"
+    },
+    {
+     "see": "knows a language that needs no word there",
+     "means": "right: Spanish just says the verb",
+     "next": "ask: what do we learn about English from that?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "which word is the subject in there is a fly": "school books and experts differ; the lesson says what a test may ask",
+  "swear words": "the other meaning of expletive; named once so that nobody is puzzled",
+  "it is hard to whistle": "this it stands in for the words that come later, so a child can rightly say that it means whistling"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Syntactic_expletive",
+  "https://owl.purdue.edu/owl/general_writing/grammar/subject_verb_agreement.html",
+  "https://ygdp.yale.edu/phenomena"
+ ],
+ "lines": {
+  "dummy": "does the word in capitals point to a thing or a place?",
+  "dummy.p": "ask which thing or where, and there is an answer",
+  "dummy.h": "ask which thing or where: this word gives no answer; the sentence only needs something in that place",
+  "lift": "which one word only shows a feeling or a reaction, and could be lifted out?",
+  "lift.why": "lift that word out: the sentence is still whole; it only showed what the speaker feels or thinks"
+ }
+}

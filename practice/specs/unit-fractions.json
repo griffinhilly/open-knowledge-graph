@@ -1,0 +1,482 @@
+{
+ "topic": "unit-fractions",
+ "understand": {
+  "one": "a unit fraction is one of the equal parts; its bottom number tells how many of them fill the whole",
+  "order": "the larger the bottom number, the smaller the piece, as long as the whole is the same",
+  "build": "other fractions are made of unit fractions: 3/8 is three pieces of 1/8",
+  "whole": "the size of the piece also depends on the size of the whole"
+ },
+ "can": {
+  "order": {
+   "claim": "produce",
+   "does": "puts unit fractions in order of size"
+  },
+  "build": {
+   "claim": "produce",
+   "does": "says how many pieces fill a whole, a half or a third"
+  },
+  "amount": {
+   "claim": "transfer",
+   "does": "takes a fifth to a tenth of a number"
+  },
+  "fold": {
+   "claim": "explain",
+   "does": "foresees what one more fold does to number and size of the parts"
+  },
+  "back": {
+   "claim": "explain",
+   "does": "reasons from the piece back to the whole"
+  }
+ },
+ "errors": {
+  "starts-at-the-end": {
+   "looks": "puts the largest piece first",
+   "suggests": "may take a larger bottom number for a larger piece, or may have read smallest as largest",
+   "next": "fold two equal strips, one into 2, one into 8 parts, and compare one part of each"
+  },
+  "swaps-two-steps": {
+   "looks": "two of the three are changed round",
+   "suggests": "may not be sure with fractions that are close",
+   "next": "ask: into how many parts was the bar cut each time?"
+  },
+  "repeats-the-bottom-number": {
+   "looks": "repeats the bottom number of the goal",
+   "suggests": "may be guessing from the numbers in sight",
+   "next": "draw the bar with all its pieces and color the goal"
+  },
+  "one-piece-off": {
+   "looks": "one or two pieces too many or too few",
+   "suggests": "may lose count, or count cuts and not pieces",
+   "next": "draw the bar and count the pieces"
+  },
+  "takes-one-piece": {
+   "looks": "says that one piece is enough",
+   "suggests": "may look at the 1 on top",
+   "next": "draw one piece in the bar: is it full?"
+  },
+  "takes-the-numbers-apart": {
+   "looks": "takes one bottom number from the other",
+   "suggests": "may look for a sum to do",
+   "next": "draw the bar with all its pieces and color the goal"
+  },
+  "fills-the-whole-bar": {
+   "looks": "fills the whole bar, not the part",
+   "suggests": "may forget what was asked",
+   "next": "ask: how much of the bar do we want?"
+  },
+  "gives-the-other-part": {
+   "looks": "gives what is left over instead of the part",
+   "suggests": "may have taken the wrong pile",
+   "next": "ask: which pile did the question want?"
+  },
+  "takes-away-the-bottom": {
+   "looks": "takes the bottom number away: 1/3 of 12 is 9",
+   "suggests": "may read the 3 as three things, not as three equal shares",
+   "next": "deal the things out into that many piles"
+  },
+  "repeats-a-number": {
+   "looks": "gives a number from the story",
+   "suggests": "may not have caught the question",
+   "next": "read only the question again"
+  }
+ },
+ "lines": {
+  "build": "how many of these pieces do you need?",
+  "build.p8for1": "how many pieces make a whole bar?",
+  "build.p8for1.why": "the bottom number tells it: 8 equal pieces make the whole",
+  "build.p5for1": "how many pieces make a whole bar?",
+  "build.p5for1.why": "the bottom number tells it: 5 equal pieces make the whole",
+  "build.p8for2": "how many pieces make 1/2 of the bar?",
+  "build.p8for2.why": "8 pieces make the whole; 1/2 is one of 2 equal parts, and 8 ÷ 2 = 4",
+  "build.p6for2": "how many pieces make 1/2 of the bar?",
+  "build.p6for2.why": "6 pieces make the whole; 1/2 is one of 2 equal parts, and 6 ÷ 2 = 3",
+  "build.p6for3": "how many pieces make 1/3 of the bar?",
+  "build.p6for3.why": "6 pieces make the whole; 1/3 is one of 3 equal parts, and 6 ÷ 3 = 2",
+  "build.p12for3": "how many pieces make 1/3 of the bar?",
+  "build.p12for3.why": "12 pieces make the whole; 1/3 is one of 3 equal parts, and 12 ÷ 3 = 4",
+  "build.p8for4": "how many pieces make 1/4 of the bar?",
+  "build.p8for4.why": "8 pieces make the whole; 1/4 is one of 4 equal parts, and 8 ÷ 4 = 2",
+  "build.p12for4": "how many pieces make 1/4 of the bar?",
+  "build.p12for4.why": "12 pieces make the whole; 1/4 is one of 4 equal parts, and 12 ÷ 4 = 3",
+  "build.p10for2": "how many pieces make 1/2 of the bar?",
+  "build.p10for2.why": "10 pieces make the whole; 1/2 is one of 2 equal parts, and 10 ÷ 2 = 5",
+  "build.p9for3": "how many pieces make 1/3 of the bar?",
+  "build.p9for3.why": "9 pieces make the whole; 1/3 is one of 3 equal parts, and 9 ÷ 3 = 3",
+  "build.p12for2": "how many pieces make 1/2 of the bar?",
+  "build.p12for2.why": "12 pieces make the whole; 1/2 is one of 2 equal parts, and 12 ÷ 2 = 6",
+  "build.p10for5": "how many pieces make 1/5 of the bar?",
+  "build.p10for5.why": "10 pieces make the whole; 1/5 is one of 5 equal parts, and 10 ÷ 5 = 2",
+  "build.p12for6": "how many pieces make 1/6 of the bar?",
+  "build.p12for6.why": "12 pieces make the whole; 1/6 is one of 6 equal parts, and 12 ÷ 6 = 2",
+  "build.p4for2": "how many pieces make 1/2 of the bar?",
+  "build.p4for2.why": "4 pieces make the whole; 1/2 is one of 2 equal parts, and 4 ÷ 2 = 2",
+  "build.p10for1": "how many pieces make a whole bar?",
+  "build.p10for1.why": "the bottom number tells it: 10 equal pieces make the whole",
+  "build.p16for4": "how many pieces make 1/4 of the bar?",
+  "build.p16for4.why": "16 pieces make the whole; 1/4 is one of 4 equal parts, and 16 ÷ 4 = 4",
+  "fine": "pieces of the same bar: put them in order, smallest piece first",
+  "fine.why": "more equal pieces from the same bar means smaller pieces; so the largest bottom number is the smallest piece",
+  "mid": "pieces of the same bar: put them in order, smallest piece first",
+  "mid.why": "more equal pieces from the same bar means smaller pieces; so the largest bottom number is the smallest piece",
+  "wide": "pieces of the same bar: put them in order, smallest piece first",
+  "wide.why": "more equal pieces from the same bar means smaller pieces; so the largest bottom number is the smallest piece"
+ },
+ "tasks": [
+  {
+   "id": "smallest-piece-first",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "fine",
+      "steps": [
+       "1/12",
+       "1/8",
+       "1/6",
+       "1/4",
+       "1/3",
+       "1/2"
+      ]
+     },
+     {
+      "id": "mid",
+      "steps": [
+       "1/10",
+       "1/9",
+       "1/7",
+       "1/5",
+       "1/3",
+       "1/2"
+      ]
+     },
+     {
+      "id": "wide",
+      "steps": [
+       "1/100",
+       "1/50",
+       "1/20",
+       "1/10",
+       "1/5",
+       "1/2"
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "how-many-pieces",
+   "can": "build",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "build",
+    "items": [
+     {
+      "id": "p8for1",
+      "show": "Each piece is 1/8 of a bar.",
+      "a": "8",
+      "no": {
+       "1": "takes-one-piece",
+       "7": "one-piece-off"
+      }
+     },
+     {
+      "id": "p5for1",
+      "show": "Each piece is 1/5 of a bar.",
+      "a": "5",
+      "no": {
+       "4": "one-piece-off",
+       "6": "one-piece-off"
+      }
+     },
+     {
+      "id": "p8for2",
+      "show": "Each piece is 1/8 of a bar.",
+      "a": "4",
+      "no": {
+       "6": "takes-the-numbers-apart",
+       "8": "fills-the-whole-bar"
+      }
+     },
+     {
+      "id": "p6for2",
+      "show": "Each piece is 1/6 of a bar.",
+      "a": "3",
+      "no": {
+       "1": "takes-one-piece",
+       "2": "one-piece-off"
+      }
+     },
+     {
+      "id": "p6for3",
+      "show": "Each piece is 1/6 of a bar.",
+      "a": "2",
+      "no": {
+       "1": "one-piece-off",
+       "3": "repeats-the-bottom-number"
+      }
+     },
+     {
+      "id": "p12for3",
+      "show": "Each piece is 1/12 of a bar.",
+      "a": "4",
+      "no": {
+       "9": "takes-the-numbers-apart",
+       "12": "fills-the-whole-bar"
+      }
+     },
+     {
+      "id": "p8for4",
+      "show": "Each piece is 1/8 of a bar.",
+      "a": "2",
+      "no": {
+       "1": "one-piece-off",
+       "4": "repeats-the-bottom-number"
+      }
+     },
+     {
+      "id": "p12for4",
+      "show": "Each piece is 1/12 of a bar.",
+      "a": "3",
+      "no": {
+       "2": "one-piece-off",
+       "4": "repeats-the-bottom-number"
+      }
+     },
+     {
+      "id": "p10for2",
+      "show": "Each piece is 1/10 of a bar.",
+      "a": "5",
+      "no": {
+       "8": "takes-the-numbers-apart",
+       "10": "fills-the-whole-bar"
+      }
+     },
+     {
+      "id": "p9for3",
+      "show": "Each piece is 1/9 of a bar.",
+      "a": "3",
+      "no": {
+       "1": "takes-one-piece",
+       "2": "one-piece-off"
+      }
+     },
+     {
+      "id": "p12for2",
+      "show": "Each piece is 1/12 of a bar.",
+      "a": "6",
+      "no": {
+       "5": "one-piece-off",
+       "12": "fills-the-whole-bar"
+      }
+     },
+     {
+      "id": "p10for5",
+      "show": "Each piece is 1/10 of a bar.",
+      "a": "2",
+      "no": {
+       "5": "repeats-the-bottom-number",
+       "10": "fills-the-whole-bar"
+      }
+     },
+     {
+      "id": "p12for6",
+      "show": "Each piece is 1/12 of a bar.",
+      "a": "2",
+      "no": {
+       "1": "one-piece-off",
+       "6": "repeats-the-bottom-number"
+      }
+     },
+     {
+      "id": "p4for2",
+      "show": "Each piece is 1/4 of a bar.",
+      "a": "2",
+      "no": {
+       "1": "one-piece-off",
+       "4": "fills-the-whole-bar"
+      }
+     },
+     {
+      "id": "p10for1",
+      "show": "Each piece is 1/10 of a bar.",
+      "a": "10",
+      "no": {
+       "11": "one-piece-off",
+       "12": "one-piece-off"
+      }
+     },
+     {
+      "id": "p16for4",
+      "show": "Each piece is 1/16 of a bar.",
+      "a": "4",
+      "no": {
+       "1": "takes-one-piece",
+       "3": "one-piece-off"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "one-part-of-a-number",
+   "can": "amount",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "fracOf",
+   "params": {
+    "parts": [
+     5,
+     10
+    ],
+    "one": true,
+    "max": 90
+   },
+   "items": 8
+  },
+  {
+   "id": "one-more-fold",
+   "can": "fold",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "f": "in half",
+      "p": "2 parts, each 1/2",
+      "n": "in half again, and again",
+      "a": "4 parts of 1/4, then 8 parts of 1/8",
+      "k": "half as long",
+      "z": "adds the parts: 2, then 4, then 6"
+     },
+     {
+      "f": "into thirds",
+      "p": "3 parts, each 1/3",
+      "n": "in half, and in half again",
+      "a": "6 parts of 1/6, then 12 parts of 1/12",
+      "k": "half as long",
+      "z": "adds the parts: 3, then 5, or 3, then 6, then 9"
+     },
+     {
+      "f": "in half",
+      "p": "2 parts, each 1/2",
+      "n": "into thirds",
+      "a": "6 parts of 1/6",
+      "k": "a third as long",
+      "z": "adds the parts: 2 and 3 make 5"
+     }
+    ]
+   },
+   "materials": "a strip of thin paper, about 11 inches long and 1 inch wide | a second strip just like it | pencil",
+   "setup": "your child folds the first strip {f}, opens it and names one part | answer: {p} | the second strip stays whole",
+   "ask": "say: fold it up again, then fold {n} | ask before each opening: how many parts will there be? what is one part called? will it be longer or shorter than before? | open, count, compare with the whole strip | answer: {a} | each new part is {k} as the one before | ask: the bottom number grew; what happened to the part?",
+   "watch": [
+    {
+     "see": "{z}",
+     "means": "may think that a fold adds parts",
+     "next": "open it and count; ask: what did the fold do to every part?"
+    },
+    {
+     "see": "says that the part gets larger because the number does",
+     "means": "may take the bottom number for the size",
+     "next": "lay one part of each beside the other"
+    },
+    {
+     "see": "foresees number and name",
+     "means": "may see that a fold multiplies",
+     "next": "ask: what would the next fold give?"
+    },
+    {
+     "see": "the thick paper no longer folds well",
+     "means": "normal after two or three folds",
+     "next": "open it and draw the next lines instead"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "same-piece-two-wholes",
+   "can": "back",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "2 inches",
+      "f": "1/3",
+      "g": "1/6",
+      "a": "6 inches and 12 inches",
+      "w": "the one where the piece is only a sixth"
+     },
+     {
+      "l": "3 inches",
+      "f": "1/2",
+      "g": "1/4",
+      "a": "6 inches and 12 inches",
+      "w": "the one where the piece is only a fourth"
+     },
+     {
+      "l": "1 inch",
+      "f": "1/5",
+      "g": "1/10",
+      "a": "5 inches and 10 inches",
+      "w": "the one where the piece is only a tenth"
+     }
+    ]
+   },
+   "materials": "two paper strips, each {l} long and 1 inch wide | paper, pencil, ruler | for a ribbon of 12 inches: two sheets taped together",
+   "setup": "lay the two strips on the table; they are the same length",
+   "ask": "say: these came from two different ribbons | this one was {f} of its ribbon, that one was {g} of its ribbon | ask: which ribbon was longer? why? | then: draw both ribbons as long as they were | answer: {a}; the longer one is {w}",
+   "watch": [
+    {
+     "see": "says that they were the same because the pieces are",
+     "means": "may look at the piece only",
+     "next": "ask: how many of these make the whole ribbon?"
+    },
+    {
+     "see": "picks the one with the smaller bottom number",
+     "means": "may think: larger fraction, larger ribbon",
+     "next": "lay the piece again and again until the ribbon is whole"
+    },
+    {
+     "see": "says how many pieces each ribbon needs",
+     "means": "may build the whole from its part",
+     "next": "ask: what if the piece were 1/100 of a ribbon?"
+    },
+    {
+     "see": "is surprised",
+     "means": "good; the piece is the same and the wholes are not",
+     "next": "ask: so can 1/6 be as long as 1/3?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "halves, thirds and fourths only": "unit-fractions-halves-thirds-fourths",
+  "on the number line": "fractions-halves-thirds-fourths"
+ },
+ "sources": [
+  "https://files.eric.ed.gov/fulltext/EJ1139514.pdf"
+ ]
+}

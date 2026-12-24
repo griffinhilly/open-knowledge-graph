@@ -20,60 +20,85 @@ status: validated
 # Pronoun Types and Usage
 
 ## Core Idea
-Pronouns are words that replace nouns and come in several types: personal pronouns ('I', 'you', 'he', 'she'), possessive pronouns ('mine', 'yours', 'his'), reflexive pronouns ('myself', 'himself'), and interrogative pronouns ('who', 'what', 'which'). Each type has specific uses and correct forms depending on their role in the sentence.
+Pronouns do several jobs. They name who or what: *I, you, they, them*. They tell whose: *mine, yours, theirs*. They point: *this, that, these, those*. They ask: *who, what, which*. Words such as *myself, herself* and *themselves* point back. Look at what the word does in the sentence.
 
 ## How It's Best Learned
-Create a chart of pronoun types with examples. Practice replacing nouns with appropriate pronouns in sentences.
+1. Play with toys: *The bear looks at him.* *The bear looks at himself.*
+2. Leave the *-self* word out. *I baked it myself* still says the same without it. In *He hurt himself*, something is missing.
+3. Go through a page of a story. Mark the pronouns that name, tell whose, point, ask and point back.
+4. Write a message: *Send it to Tom and me.*
+5. Make questions with *who, what* and *which*.
+
+If you are stuck, ask: what does this word do here? Put a noun in its place.
 
 ## Common Misconceptions
-- 'Me' and 'myself' are interchangeable; 'myself' is reflexive and should only be used when the subject and object are the same.
-- All pronouns referring to people should use 'who'; 'who' is subjective and 'whom' is objective.
+- You write *myself* to be polite: *Send it to Tom and myself.* School English has *Tom and me*.
+- You think a *-self* word is always needed. In *I baked it myself*, you can leave it out.
+- You go by the question mark. In *What is this?*, it is *what* that asks, and *this* points.
+- You mix up *her* and *hers*. *Her* names a person in *I saw her*, but *hers* tells whose.
+- You think that *who* must be *whom* after a verb. Most people say *Who did you call?* *Whom* is formal.
 
 ## Questions
 
 ```yaml
-- question: "A colleague says: 'Please send the report to Tom and myself.' Is 'myself' the correct pronoun here?"
+- question: "Please send it to Tom and ___. What goes in the gap in school English?"
   type: multiple-choice
   options:
-    - "Yes — 'myself' is more formal and polite when referring to yourself"
-    - "Yes — when there are two recipients, a reflexive pronoun is appropriate"
-    - "No — 'myself' is reflexive and must refer back to the subject of the clause; the correct form is 'me'"
-    - "No — 'myself' should only appear in questions"
+    - "myself"
+    - "I"
+    - "me"
+    - "mine"
   answer: 2
-  explanation: "Reflexive pronouns (myself, yourself, himself) must refer back to the subject of the same clause. In 'Please send the report to Tom and myself,' the subject is an implied 'you' (the person being addressed) — not the speaker. There is no subject for 'myself' to reflect back to, so it's ungrammatical. The correct form is 'me' (objective case, object of the preposition 'to'). 'Myself' is frequently misused as a polite-sounding substitute for 'me,' but politeness does not change case requirements."
+  explanation: "Leave Tom out: send it to me. Myself needs an I before it in the sentence."
 
-- question: "Which sentence uses 'who' or 'whom' correctly?"
+- question: "In which sentence can you leave out the -self word and still say the same?"
   type: multiple-choice
   options:
-    - "'Whom is calling?' — subject of 'calling'"
-    - "'To who should I address the letter?' — object of the preposition 'to'"
-    - "'Whom did you hire for the position?' — object of 'hire'"
-    - "'Who did they give the award to?' — object of the preposition 'to'"
-  answer: 2
-  explanation: "'Whom' is the objective form — use it when the pronoun is the object of a verb or preposition. In 'Whom did you hire?', reorder the sentence: 'You did hire whom?' Substitute him/her: 'You hired him' — 'him' fits, so use 'whom.' Option A should be 'Who is calling?' (subject). Options B and D should be 'whom' — to whom, to whom. Only option C uses the correct form."
+    - "He hurt himself."
+    - "I saw myself in the lake."
+    - "She is proud of herself."
+    - "I baked it myself."
+  answer: 3
+  explanation: "Leave it out: I baked it still says the same. The others lose something."
 
-- question: "'Myself' can be used as a polite or formal substitute for 'me' in any context."
+- question: "In What is this? the word this asks the question."
   type: true-false
   answer: false
-  explanation: "'Myself' is a reflexive pronoun with two legitimate uses: (1) reflexive reference — when the subject and object are the same person ('She taught herself'), and (2) emphasis ('The president herself attended'). Using 'myself' instead of 'me' as an object ('Send it to myself') is grammatically incorrect regardless of how formal or polite it sounds. The correct form is always determined by grammatical role, not tone."
+  explanation: "What asks, and this points to something."
 
-- question: "The correct form of a pronoun — whether to use 'I' or 'me,' 'who' or 'whom' — depends on its grammatical role in the sentence, not on how formal the context is."
+- question: "She saw her can mean that she saw somebody else."
   type: true-false
   answer: true
-  explanation: "Case is grammatical, not stylistic. 'I' is the subjective form (used as a subject); 'me' is the objective form (used as an object of a verb or preposition). This holds regardless of register. 'Between you and I' is incorrect in formal writing *and* informal speech; 'between you and me' is correct in both. The error of using 'I' for formality is extremely common but still grammatically wrong."
+  explanation: "For the same person we say: she saw herself."
 
-- question: "What are the two legitimate uses of reflexive pronouns like 'myself' or 'himself'? Give an example of each."
+- question: "I made myself a sandwich. I made the sandwich myself. What is the difference?"
   type: short-answer
-  answer: "1. Reflexive reference: when the subject and object of the same clause refer to the same person. Example: 'He hurt himself.' (subject 'he' and object 'himself' are the same person.) 2. Emphasis: to stress that the subject personally performed the action. Example: 'The director himself reviewed the script.' (emphasizes that no one else did it — the director did.)"
-  explanation: "Outside of these two uses, reflexive pronouns are ungrammatical. The most common error is using them as objects when the subject and object are different people ('Please call myself' — wrong, use 'me'). Testing for legitimate reflexive use: Does the pronoun refer back to the clause's own subject? If not, use the objective case (me, him, her, us, them) instead."
+  answer: "In the first I am the one who gets it. In the second I did it without help."
+  explanation: "Leave myself out of each. The second still says the same, only less strongly."
 ```
 
 ## Explainer
 
-You already know that pronouns replace nouns, and that clear pronoun reference — making sure readers know what a pronoun refers to — is essential for good writing. Now the task is to understand that English pronouns aren't one uniform category: they split into several distinct **types** based on their grammatical role and function, each with its own set of correct forms.
+Pronouns are one family with many jobs. Look at what the word does.
 
-**Personal pronouns** are the most familiar type and come in three cases: subjective (*I, he, she, they, we*), objective (*me, him, her, them, us*), and possessive (*my/mine, his, her/hers, their/theirs, our/ours*). Case determines which form to use depending on whether the pronoun is doing something (subject) or having something done to it (object). The classic error here is mixing cases: "between you and I" should be "between you and me" because *between* is a preposition requiring the objective case. A quick test is to drop the other person: you'd never say "between I," so "between me" is correct.
+**Who or what:** *We ate early. Call them.*
 
-**Reflexive pronouns** (*myself, yourself, himself, herself, themselves*) are a separate category with a specific rule: they must refer back to the subject of the same clause. "She hurt herself" is correct because *herself* refers back to *she*. But "The manager spoke to Maria and myself" is incorrect because *myself* has no subject to refer back to — the correct form is "Maria and me." Reflexives are frequently misused as a polite-sounding substitute for *me*, which produces grammatically incorrect sentences. They have two legitimate uses: reflexive reference (as above) and **emphasis** ("The president herself signed the letter").
+**Whose:** *That hat is mine. Hers is blue.*
 
-**Interrogative pronouns** (*who, whom, which, what, whose*) introduce questions, and the *who/whom* distinction follows the same case logic as personal pronouns: *who* is subjective, *whom* is objective. "Who called?" (subject of *called*) versus "Whom did you call?" (object of *call*). The test is to substitute *he/him* — if *him* fits, use *whom*; if *he* fits, use *who*. This covers the major types you'll encounter in academic and professional writing. The unifying thread across all pronoun types is **case** — the grammatical role the pronoun plays in the sentence always determines which form is correct.
+**Pointing:** *This is heavy. I want that.*
+
+**Asking:** *Who ate it? What fell? Which is yours?*
+
+*Somebody, nobody* and *everybody* are pronouns too.
+
+**Pointing back:** *She cut herself.* The one who cut and the one who was cut are the same.
+
+**Making strong:** *I baked it myself.* This says that nobody helped.
+
+To tell the last two apart, leave the *-self* word out. *I baked it* still says the same. *She cut* is missing something.
+
+*Myself* needs an *I* in the same sentence: *I hurt myself.* If there is no *I* before it, school English uses *me*: *Send it to me.* Many people write *Tom and myself* to be polite, and readers understand it. School English has *Tom and me*.
+
+The same word can change jobs. In *this book*, *this* goes with a noun. In *This is heavy*, it stands alone. *Who* asks in *Who called?* and joins in *the girl who called*.
+
+*Whom* is formal. It goes with *him*: *To whom?* Most people say *who* in talk.

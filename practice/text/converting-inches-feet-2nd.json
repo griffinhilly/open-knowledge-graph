@@ -1,0 +1,174 @@
+{
+ "title": "Feet and inches",
+ "intro": "Your child is learning that a foot is just as long as 12 inches in a row. Feet and inches go by twelves, not by tens.",
+ "errors": {
+  "keeps-the-number": {
+   "means": "Your child may think that only the word changes.",
+   "next": "Draw one large unit filled with small ones."
+  },
+  "goes-the-wrong-way": {
+   "means": "Your child may not picture which unit is larger.",
+   "next": "Ask, \"Which unit is smaller?\" It takes more of the smaller one."
+  },
+  "adds-or-takes-instead": {
+   "means": "Your child may know the number but not what to do with it.",
+   "next": "Draw one large unit filled with small ones, then a second one."
+  },
+  "leaves-the-rest-out": {
+   "means": "Your child may stop after the first part.",
+   "next": "Point to the inches that are left."
+  },
+  "writes-them-side-by-side": {
+   "means": "Your child may read feet and inches like tens and ones.",
+   "next": "Count by twelves for the feet, then add the rest."
+  },
+  "one-foot-too-many": {
+   "means": "Your child may lose count of the twelves.",
+   "next": "Write 12, 24, 36 and a 1, 2, 3 below."
+  },
+  "takes-ten-for-a-foot": {
+   "means": "Your child may think that all units go by tens.",
+   "next": "Look at a ruler and ask, \"Which is the last number?\""
+  },
+  "slips-while-counting-by-twelve": {
+   "means": "Your child may slip while counting on.",
+   "next": "Say it in two steps: ten more, then two more."
+  },
+  "does-not-change-the-unit": {
+   "means": "Your child may be guessing, or may not know how many inches a foot has.",
+   "next": "Count by twelves, one for each foot."
+  },
+  "goes-by-the-larger-number": {
+   "means": "Your child may not be looking at the unit.",
+   "next": "Ask, \"How many inches is the space?\""
+  },
+  "close-is-not-the-same": {
+   "means": "Your child may see that they are close.",
+   "next": "Write both in inches, one below the other."
+  }
+ },
+ "tasks": {
+  "feet-and-inches": {
+   "title": "Feet to inches",
+   "about": "This checks whether your child can change between feet and inches."
+  },
+  "feet-and-a-few-inches": {
+   "title": "Feet and some inches",
+   "about": "This checks whether your child can tell a length in feet and inches as inches, and back."
+  },
+  "does-the-board-fit": {
+   "title": "Does the board fit?",
+   "about": "This checks whether your child can tell if a thing fits when the two lengths have different units."
+  },
+  "a-tape-of-your-own": {
+   "title": "Make a paper tape",
+   "materials": "A 12-inch ruler, blunt scissors, tape, a pencil, and paper longer than 12 inches, such as newspaper, wrapping paper or a paper bag cut open. A usual sheet has only 11 inches.",
+   "setup": "Your child makes three paper strips, each 12 inches long, tapes them end to end and marks every inch. At the end of each strip goes a longer line.",
+   "say": "Your child numbers the inches to the end. Ask, \"What number comes right after the first foot? Where does the tape end?\" Say, \"Show me {a}. What number stands there?\" Then say, \"Show me {c}.\" Measure two things and say each length both ways. Answer: 13 comes after the first foot; it ends at 36; {a} is {b} inches; {c} is {d} inches.",
+   "watch": [
+    {
+     "see": "Goes to the foot line first, then counts on.",
+     "means": "Your child may see each foot as 12 inches.",
+     "next": "Ask, \"How could you find it with no tape?\""
+    },
+    {
+     "see": "Starts again at 1 after the first foot.",
+     "means": "It is one way to number a tape, and some tapes do that.",
+     "next": "Write the running number above it: 13, 14, 15."
+    },
+    {
+     "see": "Looks for {a} by reading the two numbers side by side.",
+     "means": "Your child may read feet and inches like tens and ones.",
+     "next": "Ask, \"Where does the first foot end?\""
+    },
+    {
+     "see": "Has strips that do not all have 12 inches.",
+     "means": "Your child may have started at the edge, not at the 0.",
+     "next": "Lay each strip on the ruler again."
+    }
+   ],
+   "safety": "Use blunt scissors, sitting down. Small pieces are a choking risk for a child under 3 or one who mouths things. Count them out and back in."
+  },
+  "who-made-the-slip": {
+   "title": "Who made the slip?",
+   "materials": "A 12-inch ruler, paper and a pencil.",
+   "setup": "Write: {s}",
+   "say": "Say, \"Somebody wrote this.\" Ask, \"Is it right? How can you check it with a ruler, or by counting by twelves?\" If not, ask, \"What may this person have thought? What would you tell them?\" Answer: {a}. What happened: {h}.",
+   "watch": [
+    {
+     "see": "Checks before saying right or wrong.",
+     "means": "It is a good habit.",
+     "next": "Ask, \"What would be a quick way to see that something is off?\""
+    },
+    {
+     "see": "Says wrong at once, without a reason.",
+     "means": "Your child may expect a slip every time.",
+     "next": "Say, \"Show me.\""
+    },
+    {
+     "see": "Mends the number and cannot say what went wrong.",
+     "means": "That is the harder part.",
+     "next": "Ask, \"What did this person do with the 12?\""
+    },
+    {
+     "see": "Tells the person kindly what to do.",
+     "means": "Explaining makes it stick.",
+     "next": "Ask, \"Which picture would help them?\""
+    }
+   ],
+   "values": {
+    "nothing to mend: 12, 24, 36, 48": "nothing needs mending, since counting 12, 24, 36, 48 works",
+    "added 12 one time to 3; each foot has 12": "12 was added to 3 just once, but each foot has 12",
+    "wrote the 2 and the 6 side by side; 2 feet are 24": "the 2 and the 6 were written side by side, but 2 feet are 24",
+    "no slip": "there is no slip",
+    "took 10 inches for a foot": "10 inches were taken for a foot"
+   }
+  }
+ },
+ "lines": {
+  "fit": "Does it fit? Tap one. Then tap the check mark.",
+  "fit.room": "1 foot is 12 inches. In inches, the board is shorter.",
+  "fit.just": "1 foot is 12 inches. The board and space are equally long.",
+  "fit.no": "1 foot is 12 inches. In inches, the board is longer.",
+  "mix.f30": "How many inches are that? Tap one. Then tap the check mark.",
+  "mix.f30.why": "2 feet are 24 inches. 24 and 6 make 30.",
+  "mix.f15": "How many inches are that? Tap one. Then tap the check mark.",
+  "mix.f15.why": "1 foot is 12 inches. 12 and 3 make 15.",
+  "mix.f37": "How many inches are that? Tap one. Then tap the check mark.",
+  "mix.f37.why": "3 feet are 36 inches. 36 and 1 make 37.",
+  "mix.f20": "How many inches are that? Tap one. Then tap the check mark.",
+  "mix.f20.why": "1 foot is 12 inches. 12 and 8 make 20.",
+  "mix.f26": "How many inches are that? Tap one. Then tap the check mark.",
+  "mix.f26.why": "2 feet are 24 inches. 24 and 2 make 26.",
+  "mix.f53": "How many inches are that? Tap one. Then tap the check mark.",
+  "mix.f53.why": "4 feet are 48 inches. 48 and 5 make 53.",
+  "mix.f45": "How many inches are that? Tap one. Then tap the check mark.",
+  "mix.f45.why": "3 feet are 36 inches. 36 and 9 make 45.",
+  "mix.f22": "How many inches are that? Tap one. Then tap the check mark.",
+  "mix.f22.why": "1 foot is 12 inches. 12 and 10 make 22.",
+  "mix.f35": "How many inches are that? Tap one. Then tap the check mark.",
+  "mix.f35.why": "2 feet are 24 inches. 24 and 11 make 35.",
+  "mix.f62": "How many inches are that? Tap one. Then tap the check mark.",
+  "mix.f62.why": "5 feet are 60 inches. 60 and 2 make 62.",
+  "mix.f33": "How many inches are that? Tap one. Then tap the check mark.",
+  "mix.f33.why": "2 feet are 24 inches. 24 and 9 make 33.",
+  "mix.f18": "How many inches are that? Tap one. Then tap the check mark.",
+  "mix.f18.why": "1 foot is 12 inches. 12 and 6 make 18.",
+  "mix.f40": "How many inches are that? Tap one. Then tap the check mark.",
+  "mix.f40.why": "3 feet are 36 inches. 36 and 4 make 40.",
+  "mix.f51": "How many inches are that? Tap one. Then tap the check mark.",
+  "mix.f51.why": "4 feet are 48 inches. 48 and 3 make 51.",
+  "mix.b30": "How many feet and inches are that? Tap one. Then tap the check mark.",
+  "mix.b30.why": "2 feet are 24 inches. 6 more make 30.",
+  "mix.b15": "How many feet and inches are that? Tap one. Then tap the check mark.",
+  "mix.b15.why": "1 foot is 12 inches. 3 more make 15.",
+  "mix.b40": "How many feet and inches are that? Tap one. Then tap the check mark.",
+  "mix.b40.why": "3 feet are 36 inches. 4 more make 40.",
+  "mix.b27": "How many feet and inches are that? Tap one. Then tap the check mark.",
+  "mix.b27.why": "2 feet are 24 inches. 3 more make 27.",
+  "mix.b50": "How many feet and inches are that? Tap one. Then tap the check mark.",
+  "mix.b50.why": "4 feet are 48 inches. 2 more make 50.",
+  "mix.b20": "How many feet and inches are that? Tap one. Then tap the check mark.",
+  "mix.b20.why": "1 foot is 12 inches. 8 more make 20."
+ }
+}

@@ -22,12 +22,23 @@ status: validated
 A shape has line symmetry if it can be folded in half along a line so both halves match exactly. A square has 4 lines of symmetry; a rectangle has 2. Students identify and draw lines of symmetry using folding and mirrors.
 
 ## How It's Best Learned
-Give the learner paper cutouts of a square, a rectangle that is not a square, an equilateral triangle and a scalene triangle. They fold each shape along every line they think might work, crease only the folds where the halves match, and record the count for each shape in a table. Comparing the square and the rectangle side by side shows why the rectangle's diagonal fold fails.
+1. Get paper, a pencil and blunt scissors. Use the scissors sitting down.
+2. Cut out a square, a rectangle that is not a square, and a triangle with two equal sides.
+3. Guess first: how many fold lines will work on each?
+4. Fold. Crease a fold only where both halves meet all around. Draw these lines. The square has 4, the rectangle 2 and this triangle 1.
+5. Fold the rectangle from corner to corner. The halves are equal, but corners stick out. This is not a line of symmetry.
+6. Fold a sheet, draw half a heart at the fold, cut and open. The fold is a line of symmetry.
+7. Fold a sheet twice so that the folds cross. Cut across the corner where they meet. Both folds are lines of symmetry.
+8. Draw the letters A, E, H and Z and look for lines.
+
+If you get stuck, turn the paper so that the line stands upright. Then compare left and right.
 
 ## Common Misconceptions
 - Any line that cuts a shape into two same-size pieces is a line of symmetry. (A rectangle's diagonal cuts it into two matching triangles, but folding along it does not make the halves land on each other, so it is not a line of symmetry.)
 - Lines of symmetry have to be straight up and down or straight across. (A square's two diagonals are also lines of symmetry.)
 - Turning a shape changes how many lines of symmetry it has. (Turning a shape turns its lines of symmetry with it, so the number stays the same.)
+- The letter Z has a line of symmetry because it looks the same after half a turn. (Turning is not folding. No fold makes the halves of Z meet.)
+- Every shape has only a few lines. (A circle has no end of them: every line through its center works.)
 
 ## Questions
 
@@ -37,8 +48,8 @@ Give the learner paper cutouts of a square, a rectangle that is not a square, an
   options:
     - "4, the same as a square"
     - "0, because rectangles have no symmetry"
-    - "2, through the midpoints of opposite sides only"
-    - "2, along both diagonals"
+    - "2, through the middles of the sides"
+    - "2, along both diagonals from corner to corner"
   answer: 2
   explanation: "A rectangle has exactly 2 lines of symmetry: one connecting the midpoints of the top and bottom sides, and one connecting the midpoints of the left and right sides. The diagonals are NOT lines of symmetry — when you fold a rectangle along a diagonal, the two triangular halves do not align (the corners don't match up). A square has 4 lines of symmetry because its equal side lengths allow the diagonal folds to work; a rectangle's unequal sides prevent this."
 
@@ -46,7 +57,7 @@ Give the learner paper cutouts of a square, a rectangle that is not a square, an
   type: multiple-choice
   options:
     - "Rectangles cannot have any lines of symmetry at all"
-    - "When folded along the diagonal, the two triangular halves do not align — the shorter and longer sides swap positions, so corners don't stack"
+    - "Folded on it, the corners do not meet"
     - "Lines of symmetry must always be vertical or horizontal"
     - "The diagonal creates two triangles, and triangles are not allowed in symmetry problems"
   answer: 1
@@ -57,10 +68,10 @@ Give the learner paper cutouts of a square, a rectangle that is not a square, an
   answer: true
   explanation: "True — this is the definition of a line of symmetry. Every point on one side of the line has a mirror-image point at the exact same distance on the other side. The fold test is what makes this concrete: if any part of one half sticks out past the other, the fold line is not a true line of symmetry. Both halves must be exactly the same shape and size."
 
-- question: "A square and a rectangle generally have the same number of lines of symmetry."
+- question: "A square and a rectangle that is not a square have the same number of lines of symmetry."
   type: true-false
   answer: false
-  explanation: "False. A square has 4 lines of symmetry (2 through midpoints of opposite sides, plus 2 diagonals), while a rectangle that is not a square has only 2 (through midpoints of opposite sides). The diagonals of a rectangle fail the fold test because the unequal side lengths prevent the corners from aligning. Equal side lengths are what allow the diagonals to work as lines of symmetry in a square."
+  explanation: "A square has 4: two through the middles of the sides and two from corner to corner. The other rectangle has 2, only through the middles of the sides. Fold it from corner to corner and its corners stick out, since its sides are not all equal."
 
 - question: "Explain why the fold test is the most reliable way to check whether a proposed line is truly a line of symmetry."
   type: short-answer
@@ -70,10 +81,14 @@ Give the learner paper cutouts of a square, a rectangle that is not a square, an
 
 ## Explainer
 
-You already know the attributes of 2D shapes — how many sides they have, whether sides are equal, whether angles are right angles. **Line symmetry** (also called **reflective symmetry**) adds a new kind of attribute: whether a shape can be folded along a line so that both halves land exactly on top of each other. The fold line is called a **line of symmetry**, and any point on one side of the line has a matching point at the exact same distance on the other side.
+Fold a paper heart down the middle. Both halves meet everywhere. That fold is a line of symmetry. To test a line, fold on it. Nothing may stick out. You can also stand a small plastic mirror on the line.
 
-The most reliable way to find a line of symmetry is to imagine folding. If you fold a square in half diagonally, the two triangular halves stack perfectly — so the diagonal is a line of symmetry. A square has 4 lines of symmetry in total: two diagonals and two lines through the midpoints of opposite sides. A rectangle only has 2 lines of symmetry (both through midpoints of opposite sides), because folding it diagonally gives two halves that don't match up — the corners don't align.
+Some shapes have one line. A, T, a heart and a triangle with just two equal sides are like this. E and C also have one, but it lies across. It does not stand upright.
 
-Not every shape has a line of symmetry. A scalene triangle (with all different side lengths) has none. The letter Z has none. The letter A has one vertical line of symmetry. A regular hexagon has six. In general, the more equal a shape's sides and angles are, the more lines of symmetry it tends to have. Counting lines of symmetry is connected to what you know about regularity in shapes.
+Some shapes have two lines. A rectangle that is not a square has two, and so do H, I and an oval. A rhombus that is not a square has two, and they go from corner to corner.
 
-The practical test is always to fold (or place a mirror along the proposed line) and check. If the two halves don't stack perfectly, the line you drew is not a line of symmetry. The key requirement is that both halves must be exactly the same shape and size — not just similar-looking. Symmetry is about perfect balance, and the line of symmetry is exactly the dividing line where that balance holds.
+Other shapes have more. A triangle with three equal sides has 3. A square has 4, and so does a plus sign with equal arms. A shape with five equal sides and corners has 5. With six it has 6, and with eight it has 8. A circle works on every line through its center, so there is no end of them. A triangle with three different sides has none. F and J have none.
+
+Watch for two traps. A rectangle cut from corner to corner gives two equal triangles, but they do not meet when you fold. Z, N, S and a leaning parallelogram with long and short sides look the same after half a turn. No fold works on them.
+
+If you turn the paper, the lines turn too, and their number stays. To make your own shape, draw a line. Draw half a shape at it. Then fold and trace the other half.

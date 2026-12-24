@@ -1,0 +1,661 @@
+{
+ "topic": "rounding-nearest-hundred-3rd",
+ "understand": {
+  "near": "find the two hundreds around the number, take the nearer one",
+  "middle": "a number that ends in 50 is just as far from both; going up is a rule people agreed on at school, not a fact about the number",
+  "once": "round once, from the number itself; rounding to ten first can lead to the wrong hundred",
+  "loss": "a rounded number has lost something: 149 and 151 are neighbors, but round to 100 and 200"
+ },
+ "can": {
+  "plain": {
+   "claim": "produce",
+   "does": "rounds numbers to the nearest hundred"
+  },
+  "tricky": {
+   "claim": "produce",
+   "does": "rounds numbers close to the middle, and hundreds themselves"
+  },
+  "range": {
+   "claim": "explain",
+   "does": "names the smallest and the largest number that round to a hundred"
+  },
+  "twice": {
+   "claim": "explain",
+   "does": "shows why rounding in two steps can go wrong"
+  },
+  "fooled": {
+   "claim": "transfer",
+   "does": "sees when rounded numbers mislead"
+  }
+ },
+ "errors": {
+  "goes-the-wrong-way": {
+   "looks": "takes the hundred on the other side",
+   "suggests": "may always go up, always go down, or not know which way 50 goes",
+   "next": "draw the line between the two hundreds, mark the middle, put the number in"
+  },
+  "rounds-to-a-smaller-place": {
+   "looks": "gives a full ten",
+   "suggests": "may round to another place than asked",
+   "next": "count by hundreds: which two is it between?"
+  },
+  "rounds-to-a-bigger-place": {
+   "looks": "rounds to the nearest thousand",
+   "suggests": "may round to another place than asked",
+   "next": "count by hundreds: which two is it between?"
+  },
+  "rounds-twice": {
+   "looks": "goes from 349 to 350 to 400",
+   "suggests": "may round to the nearest ten first",
+   "next": "ask: how far is the number itself from each hundred?"
+  },
+  "rounds-to-the-nearest-ten": {
+   "looks": "gives a full ten",
+   "suggests": "may round to another place than asked",
+   "next": "count by hundreds: which two is it between?"
+  },
+  "moves-a-hundred": {
+   "looks": "changes a number that is a hundred already",
+   "suggests": "may think that rounding always changes a number",
+   "next": "ask: which hundred is nearest to this number?"
+  },
+  "one-hundred-too-far": {
+   "looks": "gives a hundred that is not next to the number",
+   "suggests": "may lose track of the hundreds",
+   "next": "count by hundreds: which two is it between?"
+  },
+  "goes-to-the-farther-hundred": {
+   "looks": "takes the hundred that is farther away",
+   "suggests": "may always go up, always go down, or look at the ones",
+   "next": "draw a line between the two hundreds, mark the middle"
+  },
+  "goes-down-from-the-middle": {
+   "looks": "takes the lower hundred for a number that ends in 50",
+   "suggests": "it is just as near; only the school rule says up",
+   "next": "say: you are right about the distance; at school we agree to go up"
+  },
+  "leaves-the-middle-out": {
+   "looks": "starts one too late",
+   "suggests": "may forget the agreement about the middle",
+   "next": "ask: where does the school rule send the number that ends in 50?"
+  },
+  "thinks-the-hundreds-stay": {
+   "looks": "thinks that all numbers with the same hundreds digit round to it",
+   "suggests": "may just put zeros for the last two digits",
+   "next": "ask: is 399 nearer to 300 or to 400?"
+  },
+  "takes-the-middle-too": {
+   "looks": "goes one too far, to the number that ends in 50",
+   "suggests": "may forget the agreement about the middle",
+   "next": "ask: where does the school rule send it?"
+  },
+  "thinks-of-tens": {
+   "looks": "goes only 44 up",
+   "suggests": "may think that the ones must also be under 5",
+   "next": "try the next numbers: does 345 still round to 300? and 349?"
+  },
+  "stops-too-early": {
+   "looks": "stops before the last number that fits",
+   "suggests": "may not have tried the next one",
+   "next": "add one: does it still round to the same hundred?"
+  },
+  "goes-too-far": {
+   "looks": "takes a number that is nearer to the hundred below",
+   "suggests": "may not check the distance",
+   "next": "how far is it to each hundred?"
+  }
+ },
+ "lines": {
+  "hard": "round to the nearest hundred",
+  "edge": "think of all whole numbers that round to this hundred",
+  "hard.n349": "what is 349 to the nearest hundred?",
+  "hard.n349.why": "349 is 49 from 300 and 51 from 400; round once, from the number itself, not from the nearest ten",
+  "hard.n350": "what is 350 to the nearest hundred?",
+  "hard.n350.why": "350 is just as far from 300 as from 400; the rule at school is to go up",
+  "hard.n950": "what is 950 to the nearest hundred?",
+  "hard.n950.why": "950 is just as far from 900 as from 1000; the rule at school is to go up",
+  "hard.n451": "what is 451 to the nearest hundred?",
+  "hard.n451.why": "451 is 51 from 400 and 49 from 500; the nearer one counts",
+  "hard.n149": "what is 149 to the nearest hundred?",
+  "hard.n149.why": "149 is 49 from 100 and 51 from 200; round once, from the number itself, not from the nearest ten",
+  "hard.n151": "what is 151 to the nearest hundred?",
+  "hard.n151.why": "151 is 51 from 100 and 49 from 200; the nearer one counts",
+  "hard.n650": "what is 650 to the nearest hundred?",
+  "hard.n650.why": "650 is just as far from 600 as from 700; the rule at school is to go up",
+  "hard.n648": "what is 648 to the nearest hundred?",
+  "hard.n648.why": "648 is 48 from 600 and 52 from 700; round once, from the number itself, not from the nearest ten",
+  "hard.n945": "what is 945 to the nearest hundred?",
+  "hard.n945.why": "945 is 45 from 900 and 55 from 1000; round once, from the number itself, not from the nearest ten",
+  "hard.n952": "what is 952 to the nearest hundred?",
+  "hard.n952.why": "952 is 52 from 900 and 48 from 1000; the nearer one counts",
+  "hard.n250": "what is 250 to the nearest hundred?",
+  "hard.n250.why": "250 is just as far from 200 as from 300; the rule at school is to go up",
+  "hard.n745": "what is 745 to the nearest hundred?",
+  "hard.n745.why": "745 is 45 from 700 and 55 from 800; round once, from the number itself, not from the nearest ten",
+  "hard.n550": "what is 550 to the nearest hundred?",
+  "hard.n550.why": "550 is just as far from 500 as from 600; the rule at school is to go up",
+  "hard.n851": "what is 851 to the nearest hundred?",
+  "hard.n851.why": "851 is 51 from 800 and 49 from 900; the nearer one counts",
+  "hard.n400": "what is 400 to the nearest hundred?",
+  "hard.n400.why": "400 is a hundred already, so it stays",
+  "hard.n249": "what is 249 to the nearest hundred?",
+  "hard.n249.why": "249 is 49 from 200 and 51 from 300; round once, from the number itself, not from the nearest ten",
+  "hard.n60": "what is 60 to the nearest hundred?",
+  "hard.n60.why": "60 is 60 from 0 and 40 from 100; the nearer one counts",
+  "hard.n700": "what is 700 to the nearest hundred?",
+  "hard.n700.why": "700 is a hundred already, so it stays",
+  "edge.big200": "which is the largest one?",
+  "edge.big200.why": "249 is 49 above 200, still nearer to 200; 250 is in the middle, and the school rule sends it up",
+  "edge.small200": "which is the smallest one?",
+  "edge.small200.why": "150 is in the middle, and the school rule sends it up to 200; 149 is nearer to 100",
+  "edge.big300": "which is the largest one?",
+  "edge.big300.why": "349 is 49 above 300, still nearer to 300; 350 is in the middle, and the school rule sends it up",
+  "edge.small300": "which is the smallest one?",
+  "edge.small300.why": "250 is in the middle, and the school rule sends it up to 300; 249 is nearer to 200",
+  "edge.big400": "which is the largest one?",
+  "edge.big400.why": "449 is 49 above 400, still nearer to 400; 450 is in the middle, and the school rule sends it up",
+  "edge.small400": "which is the smallest one?",
+  "edge.small400.why": "350 is in the middle, and the school rule sends it up to 400; 349 is nearer to 300",
+  "edge.big500": "which is the largest one?",
+  "edge.big500.why": "549 is 49 above 500, still nearer to 500; 550 is in the middle, and the school rule sends it up",
+  "edge.small500": "which is the smallest one?",
+  "edge.small500.why": "450 is in the middle, and the school rule sends it up to 500; 449 is nearer to 400",
+  "edge.big600": "which is the largest one?",
+  "edge.big600.why": "649 is 49 above 600, still nearer to 600; 650 is in the middle, and the school rule sends it up",
+  "edge.small600": "which is the smallest one?",
+  "edge.small600.why": "550 is in the middle, and the school rule sends it up to 600; 549 is nearer to 500",
+  "edge.big700": "which is the largest one?",
+  "edge.big700.why": "749 is 49 above 700, still nearer to 700; 750 is in the middle, and the school rule sends it up",
+  "edge.small700": "which is the smallest one?",
+  "edge.small700.why": "650 is in the middle, and the school rule sends it up to 700; 649 is nearer to 600",
+  "edge.big800": "which is the largest one?",
+  "edge.big800.why": "849 is 49 above 800, still nearer to 800; 850 is in the middle, and the school rule sends it up",
+  "edge.small800": "which is the smallest one?",
+  "edge.small800.why": "750 is in the middle, and the school rule sends it up to 800; 749 is nearer to 700",
+  "edge.big900": "which is the largest one?",
+  "edge.big900.why": "949 is 49 above 900, still nearer to 900; 950 is in the middle, and the school rule sends it up",
+  "edge.small900": "which is the smallest one?",
+  "edge.small900.why": "850 is in the middle, and the school rule sends it up to 900; 849 is nearer to 800"
+ },
+ "tasks": [
+  {
+   "id": "to-the-nearest-hundred",
+   "can": "plain",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "roundTo",
+   "params": {
+    "to": [
+     100
+    ],
+    "max": 999
+   },
+   "items": 8
+  },
+  {
+   "id": "close-to-the-middle",
+   "can": "tricky",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "hard",
+    "items": [
+     {
+      "id": "n349",
+      "show": "349",
+      "a": "300",
+      "no": {
+       "200": "one-hundred-too-far",
+       "400": "rounds-twice"
+      }
+     },
+     {
+      "id": "n350",
+      "show": "350",
+      "a": "400",
+      "no": {
+       "300": "goes-down-from-the-middle",
+       "500": "one-hundred-too-far"
+      }
+     },
+     {
+      "id": "n950",
+      "show": "950",
+      "a": "1000",
+      "no": {
+       "900": "goes-down-from-the-middle",
+       "950": "rounds-to-the-nearest-ten"
+      }
+     },
+     {
+      "id": "n451",
+      "show": "451",
+      "a": "500",
+      "no": {
+       "400": "goes-to-the-farther-hundred",
+       "450": "rounds-to-the-nearest-ten"
+      }
+     },
+     {
+      "id": "n149",
+      "show": "149",
+      "a": "100",
+      "no": {
+       "0": "one-hundred-too-far",
+       "200": "rounds-twice"
+      }
+     },
+     {
+      "id": "n151",
+      "show": "151",
+      "a": "200",
+      "no": {
+       "100": "goes-to-the-farther-hundred",
+       "150": "rounds-to-the-nearest-ten"
+      }
+     },
+     {
+      "id": "n650",
+      "show": "650",
+      "a": "700",
+      "no": {
+       "600": "goes-down-from-the-middle",
+       "650": "rounds-to-the-nearest-ten"
+      }
+     },
+     {
+      "id": "n648",
+      "show": "648",
+      "a": "600",
+      "no": {
+       "500": "one-hundred-too-far",
+       "700": "rounds-twice"
+      }
+     },
+     {
+      "id": "n945",
+      "show": "945",
+      "a": "900",
+      "no": {
+       "950": "rounds-to-the-nearest-ten",
+       "1000": "rounds-twice"
+      }
+     },
+     {
+      "id": "n952",
+      "show": "952",
+      "a": "1000",
+      "no": {
+       "900": "goes-to-the-farther-hundred",
+       "950": "rounds-to-the-nearest-ten"
+      }
+     },
+     {
+      "id": "n250",
+      "show": "250",
+      "a": "300",
+      "no": {
+       "200": "goes-down-from-the-middle",
+       "400": "one-hundred-too-far"
+      }
+     },
+     {
+      "id": "n745",
+      "show": "745",
+      "a": "700",
+      "no": {
+       "750": "rounds-to-the-nearest-ten",
+       "800": "rounds-twice"
+      }
+     },
+     {
+      "id": "n550",
+      "show": "550",
+      "a": "600",
+      "no": {
+       "500": "goes-down-from-the-middle",
+       "550": "rounds-to-the-nearest-ten"
+      }
+     },
+     {
+      "id": "n851",
+      "show": "851",
+      "a": "900",
+      "no": {
+       "800": "goes-to-the-farther-hundred",
+       "1000": "one-hundred-too-far"
+      }
+     },
+     {
+      "id": "n400",
+      "show": "400",
+      "a": "400",
+      "no": {
+       "450": "moves-a-hundred",
+       "500": "moves-a-hundred"
+      }
+     },
+     {
+      "id": "n249",
+      "show": "249",
+      "a": "200",
+      "no": {
+       "100": "one-hundred-too-far",
+       "300": "rounds-twice"
+      }
+     },
+     {
+      "id": "n60",
+      "show": "60",
+      "a": "100",
+      "no": {
+       "0": "goes-to-the-farther-hundred",
+       "200": "one-hundred-too-far"
+      }
+     },
+     {
+      "id": "n700",
+      "show": "700",
+      "a": "700",
+      "no": {
+       "750": "moves-a-hundred",
+       "800": "moves-a-hundred"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "first-and-last",
+   "can": "range",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "edge",
+    "items": [
+     {
+      "id": "big200",
+      "show": "Numbers that round to 200",
+      "a": "249",
+      "no": {
+       "240": "stops-too-early",
+       "244": "thinks-of-tens"
+      }
+     },
+     {
+      "id": "small200",
+      "show": "Numbers that round to 200",
+      "a": "150",
+      "no": {
+       "101": "thinks-the-hundreds-stay",
+       "151": "leaves-the-middle-out"
+      }
+     },
+     {
+      "id": "big300",
+      "show": "Numbers that round to 300",
+      "a": "349",
+      "no": {
+       "344": "thinks-of-tens",
+       "350": "takes-the-middle-too"
+      }
+     },
+     {
+      "id": "small300",
+      "show": "Numbers that round to 300",
+      "a": "250",
+      "no": {
+       "251": "leaves-the-middle-out",
+       "300": "thinks-the-hundreds-stay"
+      }
+     },
+     {
+      "id": "big400",
+      "show": "Numbers that round to 400",
+      "a": "449",
+      "no": {
+       "450": "takes-the-middle-too",
+       "499": "thinks-the-hundreds-stay"
+      }
+     },
+     {
+      "id": "small400",
+      "show": "Numbers that round to 400",
+      "a": "350",
+      "no": {
+       "301": "thinks-the-hundreds-stay",
+       "345": "goes-too-far"
+      }
+     },
+     {
+      "id": "big500",
+      "show": "Numbers that round to 500",
+      "a": "549",
+      "no": {
+       "540": "stops-too-early",
+       "544": "thinks-of-tens"
+      }
+     },
+     {
+      "id": "small500",
+      "show": "Numbers that round to 500",
+      "a": "450",
+      "no": {
+       "401": "thinks-the-hundreds-stay",
+       "451": "leaves-the-middle-out"
+      }
+     },
+     {
+      "id": "big600",
+      "show": "Numbers that round to 600",
+      "a": "649",
+      "no": {
+       "644": "thinks-of-tens",
+       "650": "takes-the-middle-too"
+      }
+     },
+     {
+      "id": "small600",
+      "show": "Numbers that round to 600",
+      "a": "550",
+      "no": {
+       "551": "leaves-the-middle-out",
+       "600": "thinks-the-hundreds-stay"
+      }
+     },
+     {
+      "id": "big700",
+      "show": "Numbers that round to 700",
+      "a": "749",
+      "no": {
+       "750": "takes-the-middle-too",
+       "799": "thinks-the-hundreds-stay"
+      }
+     },
+     {
+      "id": "small700",
+      "show": "Numbers that round to 700",
+      "a": "650",
+      "no": {
+       "601": "thinks-the-hundreds-stay",
+       "645": "goes-too-far"
+      }
+     },
+     {
+      "id": "big800",
+      "show": "Numbers that round to 800",
+      "a": "849",
+      "no": {
+       "840": "stops-too-early",
+       "844": "thinks-of-tens"
+      }
+     },
+     {
+      "id": "small800",
+      "show": "Numbers that round to 800",
+      "a": "750",
+      "no": {
+       "701": "thinks-the-hundreds-stay",
+       "751": "leaves-the-middle-out"
+      }
+     },
+     {
+      "id": "big900",
+      "show": "Numbers that round to 900",
+      "a": "949",
+      "no": {
+       "944": "thinks-of-tens",
+       "950": "takes-the-middle-too"
+      }
+     },
+     {
+      "id": "small900",
+      "show": "Numbers that round to 900",
+      "a": "850",
+      "no": {
+       "851": "leaves-the-middle-out",
+       "900": "thinks-the-hundreds-stay"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "kim-rounds-in-two-steps",
+   "can": "twice",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "347",
+      "s": "347, then 350, then 400",
+      "a": "no: 347 is 47 from 300 and 53 from 400, so 300",
+      "h": "each step alone looks right, but the first one moved the number to the middle",
+      "g": "mark 347 on the line and measure to both hundreds"
+     },
+     {
+      "n": "361",
+      "s": "361, then 360, then 400",
+      "a": "yes: 361 is 39 from 400 and 61 from 300",
+      "h": "here the first step did no harm; that was luck",
+      "g": "this time the end is right; do the same with 347: 350, 400; then measure from 347"
+     },
+     {
+      "n": "648",
+      "s": "648, then 650, then 700",
+      "a": "no: 648 is 48 from 600 and 52 from 700, so 600",
+      "h": "the first step moved the number to the middle",
+      "g": "mark 648 on the line and measure to both hundreds"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write what Kim did to round to the nearest hundred: {s}",
+   "ask": "ask: is the end right for {n}? check it on a number line | then: is this a good way to round? | your child looks for another number for which it goes wrong | answer: {a} | {h} | it goes wrong for numbers that end in 45 to 49",
+   "watch": [
+    {
+     "see": "says the way is fine because each step is right",
+     "means": "may not go back to the first number",
+     "next": "{g}"
+    },
+    {
+     "see": "finds another number for which it fails",
+     "means": "may see where the trap lies",
+     "next": "ask: can you find all of them between 300 and 400?"
+    },
+    {
+     "see": "says the way is always wrong",
+     "means": "it often ends well, and still is not safe",
+     "next": "try it with 320"
+    },
+    {
+     "see": "looks at the tens digit and has the answer",
+     "means": "right, and quick",
+     "next": "ask: why does the ones digit not matter here?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "the-news-says",
+   "can": "fooled",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "149 people came on Saturday and 151 on Sunday",
+      "y": "Saturday 100, Sunday 200: twice as many on Sunday",
+      "a": "only 2 more people came on Sunday",
+      "b": "to the nearest ten both days are 150"
+     },
+     {
+      "x": "one book has 251 pages, another one 349",
+      "y": "both books have 300 pages: they are equally long",
+      "a": "one has 98 pages more",
+      "b": "to the nearest ten they have 250 and 350 pages"
+     },
+     {
+      "x": "three classes have 40 children each",
+      "y": "each class has 0 children, so there are 0 children in all",
+      "a": "there are 120 children; 40 is nearer to 0 than to 100",
+      "b": "to the nearest ten each class keeps its 40"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "tell: {x} | somebody rounds to the nearest hundred and says: {y}",
+   "ask": "ask: did they round right? is what they say true? | what went wrong? | how would you say it? | answer: they rounded right, but: {a} | better here: {b} | then: when is the nearest hundred good enough?",
+   "watch": [
+    {
+     "see": "says they rounded wrong",
+     "means": "the rounding is right; what they made of it is not",
+     "next": "round each number yourself and compare"
+    },
+    {
+     "see": "says it is true because the rounding is right",
+     "means": "may trust the rounded number more than the real one",
+     "next": "ask: how many were there really?"
+    },
+    {
+     "see": "wants the exact numbers",
+     "means": "a good answer",
+     "next": "ask: and if you must use a round number?"
+    },
+    {
+     "see": "finds a case where the nearest hundred is fine",
+     "means": "may weigh what a number is for",
+     "next": "ask: would it also do for buying tickets?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "nearest ten; is it enough money": "rounding-nearest-ten-3rd",
+  "nearest thousand": "later topics"
+ },
+ "sources": [
+  "https://www.themathdoctors.org/rounding-to-the-nearest-the-basics/",
+  "https://cpalms.org/PreviewStandard/Preview/15310 (summary only)"
+ ]
+}

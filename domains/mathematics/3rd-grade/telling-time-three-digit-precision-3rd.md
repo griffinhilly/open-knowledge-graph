@@ -22,7 +22,16 @@ status: validated
 Telling time to the minute requires reading both the hour hand and minute hand. The minute hand pointing to a number tells how many groups of 5 minutes have passed (e.g., pointing to 6 means 30 minutes). Between numbers, count individual minute marks.
 
 ## How It's Best Learned
-Use a geared practice clock, where the hour hand moves when the minute hand is turned. Learners set times like 3:17 by counting by 5s up to the 3 (15) and then ticks aloud: 16, 17. Then they turn the minute hand slowly from 3:00 to 4:00 and watch the hour hand creep toward the 4. Finish with times past :45, where the hour hand looks close to the next number.
+1. Get two drawn dials with small marks, and a short and a long paper hand for each. Lay the hands on and do not fasten them. Small paper hands are a choking risk for a child under 3 or one who mouths things.
+2. Somebody says a time once: 3:17.
+3. Set the long hand. 17 is three fives and 2 more, so put it 2 marks past the 3.
+4. Set the short hand a little past the 3.
+5. Compare your dials.
+6. Say what it was one minute before and one minute after: 3:16 and 3:18.
+7. Try 12:59 and go on by one minute to 1:00. Both hands move.
+8. Write the times from 1:57 to 2:03 in a row. Where do the minutes start again?
+
+If you get stuck, put the long hand at the last five first, then add single marks.
 
 ## Common Misconceptions
 - When the minute hand is just past the 7, it is 7 minutes past the hour. (Each number marks 5 minutes, so the 7 means 35 minutes, and 3 ticks past it is 38 minutes.)
@@ -37,7 +46,7 @@ Use a geared practice clock, where the hour hand moves when the minute hand is t
   options:
     - "7 minutes — the hand is pointing near 7"
     - "35 minutes — because 7 × 5 = 35"
-    - "38 minutes — because 7 × 5 = 35, plus 3 individual tick marks = 38"
+    - "38 minutes — 7 × 5 = 35, and 3 more"
     - "73 minutes — because the hand is at 7 and 3 ticks"
   answer: 2
   explanation: "The two-step method: multiply the numbered section by 5 to get the base (7 × 5 = 35 minutes), then count the individual tick marks past it (3 more). 35 + 3 = 38 minutes. Option B finds the base of 35 but forgets to add the 3 tick marks. Option A ignores the tick marks entirely and misreads the number as the minutes. Option D writes the 7 and the 3 side by side instead of counting 5 minutes for each number."
@@ -47,10 +56,10 @@ Use a geared practice clock, where the hour hand moves when the minute hand is t
   options:
     - "1:60"
     - "2:00"
-    - "1:100"
-    - "2:60"
+    - "1:00"
+    - "2:01"
   answer: 1
-  explanation: "Time uses a base-60 system for minutes: once you reach 60 minutes, you don't write 1:60 — instead, you carry over to the next hour, making it 2:00. This is like carrying in our base-10 number system, where 9 + 1 = 10 moves into the tens place, except that minutes carry at 60 instead of 10. In base-60, 60 minutes = 1 hour, so the minute count resets to 00 and the hour advances by 1."
+  explanation: "An hour has 60 minutes. After minute 59 the hour is full, so the minutes start again at 00 and the hour goes up: 2:00. 1:60 keeps on counting, 1:00 forgets the new hour and 2:01 is one minute too far."
 
 - question: "To find the exact minutes shown by a clock's minute hand, you multiply the last numbered marker the hand passed by 5, then add the number of individual tick marks past that number."
   type: true-false
@@ -70,8 +79,16 @@ Use a geared practice clock, where the hour hand moves when the minute hand is t
 
 ## Explainer
 
-You can already read time to 5-minute intervals — you know that when the minute hand points at the 6, that's 30 minutes, and when it points at the 9, that's 45 minutes. Each number on a clock face represents 5 minutes of the minute hand's journey. Between any two neighboring numbers, there are 5 small tick marks, each representing 1 minute. Reading time to the minute means being precise about exactly which tick mark the minute hand is on, not just which number it's near.
+To read a clock to the minute, use both hands. The short hand gives the hour. It is the number that hand passed last. The long hand gives the minutes.
 
-Here's how to read any time: first, identify the hour from the hour hand (whichever number it has most recently passed). Then read the minute hand in two steps. Ask "which numbered section has the minute hand just passed?" — multiply that number by 5 to get the base minutes. Then count how many individual tick marks past that number the hand has traveled. Add those two amounts together for the exact minutes. For example, if the minute hand is 2 ticks past the 4, that's 4 × 5 = 20, plus 2 = 22 minutes.
+Between two numbers there are 4 small marks. With the next number, that makes 5 steps of one minute. So 2 marks past the 4 means 4 × 5 = 20, and 2 more: 22.
 
-The language of time has some quirks worth knowing. When minutes are 0–30, we say the time directly: 8:22 is "eight twenty-two." When minutes are past 30, we might say 8:38 as "eight thirty-eight" or as "twenty-two minutes to nine" (60 − 38 = 22 minutes remaining). Both describe the same moment. Clock reading to the minute is also your first encounter with a **base-60** counting system — unlike our base-10 number system where ten ones make a ten, here sixty minutes make one hour. That's why 60 minutes doesn't roll over to 1:60 but instead to 2:00. Keeping this structure in mind will help enormously when you calculate elapsed time — how much time has passed between two clock readings.
+Setting a time is the way back. Take 43 minutes. How many fives are in it? Eight fives are 40, so go to the 8. Then go 3 marks more. Do not take the digits as places. 43 is not 3 marks past the 4.
+
+The short hand must fit too. At 6:44 it is about three quarters of the way from the 6 to the 7.
+
+An hour has 60 minutes, not 100. After 1:59 comes 2:00, not 1:60. It works going back too. One minute before 7:00 is 6:59, not 6:99. After 12:59 comes 1:00.
+
+You can cross the full hour in two hops. Say it is 4:58 and you add 4 minutes. First hop 2 minutes to 5:00. Then hop 2 more, to 5:02.
+
+Some clocks count on to 24 hours. On those, 13:00 is 1 in the afternoon.

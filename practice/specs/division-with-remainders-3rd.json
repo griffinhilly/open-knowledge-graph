@@ -1,0 +1,538 @@
+{
+ "topic": "division-with-remainders-3rd",
+ "understand": {
+  "what": "the remainder is what is left when as many full groups as possible have been made, or everyone has as many whole things as possible",
+  "less": "it is always less than the number you divide by; if as many are left, one more group fits",
+  "check": "groups times size plus remainder gives the number you began with",
+  "story": "the sum gives 4 R2; the story decides whether the answer is 4, 5 or 2"
+ },
+ "can": {
+  "work": {
+   "claim": "produce",
+   "does": "divides and says what is left"
+  },
+  "check": {
+   "claim": "explain",
+   "does": "tells whether an answer with a remainder can be right"
+  },
+  "sense": {
+   "claim": "transfer",
+   "does": "gives the answer the story needs"
+  },
+  "cycle": {
+   "claim": "explain",
+   "does": "shows why the remainder never reaches the divisor"
+  },
+  "tell": {
+   "claim": "transfer",
+   "does": "makes stories in which one sum has different answers"
+  }
+ },
+ "errors": {
+  "gives-the-share": {
+   "looks": "tells how many each one gets, not what is left",
+   "suggests": "may answer the other question",
+   "next": "ask: which ones did nobody get?"
+  },
+  "counts-what-is-missing": {
+   "looks": "tells how many more would be needed for everyone to get another",
+   "suggests": "may look at the next full round, not at what is left",
+   "next": "share things out; hold up what stays in the pile"
+  },
+  "stops-too-early": {
+   "looks": "leaves too many over, or gives one too few each",
+   "suggests": "may stop while there is still enough for one more round",
+   "next": "ask: is there enough left for everyone to get one more?"
+  },
+  "rounds-up": {
+   "looks": "gives each one more than there is",
+   "suggests": "may give the leftovers out though they do not go round",
+   "next": "multiply the share by the friends: is it more than there was?"
+  },
+  "gives-the-rest": {
+   "looks": "tells what is left, not the share",
+   "suggests": "may answer the other question",
+   "next": "ask: how many does one friend hold?"
+  },
+  "accepts-a-large-rest": {
+   "looks": "takes 2 R7 for right when dividing by 5",
+   "suggests": "may not see that another group fits",
+   "next": "draw what is left and ring one more group"
+  },
+  "sees-another-slip": {
+   "looks": "says the numbers do not go back; they do, but too much is left",
+   "suggests": "may stop at the first doubt",
+   "next": "work it back first, then compare what is left with the group"
+  },
+  "does-not-check": {
+   "looks": "takes an answer for right, or for wrong, though multiplying back shows otherwise",
+   "suggests": "may judge by the look",
+   "next": "multiply, add what is left: is it the first number again?"
+  },
+  "sees-too-much-left": {
+   "looks": "says too much is left when it is less than one group",
+   "suggests": "may not compare what is left with the number you divide by",
+   "next": "ask: is that enough for one more group?"
+  },
+  "counts-a-part-as-full": {
+   "looks": "counts a bracelet that has too few beads",
+   "suggests": "may always round up",
+   "next": "ask: are there enough beads for this one?"
+  },
+  "forgets-the-leftover": {
+   "looks": "does not count the car for the last few",
+   "suggests": "may stop when the division is done",
+   "next": "ask: where do the ones that are left over sit?"
+  }
+ },
+ "lines": {
+  "fits": "is this right? R means left over",
+  "fits.ok": "groups times size plus what is left gives the first number, and what is left is less than one group",
+  "fits.more": "it does go back to the first number, but what is left is enough for one more group",
+  "fits.sum": "groups times size plus what is left does not give the first number"
+ },
+ "tasks": [
+  {
+   "id": "share-and-say-the-rest",
+   "can": "work",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "leftOver",
+   "params": {
+    "size": [
+     3,
+     9
+    ],
+    "each": [
+     3,
+     9
+    ],
+    "asks": [
+     "each",
+     "left"
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "can-that-be-right",
+   "can": "check",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "fits",
+    "groups": {
+     "ok": "yes, right",
+     "more": "no, too much is left",
+     "sum": "no, it does not go back"
+    },
+    "items": [
+     {
+      "t": "17 ÷ 5 = 3 R2",
+      "g": "ok",
+      "e": {
+       "more": "sees-too-much-left",
+       "sum": "does-not-check"
+      }
+     },
+     {
+      "t": "17 ÷ 5 = 2 R7",
+      "g": "more",
+      "e": {
+       "ok": "accepts-a-large-rest",
+       "sum": "sees-another-slip"
+      }
+     },
+     {
+      "t": "17 ÷ 5 = 3 R1",
+      "g": "sum",
+      "e": {
+       "ok": "does-not-check",
+       "more": "sees-too-much-left"
+      }
+     },
+     {
+      "t": "14 ÷ 3 = 4 R2",
+      "g": "ok",
+      "e": {
+       "more": "sees-too-much-left",
+       "sum": "does-not-check"
+      }
+     },
+     {
+      "t": "14 ÷ 3 = 3 R5",
+      "g": "more",
+      "e": {
+       "ok": "accepts-a-large-rest",
+       "sum": "sees-another-slip"
+      }
+     },
+     {
+      "t": "14 ÷ 3 = 4 R1",
+      "g": "sum",
+      "e": {
+       "ok": "does-not-check",
+       "more": "sees-too-much-left"
+      }
+     },
+     {
+      "t": "23 ÷ 4 = 5 R3",
+      "g": "ok",
+      "e": {
+       "more": "sees-too-much-left",
+       "sum": "does-not-check"
+      }
+     },
+     {
+      "t": "23 ÷ 4 = 4 R7",
+      "g": "more",
+      "e": {
+       "ok": "accepts-a-large-rest",
+       "sum": "sees-another-slip"
+      }
+     },
+     {
+      "t": "23 ÷ 4 = 5 R2",
+      "g": "sum",
+      "e": {
+       "ok": "does-not-check",
+       "more": "sees-too-much-left"
+      }
+     },
+     {
+      "t": "29 ÷ 6 = 4 R5",
+      "g": "ok",
+      "e": {
+       "more": "sees-too-much-left",
+       "sum": "does-not-check"
+      }
+     },
+     {
+      "t": "29 ÷ 6 = 3 R11",
+      "g": "more",
+      "e": {
+       "ok": "accepts-a-large-rest",
+       "sum": "sees-another-slip"
+      }
+     },
+     {
+      "t": "29 ÷ 6 = 4 R4",
+      "g": "sum",
+      "e": {
+       "ok": "does-not-check",
+       "more": "sees-too-much-left"
+      }
+     },
+     {
+      "t": "38 ÷ 7 = 5 R3",
+      "g": "ok",
+      "e": {
+       "more": "sees-too-much-left",
+       "sum": "does-not-check"
+      }
+     },
+     {
+      "t": "38 ÷ 7 = 4 R10",
+      "g": "more",
+      "e": {
+       "ok": "accepts-a-large-rest",
+       "sum": "sees-another-slip"
+      }
+     },
+     {
+      "t": "38 ÷ 7 = 5 R2",
+      "g": "sum",
+      "e": {
+       "ok": "does-not-check",
+       "more": "sees-too-much-left"
+      }
+     },
+     {
+      "t": "43 ÷ 8 = 5 R3",
+      "g": "ok",
+      "e": {
+       "more": "sees-too-much-left",
+       "sum": "does-not-check"
+      }
+     },
+     {
+      "t": "43 ÷ 8 = 4 R11",
+      "g": "more",
+      "e": {
+       "ok": "accepts-a-large-rest",
+       "sum": "sees-another-slip"
+      }
+     },
+     {
+      "t": "43 ÷ 8 = 5 R4",
+      "g": "sum",
+      "e": {
+       "ok": "does-not-check",
+       "more": "sees-too-much-left"
+      }
+     },
+     {
+      "t": "26 ÷ 9 = 2 R8",
+      "g": "ok",
+      "e": {
+       "more": "sees-too-much-left",
+       "sum": "does-not-check"
+      }
+     },
+     {
+      "t": "26 ÷ 9 = 1 R17",
+      "g": "more",
+      "e": {
+       "ok": "accepts-a-large-rest",
+       "sum": "sees-another-slip"
+      }
+     },
+     {
+      "t": "26 ÷ 9 = 2 R7",
+      "g": "sum",
+      "e": {
+       "ok": "does-not-check",
+       "more": "sees-too-much-left"
+      }
+     },
+     {
+      "t": "19 ÷ 4 = 4 R3",
+      "g": "ok",
+      "e": {
+       "more": "sees-too-much-left",
+       "sum": "does-not-check"
+      }
+     },
+     {
+      "t": "19 ÷ 4 = 3 R7",
+      "g": "more",
+      "e": {
+       "ok": "accepts-a-large-rest",
+       "sum": "sees-another-slip"
+      }
+     },
+     {
+      "t": "19 ÷ 4 = 4 R2",
+      "g": "sum",
+      "e": {
+       "ok": "does-not-check",
+       "more": "sees-too-much-left"
+      }
+     },
+     {
+      "t": "31 ÷ 5 = 6 R1",
+      "g": "ok",
+      "e": {
+       "more": "sees-too-much-left",
+       "sum": "does-not-check"
+      }
+     },
+     {
+      "t": "31 ÷ 5 = 5 R6",
+      "g": "more",
+      "e": {
+       "ok": "accepts-a-large-rest",
+       "sum": "sees-another-slip"
+      }
+     },
+     {
+      "t": "31 ÷ 5 = 6 R2",
+      "g": "sum",
+      "e": {
+       "ok": "does-not-check",
+       "more": "sees-too-much-left"
+      }
+     },
+     {
+      "t": "44 ÷ 6 = 7 R2",
+      "g": "ok",
+      "e": {
+       "more": "sees-too-much-left",
+       "sum": "does-not-check"
+      }
+     },
+     {
+      "t": "44 ÷ 6 = 6 R8",
+      "g": "more",
+      "e": {
+       "ok": "accepts-a-large-rest",
+       "sum": "sees-another-slip"
+      }
+     },
+     {
+      "t": "44 ÷ 6 = 7 R3",
+      "g": "sum",
+      "e": {
+       "ok": "does-not-check",
+       "more": "sees-too-much-left"
+      }
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "what-does-the-story-need",
+   "can": "sense",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "leftSense",
+   "params": {
+    "size": [
+     4,
+     9
+    ],
+    "each": [
+     3,
+     9
+    ],
+    "asks": [
+     "up",
+     "down",
+     "left"
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "one-more-each-time",
+   "can": "cycle",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 12,
+      "d": 4,
+      "l": "12 leaves 0, 13 leaves 1, 14 leaves 2, 15 leaves 3, 16 leaves 0, 17 leaves 1",
+      "m": 3,
+      "t": "3"
+     },
+     {
+      "n": 15,
+      "d": 5,
+      "l": "15 leaves 0, 16 leaves 1, 17 leaves 2, 18 leaves 3, 19 leaves 4, 20 leaves 0",
+      "m": 4,
+      "t": "0"
+     },
+     {
+      "n": 9,
+      "d": 3,
+      "l": "9 leaves 0, 10 leaves 1, 11 leaves 2, 12 leaves 0, 13 leaves 1, 14 leaves 2",
+      "m": 2,
+      "t": "0"
+     }
+    ]
+   },
+   "materials": "about 25 paper bits, counters or paper clips | paper and pencil",
+   "setup": "begin with {n} counters",
+   "ask": "ask: how many groups of {d}? how many are left? | write it down | add one counter and do it again, six numbers in all | ask: what do you see? what will come next? | then: can {d} be left over? why not? | answer: {l} | never more than {m}",
+   "watch": [
+    {
+     "see": "sees that what is left goes round and round",
+     "means": "may see that a full group starts it over",
+     "next": "ask: what will be left with ten counters more? answer: {t}"
+    },
+    {
+     "see": "leaves a full group lying as left over",
+     "means": "may stop making groups too soon",
+     "next": "ask: is that enough for another group?"
+    },
+    {
+     "see": "begins from nothing each time",
+     "means": "fine; it is slower",
+     "next": "ask: what changed when you added just one?"
+    },
+    {
+     "see": "says the rest grows as the number grows",
+     "means": "may have looked at the first few only",
+     "next": "go on to the next two numbers"
+    }
+   ],
+   "safety": "small things: choking risk for a child under 3 or one who mouths things; count them out and back in"
+  },
+  {
+   "id": "one-sum-three-answers",
+   "can": "tell",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "14 ÷ 4",
+      "q": "3 R2",
+      "a": 4,
+      "b": 3,
+      "c": 2,
+      "e": "14 people, 4 in a boat: 4 boats | 14 eggs, 4 for a cake: 3 cakes | 14 stickers shared by 4: 2 are left"
+     },
+     {
+      "s": "23 ÷ 5",
+      "q": "4 R3",
+      "a": 5,
+      "b": 4,
+      "c": 3,
+      "e": "23 books, 5 on a shelf: 5 shelves | 23 beads, 5 for a ring: 4 rings | 23 cards shared by 5: 3 are left"
+     },
+     {
+      "s": "33 ÷ 6",
+      "q": "5 R3",
+      "a": 6,
+      "b": 5,
+      "c": 3,
+      "e": "33 people, 6 at a table: 6 tables | 33 inches of ribbon, 6 for a bow: 5 bows | 33 marbles shared by 6: 3 are left"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write {s} = {q}",
+   "ask": "say: tell me a story with this sum in which the answer is {a} | then one in which it is {b} | then one in which it is {c} | ask each time: what happens to the ones that are left? | stories like these fit: {e}",
+   "watch": [
+    {
+     "see": "tells a story and does not say what is asked",
+     "means": "may think only of the sum",
+     "next": "ask: what does the person in your story want to know?"
+    },
+    {
+     "see": "the same kind of story for all three",
+     "means": "may not see yet that the question changes the answer",
+     "next": "give a start: people who all need a seat"
+    },
+    {
+     "see": "cuts what is left into parts",
+     "means": "right for things that can be cut, such as pies",
+     "next": "ask: does that work with people or books too?"
+    },
+    {
+     "see": "says that only {q} is the right answer",
+     "means": "it is right for the sum; the story asks for one number",
+     "next": "ask: how many would you order?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "cutting what is left into fractions": "fractions-as-division",
+  "long written division": "later grades"
+ },
+ "sources": [
+  "https://teachwire.net/?p=96355",
+  "https://education.ky.gov/curriculum/conpro/Math/Documents/5_KDE_Numbers_and_Operations_Base_Ten_Division_and_Interpreting_Remainders_Grade_5.pdf (summary only)"
+ ]
+}

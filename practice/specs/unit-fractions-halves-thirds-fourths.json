@@ -1,0 +1,680 @@
+{
+ "topic": "unit-fractions-halves-thirds-fourths",
+ "understand": {
+  "fit": "a piece is one third when three pieces just like it fill the whole, whatever the other pieces look like",
+  "count": "three pieces are thirds only if all are equal",
+  "smaller": "fourths are smaller than thirds, thirds smaller than halves, of the same whole",
+  "whole": "to compare parts of different things you need to know how large the things are"
+ },
+ "can": {
+  "name": {
+   "claim": "produce",
+   "does": "names a piece by how often it fits, also when the pieces are unequal"
+  },
+  "compare": {
+   "claim": "explain",
+   "does": "compares parts and notices when the wholes differ"
+  },
+  "fill": {
+   "claim": "transfer",
+   "does": "fills one whole with halves, thirds and fourths"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "mends an unfair cut"
+  }
+ },
+ "errors": {
+  "does-not-measure-it": {
+   "looks": "picks another part",
+   "suggests": "may be guessing, or adding up wrongly",
+   "next": "ask: how many pieces like this one make the whole?"
+  },
+  "counts-the-pieces": {
+   "looks": "takes one of three pieces for one third",
+   "suggests": "may count pieces without looking at their size",
+   "next": "lay the piece along the whole strip: how often does it fit?"
+  },
+  "forgets-the-whole": {
+   "looks": "picks one without asking how large the things are, or takes the part of the smaller thing",
+   "suggests": "may look at the fractions only",
+   "next": "ask: a third of what?"
+  },
+  "thinks-it-cannot-be-known": {
+   "looks": "says that nobody can tell, though it can be told",
+   "suggests": "may not see that the things are the same, or that one is larger",
+   "next": "read it again: is it the same thing?"
+  },
+  "bigger-bottom-is-bigger": {
+   "looks": "takes the part with the larger bottom number",
+   "suggests": "may take the larger bottom number for the larger part",
+   "next": "fold two equal strips, one into halves, one into fourths; compare one part of each"
+  }
+ },
+ "lines": {
+  "piece": "what part of the whole strip is it?",
+  "offer": "which piece is larger?",
+  "piece.s12p633x6": "what part of the strip is the piece of 6 inches?",
+  "piece.s12p633x6.why": "2 pieces of 6 inches would make 12, so it is one half; the pieces are not all equal, so counting them does not tell",
+  "piece.s12p633x3": "what part of the strip is one piece of 3 inches?",
+  "piece.s12p633x3.why": "4 pieces of 3 inches would make 12, so it is one fourth; the pieces are not all equal, so counting them does not tell",
+  "piece.s12p444x4": "what part of the strip is one piece of 4 inches?",
+  "piece.s12p444x4.why": "3 pieces of 4 inches would make 12, so it is one third; here all pieces are equal, so counting them works too",
+  "piece.s12p642x6": "what part of the strip is the piece of 6 inches?",
+  "piece.s12p642x6.why": "2 pieces of 6 inches would make 12, so it is one half; the pieces are not all equal, so counting them does not tell",
+  "piece.s12p642x4": "what part of the strip is the piece of 4 inches?",
+  "piece.s12p642x4.why": "3 pieces of 4 inches would make 12, so it is one third; the pieces are not all equal, so counting them does not tell",
+  "piece.s12p84x4": "what part of the strip is the piece of 4 inches?",
+  "piece.s12p84x4.why": "3 pieces of 4 inches would make 12, so it is one third; the pieces are not all equal, so counting them does not tell",
+  "piece.s12p93x3": "what part of the strip is the piece of 3 inches?",
+  "piece.s12p93x3.why": "4 pieces of 3 inches would make 12, so it is one fourth; the pieces are not all equal, so counting them does not tell",
+  "piece.s12p6222x6": "what part of the strip is the piece of 6 inches?",
+  "piece.s12p6222x6.why": "2 pieces of 6 inches would make 12, so it is one half; the pieces are not all equal, so counting them does not tell",
+  "piece.s12p4422x4": "what part of the strip is one piece of 4 inches?",
+  "piece.s12p4422x4.why": "3 pieces of 4 inches would make 12, so it is one third; the pieces are not all equal, so counting them does not tell",
+  "piece.s12p3333x3": "what part of the strip is one piece of 3 inches?",
+  "piece.s12p3333x3.why": "4 pieces of 3 inches would make 12, so it is one fourth; here all pieces are equal, so counting them works too",
+  "piece.s12p354x4": "what part of the strip is the piece of 4 inches?",
+  "piece.s12p354x4.why": "3 pieces of 4 inches would make 12, so it is one third; the pieces are not all equal, so counting them does not tell",
+  "piece.s12p732x3": "what part of the strip is the piece of 3 inches?",
+  "piece.s12p732x3.why": "4 pieces of 3 inches would make 12, so it is one fourth; the pieces are not all equal, so counting them does not tell",
+  "piece.s8p422x4": "what part of the strip is the piece of 4 inches?",
+  "piece.s8p422x4.why": "2 pieces of 4 inches would make 8, so it is one half; the pieces are not all equal, so counting them does not tell",
+  "piece.s8p233x2": "what part of the strip is the piece of 2 inches?",
+  "piece.s8p233x2.why": "4 pieces of 2 inches would make 8, so it is one fourth; the pieces are not all equal, so counting them does not tell",
+  "piece.s8p62x2": "what part of the strip is the piece of 2 inches?",
+  "piece.s8p62x2.why": "4 pieces of 2 inches would make 8, so it is one fourth; the pieces are not all equal, so counting them does not tell",
+  "piece.s8p413x4": "what part of the strip is the piece of 4 inches?",
+  "piece.s8p413x4.why": "2 pieces of 4 inches would make 8, so it is one half; the pieces are not all equal, so counting them does not tell",
+  "piece.s6p312x3": "what part of the strip is the piece of 3 inches?",
+  "piece.s6p312x3.why": "2 pieces of 3 inches would make 6, so it is one half; the pieces are not all equal, so counting them does not tell",
+  "piece.s6p24x2": "what part of the strip is the piece of 2 inches?",
+  "piece.s6p24x2.why": "3 pieces of 2 inches would make 6, so it is one third; the pieces are not all equal, so counting them does not tell",
+  "piece.s6p213x2": "what part of the strip is the piece of 2 inches?",
+  "piece.s6p213x2.why": "3 pieces of 2 inches would make 6, so it is one third; the pieces are not all equal, so counting them does not tell",
+  "piece.s6p33x3": "what part of the strip is one piece of 3 inches?",
+  "piece.s6p33x3.why": "2 pieces of 3 inches would make 6, so it is one half; here all pieces are equal, so counting them works too",
+  "piece.s9p36x3": "what part of the strip is the piece of 3 inches?",
+  "piece.s9p36x3.why": "3 pieces of 3 inches would make 9, so it is one third; the pieces are not all equal, so counting them does not tell",
+  "piece.s9p3222x3": "what part of the strip is the piece of 3 inches?",
+  "piece.s9p3222x3.why": "3 pieces of 3 inches would make 9, so it is one third; the pieces are not all equal, so counting them does not tell",
+  "offer.w0": "the same pie cut into 2 equal parts gives larger pieces than cut into 4",
+  "offer.w1": "the same ribbon cut into 3 equal parts gives larger pieces than cut into 4",
+  "offer.w2": "the same loaf cut into 2 equal parts gives larger pieces than cut into 3",
+  "offer.w3": "the same part of a larger whole is larger",
+  "offer.w4": "the larger part and also the larger whole",
+  "offer.w5": "the same part of a larger whole is larger",
+  "offer.w6": "the same full jug shared into 3 equal parts gives larger parts than shared into 4",
+  "offer.w7": "the same cake cut into 3 equal parts gives larger pieces than cut into 4",
+  "offer.w8": "the same rope cut into 2 equal parts gives larger pieces than cut into 3",
+  "offer.w9": "the same loaf cut into 2 equal parts gives larger pieces than cut into 4",
+  "offer.w10": "the same part of a larger whole is larger",
+  "offer.w11": "the larger part and also the larger whole",
+  "offer.w12": "the same part of a larger whole is larger",
+  "offer.w13": "the larger part and also the larger whole",
+  "offer.w14": "the larger part belongs to the smaller whole; without the sizes nobody can say",
+  "offer.w15": "the larger part belongs to the smaller whole; without the sizes nobody can say",
+  "offer.w16": "the larger part belongs to the smaller whole; without the sizes nobody can say",
+  "offer.w17": "the larger part belongs to the smaller whole; without the sizes nobody can say",
+  "offer.w18": "nobody says how long the two ribbons are",
+  "offer.w19": "nobody says how large the two pizzas are",
+  "offer.w20": "the larger part belongs to the smaller whole; without the sizes nobody can say"
+ },
+ "tasks": [
+  {
+   "id": "what-part-is-this-piece",
+   "can": "name",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "piece",
+    "items": [
+     {
+      "id": "s12p633x6",
+      "show": "A strip of 12 inches is cut into pieces: 6, 3, 3 inches.",
+      "a": "one half",
+      "no": {
+       "one third": "counts-the-pieces",
+       "one fourth": "does-not-measure-it"
+      }
+     },
+     {
+      "id": "s12p633x3",
+      "show": "A strip of 12 inches is cut into pieces: 6, 3, 3 inches.",
+      "a": "one fourth",
+      "no": {
+       "one half": "does-not-measure-it",
+       "one third": "counts-the-pieces"
+      }
+     },
+     {
+      "id": "s12p444x4",
+      "show": "A strip of 12 inches is cut into pieces: 4, 4, 4 inches.",
+      "a": "one third",
+      "no": {
+       "one half": "does-not-measure-it",
+       "one fourth": "does-not-measure-it"
+      }
+     },
+     {
+      "id": "s12p642x6",
+      "show": "A strip of 12 inches is cut into pieces: 6, 4, 2 inches.",
+      "a": "one half",
+      "no": {
+       "one third": "counts-the-pieces",
+       "one fourth": "does-not-measure-it"
+      }
+     },
+     {
+      "id": "s12p642x4",
+      "show": "A strip of 12 inches is cut into pieces: 6, 4, 2 inches.",
+      "a": "one third",
+      "no": {
+       "one half": "does-not-measure-it",
+       "one fourth": "does-not-measure-it"
+      }
+     },
+     {
+      "id": "s12p84x4",
+      "show": "A strip of 12 inches is cut into pieces: 8, 4 inches.",
+      "a": "one third",
+      "no": {
+       "one half": "counts-the-pieces",
+       "one fourth": "does-not-measure-it"
+      }
+     },
+     {
+      "id": "s12p93x3",
+      "show": "A strip of 12 inches is cut into pieces: 9, 3 inches.",
+      "a": "one fourth",
+      "no": {
+       "one half": "counts-the-pieces",
+       "one third": "does-not-measure-it"
+      }
+     },
+     {
+      "id": "s12p6222x6",
+      "show": "A strip of 12 inches is cut into pieces: 6, 2, 2, 2 inches.",
+      "a": "one half",
+      "no": {
+       "one third": "does-not-measure-it",
+       "one fourth": "counts-the-pieces"
+      }
+     },
+     {
+      "id": "s12p4422x4",
+      "show": "A strip of 12 inches is cut into pieces: 4, 4, 2, 2 inches.",
+      "a": "one third",
+      "no": {
+       "one half": "does-not-measure-it",
+       "one fourth": "counts-the-pieces"
+      }
+     },
+     {
+      "id": "s12p3333x3",
+      "show": "A strip of 12 inches is cut into pieces: 3, 3, 3, 3 inches.",
+      "a": "one fourth",
+      "no": {
+       "one half": "does-not-measure-it",
+       "one third": "does-not-measure-it"
+      }
+     },
+     {
+      "id": "s12p354x4",
+      "show": "A strip of 12 inches is cut into pieces: 3, 5, 4 inches.",
+      "a": "one third",
+      "no": {
+       "one half": "does-not-measure-it",
+       "one fourth": "does-not-measure-it"
+      }
+     },
+     {
+      "id": "s12p732x3",
+      "show": "A strip of 12 inches is cut into pieces: 7, 3, 2 inches.",
+      "a": "one fourth",
+      "no": {
+       "one half": "does-not-measure-it",
+       "one third": "counts-the-pieces"
+      }
+     },
+     {
+      "id": "s8p422x4",
+      "show": "A strip of 8 inches is cut into pieces: 4, 2, 2 inches.",
+      "a": "one half",
+      "no": {
+       "one third": "counts-the-pieces",
+       "one fourth": "does-not-measure-it"
+      }
+     },
+     {
+      "id": "s8p233x2",
+      "show": "A strip of 8 inches is cut into pieces: 2, 3, 3 inches.",
+      "a": "one fourth",
+      "no": {
+       "one half": "does-not-measure-it",
+       "one third": "counts-the-pieces"
+      }
+     },
+     {
+      "id": "s8p62x2",
+      "show": "A strip of 8 inches is cut into pieces: 6, 2 inches.",
+      "a": "one fourth",
+      "no": {
+       "one half": "counts-the-pieces",
+       "one third": "does-not-measure-it"
+      }
+     },
+     {
+      "id": "s8p413x4",
+      "show": "A strip of 8 inches is cut into pieces: 4, 1, 3 inches.",
+      "a": "one half",
+      "no": {
+       "one third": "counts-the-pieces",
+       "one fourth": "does-not-measure-it"
+      }
+     },
+     {
+      "id": "s6p312x3",
+      "show": "A strip of 6 inches is cut into pieces: 3, 1, 2 inches.",
+      "a": "one half",
+      "no": {
+       "one third": "counts-the-pieces",
+       "one fourth": "does-not-measure-it"
+      }
+     },
+     {
+      "id": "s6p24x2",
+      "show": "A strip of 6 inches is cut into pieces: 2, 4 inches.",
+      "a": "one third",
+      "no": {
+       "one half": "counts-the-pieces",
+       "one fourth": "does-not-measure-it"
+      }
+     },
+     {
+      "id": "s6p213x2",
+      "show": "A strip of 6 inches is cut into pieces: 2, 1, 3 inches.",
+      "a": "one third",
+      "no": {
+       "one half": "does-not-measure-it",
+       "one fourth": "does-not-measure-it"
+      }
+     },
+     {
+      "id": "s6p33x3",
+      "show": "A strip of 6 inches is cut into pieces: 3, 3 inches.",
+      "a": "one half",
+      "no": {
+       "one third": "does-not-measure-it",
+       "one fourth": "does-not-measure-it"
+      }
+     },
+     {
+      "id": "s9p36x3",
+      "show": "A strip of 9 inches is cut into pieces: 3, 6 inches.",
+      "a": "one third",
+      "no": {
+       "one half": "counts-the-pieces",
+       "one fourth": "does-not-measure-it"
+      }
+     },
+     {
+      "id": "s9p3222x3",
+      "show": "A strip of 9 inches is cut into pieces: 3, 2, 2, 2 inches.",
+      "a": "one third",
+      "no": {
+       "one half": "does-not-measure-it",
+       "one fourth": "counts-the-pieces"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "which-piece-is-larger",
+   "can": "compare",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "offer",
+    "groups": {
+     "first": "the first one",
+     "second": "the second one",
+     "open": "you cannot tell"
+    },
+    "items": [
+     {
+      "t": "1/2 of a pie, or 1/4 of the same pie",
+      "g": "first",
+      "w": "w0",
+      "e": {
+       "second": "bigger-bottom-is-bigger",
+       "open": "thinks-it-cannot-be-known"
+      }
+     },
+     {
+      "t": "1/3 of a ribbon, or 1/4 of the same ribbon",
+      "g": "first",
+      "w": "w1",
+      "e": {
+       "second": "bigger-bottom-is-bigger",
+       "open": "thinks-it-cannot-be-known"
+      }
+     },
+     {
+      "t": "1/2 of a loaf, or 1/3 of the same loaf",
+      "g": "first",
+      "w": "w2",
+      "e": {
+       "second": "bigger-bottom-is-bigger",
+       "open": "thinks-it-cannot-be-known"
+      }
+     },
+     {
+      "t": "1/3 of a large pizza, or 1/3 of a small one",
+      "g": "first",
+      "w": "w3",
+      "e": {
+       "second": "forgets-the-whole",
+       "open": "thinks-it-cannot-be-known"
+      }
+     },
+     {
+      "t": "1/2 of a long rope, or 1/3 of a short one",
+      "g": "first",
+      "w": "w4",
+      "e": {
+       "second": "bigger-bottom-is-bigger",
+       "open": "thinks-it-cannot-be-known"
+      }
+     },
+     {
+      "t": "1/4 of a big cake, or 1/4 of a tiny one",
+      "g": "first",
+      "w": "w5",
+      "e": {
+       "second": "forgets-the-whole",
+       "open": "thinks-it-cannot-be-known"
+      }
+     },
+     {
+      "t": "1/3 of a full jug, or 1/4 of the same jug",
+      "g": "first",
+      "w": "w6",
+      "e": {
+       "second": "bigger-bottom-is-bigger",
+       "open": "thinks-it-cannot-be-known"
+      }
+     },
+     {
+      "t": "1/4 of a cake, or 1/3 of the same cake",
+      "g": "second",
+      "w": "w7",
+      "e": {
+       "first": "bigger-bottom-is-bigger",
+       "open": "thinks-it-cannot-be-known"
+      }
+     },
+     {
+      "t": "1/3 of a rope, or 1/2 of the same rope",
+      "g": "second",
+      "w": "w8",
+      "e": {
+       "first": "bigger-bottom-is-bigger",
+       "open": "thinks-it-cannot-be-known"
+      }
+     },
+     {
+      "t": "1/4 of a loaf, or 1/2 of the same loaf",
+      "g": "second",
+      "w": "w9",
+      "e": {
+       "first": "bigger-bottom-is-bigger",
+       "open": "thinks-it-cannot-be-known"
+      }
+     },
+     {
+      "t": "1/2 of a small pie, or 1/2 of a large one",
+      "g": "second",
+      "w": "w10",
+      "e": {
+       "first": "forgets-the-whole",
+       "open": "thinks-it-cannot-be-known"
+      }
+     },
+     {
+      "t": "1/4 of a short ribbon, or 1/3 of a long one",
+      "g": "second",
+      "w": "w11",
+      "e": {
+       "first": "bigger-bottom-is-bigger",
+       "open": "thinks-it-cannot-be-known"
+      }
+     },
+     {
+      "t": "1/3 of a tiny pizza, or 1/3 of a big one",
+      "g": "second",
+      "w": "w12",
+      "e": {
+       "first": "forgets-the-whole",
+       "open": "thinks-it-cannot-be-known"
+      }
+     },
+     {
+      "t": "1/4 of a small jug, or 1/2 of a large jug, both full",
+      "g": "second",
+      "w": "w13",
+      "e": {
+       "first": "bigger-bottom-is-bigger",
+       "open": "thinks-it-cannot-be-known"
+      }
+     },
+     {
+      "t": "1/2 of a small pie, or 1/4 of a large one",
+      "g": "open",
+      "w": "w14",
+      "e": {
+       "first": "forgets-the-whole",
+       "second": "forgets-the-whole"
+      }
+     },
+     {
+      "t": "1/3 of a large cake, or 1/2 of a small one",
+      "g": "open",
+      "w": "w15",
+      "e": {
+       "first": "forgets-the-whole",
+       "second": "forgets-the-whole"
+      }
+     },
+     {
+      "t": "1/3 of a short rope, or 1/4 of a long one",
+      "g": "open",
+      "w": "w16",
+      "e": {
+       "first": "forgets-the-whole",
+       "second": "forgets-the-whole"
+      }
+     },
+     {
+      "t": "1/4 of a big loaf, or 1/3 of a tiny one",
+      "g": "open",
+      "w": "w17",
+      "e": {
+       "first": "forgets-the-whole",
+       "second": "forgets-the-whole"
+      }
+     },
+     {
+      "t": "1/2 of one ribbon, or 1/2 of another ribbon",
+      "g": "open",
+      "w": "w18",
+      "e": {
+       "first": "forgets-the-whole",
+       "second": "forgets-the-whole"
+      }
+     },
+     {
+      "t": "1/3 of your pizza, or 1/4 of my pizza",
+      "g": "open",
+      "w": "w19",
+      "e": {
+       "first": "forgets-the-whole",
+       "second": "forgets-the-whole"
+      }
+     },
+     {
+      "t": "1/4 of a large jug, or 1/2 of a small jug, both full",
+      "g": "open",
+      "w": "w20",
+      "e": {
+       "first": "forgets-the-whole",
+       "second": "forgets-the-whole"
+      }
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "fill-one-whole",
+   "can": "fill",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "one 1/2 piece",
+      "a": "one more 1/2, or two 1/4 pieces",
+      "x": "a 1/3 piece fits in, but then a gap stays that no piece here fills",
+      "v": "ask: could two fourths take the place of something?"
+     },
+     {
+      "s": "one 1/4 piece",
+      "a": "three more 1/4 pieces, or one 1/2 and one 1/4",
+      "x": "with 1/3 pieces it never comes out even",
+      "v": "ask: could a half take the place of something?"
+     },
+     {
+      "s": "one 1/3 piece",
+      "a": "two more 1/3 pieces, and nothing else",
+      "x": "with a 1/2 or 1/4 piece a gap stays or it sticks out",
+      "v": "for thirds it is the only way; ask: why does no half or fourth fit in?"
+     }
+    ]
+   },
+   "materials": "six paper strips of the same length, 12 inches long and 1 inch wide, cut from a large sheet such as wrapping paper or a paper bag | pencil, ruler, blunt scissors",
+   "setup": "one strip stays whole | cut one strip into halves of 6 inches, two into thirds of 4 inches, two into fourths of 3 inches, and write 1/2, 1/3 or 1/4 on each piece",
+   "ask": "lay {s} on the whole strip | say: fill it up exactly; nothing sticks out, no gap | ask: can you find another way? | then: which pieces do not get along? why? | answer: {a}; {x}",
+   "watch": [
+    {
+     "see": "fills it with one kind of piece only",
+     "means": "a right way",
+     "next": "{v}"
+    },
+    {
+     "see": "says two 1/4 pieces are as long as 1/2",
+     "means": "may see fractions that are worth the same",
+     "next": "ask: is there a trade like that for 1/3?"
+    },
+    {
+     "see": "leaves a small gap and says it is full",
+     "means": "may go by the eye",
+     "next": "run a finger along: is there a gap?"
+    },
+    {
+     "see": "the pieces are a little off",
+     "means": "cutting by hand does that",
+     "next": "measure again; a hair off does not matter"
+    }
+   ],
+   "safety": "blunt scissors, used sitting down"
+  },
+  {
+   "id": "mend-the-unfair-cut",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "12 inches",
+      "c": "6, 3 and 3 inches",
+      "w": "three people",
+      "a": "4 inches each: cut 2 inches off the long piece and give 1 inch to each of the others",
+      "u": "one third",
+      "y": "no piece has the right size yet",
+      "z": "says one third because there are three pieces"
+     },
+     {
+      "l": "12 inches",
+      "c": "8 and 4 inches",
+      "w": "three people",
+      "a": "cut the 8 inch piece in half: three pieces of 4 inches",
+      "u": "one third",
+      "y": "the 4 inch piece is right already",
+      "z": "says one half because there are two pieces"
+     },
+     {
+      "l": "12 inches",
+      "c": "6, 4 and 2 inches",
+      "w": "four people",
+      "a": "3 inches each: cut the 6 inch piece in half, cut 1 inch off the 4 inch piece and add it to the 2 inch piece",
+      "u": "one fourth",
+      "y": "no piece has the right size yet",
+      "z": "says one third because there are three pieces"
+     }
+    ]
+   },
+   "materials": "a few paper strips 12 inches long and 1 inch wide, cut from a large sheet such as wrapping paper or a paper bag | ruler, pencil, blunt scissors | paper tape",
+   "setup": "cut one strip into {c}",
+   "ask": "say: this strip of {l} was cut for {w}, but it is not fair | ask: is one of these pieces already the right size? how do you know? | then: make it fair with as few cuts as you can; bits may be taped together | ask: what part does each one have now? | answer: {y}; {a}; each has {u}",
+   "watch": [
+    {
+     "see": "{z}",
+     "means": "may count pieces without looking at their size",
+     "next": "lay them side by side: would you swap?"
+    },
+    {
+     "see": "starts again with a new strip",
+     "means": "works, but does not mend this one",
+     "next": "ask: what could be done with these pieces?"
+    },
+    {
+     "see": "works out first how long a fair piece is",
+     "means": "may see {u} as a length",
+     "next": "ask: how would it be for two people?"
+    },
+    {
+     "see": "finds a way with more cuts",
+     "means": "also right",
+     "next": "ask: is there one with fewer?"
+    }
+   ],
+   "safety": "blunt scissors, used sitting down"
+  }
+ ],
+ "left_out": {
+  "smaller parts": "unit-fractions",
+  "fractions of an hour, a foot or a dollar": "unit-fractions-halves-thirds-fourths-3rd"
+ },
+ "sources": [
+  "https://topdrawer.aamt.edu.au/Fractions/Misunderstandings/Number-of-parts-only",
+  "https://files.eric.ed.gov/fulltext/EJ1139514.pdf"
+ ]
+}

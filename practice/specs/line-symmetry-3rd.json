@@ -1,0 +1,517 @@
+{
+ "topic": "line-symmetry-3rd",
+ "understand": {
+  "fold": "a line of symmetry is a fold line on which both halves meet everywhere",
+  "many": "a shape can have none, one, several or, like a circle, no end of them",
+  "way": "the lines can stand, lie or slant; turning the shape turns its lines and keeps their number",
+  "not": "two equal parts are not enough; looking the same after half a turn is another thing"
+ },
+ "can": {
+  "find": {
+   "claim": "recognize",
+   "does": "picks the fold that works, among all kinds of shapes"
+  },
+  "count": {
+   "claim": "produce",
+   "does": "knows how many lines a shape has"
+  },
+  "open": {
+   "claim": "transfer",
+   "does": "foresees the shape that a cut in folded paper will make"
+  },
+  "make": {
+   "claim": "transfer",
+   "does": "draws a shape with a given number of lines"
+  }
+ },
+ "errors": {
+  "any-line-through-the-middle": {
+   "looks": "takes a line through the middle whose halves do not match",
+   "suggests": "may think that any line through the middle will do",
+   "next": "cut the shape out and fold it there"
+  },
+  "cuts-beside-the-middle": {
+   "looks": "takes a line beside the middle",
+   "suggests": "may look at its direction only",
+   "next": "measure from the line to both edges"
+  },
+  "folds-corner-to-corner": {
+   "looks": "takes the line from corner to corner of a rectangle",
+   "suggests": "may think that two equal parts are enough",
+   "next": "fold a sheet of paper that way: what sticks out?"
+  },
+  "looks-for-upright-lines-only": {
+   "looks": "finds none in E or C",
+   "suggests": "may look for an upright fold only",
+   "next": "turn the paper by a quarter and look again"
+  },
+  "wrong-group": {
+   "looks": "picks a number that does not fit",
+   "suggests": "may be guessing, or may see the shape in another way",
+   "next": "draw the shape and show each fold with a ruler"
+  },
+  "misses-a-line": {
+   "looks": "says that there is none",
+   "suggests": "may not have a fold in mind",
+   "next": "cut the shape out and try"
+  },
+  "stops-too-early": {
+   "looks": "gives fewer lines than there are",
+   "suggests": "may stop after the first ones",
+   "next": "try folds that stand, lie and slant"
+  },
+  "takes-equal-halves-for-a-fold": {
+   "looks": "counts a line that cuts the shape into two equal parts",
+   "suggests": "may think that equal parts are enough",
+   "next": "draw it, cut it out, fold it on that line: what sticks out?"
+  },
+  "folds-corner-to-corner-too": {
+   "looks": "counts the slanting lines of a rectangle",
+   "suggests": "may treat it like a square",
+   "next": "fold a sheet of paper from corner to corner"
+  },
+  "takes-any-line-through-the-middle": {
+   "looks": "counts more lines than there are",
+   "suggests": "may think that any line through the middle works",
+   "next": "fold one of them: do the edges meet?"
+  }
+ },
+ "lines": {
+  "many": "how many lines of symmetry does it have? letters are plain printed capitals",
+  "many.w0": "Z looks the same after half a turn, but no fold makes its halves meet",
+  "many.w1": "N looks the same after half a turn, but no fold makes its halves meet",
+  "many.w2": "S looks the same after half a turn, but no fold makes its halves meet",
+  "many.w3": "the bars of F stick out on one side and are not alike above and below",
+  "many.w4": "no two sides match, so no fold brings one side onto another",
+  "many.w5": "every fold leaves corners sticking out, though a cut through the middle makes equal parts",
+  "many.w6": "J has its hook on one side only",
+  "many.w7": "only the fold straight down the middle works",
+  "many.w8": "only the fold straight down the middle works",
+  "many.w9": "only the fold straight across works: top bar on bottom bar",
+  "many.w10": "only the fold straight across works",
+  "many.w11": "the fold goes from the corner between the equal sides to the middle of the third side",
+  "many.w12": "only the fold through the middle of the flat side works",
+  "many.w13": "only the fold from the top corner to the bottom corner works; the other one brings short sides onto long ones",
+  "many.w14": "the folds through the middles of the sides work; corner to corner does not",
+  "many.w15": "one fold down the middle, one straight across",
+  "many.w16": "one fold down the middle, one straight across",
+  "many.w17": "one fold the long way, one the short way",
+  "many.w18": "both folds from corner to corner work; folds through the middles of the sides do not",
+  "many.w19": "one fold down the middle, one straight across",
+  "many.w20": "it is a long thin rectangle: one fold down the middle, one the long way",
+  "many.w21": "four: two through the middles of the sides, two from corner to corner",
+  "many.w22": "three: one from each corner to the middle of the side across",
+  "many.w23": "every line through the center works, so there is no end of them",
+  "many.w24": "eight equal sides and eight equal corners give eight lines",
+  "many.w25": "four: up and down, across, and two slanting between the arms",
+  "many.w26": "six: three from corner to corner, three through the middles of sides",
+  "many.w27": "five: one from each corner to the middle of the side across"
+ },
+ "tasks": [
+  {
+   "id": "the-fold-that-works",
+   "can": "find",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "symLine",
+   "params": {
+    "shapes": [
+     "mirror",
+     "rect",
+     "rect",
+     "isosceles"
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "how-many-lines",
+   "can": "count",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "many",
+    "groups": {
+     "none": "none",
+     "one": "just one",
+     "two": "just two",
+     "more": "three or more"
+    },
+    "items": [
+     {
+      "t": "The letter Z",
+      "g": "none",
+      "w": "w0",
+      "e": {
+       "two": "takes-equal-halves-for-a-fold",
+       "one": "takes-equal-halves-for-a-fold"
+      }
+     },
+     {
+      "t": "The letter N",
+      "g": "none",
+      "w": "w1",
+      "e": {
+       "two": "takes-equal-halves-for-a-fold",
+       "one": "takes-equal-halves-for-a-fold"
+      }
+     },
+     {
+      "t": "The letter S",
+      "g": "none",
+      "w": "w2",
+      "e": {
+       "two": "takes-equal-halves-for-a-fold",
+       "one": "takes-equal-halves-for-a-fold"
+      }
+     },
+     {
+      "t": "The letter F",
+      "g": "none",
+      "w": "w3",
+      "e": {}
+     },
+     {
+      "t": "A triangle with three different sides",
+      "g": "none",
+      "w": "w4",
+      "e": {
+       "two": "takes-equal-halves-for-a-fold",
+       "one": "takes-equal-halves-for-a-fold"
+      }
+     },
+     {
+      "t": "A leaning parallelogram with long and short sides",
+      "g": "none",
+      "w": "w5",
+      "e": {
+       "two": "takes-equal-halves-for-a-fold",
+       "one": "takes-equal-halves-for-a-fold"
+      }
+     },
+     {
+      "t": "The letter J",
+      "g": "none",
+      "w": "w6",
+      "e": {}
+     },
+     {
+      "t": "The letter A",
+      "g": "one",
+      "w": "w7",
+      "e": {}
+     },
+     {
+      "t": "The letter T",
+      "g": "one",
+      "w": "w8",
+      "e": {}
+     },
+     {
+      "t": "The letter E",
+      "g": "one",
+      "w": "w9",
+      "e": {
+       "none": "looks-for-upright-lines-only"
+      }
+     },
+     {
+      "t": "The letter C",
+      "g": "one",
+      "w": "w10",
+      "e": {
+       "none": "looks-for-upright-lines-only"
+      }
+     },
+     {
+      "t": "A triangle with just two equal sides",
+      "g": "one",
+      "w": "w11",
+      "e": {}
+     },
+     {
+      "t": "A half circle",
+      "g": "one",
+      "w": "w12",
+      "e": {}
+     },
+     {
+      "t": "A kite with two short and two long sides",
+      "g": "one",
+      "w": "w13",
+      "e": {
+       "two": "takes-equal-halves-for-a-fold"
+      }
+     },
+     {
+      "t": "A rectangle that is not a square",
+      "g": "two",
+      "w": "w14",
+      "e": {
+       "more": "folds-corner-to-corner-too",
+       "one": "stops-too-early"
+      }
+     },
+     {
+      "t": "The letter H",
+      "g": "two",
+      "w": "w15",
+      "e": {
+       "one": "stops-too-early"
+      }
+     },
+     {
+      "t": "The letter I",
+      "g": "two",
+      "w": "w16",
+      "e": {
+       "one": "stops-too-early"
+      }
+     },
+     {
+      "t": "An oval, longer than wide",
+      "g": "two",
+      "w": "w17",
+      "e": {
+       "one": "stops-too-early",
+       "more": "takes-any-line-through-the-middle"
+      }
+     },
+     {
+      "t": "A rhombus that is not a square",
+      "g": "two",
+      "w": "w18",
+      "e": {
+       "one": "stops-too-early",
+       "more": "takes-any-line-through-the-middle"
+      }
+     },
+     {
+      "t": "The equals sign =",
+      "g": "two",
+      "w": "w19",
+      "e": {
+       "one": "stops-too-early"
+      }
+     },
+     {
+      "t": "The minus sign −",
+      "g": "two",
+      "w": "w20",
+      "e": {
+       "one": "stops-too-early"
+      }
+     },
+     {
+      "t": "A square",
+      "g": "more",
+      "w": "w21",
+      "e": {
+       "one": "stops-too-early",
+       "two": "stops-too-early",
+       "none": "misses-a-line"
+      }
+     },
+     {
+      "t": "A triangle with three equal sides",
+      "g": "more",
+      "w": "w22",
+      "e": {
+       "one": "stops-too-early",
+       "two": "stops-too-early",
+       "none": "misses-a-line"
+      }
+     },
+     {
+      "t": "A circle",
+      "g": "more",
+      "w": "w23",
+      "e": {
+       "one": "stops-too-early",
+       "two": "stops-too-early",
+       "none": "misses-a-line"
+      }
+     },
+     {
+      "t": "A stop sign, only its shape",
+      "g": "more",
+      "w": "w24",
+      "e": {
+       "one": "stops-too-early",
+       "two": "stops-too-early",
+       "none": "misses-a-line"
+      }
+     },
+     {
+      "t": "A plus sign, all arms alike",
+      "g": "more",
+      "w": "w25",
+      "e": {
+       "one": "stops-too-early",
+       "two": "stops-too-early",
+       "none": "misses-a-line"
+      }
+     },
+     {
+      "t": "A shape with six equal sides and corners",
+      "g": "more",
+      "w": "w26",
+      "e": {
+       "one": "stops-too-early",
+       "two": "stops-too-early",
+       "none": "misses-a-line"
+      }
+     },
+     {
+      "t": "A shape with five equal sides and corners",
+      "g": "more",
+      "w": "w27",
+      "e": {
+       "one": "stops-too-early",
+       "two": "stops-too-early",
+       "none": "misses-a-line"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "cut-from-the-fold",
+   "can": "open",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "f": "once in the middle",
+      "c": "half a heart, with its middle at the fold",
+      "a": "a heart with one line of symmetry: the fold",
+      "x": "two separate halves",
+      "k": 1
+     },
+     {
+      "f": "once in the middle, then once more so that the folds cross",
+      "c": "a quarter circle around the corner where all the folds meet",
+      "a": "a whole circle; it has more lines of symmetry than the two folds",
+      "x": "a half circle, or four parts",
+      "k": 2
+     },
+     {
+      "f": "once in the middle, then once more so that the folds cross",
+      "c": "a straight slanting cut across the corner where all the folds meet, one side longer than the other",
+      "a": "a rhombus, or a hole of that shape in the sheet; both folds are lines of symmetry",
+      "x": "a triangle",
+      "k": 2
+     }
+    ]
+   },
+   "materials": "a few sheets of paper | pencil | blunt scissors",
+   "setup": "fold a sheet {f} | your child draws on the folded paper: {c}",
+   "ask": "ask before cutting: draw what it will look like when we open it; how many lines of symmetry will you see for sure? | your child cuts along the line and opens it | answer: {a} | ask: which folds are lines of symmetry? are there more? | fold lines that are surely lines of symmetry: {k}",
+   "watch": [
+    {
+     "see": "draws {x}",
+     "means": "may see only the part in front",
+     "next": "open the paper once, slowly, and draw again"
+    },
+    {
+     "see": "foresees the whole shape",
+     "means": "may turn a half into a whole in the mind",
+     "next": "ask: what must I cut to get a square?"
+    },
+    {
+     "see": "cuts at the open edges, not at the fold",
+     "means": "the paper then comes apart in pieces",
+     "next": "find the fold with a finger before drawing"
+    },
+    {
+     "see": "the halves are a little off",
+     "means": "normal when folding",
+     "next": "crease the fold with a fingernail and try again"
+    }
+   ],
+   "safety": "blunt scissors, used sitting down"
+  },
+  {
+   "id": "make-one-with-just-so-many",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "no line of symmetry",
+      "e": "a flag on a pole, a leaning parallelogram with long and short sides, the letter Z",
+      "h": "make one side different from the other in every direction",
+      "q": "cut it out and try folds in every direction; none may work"
+     },
+     {
+      "n": "just one line of symmetry",
+      "e": "a heart, an arrow, a house with the door in the middle",
+      "h": "draw a line, then half a shape on one side of it",
+      "q": "your child draws the lines, cuts it out and folds on each line"
+     },
+     {
+      "n": "just two lines of symmetry",
+      "e": "a rectangle that is not a square, the letter H, an oval",
+      "h": "draw two lines that cross squarely, then a shape in one quarter",
+      "q": "your child draws the lines, cuts it out and folds on each line"
+     },
+     {
+      "n": "four lines of symmetry",
+      "e": "a square, a plus sign with equal arms, a flower with four petals all alike",
+      "h": "begin with a square and change all four sides in the same way",
+      "q": "your child draws the lines, cuts it out and folds on each line"
+     }
+    ]
+   },
+   "materials": "squared paper | pencil | ruler | blunt scissors",
+   "setup": "nothing is drawn yet",
+   "ask": "say: draw a shape with {n}, as strange as you like | then test it: {q} | ask: could there be a line you have not found? turn the paper; are there more now? | shapes like these fit: {e} | a hint if needed: {h}",
+   "watch": [
+    {
+     "see": "the shape has more or fewer lines than asked",
+     "means": "may not have tried all folds",
+     "next": "ask: which small change would put it right?"
+    },
+    {
+     "see": "says that turning the shape gives new lines",
+     "means": "the lines turn with the shape; their number stays",
+     "next": "mark the lines in color, then turn the paper"
+    },
+    {
+     "see": "draws a slanting line of symmetry",
+     "means": "fine, and harder",
+     "next": "ask: how can you check it with the squares?"
+    },
+    {
+     "see": "always draws the same easy shape",
+     "means": "may play safe",
+     "next": "ask: what is the oddest one that still fits?"
+    }
+   ],
+   "safety": "blunt scissors, used sitting down"
+  }
+ ],
+ "left_out": {
+  "drawing the other half; words that stay the same": "line-symmetry",
+  "turning and flipping figures": "rotations-and-reflections-3rd"
+ },
+ "sources": [
+  "https://merga.net.au/wp-content/uploads/DOCS/common/Uploaded%20files/Annual%20Conference%20Proceedings/2019%20Annual%20Conference%20Proceedings/RP_Seah_Horne.pdf"
+ ]
+}

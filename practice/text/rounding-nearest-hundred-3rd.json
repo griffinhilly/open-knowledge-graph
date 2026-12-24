@@ -1,0 +1,213 @@
+{
+ "title": "Rounding to the nearest hundred",
+ "intro": "Your child is learning to find the two hundreds around a number and take the nearer one. A number that ends in 50 is just as far from both, and going up is a rule people agreed on.",
+ "errors": {
+  "goes-the-wrong-way": {
+   "means": "Your child may always go up, always go down, or not know which way 50 goes.",
+   "next": "Draw the line between the two hundreds, mark the middle and put the number in."
+  },
+  "rounds-to-a-smaller-place": {
+   "means": "Your child may be rounding to another place than asked.",
+   "next": "Count by hundreds and ask, \"Which two is it between?\""
+  },
+  "rounds-to-a-bigger-place": {
+   "means": "Your child may be rounding to another place than asked.",
+   "next": "Count by hundreds and ask, \"Which two is it between?\""
+  },
+  "rounds-twice": {
+   "means": "Your child may be rounding to the nearest ten first.",
+   "next": "Ask, \"How far is the number itself from each hundred?\""
+  },
+  "rounds-to-the-nearest-ten": {
+   "means": "Your child may be rounding to another place than asked.",
+   "next": "Count by hundreds and ask, \"Which two is it between?\""
+  },
+  "moves-a-hundred": {
+   "means": "Your child may think that rounding always changes a number.",
+   "next": "Ask, \"Which hundred is nearest to this number?\""
+  },
+  "one-hundred-too-far": {
+   "means": "Your child may be losing track of the hundreds.",
+   "next": "Count by hundreds and ask, \"Which two is it between?\""
+  },
+  "goes-to-the-farther-hundred": {
+   "means": "Your child may always go up, always go down, or look at the ones.",
+   "next": "Draw a line between the two hundreds and mark the middle."
+  },
+  "goes-down-from-the-middle": {
+   "means": "The lower hundred is just as near. Only the school rule says up.",
+   "next": "Say, \"You are right about the distance. At school we agree to go up.\""
+  },
+  "leaves-the-middle-out": {
+   "means": "Your child may forget the agreement about the middle.",
+   "next": "Ask, \"Where does the school rule send the number that ends in 50?\""
+  },
+  "thinks-the-hundreds-stay": {
+   "means": "Your child may just put zeros for the last two digits.",
+   "next": "Ask, \"Is 399 nearer to 300 or to 400?\""
+  },
+  "takes-the-middle-too": {
+   "means": "Your child may forget the agreement about the middle.",
+   "next": "Ask, \"Where does the school rule send it?\""
+  },
+  "thinks-of-tens": {
+   "means": "Your child may think that the ones must also be under 5.",
+   "next": "Try the next numbers. Ask, \"Does 345 still round to 300? And 349?\""
+  },
+  "stops-too-early": {
+   "means": "Your child may not have tried the next one.",
+   "next": "Add one and ask, \"Does it still round to the same hundred?\""
+  },
+  "goes-too-far": {
+   "means": "Your child may not be checking the distance.",
+   "next": "Ask, \"How far is it to each hundred?\""
+  }
+ },
+ "tasks": {
+  "to-the-nearest-hundred": {
+   "title": "Nearest hundred",
+   "about": "This checks whether your child rounds numbers to the nearest hundred."
+  },
+  "close-to-the-middle": {
+   "title": "Close to the middle",
+   "about": "This checks whether your child rounds numbers close to the middle, and hundreds themselves."
+  },
+  "first-and-last": {
+   "title": "Smallest and largest",
+   "about": "This checks whether your child names the smallest and the largest number that round to a hundred."
+  },
+  "kim-rounds-in-two-steps": {
+   "title": "Kim rounds in two steps",
+   "materials": "Paper and a pencil.",
+   "setup": "Write what Kim did to round to the nearest hundred: {s}.",
+   "say": "Ask, \"Is the end right for {n}? Check it on a number line. Is this a good way to round?\" Your child looks for another number for which it goes wrong. Answer: {a}. Note that {h}. The way goes wrong for numbers that end in 45 to 49.",
+   "watch": [
+    {
+     "see": "Says the way is fine because each step is right.",
+     "means": "Your child may not be going back to the first number.",
+     "next": "{g}"
+    },
+    {
+     "see": "Finds another number for which it fails.",
+     "means": "Your child may see where the trap lies.",
+     "next": "Ask, \"Can you find all of them between 300 and 400?\""
+    },
+    {
+     "see": "Says the way is always wrong.",
+     "means": "It often ends well, and still is not safe.",
+     "next": "Try it with 320."
+    },
+    {
+     "see": "Looks at the tens digit and has the answer.",
+     "means": "That is right, and quick.",
+     "next": "Ask, \"Why does the ones digit not matter here?\""
+    }
+   ],
+   "values": {
+    "mark 347 on the line and measure to both hundreds": "Mark 347 on the line and measure to both hundreds.",
+    "this time the end is right; do the same with 347: 350, 400; then measure from 347": "This time the end is right. Do the same with 347: 350, then 400. Then measure from 347.",
+    "mark 648 on the line and measure to both hundreds": "Mark 648 on the line and measure to both hundreds."
+   }
+  },
+  "the-news-says": {
+   "title": "The news says",
+   "materials": "Paper and a pencil.",
+   "setup": "Tell your child: {x}. Somebody rounds to the nearest hundred and says: {y}.",
+   "say": "Ask, \"Did they round right? Is what they say true? What went wrong? How would you say it?\" Answer: they rounded right, but {a}. Better here: {b}. Then ask, \"When is the nearest hundred good enough?\"",
+   "watch": [
+    {
+     "see": "Says they rounded wrong.",
+     "means": "The rounding is right. What they made of it is not.",
+     "next": "Round each number yourself and compare."
+    },
+    {
+     "see": "Says it is true because the rounding is right.",
+     "means": "Your child may trust the rounded number more than the real one.",
+     "next": "Ask, \"How many were there really?\""
+    },
+    {
+     "see": "Wants the exact numbers.",
+     "means": "That is a good answer.",
+     "next": "Ask, \"And if you must use a round number?\""
+    },
+    {
+     "see": "Finds a case where the nearest hundred is fine.",
+     "means": "Your child may be weighing what a number is for.",
+     "next": "Ask, \"Would it also do for buying tickets?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "hard": "Round to the nearest hundred. Tap one. Then tap the check mark.",
+  "edge": "Think of all whole numbers that round to this hundred. Tap one. Then tap the check mark.",
+  "hard.n349": "What is 349 to the nearest hundred? Tap one. Then tap the check mark.",
+  "hard.n349.why": "349 is 49 from 300 and 51 from 400. Round once, from the number itself, not from the nearest ten.",
+  "hard.n350": "What is 350 to the nearest hundred? Tap one. Then tap the check mark.",
+  "hard.n350.why": "350 is just as far from 300 as from 400. The rule at school is to go up.",
+  "hard.n950": "What is 950 to the nearest hundred? Tap one. Then tap the check mark.",
+  "hard.n950.why": "950 is just as far from 900 as from 1000. The rule at school is to go up.",
+  "hard.n451": "What is 451 to the nearest hundred? Tap one. Then tap the check mark.",
+  "hard.n451.why": "451 is 51 from 400 and 49 from 500. The nearer one counts.",
+  "hard.n149": "What is 149 to the nearest hundred? Tap one. Then tap the check mark.",
+  "hard.n149.why": "149 is 49 from 100 and 51 from 200. Round once, from the number itself, not from the nearest ten.",
+  "hard.n151": "What is 151 to the nearest hundred? Tap one. Then tap the check mark.",
+  "hard.n151.why": "151 is 51 from 100 and 49 from 200. The nearer one counts.",
+  "hard.n650": "What is 650 to the nearest hundred? Tap one. Then tap the check mark.",
+  "hard.n650.why": "650 is just as far from 600 as from 700. The rule at school is to go up.",
+  "hard.n648": "What is 648 to the nearest hundred? Tap one. Then tap the check mark.",
+  "hard.n648.why": "648 is 48 from 600 and 52 from 700. Round once, from the number itself, not from the nearest ten.",
+  "hard.n945": "What is 945 to the nearest hundred? Tap one. Then tap the check mark.",
+  "hard.n945.why": "945 is 45 from 900 and 55 from 1000. Round once, from the number itself, not from the nearest ten.",
+  "hard.n952": "What is 952 to the nearest hundred? Tap one. Then tap the check mark.",
+  "hard.n952.why": "952 is 52 from 900 and 48 from 1000. The nearer one counts.",
+  "hard.n250": "What is 250 to the nearest hundred? Tap one. Then tap the check mark.",
+  "hard.n250.why": "250 is just as far from 200 as from 300. The rule at school is to go up.",
+  "hard.n745": "What is 745 to the nearest hundred? Tap one. Then tap the check mark.",
+  "hard.n745.why": "745 is 45 from 700 and 55 from 800. Round once, from the number itself, not from the nearest ten.",
+  "hard.n550": "What is 550 to the nearest hundred? Tap one. Then tap the check mark.",
+  "hard.n550.why": "550 is just as far from 500 as from 600. The rule at school is to go up.",
+  "hard.n851": "What is 851 to the nearest hundred? Tap one. Then tap the check mark.",
+  "hard.n851.why": "851 is 51 from 800 and 49 from 900. The nearer one counts.",
+  "hard.n400": "What is 400 to the nearest hundred? Tap one. Then tap the check mark.",
+  "hard.n400.why": "400 is a hundred already, so it stays.",
+  "hard.n249": "What is 249 to the nearest hundred? Tap one. Then tap the check mark.",
+  "hard.n249.why": "249 is 49 from 200 and 51 from 300. Round once, from the number itself, not from the nearest ten.",
+  "hard.n60": "What is 60 to the nearest hundred? Tap one. Then tap the check mark.",
+  "hard.n60.why": "60 is 60 from 0 and 40 from 100. The nearer one counts.",
+  "hard.n700": "What is 700 to the nearest hundred? Tap one. Then tap the check mark.",
+  "hard.n700.why": "700 is a hundred already, so it stays.",
+  "edge.big200": "Which is the largest one? Tap one. Then tap the check mark.",
+  "edge.big200.why": "249 is 49 above 200, still nearer to 200. 250 is in the middle, and the school rule sends it up.",
+  "edge.small200": "Which is the smallest one? Tap one. Then tap the check mark.",
+  "edge.small200.why": "150 is in the middle, and the school rule sends it up to 200. 149 is nearer to 100.",
+  "edge.big300": "Which is the largest one? Tap one. Then tap the check mark.",
+  "edge.big300.why": "349 is 49 above 300, still nearer to 300. 350 is in the middle, and the school rule sends it up.",
+  "edge.small300": "Which is the smallest one? Tap one. Then tap the check mark.",
+  "edge.small300.why": "250 is in the middle, and the school rule sends it up to 300. 249 is nearer to 200.",
+  "edge.big400": "Which is the largest one? Tap one. Then tap the check mark.",
+  "edge.big400.why": "449 is 49 above 400, still nearer to 400. 450 is in the middle, and the school rule sends it up.",
+  "edge.small400": "Which is the smallest one? Tap one. Then tap the check mark.",
+  "edge.small400.why": "350 is in the middle, and the school rule sends it up to 400. 349 is nearer to 300.",
+  "edge.big500": "Which is the largest one? Tap one. Then tap the check mark.",
+  "edge.big500.why": "549 is 49 above 500, still nearer to 500. 550 is in the middle, and the school rule sends it up.",
+  "edge.small500": "Which is the smallest one? Tap one. Then tap the check mark.",
+  "edge.small500.why": "450 is in the middle, and the school rule sends it up to 500. 449 is nearer to 400.",
+  "edge.big600": "Which is the largest one? Tap one. Then tap the check mark.",
+  "edge.big600.why": "649 is 49 above 600, still nearer to 600. 650 is in the middle, and the school rule sends it up.",
+  "edge.small600": "Which is the smallest one? Tap one. Then tap the check mark.",
+  "edge.small600.why": "550 is in the middle, and the school rule sends it up to 600. 549 is nearer to 500.",
+  "edge.big700": "Which is the largest one? Tap one. Then tap the check mark.",
+  "edge.big700.why": "749 is 49 above 700, still nearer to 700. 750 is in the middle, and the school rule sends it up.",
+  "edge.small700": "Which is the smallest one? Tap one. Then tap the check mark.",
+  "edge.small700.why": "650 is in the middle, and the school rule sends it up to 700. 649 is nearer to 600.",
+  "edge.big800": "Which is the largest one? Tap one. Then tap the check mark.",
+  "edge.big800.why": "849 is 49 above 800, still nearer to 800. 850 is in the middle, and the school rule sends it up.",
+  "edge.small800": "Which is the smallest one? Tap one. Then tap the check mark.",
+  "edge.small800.why": "750 is in the middle, and the school rule sends it up to 800. 749 is nearer to 700.",
+  "edge.big900": "Which is the largest one? Tap one. Then tap the check mark.",
+  "edge.big900.why": "949 is 49 above 900, still nearer to 900. 950 is in the middle, and the school rule sends it up.",
+  "edge.small900": "Which is the smallest one? Tap one. Then tap the check mark.",
+  "edge.small900.why": "850 is in the middle, and the school rule sends it up to 900. 849 is nearer to 800."
+ }
+}

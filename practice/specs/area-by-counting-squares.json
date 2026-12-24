@@ -1,0 +1,687 @@
+{
+ "topic": "area-by-counting-squares",
+ "understand": {
+  "what": "area is how much flat surface a shape covers; on squared paper you count the squares inside",
+  "not": "sides of squares along the edge, and points where lines meet, are other things to count and give other numbers",
+  "rows": "count row by row; rows that are alike can be multiplied, rows that differ are added",
+  "unit": "say what you counted: 24 squares; with squares one centimeter wide it is 24 square centimeters"
+ },
+ "can": {
+  "rows": {
+   "claim": "produce",
+   "does": "finds how many squares a rectangle covers, row by row"
+  },
+  "uneven": {
+   "claim": "produce",
+   "does": "adds rows that are not alike"
+  },
+  "what": {
+   "claim": "explain",
+   "does": "tells from a wrong number what somebody counted"
+  },
+  "hidden": {
+   "claim": "transfer",
+   "does": "finds the number of squares when some cannot be seen"
+  },
+  "same": {
+   "claim": "explain",
+   "does": "sees that two shapes that look different can cover the same"
+  }
+ },
+ "errors": {
+  "goes-around-instead": {
+   "looks": "counts the way around, not the squares inside",
+   "suggests": "may mix up area and perimeter",
+   "next": "color every square inside while counting"
+  },
+  "adds-two-sides": {
+   "looks": "adds the longest row and the number of rows",
+   "suggests": "may count along two edges, not inside",
+   "next": "put a finger on every square inside"
+  },
+  "one-row-off": {
+   "looks": "one row or column too many or too few",
+   "suggests": "may lose track of the rows",
+   "next": "write the total so far at the end of each row"
+  },
+  "fills-the-gaps": {
+   "looks": "takes every row to be as long as the longest",
+   "suggests": "may multiply where the rows differ",
+   "next": "draw the rows and see where squares are missing"
+  },
+  "counts-the-rows": {
+   "looks": "gives the number of rows",
+   "suggests": "may count each row as one",
+   "next": "color one row and ask: how many squares is that?"
+  },
+  "leaves-a-row-out": {
+   "looks": "one row is missing from the sum",
+   "suggests": "may lose the place while adding",
+   "next": "cross off each row number as it is added"
+  },
+  "counts-a-row-twice": {
+   "looks": "one row too many",
+   "suggests": "may start again at the first row",
+   "next": "write the total so far behind each row"
+  },
+  "mixes-inside-and-edge": {
+   "looks": "takes squares inside for steps around, or the other way round",
+   "suggests": "may not tell area from the way around",
+   "next": "draw it, color the inside, then trace the edge with another color"
+  },
+  "mixes-edge-and-corners": {
+   "looks": "takes steps around for the points where lines meet",
+   "suggests": "may not have checked the number",
+   "next": "draw 1 row of 2 squares: 6 steps around and 6 points; then 2 rows of 2: 8 steps, 9 points"
+  },
+  "mixes-squares-and-corners": {
+   "looks": "takes squares for the points where lines meet",
+   "suggests": "may not have checked the number",
+   "next": "draw 1 row of 2 squares: 2 squares, 6 points"
+  }
+ },
+ "lines": {
+  "rows": "the shape is in one piece on squared paper; its rows are given from top to bottom; how many squares does it cover?",
+  "rows.r3552": "how many squares does the shape cover?",
+  "rows.r3552.why": "add the rows: 3 + 5 + 5 + 2 = 15; the rows are not all alike, so one row times the number of rows does not work",
+  "rows.r135": "how many squares does the shape cover?",
+  "rows.r135.why": "add the rows: 1 + 3 + 5 = 9; the rows are not all alike, so one row times the number of rows does not work",
+  "rows.r4411": "how many squares does the shape cover?",
+  "rows.r4411.why": "add the rows: 4 + 4 + 1 + 1 = 10; the rows are not all alike, so one row times the number of rows does not work",
+  "rows.r266": "how many squares does the shape cover?",
+  "rows.r266.why": "add the rows: 2 + 6 + 6 = 14; the rows are not all alike, so one row times the number of rows does not work",
+  "rows.r6222": "how many squares does the shape cover?",
+  "rows.r6222.why": "add the rows: 6 + 2 + 2 + 2 = 12; the rows are not all alike, so one row times the number of rows does not work",
+  "rows.r535": "how many squares does the shape cover?",
+  "rows.r535.why": "add the rows: 5 + 3 + 5 = 13; the rows are not all alike, so one row times the number of rows does not work",
+  "rows.r1234": "how many squares does the shape cover?",
+  "rows.r1234.why": "add the rows: 1 + 2 + 3 + 4 = 10; the rows are not all alike, so one row times the number of rows does not work",
+  "rows.r773": "how many squares does the shape cover?",
+  "rows.r773.why": "add the rows: 7 + 7 + 3 = 17; the rows are not all alike, so one row times the number of rows does not work",
+  "rows.r4664": "how many squares does the shape cover?",
+  "rows.r4664.why": "add the rows: 4 + 6 + 6 + 4 = 20; the rows are not all alike, so one row times the number of rows does not work",
+  "rows.r833": "how many squares does the shape cover?",
+  "rows.r833.why": "add the rows: 8 + 3 + 3 = 14; the rows are not all alike, so one row times the number of rows does not work",
+  "rows.r227": "how many squares does the shape cover?",
+  "rows.r227.why": "add the rows: 2 + 2 + 7 = 11; the rows are not all alike, so one row times the number of rows does not work",
+  "rows.r5551": "how many squares does the shape cover?",
+  "rows.r5551.why": "add the rows: 5 + 5 + 5 + 1 = 16; the rows are not all alike, so one row times the number of rows does not work",
+  "rows.r3113": "how many squares does the shape cover?",
+  "rows.r3113.why": "add the rows: 3 + 1 + 1 + 3 = 8; the rows are not all alike, so one row times the number of rows does not work",
+  "rows.r642": "how many squares does the shape cover?",
+  "rows.r642.why": "add the rows: 6 + 4 + 2 = 12; the rows are not all alike, so one row times the number of rows does not work",
+  "rows.r955": "how many squares does the shape cover?",
+  "rows.r955.why": "add the rows: 9 + 5 + 5 = 19; the rows are not all alike, so one row times the number of rows does not work",
+  "rows.r2442": "how many squares does the shape cover?",
+  "rows.r2442.why": "add the rows: 2 + 4 + 4 + 2 = 12; the rows are not all alike, so one row times the number of rows does not work",
+  "count": "what did Kim count?",
+  "count.in": "rows times squares in a row gives this number: these are the squares inside, the area",
+  "count.edge": "two long sides and two short sides together give this number: these are the steps around the edge, not the area",
+  "count.dots": "each way there is one more line than there are squares; lines times lines gives this number: these are the points where lines cross or meet, not the area"
+ },
+ "tasks": [
+  {
+   "id": "count-by-rows",
+   "can": "rows",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "rect",
+   "params": {
+    "asks": [
+     "area"
+    ],
+    "as": [
+     "grid"
+    ],
+    "side": [
+     4,
+     10
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "rows-that-differ",
+   "can": "uneven",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "rows",
+    "items": [
+     {
+      "id": "r3552",
+      "show": "Rows: 3, 5, 5, 2.",
+      "a": "15",
+      "no": {
+       "4": "counts-the-rows",
+       "13": "leaves-a-row-out"
+      }
+     },
+     {
+      "id": "r135",
+      "show": "Rows: 1, 3, 5.",
+      "a": "9",
+      "no": {
+       "3": "counts-the-rows",
+       "15": "fills-the-gaps"
+      }
+     },
+     {
+      "id": "r4411",
+      "show": "Rows: 4, 4, 1, 1.",
+      "a": "10",
+      "no": {
+       "14": "counts-a-row-twice",
+       "16": "fills-the-gaps"
+      }
+     },
+     {
+      "id": "r266",
+      "show": "Rows: 2, 6, 6.",
+      "a": "14",
+      "no": {
+       "3": "counts-the-rows",
+       "8": "leaves-a-row-out"
+      }
+     },
+     {
+      "id": "r6222",
+      "show": "Rows: 6, 2, 2, 2.",
+      "a": "12",
+      "no": {
+       "4": "counts-the-rows",
+       "24": "fills-the-gaps"
+      }
+     },
+     {
+      "id": "r535",
+      "show": "Rows: 5, 3, 5.",
+      "a": "13",
+      "no": {
+       "15": "fills-the-gaps",
+       "18": "counts-a-row-twice"
+      }
+     },
+     {
+      "id": "r1234",
+      "show": "Rows: 1, 2, 3, 4.",
+      "a": "10",
+      "no": {
+       "4": "counts-the-rows",
+       "6": "leaves-a-row-out"
+      }
+     },
+     {
+      "id": "r773",
+      "show": "Rows: 7, 7, 3.",
+      "a": "17",
+      "no": {
+       "3": "counts-the-rows",
+       "21": "fills-the-gaps"
+      }
+     },
+     {
+      "id": "r4664",
+      "show": "Rows: 4, 6, 6, 4.",
+      "a": "20",
+      "no": {
+       "4": "counts-the-rows",
+       "16": "leaves-a-row-out"
+      }
+     },
+     {
+      "id": "r833",
+      "show": "Rows: 8, 3, 3.",
+      "a": "14",
+      "no": {
+       "3": "counts-the-rows",
+       "11": "leaves-a-row-out"
+      }
+     },
+     {
+      "id": "r227",
+      "show": "Rows: 2, 2, 7.",
+      "a": "11",
+      "no": {
+       "3": "counts-the-rows",
+       "21": "fills-the-gaps"
+      }
+     },
+     {
+      "id": "r5551",
+      "show": "Rows: 5, 5, 5, 1.",
+      "a": "16",
+      "no": {
+       "20": "fills-the-gaps",
+       "21": "counts-a-row-twice"
+      }
+     },
+     {
+      "id": "r3113",
+      "show": "Rows: 3, 1, 1, 3.",
+      "a": "8",
+      "no": {
+       "4": "counts-the-rows",
+       "5": "leaves-a-row-out"
+      }
+     },
+     {
+      "id": "r642",
+      "show": "Rows: 6, 4, 2.",
+      "a": "12",
+      "no": {
+       "3": "counts-the-rows",
+       "18": "fills-the-gaps"
+      }
+     },
+     {
+      "id": "r955",
+      "show": "Rows: 9, 5, 5.",
+      "a": "19",
+      "no": {
+       "27": "fills-the-gaps",
+       "28": "counts-a-row-twice"
+      }
+     },
+     {
+      "id": "r2442",
+      "show": "Rows: 2, 4, 4, 2.",
+      "a": "12",
+      "no": {
+       "4": "counts-the-rows",
+       "10": "leaves-a-row-out"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "what-did-kim-count",
+   "can": "what",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "count",
+    "groups": {
+     "in": "the squares inside",
+     "edge": "the steps around the edge",
+     "dots": "the points where lines meet"
+    },
+    "items": [
+     {
+      "t": "2 rows of 3 squares. Kim says 6.",
+      "g": "in",
+      "e": {
+       "edge": "mixes-inside-and-edge",
+       "dots": "mixes-squares-and-corners"
+      }
+     },
+     {
+      "t": "2 rows of 3 squares. Kim says 10.",
+      "g": "edge",
+      "e": {
+       "in": "mixes-inside-and-edge",
+       "dots": "mixes-edge-and-corners"
+      }
+     },
+     {
+      "t": "2 rows of 3 squares. Kim says 12.",
+      "g": "dots",
+      "e": {
+       "in": "mixes-squares-and-corners",
+       "edge": "mixes-edge-and-corners"
+      }
+     },
+     {
+      "t": "2 rows of 5 squares. Kim says 10.",
+      "g": "in",
+      "e": {
+       "edge": "mixes-inside-and-edge",
+       "dots": "mixes-squares-and-corners"
+      }
+     },
+     {
+      "t": "2 rows of 5 squares. Kim says 14.",
+      "g": "edge",
+      "e": {
+       "in": "mixes-inside-and-edge",
+       "dots": "mixes-edge-and-corners"
+      }
+     },
+     {
+      "t": "2 rows of 5 squares. Kim says 18.",
+      "g": "dots",
+      "e": {
+       "in": "mixes-squares-and-corners",
+       "edge": "mixes-edge-and-corners"
+      }
+     },
+     {
+      "t": "2 rows of 6 squares. Kim says 12.",
+      "g": "in",
+      "e": {
+       "edge": "mixes-inside-and-edge",
+       "dots": "mixes-squares-and-corners"
+      }
+     },
+     {
+      "t": "2 rows of 6 squares. Kim says 16.",
+      "g": "edge",
+      "e": {
+       "in": "mixes-inside-and-edge",
+       "dots": "mixes-edge-and-corners"
+      }
+     },
+     {
+      "t": "2 rows of 6 squares. Kim says 21.",
+      "g": "dots",
+      "e": {
+       "in": "mixes-squares-and-corners",
+       "edge": "mixes-edge-and-corners"
+      }
+     },
+     {
+      "t": "3 rows of 4 squares. Kim says 12.",
+      "g": "in",
+      "e": {
+       "edge": "mixes-inside-and-edge",
+       "dots": "mixes-squares-and-corners"
+      }
+     },
+     {
+      "t": "3 rows of 4 squares. Kim says 14.",
+      "g": "edge",
+      "e": {
+       "in": "mixes-inside-and-edge",
+       "dots": "mixes-edge-and-corners"
+      }
+     },
+     {
+      "t": "3 rows of 4 squares. Kim says 20.",
+      "g": "dots",
+      "e": {
+       "in": "mixes-squares-and-corners",
+       "edge": "mixes-edge-and-corners"
+      }
+     },
+     {
+      "t": "3 rows of 5 squares. Kim says 15.",
+      "g": "in",
+      "e": {
+       "edge": "mixes-inside-and-edge",
+       "dots": "mixes-squares-and-corners"
+      }
+     },
+     {
+      "t": "3 rows of 5 squares. Kim says 16.",
+      "g": "edge",
+      "e": {
+       "in": "mixes-inside-and-edge",
+       "dots": "mixes-edge-and-corners"
+      }
+     },
+     {
+      "t": "3 rows of 5 squares. Kim says 24.",
+      "g": "dots",
+      "e": {
+       "in": "mixes-squares-and-corners",
+       "edge": "mixes-edge-and-corners"
+      }
+     },
+     {
+      "t": "4 rows of 5 squares. Kim says 20.",
+      "g": "in",
+      "e": {
+       "edge": "mixes-inside-and-edge",
+       "dots": "mixes-squares-and-corners"
+      }
+     },
+     {
+      "t": "4 rows of 5 squares. Kim says 18.",
+      "g": "edge",
+      "e": {
+       "in": "mixes-inside-and-edge",
+       "dots": "mixes-edge-and-corners"
+      }
+     },
+     {
+      "t": "4 rows of 5 squares. Kim says 30.",
+      "g": "dots",
+      "e": {
+       "in": "mixes-squares-and-corners",
+       "edge": "mixes-edge-and-corners"
+      }
+     },
+     {
+      "t": "5 rows of 6 squares. Kim says 30.",
+      "g": "in",
+      "e": {
+       "edge": "mixes-inside-and-edge",
+       "dots": "mixes-squares-and-corners"
+      }
+     },
+     {
+      "t": "5 rows of 6 squares. Kim says 22.",
+      "g": "edge",
+      "e": {
+       "in": "mixes-inside-and-edge",
+       "dots": "mixes-edge-and-corners"
+      }
+     },
+     {
+      "t": "5 rows of 6 squares. Kim says 42.",
+      "g": "dots",
+      "e": {
+       "in": "mixes-squares-and-corners",
+       "edge": "mixes-edge-and-corners"
+      }
+     },
+     {
+      "t": "4 rows of 7 squares. Kim says 28.",
+      "g": "in",
+      "e": {
+       "edge": "mixes-inside-and-edge",
+       "dots": "mixes-squares-and-corners"
+      }
+     },
+     {
+      "t": "4 rows of 7 squares. Kim says 22.",
+      "g": "edge",
+      "e": {
+       "in": "mixes-inside-and-edge",
+       "dots": "mixes-edge-and-corners"
+      }
+     },
+     {
+      "t": "4 rows of 7 squares. Kim says 40.",
+      "g": "dots",
+      "e": {
+       "in": "mixes-squares-and-corners",
+       "edge": "mixes-edge-and-corners"
+      }
+     },
+     {
+      "t": "2 rows of 7 squares. Kim says 14.",
+      "g": "in",
+      "e": {
+       "edge": "mixes-inside-and-edge",
+       "dots": "mixes-squares-and-corners"
+      }
+     },
+     {
+      "t": "2 rows of 7 squares. Kim says 18.",
+      "g": "edge",
+      "e": {
+       "in": "mixes-inside-and-edge",
+       "dots": "mixes-edge-and-corners"
+      }
+     },
+     {
+      "t": "2 rows of 7 squares. Kim says 24.",
+      "g": "dots",
+      "e": {
+       "in": "mixes-squares-and-corners",
+       "edge": "mixes-edge-and-corners"
+      }
+     },
+     {
+      "t": "3 rows of 7 squares. Kim says 21.",
+      "g": "in",
+      "e": {
+       "edge": "mixes-inside-and-edge",
+       "dots": "mixes-squares-and-corners"
+      }
+     },
+     {
+      "t": "3 rows of 7 squares. Kim says 20.",
+      "g": "edge",
+      "e": {
+       "in": "mixes-inside-and-edge",
+       "dots": "mixes-edge-and-corners"
+      }
+     },
+     {
+      "t": "3 rows of 7 squares. Kim says 32.",
+      "g": "dots",
+      "e": {
+       "in": "mixes-squares-and-corners",
+       "edge": "mixes-edge-and-corners"
+      }
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "some-squares-are-covered",
+   "can": "hidden",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": "4 squares high and 6 squares wide",
+      "n": "over the middle, so that all four edges can still be seen",
+      "a": "4 rows of 6: 24 squares",
+      "z": "10, or 9"
+     },
+     {
+      "r": "5 squares high and 7 squares wide",
+      "n": "over one corner, so that one whole row and one whole column can still be seen",
+      "a": "5 rows of 7: 35 squares",
+      "z": "12, or 11"
+     },
+     {
+      "r": "6 squares high and 8 squares wide",
+      "n": "over most of it, so that only the top row and the left column can be seen",
+      "a": "6 rows of 8: 48 squares",
+      "z": "14, or 13"
+     }
+    ]
+   },
+   "materials": "squared paper | pencil | a piece of plain paper as a cover",
+   "setup": "draw a rectangle on the squared paper: {r} | lay the plain paper {n}",
+   "ask": "say: a paper has fallen on my rectangle | ask: how many squares does the whole rectangle cover, the hidden ones too? how do you know without looking? | then lift the paper and check | answer: {a}",
+   "watch": [
+    {
+     "see": "counts only the squares in sight",
+     "means": "may take area for what can be seen",
+     "next": "ask: are there squares under the paper? how many are in this row, from edge to edge?"
+    },
+    {
+     "see": "counts one row and the number of rows",
+     "means": "may see that all rows of a rectangle are alike",
+     "next": "ask: would that work if the shape had a bite taken out of it?"
+    },
+    {
+     "see": "draws the missing lines on the cover and counts",
+     "means": "a good way; may not need it later",
+     "next": "ask: is there a faster way, now that you see the rows?"
+    },
+    {
+     "see": "adds the row and the column and says {z}",
+     "means": "may add the two edges: that is not the area",
+     "next": "color one full row, then the next, and count the rows"
+    }
+   ],
+   "safety": "points of pencils away from faces"
+  },
+  {
+   "id": "which-letter-covers-more",
+   "can": "same",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "L and T",
+      "d": "L: 1, 1, 1, 1, 3 squares, all from the left edge | T: 3 squares, then 1, 1, 1, 1 in the middle",
+      "a": "both cover 7"
+     },
+     {
+      "l": "H and O",
+      "d": "H: 2, 2, 3, 2, 2, with the gap in the middle | O: 3, 2, 2, 2, 3, with the gap in the middle",
+      "a": "H covers 11, O covers 12"
+     },
+     {
+      "l": "C and P",
+      "d": "C: 3, 1, 1, 1, 3, single squares at the left | P: 3, 2, 3, 1, 1, the 2 with a gap in the middle and the single squares at the left",
+      "a": "C covers 9, P covers 10"
+     }
+    ]
+   },
+   "materials": "squared paper | two colors",
+   "setup": "draw two block letters, each 3 squares wide and 5 high: {l} | rows from top to bottom: {d}",
+   "ask": "ask before counting: which letter covers more paper, or is it the same? | then count and compare | ask: how did you count so that no square was missed? | answer: {a} | then your child draws a letter of their own, 3 wide and 5 high, and finds its area",
+   "watch": [
+    {
+     "see": "says 15 for both",
+     "means": "may multiply 3 by 5, as if there were no gaps",
+     "next": "ask: is this white square part of the letter?"
+    },
+    {
+     "see": "counts a square twice or skips one",
+     "means": "may have no order",
+     "next": "mark each square with a dot, row by row"
+    },
+    {
+     "see": "counts the steps along the edge",
+     "means": "may mix up area and the way around",
+     "next": "ask: which of these squares would you color?"
+    },
+    {
+     "see": "says the bigger-looking one covers more and counts afterward",
+     "means": "a fair guess; the count decides",
+     "next": "ask: what made it look bigger?"
+    }
+   ],
+   "safety": "points of pencils away from faces"
+  }
+ ],
+ "left_out": {
+  "why squares and not circles; half squares": "area-by-unit-squares-3rd",
+  "slanted and curved shapes": "area-of-irregular-shapes-3rd",
+  "length times width": "area-of-rectangles-3rd"
+ },
+ "sources": [
+  "https://www.open.edu/openlearncreate/mod/oucontent/view.php?id=57309&section=3",
+  "https://www.cpalms.org/PreviewStandard/Export/15335 (summary only)"
+ ]
+}

@@ -1,0 +1,551 @@
+{
+ "topic": "verb-tense",
+ "understand": {
+  "tense": "the form of the verb helps to place something in time: she sings, she sang, she will sing",
+  "three": "school counts past, present and future; many language experts count only two, since English has no ending for the future and uses will, going to or the present: the bus leaves tomorrow",
+  "not": "form and time are not the same: look at the whole sentence",
+  "aspect": "the verb also shows how you look at it: going on (she was singing), or done before another moment (she had sung) or up to now (she has sung)",
+  "before": "had tells which of two past things came first: when I came, the bus had left",
+  "has": "has or have ties what happened to now; with a finished time such as yesterday school English uses the simple past",
+  "ate": "I already ate is common in America; I have already eaten is usual in Britain and also said in America; both are right",
+  "jump": "changing the time in a story needs a reason"
+ },
+ "can": {
+  "time": {
+   "claim": "recognize",
+   "does": "tells which time a sentence is about, whatever the form"
+  },
+  "order": {
+   "claim": "recognize",
+   "does": "tells from the verb what came first, what goes on and what is done"
+  },
+  "line": {
+   "claim": "explain",
+   "does": "places events on a line and says them"
+  },
+  "mime": {
+   "claim": "produce",
+   "does": "tells one act before, during and after"
+  },
+  "jump": {
+   "claim": "transfer",
+   "does": "finds a jump in time and judges if it has a reason"
+  }
+ },
+ "errors": {
+  "helper-means-past": {
+   "looks": "takes is or are going to for the past, or was ...ing for now",
+   "suggests": "may look at one word only",
+   "next": "read all the verb words together"
+  },
+  "no-ending-so-now": {
+   "looks": "takes put or cut for now",
+   "suggests": "these verbs look the same in the past",
+   "next": "look for yesterday; with she and now it would be she puts"
+  },
+  "form-is-time": {
+   "looks": "goes by the form: leaves is now, are coming is now",
+   "suggests": "has learned: present form, present time",
+   "next": "look for tomorrow, on Friday, next week: what do they tell?"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "do two together and say the reason aloud each time"
+  },
+  "told-in-order": {
+   "looks": "takes what is told first for what happened first",
+   "suggests": "often true, not with had",
+   "next": "ask: which one has had?"
+  },
+  "both-at-once": {
+   "looks": "takes them to be at the same moment",
+   "suggests": "may read past had, or past the time word",
+   "next": "play it with two toys: who is there first?"
+  },
+  "finished-or-going-on": {
+   "looks": "mixes what is done with what goes on",
+   "suggests": "may look at the verb and not at its helpers",
+   "next": "say: is she still at it?"
+  },
+  "just-now-or-always": {
+   "looks": "takes a habit for something that happens at this moment",
+   "suggests": "the present form does both jobs",
+   "next": "ask: is she doing it while I speak?"
+  },
+  "later-one-first": {
+   "looks": "takes the later thing for the first",
+   "suggests": "may read past had, before or was ...ing",
+   "next": "play it with two toys: which one is there already?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "before-now-after",
+   "can": "time",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "time",
+    "groups": {
+     "b": "before now",
+     "n": "now, or all the time",
+     "a": "after now"
+    },
+    "items": [
+     {
+      "t": "We ate early.",
+      "g": "b"
+     },
+     {
+      "t": "She was singing when I called.",
+      "g": "b",
+      "e": {
+       "n": "helper-means-past"
+      }
+     },
+     {
+      "t": "He put his cup down and left.",
+      "g": "b",
+      "e": {
+       "n": "no-ending-so-now"
+      }
+     },
+     {
+      "t": "You cut your hair last night.",
+      "g": "b",
+      "e": {
+       "n": "no-ending-so-now"
+      }
+     },
+     {
+      "t": "Omar found a coin.",
+      "g": "b"
+     },
+     {
+      "t": "They had gone home.",
+      "g": "b"
+     },
+     {
+      "t": "We were going to school when it rained.",
+      "g": "b",
+      "e": {
+       "a": "helper-means-past"
+      }
+     },
+     {
+      "t": "Yesterday I hit a ball over the fence.",
+      "g": "b",
+      "e": {
+       "n": "no-ending-so-now"
+      }
+     },
+     {
+      "t": "It is raining.",
+      "g": "n"
+     },
+     {
+      "t": "Cats sleep a lot.",
+      "g": "n"
+     },
+     {
+      "t": "She knows the way.",
+      "g": "n"
+     },
+     {
+      "t": "The soup smells good.",
+      "g": "n"
+     },
+     {
+      "t": "We live by the sea.",
+      "g": "n"
+     },
+     {
+      "t": "They are singing right now.",
+      "g": "n"
+     },
+     {
+      "t": "He puts milk in his tea every day.",
+      "g": "n"
+     },
+     {
+      "t": "My feet are cold.",
+      "g": "n"
+     },
+     {
+      "t": "It will rain.",
+      "g": "a"
+     },
+     {
+      "t": "The bus leaves tomorrow.",
+      "g": "a",
+      "e": {
+       "n": "form-is-time"
+      }
+     },
+     {
+      "t": "We are leaving next Friday.",
+      "g": "a",
+      "e": {
+       "n": "form-is-time"
+      }
+     },
+     {
+      "t": "She is going to call you tonight.",
+      "g": "a",
+      "e": {
+       "n": "form-is-time",
+       "b": "helper-means-past"
+      }
+     },
+     {
+      "t": "The shop opens again next week.",
+      "g": "a",
+      "e": {
+       "n": "form-is-time"
+      }
+     },
+     {
+      "t": "They are coming tomorrow.",
+      "g": "a",
+      "e": {
+       "n": "form-is-time"
+      }
+     },
+     {
+      "t": "We will have eaten by then.",
+      "g": "a",
+      "e": {
+       "b": "helper-means-past"
+      }
+     },
+     {
+      "t": "My class starts next month.",
+      "g": "a",
+      "e": {
+       "n": "form-is-time"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-the-verb-tell",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "verb",
+    "items": [
+     {
+      "id": "bus",
+      "show": "When I came to the stop, the bus had left.",
+      "a": "the bus drove off",
+      "no": {
+       "I came": "told-in-order",
+       "both at once": "both-at-once"
+      }
+     },
+     {
+      "id": "pizza",
+      "show": "I had fallen asleep before the pizza came.",
+      "a": "I fell asleep",
+      "no": {
+       "the pizza came": "later-one-first",
+       "both at once": "both-at-once"
+      }
+     },
+     {
+      "id": "phone",
+      "show": "I was reading when the phone rang.",
+      "a": "the reading",
+      "no": {
+       "the ringing": "later-one-first",
+       "neither": "both-at-once"
+      }
+     },
+     {
+      "id": "key",
+      "show": "The door was open, for somebody had forgotten to lock it.",
+      "a": "somebody forgot to lock it",
+      "no": {
+       "the door was open": "told-in-order",
+       "both at once": "both-at-once"
+      }
+     },
+     {
+      "id": "lived",
+      "show": "Omar has lived here for two years.",
+      "a": "still here",
+      "no": {
+       "not here": "finished-or-going-on",
+       "here from next year": "finished-or-going-on"
+      }
+     },
+     {
+      "id": "tea",
+      "show": "Rosa drinks tea in the morning.",
+      "a": "what she usually does",
+      "no": {
+       "what she is doing right now": "just-now-or-always",
+       "what she did once": "just-now-or-always"
+      }
+     },
+     {
+      "id": "drinking",
+      "show": "Be quiet, please. Rosa is drawing.",
+      "a": "what she is doing now",
+      "no": {
+       "what she does every day": "just-now-or-always",
+       "what she did before": "finished-or-going-on"
+      }
+     },
+     {
+      "id": "noon",
+      "show": "By noon we will have eaten.",
+      "a": "we are done with lunch",
+      "no": {
+       "we are just sitting down to it": "finished-or-going-on",
+       "we begin": "finished-or-going-on"
+      }
+     },
+     {
+      "id": "fence",
+      "show": "Dad was painting the fence when it began to rain.",
+      "a": "it was not finished yet",
+      "no": {
+       "it was finished": "finished-or-going-on",
+       "he had not begun": "finished-or-going-on"
+      }
+     },
+     {
+      "id": "cake",
+      "show": "When we came in, they had eaten the cake.",
+      "a": "no cake",
+      "no": {
+       "people who were eating cake": "finished-or-going-on",
+       "a whole cake on the table": "finished-or-going-on"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "tell-the-same-act",
+   "can": "mime",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "eat an apple",
+      "b": "she is going to eat; she will eat",
+      "n": "she is eating",
+      "a": "she has eaten; she ate an apple"
+     },
+     {
+      "m": "put on a hat",
+      "b": "he is going to put on a hat",
+      "n": "he is putting it on",
+      "a": "he has put it on; he put it on"
+     },
+     {
+      "m": "write a letter",
+      "b": "they are going to write",
+      "n": "they are writing",
+      "a": "they have written a letter; they wrote it"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "mime slowly, and stop at three places: just before, in the middle, just after: {m}",
+   "ask": "child is the reporter and tells at each stop what is going on, in a whole sentence | use any pronoun you like for the one who mimes | just before: {b} | in the middle: {n} | just after: {a} | then child mimes and you report, once too late",
+   "watch": [
+    {
+     "see": "changes the verb at each stop",
+     "means": "may tie the form to the moment",
+     "next": "ask: and tomorrow, how will you tell it?"
+    },
+    {
+     "see": "says she eat at each stop",
+     "means": "another language, or home speech, may do it with other words",
+     "next": "ask: how do we know when? then say it back"
+    },
+    {
+     "see": "says eated or putted",
+     "means": "uses the main rule, a sound guess",
+     "next": "say it back: ate, put"
+    },
+    {
+     "see": "uses ate and has eaten for the same",
+     "means": "just after, both fit; Americans often say ate",
+     "next": "ask: and if it was last week? then ate"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "pegs-on-a-line",
+   "can": "line",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "I came home",
+      "b": "my sister baked a cake",
+      "o": "the cake first",
+      "ex": "when I came home, my sister had baked a cake"
+     },
+     {
+      "a": "we found the tent",
+      "b": "the wind blew it into a tree",
+      "o": "the wind first",
+      "ex": "when we found the tent, the wind had blown it into a tree"
+     },
+     {
+      "a": "the guests came",
+      "b": "we were cooking",
+      "o": "the cooking went on around it",
+      "ex": "when the guests came, we were cooking"
+     }
+    ]
+   },
+   "materials": "paper with a line drawn on it, two slips of paper",
+   "setup": "write each on a slip: {a} | {b}",
+   "ask": "say how it was: {o} | child lays the slips on the line, left is earlier; what goes on for a while gets a long strip | then child says it in one sentence that begins as the story does: when ... | for example: {ex} | ask: which word tells what came first? | then turn the order round: how does the sentence change?",
+   "watch": [
+    {
+     "see": "uses had for the earlier one, and not for all",
+     "means": "may see what had is for",
+     "next": "ask: when is had not needed? when you tell it in order"
+    },
+    {
+     "see": "tells it in order: my sister baked a cake, and then I came home",
+     "means": "right and clear",
+     "next": "ask: and if the story starts with you at the door?"
+    },
+    {
+     "see": "leaves had out",
+     "means": "in talk that is common, and often clear",
+     "next": "ask: could somebody think that she baked after I came?"
+    },
+    {
+     "see": "lays the line from right to left",
+     "means": "some people write and read that way",
+     "next": "put a mark at now, and go on"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "why-did-the-time-jump",
+   "can": "jump",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "We walked into the cave. It was dark. Suddenly a bat flies at us, and we ran.",
+      "v": "flies is a jump; with no reason it should be flew"
+     },
+     {
+      "t": "My aunt lives in Peru. She moved there when she was ten.",
+      "v": "a good jump: she still lives there, and the move is over"
+     },
+     {
+      "t": "We climbed the hill. The rain had washed the path away, so we went back.",
+      "v": "a good jump: had washed was earlier"
+     },
+     {
+      "t": "I learned that whales breathe air. I was amazed.",
+      "v": "a good jump: it is still true that whales breathe air"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write or read aloud: {t}",
+   "ask": "child marks where the time of the verb changes | ask: does the change have a reason? | one view: {v} | mend it only if it needs it | ask: what would happen if you made them all the same?",
+   "watch": [
+    {
+     "see": "asks for the reason before mending",
+     "means": "may see that not each jump is a mistake",
+     "next": "look for a jump in a story book"
+    },
+    {
+     "see": "makes all verbs past",
+     "means": "has learned: stay in one time",
+     "next": "read the one about the whales: do they breathe no more?"
+    },
+    {
+     "see": "likes the bat in the present form",
+     "means": "some tellers do that on purpose, to bring it close",
+     "next": "ask: would you then tell the next lines like that too?"
+    },
+    {
+     "see": "finds no change",
+     "means": "the verbs may be hard to see",
+     "next": "ring all the verbs first"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "ate or have eaten as right or wrong": "differs between America and Britain",
+  "names such as past perfect progressive": "the use comes first"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/English_verbs",
+  "https://en.wikipedia.org/wiki/Uses_of_English_verb_forms",
+  "https://en.wikipedia.org/wiki/Future_tense"
+ ],
+ "lines": {
+  "time": "which time does the sentence tell about?",
+  "time.b": "it is over, or was going on before now",
+  "time.n": "it is true or going on as somebody says it",
+  "time.a": "it has not happened yet; the time word or will tells it, not always the form of the verb",
+  "verb.bus": "what came first?",
+  "verb.bus.why": "had left: that was over before I came",
+  "verb.pizza": "what came first?",
+  "verb.pizza.why": "had fallen asleep: that happened earlier, and before says so too",
+  "verb.phone": "what began first?",
+  "verb.phone.why": "was reading: it was going on already when the phone rang",
+  "verb.key": "what came first?",
+  "verb.key.why": "had forgotten: that came before we saw the open door",
+  "verb.lived": "where does Omar live now?",
+  "verb.lived.why": "has lived with for: it began two years ago and still goes on",
+  "verb.tea": "what does it tell?",
+  "verb.tea.why": "drinks tells of a habit; for this moment say: she is drinking",
+  "verb.drinking": "what does it tell?",
+  "verb.drinking.why": "is drawing: it goes on at this moment",
+  "verb.noon": "what will be true at noon?",
+  "verb.noon.why": "will have eaten: over before noon",
+  "verb.fence": "what do we know about the fence?",
+  "verb.fence.why": "was painting: he was still at it when the rain came",
+  "verb.cake": "what did we find?",
+  "verb.cake.why": "had eaten the cake: that was over before we came in"
+ }
+}

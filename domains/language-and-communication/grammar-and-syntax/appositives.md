@@ -18,60 +18,81 @@ status: validated
 # Appositives
 
 ## Core Idea
-An appositive is a noun or noun phrase placed next to another noun to rename, identify, or describe it (My neighbor, a retired firefighter, grows tomatoes). Appositives allow writers to embed additional information into a sentence without creating a separate clause. Nonessential appositives are set off by commas because the sentence is complete without them; essential appositives receive no commas because they are necessary to identify the noun (The poet Langston Hughes wrote about the American dream).
+An appositive is a noun phrase set right beside another one, and both name the same person or thing: My neighbor, a retired cook, grows tomatoes. To test it, put *is* between them: My neighbor is a retired cook. If the reader already knows who is meant, the added part is extra and stands between two commas. If the reader needs it to know which one, it has no commas: the poet Langston Hughes.
 
 ## How It's Best Learned
-Start by combining pairs of short sentences into one sentence using an appositive. Then practice deciding whether each appositive is essential or nonessential by testing whether the sentence still clearly identifies its subject without the appositive.
+1. Take two short sentences: Duck leaks. Duck is our old boat.
+2. Make one sentence of them: Duck, our old boat, leaks.
+3. Test it. Put *is* between the two: Duck is our old boat.
+4. Cover the added part with a strip of paper and read what is left. If it is still clear who is meant, use two commas. If it is not clear, use no commas.
+5. Try this on: The planet Mars looks red.
+6. Look for an appositive in a book.
+
+If you are stuck, say the sentence aloud. For an extra part, your voice stops a little before it and after it.
 
 ## Common Misconceptions
-- Not all appositives need commas — essential appositives that narrow the identity of the noun they rename are unpunctuated.
-- Appositives are not the same as adjective clauses; they rename the noun rather than modifying it with a subject-verb structure.
+- You put one comma. An extra part needs two, one on each side, unless it ends or begins the sentence.
+- You put commas around every appositive. *The planet Mars* has none, since the name tells which planet.
+- You call *who used to cook* an appositive. It has its own verb, so it is another kind of part.
+- You set the part beside the wrong name. *Ana met my aunt, a pilot* says that the aunt is the pilot.
 
 ## Questions
 
 ```yaml
-- question: "Which sentence uses commas correctly with its appositive?"
+- question: "You have one sister, and she is a doctor. Which sentence is right in school writing?"
   type: multiple-choice
   options:
-    - "My sister a doctor just published her first book."
-    - "My sister, a doctor, just published her first book."
-    - "The novelist, Toni Morrison, wrote Beloved."
-    - "A doctor, my sister just published her first book."
+    - "My sister a doctor wrote a book."
+    - "My sister, a doctor, wrote a book."
+    - "My sister, a doctor wrote a book."
+    - "My sister a doctor, wrote a book."
   answer: 1
-  explanation: "Option B is correct. 'A doctor' is a nonessential appositive — the sentence already clearly identifies the subject ('my sister'), so the appositive adds bonus information and is set off by commas. Option C is wrong: 'Toni Morrison' is essential (there are many novelists), so it gets no commas. Options A and D have structural problems with punctuation or placement."
+  explanation: "A doctor is extra, because my sister is clear without it. So it stands between two commas."
 
-- question: "A student writes: 'The planet, Mars, is the fourth from the sun.' Is the comma use correct?"
+- question: "Why has The planet Mars looks red no commas?"
   type: multiple-choice
   options:
-    - "Yes — 'Mars' is extra information since there is only one planet under discussion"
-    - "No — 'Mars' is essential to identify which planet; the correct form is 'The planet Mars is the fourth from the sun' with no commas"
-    - "Yes — all appositive phrases always require commas"
-    - "No — the entire sentence should be rewritten as two separate sentences"
-  answer: 1
-  explanation: "'The planet' is too vague to identify anything specific — there are eight planets. The name 'Mars' is essential to tell us which planet, so it receives no commas: 'The planet Mars is the fourth from the sun.' Adding commas implies the sentence is already specific ('my planet, Earth, …' could work if context made the referent clear), but 'the planet' without further context requires the essential appositive to complete its meaning."
+    - "since we need Mars to know which planet"
+    - "since the names of planets never take commas"
+    - "since the name Mars is short"
+    - "since it stands near the start"
+  answer: 0
+  explanation: "Lift out Mars and we ask: which planet? What we need has no commas."
 
-- question: "Removing a nonessential appositive from a sentence leaves the sentence still clearly identifying its subject — and this is exactly the test for whether commas are needed."
-  type: true-false
-  answer: true
-  explanation: "The essential/nonessential test works by mentally deleting the appositive and checking whether the remaining sentence still points clearly to the right person or thing. If yes — commas go in (it's nonessential). If no, because the sentence becomes too vague — no commas (it's essential). This test is reliable and applies to every appositive."
-
-- question: "All appositives must be set off by commas."
+- question: "In Ana met my aunt, a pilot, it is Ana who flies."
   type: true-false
   answer: false
-  explanation: "Essential appositives — those necessary to identify the noun — receive no commas. 'The poet Langston Hughes wrote about the American dream' needs the name to specify which poet; adding commas would misrepresent the name as optional, bonus information. Commas signal 'you could remove this and the sentence still works,' which is false for essential appositives."
+  explanation: "A pilot stands beside my aunt, so the aunt flies."
 
-- question: "How do you decide whether an appositive needs commas? Describe the test and explain why it works."
+- question: "In After lunch, my sister slept, the words my sister are an appositive."
+  type: true-false
+  answer: false
+  explanation: "Lunch and my sister are not the same. Put is between them: Lunch is my sister makes no sense."
+
+- question: "How can you find out if an added name or part needs two commas?"
   type: short-answer
-  answer: "Mentally remove the appositive from the sentence and ask: does the sentence still clearly identify its subject? If yes, the appositive is nonessential — add commas. If the sentence becomes too vague (you can no longer tell which person or thing is meant), the appositive is essential — use no commas. The test works because commas signal removable, bonus information. An essential appositive is not removable without losing the sentence's specific meaning."
-  explanation: "The comma rule for appositives reflects a deeper grammatical principle: commas around embedded phrases signal that the phrase is parenthetical (optional). If the phrase is actually necessary for the sentence to make a specific claim, treating it as parenthetical misrepresents its role and can confuse the reader."
+  answer: "Cover it and read the rest. If we still know who or what is meant, it is extra and needs two commas. If we ask which one, it needs none."
+  explanation: "In My aunt, a pilot, brought a hat, the rest is still clear. In The word banana has six letters, we would ask: which word?"
 ```
 
 ## Explainer
 
-An **appositive** is a noun or noun phrase placed directly beside another noun to rename or identify it. You already know that a **noun phrase** is a group of words built around a noun — an appositive is simply a second noun phrase that slots in right next to the first one, providing more information about the same person, place, or thing. In "My neighbor, a retired firefighter, grows tomatoes," the phrase *a retired firefighter* renames *my neighbor*. The two noun phrases refer to the same individual; the appositive just tells us more about who that neighbor is.
+Tariq fixes clocks. Tariq is our neighbor. These are two sentences about one person.
 
-The most important skill with appositives is deciding whether to use commas. The rule turns on whether the appositive is **essential** or **nonessential** to the sentence's meaning. A nonessential appositive adds information that is useful but not required to identify the noun — the sentence is already specific enough without it. In "My neighbor, a retired firefighter, grows tomatoes," we already know who we're talking about (my neighbor), so the appositive is extra information, set off by commas. An essential appositive, by contrast, is *necessary* to identify which particular person or thing you mean. In "The poet Langston Hughes wrote about the American dream," there are many poets — the name *Langston Hughes* is essential to tell us which one. Remove it and the sentence loses its specific referent. Essential appositives get no commas.
+You can join them: Tariq, our neighbor, fixes clocks.
 
-A useful test: mentally remove the appositive and ask whether the sentence still clearly identifies its subject. If yes — commas go in. If no, because the remaining sentence is too vague — no commas. "The actor won the award" says nothing about which actor; "The actor Robin Williams won the award" needs the name to be meaningful. But "My sister, a dentist, just moved to Portland" clearly identifies my sister (I only have one, or context makes her obvious), so the appositive is nonessential and gets commas.
+The words *our neighbor* are an **appositive**. An appositive is a noun phrase set right beside another noun phrase, and both name the same person or thing.
 
-Appositives are a powerful sentence-combining tool. Rather than writing two short sentences — "Toni Morrison wrote *Beloved*. She was a Nobel laureate." — you can merge them elegantly: "Toni Morrison, a Nobel laureate, wrote *Beloved*." This keeps the information dense without adding a new clause. The appositive is leaner than a relative clause ("who was a Nobel laureate") while doing nearly the same informational work. With practice, you'll find yourself reaching for appositives whenever you want to add identity or background information without breaking the sentence's forward momentum.
+Test it with *is*. Put it between the two: Tariq is our neighbor. It works, so they are the same one.
+
+Now look at this: After lunch, my sister slept. Lunch is not my sister, so there is no appositive here.
+
+Look at this too: My neighbor, who used to cook, grows tomatoes. The part *who used to cook* has its own verb, so it is not an appositive either.
+
+The commas in *Tariq, our neighbor, fixes clocks* are like two handles. You can lift the part out: Tariq fixes clocks. At the end of a sentence, one comma does it: We met Dr. Lin, the new dentist.
+
+Some appositives take no commas. In *The planet Mars looks red*, lift out *Mars* and we ask, which planet? So *Mars* stays, and it has no commas.
+
+By the school rule, the commas even count for you. *My brother, Nathan, plays chess* means one brother. *My brother Nathan plays chess* means there are more brothers. Some writers leave the commas out beside short names, so do not count somebody's brothers by it.
+
+An appositive can also stand first: A quick little dog, Skip won the race.

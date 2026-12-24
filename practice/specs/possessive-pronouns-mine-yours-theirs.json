@@ -1,0 +1,556 @@
+{
+ "topic": "possessive-pronouns-mine-yours-theirs",
+ "understand": {
+  "two": "before a noun: my, your, her, our, their; alone: mine, yours, hers, ours, theirs; his does both",
+  "stands": "mine stands for a whole group: my bike; that is mine; mine is red; she took mine; a friend of mine",
+  "speaker": "who speaks decides: what is mine to you is yours to me",
+  "noapo": "no apostrophe in yours, hers, ours, theirs, its; it's is it is or it has; you're is you are; they're is they are; who's is who is",
+  "mines": "many people say mines at home, in Scotland and in some American speech; it follows the pattern of yours and hers; school English writes mine",
+  "its": "its alone, without a noun, is very rare"
+ },
+ "can": {
+  "form": {
+   "claim": "recognize",
+   "does": "chooses the form that fits, with or without a noun after it"
+  },
+  "sound": {
+   "claim": "recognize",
+   "does": "tells their, theirs and they're apart"
+  },
+  "turn": {
+   "claim": "produce",
+   "does": "changes the word when the speaker changes"
+  },
+  "sign": {
+   "claim": "explain",
+   "does": "mends a sign and gives a reason"
+  }
+ },
+ "errors": {
+  "needs-a-noun": {
+   "looks": "uses my, your or her with no noun after it",
+   "suggests": "may not hear that something is missing",
+   "next": "ask: my what? if nothing follows, take mine"
+  },
+  "apostrophe-for-owning": {
+   "looks": "writes your's, her's or it's for something owned",
+   "suggests": "knows Ana's hat, where it is right",
+   "next": "say it as two words: it is wing?"
+  },
+  "short-form-missed": {
+   "looks": "writes its or your where two words are meant",
+   "suggests": "they sound the same",
+   "next": "say it long: it is cold; does it fit?"
+  },
+  "wrong-word-for-one": {
+   "looks": "uses I or me where the owner is meant",
+   "suggests": "may be guessing",
+   "next": "ask: whose is it?"
+  },
+  "noun-follows": {
+   "looks": "uses mine or yours in front of a noun",
+   "suggests": "may take the two for one",
+   "next": "ask: does the thing come right after?"
+  },
+  "home-form": {
+   "looks": "chooses mines",
+   "suggests": "many people say so; it has a pattern: yours, hers, mines",
+   "next": "keep it for home; school writing has mine"
+  },
+  "sounds-alike": {
+   "looks": "mixes their, theirs and they're",
+   "suggests": "they sound nearly the same",
+   "next": "say it long: they are; if that fits, write they're; if a noun follows, their"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "do two together and say the reason aloud each time"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-one-fits",
+   "can": "form",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "askAbout",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "fit",
+    "items": [
+     {
+      "id": "cup",
+      "show": "Do not drink from this cup, please. I bought it. It is ___.",
+      "a": "mine",
+      "no": {
+       "my": "needs-a-noun",
+       "mine's": "apostrophe-for-owning"
+      }
+     },
+     {
+      "id": "soup",
+      "show": "My soup is hot. Is ___ hot too?",
+      "a": "yours",
+      "no": {
+       "your": "needs-a-noun",
+       "your's": "apostrophe-for-owning"
+      }
+     },
+     {
+      "id": "hat",
+      "show": "Ana uses she and her. That hat belongs to Ana. It is ___.",
+      "a": "hers",
+      "no": {
+       "her": "needs-a-noun",
+       "her's": "apostrophe-for-owning"
+      }
+     },
+     {
+      "id": "boat",
+      "show": "We built this boat, so it is ___.",
+      "a": "ours",
+      "no": {
+       "our": "needs-a-noun",
+       "our's": "apostrophe-for-owning"
+      }
+     },
+     {
+      "id": "wing",
+      "show": "The bird has hurt ___ wing.",
+      "a": "its",
+      "no": {
+       "it's": "apostrophe-for-owning",
+       "its'": "apostrophe-for-owning"
+      }
+     },
+     {
+      "id": "cold",
+      "show": "Take a coat. ___ cold outside.",
+      "a": "It's",
+      "no": {
+       "Its": "short-form-missed",
+       "Its'": "short-form-missed"
+      }
+     },
+     {
+      "id": "friend",
+      "show": "I have known Omar since first grade. He is a friend of ___.",
+      "a": "mine",
+      "no": {
+       "my": "needs-a-noun",
+       "I": "wrong-word-for-one"
+      }
+     },
+     {
+      "id": "red",
+      "show": "Your bag is blue. ___ is red, and I like it.",
+      "a": "Mine",
+      "no": {
+       "My": "needs-a-noun",
+       "Me": "wrong-word-for-one"
+      }
+     },
+     {
+      "id": "umbrella",
+      "show": "It rained, and I had left ___ umbrella at home.",
+      "a": "my",
+      "no": {
+       "mine": "noun-follows",
+       "I": "wrong-word-for-one"
+      }
+     },
+     {
+      "id": "shoes",
+      "show": "It is wet out there. Put on ___ shoes.",
+      "a": "your",
+      "no": {
+       "you're": "short-form-missed",
+       "yours": "noun-follows"
+      }
+     },
+     {
+      "id": "right",
+      "show": "I was wrong. I think ___ right.",
+      "a": "you're",
+      "no": {
+       "your": "short-form-missed",
+       "yours": "short-form-missed"
+      }
+     },
+     {
+      "id": "seat",
+      "show": "I sat there first, so that seat is ___.",
+      "a": "mine",
+      "no": {
+       "mines": "home-form",
+       "my": "needs-a-noun"
+      }
+     },
+     {
+      "id": "garden",
+      "show": "We like our garden, and the twins like ___.",
+      "a": "theirs",
+      "no": {
+       "their": "needs-a-noun",
+       "their's": "apostrophe-for-owning"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "their-theirs-theyre",
+   "can": "sound",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "their",
+    "groups": {
+     "r": "their",
+     "s": "theirs",
+     "a": "they're"
+    },
+    "items": [
+     {
+      "t": "I like ___ garden.",
+      "g": "r",
+      "e": {
+       "s": "sounds-alike",
+       "a": "sounds-alike"
+      }
+     },
+     {
+      "t": "___ boat is very fast.",
+      "g": "r",
+      "e": {
+       "s": "sounds-alike",
+       "a": "sounds-alike"
+      }
+     },
+     {
+      "t": "We met ___ mother at the lake.",
+      "g": "r",
+      "e": {
+       "s": "sounds-alike",
+       "a": "sounds-alike"
+      }
+     },
+     {
+      "t": "Is this ___ house?",
+      "g": "r",
+      "e": {
+       "s": "sounds-alike",
+       "a": "sounds-alike"
+      }
+     },
+     {
+      "t": "The birds feed ___ young.",
+      "g": "r",
+      "e": {
+       "s": "sounds-alike",
+       "a": "sounds-alike"
+      }
+     },
+     {
+      "t": "All ___ windows are open.",
+      "g": "r",
+      "e": {
+       "s": "sounds-alike",
+       "a": "sounds-alike"
+      }
+     },
+     {
+      "t": "Nobody knows ___ secret.",
+      "g": "r",
+      "e": {
+       "s": "sounds-alike",
+       "a": "sounds-alike"
+      }
+     },
+     {
+      "t": "Our car is old. ___ is new.",
+      "g": "s",
+      "e": {
+       "r": "sounds-alike",
+       "a": "sounds-alike"
+      }
+     },
+     {
+      "t": "I think ___ is the red one.",
+      "g": "s",
+      "e": {
+       "r": "sounds-alike",
+       "a": "sounds-alike"
+      }
+     },
+     {
+      "t": "That fast boat must be ___.",
+      "g": "s",
+      "e": {
+       "r": "sounds-alike",
+       "a": "sounds-alike"
+      }
+     },
+     {
+      "t": "Is ___ the old one?",
+      "g": "s",
+      "e": {
+       "r": "sounds-alike",
+       "a": "sounds-alike"
+      }
+     },
+     {
+      "t": "She is a friend of ___.",
+      "g": "s",
+      "e": {
+       "r": "sounds-alike",
+       "a": "sounds-alike"
+      }
+     },
+     {
+      "t": "Please put ___ on the top shelf.",
+      "g": "s",
+      "e": {
+       "r": "sounds-alike",
+       "a": "sounds-alike"
+      }
+     },
+     {
+      "t": "Our dog barks at ___.",
+      "g": "s",
+      "e": {
+       "r": "sounds-alike",
+       "a": "sounds-alike"
+      }
+     },
+     {
+      "t": "___ late again.",
+      "g": "a",
+      "e": {
+       "r": "sounds-alike",
+       "s": "sounds-alike"
+      }
+     },
+     {
+      "t": "I think ___ lost.",
+      "g": "a",
+      "e": {
+       "r": "sounds-alike",
+       "s": "sounds-alike"
+      }
+     },
+     {
+      "t": "Look, ___ dancing!",
+      "g": "a",
+      "e": {
+       "r": "sounds-alike",
+       "s": "sounds-alike"
+      }
+     },
+     {
+      "t": "Ask them if ___ hungry.",
+      "g": "a",
+      "e": {
+       "r": "sounds-alike",
+       "s": "sounds-alike"
+      }
+     },
+     {
+      "t": "The twins say ___ sorry.",
+      "g": "a",
+      "e": {
+       "r": "sounds-alike",
+       "s": "sounds-alike"
+      }
+     },
+     {
+      "t": "We whisper because ___ asleep.",
+      "g": "a",
+      "e": {
+       "r": "sounds-alike",
+       "s": "sounds-alike"
+      }
+     },
+     {
+      "t": "When ___ ready, we go.",
+      "g": "a",
+      "e": {
+       "r": "sounds-alike",
+       "s": "sounds-alike"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "whose-is-it-now",
+   "can": "turn",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "o": "your own shoe",
+      "a": "mine",
+      "b": "yours"
+     },
+     {
+      "o": "something that belongs to your child",
+      "a": "yours",
+      "b": "mine"
+     },
+     {
+      "o": "something you two share",
+      "a": "ours",
+      "b": "ours"
+     },
+     {
+      "o": "something that belongs to a neighbor or to somebody who is not here",
+      "a": "his, hers or theirs",
+      "b": "his, hers or theirs, the same as you"
+     }
+    ]
+   },
+   "materials": "a few things that belong to different people",
+   "setup": "hold up {o}",
+   "ask": "say whose it is with one word, without naming the thing | your word: {a} | then child says whose it is, from where child stands | child's word: {b} | ask: the thing did not change; why did the word? | then child holds up things and you answer",
+   "watch": [
+    {
+     "see": "changes the word when the speaker changes",
+     "means": "may take the place of the one who speaks",
+     "next": "let a toy speak: whose is it to the toy?"
+    },
+    {
+     "see": "repeats your word",
+     "means": "copies, or needs a moment to switch",
+     "next": "ask: is it mine, when you say it?"
+    },
+    {
+     "see": "says mines",
+     "means": "a form from home that many use",
+     "next": "say: at home so; in school writing mine"
+    },
+    {
+     "see": "asks which word a person uses",
+     "means": "a kind question",
+     "next": "use the name, or theirs, until you know"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "mend-the-sign",
+   "can": "sign",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "The dog lost it's ball",
+      "r": "its; it is ball makes no sense"
+     },
+     {
+      "s": "The first prize is your's",
+      "r": "yours; none of these words has an apostrophe"
+     },
+     {
+      "s": "Your next in line",
+      "r": "you're; you are next fits"
+     },
+     {
+      "s": "Who's shoes are these?",
+      "r": "whose; who is shoes makes no sense"
+     },
+     {
+      "s": "Their's is the red door",
+      "r": "theirs; none of these words has an apostrophe"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write on a sheet, like a sign: {s}",
+   "ask": "say: the one who made this sign asks you for help | child mends it and explains it kindly | answer: {r} | ask: which test did you use? | then child writes a sign with one slip for you",
+   "watch": [
+    {
+     "see": "says it long to test: it is, you are",
+     "means": "may have a test that works for new cases",
+     "next": "try let's and who's"
+    },
+    {
+     "see": "finds it but gives no reason",
+     "means": "a good eye",
+     "next": "ask: how could the sign maker find it alone?"
+    },
+    {
+     "see": "takes the apostrophe out everywhere",
+     "means": "the rule went too far",
+     "next": "write: Ana's hat, it's cold: these keep theirs"
+    },
+    {
+     "see": "says that everybody writes it so",
+     "means": "many do, also grown-ups",
+     "next": "ask: could a reader stumble over it?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "is my a pronoun or a determiner": "books differ; only where it stands is asked",
+  "its alone": "hardly anybody says it",
+  "hisn, yourn": "old forms from some regions; not needed"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/English_possessive",
+  "https://en.wiktionary.org/wiki/mines"
+ ],
+ "lines": {
+  "fit.cup": "what goes in the gap?",
+  "fit.cup.why": "no noun follows, so mine; it needs no apostrophe",
+  "fit.soup": "what goes in the gap?",
+  "fit.soup.why": "no noun follows: yours stands for your soup; no apostrophe",
+  "fit.hat": "what goes in the gap?",
+  "fit.hat.why": "no noun follows: hers stands for her hat; no apostrophe",
+  "fit.boat": "what goes in the gap?",
+  "fit.boat.why": "no noun follows: ours stands for our boat; no apostrophe",
+  "fit.wing": "what goes in the gap?",
+  "fit.wing.why": "it's means it is: hurt it is wing makes no sense",
+  "fit.cold": "what goes in the gap?",
+  "fit.cold.why": "say it long: it is cold; so it takes the apostrophe",
+  "fit.friend": "what goes in the gap?",
+  "fit.friend.why": "after of, with no noun behind it, English says mine: a friend of mine",
+  "fit.red": "what goes in the gap?",
+  "fit.red.why": "mine stands for my bag, and it can come first",
+  "fit.umbrella": "what goes in the gap?",
+  "fit.umbrella.why": "umbrella follows, so my",
+  "fit.shoes": "what goes in the gap?",
+  "fit.shoes.why": "shoes follows, so your; you're means you are",
+  "fit.right": "what goes in the gap?",
+  "fit.right.why": "say it long: you are right",
+  "fit.seat": "what goes in the gap in school English?",
+  "fit.seat.why": "many people say mines at home; school English writes mine",
+  "fit.garden": "what goes in the gap?",
+  "fit.garden.why": "no noun follows: theirs stands for their garden; no apostrophe",
+  "their": "which one goes in the gap?",
+  "their.r": "something they have follows right after: their boat",
+  "their.s": "nothing follows that it belongs to; it stands for the whole group: their boat",
+  "their.a": "say it long: they are fits"
+ }
+}

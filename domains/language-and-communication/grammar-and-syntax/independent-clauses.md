@@ -23,58 +23,79 @@ status: validated
 # Independent Clauses
 
 ## Core Idea
-An independent clause contains a subject and a predicate and expresses a complete thought, making it capable of standing alone as a sentence. It is the basic unit of written communication above the word and phrase levels. Recognizing independent clauses is prerequisite to understanding how sentences are combined, punctuated, and structured.
+A clause has a subject and its verb: *the bus was late*. If it can stand alone as a sentence, it is **independent**. *Because the bus was late* has both too, but *because* makes you wait for the rest, so it is **dependent**. *After a long day* has no subject with a verb, so it is a **phrase**. A short clause can be independent: It snowed.
 
 ## How It's Best Learned
-Read groups of words aloud and judge whether each 'sounds finished.' Practice separating compound sentences into their component independent clauses, then recombining them with different connectives.
+1. Say these words aloud and stop: *When the moon came up.* Your listener waits. Which word did that?
+2. Take that word off: The moon came up. Now it can stand alone.
+3. Sort these: *it snowed*, *when it snowed*, *after the snow*.
+4. Write three sentences without any marks. Mix two long ones and a short one. Let somebody find where each one ends.
+5. Join two in the school way. Use a period, a semicolon, or a comma with *and, but, or* or *so*.
+
+If you are stuck, ask three things. Who or what? Which verb? Does it wait for more?
 
 ## Common Misconceptions
-- Assuming any group of words with a subject and verb is independent; dependent clauses also have subjects and verbs but cannot stand alone.
-- Confusing long phrases with independent clauses.
+- You find a subject and a verb and stop. *Because it rained* has both and still waits.
+- You go by length. *It snowed* is independent, but *in the middle of the longest night* is not.
+- You go by the first word. *Because of the rain* has no verb, so it is a phrase. In *Before noon the rain stopped*, *before noon* only tells when. *The rain stopped* has a subject and a verb, so the whole can stand alone. *Because of the rain we stayed in* can stand alone too.
+- You put only a comma between two sentences: *It was late, we slept.* School writing wants a period, or a comma with *so*.
+- You think that *because* must never come first. *Because it rained, we stayed in* is a good sentence.
 
 ## Questions
 
 ```yaml
-- question: "Which of the following is an independent clause?"
+- question: "Which one can stand alone as a sentence?"
   type: multiple-choice
   options:
-    - "Because she studied hard"
-    - "When the storm finally ended"
-    - "She studied hard"
-    - "Although the weather was cold"
-  answer: 2
-  explanation: "Options A, B, and D all have subjects and verbs, but each begins with a subordinating word (because, when, although) that makes it depend on another clause to complete the thought. 'She studied hard' has a subject (she), a predicate (studied hard), and expresses a complete thought with no subordinating word — it can stand alone as a sentence. This is the key distinction: having a subject and verb is necessary but not sufficient for independence."
-
-- question: "A student writes: 'I finished my work, I went home.' A teacher marks this as an error. What is the error and how can it be corrected?"
-  type: multiple-choice
-  options:
-    - "A sentence fragment — 'I went home' needs more detail to be complete"
-    - "A comma splice — two independent clauses are joined with only a comma; fix by adding a coordinating conjunction (e.g., 'and') after the comma, or replacing the comma with a semicolon"
-    - "A dangling modifier — 'I finished my work' modifies the wrong noun"
-    - "Correct punctuation — a comma is always appropriate between two related clauses"
+    - "after the long game"
+    - "at night the owls call"
+    - "when the owls call"
+    - "the owls in the old tree"
   answer: 1
-  explanation: "Both 'I finished my work' and 'I went home' are independent clauses — each has a subject, a verb, and expresses a complete thought. Joining two independent clauses with only a comma creates a comma splice, one of the most common punctuation errors. Fixes include: adding a coordinating conjunction ('I finished my work, and I went home'), replacing the comma with a semicolon ('I finished my work; I went home'), or making one clause dependent ('After I finished my work, I went home')."
+  explanation: "Owls is the subject and call is its verb, and nothing makes you wait. When the owls call waits for more. The other two have no verb."
 
-- question: "Any group of words that contains both a subject and a verb qualifies as an independent clause."
+- question: "I finished, I went home. What does a teacher want here?"
+  type: multiple-choice
+  options:
+    - "a period or a joining word"
+    - "a comma right before the word went"
+    - "a longer first part"
+    - "no comma and no word"
+  answer: 0
+  explanation: "Both parts can stand alone. Write I finished. I went home. You can also write I finished, so I went home."
+
+- question: "Because the bus was late has a subject and a verb, so it is an independent clause."
   type: true-false
   answer: false
-  explanation: "Dependent (subordinate) clauses also contain subjects and verbs, but they cannot stand alone. 'Because she left' has a subject (she) and a verb (left), yet it is not independent — the word 'because' subordinates it, making it depend on another clause. The defining feature of an independent clause is not just having a subject and verb, but expressing a complete thought without grammatical reliance on surrounding words."
+  explanation: "Because makes the listener wait: what happened then?"
 
-- question: "A semicolon can correctly join two independent clauses without a coordinating conjunction."
+- question: "It snowed is an independent clause."
   type: true-false
   answer: true
-  explanation: "A semicolon alone is a valid — and often elegant — way to join two closely related independent clauses. 'She finished the project; she submitted it immediately.' No coordinating conjunction is needed. This is distinct from using a comma alone (a comma splice) or a conjunctive adverb like 'however' (which requires a semicolon before it and a comma after: 'She finished; however, she was exhausted.')."
+  explanation: "It is the subject and snowed is the verb. Length does not count."
 
-- question: "What is the 'complete thought' test for an independent clause, and why doesn't having a subject and verb guarantee independence? Give an example of a dependent clause that has both."
+- question: "Before the storm; before the storm came. Neither can stand alone. What is the difference?"
   type: short-answer
-  answer: "The 'complete thought' test: read the group of words aloud and ask whether it feels finished or whether it raises an unanswered question. A clause like 'although he tried' has a subject (he) and a verb (tried), but the word 'although' makes it feel unfinished — although he tried, what? A subordinating word (because, when, if, although, who, that) strips a clause of self-sufficiency even when the subject and verb are present."
-  explanation: "This distinction matters for punctuation: once you can identify independent clauses, you know where you can place semicolons and coordinating conjunctions, and where comma splices would occur. A dependent clause with a subject and verb looks deceivingly 'complete' to newer writers, which is why the complete-thought test (not just the subject-verb check) is the reliable tool."
+  answer: "The first has no subject with a verb, so it is a phrase. The second has the storm and came, so it is a clause, and before makes it wait."
+  explanation: "To finish it, you could say: Before the storm came, we shut the windows."
 ```
 
 ## Explainer
 
-You already know that a sentence is built from a subject and a predicate. An **independent clause** is exactly that unit made explicit: a subject, a predicate, and a complete thought — something that can stand alone without needing grammatical support from surrounding words. "The dog barked." That's an independent clause. Simple. But the concept earns its importance not from simple sentences, where it's obvious, but from complex ones, where identifying independent clauses is the key to punctuating, combining, and untangling them correctly.
+The bus was late. Here is a subject, *the bus*, with its verb, *was*. You can stop there. This is an **independent clause**.
 
-The test for independence is the "complete thought" criterion. Read a group of words aloud and ask: does this feel finished, or does it raise an unanswered question? "She left" — finished. "Because she left" — not finished: because what? That word *because* subordinates the clause, making it depend on something else to complete its meaning. Both clauses have a subject and a verb, but only one can stand alone. This is the crucial distinction your prerequisite on sentence structure sets up: having a subject and verb is necessary but not sufficient for independence. A **dependent (subordinate) clause** has both, but a subordinating word (*although*, *when*, *if*, *because*, *who*, *that*) strips it of self-sufficiency.
+Because the bus was late. It has a subject and a verb too, but the listener waits. This is a **dependent clause**. These words can make a clause wait: *because, when, if, although, while, until, unless, before, after, since*.
 
-Understanding independent clauses directly governs punctuation. Two independent clauses can be joined with a **coordinating conjunction** (*for, and, nor, but, or, yet, so* — the FANBOYS), with a **semicolon** alone, or with a **semicolon plus conjunctive adverb** (*however*, *therefore*, *moreover*). What you cannot do is join them with only a comma — that creates a **comma splice** — or run them together with no punctuation at all — that creates a **fused sentence**. The independent clause is the unit you must identify to apply these rules correctly. Once you can reliably locate the independent clauses in any sentence, almost every punctuation decision follows logically from it.
+*After a long day* and *the dog with the long ears* are **phrases**. *Before the storm* is a phrase. *Before the storm came* is a dependent clause.
+
+One good sentence can hold both kinds: When the moon came up, the owls called.
+
+In school writing, you can put two independent clauses together in three ways.
+
+1. Use a period: It was late. We slept.
+2. Use a comma with *and, but, or* or *so*: It was late, so we slept.
+3. Use a semicolon if they belong together: It was late; we slept.
+
+Now look at this: It was late, we slept. There is only a comma between them. School calls this a **comma splice** and marks it. Some story writers do it on purpose, for speed. With nothing at all between them, the reader gets lost.
+
+In talk, you may answer with a piece. "Why?" "Because it rained."

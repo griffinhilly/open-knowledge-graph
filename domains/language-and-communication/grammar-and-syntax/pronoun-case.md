@@ -26,60 +26,81 @@ status: validated
 # Pronoun Case: Subjective, Objective, and Possessive
 
 ## Core Idea
-Pronoun case refers to the form a pronoun takes depending on its function in a sentence. Subjective case (I, he, she, we, they) is used when the pronoun is the subject; objective case (me, him, her, us, them) is used when the pronoun receives the action or follows a preposition; possessive case (my, his, her, our, their) shows ownership. English lost most of its noun case system centuries ago, but pronouns preserved it — making pronoun case one of the few places where grammatical function directly changes word form.
+Many pronouns have two forms: *I, me*; *he, him*; *she, her*; *we, us*; *they, them*. Use *I, he, she, we* and *they* for the subject of the verb: She laughed. She was seen. Use *me, him, her, us* and *them* after a verb, and after words such as *to, for, with* and *between*. *My, his, her, our* and *their* tell whose. *You* and *it* do not change.
 
 ## How It's Best Learned
-Simplify compound structures to test case: in "My brother and (I/me) went to the store," remove "My brother and" — "I went to the store" confirms the subjective case. Apply this reduction test consistently until correct case becomes intuitive.
+1. Say it with one person: *I went. She called me. It is for me.*
+2. Now say it with two: *My brother and I went. She called my brother and me.* Nothing else changes.
+3. Cover the other person and the word *and* with a strip of paper. Listen to what is left.
+4. Try *he, she, we* and *they* in the same way.
+5. Say a thing as to a friend and as in a report: *Me and Sam built it. Sam and I built it.*
+
+If you are stuck, take your *he* or *she* and put it into a sentence with one person only.
 
 ## Common Misconceptions
-- "Between you and I" is hypercorrection — prepositions take the objective case, so "between you and me" is correct.
-- "Who" vs. "whom" follows the same subjective/objective distinction (who = he, whom = him), though "whom" is increasingly rare in casual speech.
+- You say *I* to be on the safe side: *She called Ben and I.* Leave Ben out: *She called me.*
+- You say *between you and I*. School English has *between you and me*.
+- You write *me and Sam built it* in a report. To a friend, that is what many people say. In school writing it is *Sam and I*.
+- You think the subject must be the doer. In *She was seen by the guard*, *she* is the subject.
+- You think *it's me* is wrong. Nearly everybody says it.
 
 ## Questions
 
 ```yaml
-- question: "Which sentence uses pronoun case correctly?"
+- question: "Which one is right in school English?"
   type: multiple-choice
   options:
-    - "Between you and I, the project was poorly managed."
-    - "Her and me finished the assignment together."
-    - "The coach gave the trophy to she and I."
-    - "The coach gave the trophy to her and me."
+    - "This is for Ana and I."
+    - "This is for she and me."
+    - "This is for she and I."
+    - "This is for her and me."
   answer: 3
-  explanation: "Prepositions always take the objective case. 'To her and me' is correct — both 'her' and 'me' are objective. Option A uses 'I' after the preposition 'between' — a common hypercorrection; it should be 'between you and me.' Option B uses subject pronouns (her, me) where only 'me' is right, and 'her' makes it a subject construction that doesn't fit. Option C uses 'she' and 'I' after the preposition 'to,' both of which should be objective."
+  explanation: "Say it one at a time: this is for her, and this is for me."
 
-- question: "Fill in the blank: 'She invited my brother and ___ to the concert.'"
+- question: "She invited my brother and ___. What goes in the gap in school English?"
   type: multiple-choice
   options:
-    - "I — because 'my brother and I' sounds more formal and correct"
-    - "me — because the pronoun is the object of the verb 'invited'"
-    - "myself — a reflexive pronoun fits compound constructions"
-    - "we — to match the plural meaning of 'my brother and'"
+    - "I"
+    - "me"
+    - "my"
+    - "we"
   answer: 1
-  explanation: "Apply the reduction test: strip away 'my brother and.' 'She invited I to the concert' vs. 'She invited me to the concert' — only 'me' works. The pronoun is the object of 'invited,' so it takes the objective case. 'I' is the common error because people associate it with politeness, but grammatical function — not formality — determines case."
+  explanation: "Leave the brother out: She invited me."
 
-- question: "In 'My friend and I went to the store,' using 'I' is correct because the pronoun is the subject performing the action."
+- question: "In She and Omar were seen by the guard, she is right, though the guard does the seeing."
   type: true-false
   answer: true
-  explanation: "True. Apply the reduction test: 'I went to the store' (correct) vs. 'Me went to the store' (incorrect). The pronoun is the grammatical subject, so the subjective case 'I' is right. The presence of 'My friend and' before it does not change the pronoun's role as subject."
+  explanation: "She is the subject of were seen. What counts is the place in the sentence, not who acts."
 
-- question: "Prepositions can take either subjective or objective pronouns depending on the context."
+- question: "In school English you say between you and I."
   type: true-false
   answer: false
-  explanation: "False. Prepositions in English always govern the objective case — no exceptions. 'To me,' 'from him,' 'with her,' 'between us,' 'for them' — every preposition takes an object pronoun. 'Between you and I' is always hypercorrection, not a context-dependent choice."
+  explanation: "After between it is me: between you and me. Many people do say I there, since they were told so often to say and I."
 
-- question: "Describe the 'reduction test' and show how to apply it to choose between 'I' and 'me' in: 'Please give it to Sarah and ___.'"
+- question: "Me and Sam built a tower. Who might you say that to, and how would you write it in a report?"
   type: short-answer
-  answer: "The reduction test: mentally remove the other person ('Sarah and'), leaving just the pronoun. 'Please give it to I' vs. 'Please give it to me' — 'me' is clearly correct. The test works because stripping the compound exposes the pronoun's grammatical function. Here it is the object of the preposition 'to,' requiring objective case 'me.'"
-  explanation: "Compound constructions like 'Sarah and ___' mask the pronoun's role. Isolating the pronoun makes the correct form obvious, because native speakers intuitively reject 'Give it to I' even when they accept the incorrect 'Give it to Sarah and I' in compound form."
+  answer: "To a friend it is fine, and many people say it. In a report: Sam and I built a tower."
+  explanation: "Leave Sam out to check: I built a tower."
 ```
 
 ## Explainer
 
-You already know that pronouns substitute for nouns. What this topic adds is that English pronouns change their *form* based on what job they're doing — subject, object, or possessor. That's **case**. Most English nouns lost case endings centuries ago (we don't say "I gave the bookem to himster"), but pronouns held onto the system. This is why you can say "she hit him" but not "her hit he" — the form of the pronoun signals who is doing the action and who is receiving it.
+She hit the ball. The ball hit her. It is the same person, in two forms.
 
-The **subjective case** (I, you, he, she, it, we, they, who) is for pronouns that perform the action: they are the grammatical subject. "She laughed." "They arrived late." "Who is calling?" The **objective case** (me, you, him, her, it, us, them, whom) is for pronouns that receive the action, or that follow prepositions. "He called me." "The award went to her." "Whom did you call?" The **possessive case** (my/mine, your/yours, his, her/hers, its, our/ours, their/theirs, whose) shows ownership: "That is my book." "The decision is hers." Note that possessive pronouns never use an apostrophe — "its" is the possessive, "it's" means "it is."
+*She* stands as the subject. *Her* comes after the verb.
 
-The hardest errors arise in **compound constructions**: "My sister and (I/me) went to the store." When you're uncertain, mentally strip the compound down to just the pronoun. "I went to the store" vs. "Me went to the store" — only *I* sounds right, confirming subjective case. The reverse works too: "He gave the tickets to my sister and (I/me)." Strip to: "He gave the tickets to me" vs. "He gave the tickets to I." The objective *me* wins. This reduction test solves almost every compound case problem automatically.
+*Her* and *me* also come after small words such as *to, for, with, behind* and *between*: for me, with them, behind us.
 
-**Prepositions always take the objective case** — every preposition in English: to, from, for, with, between, among, at, about. This is why "between you and me" is correct and "between you and I" is hypercorrection. People say "between you and I" trying to sound formal, but they're overcorrecting based on the (correct) observation that subjects use *I*. The mistake is not remembering that prepositions are not verbs: they govern objects, not subjects. "For her and me," "with us," "from him and them" — the object form follows every preposition, no exceptions.
+With two people, nothing changes. Ben and I made soup. Grandma called Ben and me.
+
+Here is the test. Leave Ben out: I made soup. Grandma called me.
+
+Why do many people say *between you and I*? They were told so often to say *Ben and I* that they say it everywhere. It is common, but school English has *between you and me*.
+
+*Me and Sam built it.* Many people talk like that. It is a way of speaking, not a lack of care. In school writing it is *Sam and I*.
+
+*It's me* is fine. *It is I* sounds very formal.
+
+*Who* and *whom* go like *he* and *him*. Most people say *Who did you call?* You will meet *whom* in formal texts: to whom.
+
+*My* and *mine* have a page of their own.

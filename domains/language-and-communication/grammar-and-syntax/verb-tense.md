@@ -23,60 +23,82 @@ status: validated
 # Verb Tense and Aspect
 
 ## Core Idea
-Tense anchors a verb in time — past, present, or future — while aspect describes whether the action is complete (perfect) or ongoing (progressive). English has six primary tense-aspect combinations: simple past/present/future and past/present/future perfect. Mastery of tense allows writers to sequence events clearly and signal temporal relationships.
+The form of the verb helps to tell when: *she sang, she sings, she will sing*. School calls these past, present and future. Helpers tell more. In *She was singing*, it was going on. In *She had sung*, it was over before something else. The time word counts too: *The bus leaves tomorrow* tells of later. In a story, change the time only when you have a reason.
 
 ## How It's Best Learned
-Build timelines alongside tense paradigms, placing events at specific points to visualize the difference between, say, simple past and past perfect. Identify tense shifts in published narratives and analyze their purpose.
+1. Let somebody mime eating an apple and stop before, in the middle and after. Tell each one: *is going to eat, is eating, has eaten*.
+2. Draw a line on paper, with earlier on the left. Put two events on it.
+3. Say it from the later one: *When I came home, my sister had baked a cake.*
+4. Look for sentences where form and time differ: *The bus leaves tomorrow.*
+5. Take a text of yours and ring the verbs. At each change, ask: why?
+
+If you are stuck, add *yesterday, now* or *tomorrow* and see which one fits.
 
 ## Common Misconceptions
-- Treating tense as simply 'when something happened' without understanding aspect (e.g., distinguishing 'I ate' from 'I have eaten').
-- Unnecessary tense shifts within a passage that confuse readers about the sequence of events.
+- You go by the form. In *The bus leaves tomorrow*, it has not happened yet.
+- You go by the ending. *You cut your hair last night* is past, though *cut* looks the same.
+- You take what is told first for what happened first. In *When I came, the bus had left*, the bus left first.
+- You use *had* for each thing in the past. You need it only to show what was earlier.
+- You think *I already ate* is wrong. It is common in America, where *I have already eaten* is said too. In Britain, *I have already eaten* is usual.
+- You make all verbs of a text the same. In *My aunt lives in Peru. She moved there long ago*, both verbs are right.
 
 ## Questions
 
 ```yaml
-- question: "Which sentence best fits the blank: 'I _____ already, so I'm not hungry'?"
+- question: "When I came to the stop, the bus had left. What happened?"
   type: multiple-choice
   options:
-    - "ate — simple past names the completed action"
-    - "have eaten — present perfect links the completed action to the present state"
-    - "was eating — past progressive describes an ongoing past action"
-    - "had eaten — past perfect places the eating before some other past event"
+    - "I saw the bus leave."
+    - "The bus left, and then I came."
+    - "I came, and then the bus left."
+    - "The bus never came there."
   answer: 1
-  explanation: "The present perfect ('have eaten') is the right choice because the sentence connects a completed action to a current condition ('I'm not hungry'). The simple past ('ate') merely reports a past event without implying present relevance. The key insight of aspect: both 'ate' and 'have eaten' describe a past action, but the present perfect keeps one foot in the present, signaling the action's ongoing significance."
+  explanation: "Had left tells that it was over before I came."
 
-- question: "By the time the paramedics arrived, the patient _____ consciousness. Which verb form correctly sequences these two past events?"
+- question: "Which sentence tells about later?"
   type: multiple-choice
   options:
-    - "lost — simple past, which makes the events sound simultaneous"
-    - "had lost — past perfect, which places the loss of consciousness before the arrival"
-    - "has lost — present perfect, which brings the action into the present"
-    - "was losing — past progressive, which describes an ongoing action rather than a completed one"
-  answer: 1
-  explanation: "The past perfect ('had lost') is the grammatical tool for sequencing two past events: it marks 'the earlier of two past actions.' The patient lost consciousness first; the paramedics arrived second. Simple past ('lost') creates ambiguity — readers may interpret both events as simultaneous. The past perfect removes that ambiguity by explicitly placing one event further back in time."
+    - "The bus leaves tomorrow."
+    - "The bus leaves every day."
+    - "The bus left at noon."
+    - "The bus is leaving right now."
+  answer: 0
+  explanation: "Leaves has the present form, but tomorrow tells that it is still to come."
 
-- question: "'I ate' and 'I have eaten' mean exactly the same thing because both describe a completed past action."
+- question: "I already ate and I have already eaten are both good English."
+  type: true-false
+  answer: true
+  explanation: "The first is common in America, where the second is said too. The second is usual in Britain."
+
+- question: "All verbs in a story must have the same tense."
   type: true-false
   answer: false
-  explanation: "They differ in aspect. 'I ate' (simple past) reports a completed event in the past with no direct link to the present. 'I have eaten' (present perfect) reports a completed action with current relevance — it implies the eating matters now (e.g., 'so I'm full'). Aspect describes the internal structure of the event: simple aspect presents the event as a neutral fact; perfect aspect frames the completed event as connected to the present moment."
+  explanation: "In My aunt lives in Peru. She moved there long ago, each change has a reason. A jump without a reason puzzles the reader."
 
-- question: "Using more than one tense within a single piece of writing is typically an error that should be corrected."
-  type: true-false
-  answer: false
-  explanation: "Multiple tenses within a piece are often correct and necessary. A narrative in simple past routinely uses past perfect to signal flashbacks, and may use present tense for universal truths. The error is *unmotivated* tense shifts — changes without a clear reason — which leave readers uncertain about when events occur. Every deliberate tense shift should serve a purpose: establishing temporal sequence, marking a flashback, or expressing a general truth."
-
-- question: "What is the difference between 'tense' and 'aspect' in English grammar? Use one example to illustrate."
+- question: "I was reading when the phone rang. I read when the phone rang. What is the difference?"
   type: short-answer
-  answer: "Tense locates an event in time relative to the moment of speaking: past, present, or future. Aspect describes whether the action is viewed as complete or ongoing. For example, 'I ate' and 'I have eaten' both use past tense — both describe something before now — but they differ in aspect: 'ate' (simple aspect) presents the eating as a neutral completed fact, while 'have eaten' (perfect aspect) connects the completed eating to the present moment."
-  explanation: "The tense/aspect distinction explains pairs that students often confuse, such as simple past vs. present perfect, or past progressive vs. simple past. Tense answers 'when?'; aspect answers 'is it done, and does it connect to now?' Conflating the two leads to errors like using present perfect for events that have no current relevance ('I have visited Rome in 2010') or simple past when current relevance is essential ('I ate — so I'm not hungry')."
+  answer: "In the first the reading was going on already. In the second I began to read when it rang, or did so each time it rang."
+  explanation: "Was with -ing shows something in the middle."
 ```
 
 ## Explainer
 
-You already know that **verb phrases** combine a main verb with auxiliaries to form complex predicates. Tense and aspect are the two grammatical categories that verb phrases encode about time. They are distinct concepts that often travel together, which is why beginners conflate them. **Tense** locates an event on the timeline relative to the moment of speaking: past places it before now, present places it at now (or in an ongoing state), future places it after now. **Aspect** describes the internal structure of the event — whether it is viewed as a completed whole or as an ongoing process.
+Here are three times. Yesterday we sang. Now we sing. Tomorrow we will sing.
 
-The six primary tense-aspect combinations become clearer with a single scenario. Imagine a meal: "I eat" (simple present — habitual or general truth), "I am eating" (present progressive — happening right now), "I ate" (simple past — completed before now), "I was eating" (past progressive — ongoing at a past moment), "I have eaten" (present perfect — completed, but with current relevance), "I had eaten" (past perfect — completed before some other past moment). The difference between "I ate" and "I have eaten" captures the aspect distinction precisely: both describe a past action, but the present perfect keeps one foot in the present — it implies the eating is somehow relevant now ("I have eaten, so I'm not hungry"). The simple past reports a discrete past event without present implication.
+School says that there are three tenses. Many language experts say two, since English has an ending for the past (*-ed*) but none for the future. It uses *will, going to* or the present: *We leave on Friday.* Both ways of counting describe the same English.
 
-The **past perfect** deserves special attention because it is where tense sequencing becomes critical in narrative writing. "By the time she arrived, he had left" places two events in the past and makes their order explicit — he left first, then she arrived. Without the past perfect, "By the time she arrived, he left" sounds like simultaneous actions. Writers use the past perfect as a signal: this event happened *before* the other past event I'm describing. Once the sequence is established, writers can return to simple past. A flashback, for instance, typically opens in past perfect, then shifts to simple past once the reader is oriented in the earlier timeframe.
+A verb can show what is going on or done. *She sings every day* tells of a habit. *She is singing* means right now. *She was singing when I came* means that it was going on.
 
-Tense consistency across a passage is a revision concern, not a drafting one. Within any sustained piece of writing — a narrative, an analysis, an argument — there is a **base tense** that governs the passage. In academic prose analyzing literature, the convention is present tense ("Hamlet *hesitates*, *questions*, and ultimately *acts*"). In personal narrative, simple past is standard. The error is not using multiple tenses within a passage — that is often necessary and correct — but *unmotivated* tense shifts that leave the reader uncertain about when things are happening. Every departure from the base tense should be deliberate: signaling a flashback, marking a universal truth, or establishing temporal sequence. If you cannot state a reason for a tense shift, return to the base tense.
+Now look at *had*. In *When I came, the bus had left*, first the bus left, and then I came. In *When I came, the bus left*, I may still have seen it go.
+
+*Has* or *have* ties what happened to now. *Omar has lived here for two years* means that he still does. *I have lost my key* most likely means that I am still without it.
+
+With *yesterday* or *last week*, school English says *I lost my key yesterday*, not *I have lost it yesterday*.
+
+In America, people often say *I already ate*, and *I have already eaten* is said there too. In Britain, they usually say *I have already eaten*. Both are right.
+
+Some verbs hide the past: *put, cut, hit*.
+
+In a story, stay in one time unless you have a reason. Maybe something was earlier, or it is still true.
+
+Other languages, and some ways of speaking English, show time with other words. That is no less exact.

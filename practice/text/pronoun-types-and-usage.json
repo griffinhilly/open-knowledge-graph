@@ -1,0 +1,106 @@
+{
+ "title": "Many kinds of pronouns",
+ "intro": "Your child is learning that pronouns do several jobs, such as naming, telling whose, pointing, asking and pointing back. The job in the sentence shows the kind.",
+ "errors": {
+  "asks-or-points": {
+   "means": "Your child may be going by the question mark.",
+   "next": "Ask what this one word does."
+  },
+  "whose-or-who": {
+   "means": "The words look alike, such as hers and her, or mine and me.",
+   "next": "Ask, \"Does it tell whose?\""
+  },
+  "takes-it-for-a-name-word": {
+   "means": "Your child may think that it stands for a person.",
+   "next": "Ask, \"Does it point, ask, or just name?\""
+  },
+  "wrong-group": {
+   "means": "Your child may be guessing, or the groups may not be clear yet.",
+   "next": "Do two together and say the reason aloud each time."
+  },
+  "lifts-out-a-needed-word": {
+   "means": "Your child may be going by the ending -self.",
+   "next": "Leave the word out and ask, \"Does it still say the same?\""
+  },
+  "points-back-is-all": {
+   "means": "Your child has learned that -self points back, which is true here as well.",
+   "next": "Leave the word out and ask, \"Is anything missing but the strength?\""
+  }
+ },
+ "tasks": {
+  "what-kind": {
+   "title": "What kind?",
+   "about": "This checks whether your child can tell what kind of pronoun a word is by what it does."
+  },
+  "needed-or-strong": {
+   "title": "Needed or strong?",
+   "about": "This checks whether your child can tell a -self word that points back from one that makes strong."
+  },
+  "him-or-himself": {
+   "title": "Him or himself",
+   "materials": "Three or four toys.",
+   "setup": "Say the two lines, one after the other: \"{a}.\" \"{b}.\"",
+   "say": "Your child plays each line with the toys. A fair picture, first and then second: {n}. Ask, \"How many toys did you need for each? How does the word tell you?\" Then your child plays something, and you say it.",
+   "watch": [
+    {
+     "see": "Needs another toy for the first line only.",
+     "means": "Your child may see that -self points back.",
+     "next": "Try these: He bought him a hat. He bought himself a hat."
+    },
+    {
+     "see": "Plays both alike.",
+     "means": "Your child may be reading past -self.",
+     "next": "Ask, \"Who gets brushed?\""
+    },
+    {
+     "see": "Says hisself or theirselves.",
+     "means": "This is a form some families use, made like myself.",
+     "next": "Say, \"At home we can say it so. In school writing it is himself and themselves.\""
+    },
+    {
+     "see": "Asks, \"And each other?\"",
+     "means": "That is a sharp question, as in They tickled each other.",
+     "next": "Play that as a third one."
+    }
+   ]
+  },
+  "tom-and-me": {
+   "title": "Tom and me",
+   "materials": "Paper and a pencil.",
+   "setup": "Say, \"This stood in a message: {l}\"",
+   "say": "Ask, \"Would a school book write it so? How can you find out?\" One test is to look for an I earlier in the sentence. Another is to leave out the other person. Answer: {a}. Then your child writes a message with me or myself in it.",
+   "watch": [
+    {
+     "see": "Looks for the I that myself points back to.",
+     "means": "Your child may be using the real rule.",
+     "next": "Try himself and herself."
+    },
+    {
+     "see": "Goes by the sound.",
+     "means": "That often works.",
+     "next": "Ask for the test too."
+    },
+    {
+     "see": "Says that myself is always wrong.",
+     "means": "The rule went too far.",
+     "next": "Ask, \"I hurt me? What do we say?\""
+    },
+    {
+     "see": "Has heard grown-ups write it.",
+     "means": "Many do, to be polite.",
+     "next": "Ask, \"Could a reader misunderstand it?\" Mostly not."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "kind": "What does the word in capitals do? Tap one. Then tap the check mark.",
+  "kind.n": "It stands in for a person or a thing. It does not tell whose, point or ask.",
+  "kind.w": "It stands for a thing and its owner. Mine is my hat, or whatever thing of mine is meant.",
+  "kind.p": "This, that, these and those point, near or far.",
+  "kind.a": "It stands where the answer will stand.",
+  "self": "Leave out the word in capitals. Does the sentence still say the same, only less strongly? Tap one. Then tap the check mark.",
+  "self.r": "Without it something is missing: whom, or what? It points back, so the same one does it and gets it.",
+  "self.s": "Without it the sentence says the same. The word only leans on who did it, or on that very one."
+ }
+}

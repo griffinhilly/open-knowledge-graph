@@ -20,33 +20,46 @@ status: validated
 A scaled pictograph uses symbols where each symbol represents multiple items (e.g., each picture = 2 or 5 items). This works for larger quantities better than one-to-one pictographs.
 
 ## How It's Best Learned
-Interpret existing scaled pictographs. Create pictographs with class data using a chosen scale.
+1. Get paper and a pencil.
+2. Write three numbers: apples 20, pears 15, plums 30.
+3. Find a number that goes into all three without a rest, such as 5. This is your key: one circle is 5 pieces of fruit.
+4. Draw the rows with 4, 3 and 6 circles. Make all circles the same size, in line, from the same start.
+5. Write the names and the key.
+6. Cover your numbers and read the graph: 4 × 5, 3 × 5 and 6 × 5. Do you get your numbers back?
+7. Try a key of 10. What happens to 15? It needs one circle and a half.
+8. Draw one row with large circles and one with small ones. Which looks longer? Which is worth more?
+
+If you get stuck, write the worth under each picture and count on: 5, 10, 15, 20.
 
 ## Common Misconceptions
-Not reading the scale correctly; forgetting to multiply the scale value; drawing incorrect partial symbols.
+- You may count the pictures and forget the key. Write the worth under each picture.
+- You may count half a picture as one, or not at all. It is worth half of the key. With a key of 4 it is 2.
+- You may think a longer row is always more. Pictures may be larger or farther apart, so count them.
+- You may choose a key that leaves a rest. With 12, 18 and 30 a key of 6 works, but a key of 4 does not.
+- You may leave out the key or the names. Let somebody read your graph without your list.
 
 ## Questions
 
 ```yaml
-- question: "A scaled pictograph shows books read by students. The key says: each 📚 = 4 books. Kenji's row shows 3 full book symbols and one half-symbol. How many books did Kenji read?"
+- question: "In a picture graph one book stands for 4 books. The row for Kenji has 3 whole books and one half of a book. How many books did Kenji read?"
   type: multiple-choice
   options:
-    - "3 — there are 3 full symbols in his row"
-    - "7 — add 3 full symbols plus 1 half-symbol"
-    - "14 — multiply 3.5 symbols × 4 books per symbol"
-    - "12 — multiply only the 3 full symbols by 4, ignoring the half-symbol"
+    - "3"
+    - "7"
+    - "14"
+    - "12"
   answer: 2
-  explanation: "Each full symbol = 4 books; a half-symbol = 2 books (half of 4). So: 3 × 4 = 12 books from the full symbols, plus 2 books from the half-symbol = 14 total. Option D is the common error of ignoring the half-symbol. Option A ignores the scale entirely — that mistake is the same as reading a scaled pictograph like a one-to-one pictograph."
+  explanation: "3 × 4 = 12. Half a picture is worth half of 4, which is 2, and 12 + 2 = 14. 12 leaves the half out, 3 forgets the key and 7 adds 3 and 4."
 
-- question: "A teacher has data: Soccer: 20 students, Basketball: 15, Swimming: 10. Which scale makes the cleanest scaled pictograph?"
+- question: "20 children play soccer, 15 play basketball and 10 swim. One picture should stand for several children, with whole pictures only. Which key works?"
   type: multiple-choice
   options:
-    - "Each symbol = 3 students — 20 ÷ 3 and 15 ÷ 3 don't divide evenly"
-    - "Each symbol = 4 students — 15 ÷ 4 doesn't divide evenly"
-    - "Each symbol = 5 students — 20 ÷ 5 = 4, 15 ÷ 5 = 3, 10 ÷ 5 = 2 (all whole numbers)"
-    - "Each symbol = 6 students — none of the values divide evenly by 6"
+    - "one picture is 3 children"
+    - "one picture is 4 children"
+    - "one picture is 5 children"
+    - "one picture is 10 children"
   answer: 2
-  explanation: "The best scale divides evenly into all data values to avoid partial or broken symbols. 5 divides cleanly into 20, 15, and 10 — producing exactly 4, 3, and 2 whole symbols. The other scales produce remainders, which require awkward partial symbols that are hard to draw accurately and hard to interpret."
+  explanation: "5 goes into all three, giving 4, 3 and 2 pictures. 3 does not go into 20 or 10. 4 does not go into 15 or 10. With 10, the row for 15 needs half a picture."
 
 - question: "In a scaled pictograph where each symbol = 5 items, a row with 6 symbols means there are 6 items in that category."
   type: true-false
@@ -66,11 +79,15 @@ Not reading the scale correctly; forgetting to multiply the scale value; drawing
 
 ## Explainer
 
-You already know how to read a pictograph where each symbol stands for exactly one item. A **scaled pictograph** extends that idea: each symbol now stands for more than one item — maybe 2, maybe 5, maybe 10. The graph itself looks the same, but the **key** (or **legend**) tells you the scale, and that changes how you interpret every row.
+In a picture graph with a key, one picture stands for more than one thing. So read the key first.
 
-Suppose a pictograph shows favorite fruits. The key reads "each ★ = 5 students." If the Mango row has 4 stars, that doesn't mean 4 students chose mango — it means 4 × 5 = 20 students chose mango. Every symbol counts as 5, so you multiply the number of symbols by the scale value to get the true count. Reading the key before anything else is the essential first step.
+Say a row has 4 stars, and one star is 5 children. The row shows 4 × 5 = 20 children. Why not one star for each child? For 80 children you would need 80 stars. With a key of 10 you need only 8.
 
-Scaled pictographs exist because a one-to-one graph gets impractical when data is large. Drawing 80 symbols for a category with 80 responses would be tedious. Using a scale of 10 reduces that to just 8 symbols, making the graph clear and compact. The tradeoff is that you need to apply the scale every time you read or build a value.
+Some rows end with half a picture. It is worth half of the key. With a key of 4, half a star is 2. With a key of 5, half a star would be two and a half. There is no half a child. Then take another key, or use whole pictures only.
 
-Half-symbols sometimes appear in scaled graphs to represent half the scale value — for example, a half-star represents 2.5 students when each full star equals 5. When you build your own scaled pictograph, choose a scale that divides evenly into your data values so you can avoid awkward partial symbols. If your data includes 15 and 20 and 35, a scale of 5 works cleanly; a scale of 3 would create messy fractions.
+How do you choose a key? Look at your numbers, such as 12, 18 and 30. Try 2, 3 and 6. Each of them goes into all three without a rest. A key of 6 gives the shortest rows: 2, 3 and 5 pictures.
+
+You can find how many more. One row has 5 pictures and another has 3, with a key of 6. That is 30 − 18 = 12 more. You can also see 2 pictures more, and 2 × 6 = 12.
+
+When you draw, make all pictures the same size. Put them in line and start each row at the same place. If you do not, a row may look longer than it should. Write the names, a title and the key. Without the key nobody knows how many.
 

@@ -1,0 +1,178 @@
+{
+ "title": "Verbs and time",
+ "intro": "Your child is learning that the form of the verb helps to tell when something happens, what goes on and what came first. The form and the time are not always the same.",
+ "errors": {
+  "helper-means-past": {
+   "means": "Your child may be looking at one word only.",
+   "next": "Read all the verb words together."
+  },
+  "no-ending-so-now": {
+   "means": "Put and cut look the same in the past.",
+   "next": "Look for yesterday. With she and now it would be she puts."
+  },
+  "form-is-time": {
+   "means": "Your child has learned that the present form goes with present time.",
+   "next": "Look for tomorrow, on Friday or next week. Ask, \"What do they tell?\""
+  },
+  "wrong-group": {
+   "means": "Your child may be guessing, or the groups may not be clear yet.",
+   "next": "Do two together and say the reason aloud each time."
+  },
+  "told-in-order": {
+   "means": "What is told first often happened first, but not with had.",
+   "next": "Ask, \"Which one has had?\""
+  },
+  "both-at-once": {
+   "means": "Your child may be reading past had, or past the time word.",
+   "next": "Play it with two toys and ask, \"Who is there first?\""
+  },
+  "finished-or-going-on": {
+   "means": "Your child may be looking at the verb and not at its helpers.",
+   "next": "Ask, \"Is she still at it?\""
+  },
+  "just-now-or-always": {
+   "means": "The present form does both jobs.",
+   "next": "Ask, \"Is she doing it while I speak?\""
+  },
+  "later-one-first": {
+   "means": "Your child may be reading past had, before or was ...ing.",
+   "next": "Play it with two toys and ask, \"Which one is there already?\""
+  }
+ },
+ "tasks": {
+  "before-now-after": {
+   "title": "Before, now, after",
+   "about": "This checks whether your child can tell which time a sentence is about, whatever the form of the verb."
+  },
+  "what-does-the-verb-tell": {
+   "title": "What the verb tells",
+   "about": "This checks whether your child can tell from the verb what came first, what goes on and what is done."
+  },
+  "tell-the-same-act": {
+   "title": "Tell the same act",
+   "materials": "You need nothing.",
+   "setup": "Mime this slowly and stop at three places, just before, in the middle and just after: {m}.",
+   "say": "Say, \"You are the reporter. At each stop, tell what is going on in a whole sentence.\" Your child may use any pronoun for you. Just before: {b} In the middle: {n} Just after: {a} Then your child mimes and you report, once too late.",
+   "watch": [
+    {
+     "see": "Changes the verb at each stop.",
+     "means": "Your child may tie the form to the moment.",
+     "next": "Ask, \"And tomorrow, how will you tell it?\""
+    },
+    {
+     "see": "Says she eat at each stop.",
+     "means": "Another language, or home speech, may do it with other words.",
+     "next": "Ask, \"How do we know when?\" Then say it back."
+    },
+    {
+     "see": "Says eated or putted.",
+     "means": "Your child uses the main rule, which is a sound guess.",
+     "next": "Say it back: ate, put."
+    },
+    {
+     "see": "Uses ate and has eaten for the same.",
+     "means": "Just after, both fit. Americans often say ate.",
+     "next": "Ask, \"And if it was last week?\" Then it is ate."
+    }
+   ],
+   "values": {
+    "she is going to eat; she will eat": "She is going to eat. She will eat.",
+    "she is eating": "She is eating.",
+    "she has eaten; she ate an apple": "She has eaten. She ate an apple.",
+    "he is going to put on a hat": "He is going to put on a hat.",
+    "he is putting it on": "He is putting it on.",
+    "he has put it on; he put it on": "He has put it on. He put it on.",
+    "they are going to write": "They are going to write.",
+    "they are writing": "They are writing.",
+    "they have written a letter; they wrote it": "They have written a letter. They wrote it."
+   }
+  },
+  "pegs-on-a-line": {
+   "title": "Slips on a line",
+   "materials": "Paper with a line drawn on it, and two slips of paper.",
+   "setup": "Write each on a slip: \"{a}\" and \"{b}.\"",
+   "say": "Say how it was: {o}. Your child lays the slips on the line, with left for earlier. What goes on for a while gets a long strip. Then your child says it in one sentence that begins with when, as the story does. For example: {ex} Ask, \"Which word tells what came first?\" Then turn the order round and ask, \"How does the sentence change?\"",
+   "watch": [
+    {
+     "see": "Uses had for the earlier one, and not for all.",
+     "means": "Your child may see what had is for.",
+     "next": "Ask, \"When is had not needed?\" It is not needed when you tell it in order."
+    },
+    {
+     "see": "Tells it in order: My sister baked a cake, and then I came home.",
+     "means": "That is right and clear.",
+     "next": "Ask, \"And if the story starts with you at the door?\""
+    },
+    {
+     "see": "Leaves had out.",
+     "means": "In talk that is common, and often clear.",
+     "next": "Ask, \"Could somebody think that she baked after I came?\""
+    },
+    {
+     "see": "Lays the line from right to left.",
+     "means": "Some people write and read that way.",
+     "next": "Put a mark at now, and go on."
+    }
+   ],
+   "values": {
+    "when I came home, my sister had baked a cake": "When I came home, my sister had baked a cake.",
+    "when we found the tent, the wind had blown it into a tree": "When we found the tent, the wind had blown it into a tree.",
+    "when the guests came, we were cooking": "When the guests came, we were cooking."
+   }
+  },
+  "why-did-the-time-jump": {
+   "title": "Why did time jump?",
+   "materials": "Paper and a pencil.",
+   "setup": "Write or read aloud: {t}",
+   "say": "Your child marks where the time of the verb changes. Ask, \"Does the change have a reason?\" One view: {v}. Your child mends it only if it needs it. Ask, \"What would happen if you made them all the same?\"",
+   "watch": [
+    {
+     "see": "Asks for the reason before mending.",
+     "means": "Your child may see that not each jump is a mistake.",
+     "next": "Look for a jump in a story book."
+    },
+    {
+     "see": "Makes all verbs past.",
+     "means": "Your child has learned to stay in one time.",
+     "next": "Read the one about the whales and ask, \"Do they breathe no more?\""
+    },
+    {
+     "see": "Likes the bat in the present form.",
+     "means": "Some tellers do that on purpose, to bring it close.",
+     "next": "Ask, \"Would you then tell the next lines like that too?\""
+    },
+    {
+     "see": "Finds no change.",
+     "means": "The verbs may be hard to see.",
+     "next": "Ring all the verbs first."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "time": "Which time does the sentence tell about? Tap one. Then tap the check mark.",
+  "time.b": "It is over, or it was going on before now.",
+  "time.n": "It is true or going on as somebody says it.",
+  "time.a": "It has not happened yet. The time word or will tells it, not always the form of the verb.",
+  "verb.bus": "What came first? Tap one. Then tap the check mark.",
+  "verb.bus.why": "The words had left show that this was over before I came.",
+  "verb.pizza": "What came first? Tap one. Then tap the check mark.",
+  "verb.pizza.why": "The words had fallen asleep show that it happened earlier, and before says so too.",
+  "verb.phone": "What began first? Tap one. Then tap the check mark.",
+  "verb.phone.why": "The words was reading show that it was going on already when the phone rang.",
+  "verb.key": "What came first? Tap one. Then tap the check mark.",
+  "verb.key.why": "The words had forgotten show that this came before we saw the open door.",
+  "verb.lived": "Where does Omar live now? Tap one. Then tap the check mark.",
+  "verb.lived.why": "Has lived with for tells that it began two years ago and still goes on.",
+  "verb.tea": "What does it tell? Tap one. Then tap the check mark.",
+  "verb.tea.why": "Drinks tells of a habit. For this moment, we say she is drinking.",
+  "verb.drinking": "What does it tell? Tap one. Then tap the check mark.",
+  "verb.drinking.why": "Is drawing tells that it goes on at this moment.",
+  "verb.noon": "What will be true at noon? Tap one. Then tap the check mark.",
+  "verb.noon.why": "Will have eaten means that lunch is over before noon.",
+  "verb.fence": "What do we know about the fence? Tap one. Then tap the check mark.",
+  "verb.fence.why": "Was painting tells that Dad was still at it when the rain came.",
+  "verb.cake": "What did we find? Tap one. Then tap the check mark.",
+  "verb.cake.why": "Had eaten the cake tells that this was over before we came in."
+ }
+}

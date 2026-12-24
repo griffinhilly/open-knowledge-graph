@@ -31,12 +31,23 @@ status: validated
 Area is the amount of flat space inside a shape, measured by counting how many unit squares fit inside without gaps or overlaps. A unit square is a square with side length 1 (in some unit). Counting squares makes area concrete before students apply formulas. A 4×6 rectangle covers 24 unit squares, so its area is 24 square units.
 
 ## How It's Best Learned
-Start with grid paper and have students draw and count squares inside shapes. Then show that for rectangles, counting rows and columns is the same as multiplying. Connect skip-counting and multiplication to speed up the counting process.
+1. Get squared paper and a pencil. Keep pencil points away from faces.
+2. Draw a rectangle 4 squares high and 6 squares wide.
+3. Count the squares in one row. There are 6. Count the rows. There are 4.
+4. Add row by row: 6, 12, 18, 24. Say what you counted: 24 squares.
+5. Draw a shape with uneven rows, such as 3, 5, 5 and 2 squares. Add the rows: 15.
+6. One row times the number of rows does not work here. Say why.
+7. Walk a finger along the edge of your 4 by 6 rectangle. You take 20 steps. That is another number, and it is not the area.
+8. Draw a new rectangle and lay a paper over its middle. Use the edges you can see to work out all its squares. Lift the paper and check.
+
+If you get stuck, color one row at a time. Write the total so far at the end of each row.
 
 ## Common Misconceptions
-- Students confuse area (inside space) with perimeter (outside boundary).
-- Forgetting the 'square' unit — writing 24 inches instead of 24 square inches.
-- For non-rectangular shapes, students sometimes count partial squares or miss covered squares.
+- You may count the steps along the edge. Color the squares inside first, then count what you colored.
+- You may count the points where lines meet. Put a dot in the middle of each square and count the dots.
+- You may multiply when the rows are not alike. Add the rows one by one.
+- You may say 24 and not say of what. Say 24 squares, or 24 square centimeters if each square is 1 centimeter wide.
+- You may leave out half squares. Two halves together cover as much as one whole square.
 
 ## Questions
 
@@ -46,7 +57,7 @@ Start with grid paper and have students draw and count squares inside shapes. Th
   options:
     - "The student multiplied incorrectly; the correct product is 15 units"
     - "The student found the perimeter of two sides instead of the area"
-    - "The student added the two dimensions instead of multiplying, and wrote 'units' instead of 'square units'"
+    - "The student added, not multiplied, and forgot square units"
     - "The student forgot to count the corners, which adds 4 to the total"
   answer: 2
   explanation: "Area requires multiplying length × width (3 × 5 = 15), not adding them (3 + 5 = 8). The student also used 'units' when area must be expressed in 'square units' — because area counts two-dimensional unit squares, not one-dimensional lengths. Both errors reflect common confusions: mixing up area with perimeter, and forgetting that the unit is two-dimensional."
@@ -61,10 +72,10 @@ Start with grid paper and have students draw and count squares inside shapes. Th
   answer: 2
   explanation: "An array and a filled rectangle are mathematically identical structures. Both arrange unit squares in rows and columns. The area of a rectangle is the number of unit squares that fit inside it — which is exactly what the array counts. This is why area of a rectangle equals length × width: it's a shortcut for counting the array."
 
-- question: "A shape with an area of 12 square centimeters contains exactly 12 squares, each measuring 1 centimeter on every side."
+- question: "A shape is made of exactly 12 squares that do not overlap, each 1 centimeter on every side. Its area is 12 square centimeters."
   type: true-false
   answer: true
-  explanation: "This is the definition of area measured in square centimeters. Each unit square has sides of 1 cm and covers 1 cm² of space. An area of 12 cm² means exactly 12 such squares fit inside the shape without gaps or overlaps. The number and the unit together tell the complete story."
+  explanation: "Each square covers 1 square centimeter, so 12 of them cover 12 square centimeters. How you lay them out does not change that. A shape of another form can cover the same amount, for example with half squares."
 
 - question: "Two shapes with the same perimeter always have the same area."
   type: true-false
@@ -79,10 +90,14 @@ Start with grid paper and have students draw and count squares inside shapes. Th
 
 ## Explainer
 
-You've worked with arrays before — rows and columns of objects arranged in a grid. Area is that exact same idea applied to flat space. When you fill a rectangle with small squares and count them, you're measuring its **area**: the amount of flat surface it covers. The unit you're counting is the **unit square**, a square with a side length of 1 (one inch, one centimeter, one foot — whichever unit you're working in).
+Area is how much flat surface a shape covers. A small card covers a little of a table. A big poster covers much more. On squared paper you can find an area by counting the squares inside the shape. The squares must leave no gaps, and they must not overlap.
 
-The deep connection here is between area and multiplication. A rectangle that is 4 units wide and 6 units tall contains 4 rows of 6 squares — just like a 4×6 array. Counting every square individually gives you 24. Skip-counting by rows (6, 12, 18, 24) gets you there faster. Multiplying (4 × 6 = 24) gets you there fastest. All three methods give the same answer because they're all counting the same squares. This is exactly why area of a rectangle will later be calculated as length × width — the formula is just a shortcut for the array you already understand.
+Think of a rectangle that is 6 squares wide and 4 squares high. It has 4 rows of 6. You can count by rows: 6, 12, 18, 24. You can also multiply: 4 × 6 = 24. You are counting the same squares, so you get the same number. Multiplying works because all the rows are alike.
 
-The unit matters, and writing it correctly is part of the answer. If your unit square has sides of 1 centimeter, you have 24 **square centimeters** (written cm²). If the sides are 1 inch, you have 24 square inches (in²). The word "square" is essential — it tells you that you measured two-dimensional space, not a one-dimensional length. Forgetting to write "square" is like measuring distance but forgetting to write "miles."
+Some shapes have rows that are not alike. Then you add the rows. Rows of 3, 5, 5 and 2 squares make 15. If a shape has half squares, two halves count as one square.
 
-For shapes that aren't rectangles, counting individual squares becomes the only reliable strategy. Draw the shape on grid paper and count every complete square inside it. This is slower, but it reinforces what area truly means: the *number of unit squares that fit inside without gaps or overlaps*. The formula comes later; for now, the counting gives you the concept.
+On 4 rows of 6 you could count three different things. There are 24 squares inside. There are 20 steps along the edge. There are 35 points where lines cross or meet, because 5 lines go one way and 7 go the other. Only the squares inside are the area. The way around the edge is called the perimeter.
+
+Always say your unit: 24 squares. If each square is 1 centimeter wide, say 24 square centimeters. With inches, say 24 square inches.
+
+Part of a rectangle may be hidden. If you can see one full row and you know the number of rows, you have enough. Now try this. Which covers more paper, a block letter H or a block letter O? Count and see.

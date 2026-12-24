@@ -1,0 +1,560 @@
+{
+ "topic": "time-to-the-minute",
+ "understand": {
+  "two": "3:47 and 13 minutes to 4 are the same moment, seen from two sides",
+  "sixty": "minutes past and minutes to make 60 together",
+  "next": "with to you name the hour that is coming",
+  "use": "to know how long is left, go to the full hour first, then on"
+ },
+ "can": {
+  "say": {
+   "claim": "produce",
+   "does": "changes between minutes past and minutes to"
+  },
+  "left": {
+   "claim": "produce",
+   "does": "finds how many minutes are left"
+  },
+  "late": {
+   "claim": "transfer",
+   "does": "plans when to leave with minutes that are not full fives"
+  },
+  "tell": {
+   "claim": "explain",
+   "does": "chooses how to say a time and says why"
+  }
+ },
+ "errors": {
+  "mixes-past-and-to": {
+   "looks": "takes minutes past for minutes to, or the other way round",
+   "suggests": "may miss the small word",
+   "next": "show the full hour on the dial: are we before it or after it?"
+  },
+  "keeps-the-hour": {
+   "looks": "the minutes are right, the hour is wrong",
+   "suggests": "may not know that to names the hour that comes",
+   "next": "ask: which hour are we waiting for?"
+  },
+  "miscounts-the-minutes": {
+   "looks": "ten or two minutes off",
+   "suggests": "may slip while counting up",
+   "next": "jump by tens and fives to 60, then check: do both add up to 60?"
+  },
+  "counts-an-hour-as-a-hundred": {
+   "looks": "counts up to 100 or takes away like ordinary numbers",
+   "suggests": "may forget that an hour has 60 minutes",
+   "next": "ask: how many minutes to the next full hour?"
+  },
+  "stops-at-the-hour": {
+   "looks": "gives only the minutes up to the full hour",
+   "suggests": "may stop too early",
+   "next": "ask: does the bus leave on the hour?"
+  },
+  "counts-from-the-hour-only": {
+   "looks": "gives only the minutes after the full hour",
+   "suggests": "may count from the full hour, not from now",
+   "next": "ask: what time is it now? start counting there"
+  },
+  "one-minute-off": {
+   "looks": "one minute off",
+   "suggests": "may count the start as one, or lose one on the way",
+   "next": "count the steps, not the times"
+  }
+ },
+ "lines": {
+  "say": "say the time in another way",
+  "bus": "how many minutes are left?",
+  "say.t3m47": "which one means the same?",
+  "say.t3m47.why": "from 3:47 it is 13 minutes until 4:00, since 47 + 13 = 60",
+  "say.t6m52": "which one means the same?",
+  "say.t6m52.why": "from 6:52 it is 8 minutes until 7:00, since 52 + 8 = 60",
+  "say.t8m38": "which one means the same?",
+  "say.t8m38.why": "from 8:38 it is 22 minutes until 9:00, since 38 + 22 = 60",
+  "say.t1m56": "which one means the same?",
+  "say.t1m56.why": "from 1:56 it is 4 minutes until 2:00, since 56 + 4 = 60",
+  "say.t11m41": "which one means the same?",
+  "say.t11m41.why": "from 11:41 it is 19 minutes until 12:00, since 41 + 19 = 60",
+  "say.t4m49": "which one means the same?",
+  "say.t4m49.why": "from 4:49 it is 11 minutes until 5:00, since 49 + 11 = 60",
+  "say.t9m33": "which one means the same?",
+  "say.t9m33.why": "from 9:33 it is 27 minutes until 10:00, since 33 + 27 = 60",
+  "say.t12m53": "which one means the same?",
+  "say.t12m53.why": "from 12:53 it is 7 minutes until 1:00, since 53 + 7 = 60",
+  "say.b8to7": "which time is that?",
+  "say.b8to7.why": "it is not 7 yet; 8 minutes before 7:00 it is 52 minutes past 6",
+  "say.b14to3": "which time is that?",
+  "say.b14to3.why": "it is not 3 yet; 14 minutes before 3:00 it is 46 minutes past 2",
+  "say.b21to10": "which time is that?",
+  "say.b21to10.why": "it is not 10 yet; 21 minutes before 10:00 it is 39 minutes past 9",
+  "say.b4to1": "which time is that?",
+  "say.b4to1.why": "it is not 1 yet; 4 minutes before 1:00 it is 56 minutes past 12",
+  "say.b17to6": "which time is that?",
+  "say.b17to6.why": "it is not 6 yet; 17 minutes before 6:00 it is 43 minutes past 5",
+  "say.b26to12": "which time is that?",
+  "say.b26to12.why": "it is not 12 yet; 26 minutes before 12:00 it is 34 minutes past 11",
+  "say.b12to9": "which time is that?",
+  "say.b12to9.why": "it is not 9 yet; 12 minutes before 9:00 it is 48 minutes past 8",
+  "say.b23to5": "which time is that?",
+  "say.b23to5.why": "it is not 5 yet; 23 minutes before 5:00 it is 37 minutes past 4",
+  "bus.n758g805": "how many minutes are left?",
+  "bus.n758g805.why": "2 minutes to 8:00, and 5 more: 7",
+  "bus.n347g402": "how many minutes are left?",
+  "bus.n347g402.why": "13 minutes to 4:00, and 2 more: 15",
+  "bus.n1152g1210": "how many minutes are left?",
+  "bus.n1152g1210.why": "8 minutes to 12:00, and 10 more: 18",
+  "bus.n539g600": "how many minutes are left?",
+  "bus.n539g600.why": "21 minutes to 6:00: 21",
+  "bus.n944g1013": "how many minutes are left?",
+  "bus.n944g1013.why": "16 minutes to 10:00, and 13 more: 29",
+  "bus.n1255g108": "how many minutes are left?",
+  "bus.n1255g108.why": "5 minutes to 1:00, and 8 more: 13",
+  "bus.n236g301": "how many minutes are left?",
+  "bus.n236g301.why": "24 minutes to 3:00, and 1 more: 25",
+  "bus.n651g720": "how many minutes are left?",
+  "bus.n651g720.why": "9 minutes to 7:00, and 20 more: 29",
+  "bus.n817g845": "how many minutes are left?",
+  "bus.n817g845.why": "from minute 17 to minute 45 it is 45 − 17 = 28",
+  "bus.n408g431": "how many minutes are left?",
+  "bus.n408g431.why": "from minute 8 to minute 31 it is 31 − 8 = 23",
+  "bus.n1029g1052": "how many minutes are left?",
+  "bus.n1029g1052.why": "from minute 29 to minute 52 it is 52 − 29 = 23",
+  "bus.n148g206": "how many minutes are left?",
+  "bus.n148g206.why": "12 minutes to 2:00, and 6 more: 18",
+  "bus.n733g804": "how many minutes are left?",
+  "bus.n733g804.why": "27 minutes to 8:00, and 4 more: 31",
+  "bus.n1157g1219": "how many minutes are left?",
+  "bus.n1157g1219.why": "3 minutes to 12:00, and 19 more: 22"
+ },
+ "tasks": [
+  {
+   "id": "to-or-past",
+   "can": "say",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "say",
+    "items": [
+     {
+      "id": "t3m47",
+      "show": "3:47",
+      "a": "13 minutes to 4",
+      "no": {
+       "13 minutes to 3": "keeps-the-hour",
+       "53 minutes to 4": "counts-an-hour-as-a-hundred"
+      }
+     },
+     {
+      "id": "t6m52",
+      "show": "6:52",
+      "a": "8 minutes to 7",
+      "no": {
+       "8 minutes to 6": "keeps-the-hour",
+       "52 minutes to 7": "mixes-past-and-to"
+      }
+     },
+     {
+      "id": "t8m38",
+      "show": "8:38",
+      "a": "22 minutes to 9",
+      "no": {
+       "22 minutes to 8": "keeps-the-hour",
+       "12 minutes to 9": "miscounts-the-minutes"
+      }
+     },
+     {
+      "id": "t1m56",
+      "show": "1:56",
+      "a": "4 minutes to 2",
+      "no": {
+       "4 minutes to 1": "keeps-the-hour",
+       "44 minutes to 2": "counts-an-hour-as-a-hundred"
+      }
+     },
+     {
+      "id": "t11m41",
+      "show": "11:41",
+      "a": "19 minutes to 12",
+      "no": {
+       "19 minutes to 11": "keeps-the-hour",
+       "41 minutes to 12": "mixes-past-and-to"
+      }
+     },
+     {
+      "id": "t4m49",
+      "show": "4:49",
+      "a": "11 minutes to 5",
+      "no": {
+       "11 minutes to 4": "keeps-the-hour",
+       "1 minute to 5": "miscounts-the-minutes"
+      }
+     },
+     {
+      "id": "t9m33",
+      "show": "9:33",
+      "a": "27 minutes to 10",
+      "no": {
+       "27 minutes to 9": "keeps-the-hour",
+       "67 minutes to 10": "counts-an-hour-as-a-hundred"
+      }
+     },
+     {
+      "id": "t12m53",
+      "show": "12:53",
+      "a": "7 minutes to 1",
+      "no": {
+       "7 minutes to 12": "keeps-the-hour",
+       "53 minutes to 1": "mixes-past-and-to"
+      }
+     },
+     {
+      "id": "b8to7",
+      "show": "8 minutes to 7",
+      "a": "6:52",
+      "no": {
+       "6:08": "mixes-past-and-to",
+       "6:42": "miscounts-the-minutes"
+      }
+     },
+     {
+      "id": "b14to3",
+      "show": "14 minutes to 3",
+      "a": "2:46",
+      "no": {
+       "2:14": "mixes-past-and-to",
+       "3:14": "mixes-past-and-to"
+      }
+     },
+     {
+      "id": "b21to10",
+      "show": "21 minutes to 10",
+      "a": "9:39",
+      "no": {
+       "10:21": "mixes-past-and-to",
+       "10:39": "keeps-the-hour"
+      }
+     },
+     {
+      "id": "b4to1",
+      "show": "4 minutes to 1",
+      "a": "12:56",
+      "no": {
+       "12:04": "mixes-past-and-to",
+       "12:46": "miscounts-the-minutes"
+      }
+     },
+     {
+      "id": "b17to6",
+      "show": "17 minutes to 6",
+      "a": "5:43",
+      "no": {
+       "5:17": "mixes-past-and-to",
+       "6:17": "mixes-past-and-to"
+      }
+     },
+     {
+      "id": "b26to12",
+      "show": "26 minutes to 12",
+      "a": "11:34",
+      "no": {
+       "12:26": "mixes-past-and-to",
+       "12:34": "keeps-the-hour"
+      }
+     },
+     {
+      "id": "b12to9",
+      "show": "12 minutes to 9",
+      "a": "8:48",
+      "no": {
+       "8:12": "mixes-past-and-to",
+       "8:38": "miscounts-the-minutes"
+      }
+     },
+     {
+      "id": "b23to5",
+      "show": "23 minutes to 5",
+      "a": "4:37",
+      "no": {
+       "4:23": "mixes-past-and-to",
+       "5:23": "mixes-past-and-to"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "how-long-until-the-bus",
+   "can": "left",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "bus",
+    "items": [
+     {
+      "id": "n758g805",
+      "show": "It is 7:58. The bus leaves at 8:05.",
+      "a": "7",
+      "no": {
+       "2": "stops-at-the-hour",
+       "5": "counts-from-the-hour-only"
+      }
+     },
+     {
+      "id": "n347g402",
+      "show": "It is 3:47. The bus leaves at 4:02.",
+      "a": "15",
+      "no": {
+       "2": "counts-from-the-hour-only",
+       "55": "counts-an-hour-as-a-hundred"
+      }
+     },
+     {
+      "id": "n1152g1210",
+      "show": "It is 11:52. The bus leaves at 12:10.",
+      "a": "18",
+      "no": {
+       "19": "one-minute-off",
+       "58": "counts-an-hour-as-a-hundred"
+      }
+     },
+     {
+      "id": "n539g600",
+      "show": "It is 5:39. The bus leaves at 6:00.",
+      "a": "21",
+      "no": {
+       "0": "counts-from-the-hour-only",
+       "20": "one-minute-off"
+      }
+     },
+     {
+      "id": "n944g1013",
+      "show": "It is 9:44. The bus leaves at 10:13.",
+      "a": "29",
+      "no": {
+       "13": "counts-from-the-hour-only",
+       "69": "counts-an-hour-as-a-hundred"
+      }
+     },
+     {
+      "id": "n1255g108",
+      "show": "It is 12:55. The bus leaves at 1:08.",
+      "a": "13",
+      "no": {
+       "14": "one-minute-off",
+       "53": "counts-an-hour-as-a-hundred"
+      }
+     },
+     {
+      "id": "n236g301",
+      "show": "It is 2:36. The bus leaves at 3:01.",
+      "a": "25",
+      "no": {
+       "1": "counts-from-the-hour-only",
+       "24": "stops-at-the-hour"
+      }
+     },
+     {
+      "id": "n651g720",
+      "show": "It is 6:51. The bus leaves at 7:20.",
+      "a": "29",
+      "no": {
+       "20": "counts-from-the-hour-only",
+       "69": "counts-an-hour-as-a-hundred"
+      }
+     },
+     {
+      "id": "n817g845",
+      "show": "It is 8:17. The bus leaves at 8:45.",
+      "a": "28",
+      "no": {
+       "38": "miscounts-the-minutes",
+       "45": "counts-from-the-hour-only"
+      }
+     },
+     {
+      "id": "n408g431",
+      "show": "It is 4:08. The bus leaves at 4:31.",
+      "a": "23",
+      "no": {
+       "13": "miscounts-the-minutes",
+       "22": "one-minute-off"
+      }
+     },
+     {
+      "id": "n1029g1052",
+      "show": "It is 10:29. The bus leaves at 10:52.",
+      "a": "23",
+      "no": {
+       "22": "one-minute-off",
+       "52": "counts-from-the-hour-only"
+      }
+     },
+     {
+      "id": "n148g206",
+      "show": "It is 1:48. The bus leaves at 2:06.",
+      "a": "18",
+      "no": {
+       "19": "one-minute-off",
+       "58": "counts-an-hour-as-a-hundred"
+      }
+     },
+     {
+      "id": "n733g804",
+      "show": "It is 7:33. The bus leaves at 8:04.",
+      "a": "31",
+      "no": {
+       "4": "counts-from-the-hour-only",
+       "27": "stops-at-the-hour"
+      }
+     },
+     {
+      "id": "n1157g1219",
+      "show": "It is 11:57. The bus leaves at 12:19.",
+      "a": "22",
+      "no": {
+       "19": "counts-from-the-hour-only",
+       "62": "counts-an-hour-as-a-hundred"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "will-we-catch-it",
+   "can": "late",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "b": "the bus leaves at 8:23",
+      "w": "9 minutes",
+      "o": "6 minutes",
+      "a": "8:08",
+      "c": "15 minutes before 8:23"
+     },
+     {
+      "b": "the film begins at 4:10",
+      "w": "18 minutes",
+      "o": "7 minutes",
+      "a": "3:45",
+      "c": "25 minutes before 4:10: 10 back to 4:00, then 15 more"
+     },
+     {
+      "b": "the library closes at 5:30",
+      "w": "14 minutes",
+      "o": "20 minutes",
+      "a": "4:56",
+      "c": "34 minutes before 5:30: 30 back to 5:00, then 4 more"
+     }
+    ]
+   },
+   "materials": "paper and pencil | a dial with two paper hands, if it helps",
+   "setup": "tell it as a story: {b}; the way there takes {w}, and you want {o} to spare",
+   "ask": "ask: when must we leave at the latest? | your child shows the way back on a line or a dial | then: it is five minutes later than that now; what could we still do? | answer: {a}; {c} | then plan a real way with your own times",
+   "watch": [
+    {
+     "see": "adds the minutes to the time",
+     "means": "may go forward where the story goes back",
+     "next": "ask: do we leave before or after that?"
+    },
+    {
+     "see": "takes away as with ordinary numbers and gets 60 or more minutes",
+     "means": "may forget that an hour has 60 minutes",
+     "next": "go back to the full hour first"
+    },
+    {
+     "see": "takes away the way only",
+     "means": "may forget the time to spare",
+     "next": "read the story again and mark each number"
+    },
+    {
+     "see": "checks by going forward from the start",
+     "means": "may trust a check more than a feeling",
+     "next": "ask: what if the way takes 3 minutes longer?"
+    }
+   ],
+   "safety": "small paper hands: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "say-it-so-that-it-helps",
+   "can": "tell",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "6:56",
+      "q": "dinner is at 7",
+      "a": "4 minutes to 7",
+      "o": "6:56",
+      "r": "about 7"
+     },
+     {
+      "t": "2:03",
+      "q": "somebody asks if the 2 o’clock show has begun",
+      "a": "3 minutes past 2",
+      "o": "2:03",
+      "r": "about 2"
+     },
+     {
+      "t": "9:41",
+      "q": "you write down when a train came",
+      "a": "9:41",
+      "o": "19 minutes to 10",
+      "r": "about 20 to 10"
+     }
+    ]
+   },
+   "materials": "a drawn dial with small marks and two paper hands",
+   "setup": "set the hands to {t}",
+   "ask": "say: {q} | ask: what time is it, and how would you say it to that person? | then: say it in another way too | ask: when is one way better than the other? | answer: this may help most: {a}; the other way: {o} | both are right",
+   "watch": [
+    {
+     "see": "can say it one way only",
+     "means": "many people today use mostly one way",
+     "next": "show the full hour: how far is it from there?"
+    },
+    {
+     "see": "mixes up to and past",
+     "means": "may not think of the full hour as the middle",
+     "next": "ask: is the full hour still coming, or over?"
+    },
+    {
+     "see": "chooses the other way with a good reason",
+     "means": "just as right",
+     "next": "ask: who would like it better the other way?"
+    },
+    {
+     "see": "rounds: {r}",
+     "means": "fine for a quick word, not for writing it down",
+     "next": "ask: when must it be exact?"
+    }
+   ],
+   "safety": "small paper hands: choking risk for a child under 3 or one who mouths things"
+  }
+ ],
+ "left_out": {
+  "reading the hands": "telling-time-minute-3rd",
+  "one minute after 1:59": "telling-time-three-digit-precision-3rd",
+  "quarter to, ten to": "telling-time-5-minute-intervals-2nd"
+ },
+ "sources": [
+  "https://jnc.psychopen.eu/article/view/94"
+ ]
+}

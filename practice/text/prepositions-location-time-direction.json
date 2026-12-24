@@ -1,0 +1,136 @@
+{
+ "title": "Small words for where, when and which way",
+ "intro": "Your child is learning that a preposition can tell where something is, when it happens or which way it goes. One word can do several of these jobs, so the whole sentence decides.",
+ "errors": {
+  "place-and-way": {
+   "means": "Your child may not have asked if anything moves.",
+   "next": "Act it out and ask, \"Does it stay or go?\""
+  },
+  "word-has-one-job": {
+   "means": "Your child may have learned a list, and may be going by the word.",
+   "next": "Ask of the whole sentence, \"Does something move? Does it tell when?\""
+  },
+  "wrong-group": {
+   "means": "Your child may be guessing, or the groups may not be clear yet.",
+   "next": "Do two together and say the reason aloud each time."
+  },
+  "the-day-counts": {
+   "means": "Your child knows in the morning, or on Friday.",
+   "next": "Ask, \"Is a day named?\" If so, it is on."
+  },
+  "big-stretch-small-point": {
+   "means": "Your child may not have the three words yet.",
+   "next": "Use at for a point, on for a day, and in for a longer stretch."
+  },
+  "night-goes-alone": {
+   "means": "Your child may be following the pattern of in the evening.",
+   "next": "At night is a fixed pair. Say it five times."
+  }
+ },
+ "tasks": {
+  "where-when-which-way": {
+   "title": "Where, when, which way",
+   "about": "This checks whether your child can tell where, when and which way apart, by the sentence and not by the word."
+  },
+  "in-on-at": {
+   "title": "In, on or at?",
+   "about": "This checks whether your child can choose in, on or at for time."
+  },
+  "guide-the-toy": {
+   "title": "Guide the toy",
+   "materials": "A toy too big to swallow. You also need {p}.",
+   "setup": "Lay out on the floor {p}.",
+   "say": "Say, \"Tell me how to move the toy from start to end. I will do only what your words say.\" For example: {ex}. Stop halfway and ask, \"Where is it now?\" Then trade places, and try a way back.",
+   "watch": [
+    {
+     "see": "Uses exact words and mends them when the toy goes wrong.",
+     "means": "Your child may feel what each word does.",
+     "next": "Add a word: past, toward, from behind."
+    },
+    {
+     "see": "Says there and over there.",
+     "means": "The finger does the work.",
+     "next": "Say, \"I will shut my eyes. Which words help now?\""
+    },
+    {
+     "see": "Says in for into.",
+     "means": "This is very common in talk, and mostly clear.",
+     "next": "Ask, \"Is it in there already, or on its way?\""
+    },
+    {
+     "see": "Uses words from another language.",
+     "means": "The thought is there.",
+     "next": "Say the English one and go on."
+    }
+   ],
+   "safety": "Small toys and parts are a choking risk for a child under 3 or one who puts things in the mouth. Keep walkways clear afterward."
+  },
+  "one-word-two-pictures": {
+   "title": "Two pictures",
+   "materials": "Paper and a pencil.",
+   "setup": "Write both sentences: {a}. {b}.",
+   "say": "Say, \"Draw each one with an arrow for the way.\" A fair answer, first and then second: {n}. Ask, \"Which word made the arrow different?\" Your child finds another pair.",
+   "watch": [
+    {
+     "see": "Draws two different arrows.",
+     "means": "Your child may see what the word adds.",
+     "next": "Try through and past."
+    },
+    {
+     "see": "Draws both alike.",
+     "means": "Your child may be reading past the small word.",
+     "next": "Act it out with a toy."
+    },
+    {
+     "see": "Says the words mean the same in talk.",
+     "means": "At times people do use them loosely.",
+     "next": "Ask, \"When would it matter?\" One case is when you explain the way."
+    },
+    {
+     "see": "Finds a second meaning.",
+     "means": "That is good reading. Around has two.",
+     "next": "Draw that one too."
+    }
+   ]
+  },
+  "come-to-my-party": {
+   "title": "Come to my party",
+   "materials": "Paper and a pencil.",
+   "setup": "Say, \"You invite somebody to {e}.\"",
+   "say": "Say, \"Write the invitation. Tell which day, what time, where, and how to get there.\" For example: {ex}. Ask, \"Could somebody who has never been here find it?\" Ring all the small words for time and place.",
+   "watch": [
+    {
+     "see": "Has in, on and at in their places.",
+     "means": "Your child may have the pattern.",
+     "next": "Ask, \"What if it were in winter?\""
+    },
+    {
+     "see": "Writes Friday without on.",
+     "means": "That is common in American English, and fine.",
+     "next": "Ask, \"How would it go with on?\""
+    },
+    {
+     "see": "Writes at the weekend or on the weekend.",
+     "means": "One is British and one is American. Both are right where they are said.",
+     "next": "Ask, \"Which one do your people say?\""
+    },
+    {
+     "see": "Leaves out the way.",
+     "means": "Your child knows the way too well.",
+     "next": "Read it as a stranger and ask, \"Which way do I go?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "job": "What does the word in capitals help to tell here? Tap one. Then tap the check mark.",
+  "job.w": "Nothing goes there. It tells the place where something is or stays.",
+  "job.t": "It tells the time. Ask when.",
+  "job.d": "Something moves, and the word tells the way it goes.",
+  "time": "Something happens then. Which small word goes in front? Tap one. Then tap the check mark.",
+  "time.i": "This is a longer stretch of time: part of a day, a month, a season or a year.",
+  "time.o": "This is a day or a date. A part of one named day counts too.",
+  "time.a": "This is a point on the clock, or a short moment of the day.",
+  "time.night": "At night is a fixed pair. We say in the morning and in the evening."
+ }
+}

@@ -1,0 +1,136 @@
+{
+ "title": "Joining words: and, but, or, so and more",
+ "intro": "Your child is learning that and, but, or, so, yet, for and nor join two words, two groups of words or two whole sentences. Each one says how the two belong together.",
+ "errors": {
+  "does-not-follow": {
+   "means": "Your child may be guessing.",
+   "next": "Say both sentences alone. Then ask, \"Does the second one add, turn, choose or follow?\""
+  },
+  "loses-the-choice": {
+   "means": "Your child may be hearing a list.",
+   "next": "Ask, \"Can you have both?\""
+  },
+  "loses-the-second-no": {
+   "means": "Nor is rare in talk, so your child may not choose it after a no.",
+   "next": "Say both as whole sentences: She did not call. She did not write."
+  },
+  "result-for-reason": {
+   "means": "Your child may know that one makes the other happen, but not which.",
+   "next": "Ask, \"Which came first?\""
+  },
+  "loses-the-turn": {
+   "means": "Your child may not feel the turn.",
+   "next": "Ask, \"Did you expect that?\""
+  },
+  "overlooks-the-second-sentence": {
+   "means": "Your child may not see the new who or what after the joining word.",
+   "next": "Ask, \"Who does the second thing? Is that named again?\""
+  },
+  "comma-before-every-one": {
+   "means": "Your child may have learned that a comma goes before and.",
+   "next": "Read each side alone, before and after, and ask, \"Is each one a sentence?\""
+  },
+  "wrong-group": {
+   "means": "Your child may be guessing, or the groups may not be clear yet.",
+   "next": "Do two together and say the reason aloud each time."
+  }
+ },
+ "tasks": {
+  "which-one-joins": {
+   "title": "Which one joins?",
+   "about": "This checks whether your child can choose the joining word that fits the meaning."
+  },
+  "comma-or-none": {
+   "title": "Comma or none?",
+   "about": "This checks whether your child can tell a joined pair of sentences from a joined pair of parts."
+  },
+  "three-ends": {
+   "title": "Three ends",
+   "materials": "You need nothing. Use paper if you like.",
+   "setup": "Say: \"{b} ...\"",
+   "say": "Say, \"End it with so. Then with but. Then with {w}.\" For example: {so}; {but}; {or}. Ask, \"What did each small word promise the listener?\" Then your child gives you a beginning and picks your word.",
+   "watch": [
+    {
+     "see": "Ends all three so that the word fits.",
+     "means": "Your child may feel what each word promises.",
+     "next": "Try yet, and for in the sense of because."
+    },
+    {
+     "see": "Says nearly the same after so and but.",
+     "means": "Your child may be joining without thinking of how.",
+     "next": "Ask, \"Did you expect that?\" If not, use but. If it came from the first part, use so."
+    },
+    {
+     "see": "Begins the end with because.",
+     "means": "Your child gives the reason, which is a good thought.",
+     "next": "Ask, \"What came of it?\" That is so."
+    },
+    {
+     "see": "Tells a long story with and, and, and.",
+     "means": "Many people talk like that.",
+     "next": "Ask, \"Where could so or but tell more?\""
+    }
+   ]
+  },
+  "one-small-word": {
+   "title": "One small word",
+   "materials": "You need nothing.",
+   "setup": "Say it with and: \"{a}, and {b}.\" Then say it with but: \"{a}, but {b}.\"",
+   "say": "Ask, \"What does the one who says but seem to think?\" One answer: {n}. Ask, \"Is that thought fair?\" Then try so in the same place and ask, \"What does it claim now?\" Your child makes a pair of their own.",
+   "watch": [
+    {
+     "see": "Finds the hidden thought.",
+     "means": "Your child may hear more than the words say.",
+     "next": "Listen for a but in an advertisement."
+    },
+    {
+     "see": "Says that both mean the same.",
+     "means": "The facts are the same, but the hint is not.",
+     "next": "Ask, \"Which one sounds surprised?\""
+    },
+    {
+     "see": "Agrees with the hint.",
+     "means": "Many people think so.",
+     "next": "Ask, \"Do you know somebody who is different?\""
+    },
+    {
+     "see": "Turns the two parts round.",
+     "means": "That is a fine test, because the end sounds stronger.",
+     "next": "Say both and ask, \"Which half stays in your ear?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "join.rain": "Which word fits? Tap one. Then tap the check mark.",
+  "join.rain.why": "Having no umbrella came first, and that is why we ran. So tells what came of it.",
+  "join.juice": "Which word fits? Tap one. Then tap the check mark.",
+  "join.juice.why": "Only one can be had, and or gives a choice.",
+  "join.call": "Which word fits? Tap one. Then tap the check mark.",
+  "join.call.why": "She did neither. Nor adds one more no.",
+  "join.ill": "The second part gives the reason. Which word says so? Tap one. Then tap the check mark.",
+  "join.ill.why": "Being ill is the reason, and for gives a reason, as because does.",
+  "join.line": "Which word fits? Tap one. Then tap the check mark.",
+  "join.line.why": "You would expect the opposite. Yet shows the surprise.",
+  "join.bag": "Which word fits? Tap one. Then tap the check mark.",
+  "join.bag.why": "Heavy goes against what small makes you expect.",
+  "join.bread": "Which word fits? Tap one. Then tap the check mark.",
+  "join.bread.why": "They had both, and the word and adds.",
+  "join.bridge": "Which word fits? Tap one. Then tap the check mark.",
+  "join.bridge.why": "The closed bridge came first, and taking the boat came of it.",
+  "join.hurry": "Which word fits? Tap one. Then tap the check mark.",
+  "join.hurry.why": "One of the two will happen. We hurry, or we miss the bus.",
+  "join.soup": "Which word fits? Tap one. Then tap the check mark.",
+  "join.soup.why": "The second part turns against the first.",
+  "join.fish": "Which word fits? Tap one. Then tap the check mark.",
+  "join.fish.why": "It is neither of the two. Nor adds one more no.",
+  "join.lamp": "The second part gives the reason. Which word says so? Tap one. Then tap the check mark.",
+  "join.lamp.why": "The dark is the reason for the lamp, and for gives a reason.",
+  "join.both": "Which word fits? Tap one. Then tap the check mark.",
+  "join.both.why": "Together means that both did it, and the word and adds.",
+  "comma": "By the school rule, does a comma go in front of the word in capitals? Tap one. Then tap the check mark.",
+  "comma.c": "A whole sentence stands on each side. The second part has its own who or what, and its own verb.",
+  "comma.n": "What follows could not stand alone, because nobody new is named with a verb.",
+  "comma.names": "And joins two names here. Ana alone is no sentence, so there are not two sentences."
+ }
+}

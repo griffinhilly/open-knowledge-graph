@@ -1,0 +1,142 @@
+{
+ "title": "Clauses that can stand alone",
+ "intro": "Your child is learning that an independent clause has a subject and its verb and can stand alone as a sentence. A dependent clause has both but waits for more, and a phrase lacks one of them.",
+ "errors": {
+  "short-means-unfinished": {
+   "means": "Your child may be going by length.",
+   "next": "Ask, \"Is there a subject? A verb? Does it wait for more?\""
+  },
+  "any-verb-will-do": {
+   "means": "Your child has found a subject and a verb, and stopped there.",
+   "next": "Say it aloud and stop. Ask, \"What does the listener wait for?\""
+  },
+  "any-first-word-waits": {
+   "means": "Your child may be going by the word because, before or after.",
+   "next": "Look at what comes right after that word. Ask, \"Is it a subject with its verb, or only a time or a reason?\""
+  },
+  "no-verb-found-out": {
+   "means": "Your child may be going by length, or may not be looking for the verb.",
+   "next": "Ask, \"Who does what?\" Say it in one breath."
+  },
+  "wrong-group": {
+   "means": "Your child may be guessing, or the groups may not be clear yet.",
+   "next": "Do two together and say the reason aloud each time."
+  },
+  "comma-alone": {
+   "means": "Your child hears a short stop, and hears it well.",
+   "next": "Read each side alone. If they are two sentences, use a period, or add and, but or so."
+  },
+  "leaves-a-piece-alone": {
+   "means": "Talk does that all the time.",
+   "next": "Ask, \"Does the piece with because or when stand alone?\""
+  },
+  "nothing-between": {
+   "means": "Your child may write as fast as they think.",
+   "next": "Read it aloud and stamp where a new sentence starts."
+  }
+ },
+ "tasks": {
+  "alone-or-waiting": {
+   "title": "Alone or waiting?",
+   "about": "This checks whether your child can tell an independent clause, a dependent clause and a phrase apart."
+  },
+  "join-or-part": {
+   "title": "Join or part",
+   "about": "This checks whether your child can find the version that joins or parts two clauses in the school way."
+  },
+  "finish-what-waits": {
+   "title": "Finish what waits",
+   "materials": "You need nothing.",
+   "setup": "Say these words and stop, as if somebody had called you away: {p} ...",
+   "say": "Say, \"Finish it. Say it once with my part first, and once with my part last.\" For example: {ex}. Ask, \"Which one word made us wait?\" Answer: {w}. Say it without that word and ask, \"Does it still wait?\" Then your child leaves you hanging.",
+   "watch": [
+    {
+     "see": "Names the word that makes it wait.",
+     "means": "Your child may see what makes a clause dependent.",
+     "next": "Try while, until and unless."
+    },
+    {
+     "see": "Repeats the whole and adds and.",
+     "means": "The listener may still be waiting.",
+     "next": "Ask, \"What happened when the moon came up?\""
+    },
+    {
+     "see": "Says that it is a fine answer to a question.",
+     "means": "That is right. \"Why?\" \"Because the bridge was closed.\"",
+     "next": "Ask, \"What sort of text needs the other half too?\""
+    },
+    {
+     "see": "Puts the part that waits last and asks about the comma.",
+     "means": "By the school rule, a part that waits takes a comma after it when it comes first. When it comes last, there is mostly no comma.",
+     "next": "Read both aloud and ask, \"Where do you stop?\""
+    }
+   ],
+   "values": {
+    "when the moon came up, the owls began to call; the owls began to call when the moon came up": "When the moon came up, the owls began to call. The owls began to call when the moon came up",
+    "because the bridge was closed, we took the boat; we took the boat because the bridge was closed": "Because the bridge was closed, we took the boat. We took the boat because the bridge was closed",
+    "if the robot falls over, it calls for help; the robot calls for help if it falls over": "If the robot falls over, it calls for help. The robot calls for help if it falls over",
+    "although it was raining, they went for a swim; they went for a swim although it was raining": "Although it was raining, they went for a swim. They went for a swim although it was raining"
+   }
+  },
+  "where-does-it-end": {
+   "title": "Where does it end?",
+   "materials": "Paper and a pencil.",
+   "setup": "Write this without any marks: {t}",
+   "say": "Say, \"Read it aloud. Draw a line where one sentence could end and the next could begin.\" Answer: {n} parts can stand alone: {a}. Then your child writes it properly, at least once with a period and once with and, but or so. Ask, \"Could the lines stand somewhere else too?\"",
+   "watch": [
+    {
+     "see": "Tests each part to see if it can stand alone.",
+     "means": "Your child may have a method as well as an ear.",
+     "next": "Your child makes one for you."
+    },
+    {
+     "see": "Cuts in front of although or because.",
+     "means": "Your child has seen a clause, but this one waits.",
+     "next": "Read only that piece aloud and ask, \"Is it finished?\""
+    },
+    {
+     "see": "Finds another cut that works.",
+     "means": "That is fine if each piece can stand alone.",
+     "next": "Read both and ask, \"Does the meaning change?\""
+    },
+    {
+     "see": "Puts a comma at each line.",
+     "means": "Your child hears the stops. School wants more there.",
+     "next": "Swap each comma for a period, and then for a comma with and."
+    }
+   ],
+   "values": {
+    "three": "Three"
+   }
+  }
+ },
+ "lines": {
+  "kind": "Could this stand alone as a sentence? The capital letter, the end mark and any comma are left out. Tap one. Then tap the check mark.",
+  "kind.i": "It has a subject and its verb, and no word at the start makes it wait.",
+  "kind.d": "It has a subject and a verb, but its first word makes the listener wait for the rest.",
+  "kind.p": "There is no subject with a verb that goes with it.",
+  "join.bell": "Which one is right in school writing? Tap one. Then tap the check mark.",
+  "join.bell.why": "A semicolon can stand between two whole sentences that belong together.",
+  "join.soup": "Which one is right in school writing? Tap one. Then tap the check mark.",
+  "join.soup.why": "A comma together with so joins two whole sentences.",
+  "join.late": "Which one is right in school writing? Tap one. Then tap the check mark.",
+  "join.late.why": "A comma together with so joins two whole sentences.",
+  "join.stayed": "Which one is right in school writing? Tap one. Then tap the check mark.",
+  "join.stayed.why": "Because it rained waits for the rest, so it stays in the same sentence.",
+  "join.film": "Which one is right in school writing? Tap one. Then tap the check mark.",
+  "join.film.why": "When the film ended cannot stand alone.",
+  "join.drums": "Which one is right in school writing? Tap one. Then tap the check mark.",
+  "join.drums.why": "A comma together with and joins two whole sentences.",
+  "join.door": "Which one is right in school writing? Tap one. Then tap the check mark.",
+  "join.door.why": "A comma together with but joins two whole sentences.",
+  "join.dog": "Which one is right in school writing? Tap one. Then tap the check mark.",
+  "join.dog.why": "A comma together with but joins two whole sentences.",
+  "join.cold": "Which one is right in school writing? Tap one. Then tap the check mark.",
+  "join.cold.why": "If you are cold waits for the rest, so it stays in the same sentence.",
+  "join.lamp": "Which one is right in school writing? Tap one. Then tap the check mark.",
+  "join.lamp.why": "A semicolon can stand between two whole sentences that belong together.",
+  "join.gate": "Which one is right in school writing? Tap one. Then tap the check mark.",
+  "join.gate.why": "Both parts can stand alone, so a period fits.",
+  "kind.start": "The front part only tells when or why. After it come a subject and its verb, and nothing makes them wait."
+ }
+}

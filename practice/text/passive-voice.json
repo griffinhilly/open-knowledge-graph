@@ -1,0 +1,176 @@
+{
+ "title": "Done by somebody: the passive",
+ "intro": "Your child is learning the difference between a sentence where the subject does something and one where it is done to the subject. What happened stays the same, and what the sentence is about changes.",
+ "errors": {
+  "nobody-named-so-active": {
+   "means": "Your child may be looking for by.",
+   "next": "Add by somebody and ask, \"Does it fit?\""
+  },
+  "was-means-passive": {
+   "means": "Your child may have learned to look for was.",
+   "next": "Ask, \"Is something done to the subject? By whom?\""
+  },
+  "by-means-passive": {
+   "means": "Your child may be looking for by.",
+   "next": "Ask, \"Does by tell who did it, or where?\""
+  },
+  "wrong-group": {
+   "means": "Your child may be guessing, or the groups may not be clear yet.",
+   "next": "Do two together and say the reason aloud each time."
+  },
+  "things-turned-over": {
+   "means": "Your child may be swapping the words and not the verb.",
+   "next": "Draw it and ask, \"Does that happen?\""
+  },
+  "first-one-does-it": {
+   "means": "The first one named does it in most sentences, so the ear expects that.",
+   "next": "Look at the verb and ask, \"Is it was chased, or chased?\""
+  },
+  "changes-the-time": {
+   "means": "Your child may be keeping the pattern was ...ed for all.",
+   "next": "Ask, \"Has it happened already?\""
+  },
+  "makes-up-the-doer": {
+   "means": "Your child fills the gap, as listeners do.",
+   "next": "Point to the word that says so. Ask, \"Is there one?\""
+  },
+  "misses-the-doer": {
+   "means": "Your child may stop reading at the verb.",
+   "next": "Read on past the verb and ask, \"Who stands after by?\""
+  }
+ },
+ "tasks": {
+  "done-to-it": {
+   "title": "Done to it?",
+   "about": "This checks whether your child can tell a passive sentence from other sentences with is and was."
+  },
+  "turn-it-and-keep-it": {
+   "title": "Turn it, keep it",
+   "about": "This checks whether your child can keep track of who does what when the sentence is turned."
+  },
+  "who-is-hiding": {
+   "title": "Who is hiding?",
+   "materials": "You need nothing.",
+   "setup": "Say, \"{l}\"",
+   "say": "Ask, \"Who is not named here?\" Answer: {q}. Ask, \"Why might the speaker leave that out? Is it fair?\" One view: {v} Your child says it again so that somebody is named, and then listens for such a sentence in the news or on a sign.",
+   "watch": [
+    {
+     "see": "Sees that leaving out can be honest or a way out.",
+     "means": "Your child may read what is not said.",
+     "next": "Ask, \"When did you last say, It got broken?\""
+    },
+    {
+     "see": "Says that such sentences are bad.",
+     "means": "Your child may have heard that rule, or may dislike the hiding.",
+     "next": "Ask, \"How would you say it if you did not know?\""
+    },
+    {
+     "see": "Makes up who did it.",
+     "means": "Listeners like to fill the gap.",
+     "next": "Ask, \"Which word told you?\""
+    },
+    {
+     "see": "Tells of something of their own.",
+     "means": "Hear it out. There is no trial today.",
+     "next": "Say, \"Thank you for telling me.\""
+    }
+   ],
+   "values": {
+    "fair if you do not know; a way out if it was you": "it is fair if you do not know. It is a way out if it was you.",
+    "mostly a way out; who made them, and what will they do now?": "it is mostly a way out. Who made them, and what will they do now?",
+    "fair: the text is about the museum": "it is fair, because the text is about the museum.",
+    "open; it helps to know whom to ask": "it is an open question. It helps to know whom to ask."
+   }
+  },
+  "turn-the-camera": {
+   "title": "Turn the camera",
+   "materials": "Paper and a pencil.",
+   "setup": "Tell your child what happens: {e}.",
+   "say": "Say, \"Draw it twice. Make one picture close to the one who does it, and one close to the one it happens to. Under each, write a sentence that begins with what is close.\" For example: {a}. {b}. Ask, \"In a story about the second one, which sentence would you use?\"",
+   "watch": [
+    {
+     "see": "Begins each sentence with what the picture shows.",
+     "means": "Your child may use the form to point the camera.",
+     "next": "Your child goes on for two more sentences without moving the camera."
+    },
+    {
+     "see": "Writes both in the active form.",
+     "means": "That is often possible: The ball flew into the lake.",
+     "next": "Ask, \"Can you keep the one who does it in, after by?\""
+    },
+    {
+     "see": "Turns the sentence and changes who does it.",
+     "means": "The pattern is slippery.",
+     "next": "Act it out with toys."
+    },
+    {
+     "see": "Likes one form much better.",
+     "means": "That is taste. The active form is shorter.",
+     "next": "Ask, \"What does the other one do well?\""
+    }
+   ]
+  },
+  "how-it-is-made": {
+   "title": "How it is made",
+   "materials": "You need {p}. You also need a pencil and paper to write on.",
+   "setup": "Your child makes {t}, or pretends to, slowly.",
+   "say": "Say, \"Now write in three to five sentences how it is done, without I, you or we.\" For example: {s}. Read it back and ask, \"Does it sound like a museum sign or a science book?\" Then your child writes one step as an order to the reader. Ask, \"Which text helps somebody who wants to make one?\"",
+   "watch": [
+    {
+     "see": "Keeps the makers out, and it still reads well.",
+     "means": "Your child may see what the form is good for.",
+     "next": "Look for such lines on a package or in a science book."
+    },
+    {
+     "see": "Slips back to you or I.",
+     "means": "That is the natural way to tell it.",
+     "next": "Mark that line and turn it: The sheet is ..."
+    },
+    {
+     "see": "Writes orders only.",
+     "means": "That is the usual form for a recipe, and it is good.",
+     "next": "Ask, \"How would a museum tell it?\""
+    },
+    {
+     "see": "Finds the text stiff.",
+     "means": "It is stiff. That is the price.",
+     "next": "Ask, \"Where would you mix in a person?\""
+    }
+   ],
+   "values": {
+    "the sheet is folded in half": "The sheet is folded in half",
+    "the sheet is folded back and forth": "The sheet is folded back and forth",
+    "the paper is folded and put in an envelope": "The paper is folded and put in an envelope"
+   }
+  }
+ },
+ "lines": {
+  "pass": "Is this sentence passive? Is something done to its subject? Tap one. Then tap the check mark.",
+  "pass.p": "Something is done to the subject, and you could add by somebody.",
+  "pass.n": "The subject does something or moves.",
+  "pass.be": "Was or is only links here. It tells what the subject is like, and nothing is done to it.",
+  "pass.by": "By tells where here, not who did it. The subject does it.",
+  "turn.ball": "Which one tells the same? Tap one. Then tap the check mark.",
+  "turn.ball.why": "Maria still does it. Now the sentence is about the ball.",
+  "turn.goat": "Which one tells the same? Tap one. Then tap the check mark.",
+  "turn.goat.why": "The goat walks behind in both.",
+  "turn.king": "Which one tells the same? Tap one. Then tap the check mark.",
+  "turn.king.why": "In was fooled by, the one after by did it.",
+  "turn.owl": "Which one tells the same? Tap one. Then tap the check mark.",
+  "turn.owl.why": "The one after by did it: the fox.",
+  "turn.wall": "Which one tells the same? Tap one. Then tap the check mark.",
+  "turn.wall.why": "It has not happened yet, so the wall will be painted.",
+  "turn.cat": "Which one tells the same? Tap one. Then tap the check mark.",
+  "turn.cat.why": "The birds still watch, and it still goes on, so the cat is watched.",
+  "turn.nurse": "Who said thank you? Tap one. Then tap the check mark.",
+  "turn.nurse.why": "In was thanked by, the one after by did it.",
+  "turn.gate": "Who left it open? Tap one. Then tap the check mark.",
+  "turn.gate.why": "The gate was left open, with no by. The sentence keeps quiet about who did it.",
+  "turn.wolf": "Who saw somebody? Tap one. Then tap the check mark.",
+  "turn.wolf.why": "In was seen by, the one after by did the seeing.",
+  "turn.letter": "Who read it? Tap one. Then tap the check mark.",
+  "turn.letter.why": "There is no by, so the reader is not named.",
+  "turn.lion": "Who gave help? Tap one. Then tap the check mark.",
+  "turn.lion.why": "In was helped by, the one after by gave help."
+ }
+}

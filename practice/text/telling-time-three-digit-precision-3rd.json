@@ -1,0 +1,187 @@
+{
+ "title": "Time over the full hour",
+ "intro": "Your child is learning that an hour has 60 minutes, and to count and set times to the minute.",
+ "errors": {
+  "one-hour-too-far": {
+   "means": "Your child may be changing the hour twice.",
+   "next": "Say each minute aloud and listen for the new hour."
+  },
+  "one-minute-off": {
+   "means": "Your child may lose count and go one step too far.",
+   "next": "Touch each minute on the dial while counting. The first step leads away from the start: 1:59, one, 2:00."
+  },
+  "counts-an-hour-as-a-hundred": {
+   "means": "Your child may be taking time for ordinary numbers.",
+   "next": "Ask, \"Which minute comes just before 3:00?\""
+  },
+  "forgets-the-new-hour": {
+   "means": "Your child may be counting the minutes only.",
+   "next": "Ask, \"What did the short hand do when the long hand passed the 12?\""
+  },
+  "goes-past-sixty": {
+   "means": "Your child may be counting on as with other numbers.",
+   "next": "Watch a digital clock change from 59."
+  },
+  "one-mark-off": {
+   "means": "Your child may miscount the small marks, or count the number itself as the first one.",
+   "next": "Show that the first mark after the number is one."
+  },
+  "takes-the-digits-as-places": {
+   "means": "Your child may be taking the two digits for number and marks.",
+   "next": "Count by fives around the dial and ask, \"Where is 40?\""
+  },
+  "one-number-off": {
+   "means": "Your child may lose count of the fives, or count the 12 as the first five.",
+   "next": "Start at the 12 with 0. The 1 is five."
+  }
+ },
+ "tasks": {
+  "over-the-full-hour": {
+   "title": "Over the full hour",
+   "about": "This checks whether your child counts minutes on and back over the full hour."
+  },
+  "place-the-long-hand": {
+   "title": "Where is the long hand?",
+   "about": "This checks whether your child says where the long hand is for a given minute."
+  },
+  "set-it-by-ear": {
+   "title": "Set it by ear",
+   "materials": "Two drawn dials with small marks, two paper hands for each (a short and a long one, laid on, not fastened) and a pencil.",
+   "setup": "Sit back to back, with a dial and two hands for each of you.",
+   "say": "Say the time only once: {t}. You both set it, then compare. Ask, \"How did you find the place for the long hand? Where exactly is the short hand? What was it one minute before? What will it be one minute later?\" Answer: long hand {l}; short hand {s}; {x}. Next time your child says a time for you.",
+   "watch": [
+    {
+     "see": "Puts the long hand right and the short hand right on a number.",
+     "means": "Your child may not think of the short hand creeping.",
+     "next": "Ask, \"How much of this hour is over?\""
+    },
+    {
+     "see": "Puts the short hand near the wrong number late in the hour.",
+     "means": "Your child may set it by the hour that comes.",
+     "next": "Ask, \"Has the next hour begun?\""
+    },
+    {
+     "see": "Counts all marks one by one from the 12.",
+     "means": "That is right, only slow.",
+     "next": "Ask, \"Where could you jump by fives?\""
+    },
+    {
+     "see": "Finds that your two clocks differ.",
+     "means": "One of you may be wrong, and it can be you.",
+     "next": "Say your steps aloud, one after the other."
+    }
+   ],
+   "safety": "Small paper hands are a choking risk for a child under 3 or one who mouths things."
+  },
+  "is-there-a-one-sixty": {
+   "title": "Is there a 1:60?",
+   "materials": "Paper and a pencil, and a dial with two paper hands.",
+   "setup": "Write these times in a row, one minute apart: {s}.",
+   "say": "Say, \"Somebody counted minutes like this.\" Ask, \"Is it right? Show it with the hands. Why do the minutes not go on to 99? Where does the full hour go?\" Answer: {a}. Note that {w}.",
+   "watch": [
+    {
+     "see": "{v}",
+     "means": "{x}",
+     "next": "{y}"
+    },
+    {
+     "see": "Says there is a new hour after 59.",
+     "means": "Your child may see that 60 minutes are packed into one hour.",
+     "next": "Ask, \"Where else do we pack things: pennies, inches, days?\""
+    },
+    {
+     "see": "Knows clocks that show 13:00.",
+     "means": "That is right for a clock with 24 hours.",
+     "next": "Ask, \"What does our clock show then?\""
+    },
+    {
+     "see": "Changes the minutes but not the hour.",
+     "means": "Your child may be looking at one part only.",
+     "next": "Ask, \"What did the short hand do?\""
+    }
+   ],
+   "safety": "Small paper hands are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "says it is right because the numbers go on": "Says it is right because the numbers go on.",
+    "says it is right because 99 comes before 100": "Says it is right because 99 comes before 100.",
+    "says it is wrong because the dial has no 13": "Says it is wrong because the dial has no 13.",
+    "may count time like ordinary numbers": "Your child may be counting time like ordinary numbers.",
+    "right for this dial; may not have met a clock with 24 hours": "That is right for this dial. Your child may not have met a clock with 24 hours.",
+    "turn the long hand once around and count the marks": "Turn the long hand once around and count the marks.",
+    "ask: where have you seen 13:00, on a phone or a timetable?": "Ask, \"Where have you seen 13:00, on a phone or a timetable?\""
+   }
+  }
+ },
+ "lines": {
+  "roll": "The time goes on or back. What time is it then? Tap one. Then tap the check mark.",
+  "put": "Where does the long hand point? Tap one. Then tap the check mark.",
+  "roll.h1m59on1": "What time is it 1 minute later? Tap one. Then tap the check mark.",
+  "roll.h1m59on1.why": "1 minute later it is 2:00. After 59 comes 00 and a new hour.",
+  "roll.h4m58on4": "What time is it 4 minutes later? Tap one. Then tap the check mark.",
+  "roll.h4m58on4.why": "2 minutes to 5:00, then 2 more: 5:02. After 59 comes 00 and a new hour.",
+  "roll.h12m57on5": "What time is it 5 minutes later? Tap one. Then tap the check mark.",
+  "roll.h12m57on5.why": "3 minutes to 1:00, then 2 more: 1:02. After 59 comes 00 and a new hour.",
+  "roll.h11m59on2": "What time is it 2 minutes later? Tap one. Then tap the check mark.",
+  "roll.h11m59on2.why": "1 minute to 12:00, then 1 more: 12:01. After 59 comes 00 and a new hour.",
+  "roll.h3m02back5": "What time is it 5 minutes earlier? Tap one. Then tap the check mark.",
+  "roll.h3m02back5.why": "2 minutes back to 3:00, then 3 more: 2:57.",
+  "roll.h7m00back1": "What time is it 1 minute earlier? Tap one. Then tap the check mark.",
+  "roll.h7m00back1.why": "One hour before 7:00 has 60 minutes. Go back 1: 6:59.",
+  "roll.h1m03back4": "What time is it 4 minutes earlier? Tap one. Then tap the check mark.",
+  "roll.h1m03back4.why": "3 minutes back to 1:00, then 1 more: 12:59.",
+  "roll.h12m01back3": "What time is it 3 minutes earlier? Tap one. Then tap the check mark.",
+  "roll.h12m01back3.why": "1 minute back to 12:00, then 2 more: 11:58.",
+  "roll.h9m56on6": "What time is it 6 minutes later? Tap one. Then tap the check mark.",
+  "roll.h9m56on6.why": "4 minutes to 10:00, then 2 more: 10:02. After 59 comes 00 and a new hour.",
+  "roll.h5m59on1": "What time is it 1 minute later? Tap one. Then tap the check mark.",
+  "roll.h5m59on1.why": "1 minute later it is 6:00. After 59 comes 00 and a new hour.",
+  "roll.h8m04back6": "What time is it 6 minutes earlier? Tap one. Then tap the check mark.",
+  "roll.h8m04back6.why": "4 minutes back to 8:00, then 2 more: 7:58.",
+  "roll.h10m58on3": "What time is it 3 minutes later? Tap one. Then tap the check mark.",
+  "roll.h10m58on3.why": "2 minutes to 11:00, then 1 more: 11:01. After 59 comes 00 and a new hour.",
+  "roll.h2m01back2": "What time is it 2 minutes earlier? Tap one. Then tap the check mark.",
+  "roll.h2m01back2.why": "1 minute back to 2:00, then 1 more: 1:59.",
+  "roll.h6m55on8": "What time is it 8 minutes later? Tap one. Then tap the check mark.",
+  "roll.h6m55on8.why": "5 minutes to 7:00, then 3 more: 7:03. After 59 comes 00 and a new hour.",
+  "roll.h12m59on1": "What time is it 1 minute later? Tap one. Then tap the check mark.",
+  "roll.h12m59on1.why": "1 minute later it is 1:00. After 59 comes 00 and a new hour.",
+  "roll.h4m00back3": "What time is it 3 minutes earlier? Tap one. Then tap the check mark.",
+  "roll.h4m00back3.why": "One hour before 4:00 has 60 minutes. Go back 3: 3:57.",
+  "roll.h11m57on4": "What time is it 4 minutes later? Tap one. Then tap the check mark.",
+  "roll.h11m57on4.why": "3 minutes to 12:00, then 1 more: 12:01. After 59 comes 00 and a new hour.",
+  "roll.h9m03back7": "What time is it 7 minutes earlier? Tap one. Then tap the check mark.",
+  "roll.h9m03back7.why": "3 minutes back to 9:00, then 4 more: 8:56.",
+  "put.m43": "Where is the long hand? Tap one. Then tap the check mark.",
+  "put.m43.why": "Count by fives: 8 fives are 40, so the 8. Then 3 more: 43.",
+  "put.m17": "Where is the long hand? Tap one. Then tap the check mark.",
+  "put.m17.why": "Count by fives: 3 fives are 15, so the 3. Then 2 more: 17.",
+  "put.m38": "Where is the long hand? Tap one. Then tap the check mark.",
+  "put.m38.why": "Count by fives: 7 fives are 35, so the 7. Then 3 more: 38.",
+  "put.m52": "Where is the long hand? Tap one. Then tap the check mark.",
+  "put.m52.why": "Count by fives: 10 fives are 50, so the 10. Then 2 more: 52.",
+  "put.m26": "Where is the long hand? Tap one. Then tap the check mark.",
+  "put.m26.why": "Count by fives: 5 fives are 25, so the 5. Then 1 more: 26.",
+  "put.m11": "Where is the long hand? Tap one. Then tap the check mark.",
+  "put.m11.why": "Count by fives: 2 fives are 10, so the 2. Then 1 more: 11.",
+  "put.m59": "Where is the long hand? Tap one. Then tap the check mark.",
+  "put.m59.why": "Count by fives: 11 fives are 55, so the 11. Then 4 more: 59.",
+  "put.m34": "Where is the long hand? Tap one. Then tap the check mark.",
+  "put.m34.why": "Count by fives: 6 fives are 30, so the 6. Then 4 more: 34.",
+  "put.m22": "Where is the long hand? Tap one. Then tap the check mark.",
+  "put.m22.why": "Count by fives: 4 fives are 20, so the 4. Then 2 more: 22.",
+  "put.m47": "Where is the long hand? Tap one. Then tap the check mark.",
+  "put.m47.why": "Count by fives: 9 fives are 45, so the 9. Then 2 more: 47.",
+  "put.m08": "Where is the long hand? Tap one. Then tap the check mark.",
+  "put.m08.why": "Count by fives: 1 five is 5, so the 1. Then 3 more: 8.",
+  "put.m56": "Where is the long hand? Tap one. Then tap the check mark.",
+  "put.m56.why": "Count by fives: 11 fives are 55, so the 11. Then 1 more: 56.",
+  "put.m31": "Where is the long hand? Tap one. Then tap the check mark.",
+  "put.m31.why": "Count by fives: 6 fives are 30, so the 6. Then 1 more: 31.",
+  "put.m13": "Where is the long hand? Tap one. Then tap the check mark.",
+  "put.m13.why": "Count by fives: 2 fives are 10, so the 2. Then 3 more: 13.",
+  "put.m49": "Where is the long hand? Tap one. Then tap the check mark.",
+  "put.m49.why": "Count by fives: 9 fives are 45, so the 9. Then 4 more: 49.",
+  "put.m28": "Where is the long hand? Tap one. Then tap the check mark.",
+  "put.m28.why": "Count by fives: 5 fives are 25, so the 5. Then 3 more: 28."
+ }
+}

@@ -1,0 +1,132 @@
+{
+ "title": "Division with something left over",
+ "intro": "Your child is learning to share or group things and say what is left. The remainder is what is left when as many full groups as possible have been made.",
+ "errors": {
+  "gives-the-share": {
+   "means": "Your child may be answering the other question.",
+   "next": "Ask, \"Which ones did nobody get?\""
+  },
+  "counts-what-is-missing": {
+   "means": "Your child may be looking at the next full round, not at what is left.",
+   "next": "Share things out and hold up what stays in the pile."
+  },
+  "stops-too-early": {
+   "means": "Your child may stop while there is still enough for one more round.",
+   "next": "Ask, \"Is there enough left for everyone to get one more?\""
+  },
+  "rounds-up": {
+   "means": "Your child may be giving the leftovers out though they do not go round.",
+   "next": "Multiply the share by the friends. Ask, \"Is it more than there was?\""
+  },
+  "gives-the-rest": {
+   "means": "Your child may be answering the other question.",
+   "next": "Ask, \"How many does one friend hold?\""
+  },
+  "accepts-a-large-rest": {
+   "means": "Your child may not see that another group fits.",
+   "next": "Draw what is left and ring one more group."
+  },
+  "sees-another-slip": {
+   "means": "Your child may stop at the first doubt.",
+   "next": "Work it back first, then compare what is left with the group."
+  },
+  "does-not-check": {
+   "means": "Your child may be judging by the look.",
+   "next": "Multiply and add what is left. Ask, \"Is it the first number again?\""
+  },
+  "sees-too-much-left": {
+   "means": "Your child may not compare what is left with the number you divide by.",
+   "next": "Ask, \"Is that enough for one more group?\""
+  },
+  "counts-a-part-as-full": {
+   "means": "Your child may always round up.",
+   "next": "Ask, \"Are there enough beads for this one?\""
+  },
+  "forgets-the-leftover": {
+   "means": "Your child may stop when the division is done.",
+   "next": "Ask, \"Where do the ones that are left over sit?\""
+  }
+ },
+ "tasks": {
+  "share-and-say-the-rest": {
+   "title": "Share and say the rest",
+   "about": "This checks whether your child divides and says what is left."
+  },
+  "can-that-be-right": {
+   "title": "Can that be right?",
+   "about": "This checks whether your child tells whether an answer with a remainder can be right."
+  },
+  "what-does-the-story-need": {
+   "title": "What the story needs",
+   "about": "This checks whether your child gives the answer the story needs."
+  },
+  "one-more-each-time": {
+   "title": "One more each time",
+   "materials": "About 25 paper bits, counters or paper clips, plus paper and a pencil.",
+   "setup": "Begin with {n} counters.",
+   "say": "Ask, \"How many groups of {d}? How many are left?\" Write it down. Add one counter and do it again, six numbers in all. Ask, \"What do you see? What will come next?\" Then ask, \"Can {d} be left over? Why not?\" Answer: {l}. Never more than {m}.",
+   "watch": [
+    {
+     "see": "Sees that what is left goes round and round.",
+     "means": "Your child may see that a full group starts it over.",
+     "next": "Ask, \"What will be left with ten counters more?\" The answer is {t}."
+    },
+    {
+     "see": "Leaves a full group lying as left over.",
+     "means": "Your child may stop making groups too soon.",
+     "next": "Ask, \"Is that enough for another group?\""
+    },
+    {
+     "see": "Begins from nothing each time.",
+     "means": "That is fine, and slower.",
+     "next": "Ask, \"What changed when you added just one?\""
+    },
+    {
+     "see": "Says the rest grows as the number grows.",
+     "means": "Your child may have looked at the first few only.",
+     "next": "Go on to the next two numbers."
+    }
+   ],
+   "safety": "Small things are a choking risk for a child under 3 or one who mouths things. Count them out and back in."
+  },
+  "one-sum-three-answers": {
+   "title": "One sum, three answers",
+   "materials": "Paper and a pencil.",
+   "setup": "Write {s} = {q}.",
+   "say": "Say, \"Tell me a story with this sum in which the answer is {a}.\" Then ask for one in which it is {b}, and one in which it is {c}. Each time ask, \"What happens to the ones that are left?\" Stories like these fit: {e}.",
+   "watch": [
+    {
+     "see": "Tells a story and does not say what is asked.",
+     "means": "Your child may be thinking only of the sum.",
+     "next": "Ask, \"What does the person in your story want to know?\""
+    },
+    {
+     "see": "Tells the same kind of story for all three.",
+     "means": "Your child may not see yet that the question changes the answer.",
+     "next": "Give a start, such as people who all need a seat."
+    },
+    {
+     "see": "Cuts what is left into parts.",
+     "means": "That is right for things that can be cut, such as pies.",
+     "next": "Ask, \"Does that work with people or books too?\""
+    },
+    {
+     "see": "Says that only {q} is the right answer.",
+     "means": "It is right for the sum. The story asks for one number.",
+     "next": "Ask, \"How many would you order?\""
+    }
+   ],
+   "values": {
+    "14 people, 4 in a boat: 4 boats | 14 eggs, 4 for a cake: 3 cakes | 14 stickers shared by 4: 2 are left": "14 people, 4 in a boat: 4 boats; 14 eggs, 4 for a cake: 3 cakes; 14 stickers shared by 4: 2 are left",
+    "23 books, 5 on a shelf: 5 shelves | 23 beads, 5 for a ring: 4 rings | 23 cards shared by 5: 3 are left": "23 books, 5 on a shelf: 5 shelves; 23 beads, 5 for a ring: 4 rings; 23 cards shared by 5: 3 are left",
+    "33 people, 6 at a table: 6 tables | 33 inches of ribbon, 6 for a bow: 5 bows | 33 marbles shared by 6: 3 are left": "33 people, 6 at a table: 6 tables; 33 inches of ribbon, 6 for a bow: 5 bows; 33 marbles shared by 6: 3 are left"
+   }
+  }
+ },
+ "lines": {
+  "fits": "Is this right? R means left over. Tap one. Then tap the check mark.",
+  "fits.ok": "Groups times size plus what is left gives the first number, and what is left is less than one group.",
+  "fits.more": "It does go back to the first number, but what is left is enough for one more group.",
+  "fits.sum": "Groups times size plus what is left does not give the first number."
+ }
+}

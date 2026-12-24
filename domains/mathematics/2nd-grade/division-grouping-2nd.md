@@ -22,28 +22,37 @@ status: validated
 # Division as Grouping
 
 ## Core Idea
-Division as grouping asks: 'How many groups of this size fit?' Example: 12 ÷ 3 asks, 'How many groups of 3 can we make from 12?' The answer is 4 groups. Both interpretations yield the same answer but frame the problem differently.
+Division as grouping asks: 'How many groups of this size fit?' Example: 12 ÷ 3 asks, 'How many groups of 3 can we make from 12?' The answer is 4 groups. Sharing 12 among 3 also gives 4, but now it is 4 for each. Both meanings give the same number and ask different things.
 
 ## How It's Best Learned
-Give learners 12 counters and some small cups. To solve 12 ÷ 3, fill one cup with 3, then another, until the counters run out, and count the cups. Then share the same 12 among 3 cups and compare: the answer is 4 both times, but once it counts cups and once it counts counters in each cup. Jumps of 3 on a number line from 0 to 12 give a second picture of grouping.
+1. Give your child 24 small things. Your child puts 6 in each cup until none are left, then counts the cups: 24 ÷ 6 = 4.
+2. Share the same 24 among 6 people, one by one. Everybody gets 4. The line is the same, 24 ÷ 6 = 4, but now the 4 counts things for each person.
+3. Always say the word with the number: "4 cups", "4 for each person".
+4. Find all the ways to put 12 things into full boxes, all alike: 1, 2, 3, 4, 6 or 12 in a box.
+5. Ask which makes more groups, 24 in fours or 24 in sixes. Larger groups make fewer of them.
+6. Go the way back: 5 full envelopes of 4 and 2 loose stickers. How many were there? 20 and 2 make 22.
+7. If your child is stuck, draw one full group first. Go on drawing groups until the number is reached.
+
+Small pieces are a choking risk for a child under 3 or one who mouths things. Count them out and back in.
 
 ## Common Misconceptions
-- Grouping and sharing are different kinds of math, so they give different answers. (Both are division, and 12 ÷ 3 = 4 either way, though the 4 means different things.)
-- In a grouping problem, the answer tells how many go in each group. (In grouping, the group size is given, and the answer is the number of groups.)
-- When you count by 3s up to 12, the answer is the last number you say. (The last number, 12, is the total; the answer is how many 3s you counted, which is 4.)
+- Your child says the answer is always how many are in each. Ask what the story tells already. The answer is the other thing.
+- Your child takes grouping and sharing for two kinds of math. Show that both are ÷, and only the word after the number changes.
+- Your child gives the last number said as the answer. Count by 3 to 12: 12 is all of them, and the 4 steps are the groups.
+- Your child says larger groups make more groups. Pack 12 in twos, then in sixes.
 
 ## Questions
 
 ```yaml
-- question: "You have 20 stickers and want to put 4 stickers in each envelope. How many envelopes do you need? What kind of division problem is this?"
+- question: "20 stickers, 4 in each envelope. 20 ÷ 4 = 5. What does the 5 count?"
   type: multiple-choice
   options:
-    - "Sharing — you are dividing 20 among 4 friends"
-    - "Grouping — you know the group size and want to find how many groups"
-    - "Multiplication — you are making groups bigger"
-    - "Subtraction — you are taking 4 away from 20 repeatedly"
-  answer: 1
-  explanation: "This is a grouping problem: you have a total (20) and a known group size (4 stickers per envelope), and you want to find how many groups (envelopes) you can make. Sharing would be: 'divide 20 stickers equally among 4 friends — how many each?' Both are division, but they ask different questions. Grouping asks 'how many groups?' while sharing asks 'how many in each group?'"
+    - "the envelopes you fill"
+    - "stickers in an envelope"
+    - "all the stickers you have"
+    - "the stickers left over"
+  answer: 0
+  explanation: "The story tells how many are in one envelope, so the 5 is the number of envelopes."
 
 - question: "15 ÷ 3 = 5. Which of the following word problems is a grouping interpretation of this equation?"
   type: multiple-choice

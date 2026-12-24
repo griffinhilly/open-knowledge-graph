@@ -1,0 +1,135 @@
+{
+ "title": "Wow, and the there in there is",
+ "intro": "Your child is learning that an interjection shows a feeling and stands outside the sentence. There and it can also hold the first place open without pointing to anything.",
+ "errors": {
+  "there-must-be-a-place": {
+   "means": "Your child knows the other there, the one that tells a place.",
+   "next": "Ask, \"Where? Is the word there the answer to that?\""
+  },
+  "it-must-be-a-thing": {
+   "means": "Your child knows that it mostly stands for something.",
+   "next": "Ask, \"Which thing?\" Put it in and read."
+  },
+  "overlooks-the-thing": {
+   "means": "Your child may be going by the first word of the sentence.",
+   "next": "Look at the sentence before, or for a place."
+  },
+  "wrong-group": {
+   "means": "Your child may be guessing, or the groups may not be clear yet.",
+   "next": "Do two together and say the reason aloud each time."
+  },
+  "name-called-out": {
+   "means": "A name also stands outside, but it names somebody.",
+   "next": "Ask, \"Is it a feeling or a person?\""
+  },
+  "strong-word": {
+   "means": "Your child may be looking for feeling only.",
+   "next": "Lift the word out and ask, \"Is something missing now?\""
+  },
+  "taps-another-word": {
+   "means": "Your child may be guessing.",
+   "next": "Read the sentence aloud without that word and ask, \"What is lost?\""
+  }
+ },
+ "tasks": {
+  "points-or-holds-the-place": {
+   "title": "Points, or holds place",
+   "about": "This checks whether your child can tell there and it that point to something from those that only hold the place."
+  },
+  "lift-it-out": {
+   "title": "Lift it out",
+   "about": "This checks whether your child can find the interjection anywhere in a sentence."
+  },
+  "one-oh-many-voices": {
+   "title": "One word, many voices",
+   "materials": "You need nothing.",
+   "setup": "Whisper this to your child: say only {w}, as if {a}. In later turns, use these too, in any order: {b}; {c}.",
+   "say": "You guess each time what happened. Then trade places. Ask, \"What did the voice do that the word alone cannot?\" Then your child writes one of them into a sentence, so that a reader can tell without hearing it.",
+   "watch": [
+    {
+     "see": "Uses pitch, length and face.",
+     "means": "Your child may hear how much a voice carries.",
+     "next": "Try it with your back turned."
+    },
+    {
+     "see": "Says all of them alike.",
+     "means": "Your child may feel watched.",
+     "next": "Do three yourself, badly, and let your child guess."
+    },
+    {
+     "see": "Has you guess wrong.",
+     "means": "That is no miss, because such sounds are open.",
+     "next": "Ask, \"What would have helped me?\""
+    },
+    {
+     "see": "Uses an interjection from another language.",
+     "means": "Every language has its own.",
+     "next": "Collect them and ask, \"What does one say there for ouch?\""
+    }
+   ]
+  },
+  "with-and-without-there": {
+   "title": "With or without there",
+   "materials": "You need nothing.",
+   "setup": "Read both aloud: {a} {b}",
+   "say": "Ask, \"Which would you say? When might the other be better?\" One view: {v}. Then look at a text of your child's or your own. Ring each there is and there are, and ask, \"Which one earns its place?\"",
+   "watch": [
+    {
+     "see": "Chooses by what the listener should notice.",
+     "means": "Your child may hear that there is brings in something new.",
+     "next": "Look for the first sentence of a tale."
+    },
+    {
+     "see": "Says that there is is a mistake.",
+     "means": "Somebody may have said to avoid it. It is good English.",
+     "next": "Ask, \"Can you say the mouse one better without it?\""
+    },
+    {
+     "see": "Asks if it is there is two mice.",
+     "means": "School English says there are two mice. Many people say there's.",
+     "next": "Say both ways and ask, \"Which one is for a school text?\""
+    },
+    {
+     "see": "Says it with they or it: It is a mouse in the kitchen.",
+     "means": "This is a home form with rules of its own in some places.",
+     "next": "Say, \"At home we can say it so. In school English it goes with there.\""
+    }
+   ]
+  },
+  "what-is-raining": {
+   "title": "What is raining?",
+   "materials": "You need nothing.",
+   "setup": "Say, \"Somebody told me that in it is raining, {c}.\"",
+   "say": "Ask, \"How could we test that?\" One test is to put it in: {t}. Ask, \"Why do we need the word at all?\" Try raining outside, without it. An honest answer: English wants something in front of the verb, and experts still discuss what this it means. If your family speaks another language, ask, \"How does one say it there?\"",
+   "watch": [
+    {
+     "see": "Tests by putting words in.",
+     "means": "That is a good way to check a claim.",
+     "next": "Try it is late, and it is five miles."
+    },
+    {
+     "see": "Is sure that it means something.",
+     "means": "Some experts think so too.",
+     "next": "Ask, \"What would the best word be?\""
+    },
+    {
+     "see": "Says that the word is useless.",
+     "means": "It does a job: it fills the place.",
+     "next": "Say the sentence without it and ask, \"Is it a school sentence?\""
+    },
+    {
+     "see": "Knows a language that needs no word there.",
+     "means": "That is right. Spanish just says the verb.",
+     "next": "Ask, \"What do we learn about English from that?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "dummy": "Does the word in capitals point to a thing or a place? Tap one. Then tap the check mark.",
+  "dummy.p": "Ask which thing or where, and there is an answer.",
+  "dummy.h": "Ask which thing or where, and this word gives no answer. The sentence only needs something in that place.",
+  "lift": "Which one word only shows a feeling or a reaction, and could be lifted out? Tap one. Then tap the check mark.",
+  "lift.why": "Lift that word out, and the sentence is still whole. It only showed what the speaker feels or thinks."
+ }
+}

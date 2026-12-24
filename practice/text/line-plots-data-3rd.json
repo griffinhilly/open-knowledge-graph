@@ -1,0 +1,198 @@
+{
+ "title": "Line plots",
+ "intro": "Your child is learning to read and make line plots. Each X stands for one thing or person, and the number below tells how many or how long.",
+ "errors": {
+  "counts-the-mark-itself": {
+   "means": "Your child may be taking more than for at least.",
+   "next": "Ask, \"Is 5 more than 5?\""
+  },
+  "goes-the-wrong-way": {
+   "means": "Your child may be mixing up more and fewer.",
+   "next": "Ask, \"On which side of the line are the larger numbers?\""
+  },
+  "one-off": {
+   "means": "Your child may have the right X and a slip in counting.",
+   "next": "Touch each X once and count again."
+  },
+  "counts-the-places": {
+   "means": "Your child may be taking a stack for one thing.",
+   "next": "Touch each X once."
+  },
+  "counts-the-marks-on-the-line": {
+   "means": "Your child may be taking a mark for a thing that was measured.",
+   "next": "Ask, \"Was anything measured here?\""
+  },
+  "reads-the-number-below": {
+   "means": "Your child may be mixing up how long and how many.",
+   "next": "Ask, \"Is that in inches, or how many?\""
+  },
+  "counts-every-cross": {
+   "means": "Your child may be missing the number in the question.",
+   "next": "Cover all but that place."
+  },
+  "one-mark-off": {
+   "means": "Your child may slip sideways on the way up from the line.",
+   "next": "Lay a pencil upright on the number."
+  },
+  "loses-track-of-the-list": {
+   "means": "Your child may be looking for a number that is there, not how often.",
+   "next": "Cross off a number in the list for each X in the plot."
+  },
+  "gives-the-highest-stack": {
+   "means": "Your child may be mixing up how often with which number.",
+   "next": "Ask, \"Is that a number of X or a number below the line?\""
+  },
+  "picks-a-lower-stack": {
+   "means": "Your child may not be comparing the stacks.",
+   "next": "Draw the stacks one above the other and see which is highest."
+  },
+  "counts-every-x": {
+   "means": "Your child may be reading past the words more than.",
+   "next": "Cover everything up to the number in the question."
+  },
+  "adds-the-numbers-below": {
+   "means": "Your child may be counting the numbers, not the X.",
+   "next": "Touch each X once and count."
+  },
+  "gives-the-last-number": {
+   "means": "Your child may take the end of the line for the answer.",
+   "next": "Ask, \"What does one X stand for?\""
+  }
+ },
+ "tasks": {
+  "longer-lines": {
+   "title": "Read the line plot",
+   "about": "This checks whether your child answers questions about a plot."
+  },
+  "one-x-is-missing": {
+   "title": "One X is missing",
+   "about": "This checks whether your child compares a plot with its list and finds what is missing."
+  },
+  "below-or-above": {
+   "title": "Number below or X above?",
+   "about": "This checks whether your child tells numbers below from numbers of X."
+  },
+  "how-long-are-our-words": {
+   "title": "How long are our words?",
+   "materials": "A book or paper to read from, plus paper, a ruler and a pencil.",
+   "setup": "Your child counts the letters in {w} and writes the numbers in a list.",
+   "say": "Ask, \"Where must the number line begin and end?\" Your child draws it in even steps and puts one X for each word, straight above each other. Count the X: there must be 20. Ask, \"Which length came up most often? How many words are longer than 5 letters?\" Then ask your child to guess how the plot would look for {o}. Make it and compare. There is no one right plot, but it must fit your list.",
+   "watch": [
+    {
+     "see": "Leaves out numbers that no word has.",
+     "means": "Your child may think that an empty place is not needed.",
+     "next": "Ask, \"How can we see that there is a gap?\""
+    },
+    {
+     "see": "Draws more or fewer than 20 X.",
+     "means": "Your child may have lost the place in the list.",
+     "next": "Cross off each number as its X is drawn."
+    },
+    {
+     "see": "Draws X of different sizes, so stacks cannot be compared.",
+     "means": "Your child may not see that height counts.",
+     "next": "Use squared paper, one square for each X."
+    },
+    {
+     "see": "Says that all books are like that.",
+     "means": "One page of 20 words is not enough to know.",
+     "next": "Ask, \"How could we find out more?\""
+    }
+   ]
+  },
+  "can-you-say-that": {
+   "title": "Can you say that?",
+   "materials": "Paper and a pencil.",
+   "setup": "Draw this plot on a line with even steps: {p}.",
+   "say": "Say, \"Somebody looks at the plot and says: {c}.\" Ask, \"Can you say that from this plot? How do you know?\" Answer: {a}. Then your child says one thing that the plot does show.",
+   "watch": [
+    {
+     "see": "Agrees because it sounds likely.",
+     "means": "Your child may not be going back to the X.",
+     "next": "Ask, \"Which X tell you that?\""
+    },
+    {
+     "see": "Counts the X and compares with all of them.",
+     "means": "Your child may read the plot well.",
+     "next": "Ask, \"How would you say it so that it is quite true?\""
+    },
+    {
+     "see": "Mixes up the number of X with the number below.",
+     "means": "Your child may need to say what one X stands for.",
+     "next": "Point to one X and ask, \"Whose is this? What does it say?\""
+    },
+    {
+     "see": "Gives a likely story as a reason.",
+     "means": "It is a good thought, but the plot does not hold it.",
+     "next": "Ask, \"Is that in the plot or in your head?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "miss": "The list is right, but the plot lacks one X. Which number needs it? Tap one. Then tap the check mark.",
+  "tells": "What does the plot tell? Tap one. Then tap the check mark.",
+  "miss.m4-6-6-7-9": "Which number needs one more X? Tap one. Then tap the check mark.",
+  "miss.m4-6-6-7-9.why": "6 stands in the list twice, and the plot shows it once.",
+  "miss.m3-8-5-3-3": "Which number needs one more X? Tap one. Then tap the check mark.",
+  "miss.m3-8-5-3-3.why": "3 stands in the list 3 times, and the plot shows it twice.",
+  "miss.m2-7-7-4-7-2": "Which number needs one more X? Tap one. Then tap the check mark.",
+  "miss.m2-7-7-4-7-2.why": "2 stands in the list twice, and the plot shows it once.",
+  "miss.m10-12-11-12-10": "Which number needs one more X? Tap one. Then tap the check mark.",
+  "miss.m10-12-11-12-10.why": "12 stands in the list twice, and the plot shows it once.",
+  "miss.m5-1-5-4-1-5": "Which number needs one more X? Tap one. Then tap the check mark.",
+  "miss.m5-1-5-4-1-5.why": "5 stands in the list 3 times, and the plot shows it twice.",
+  "miss.m8-9-6-9-8-7": "Which number needs one more X? Tap one. Then tap the check mark.",
+  "miss.m8-9-6-9-8-7.why": "8 stands in the list twice, and the plot shows it once.",
+  "miss.m14-15-13-15-16": "Which number needs one more X? Tap one. Then tap the check mark.",
+  "miss.m14-15-13-15-16.why": "13 stands in the list once, and the plot leaves it out.",
+  "miss.m6-2-6-3-2-6": "Which number needs one more X? Tap one. Then tap the check mark.",
+  "miss.m6-2-6-3-2-6.why": "6 stands in the list 3 times, and the plot shows it twice.",
+  "miss.m20-18-19-18-21": "Which number needs one more X? Tap one. Then tap the check mark.",
+  "miss.m20-18-19-18-21.why": "21 stands in the list once, and the plot leaves it out.",
+  "miss.m1-4-4-1-3-4": "Which number needs one more X? Tap one. Then tap the check mark.",
+  "miss.m1-4-4-1-3-4.why": "1 stands in the list twice, and the plot shows it once.",
+  "miss.m9-9-5-7-5-9": "Which number needs one more X? Tap one. Then tap the check mark.",
+  "miss.m9-9-5-7-5-9.why": "5 stands in the list twice, and the plot shows it once.",
+  "miss.m11-8-8-10-8-11": "Which number needs one more X? Tap one. Then tap the check mark.",
+  "miss.m11-8-8-10-8-11.why": "10 stands in the list once, and the plot leaves it out.",
+  "miss.m7-3-7-5-3-3": "Which number needs one more X? Tap one. Then tap the check mark.",
+  "miss.m7-3-7-5-3-3.why": "3 stands in the list 3 times, and the plot shows it twice.",
+  "miss.m12-16-14-16-12-14": "Which number needs one more X? Tap one. Then tap the check mark.",
+  "miss.m12-16-14-16-12-14.why": "14 stands in the list twice, and the plot shows it once.",
+  "miss.m2-5-2-5-6-5": "Which number needs one more X? Tap one. Then tap the check mark.",
+  "miss.m2-5-2-5-6-5.why": "6 stands in the list once, and the plot leaves it out.",
+  "miss.m17-15-17-16-15-17": "Which number needs one more X? Tap one. Then tap the check mark.",
+  "miss.m17-15-17-16-15-17.why": "17 stands in the list 3 times, and the plot shows it twice.",
+  "tells.books-all": "How many readers are in the plot? Tap one. Then tap the check mark.",
+  "tells.books-all.why": "Every X is one: 3 + 5 + 4 + 1 = 13.",
+  "tells.books-most": "Which number of books came up most often? Tap one. Then tap the check mark.",
+  "tells.books-most.why": "The most X, 5 of them, stand above 2. The answer is the number below, not the number of X.",
+  "tells.books-over": "How many readers have more than 2 books? Tap one. Then tap the check mark.",
+  "tells.books-over.why": "Count the X to the right of 2: 4 + 1 = 5. The X above 2 do not count.",
+  "tells.pets-all": "How many homes are in the plot? Tap one. Then tap the check mark.",
+  "tells.pets-all.why": "Every X is one: 6 + 4 + 2 + 1 = 13.",
+  "tells.pets-most": "Which number of pets came up most often? Tap one. Then tap the check mark.",
+  "tells.pets-most.why": "The most X, 6 of them, stand above 1. The answer is the number below, not the number of X.",
+  "tells.pets-over": "How many homes have more than 1 pet? Tap one. Then tap the check mark.",
+  "tells.pets-over.why": "Count the X to the right of 1: 4 + 2 + 1 = 7. The X above 1 do not count.",
+  "tells.goals-all": "How many games are in the plot? Tap one. Then tap the check mark.",
+  "tells.goals-all.why": "Every X is one: 2 + 6 + 3 + 1 = 12.",
+  "tells.goals-most": "Which number of goals came up most often? Tap one. Then tap the check mark.",
+  "tells.goals-most.why": "The most X, 6 of them, stand above 3. The answer is the number below, not the number of X.",
+  "tells.goals-over": "How many games have more than 3 goals? Tap one. Then tap the check mark.",
+  "tells.goals-over.why": "Count the X to the right of 3: 3 + 1 = 4. The X above 3 do not count.",
+  "tells.eggs-all": "How many nests are in the plot? Tap one. Then tap the check mark.",
+  "tells.eggs-all.why": "Every X is one: 1 + 4 + 7 + 3 = 15.",
+  "tells.eggs-most": "Which number of eggs came up most often? Tap one. Then tap the check mark.",
+  "tells.eggs-most.why": "The most X, 7 of them, stand above 4. The answer is the number below, not the number of X.",
+  "tells.eggs-over": "How many nests have more than 3 eggs? Tap one. Then tap the check mark.",
+  "tells.eggs-over.why": "Count the X to the right of 3: 7 + 3 = 10. The X above 3 do not count.",
+  "tells.peas-all": "How many pods are in the plot? Tap one. Then tap the check mark.",
+  "tells.peas-all.why": "Every X is one: 2 + 3 + 5 + 4 = 14.",
+  "tells.peas-most": "Which number of peas came up most often? Tap one. Then tap the check mark.",
+  "tells.peas-most.why": "The most X, 5 of them, stand above 7. The answer is the number below, not the number of X.",
+  "tells.peas-over": "How many pods have more than 6 peas? Tap one. Then tap the check mark.",
+  "tells.peas-over.why": "Count the X to the right of 6: 5 + 4 = 9. The X above 6 do not count."
+ }
+}

@@ -1,0 +1,690 @@
+{
+ "topic": "converting-inches-feet-2nd",
+ "understand": {
+  "twelve": "a foot is just as long as 12 inches in a row",
+  "not10": "feet and inches go by twelves, not by tens: 2 feet 6 inches is 30 inches, not 26",
+  "small": "the smaller the unit, the more of them you need; the length stays the same",
+  "compare": "to see if something fits, tell both in the same unit"
+ },
+ "can": {
+  "change": {
+   "claim": "produce",
+   "does": "changes feet to inches and back"
+  },
+  "both": {
+   "claim": "produce",
+   "does": "joins and splits feet and inches"
+  },
+  "fit": {
+   "claim": "transfer",
+   "does": "tells whether a thing fits when the units differ"
+  },
+  "tape": {
+   "claim": "explain",
+   "does": "makes a foot-and-inch tape and reads it both ways"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "finds the slip in a change of units"
+  }
+ },
+ "errors": {
+  "keeps-the-number": {
+   "looks": "gives the same number with the new unit",
+   "suggests": "may think that only the word changes",
+   "next": "draw one large unit filled with small ones"
+  },
+  "goes-the-wrong-way": {
+   "looks": "changes the number the wrong way",
+   "suggests": "may not picture which unit is larger",
+   "next": "ask: which unit is smaller? of the smaller one it takes more"
+  },
+  "adds-or-takes-instead": {
+   "looks": "adds or takes away the number that links the units",
+   "suggests": "may know the number, not what to do with it",
+   "next": "draw one large unit filled with small ones, then a second one"
+  },
+  "leaves-the-rest-out": {
+   "looks": "gives only the full feet",
+   "suggests": "may stop after the first part",
+   "next": "point to the inches that are left"
+  },
+  "writes-them-side-by-side": {
+   "looks": "writes 26 for 2 feet 6 inches",
+   "suggests": "may read feet and inches like tens and ones",
+   "next": "count by twelves for the feet, then add the rest"
+  },
+  "one-foot-too-many": {
+   "looks": "has one foot too many",
+   "suggests": "may lose count of the twelves",
+   "next": "write 12, 24, 36 and a 1, 2, 3 below"
+  },
+  "takes-ten-for-a-foot": {
+   "looks": "takes 10 inches for a foot",
+   "suggests": "may think that all units go by tens",
+   "next": "look at a ruler: which is the last number?"
+  },
+  "slips-while-counting-by-twelve": {
+   "looks": "is a little off",
+   "suggests": "may slip while counting on",
+   "next": "say it in two steps: ten more, then two more"
+  },
+  "does-not-change-the-unit": {
+   "looks": "says there is room when there is not",
+   "suggests": "may guess, or not know how many inches a foot has",
+   "next": "count by twelves, one for each foot"
+  },
+  "goes-by-the-larger-number": {
+   "looks": "says it is too long, since the number is larger",
+   "suggests": "may not look at the unit",
+   "next": "ask: how many inches is the space?"
+  },
+  "close-is-not-the-same": {
+   "looks": "calls them the same when they differ",
+   "suggests": "may see that they are close",
+   "next": "write both in inches, one below the other"
+  }
+ },
+ "lines": {
+  "fit": "Does it fit?",
+  "fit.room": "1 foot is 12 inches; in inches the thing is shorter than the space",
+  "fit.just": "1 foot is 12 inches; both are the same length",
+  "fit.no": "1 foot is 12 inches; in inches the thing is longer than the space",
+  "mix.f30": "How many inches are that?",
+  "mix.f30.why": "2 feet are 24 inches; 24 and 6 make 30",
+  "mix.f15": "How many inches are that?",
+  "mix.f15.why": "1 foot is 12 inches; 12 and 3 make 15",
+  "mix.f37": "How many inches are that?",
+  "mix.f37.why": "3 feet are 36 inches; 36 and 1 make 37",
+  "mix.f20": "How many inches are that?",
+  "mix.f20.why": "1 foot is 12 inches; 12 and 8 make 20",
+  "mix.f26": "How many inches are that?",
+  "mix.f26.why": "2 feet are 24 inches; 24 and 2 make 26",
+  "mix.f53": "How many inches are that?",
+  "mix.f53.why": "4 feet are 48 inches; 48 and 5 make 53",
+  "mix.f45": "How many inches are that?",
+  "mix.f45.why": "3 feet are 36 inches; 36 and 9 make 45",
+  "mix.f22": "How many inches are that?",
+  "mix.f22.why": "1 foot is 12 inches; 12 and 10 make 22",
+  "mix.f35": "How many inches are that?",
+  "mix.f35.why": "2 feet are 24 inches; 24 and 11 make 35",
+  "mix.f62": "How many inches are that?",
+  "mix.f62.why": "5 feet are 60 inches; 60 and 2 make 62",
+  "mix.f33": "How many inches are that?",
+  "mix.f33.why": "2 feet are 24 inches; 24 and 9 make 33",
+  "mix.f18": "How many inches are that?",
+  "mix.f18.why": "1 foot is 12 inches; 12 and 6 make 18",
+  "mix.f40": "How many inches are that?",
+  "mix.f40.why": "3 feet are 36 inches; 36 and 4 make 40",
+  "mix.f51": "How many inches are that?",
+  "mix.f51.why": "4 feet are 48 inches; 48 and 3 make 51",
+  "mix.b30": "How many feet and inches are that?",
+  "mix.b30.why": "2 feet are 24 inches; 6 more make 30",
+  "mix.b15": "How many feet and inches are that?",
+  "mix.b15.why": "1 foot is 12 inches; 3 more make 15",
+  "mix.b40": "How many feet and inches are that?",
+  "mix.b40.why": "3 feet are 36 inches; 4 more make 40",
+  "mix.b27": "How many feet and inches are that?",
+  "mix.b27.why": "2 feet are 24 inches; 3 more make 27",
+  "mix.b50": "How many feet and inches are that?",
+  "mix.b50.why": "4 feet are 48 inches; 2 more make 50",
+  "mix.b20": "How many feet and inches are that?",
+  "mix.b20.why": "1 foot is 12 inches; 8 more make 20"
+ },
+ "tasks": [
+  {
+   "id": "feet-and-inches",
+   "can": "change",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "changeUnits",
+   "params": {
+    "pairs": [
+     {
+      "big": "feet",
+      "small": "inches",
+      "k": 12
+     }
+    ],
+    "max": 6
+   },
+   "items": 8
+  },
+  {
+   "id": "feet-and-a-few-inches",
+   "can": "both",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "mix",
+    "items": [
+     {
+      "id": "f30",
+      "show": "2 feet 6 inches",
+      "a": "30",
+      "no": {
+       "24": "leaves-the-rest-out",
+       "26": "writes-them-side-by-side"
+      }
+     },
+     {
+      "id": "f15",
+      "show": "1 foot 3 inches",
+      "a": "15",
+      "no": {
+       "12": "leaves-the-rest-out",
+       "27": "one-foot-too-many"
+      }
+     },
+     {
+      "id": "f37",
+      "show": "3 feet 1 inch",
+      "a": "37",
+      "no": {
+       "31": "writes-them-side-by-side",
+       "36": "leaves-the-rest-out"
+      }
+     },
+     {
+      "id": "f20",
+      "show": "1 foot 8 inches",
+      "a": "20",
+      "no": {
+       "21": "slips-while-counting-by-twelve",
+       "32": "one-foot-too-many"
+      }
+     },
+     {
+      "id": "f26",
+      "show": "2 feet 2 inches",
+      "a": "26",
+      "no": {
+       "22": "writes-them-side-by-side",
+       "38": "one-foot-too-many"
+      }
+     },
+     {
+      "id": "f53",
+      "show": "4 feet 5 inches",
+      "a": "53",
+      "no": {
+       "45": "writes-them-side-by-side",
+       "48": "leaves-the-rest-out"
+      }
+     },
+     {
+      "id": "f45",
+      "show": "3 feet 9 inches",
+      "a": "45",
+      "no": {
+       "36": "leaves-the-rest-out",
+       "39": "writes-them-side-by-side"
+      }
+     },
+     {
+      "id": "f22",
+      "show": "1 foot 10 inches",
+      "a": "22",
+      "no": {
+       "12": "leaves-the-rest-out",
+       "20": "writes-them-side-by-side"
+      }
+     },
+     {
+      "id": "f35",
+      "show": "2 feet 11 inches",
+      "a": "35",
+      "no": {
+       "36": "slips-while-counting-by-twelve",
+       "47": "one-foot-too-many"
+      }
+     },
+     {
+      "id": "f62",
+      "show": "5 feet 2 inches",
+      "a": "62",
+      "no": {
+       "63": "slips-while-counting-by-twelve",
+       "74": "one-foot-too-many"
+      }
+     },
+     {
+      "id": "f33",
+      "show": "2 feet 9 inches",
+      "a": "33",
+      "no": {
+       "34": "slips-while-counting-by-twelve",
+       "45": "one-foot-too-many"
+      }
+     },
+     {
+      "id": "f18",
+      "show": "1 foot 6 inches",
+      "a": "18",
+      "no": {
+       "19": "slips-while-counting-by-twelve",
+       "30": "one-foot-too-many"
+      }
+     },
+     {
+      "id": "f40",
+      "show": "3 feet 4 inches",
+      "a": "40",
+      "no": {
+       "34": "writes-them-side-by-side",
+       "36": "leaves-the-rest-out"
+      }
+     },
+     {
+      "id": "f51",
+      "show": "4 feet 3 inches",
+      "a": "51",
+      "no": {
+       "52": "slips-while-counting-by-twelve",
+       "63": "one-foot-too-many"
+      }
+     },
+     {
+      "id": "b30",
+      "show": "30 inches",
+      "a": "2 feet 6 inches",
+      "no": {
+       "3 feet 0 inches": "takes-ten-for-a-foot",
+       "2 feet 5 inches": "slips-while-counting-by-twelve"
+      }
+     },
+     {
+      "id": "b15",
+      "show": "15 inches",
+      "a": "1 foot 3 inches",
+      "no": {
+       "1 foot 5 inches": "takes-ten-for-a-foot",
+       "2 feet 3 inches": "one-foot-too-many"
+      }
+     },
+     {
+      "id": "b40",
+      "show": "40 inches",
+      "a": "3 feet 4 inches",
+      "no": {
+       "4 feet 0 inches": "takes-ten-for-a-foot",
+       "3 feet 3 inches": "slips-while-counting-by-twelve"
+      }
+     },
+     {
+      "id": "b27",
+      "show": "27 inches",
+      "a": "2 feet 3 inches",
+      "no": {
+       "2 feet 7 inches": "takes-ten-for-a-foot",
+       "3 feet 3 inches": "one-foot-too-many"
+      }
+     },
+     {
+      "id": "b50",
+      "show": "50 inches",
+      "a": "4 feet 2 inches",
+      "no": {
+       "5 feet 0 inches": "takes-ten-for-a-foot",
+       "4 feet 1 inch": "slips-while-counting-by-twelve"
+      }
+     },
+     {
+      "id": "b20",
+      "show": "20 inches",
+      "a": "1 foot 8 inches",
+      "no": {
+       "2 feet 0 inches": "takes-ten-for-a-foot",
+       "2 feet 8 inches": "one-foot-too-many"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "does-the-board-fit",
+   "can": "fit",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "fit",
+    "groups": {
+     "room": "yes, with room left",
+     "just": "yes, just exactly",
+     "no": "no, it is too long"
+    },
+    "items": [
+     {
+      "t": "The space is 3 feet long. The board is 30 inches long.",
+      "g": "room",
+      "e": {
+       "just": "close-is-not-the-same",
+       "no": "goes-by-the-larger-number"
+      }
+     },
+     {
+      "t": "The space is 2 feet long. The board is 26 inches long.",
+      "g": "no",
+      "e": {
+       "room": "does-not-change-the-unit",
+       "just": "close-is-not-the-same"
+      }
+     },
+     {
+      "t": "The space is 4 feet long. The board is 48 inches long.",
+      "g": "just",
+      "e": {
+       "room": "does-not-change-the-unit",
+       "no": "goes-by-the-larger-number"
+      }
+     },
+     {
+      "t": "The space is 2 feet long. The board is 20 inches long.",
+      "g": "room",
+      "e": {
+       "just": "close-is-not-the-same",
+       "no": "goes-by-the-larger-number"
+      }
+     },
+     {
+      "t": "The space is 3 feet long. The board is 36 inches long.",
+      "g": "just",
+      "e": {
+       "room": "does-not-change-the-unit",
+       "no": "goes-by-the-larger-number"
+      }
+     },
+     {
+      "t": "The space is 5 feet long. The board is 55 inches long.",
+      "g": "room",
+      "e": {
+       "just": "close-is-not-the-same",
+       "no": "goes-by-the-larger-number"
+      }
+     },
+     {
+      "t": "The space is 1 foot long. The board is 13 inches long.",
+      "g": "no",
+      "e": {
+       "room": "does-not-change-the-unit",
+       "just": "close-is-not-the-same"
+      }
+     },
+     {
+      "t": "The space is 2 feet long. The board is 24 inches long.",
+      "g": "just",
+      "e": {
+       "room": "does-not-change-the-unit",
+       "no": "goes-by-the-larger-number"
+      }
+     },
+     {
+      "t": "The space is 4 feet long. The board is 45 inches long.",
+      "g": "room",
+      "e": {
+       "just": "close-is-not-the-same",
+       "no": "goes-by-the-larger-number"
+      }
+     },
+     {
+      "t": "The space is 3 feet long. The board is 40 inches long.",
+      "g": "no",
+      "e": {
+       "room": "does-not-change-the-unit",
+       "just": "close-is-not-the-same"
+      }
+     },
+     {
+      "t": "The space is 1 foot long. The board is 12 inches long.",
+      "g": "just",
+      "e": {
+       "room": "does-not-change-the-unit",
+       "no": "goes-by-the-larger-number"
+      }
+     },
+     {
+      "t": "The space is 5 feet long. The board is 62 inches long.",
+      "g": "no",
+      "e": {
+       "room": "does-not-change-the-unit",
+       "just": "close-is-not-the-same"
+      }
+     },
+     {
+      "t": "The space is 1 foot long. The board is 9 inches long.",
+      "g": "room",
+      "e": {
+       "just": "close-is-not-the-same",
+       "no": "goes-by-the-larger-number"
+      }
+     },
+     {
+      "t": "The space is 5 feet long. The board is 60 inches long.",
+      "g": "just",
+      "e": {
+       "room": "does-not-change-the-unit",
+       "no": "goes-by-the-larger-number"
+      }
+     },
+     {
+      "t": "The space is 4 feet long. The board is 50 inches long.",
+      "g": "no",
+      "e": {
+       "room": "does-not-change-the-unit",
+       "just": "close-is-not-the-same"
+      }
+     },
+     {
+      "t": "The space is 3 feet long. The board is 34 inches long.",
+      "g": "room",
+      "e": {
+       "just": "close-is-not-the-same",
+       "no": "goes-by-the-larger-number"
+      }
+     },
+     {
+      "t": "The space is 6 feet long. The board is 72 inches long.",
+      "g": "just",
+      "e": {
+       "room": "does-not-change-the-unit",
+       "no": "goes-by-the-larger-number"
+      }
+     },
+     {
+      "t": "The space is 2 feet long. The board is 30 inches long.",
+      "g": "no",
+      "e": {
+       "room": "does-not-change-the-unit",
+       "just": "close-is-not-the-same"
+      }
+     },
+     {
+      "t": "The space is 6 feet long. The board is 70 inches long.",
+      "g": "room",
+      "e": {
+       "just": "close-is-not-the-same",
+       "no": "goes-by-the-larger-number"
+      }
+     },
+     {
+      "t": "The space is 3 feet long. The board is 33 inches long.",
+      "g": "room",
+      "e": {
+       "just": "close-is-not-the-same",
+       "no": "goes-by-the-larger-number"
+      }
+     },
+     {
+      "t": "The space is 1 foot long. The board is 15 inches long.",
+      "g": "no",
+      "e": {
+       "room": "does-not-change-the-unit",
+       "just": "close-is-not-the-same"
+      }
+     },
+     {
+      "t": "The space is 2 feet long. The board is 23 inches long.",
+      "g": "room",
+      "e": {
+       "just": "close-is-not-the-same",
+       "no": "goes-by-the-larger-number"
+      }
+     },
+     {
+      "t": "The space is 3 feet long. The board is 39 inches long.",
+      "g": "no",
+      "e": {
+       "room": "does-not-change-the-unit",
+       "just": "close-is-not-the-same"
+      }
+     },
+     {
+      "t": "The space is 6 feet long. The board is 75 inches long.",
+      "g": "no",
+      "e": {
+       "room": "does-not-change-the-unit",
+       "just": "close-is-not-the-same"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "a-tape-of-your-own",
+   "can": "tape",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "1 foot 6 inches",
+      "b": 18,
+      "c": "2 feet",
+      "d": 24
+     },
+     {
+      "a": "2 feet 3 inches",
+      "b": 27,
+      "c": "1 foot 3 inches",
+      "d": 15
+     },
+     {
+      "a": "2 feet 9 inches",
+      "b": 33,
+      "c": "1 foot 1 inch",
+      "d": 13
+     }
+    ]
+   },
+   "materials": "a 12-inch ruler | paper longer than 12 inches, such as newspaper, wrapping paper or a paper bag cut open; a usual sheet has only 11 inches | blunt scissors | tape | pencil",
+   "setup": "child makes three paper strips, each 12 inches long, tapes them end to end and marks every inch | at the end of each strip a longer line",
+   "ask": "child numbers the inches, all the way to the end | ask: what number comes right after the first foot? where does the tape end? | say: show me {a}; what number stands there? | then: show me {c} | then measure two things and say each length both ways | answer: 13 comes after the first foot; it ends at 36; {a} is {b} inches; {c} is {d} inches",
+   "watch": [
+    {
+     "see": "goes to the foot line first, then counts on",
+     "means": "may see each foot as 12 inches",
+     "next": "ask: how could you find it with no tape?"
+    },
+    {
+     "see": "starts again at 1 after the first foot",
+     "means": "one way to number a tape: some tapes do that",
+     "next": "write the running number above it: 13, 14, 15"
+    },
+    {
+     "see": "looks for {a} by reading the two numbers side by side",
+     "means": "may read feet and inches like tens and ones",
+     "next": "ask: where does the first foot end?"
+    },
+    {
+     "see": "the strips do not all have 12 inches",
+     "means": "may have started at the edge, not at the 0",
+     "next": "lay each strip on the ruler again"
+    }
+   ],
+   "safety": "blunt scissors, used sitting down | small pieces: choking risk for a child under 3 or one who mouths things; count them out and back in"
+  },
+  {
+   "id": "who-made-the-slip",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "3 feet = 15 inches",
+      "a": "36 inches",
+      "h": "added 12 one time to 3; each foot has 12"
+     },
+     {
+      "s": "2 feet 6 inches = 26 inches",
+      "a": "30 inches",
+      "h": "wrote the 2 and the 6 side by side; 2 feet are 24"
+     },
+     {
+      "s": "48 inches = 4 feet",
+      "a": "nothing to mend: 12, 24, 36, 48",
+      "h": "no slip"
+     },
+     {
+      "s": "40 inches = 4 feet",
+      "a": "3 feet 4 inches",
+      "h": "took 10 inches for a foot"
+     }
+    ]
+   },
+   "materials": "a 12-inch ruler | paper and pencil",
+   "setup": "write: {s}",
+   "ask": "say: somebody wrote this | ask: is it right? how can you check it with a ruler, or with counting by twelves? | if not: what may this person have thought? | what would you tell them? | answer: {a} | what happened: {h}",
+   "watch": [
+    {
+     "see": "checks before saying right or wrong",
+     "means": "a good habit",
+     "next": "ask: what would be a quick way to see that something is off?"
+    },
+    {
+     "see": "says wrong at once, without a reason",
+     "means": "may expect a slip every time",
+     "next": "say: show me"
+    },
+    {
+     "see": "mends the number and cannot say what went wrong",
+     "means": "the harder part",
+     "next": "ask: what did this person do with the 12?"
+    },
+    {
+     "see": "tells the person kindly what to do",
+     "means": "explaining makes it stick",
+     "next": "ask: which picture would help them?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "yards": "measuring-in-feet-and-meters",
+  "half inches": "line plot topics in third grade"
+ },
+ "sources": [
+  "https://www.nist.gov/pml/owm/metric-si/everyday-estimation (from the spec of the twin, not opened again)",
+  "https://familymath.stanford.edu/for-educators/measurement-all-about",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC4130829/ (summary only)"
+ ]
+}

@@ -1,0 +1,568 @@
+{
+ "topic": "articles-a-an-the-usage",
+ "understand": {
+  "ask": "before each noun ask: can my listener tell which one I mean? yes: the; no: a or an for one, nothing or some for many and for rice or water",
+  "sound": "a or an goes by the first sound of the very next word, not by its letter: an hour, a unicorn, an X-ray, a one-eyed cat",
+  "all": "all dogs, or water of any kind: no article: dogs are related to wolves; plants need water",
+  "names": "most names stand alone: Lake Erie, Spanish, Peru; rivers and seas take the: the Nile; a few countries too: the Netherlands",
+  "herb": "people speak differently: an herb where the h is silent, a herb where it is heard; both go by the sound",
+  "langs": "many languages have no articles; leaving one out is a habit from another language, not careless thinking"
+ },
+ "can": {
+  "sound": {
+   "claim": "recognize",
+   "does": "chooses a or an by the sound of the next word"
+  },
+  "which": {
+   "claim": "recognize",
+   "does": "chooses a, an, the or nothing in a short text"
+  },
+  "real": {
+   "claim": "transfer",
+   "does": "hears and uses the difference between a and the with real things"
+  },
+  "head": {
+   "claim": "produce",
+   "does": "puts back the articles that a headline left out, and tells why"
+  }
+ },
+ "errors": {
+  "goes-by-the-letter": {
+   "looks": "goes by the first letter: an unicorn, a hour",
+   "suggests": "may look and not listen",
+   "next": "say the word aloud: does your voice begin with a vowel sound?"
+  },
+  "goes-by-the-noun": {
+   "looks": "looks at the noun and not at the word right after: a old coat",
+   "suggests": "may skip the word between",
+   "next": "ask: which word comes right after?"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "do two together and say the reason aloud each time"
+  },
+  "the-for-all": {
+   "looks": "uses the where all of them, or any at all, are meant",
+   "suggests": "may come from a language that does so, or from a rule that each noun needs a word",
+   "next": "ask: which ones? if the answer is all, use nothing"
+  },
+  "a-with-many-or-uncounted": {
+   "looks": "uses a or an with many things, with water, or with a language",
+   "suggests": "may not notice that a means one",
+   "next": "say one in its place: one dogs? one water?"
+  },
+  "treats-known-as-new": {
+   "looks": "uses a where the listener can tell which one",
+   "suggests": "may not think of what the listener knows",
+   "next": "ask: can we tell which one?"
+  },
+  "leaves-it-out": {
+   "looks": "uses no article before one thing that can be counted",
+   "suggests": "may speak a language that has none; the thinking can be sound",
+   "next": "say it back with the small word in"
+  },
+  "treats-new-as-known": {
+   "looks": "uses the for one that nobody has heard of yet",
+   "suggests": "may not think of what the listener knows",
+   "next": "ask: would I know which one you mean?"
+  },
+  "the-with-the-wrong-names": {
+   "looks": "uses an article with a name that has none, or leaves out the one that belongs to it",
+   "suggests": "these are habits of the language, name by name",
+   "next": "learn it with the name: Lake Erie, the Nile"
+  },
+  "adds-one-after-by": {
+   "looks": "says by the bus or by a bus",
+   "suggests": "may use the rule that one thing needs a small word; mostly it does",
+   "next": "learn the pair: by bus, by train; but on the bus"
+  }
+ },
+ "tasks": [
+  {
+   "id": "a-or-an",
+   "can": "sound",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "ask": "sound",
+    "groups": {
+     "a": "a",
+     "an": "an"
+    },
+    "items": [
+     {
+      "t": "___ unicorn",
+      "g": "a",
+      "e": {
+       "an": "goes-by-the-letter"
+      },
+      "w": "you"
+     },
+     {
+      "t": "___ used car",
+      "g": "a",
+      "e": {
+       "an": "goes-by-the-letter"
+      },
+      "w": "you"
+     },
+     {
+      "t": "___ useful egg",
+      "g": "a",
+      "e": {
+       "an": "goes-by-the-letter"
+      },
+      "w": "you"
+     },
+     {
+      "t": "___ U-shaped pipe",
+      "g": "a",
+      "e": {
+       "an": "goes-by-the-letter"
+      },
+      "w": "you"
+     },
+     {
+      "t": "___ ukulele",
+      "g": "a",
+      "e": {
+       "an": "goes-by-the-letter"
+      },
+      "w": "you"
+     },
+     {
+      "t": "___ European bird",
+      "g": "a",
+      "e": {
+       "an": "goes-by-the-letter"
+      },
+      "w": "you"
+     },
+     {
+      "t": "___ one-eyed cat",
+      "g": "a",
+      "e": {
+       "an": "goes-by-the-letter"
+      },
+      "w": "won"
+     },
+     {
+      "t": "___ one-way street",
+      "g": "a",
+      "e": {
+       "an": "goes-by-the-letter"
+      },
+      "w": "won"
+     },
+     {
+      "t": "___ big apple",
+      "g": "a",
+      "e": {
+       "an": "goes-by-the-noun"
+      }
+     },
+     {
+      "t": "___ hungry owl",
+      "g": "a",
+      "e": {
+       "an": "goes-by-the-noun"
+      }
+     },
+     {
+      "t": "___ yellow egg",
+      "g": "a",
+      "e": {
+       "an": "goes-by-the-noun"
+      }
+     },
+     {
+      "t": "___ wet umbrella",
+      "g": "a",
+      "e": {
+       "an": "goes-by-the-noun"
+      }
+     },
+     {
+      "t": "___ hour",
+      "g": "an",
+      "e": {
+       "a": "goes-by-the-letter"
+      },
+      "w": "h"
+     },
+     {
+      "t": "___ honest king",
+      "g": "an",
+      "e": {
+       "a": "goes-by-the-letter"
+      },
+      "w": "h"
+     },
+     {
+      "t": "___ honor",
+      "g": "an",
+      "e": {
+       "a": "goes-by-the-letter"
+      },
+      "w": "h"
+     },
+     {
+      "t": "___ X-ray",
+      "g": "an",
+      "e": {
+       "a": "goes-by-the-letter"
+      },
+      "w": "let"
+     },
+     {
+      "t": "___ S-shaped hook",
+      "g": "an",
+      "e": {
+       "a": "goes-by-the-letter"
+      },
+      "w": "let"
+     },
+     {
+      "t": "___ L-shaped room",
+      "g": "an",
+      "e": {
+       "a": "goes-by-the-letter"
+      },
+      "w": "let"
+     },
+     {
+      "t": "___ old coat",
+      "g": "an",
+      "e": {
+       "a": "goes-by-the-noun"
+      }
+     },
+     {
+      "t": "___ empty box",
+      "g": "an",
+      "e": {
+       "a": "goes-by-the-noun"
+      }
+     },
+     {
+      "t": "___ ugly duck",
+      "g": "an",
+      "e": {
+       "a": "goes-by-the-noun"
+      }
+     },
+     {
+      "t": "___ upside-down cup",
+      "g": "an",
+      "e": {
+       "a": "goes-by-the-noun"
+      }
+     },
+     {
+      "t": "___ umbrella",
+      "g": "an"
+     },
+     {
+      "t": "___ uncle",
+      "g": "an"
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-known-or-all",
+   "can": "which",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "fit",
+    "items": [
+     {
+      "id": "wolves",
+      "show": "This is true of all of them: ___ are related to wolves.",
+      "a": "dogs",
+      "no": {
+       "the dogs": "the-for-all",
+       "a dogs": "a-with-many-or-uncounted"
+      }
+     },
+     {
+      "id": "plants",
+      "show": "Any kind will do. Plants need ___ to grow.",
+      "a": "water",
+      "no": {
+       "a water": "a-with-many-or-uncounted",
+       "the water": "the-for-all"
+      }
+     },
+     {
+      "id": "movie",
+      "show": "I saw a movie last night. ___ was great.",
+      "a": "The movie",
+      "no": {
+       "A movie": "treats-known-as-new",
+       "Movie": "leaves-it-out"
+      }
+     },
+     {
+      "id": "door",
+      "show": "This room has one door. Please close ___.",
+      "a": "the door",
+      "no": {
+       "a door": "treats-known-as-new",
+       "door": "leaves-it-out"
+      }
+     },
+     {
+      "id": "truck",
+      "show": "Any truck will do. One day I want to drive ___.",
+      "a": "a truck",
+      "no": {
+       "the truck": "treats-new-as-known",
+       "truck": "leaves-it-out"
+      }
+     },
+     {
+      "id": "nurse",
+      "show": "Many nurses work in this town. My mother is ___, too.",
+      "a": "a nurse",
+      "no": {
+       "nurse": "leaves-it-out",
+       "the nurse": "treats-new-as-known"
+      }
+     },
+     {
+      "id": "spanish",
+      "show": "At home my friend speaks ___.",
+      "a": "Spanish",
+      "no": {
+       "the Spanish": "the-with-the-wrong-names",
+       "a Spanish": "a-with-many-or-uncounted"
+      }
+     },
+     {
+      "id": "erie",
+      "show": "It is hot, so we swim in ___.",
+      "a": "Lake Erie",
+      "no": {
+       "the Lake Erie": "the-with-the-wrong-names",
+       "a Lake Erie": "the-with-the-wrong-names"
+      }
+     },
+     {
+      "id": "nile",
+      "show": "___ flows through Egypt.",
+      "a": "The Nile",
+      "no": {
+       "Nile": "the-with-the-wrong-names",
+       "A Nile": "the-with-the-wrong-names"
+      }
+     },
+     {
+      "id": "bus",
+      "show": "I do not walk. I go to school by ___.",
+      "a": "bus",
+      "no": {
+       "the bus": "adds-one-after-by",
+       "a bus": "adds-one-after-by"
+      }
+     },
+     {
+      "id": "other",
+      "show": "Two goats came. One sat down, and ___ ate my hat.",
+      "a": "the other",
+      "no": {
+       "an other": "treats-known-as-new",
+       "other": "leaves-it-out"
+      }
+     },
+     {
+      "id": "owl",
+      "show": "What was that noise? Listen! I think it was ___.",
+      "a": "an owl",
+      "no": {
+       "an owls": "a-with-many-or-uncounted",
+       "owl": "leaves-it-out"
+      }
+     },
+     {
+      "id": "best",
+      "show": "We tried nine cakes. This is ___ of them all.",
+      "a": "the best",
+      "no": {
+       "a best": "treats-known-as-new",
+       "best": "leaves-it-out"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "bring-me-a-the",
+   "can": "real",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "many": "three spoons",
+      "one": "one cup",
+      "s": "spoon",
+      "c": "cup"
+     },
+     {
+      "many": "three socks",
+      "one": "one hat",
+      "s": "sock",
+      "c": "hat"
+     },
+     {
+      "many": "three pencils",
+      "one": "one book",
+      "s": "pencil",
+      "c": "book"
+     }
+    ]
+   },
+   "materials": "{many} and {one}",
+   "setup": "lay out {many} and {one}",
+   "ask": "say: give me the {c}; then: give me a {s}; then: give me the {s} | ask after the last one: what is wrong with my order? | answer: there are three, so nobody can tell which one | child mends the order with more words, such as the one on the left | then child gives the orders, and slips in one that you cannot follow",
+   "watch": [
+    {
+     "see": "asks: which one?",
+     "means": "may feel what the tells the listener",
+     "next": "ask: how could the be right here?"
+    },
+    {
+     "see": "hands over any of the three",
+     "means": "kind, and it often works in real life",
+     "next": "say: how did you know that I meant this one?"
+    },
+    {
+     "see": "says: the one you looked at",
+     "means": "right: a look or a finger can tell which one",
+     "next": "close your eyes and say it again"
+    },
+    {
+     "see": "leaves out the small words in the orders",
+     "means": "may speak a language that has none",
+     "next": "say it back with the small word in, and go on"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "the-short-headline",
+   "can": "head",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "h": "Boy finds old coin in river",
+      "ex": "A boy found an old coin in a river; or: in the river, if the town has only one"
+     },
+     {
+      "h": "Goat stops train for hour",
+      "ex": "A goat stopped a train for an hour"
+     },
+     {
+      "h": "Moon hides sun at noon",
+      "ex": "The moon hid the sun at noon; there is only one of each for us, and noon stands alone"
+     },
+     {
+      "h": "Baker drops cake on king",
+      "ex": "A baker dropped a cake on the king; or: on a king, if there are more"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write: {h}",
+   "ask": "say: headlines leave small words out to save space | child writes it as a full sentence, as you would tell it to a friend | one way: {ex} | ask for each small word: why this one? could another be right too? | then child shortens a sentence of yours into a headline",
+   "watch": [
+    {
+     "see": "gives a reason such as: there is only one",
+     "means": "may choose by what the listener knows",
+     "next": "ask: when would a be right there?"
+    },
+    {
+     "see": "chooses another article with a good story behind it",
+     "means": "right too: it depends on what the listener knows",
+     "next": "ask: what does the reader know then?"
+    },
+    {
+     "see": "writes a before every noun",
+     "means": "may see each as new",
+     "next": "ask: how many suns do we have in our sky?"
+    },
+    {
+     "see": "asks about finds and found",
+     "means": "headlines often tell what is past in the present form",
+     "next": "either is fine here"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "in hospital, at the weekend": "differs between American and British English",
+  "herb, historic": "people say them differently, so both are right"
+ },
+ "sources": [
+  "https://owl.purdue.edu/owl/general_writing/grammar/using_articles.html",
+  "https://en.wikipedia.org/wiki/English_articles"
+ ],
+ "lines": {
+  "sound": "which one goes in the gap, a or an? say it aloud",
+  "sound.a": "the next word begins with a consonant sound",
+  "sound.an": "the next word begins with a vowel sound",
+  "sound.you": "it begins with the letter u or e, but with the sound of you, so it takes a",
+  "sound.won": "one begins with the sound of won, a consonant sound, so it takes a",
+  "sound.h": "the h is silent, so you hear a vowel sound first",
+  "sound.let": "you say the name of the letter, and that begins with the sound e",
+  "fit.wolves": "what goes in the gap?",
+  "fit.wolves.why": "all dogs everywhere are meant, so no article",
+  "fit.plants": "what goes in the gap?",
+  "fit.plants.why": "water of any kind is meant, and it is not counted, so no article",
+  "fit.movie": "what goes in the gap?",
+  "fit.movie.why": "you know by now which movie: the one from last night",
+  "fit.door": "what goes in the gap?",
+  "fit.door.why": "there is only one here, so the listener can tell which",
+  "fit.truck": "what goes in the gap?",
+  "fit.truck.why": "no special truck is meant, just one of them",
+  "fit.nurse": "what goes in the gap?",
+  "fit.nurse.why": "she is one of many; in English a job takes a or an",
+  "fit.spanish": "what goes in the gap?",
+  "fit.spanish.why": "the name of a language stands alone",
+  "fit.erie": "what goes in the gap?",
+  "fit.erie.why": "the name of one lake stands alone",
+  "fit.nile": "what goes in the gap?",
+  "fit.nile.why": "the names of rivers take the",
+  "fit.bus": "what goes in the gap?",
+  "fit.bus.why": "after by, ways to travel stand alone: by bus, by train, by boat",
+  "fit.other": "what goes in the gap?",
+  "fit.other.why": "there are two; when one is taken away, only one is left, so we know which",
+  "fit.owl": "what goes in the gap?",
+  "fit.owl.why": "one owl, new to the listener, and owl begins with a vowel sound",
+  "fit.best": "what goes in the gap?",
+  "fit.best.why": "only one can be the best of them all, so we know which"
+ }
+}

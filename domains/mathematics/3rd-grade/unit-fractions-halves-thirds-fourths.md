@@ -24,7 +24,15 @@ status: validated
 A unit fraction has numerator 1 and represents one equal part of a whole: ½ (one of two equal parts), ⅓ (one of three), ¼ (one of four). The denominator indicates how many equal parts partition the whole.
 
 ## How It's Best Learned
-Have learners fold same-size paper strips into halves, thirds and fourths, label one part of each, and line the strips up to compare ½, ⅓ and ¼ directly. Ask how many ¼ pieces cover a whole strip. Include a shape cut into three unequal pieces and ask whether one piece is ⅓.
+1. Get seven paper strips 12 inches long and 1 inch wide, cut from wrapping paper or a paper bag. Six are for now, and one new strip is for step 6. Also get a ruler, a pencil and blunt scissors. Use the scissors sitting down.
+2. Keep one strip whole. Cut one into halves of 6 inches, two into thirds of 4 inches, and two into fourths of 3 inches. Write 1/2, 1/3 or 1/4 on each piece.
+3. Fill the whole strip with pieces, with no gap and nothing sticking out.
+4. Find different ways: two halves; one half and two fourths; three thirds.
+5. Try a third with a half. It leaves a gap that no piece fills.
+6. Cut the new seventh strip into 6, 3 and 3 inches. You have three pieces, but they are not thirds. How many pieces of 3 inches fill the strip? Four do, so each is 1/4.
+7. Make that cut fair for three people. Each gets 4 inches.
+
+If you get stuck, lay the piece again and again along the whole strip and count.
 
 ## Common Misconceptions
 - ¼ is bigger than ½ because 4 is bigger than 2. (The whole is cut into more equal parts, so each part is smaller: ¼ < ½.)
@@ -38,7 +46,7 @@ Have learners fold same-size paper strips into halves, thirds and fourths, label
   type: multiple-choice
   options:
     - "You do — ⅛ is bigger because 8 is bigger than 4"
-    - "Your friend does — ¼ is bigger because fewer cuts means larger pieces"
+    - "Your friend does — fewer slices are larger"
     - "You have the same amount — both got one slice"
     - "It depends on how large the pizza is"
   answer: 1
@@ -48,11 +56,11 @@ Have learners fold same-size paper strips into halves, thirds and fourths, label
   type: multiple-choice
   options:
     - "½, ⅓, ¼ — ordered by denominator from smallest to largest"
-    - "¼, ⅓, ½ — larger denominator means smaller piece, so ¼ is smallest"
+    - "¼, ⅓, ½ — more parts make smaller parts"
     - "¼, ½, ⅓ — fourths are smallest, then halves, then thirds"
     - "They are all equal because each is exactly one part of a whole"
   answer: 1
-  explanation: "¼ < ⅓ < ½ — as the denominator increases, each piece gets smaller because the whole is being divided into more parts. Cutting something into 4 equal pieces gives smaller pieces than cutting into 3 or 2. The correct order from smallest to largest is ¼, ⅓, ½. Option D is wrong because the pieces are only equal if the wholes are divided the same way."
+  explanation: "A larger denominator means a smaller part of the same whole, so from smallest to largest it is ¼, ⅓, ½. Cut one thing into 4 equal parts and each part is smaller than with 3 or 2 parts. One part of each is not the same amount, because the parts differ in size."
 
 - question: "Because 4 is larger than 2, the fraction ¼ is larger than ½."
   type: true-false
@@ -72,10 +80,14 @@ Have learners fold same-size paper strips into halves, thirds and fourths, label
 
 ## Explainer
 
-You've already worked with shapes divided into equal parts and given them names like halves, thirds, and fourths. Now you're building the formal notation for what you already understand. A **fraction** is a way of writing down what happens when you divide a whole into equal parts and take some of them. A **unit fraction** is the simplest case — you take exactly one of those equal parts.
+½ is one of 2 equal parts. ⅓ is one of 3, and ¼ is one of 4. The bottom number is the denominator. It tells how many equal parts fill the whole. The top number is the numerator. It tells how many are meant.
 
-The fraction ½ means "divide the whole into 2 equal parts, take 1." The fraction ⅓ means "divide the whole into 3 equal parts, take 1." The fraction ¼ means "divide the whole into 4 equal parts, take 1." The number on the bottom — the **denominator** — counts the equal parts the whole is cut into. The number on top — the **numerator** — counts how many of those parts you have. For all unit fractions, the numerator is 1; what changes is how finely the whole is divided.
+Here is a test for a third. Do three pieces just like it fill the whole?
 
-Here is a crucial insight that surprises many students: as the denominator gets *larger*, the unit fraction gets *smaller*. Why is ¼ smaller than ½? Because when you cut something into 4 equal pieces, each piece is smaller than when you cut it into 2 pieces. Think of a pizza: cut into 2 slices, each slice is large; cut into 4 slices, each slice is half as large; cut into 8 slices, each is tiny. More cuts = smaller pieces. So ¼ < ⅓ < ½. This runs against the instinct that "bigger numbers mean bigger things," and internalizing the reversal is one of the most important conceptual moves in early fractions.
+Take a strip of 12 inches cut into 6, 3 and 3. It has three pieces, but none of them is a third. The 6 is ½. Each 3 is ¼, since 4 pieces of 3 inches fill 12. So do not just count the pieces when they are not equal. Measure them, or lay them along the whole.
 
-Unit fractions are the **building blocks** of all other fractions. ¾ means "3 copies of ¼" — you've taken 3 of the 4 equal parts. 2/3 means "2 copies of ⅓." Every fraction is just a whole-number count of unit fractions. Understanding unit fractions deeply now means that every later fraction concept — comparing sizes, adding fractions, multiplying — will have a solid, visual foundation to rest on.
+With the same whole, ¼ is less than ⅓, and ⅓ is less than ½. More parts means smaller parts. Two fourths are as much as one half.
+
+The wholes may be different. Which is more, ½ of a small pie or ¼ of a large one? Nobody can say without knowing the sizes. But the same part of a larger whole is more. ⅓ of a large pizza is more than ⅓ of a small one. And ½ of a long rope is surely more than ⅓ of a short one, because both the part and the whole are larger.
+
+You can make an unfair cut fair. Say a 12 inch strip is cut into 8 and 4 for three people. Cut the 8 in half. Now you have 4, 4 and 4.

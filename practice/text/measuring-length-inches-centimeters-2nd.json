@@ -1,0 +1,154 @@
+{
+ "title": "Measuring in inches and centimeters",
+ "intro": "Your child is learning to measure with both edges of a ruler. The thing stays the same, but the number changes with the unit.",
+ "errors": {
+  "reads-only-the-end": {
+   "means": "Your child may read one end only.",
+   "next": "Ask, \"Where does it start?\" Count the steps from there."
+  },
+  "one-off": {
+   "means": "Your child may have lost a step, or typed the wrong number.",
+   "next": "Count again, one hop for each space."
+  },
+  "counts-the-marks": {
+   "means": "Your child may count the marks, not the steps between them.",
+   "next": "Slide a finger from mark to mark: one step, two steps."
+  },
+  "adds-instead-of-packing": {
+   "means": "Your child may know that 5 is in it, but not how.",
+   "next": "Lay down pieces of 2 inches. Each one is about 5 centimeters."
+  },
+  "keeps-the-number": {
+   "means": "Your child may think that only the word changes.",
+   "next": "Measure one thing with both edges."
+  },
+  "slips-while-counting": {
+   "means": "Your child may slip while counting on by twos.",
+   "next": "Write 2, 4, 6 and 5, 10, 15 below each other."
+  },
+  "stops-too-early": {
+   "means": "Your child may know one of the two numbers and lose the other.",
+   "next": "Say both together: \"2 inches, 5 centimeters.\""
+  },
+  "goes-the-wrong-way-round": {
+   "means": "Your child may not picture which unit is smaller.",
+   "next": "Ask, \"Which one do you need more of?\""
+  },
+  "far-too-many": {
+   "means": "Your child may take an inch for a very long thing.",
+   "next": "Show 1 inch and 1 centimeter with two fingers."
+  },
+  "overlooks-the-size-of-the-units": {
+   "means": "Your child may not be thinking of the size of the units.",
+   "next": "Look at a ruler with both edges. Ask, \"Where is 5 centimeters, and where is 5 inches?\""
+  },
+  "mixes-the-two-slips": {
+   "means": "Your child may be halfway there.",
+   "next": "Ask, \"Which number should be larger?\""
+  },
+  "sees-a-slip-that-is-not-there": {
+   "means": "Your child may expect a slip, or two numbers that are alike.",
+   "next": "Check with 2 inches and 5 centimeters."
+  }
+ },
+ "tasks": {
+  "from-the-zero-or-the-one": {
+   "title": "Read the ruler",
+   "about": "This checks whether your child can read a length, also when the bar does not start at 0."
+  },
+  "five-for-every-two": {
+   "title": "Five for every two",
+   "about": "This checks whether your child can change between inches and centimeters roughly."
+  },
+  "can-both-be-true": {
+   "title": "Can both be right?",
+   "about": "This checks whether your child can tell if two measurements of one ribbon fit together."
+  },
+  "find-my-secret-thing": {
+   "title": "Find my secret thing",
+   "materials": "One ruler with inches and centimeters for you both, and five or six harmless things on the table, such as a spoon, a book, a sock, an envelope or a pencil.",
+   "setup": "Secretly choose one thing and measure it in {u}, from the 0, to the nearest whole number.",
+   "say": "Say only the number and the unit. Your child looks at all the things, picks one with the eyes only, then measures to check. If it is not the right one, look again. Then ask, \"What would I have said in {s}: a larger or a smaller number? About what?\" Then your child chooses a thing for you. The other number is {b}.",
+   "watch": [
+    {
+     "see": "Rules things out by looking first.",
+     "means": "Your child may have a picture of how long a unit is.",
+     "next": "Ask, \"Which one was hard to rule out?\""
+    },
+    {
+     "see": "Measures every thing in a row.",
+     "means": "That is sure, but slow.",
+     "next": "Say, \"Before you measure, tell me what you expect.\""
+    },
+    {
+     "see": "Measures with the wrong edge.",
+     "means": "Your child may not read which edge is which.",
+     "next": "Find the letters in and cm on the ruler."
+    },
+    {
+     "see": "Finds two things with the same number.",
+     "means": "That can happen: both are right.",
+     "next": "Ask, \"How could my clue have been better?\""
+    }
+   ]
+  },
+  "where-the-two-edges-meet": {
+   "title": "Where the edges meet",
+   "materials": "A ruler with an inch edge and a centimeter edge, two sheets of paper and a pencil.",
+   "setup": "On some rulers the two edges run in opposite directions. So your child draws two lines, one below the other, from the same start. One gets inch marks and one centimeter marks, up to {i} inches.",
+   "say": "Ask, \"Which centimeter mark is closest to 2 inches? And to 4 inches? Do you see a pattern? How many centimeters will {i} inches be?\" Your child says it before looking. Ask, \"Why are there always more centimeters?\" Answer: 2 inches is about 5, 4 inches about 10, {i} inches about {c}. That is {p} pieces of 5. It is not exact, since 2 inches are a tiny bit more than 5 centimeters.",
+   "watch": [
+    {
+     "see": "Uses the steps of 5.",
+     "means": "Your child sees the pattern between the two edges.",
+     "next": "Ask, \"And 12 inches?\""
+    },
+    {
+     "see": "Doubles, so says {dd} centimeters for {i} inches.",
+     "means": "That is close but too few: it is two and a half, not two.",
+     "next": "Look at 2 inches again. Ask, \"4 or 5?\""
+    },
+    {
+     "see": "Notices that the marks do not meet exactly.",
+     "means": "That is well seen: about, not exactly.",
+     "next": "Say, \"People who need it exact use 2.54.\""
+    },
+    {
+     "see": "Starts one line at the edge of the ruler, not at the 0.",
+     "means": "Then nothing fits.",
+     "next": "Find the 0 mark on both edges first."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "about.i2": "About how many centimeters is that? Tap one. Then tap the check mark.",
+  "about.i2.why": "Each 2 inches is about 5 centimeters: 1 × 5 = 5.",
+  "about.i4": "About how many centimeters is that? Tap one. Then tap the check mark.",
+  "about.i4.why": "Each 2 inches is about 5 centimeters: 2 × 5 = 10.",
+  "about.i6": "About how many centimeters is that? Tap one. Then tap the check mark.",
+  "about.i6.why": "Each 2 inches is about 5 centimeters: 3 × 5 = 15.",
+  "about.i8": "About how many centimeters is that? Tap one. Then tap the check mark.",
+  "about.i8.why": "Each 2 inches is about 5 centimeters: 4 × 5 = 20.",
+  "about.i10": "About how many centimeters is that? Tap one. Then tap the check mark.",
+  "about.i10.why": "Each 2 inches is about 5 centimeters: 5 × 5 = 25.",
+  "about.i12": "About how many centimeters is that? Tap one. Then tap the check mark.",
+  "about.i12.why": "Each 2 inches is about 5 centimeters: 6 × 5 = 30.",
+  "about.c5": "About how many inches is that? Tap one. Then tap the check mark.",
+  "about.c5.why": "Each 5 centimeters is about 2 inches: 1 × 2 = 2.",
+  "about.c10": "About how many inches is that? Tap one. Then tap the check mark.",
+  "about.c10.why": "Each 5 centimeters is about 2 inches: 2 × 2 = 4.",
+  "about.c15": "About how many inches is that? Tap one. Then tap the check mark.",
+  "about.c15.why": "Each 5 centimeters is about 2 inches: 3 × 2 = 6.",
+  "about.c20": "About how many inches is that? Tap one. Then tap the check mark.",
+  "about.c20.why": "Each 5 centimeters is about 2 inches: 4 × 2 = 8.",
+  "about.c25": "About how many inches is that? Tap one. Then tap the check mark.",
+  "about.c25.why": "Each 5 centimeters is about 2 inches: 5 × 2 = 10.",
+  "about.c30": "About how many inches is that? Tap one. Then tap the check mark.",
+  "about.c30.why": "Each 5 centimeters is about 2 inches: 6 × 2 = 12.",
+  "pair": "Somebody measured one ribbon twice. What do you think? Tap one. Then tap the check mark.",
+  "pair.ok": "An inch is about two and a half centimeters. That fits.",
+  "pair.near": "A centimeter is much shorter, so its number is about 2½ times larger.",
+  "pair.turned": "The smaller unit needs the larger number. Here they are swapped."
+ }
+}

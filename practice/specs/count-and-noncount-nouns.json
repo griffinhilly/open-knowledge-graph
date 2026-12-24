@@ -1,0 +1,590 @@
+{
+ "topic": "count-and-noncount-nouns",
+ "understand": {
+  "two": "some nouns take a number: two chairs; others do not in school English: furniture, luggage, homework",
+  "habit": "it is a habit of the language, not a fact about the thing: you can count your tables and beds, and still furniture takes no number",
+  "test": "put two in front; or ask: how many or how much?",
+  "unit": "to count the uncounted, add a word for one piece: two pieces of luggage, a cup of tea, a bit of advice",
+  "both": "many nouns do both, with another meaning: glass, a glass; paper, a paper; chicken, a chicken",
+  "few": "many, few, fewer with things you count; much, little, less with the rest; most people also say less with things they count, and that is old; many school tests ask for fewer",
+  "langs": "other languages draw the line elsewhere: in Spanish and French the word for advice can be counted"
+ },
+ "can": {
+  "sort": {
+   "claim": "recognize",
+   "does": "tells nouns that take a number from nouns that do not"
+  },
+  "words": {
+   "claim": "recognize",
+   "does": "chooses the words that go with each kind"
+  },
+  "unit": {
+   "claim": "produce",
+   "does": "finds a word for one piece of something uncounted"
+  },
+  "both": {
+   "claim": "transfer",
+   "does": "shows with a drawing how a small word changes the meaning"
+  },
+  "kind": {
+   "claim": "explain",
+   "does": "explains kindly why a learner of English says two furnitures"
+  }
+ },
+ "errors": {
+  "small-means-uncounted": {
+   "looks": "says that things such as beans or minutes take no number",
+   "suggests": "may think that what is tiny or cannot be touched cannot be counted",
+   "next": "put two in front and say it aloud"
+  },
+  "goes-by-the-things": {
+   "looks": "says that money, furniture or luggage takes a number",
+   "suggests": "is right that coins and bags can be counted; the word does not work that way",
+   "next": "try it aloud: two furnitures? two chairs?"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "do two together and say the reason aloud each time"
+  },
+  "many-with-the-uncounted": {
+   "looks": "uses many, few, fewer or a plural -s with a word such as advice",
+   "suggests": "may think of the pieces",
+   "next": "ask: how much or how many?"
+  },
+  "much-with-the-counted": {
+   "looks": "uses much or little with things you can count",
+   "suggests": "may not have the pair yet",
+   "next": "ask: how many coins? how much money?"
+  },
+  "leaves-out-the-piece": {
+   "looks": "puts a number right in front of an uncounted word",
+   "suggests": "may come from a language that does so",
+   "next": "add a word for one piece: two pieces of luggage"
+  },
+  "loses-the-meaning": {
+   "looks": "takes the form for the stuff where the thing is meant, or the other way round",
+   "suggests": "may not see what the ending changes",
+   "next": "draw both"
+  }
+ },
+ "tasks": [
+  {
+   "id": "can-you-put-two",
+   "can": "sort",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "ask": "two",
+    "groups": {
+     "c": "yes: two of them",
+     "n": "no: it takes no number"
+    },
+    "items": [
+     {
+      "t": "coin",
+      "g": "c"
+     },
+     {
+      "t": "umbrella",
+      "g": "c"
+     },
+     {
+      "t": "suitcase",
+      "g": "c"
+     },
+     {
+      "t": "fact",
+      "g": "c",
+      "e": {
+       "n": "small-means-uncounted"
+      }
+     },
+     {
+      "t": "instrument",
+      "g": "c"
+     },
+     {
+      "t": "vehicle",
+      "g": "c"
+     },
+     {
+      "t": "thunderstorm",
+      "g": "c"
+     },
+     {
+      "t": "idea",
+      "g": "c",
+      "e": {
+       "n": "small-means-uncounted"
+      }
+     },
+     {
+      "t": "song",
+      "g": "c",
+      "e": {
+       "n": "small-means-uncounted"
+      }
+     },
+     {
+      "t": "bean",
+      "g": "c",
+      "e": {
+       "n": "small-means-uncounted"
+      }
+     },
+     {
+      "t": "minute",
+      "g": "c",
+      "e": {
+       "n": "small-means-uncounted"
+      }
+     },
+     {
+      "t": "suggestion",
+      "g": "c",
+      "e": {
+       "n": "small-means-uncounted"
+      }
+     },
+     {
+      "t": "puddle",
+      "g": "c"
+     },
+     {
+      "t": "story",
+      "g": "c",
+      "e": {
+       "n": "small-means-uncounted"
+      }
+     },
+     {
+      "t": "money",
+      "g": "n",
+      "e": {
+       "c": "goes-by-the-things"
+      },
+      "w": "stuff"
+     },
+     {
+      "t": "furniture",
+      "g": "n",
+      "e": {
+       "c": "goes-by-the-things"
+      },
+      "w": "stuff"
+     },
+     {
+      "t": "luggage",
+      "g": "n",
+      "e": {
+       "c": "goes-by-the-things"
+      },
+      "w": "stuff"
+     },
+     {
+      "t": "equipment",
+      "g": "n",
+      "e": {
+       "c": "goes-by-the-things"
+      },
+      "w": "stuff"
+     },
+     {
+      "t": "traffic",
+      "g": "n",
+      "e": {
+       "c": "goes-by-the-things"
+      },
+      "w": "stuff"
+     },
+     {
+      "t": "homework",
+      "g": "n",
+      "e": {
+       "c": "goes-by-the-things"
+      },
+      "w": "stuff"
+     },
+     {
+      "t": "information",
+      "g": "n"
+     },
+     {
+      "t": "advice",
+      "g": "n"
+     },
+     {
+      "t": "weather",
+      "g": "n"
+     },
+     {
+      "t": "knowledge",
+      "g": "n"
+     },
+     {
+      "t": "music",
+      "g": "n"
+     },
+     {
+      "t": "fun",
+      "g": "n"
+     },
+     {
+      "t": "mud",
+      "g": "n"
+     },
+     {
+      "t": "luck",
+      "g": "n"
+     }
+    ]
+   }
+  },
+  {
+   "id": "much-many-and-more",
+   "can": "words",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "fit",
+    "items": [
+     {
+      "id": "money",
+      "show": "How ___ money do you have?",
+      "a": "much",
+      "no": {
+       "many": "many-with-the-uncounted",
+       "few": "many-with-the-uncounted"
+      }
+     },
+     {
+      "id": "coins",
+      "show": "How ___ coins do you have?",
+      "a": "many",
+      "no": {
+       "much": "much-with-the-counted",
+       "little": "much-with-the-counted"
+      }
+     },
+     {
+      "id": "old",
+      "show": "The furniture in this room ___ old.",
+      "a": "is",
+      "no": {
+       "are": "many-with-the-uncounted",
+       "were": "many-with-the-uncounted"
+      }
+     },
+     {
+      "id": "advice",
+      "show": "I did not know what to do, so she gave me ___.",
+      "a": "some good advice",
+      "no": {
+       "many good advices": "many-with-the-uncounted",
+       "two good advice": "leaves-out-the-piece"
+      }
+     },
+     {
+      "id": "bags",
+      "show": "You carry a bag and a suitcase. What do you carry?",
+      "a": "two pieces of luggage",
+      "no": {
+       "two luggages": "many-with-the-uncounted",
+       "two luggage together": "leaves-out-the-piece"
+      }
+     },
+     {
+      "id": "drink",
+      "show": "You and a friend want to drink some water. You go to the shelf.",
+      "a": "two glasses",
+      "no": {
+       "some glass": "loses-the-meaning",
+       "much glass": "loses-the-meaning"
+      }
+     },
+     {
+      "id": "yard",
+      "show": "Three live birds run about in the yard.",
+      "a": "We have three chickens.",
+      "no": {
+       "We have much chicken.": "loses-the-meaning",
+       "We have some chicken to eat.": "loses-the-meaning"
+      }
+     },
+     {
+      "id": "trips",
+      "show": "We went there on Monday, on Tuesday and on Friday. We went there three ___.",
+      "a": "times",
+      "no": {
+       "time": "loses-the-meaning",
+       "much time": "loses-the-meaning"
+      }
+     },
+     {
+      "id": "cars",
+      "show": "Last week I saw ten cars here. Today I see six. A school test asks for the word: there are ___ cars.",
+      "a": "fewer",
+      "no": {
+       "little": "much-with-the-counted",
+       "much": "much-with-the-counted"
+      }
+     },
+     {
+      "id": "noise",
+      "show": "The drums have stopped. Now there is ___ noise.",
+      "a": "less",
+      "no": {
+       "fewer": "many-with-the-uncounted",
+       "many": "many-with-the-uncounted"
+      }
+     },
+     {
+      "id": "milk",
+      "show": "The jug is nearly empty. There is only ___ milk left.",
+      "a": "a little",
+      "no": {
+       "a few": "many-with-the-uncounted",
+       "many": "many-with-the-uncounted"
+      }
+     },
+     {
+      "id": "homework",
+      "show": "I cannot come out. I have too ___ homework.",
+      "a": "much",
+      "no": {
+       "many": "many-with-the-uncounted",
+       "few": "many-with-the-uncounted"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "kitchen-orders",
+   "can": "unit",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "where": "the kitchen shelf",
+      "ex": "two eggs; some rice: a cup of rice; some salt: a pinch of salt"
+     },
+     {
+      "where": "the bathroom",
+      "ex": "two towels; some soap: a bar of soap; some toilet paper: a roll of toilet paper"
+     },
+     {
+      "where": "the table where you draw or write",
+      "ex": "two pencils; some paper: a sheet of paper; some tape: a strip of tape"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "stand in front of {where}",
+   "ask": "child asks for eight things, one after the other: how many ...? or how much ...? | for each how much, child finds a word for one piece or one helping | for example: {ex} | last: invent a word for one piece of rain, of noise, of luck",
+   "watch": [
+    {
+     "see": "switches between many and much without a slip",
+     "means": "may have the pair in the ear",
+     "next": "try hair, bread and light: they do both"
+    },
+    {
+     "see": "uses how many for all",
+     "means": "may think of the things, not of the word",
+     "next": "say: two rices? two eggs? what do you hear?"
+    },
+    {
+     "see": "asks for two breads or two waters",
+     "means": "people say so for two kinds or two glasses; that is not a slip",
+     "next": "ask: two what of bread?"
+    },
+    {
+     "see": "invents a fine word, such as a crumb of luck",
+     "means": "that is how poets make them",
+     "next": "write it down"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "draw-the-difference",
+   "can": "both",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "I found hair in my soup",
+      "b": "I found a hair in my soup",
+      "n": "a tuft of it; or one single hair"
+     },
+     {
+      "a": "There is chicken on the table",
+      "b": "There is a chicken on the table",
+      "n": "food on a plate; or a live bird that walks about"
+     },
+     {
+      "a": "She needs glass",
+      "b": "She needs glasses",
+      "n": "stuff for a window; or something to see with, or to drink from"
+     },
+     {
+      "a": "He bought paper",
+      "b": "He bought a paper",
+      "n": "sheets to write on; or a newspaper"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write both: {a} | {b}",
+   "ask": "child draws one picture for each | a fair answer: {n} | ask: which small word or ending made the difference? | child finds another word that does this: light, iron, room, time, work",
+   "watch": [
+    {
+     "see": "draws two clearly different things",
+     "means": "may see that the form carries meaning",
+     "next": "child makes a riddle of it for somebody"
+    },
+    {
+     "see": "draws the same thing twice",
+     "means": "may read past the small word",
+     "next": "read both aloud and lean on the small word"
+    },
+    {
+     "see": "finds a word that switches but means nearly the same, such as cake, a cake",
+     "means": "right: a part of it, or a whole one",
+     "next": "draw that too"
+    },
+    {
+     "see": "asks for a rule",
+     "means": "there is none for all words; you learn them one by one",
+     "next": "look one up in a dictionary for learners: it often marks C or U"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "two-furnitures",
+   "can": "kind",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "said": "I bought two furnitures",
+      "why": "in Spanish and French the word for it can be counted",
+      "m": "two pieces of furniture, or just a table and a bed"
+     },
+     {
+      "said": "She gave me an advice",
+      "why": "in Spanish and French one can say one advice, two advices",
+      "m": "some advice, or a piece of advice"
+     },
+     {
+      "said": "I have many homeworks",
+      "why": "in German, say, that word mostly stands in the plural",
+      "m": "a lot of homework"
+     },
+     {
+      "said": "I need an information",
+      "why": "in French and Spanish that word can be counted",
+      "m": "some information"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "say: somebody who is learning English says: {said}",
+   "ask": "ask: did you understand it? what did the speaker get right? | then: how would a school book say it? | answer: {m} | a likely reason: {why} | ask: how would you tell that person, so that they are glad that you did? | if your family speaks another language, ask: which words can be counted there, and not here?",
+   "watch": [
+    {
+     "see": "says what was right first",
+     "means": "sees the thought behind the form",
+     "next": "play it out: one learns, one helps"
+    },
+    {
+     "see": "says that it is silly or wrong",
+     "means": "has a good ear for school English",
+     "next": "ask: how many beds are there? so what is silly?"
+    },
+    {
+     "see": "would say it back in the school form and go on",
+     "means": "a kind way that many people like",
+     "next": "ask: when is it better to say nothing?"
+    },
+    {
+     "see": "speaks the other language and corrects your reason",
+     "means": "trust that: they know it better",
+     "next": "collect more words together"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "rice, bread, water, coffee in the sorting game": "people do say two coffees or two breads",
+  "news": "takes is; subject-verb-agreement has it"
+ },
+ "sources": [
+  "https://learnenglish.britishcouncil.org/grammar/english-grammar-reference/uncount-nouns",
+  "https://en.wikipedia.org/wiki/Fewer_versus_less",
+  "https://en.wiktionary.org/wiki/mueble",
+  "https://en.wiktionary.org/wiki/meuble",
+  "https://en.wiktionary.org/wiki/consejo",
+  "https://en.wiktionary.org/wiki/conseil",
+  "https://en.wiktionary.org/wiki/Hausaufgabe",
+  "https://en.wiktionary.org/wiki/informaci%C3%B3n",
+  "https://en.wiktionary.org/wiki/information"
+ ],
+ "lines": {
+  "two": "in school English, can you put the number two right in front of this word? add an s if you need it",
+  "two.c": "you can say one, two, three, and it has a form for many",
+  "two.n": "school English does not put a number right in front of it; ask how much",
+  "two.stuff": "the things in it can be counted, the word cannot: it takes no number and no s; ask how much",
+  "fit.money": "what goes in the gap?",
+  "fit.money.why": "money takes no number, so ask how much",
+  "fit.coins": "what goes in the gap?",
+  "fit.coins.why": "coins can be counted, so ask how many",
+  "fit.old": "what goes in the gap?",
+  "fit.old.why": "however many chairs there are, furniture goes with is",
+  "fit.advice": "what goes in the gap?",
+  "fit.advice.why": "advice takes no number and no s; some fits",
+  "fit.bags": "which one is right in school English?",
+  "fit.bags.why": "luggage takes no number, so count the pieces",
+  "fit.drink": "what do you take?",
+  "fit.drink.why": "glass is the stuff a window is made of; a glass is a thing to drink from",
+  "fit.yard": "which one tells that?",
+  "fit.yard.why": "chicken without a number is mostly the food; three chickens are birds",
+  "fit.trips": "what goes in the gap?",
+  "fit.trips.why": "time that passes takes no number; three times counts how often",
+  "fit.cars": "what goes in the gap?",
+  "fit.cars.why": "cars can be counted; many people say less cars too, and school tests ask for fewer",
+  "fit.noise": "what goes in the gap?",
+  "fit.noise.why": "noise is sound in general here: it takes no number, so less noise",
+  "fit.milk": "what goes in the gap?",
+  "fit.milk.why": "milk takes no number: a little milk; but a few cups",
+  "fit.homework": "what goes in the gap?",
+  "fit.homework.why": "homework takes no number: too much"
+ }
+}

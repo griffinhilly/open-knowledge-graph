@@ -1,0 +1,122 @@
+{
+ "title": "Division as hops",
+ "intro": "Your child is learning that dividing can mean: how often can I take this many away until nothing is left? The answer is the number of hops.",
+ "errors": {
+  "repeats-a-number": {
+   "means": "Your child may be repeating a number that is already there.",
+   "next": "Ask, \"How many hops did you make?\""
+  },
+  "takes-away-instead": {
+   "means": "Your child may see a take-away, not a division.",
+   "next": "Say, \"Go on until nothing is left.\""
+  },
+  "one-group-off": {
+   "means": "Your child may slip while counting hops.",
+   "next": "Mark each hop with a stroke."
+  },
+  "counts-the-numbers-not-the-hops": {
+   "means": "Your child may count where you stand, not the hops.",
+   "next": "Put a finger on each arrow and count the arrows."
+  },
+  "stops-one-hop-early": {
+   "means": "Your child may stop before 0.",
+   "next": "Ask, \"Is anything left?\" Then go on hopping until 0."
+  }
+ },
+ "tasks": {
+  "how-many-groups": {
+   "title": "How many groups?",
+   "about": "This checks whether your child can work out how many groups a division makes."
+  },
+  "read-the-hops": {
+   "title": "Read the hops",
+   "about": "This checks whether your child can tell which division a row of hops shows."
+  },
+  "twice-as-long-hops": {
+   "title": "Twice as long hops",
+   "materials": "Paper and a pencil.",
+   "setup": "Draw a line with marks from 0 to {n}.",
+   "say": "Say, \"You stand on {n}. Hop back by {d} each time until you stand on 0.\" Ask before drawing, \"How many hops?\" Draw and count them. Then ask, \"Now every hop is {e} long. More hops or fewer? How many? Why?\" Write both with ÷. Answer: {n} ÷ {d} = {k}, {n} ÷ {e} = {h}. Twice as long, half as many.",
+   "watch": [
+    {
+     "see": "Says fewer, half as many, before drawing.",
+     "means": "Your child may see how size and number of groups hang together.",
+     "next": "Ask, \"And if each hop were only 1 long?\""
+    },
+    {
+     "see": "Says twice as many.",
+     "means": "Your child may think that everything doubles.",
+     "next": "Draw one long hop over two short ones."
+    },
+    {
+     "see": "Counts the marks, not the hops.",
+     "means": "That gives one too many.",
+     "next": "Draw each hop as an arc and count the arcs."
+    },
+    {
+     "see": "Uses a times fact, such as {k} × {d} = {n}.",
+     "means": "It is a quick and right way.",
+     "next": "Ask, \"Which times fact helps with the long hops?\""
+    }
+   ]
+  },
+  "where-did-it-go-wrong": {
+   "title": "Where did it go wrong?",
+   "materials": "Paper and a pencil.",
+   "setup": "Write: {w}",
+   "say": "Say, \"Somebody worked it out by taking away the same amount again and again.\" Ask, \"Is it right? Show me how you check. What would you tell this person?\" Then ask, \"Which times fact tells the answer in one step?\" Answer: {a}.",
+   "watch": [
+    {
+     "see": "Looks at the end first: is it 0?",
+     "means": "Your child may know when to stop.",
+     "next": "Ask, \"What else must be true of every hop?\""
+    },
+    {
+     "see": "Checks only the answer.",
+     "means": "Your child may miss a slip on the way.",
+     "next": "Say, \"Read the hops aloud one by one.\""
+    },
+    {
+     "see": "Says wrong at once.",
+     "means": "Your child may expect a slip every time.",
+     "next": "Say, \"Prove it with a drawing.\""
+    },
+    {
+     "see": "Uses a times fact to check.",
+     "means": "Your child sees that times and division belong together.",
+     "next": "Ask, \"Which one, and why does it fit?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "row.r0": "Which division belongs to these hops? Tap one. Then tap the check mark.",
+  "row.r0.why": "Each hop takes away 5. It takes 4 hops to reach 0.",
+  "row.r1": "Which division belongs to these hops? Tap one. Then tap the check mark.",
+  "row.r1.why": "Each hop takes away 4. It takes 3 hops to reach 0.",
+  "row.r2": "Which division belongs to these hops? Tap one. Then tap the check mark.",
+  "row.r2.why": "Each hop takes away 6. It takes 3 hops to reach 0.",
+  "row.r3": "Which division belongs to these hops? Tap one. Then tap the check mark.",
+  "row.r3.why": "Each hop takes away 3. It takes 5 hops to reach 0.",
+  "row.r4": "Which division belongs to these hops? Tap one. Then tap the check mark.",
+  "row.r4.why": "Each hop takes away 8. It takes 3 hops to reach 0.",
+  "row.r5": "Which division belongs to these hops? Tap one. Then tap the check mark.",
+  "row.r5.why": "Each hop takes away 2. It takes 8 hops to reach 0.",
+  "row.r6": "Which division belongs to these hops? Tap one. Then tap the check mark.",
+  "row.r6.why": "Each hop takes away 7. It takes 3 hops to reach 0.",
+  "row.r7": "Which division belongs to these hops? Tap one. Then tap the check mark.",
+  "row.r7.why": "Each hop takes away 10. It takes 3 hops to reach 0.",
+  "row.r8": "Which division belongs to these hops? Tap one. Then tap the check mark.",
+  "row.r8.why": "Each hop takes away 7. It takes 4 hops to reach 0.",
+  "row.r9": "Which division belongs to these hops? Tap one. Then tap the check mark.",
+  "row.r9.why": "Each hop takes away 9. It takes 3 hops to reach 0.",
+  "row.r10": "Which division belongs to these hops? Tap one. Then tap the check mark.",
+  "row.r10.why": "Each hop takes away 9. It takes 4 hops to reach 0.",
+  "row.r11": "Which division belongs to these hops? Tap one. Then tap the check mark.",
+  "row.r11.why": "Each hop takes away 2. It takes 7 hops to reach 0.",
+  "row.r12": "Which division belongs to these hops? Tap one. Then tap the check mark.",
+  "row.r12.why": "Each hop takes away 5. It takes 6 hops to reach 0.",
+  "row.r13": "Which division belongs to these hops? Tap one. Then tap the check mark.",
+  "row.r13.why": "Each hop takes away 8. It takes 4 hops to reach 0."
+ }
+}

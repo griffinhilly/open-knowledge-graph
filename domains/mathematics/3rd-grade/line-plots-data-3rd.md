@@ -20,10 +20,24 @@ status: validated
 A line plot shows data on a number line with X marks above each value. It's useful for showing measurements, surveys, or counts. The pattern of X marks shows the distribution of data.
 
 ## How It's Best Learned
-Create line plots from class measurements or surveys. Interpret existing line plots.
+1. Get a book, paper, a ruler and a pencil.
+2. Count the letters in each of the first 20 words on a page. Write the numbers in a list.
+3. Find the smallest and the largest number. Draw a number line from one to the other in even steps. Keep the numbers that no word has.
+4. For each word, put one X above its number and cross the number off your list.
+5. Make every X the same size and stack them straight. Squared paper helps.
+6. Count the X. There must be 20.
+7. Ask which length came up most often. Ask how many words have more than 5 letters.
+8. Say one thing the plot shows and one thing it cannot tell.
+
+If you get stuck, point to one X and say: this is one word, and it has so many letters.
 
 ## Common Misconceptions
-Misplacing marks; not aligning marks vertically; forgetting the number line scale.
+- You may give the number of X when asked which number came up most often. That answer stands below the highest stack.
+- You may think the last number on the line is how many were asked. Count the X.
+- You may leave out numbers with no X. Keep the place empty, so that a gap can be seen.
+- You may draw X of different sizes. Use one square for each.
+- You may lose your place in the list. Cross off each number as you draw its X. At the end there are as many X as numbers in the list.
+- You may count the stack above 5 when asked for more than 5. Begin to the right of the 5.
 
 ## Questions
 
@@ -41,7 +55,7 @@ Misplacing marks; not aligning marks vertically; forgetting the number line scal
 - question: "A class records how many books each student read. Their line plot shows the tallest stack of X marks above the number 5. Which conclusion is correct?"
   type: multiple-choice
   options:
-    - "More students read exactly 5 books than any other number of books"
+    - "5 is the number that came up most often"
     - "Students read a combined total of 5 books"
     - "The average number of books read was 5"
     - "The line plot only shows data for 5 students"
@@ -66,10 +80,12 @@ Misplacing marks; not aligning marks vertically; forgetting the number line scal
 
 ## Explainer
 
-You already know how to read and create basic line plots. Now the focus shifts to using line plots to analyze real data — measurements or survey results from your own world — and drawing meaningful conclusions from the pattern of marks. A line plot is not just a picture; it is a compressed record of every data point, arranged so that the *distribution* becomes visible at a glance.
+A line plot is a number line with X above it. Each X is one thing or one person. The number below tells how many or how long.
 
-The structure of a line plot connects directly to the number line you have worked with for years. The **number line** runs along the bottom, labeled with the possible data values. Each **X mark** above a value represents one data point — one observation, one measurement, one response. If five students measured a pencil as 7 centimeters, there will be 5 X's stacked above the 7. The height of the stack tells you frequency: how often that value appeared.
+Here is an example about the books that 13 children read. Above 1 there are 3 X. Above 2 there are 5 X. Above 4 there are 4 X, and above 6 there is 1 X. The places at 3 and 5 stay empty.
 
-Reading a line plot means asking two kinds of questions. **Frequency questions** ask how many: "How many students got exactly 8 correct?" — count the X's above 8. **Comparison questions** ask about relationships: "Which score appeared most often?" — find the tallest stack. "Were there more students scoring above 10 or below 10?" — count and compare the X's on each side. The visual layout makes these comparisons much faster than scanning a list of numbers.
+How many children are there? Count all the X: 3 + 5 + 4 + 1 = 13. Which number of books came up most often? It is 2, the number below the highest stack. The answer is not 5, which is how many children read 2 books. How many children read more than 2 books? Count the X to the right of 2: 4 + 1 = 5. The X above 2 do not count.
 
-Creating a line plot from raw data is a two-step process. First, draw the number line with a range that covers all your data values — if your measurements go from 3 to 12, your number line should span at least that range. Second, place one X above the correct value for each data point, stacking them directly above each other so the column heights are easy to compare. The most common errors are misreading the scale (placing an X above the wrong number) and stacking marks unevenly so the columns look different heights than they really are. Neat, vertical alignment is not just aesthetic — it is what makes the plot readable.
+To make a plot, start with a list. Find the smallest and the largest number. Draw a line with even steps. Then put one X for each number in the list. Keep the empty places, because they show a gap. Check that you have as many X as numbers in your list. If one is missing, compare number by number.
+
+A plot cannot tell you everything. It does not say who read 6 books or why. Also, the number that came up most often may not be more than half. Here 5 of 13 children read 2 books, and that is less than half.

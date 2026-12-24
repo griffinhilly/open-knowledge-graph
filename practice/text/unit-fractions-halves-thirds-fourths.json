@@ -1,0 +1,175 @@
+{
+ "title": "Halves, thirds and fourths",
+ "intro": "Your child is learning that a piece is one third when three pieces just like it fill the whole.",
+ "errors": {
+  "does-not-measure-it": {
+   "means": "Your child may be guessing, or adding up wrongly.",
+   "next": "Ask, \"How many pieces like this one make the whole?\""
+  },
+  "counts-the-pieces": {
+   "means": "Your child may be counting pieces without looking at their size.",
+   "next": "Lay the piece along the whole strip. Ask, \"How often does it fit?\""
+  },
+  "forgets-the-whole": {
+   "means": "Your child may be looking at the fractions only.",
+   "next": "Ask, \"A third of what?\""
+  },
+  "thinks-it-cannot-be-known": {
+   "means": "Your child may not see that the things are the same, or that one is larger.",
+   "next": "Read it again and ask, \"Is it the same thing?\""
+  },
+  "bigger-bottom-is-bigger": {
+   "means": "Your child may take the larger bottom number for the larger part.",
+   "next": "Fold two equal strips, one into halves and one into fourths, and compare one part of each."
+  }
+ },
+ "tasks": {
+  "what-part-is-this-piece": {
+   "title": "What part is this piece?",
+   "about": "This checks whether your child names a piece by how often it fits, also when the pieces are unequal."
+  },
+  "which-piece-is-larger": {
+   "title": "Which piece is larger?",
+   "about": "This checks whether your child compares parts and notices when the wholes differ."
+  },
+  "fill-one-whole": {
+   "title": "Fill one whole",
+   "materials": "Six paper strips of the same length, 12 inches long and 1 inch wide, cut from a large sheet such as wrapping paper or a paper bag. Also a pencil, a ruler and blunt scissors.",
+   "setup": "Keep one strip whole. Cut one strip into halves of 6 inches, two into thirds of 4 inches and two into fourths of 3 inches. Write 1/2, 1/3 or 1/4 on each piece.",
+   "say": "Lay {s} on the whole strip. Say, \"Fill it up exactly. Nothing sticks out, and there is no gap.\" Ask, \"Can you find another way? Which pieces do not get along? Why?\" Answer: {a}; {x}.",
+   "watch": [
+    {
+     "see": "Fills it with one kind of piece only.",
+     "means": "That is a right way.",
+     "next": "{v}"
+    },
+    {
+     "see": "Says two 1/4 pieces are as long as 1/2.",
+     "means": "Your child may see fractions that are worth the same.",
+     "next": "Ask, \"Is there a trade like that for 1/3?\""
+    },
+    {
+     "see": "Leaves a small gap and says it is full.",
+     "means": "Your child may be going by the eye.",
+     "next": "Run a finger along and ask, \"Is there a gap?\""
+    },
+    {
+     "see": "Has pieces that are a little off.",
+     "means": "Cutting by hand does that.",
+     "next": "Measure again. A hair off does not matter."
+    }
+   ],
+   "safety": "Use blunt scissors, sitting down.",
+   "values": {
+    "ask: could two fourths take the place of something?": "Ask, \"Could two fourths take the place of something?\"",
+    "ask: could a half take the place of something?": "Ask, \"Could a half take the place of something?\"",
+    "for thirds it is the only way; ask: why does no half or fourth fit in?": "For thirds it is the only way. Ask, \"Why does no half or fourth fit in?\""
+   }
+  },
+  "mend-the-unfair-cut": {
+   "title": "Mend the unfair cut",
+   "materials": "A few paper strips 12 inches long and 1 inch wide, cut from a large sheet such as wrapping paper or a paper bag. Also a ruler, a pencil, blunt scissors and paper tape.",
+   "setup": "Cut one strip into {c}.",
+   "say": "Say, \"This strip of {l} was cut for {w}, but it is not fair.\" Ask, \"Is one of these pieces already the right size? How do you know?\" Then ask your child to make it fair with as few cuts as possible. Bits may be taped together. Ask, \"What part does each one have now?\" Answer: {y}. {a}. Each has {u}.",
+   "watch": [
+    {
+     "see": "{z}",
+     "means": "Your child may be counting pieces without looking at their size.",
+     "next": "Lay them side by side and ask, \"Would you swap?\""
+    },
+    {
+     "see": "Starts again with a new strip.",
+     "means": "That works, but does not mend this one.",
+     "next": "Ask, \"What could be done with these pieces?\""
+    },
+    {
+     "see": "Works out first how long a fair piece is.",
+     "means": "Your child may see {u} as a length.",
+     "next": "Ask, \"How would it be for two people?\""
+    },
+    {
+     "see": "Finds a way with more cuts.",
+     "means": "That is also right.",
+     "next": "Ask, \"Is there one with fewer?\""
+    }
+   ],
+   "safety": "Use blunt scissors, sitting down.",
+   "values": {
+    "no piece has the right size yet": "No piece has the right size yet",
+    "the 4 inch piece is right already": "The 4 inch piece is right already",
+    "cut the 8 inch piece in half: three pieces of 4 inches": "Cut the 8 inch piece in half: three pieces of 4 inches",
+    "says one third because there are three pieces": "Says one third because there are three pieces.",
+    "says one half because there are two pieces": "Says one half because there are two pieces."
+   }
+  }
+ },
+ "lines": {
+  "piece": "What part of the whole strip is it? Tap one. Then tap the check mark.",
+  "offer": "Which piece is larger? Tap one. Then tap the check mark.",
+  "piece.s12p633x6": "What part of the strip is the piece of 6 inches? Tap one. Then tap the check mark.",
+  "piece.s12p633x6.why": "2 pieces of 6 inches would make 12, so it is one half. The pieces are not all equal, so counting them does not tell.",
+  "piece.s12p633x3": "What part of the strip is one piece of 3 inches? Tap one. Then tap the check mark.",
+  "piece.s12p633x3.why": "4 pieces of 3 inches would make 12, so it is one fourth. The pieces are not all equal, so counting them does not tell.",
+  "piece.s12p444x4": "What part of the strip is one piece of 4 inches? Tap one. Then tap the check mark.",
+  "piece.s12p444x4.why": "3 pieces of 4 inches would make 12, so it is one third. Here all pieces are equal, so counting them works too.",
+  "piece.s12p642x6": "What part of the strip is the piece of 6 inches? Tap one. Then tap the check mark.",
+  "piece.s12p642x6.why": "2 pieces of 6 inches would make 12, so it is one half. The pieces are not all equal, so counting them does not tell.",
+  "piece.s12p642x4": "What part of the strip is the piece of 4 inches? Tap one. Then tap the check mark.",
+  "piece.s12p642x4.why": "3 pieces of 4 inches would make 12, so it is one third. The pieces are not all equal, so counting them does not tell.",
+  "piece.s12p84x4": "What part of the strip is the piece of 4 inches? Tap one. Then tap the check mark.",
+  "piece.s12p84x4.why": "3 pieces of 4 inches would make 12, so it is one third. The pieces are not all equal, so counting them does not tell.",
+  "piece.s12p93x3": "What part of the strip is the piece of 3 inches? Tap one. Then tap the check mark.",
+  "piece.s12p93x3.why": "4 pieces of 3 inches would make 12, so it is one fourth. The pieces are not all equal, so counting them does not tell.",
+  "piece.s12p6222x6": "What part of the strip is the piece of 6 inches? Tap one. Then tap the check mark.",
+  "piece.s12p6222x6.why": "2 pieces of 6 inches would make 12, so it is one half. The pieces are not all equal, so counting them does not tell.",
+  "piece.s12p4422x4": "What part of the strip is one piece of 4 inches? Tap one. Then tap the check mark.",
+  "piece.s12p4422x4.why": "3 pieces of 4 inches would make 12, so it is one third. The pieces are not all equal, so counting them does not tell.",
+  "piece.s12p3333x3": "What part of the strip is one piece of 3 inches? Tap one. Then tap the check mark.",
+  "piece.s12p3333x3.why": "4 pieces of 3 inches would make 12, so it is one fourth. Here all pieces are equal, so counting them works too.",
+  "piece.s12p354x4": "What part of the strip is the piece of 4 inches? Tap one. Then tap the check mark.",
+  "piece.s12p354x4.why": "3 pieces of 4 inches would make 12, so it is one third. The pieces are not all equal, so counting them does not tell.",
+  "piece.s12p732x3": "What part of the strip is the piece of 3 inches? Tap one. Then tap the check mark.",
+  "piece.s12p732x3.why": "4 pieces of 3 inches would make 12, so it is one fourth. The pieces are not all equal, so counting them does not tell.",
+  "piece.s8p422x4": "What part of the strip is the piece of 4 inches? Tap one. Then tap the check mark.",
+  "piece.s8p422x4.why": "2 pieces of 4 inches would make 8, so it is one half. The pieces are not all equal, so counting them does not tell.",
+  "piece.s8p233x2": "What part of the strip is the piece of 2 inches? Tap one. Then tap the check mark.",
+  "piece.s8p233x2.why": "4 pieces of 2 inches would make 8, so it is one fourth. The pieces are not all equal, so counting them does not tell.",
+  "piece.s8p62x2": "What part of the strip is the piece of 2 inches? Tap one. Then tap the check mark.",
+  "piece.s8p62x2.why": "4 pieces of 2 inches would make 8, so it is one fourth. The pieces are not all equal, so counting them does not tell.",
+  "piece.s8p413x4": "What part of the strip is the piece of 4 inches? Tap one. Then tap the check mark.",
+  "piece.s8p413x4.why": "2 pieces of 4 inches would make 8, so it is one half. The pieces are not all equal, so counting them does not tell.",
+  "piece.s6p312x3": "What part of the strip is the piece of 3 inches? Tap one. Then tap the check mark.",
+  "piece.s6p312x3.why": "2 pieces of 3 inches would make 6, so it is one half. The pieces are not all equal, so counting them does not tell.",
+  "piece.s6p24x2": "What part of the strip is the piece of 2 inches? Tap one. Then tap the check mark.",
+  "piece.s6p24x2.why": "3 pieces of 2 inches would make 6, so it is one third. The pieces are not all equal, so counting them does not tell.",
+  "piece.s6p213x2": "What part of the strip is the piece of 2 inches? Tap one. Then tap the check mark.",
+  "piece.s6p213x2.why": "3 pieces of 2 inches would make 6, so it is one third. The pieces are not all equal, so counting them does not tell.",
+  "piece.s6p33x3": "What part of the strip is one piece of 3 inches? Tap one. Then tap the check mark.",
+  "piece.s6p33x3.why": "2 pieces of 3 inches would make 6, so it is one half. Here all pieces are equal, so counting them works too.",
+  "piece.s9p36x3": "What part of the strip is the piece of 3 inches? Tap one. Then tap the check mark.",
+  "piece.s9p36x3.why": "3 pieces of 3 inches would make 9, so it is one third. The pieces are not all equal, so counting them does not tell.",
+  "piece.s9p3222x3": "What part of the strip is the piece of 3 inches? Tap one. Then tap the check mark.",
+  "piece.s9p3222x3.why": "3 pieces of 3 inches would make 9, so it is one third. The pieces are not all equal, so counting them does not tell.",
+  "offer.w0": "The same pie cut into 2 equal parts gives larger pieces than cut into 4.",
+  "offer.w1": "The same ribbon cut into 3 equal parts gives larger pieces than cut into 4.",
+  "offer.w2": "The same loaf cut into 2 equal parts gives larger pieces than cut into 3.",
+  "offer.w3": "The same part of a larger whole is larger.",
+  "offer.w4": "The larger part and also the larger whole.",
+  "offer.w5": "The same part of a larger whole is larger.",
+  "offer.w6": "The same full jug shared into 3 equal parts gives larger parts than shared into 4.",
+  "offer.w7": "The same cake cut into 3 equal parts gives larger pieces than cut into 4.",
+  "offer.w8": "The same rope cut into 2 equal parts gives larger pieces than cut into 3.",
+  "offer.w9": "The same loaf cut into 2 equal parts gives larger pieces than cut into 4.",
+  "offer.w10": "The same part of a larger whole is larger.",
+  "offer.w11": "The larger part and also the larger whole.",
+  "offer.w12": "The same part of a larger whole is larger.",
+  "offer.w13": "The larger part and also the larger whole.",
+  "offer.w14": "The larger part belongs to the smaller whole. Without the sizes nobody can say.",
+  "offer.w15": "The larger part belongs to the smaller whole. Without the sizes nobody can say.",
+  "offer.w16": "The larger part belongs to the smaller whole. Without the sizes nobody can say.",
+  "offer.w17": "The larger part belongs to the smaller whole. Without the sizes nobody can say.",
+  "offer.w18": "Nobody says how long the two ribbons are.",
+  "offer.w19": "Nobody says how large the two pizzas are.",
+  "offer.w20": "The larger part belongs to the smaller whole. Without the sizes nobody can say."
+ }
+}

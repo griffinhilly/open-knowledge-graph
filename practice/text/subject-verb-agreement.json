@@ -1,0 +1,144 @@
+{
+ "title": "Verbs that go with their subject",
+ "intro": "Your child is learning that in school English the verb goes with its subject, as in the dog barks and the dogs bark. The word that decides may stand far from the verb, or even after it.",
+ "errors": {
+  "nearest-noun-decides": {
+   "means": "This happens to grown-ups too when they write fast.",
+   "next": "Cover the words in between: The box ... is."
+  },
+  "sounds-like-many": {
+   "means": "Many people are meant, so your child may choose are.",
+   "next": "Say it with every one: Every one is."
+  },
+  "ends-in-s-so-many": {
+   "means": "Your child may be going by the s at the end.",
+   "next": "Learn it as a pair: the news is."
+  },
+  "looks-like-one": {
+   "means": "Your child may take them for one thing.",
+   "next": "Put they in its place: They are."
+  },
+  "first-is-subject": {
+   "means": "Your child may not have looked after the verb.",
+   "next": "Ask, \"What is under the bridge?\""
+  },
+  "wrong-group": {
+   "means": "Your child may be guessing, or the groups may not be clear yet.",
+   "next": "Do two together and say the reason aloud each time."
+  },
+  "takes-the-other-noun": {
+   "means": "Your child may be going by nearness.",
+   "next": "Cover it and ask, \"Does the sentence still work?\""
+  },
+  "taps-another-word": {
+   "means": "Your child may be guessing.",
+   "next": "Read the sentence aloud without that word and ask, \"What is lost?\""
+  }
+ },
+ "tasks": {
+  "is-or-are": {
+   "title": "Is or are?",
+   "about": "This checks whether your child can choose is or are, also with other nouns in between."
+  },
+  "which-word-decides": {
+   "title": "Which word decides?",
+   "about": "This checks whether your child can find the noun that decides the verb."
+  },
+  "where-did-the-s-go": {
+   "title": "Where did the s go?",
+   "materials": "Paper and a pencil.",
+   "setup": "Write this: {l}",
+   "say": "Say, \"Now there are two of them. Write it again.\" Answer: {m} Ask, \"Where was an s before? Where is it now?\" Your child tries four more and tells you the rule. Then try it with I, you, she and they, and ask, \"With which of them does the verb take an s?\" Last, tell it about yesterday and ask, \"What happens to the rule?\"",
+   "watch": [
+    {
+     "see": "Finds that there is mostly one s, on the noun or on the verb.",
+     "means": "Your child may have found a pattern alone.",
+     "next": "Ask, \"Does it hold for man and men?\" There the noun's s goes, and none comes."
+    },
+    {
+     "see": "Puts an s on both.",
+     "means": "Your child may think that the s stands for many.",
+     "next": "Say, \"On the verb it goes with one.\""
+    },
+    {
+     "see": "Leaves the s off the verb for one.",
+     "means": "This is a rule in some home speech, where all persons have the same verb.",
+     "next": "Say, \"At home we can say it so. School writing adds the s for one.\""
+    },
+    {
+     "see": "Finds that yesterday needs no such rule.",
+     "means": "That is right. We say barked for all. Only was and were differ.",
+     "next": "Try was and were."
+    }
+   ]
+  },
+  "two-ways-to-say-it": {
+   "title": "Two ways to say it",
+   "materials": "Paper and a pencil.",
+   "setup": "Your child chooses two ways of saying one thing to compare: from a song, a story, a friend, another country, or home if your child likes. Or take this pair: {p}",
+   "say": "Your child writes both, one under the other. Nobody has to say them aloud, and nobody plays a voice. Ask, \"Do both mean the same? What is different? Can you find the rule each one follows?\" For the pair above: {w}. The rule or reason: {r}. Ask, \"When is each a good choice?\"",
+   "watch": [
+    {
+     "see": "Finds a rule in both.",
+     "means": "Your child may see that each way of speaking has a system.",
+     "next": "Ask, \"How would you explain it to somebody who calls one of them lazy?\""
+    },
+    {
+     "see": "Says that one is wrong.",
+     "means": "Your child was perhaps told so.",
+     "next": "Say, \"It has a rule, and people who speak it follow it. School writing has another.\""
+    },
+    {
+     "see": "Brings a form from home.",
+     "means": "That is trust. Thank your child for it, and do not correct it.",
+     "next": "Say, \"You know two ways. That is more than one.\""
+    },
+    {
+     "see": "Chooses a way of speaking to laugh at it.",
+     "means": "Your child may not know that it hurts.",
+     "next": "Stop kindly and say, \"We look at how it works. We do not play a person.\""
+    }
+   ]
+  },
+  "mend-the-long-one": {
+   "title": "Mend the long one",
+   "materials": "Paper, a pencil and a strip of paper.",
+   "setup": "Say, \"A writer in a hurry wrote: {l}\"",
+   "say": "Your child finds what a school test would mark, and mends it. Answer: {a}. Ask, \"How did the slip come about?\" A likely reason: {y}. Your child covers the words in between with the strip and reads. Then your child writes a long one that would fool you.",
+   "watch": [
+    {
+     "see": "Covers the middle and checks.",
+     "means": "Your child may have a method.",
+     "next": "Put another part in the middle: of the old farmer."
+    },
+    {
+     "see": "Changes the noun and says the bags of apples are.",
+     "means": "That is also a good way.",
+     "next": "Ask, \"Is it still the same story?\""
+    },
+    {
+     "see": "Hears nothing odd.",
+     "means": "Many ears do not mind, and it is common in talk.",
+     "next": "Use the strip and not the ear."
+    },
+    {
+     "see": "Mends too much.",
+     "means": "Your child is keen.",
+     "next": "Ask, \"Which word had to change, and which not?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "is": "Which one goes in the gap in school English? Tap one. Then tap the check mark.",
+  "is.i": "One is meant, whatever stands in between.",
+  "is.a": "More than one is meant, whatever stands in between.",
+  "is.each": "Everyone, nobody, each and one of go with is.",
+  "is.news": "It ends in s, but it goes with is, as in the news is and mathematics is.",
+  "is.pair": "Scissors go with are, though they make one tool.",
+  "is.two": "Two joined with and are more than one.",
+  "is.turn": "What is there comes after the verb, and there is more than one.",
+  "head": "Which one word decides if it is is or are, has or have? Tap one. Then tap the check mark.",
+  "head.why": "Cover the other words and read. This one still goes with the verb."
+ }
+}

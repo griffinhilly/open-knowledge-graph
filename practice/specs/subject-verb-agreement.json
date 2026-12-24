@@ -1,0 +1,537 @@
+{
+ "topic": "subject-verb-agreement",
+ "understand": {
+  "s": "in the present, school English adds -s to the verb for one person or thing: the dog barks; for many it does not: the dogs bark",
+  "be": "be changes most: I am, you are, she is, they are; was, were",
+  "head": "the word that counts may stand far from the verb: the box of chocolates is open; the keys to the shed are lost",
+  "after": "it may stand after the verb: under the bridge are two boats",
+  "odd": "everyone, nobody and each go with is; both and few with are; the scissors are; the news is",
+  "or": "neither the cat nor the dogs are: tests go by the nearer one; you can also write it another way",
+  "team": "the team is in American school English; the team is or the team are in Britain",
+  "home": "other ways of speaking have other rules: she write poetry in African American English; we was in many places; they are full systems, not mistakes; school writing adds the -s",
+  "they": "they are, also for one person who uses they"
+ },
+ "can": {
+  "is": {
+   "claim": "recognize",
+   "does": "chooses is or are, also with other nouns in between"
+  },
+  "head": {
+   "claim": "recognize",
+   "does": "finds the noun that decides"
+  },
+  "flip": {
+   "claim": "explain",
+   "does": "changes one to many and finds the rule of the -s"
+  },
+  "mend": {
+   "claim": "produce",
+   "does": "mends a text and says how the slip came about"
+  },
+  "two": {
+   "claim": "transfer",
+   "does": "compares two ways of saying one thing, of their own choice, and looks for the rule of each"
+  }
+ },
+ "errors": {
+  "nearest-noun-decides": {
+   "looks": "goes by the noun right beside the verb",
+   "suggests": "this happens to grown-ups too when they write fast",
+   "next": "cover the words in between: the box ... is"
+  },
+  "sounds-like-many": {
+   "looks": "uses are with everyone, each or nobody",
+   "suggests": "many people are meant",
+   "next": "say it with every one: every one is"
+  },
+  "ends-in-s-so-many": {
+   "looks": "uses are with the news or mathematics",
+   "suggests": "goes by the s at the end",
+   "next": "learn it as a pair: the news is"
+  },
+  "looks-like-one": {
+   "looks": "uses is where two are joined, or for scissors or sheep",
+   "suggests": "may take them for one thing",
+   "next": "put they in its place: they are"
+  },
+  "first-is-subject": {
+   "looks": "goes by the place at the start of the sentence",
+   "suggests": "may not have looked after the verb",
+   "next": "ask: what is under the bridge?"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "do two together and say the reason aloud each time"
+  },
+  "takes-the-other-noun": {
+   "looks": "taps the other noun",
+   "suggests": "may go by nearness",
+   "next": "cover it: does the sentence still work?"
+  },
+  "taps-another-word": {
+   "looks": "taps a word beside the right one",
+   "suggests": "may be guessing",
+   "next": "read the sentence aloud without that word: what is lost?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "is-or-are",
+   "can": "is",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "is",
+    "groups": {
+     "i": "is",
+     "a": "are"
+    },
+    "items": [
+     {
+      "t": "The box of chocolates ___ open.",
+      "g": "i",
+      "e": {
+       "a": "nearest-noun-decides"
+      }
+     },
+     {
+      "t": "The smell of onions ___ strong.",
+      "g": "i",
+      "e": {
+       "a": "nearest-noun-decides"
+      }
+     },
+     {
+      "t": "The girl with the red kite ___ my cousin.",
+      "g": "i"
+     },
+     {
+      "t": "A bag of rice ___ on the step.",
+      "g": "i"
+     },
+     {
+      "t": "One of my teeth ___ loose.",
+      "g": "i",
+      "e": {
+       "a": "nearest-noun-decides"
+      },
+      "w": "each"
+     },
+     {
+      "t": "Each of the doors ___ locked.",
+      "g": "i",
+      "e": {
+       "a": "sounds-like-many"
+      },
+      "w": "each"
+     },
+     {
+      "t": "Everyone in the room ___ here.",
+      "g": "i",
+      "e": {
+       "a": "sounds-like-many"
+      },
+      "w": "each"
+     },
+     {
+      "t": "Nobody in these seats ___ asleep.",
+      "g": "i",
+      "e": {
+       "a": "sounds-like-many"
+      },
+      "w": "each"
+     },
+     {
+      "t": "The news ___ good today.",
+      "g": "i",
+      "e": {
+       "a": "ends-in-s-so-many"
+      },
+      "w": "news"
+     },
+     {
+      "t": "Mathematics ___ fun.",
+      "g": "i",
+      "e": {
+       "a": "ends-in-s-so-many"
+      },
+      "w": "news"
+     },
+     {
+      "t": "The keys to the shed ___ lost.",
+      "g": "a",
+      "e": {
+       "i": "nearest-noun-decides"
+      }
+     },
+     {
+      "t": "The pages of these books ___ torn.",
+      "g": "a"
+     },
+     {
+      "t": "The boys with two dogs ___ late.",
+      "g": "a"
+     },
+     {
+      "t": "The children in that class ___ singing.",
+      "g": "a",
+      "e": {
+       "i": "nearest-noun-decides"
+      }
+     },
+     {
+      "t": "The scissors ___ in the drawer.",
+      "g": "a",
+      "e": {
+       "i": "looks-like-one"
+      },
+      "w": "pair"
+     },
+     {
+      "t": "My brother and I ___ hungry.",
+      "g": "a",
+      "e": {
+       "i": "looks-like-one"
+      },
+      "w": "two"
+     },
+     {
+      "t": "The cups and the plates ___ broken.",
+      "g": "a",
+      "w": "two"
+     },
+     {
+      "t": "Few of the seats ___ taken.",
+      "g": "a",
+      "e": {
+       "i": "looks-like-one"
+      }
+     },
+     {
+      "t": "Under the bridge ___ two boats.",
+      "g": "a",
+      "e": {
+       "i": "first-is-subject"
+      },
+      "w": "turn"
+     },
+     {
+      "t": "On the hill ___ nine sheep.",
+      "g": "a",
+      "e": {
+       "i": "first-is-subject"
+      },
+      "w": "turn"
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-word-decides",
+   "can": "head",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "tapWord",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "head",
+    "items": [
+     {
+      "s": "The box of chocolates is open.",
+      "a": "box",
+      "no": {
+       "chocolates": "takes-the-other-noun"
+      }
+     },
+     {
+      "s": "Those keys to our shed are lost.",
+      "a": "keys",
+      "no": {
+       "shed": "takes-the-other-noun"
+      }
+     },
+     {
+      "s": "One of my teeth is loose.",
+      "a": "One",
+      "no": {
+       "teeth": "takes-the-other-noun"
+      }
+     },
+     {
+      "s": "Under this bridge are two boats.",
+      "a": "boats",
+      "no": {
+       "bridge": "first-is-subject"
+      }
+     },
+     {
+      "s": "The smell of onions is strong.",
+      "a": "smell",
+      "no": {
+       "onions": "takes-the-other-noun"
+      }
+     },
+     {
+      "s": "On that hill are nine goats.",
+      "a": "goats",
+      "no": {
+       "hill": "first-is-subject"
+      }
+     },
+     {
+      "s": "Several pages of the book are torn.",
+      "a": "pages",
+      "no": {
+       "book": "takes-the-other-noun"
+      }
+     },
+     {
+      "s": "In these boxes is an old hat.",
+      "a": "hat",
+      "no": {
+       "boxes": "first-is-subject"
+      }
+     },
+     {
+      "s": "Today the girl with two dogs is here.",
+      "a": "girl",
+      "no": {
+       "dogs": "takes-the-other-noun"
+      }
+     },
+     {
+      "s": "Behind the houses is a small pond.",
+      "a": "pond",
+      "no": {
+       "houses": "first-is-subject"
+      }
+     },
+     {
+      "s": "The wheels of my bike have rust.",
+      "a": "wheels",
+      "no": {
+       "bike": "takes-the-other-noun"
+      }
+     },
+     {
+      "s": "A bag of old shoes is outside.",
+      "a": "bag",
+      "no": {
+       "shoes": "takes-the-other-noun"
+      }
+     },
+     {
+      "s": "Now the lamps in our street are on.",
+      "a": "lamps",
+      "no": {
+       "street": "takes-the-other-noun"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "where-did-the-s-go",
+   "can": "flip",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "The dog barks.",
+      "m": "The dogs bark."
+     },
+     {
+      "l": "The bird sings at night.",
+      "m": "The birds sing at night."
+     },
+     {
+      "l": "My cousin has a kite.",
+      "m": "My cousins have a kite."
+     },
+     {
+      "l": "The robot goes too fast.",
+      "m": "The robots go too fast."
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write: {l}",
+   "ask": "say: now there are two of them; child writes it again | answer: {m} | ask: where was an s before? where is it now? | child tries four more and tells you the rule | then try it with I, you, she and they: with which of them does the verb take an s? | last: tell it about yesterday: what happens to the rule?",
+   "watch": [
+    {
+     "see": "finds: mostly one s, on the noun or on the verb",
+     "means": "may have found a pattern alone",
+     "next": "ask: does it hold for man, men? the s goes, and none comes"
+    },
+    {
+     "see": "puts an s on both",
+     "means": "the s stands for many, they may think",
+     "next": "say: on the verb it goes with one"
+    },
+    {
+     "see": "leaves the s off the verb for one",
+     "means": "a rule in some home speech: all persons have the same verb",
+     "next": "say: at home so; school writing adds it for one"
+    },
+    {
+     "see": "finds that yesterday needs no such rule",
+     "means": "right: barked for all; only was and were differ",
+     "next": "try was and were"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "two-ways-to-say-it",
+   "can": "two",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "The team is happy. / The team are happy.",
+      "w": "the first is usual in America, the second is common in Britain, also in newspapers",
+      "r": "one group is meant, or the players are meant"
+     },
+     {
+      "p": "Math is fun. / Maths is fun.",
+      "w": "the first is American, the second is British",
+      "r": "the British word keeps an s, and still it goes with is"
+     },
+     {
+      "p": "There are two dogs. / There's two dogs.",
+      "w": "the first is for school writing, the second is common in talk",
+      "r": "there's stays the same in talk, whatever comes after it"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "child chooses two ways of saying one thing to compare: from a song, a story, a friend, another country, or home if child likes; or takes this pair: {p}",
+   "ask": "child writes both, one under the other; nobody has to say them aloud, and nobody plays a voice | ask: do both mean the same? what is different? | ask: can you find the rule each one follows? | for the pair above: {w}; {r} | ask: when is each a good choice?",
+   "watch": [
+    {
+     "see": "finds a rule in both",
+     "means": "may see that each way of speaking has a system",
+     "next": "ask: how would you explain it to somebody who calls one of them lazy?"
+    },
+    {
+     "see": "says that one is wrong",
+     "means": "was perhaps told so",
+     "next": "say: it has a rule, and people who speak it follow it; school writing has another"
+    },
+    {
+     "see": "brings a form from home",
+     "means": "trust; thank child for it, do not correct it",
+     "next": "say: you know two ways; that is more than one"
+    },
+    {
+     "see": "chooses a way of speaking to laugh at it",
+     "means": "may not know that it hurts",
+     "next": "stop kindly: we look at how it works, we do not play a person"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "mend-the-long-one",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "The bag of apples are heavy.",
+      "a": "is: the bag is heavy",
+      "y": "apples stands right beside the verb"
+     },
+     {
+      "l": "The boy with the drums play loud.",
+      "a": "plays: the boy plays",
+      "y": "drums stands right beside the verb"
+     },
+     {
+      "l": "Behind the shed is two old bikes.",
+      "a": "are: two old bikes are there",
+      "y": "the ones it is about come last"
+     },
+     {
+      "l": "Each of the cups have a crack.",
+      "a": "has: each one has",
+      "y": "cups stands right beside the verb"
+     }
+    ]
+   },
+   "materials": "paper, pencil, a strip of paper",
+   "setup": "say: a writer in a hurry wrote: {l}",
+   "ask": "child finds what a school test would mark, and mends it | answer: {a} | ask: how did the slip come about? | a likely reason: {y} | child covers the words in between with the strip and reads | then child writes a long one that would fool you",
+   "watch": [
+    {
+     "see": "covers the middle and checks",
+     "means": "may have a method",
+     "next": "put another part in the middle: of the old farmer"
+    },
+    {
+     "see": "changes the noun: the bags of apples are",
+     "means": "also a good way",
+     "next": "ask: is it still the same story?"
+    },
+    {
+     "see": "hears nothing odd",
+     "means": "many ears do not mind; it is common in talk",
+     "next": "use the strip, not the ear"
+    },
+    {
+     "see": "mends too much",
+     "means": "keen",
+     "next": "ask: which word had to change, and which not?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "neither ... nor": "tests go by the nearer one, people differ; in the lesson only",
+  "none": "both is and are are in use",
+  "the team": "differs by country; in the card"
+ },
+ "sources": [
+  "https://owl.purdue.edu/owl/general_writing/grammar/subject_verb_agreement.html",
+  "https://en.wikipedia.org/wiki/Collective_noun",
+  "https://en.wikipedia.org/wiki/African-American_Vernacular_English",
+  "https://ygdp.yale.edu/phenomena/invariant-be"
+ ],
+ "lines": {
+  "is": "which one goes in the gap in school English?",
+  "is.i": "one is meant, whatever stands in between",
+  "is.a": "more than one is meant, whatever stands in between",
+  "is.each": "everyone, nobody, each and one of go with is",
+  "is.news": "it ends in s, but it goes with is: the news is, mathematics is",
+  "is.pair": "scissors go with are, though it is one tool",
+  "is.two": "two joined with and are more than one",
+  "is.turn": "what is there comes after the verb, and there is more than one",
+  "head": "which one word decides if it is is or are, has or have?",
+  "head.why": "cover the other words and read: this one still goes with the verb"
+ }
+}

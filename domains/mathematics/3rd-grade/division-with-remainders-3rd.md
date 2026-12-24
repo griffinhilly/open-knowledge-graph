@@ -18,13 +18,25 @@ status: validated
 # Division with Remainders
 
 ## Core Idea
-Sometimes division leaves a remainder. If 14 ÷ 3, each group of 3 leaves 2 left over: 14 ÷ 3 = 4 R2 (four remainder two). The remainder is the amount left that's smaller than the divisor.
+Sometimes things do not divide evenly. Take 14 ÷ 3. Four groups of 3 use 12, and 2 are left in all. We write 14 ÷ 3 = 4 R2. The R means remainder, which is what is left. The remainder is always less than the number you divide by.
 
 ## How It's Best Learned
-Use objects to physically divide and see what's left over. Draw pictures showing the remainder.
+1. Get about 25 counters or paper clips and count them. Small things are a choking risk for a child under 3 or one who mouths things. Count them out and back in.
+2. Lay out 14. Make groups of 3 until you cannot make another full group. You get 4 groups, with 2 left.
+3. Write 14 ÷ 3 = 4 R2.
+4. Check it: 4 × 3 + 2 = 14.
+5. Add one counter: 15 ÷ 3 = 5 R0. Add another: 16 ÷ 3 = 5 R1.
+6. Go on. What is left goes 0, 1, 2, 0, 1, 2 and is never 3.
+7. Now share 14 among 3 people. Each gets 4, and 2 are left. The numbers are the same, but the story is different.
+
+If you get stuck, count by threes and stop before you pass 14: 3, 6, 9, 12. Then count on from 12 to 14.
 
 ## Common Misconceptions
-Ignoring the remainder; not understanding what it represents.
+- You may leave too many, as in 17 ÷ 5 = 2 R7. 7 is enough for one more group of 5, so the answer is 3 R2.
+- You may skip the check, as with 17 ÷ 5 = 3 R1. 3 × 5 + 1 = 16, not 17.
+- You may forget to say what is left. Look at the table and see what still lies there.
+- You may always take one more. Ask what the story wants. 14 people in boats for 4 need 4 boats, but 14 eggs with 4 for a cake make 3 cakes.
+- You may give the remainder as the answer. Say aloud what each number counts.
 
 ## Questions
 
@@ -33,7 +45,7 @@ Ignoring the remainder; not understanding what it represents.
   type: multiple-choice
   options:
     - "4 vans, because 14 ÷ 3 = 4 R2"
-    - "5 vans, because the 2 remaining students still need a ride"
+    - "5 vans, because 2 students are left"
     - "4 vans, because the remainder of 2 can be ignored"
     - "3 vans, because 3 groups of 3 equals 9"
   answer: 1
@@ -43,7 +55,7 @@ Ignoring the remainder; not understanding what it represents.
   type: multiple-choice
   options:
     - "6 batches, because you always round up when there's a remainder"
-    - "5 batches, because she can only make full batches with the eggs she has"
+    - "5 batches, because 3 eggs are too few"
     - "3 batches, because the remainder is 3"
     - "4 batches, because 4 eggs per batch"
   answer: 1
@@ -52,7 +64,7 @@ Ignoring the remainder; not understanding what it represents.
 - question: "The remainder in a division problem is always smaller than the divisor."
   type: true-false
   answer: true
-  explanation: "If the remainder were equal to or larger than the divisor, you could form one more complete group. For example, if 14 ÷ 3 gave a 'remainder' of 3, you could add one more group of 3, giving 5 groups instead of 4. The remainder is precisely the amount left that isn't enough for another full group — so by definition it must be less than the divisor. If your remainder equals or exceeds the divisor, you've made a calculation error."
+  explanation: "True. Look at 14 ÷ 3 = 3 R5. It goes back to 14, but 5 left is enough for one more group of 3. So the answer is 4 R2. What is left must be less than the number you divide by."
 
 - question: "For the same division problem, the remainder always means you should round up to the next whole number."
   type: true-false
@@ -67,10 +79,12 @@ Ignoring the remainder; not understanding what it represents.
 
 ## Explainer
 
-You already know division as equal sharing: if you have 12 cookies and 3 friends, each friend gets 4 cookies and nothing is left over. That's the clean, perfect case. But the real world is messier — most numbers don't divide evenly. That leftover amount is the **remainder**, and understanding it is just as important as finding the quotient.
+You have 12 cookies for 3 friends. Each friend gets 4, and none are left. Now you have 14 cookies. Each friend still gets 4, and 2 are left. Those 2 are too few to give each of the 3 friends one more.
 
-Picture 14 apples being divided among 3 baskets. You put 4 in the first basket, 4 in the second, 4 in the third — that's 12 apples placed, and 2 are left. Two apples won't fill another full group of 3, so they stay as a **remainder**: 14 ÷ 3 = 4 remainder 2, written as 4 R2. Notice that the remainder is always *smaller than the divisor* — if it were 3 or more, you could fill another group.
+What is left is called the remainder. Write it like this: 14 ÷ 3 = 4 R2. Say: 4, remainder 2. The same sum can also mean groups of 3. From 14 you make 4 groups, and 2 are too few for another group.
 
-One powerful check: multiply the quotient by the divisor, then add the remainder, and you should get the original number back. For 14 ÷ 3 = 4 R2: (4 × 3) + 2 = 12 + 2 = 14. ✓ This check catches mistakes because if the remainder is wrong, the total won't add up.
+The remainder is always less than the number you divide by. If 5 were left, you could make one more group of 3. Try adding one each time. When you divide 12, 13, 14 and 15 by 3, what is left is 0, 1, 2 and 0.
 
-The trickiest part of remainders is knowing what to *do* with them in a word problem — and the answer depends on context. If 14 students need to fit into vans that hold 3, you need 5 vans (round up, because the 2 leftover students still need a ride). If you're cutting 3-foot pieces from a 14-foot rope, you get 4 pieces and 2 feet of scrap (keep the remainder as-is, or ignore it if the question asks only about complete pieces). The math gives you 4 R2 in both cases; it's the situation that tells you what to do with it. Always read the question to decide whether to round up, round down, or report the remainder.
+You can check an answer. Take the groups times their size and add what is left: 4 × 3 + 2 = 14. Now look at 17 ÷ 5 = 2 R7. It goes back to 17, but too much is left. The right answer is 3 R2.
+
+In a story, read what is asked. Say 14 people travel with 3 in a van. They need 5 vans, since nobody stays behind. Now cut 14 feet of rope into pieces of 3 feet. You get 4 pieces. Or share 14 stickers among 3 people. 2 stickers are left. The same sum gives three answers: 5, 4 and 2.

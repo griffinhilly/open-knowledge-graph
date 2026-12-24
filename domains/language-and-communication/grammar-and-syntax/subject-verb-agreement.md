@@ -33,48 +33,70 @@ status: validated
 # Subject-Verb Agreement
 
 ## Core Idea
-A verb must agree in number with its subject: singular subjects take singular verbs, and plural subjects take plural verbs. Agreement errors arise most often when the subject and verb are separated by intervening phrases, when compound subjects are joined by or/nor, or with collective nouns and indefinite pronouns.
+The verb goes with its subject: *The dog barks. The dogs bark.* In the present, school English adds *-s* to the verb for one. The verb *be* changes most: *I am, she is, they are*. Look for the word that counts. In *The box of chocolates is open*, it is *the box*. Some ways of speaking have other rules, as in *she write poetry* or *we was*. For school writing, learn this one too.
 
 ## How It's Best Learned
-Practice with sentences containing prepositional phrases between subject and verb (The box of chocolates is/are open), forcing learners to look past the intervening noun. Study indefinite pronoun rules (everyone is, few are) as a special case.
+1. Change one to many: *The dog barks. The dogs bark.* Where did the *s* go?
+2. Put words in between: *The dog with the long ears barks.*
+3. Cover what is in between with a strip of paper and read.
+4. Turn it round: *Under the bridge are two boats.*
+5. Learn a few pairs: *everyone is, each is, both are, the news is, the scissors are*.
+
+If you are stuck, put *it* or *they* in place of the subject: *it is, they are*.
 
 ## Common Misconceptions
-- Matching the verb to the nearest noun rather than the true subject.
-- Treating collective nouns (team, committee) as always singular or always plural without considering context.
+- You go by the nearest noun. We say *The box of chocolates is open*, since the box is one.
+- You go by the first noun. In *Under the bridge are two boats*, the boats decide.
+- You use *are* with *everyone*. Many are meant, but school English says *everyone is*.
+- You go by the *s*. We say *The news is good* and *The scissors are dull*.
+- You think an *s* on the verb means many. It goes with one.
+- You think that people who say *we was* do not know the rule. They follow another one, and they learn school English as a second way.
 
 ## Questions
 
 ```yaml
-- question: "Which sentence demonstrates correct subject-verb agreement?"
+- question: "The box of chocolates ___ open. What goes in the gap in school English?"
   type: multiple-choice
   options:
-    - "The stack of old newspapers were blocking the door."
-    - "The stack of old newspapers was blocking the door."
-    - "The newspapers in the stack were blocking the door, as was the stack."
-    - "Old newspapers, along with the stack, was blocking the door."
-  answer: 1
-  explanation: "The subject is 'stack' (singular), not 'newspapers.' The prepositional phrase 'of old newspapers' modifies the subject but does not change it. Because 'stack' is singular, the verb must be 'was.' This is the classic trap: the noun closest to the verb ('newspapers') is plural, but it is not the subject."
+    - "are"
+    - "were"
+    - "is"
+    - "have"
+  answer: 2
+  explanation: "The box counts, and it is one. Cover of chocolates and read again."
 
-- question: "In the sentence 'Neither the manager nor the employees were notified,' the verb agrees with 'employees' because it is the subject closest to the verb."
+- question: "In Under the bridge are two boats, the word bridge decides that it is are."
   type: true-false
-  answer: true
-  explanation: "When subjects are joined by 'or' or 'nor,' the verb agrees with the subject closest to it — this is called the proximity rule. Since 'employees' (plural) is closer to the verb than 'manager' (singular), the plural verb 'were' is correct. This is a genuine rule, not a misconception, though many writers are unaware of it."
+  answer: false
+  explanation: "Two boats decide it. They come after the verb."
 
-- question: "Explain how to find the true subject of a sentence when a prepositional phrase comes between the subject and verb."
+- question: "Some people say We was late at home. Is that careless? How would you write it for school?"
   type: short-answer
-  answer: "Mentally cross out or bracket the prepositional phrase to isolate the noun before it. That noun — not the object of the preposition — is the subject, and the verb must agree with it."
-  explanation: "Prepositional phrases (starting with 'of,' 'with,' 'between,' etc.) modify a noun but are never the subject of a sentence. Removing the phrase exposes the subject clearly: 'The box [of chocolates] is open' — the subject is 'box,' singular, so the verb is 'is.'"
+  answer: "No. It follows a rule of that way of speaking, where was is for all persons. For school, write we were late."
+  explanation: "Knowing both lets you choose."
 ```
 
 ## Explainer
 
-Subject-verb agreement is one of the most fundamental rules in English grammar: a singular subject takes a singular verb, and a plural subject takes a plural verb. In simple sentences this is automatic — nobody says "The dog bark" or "The dogs barks." The difficulty arises in longer, more complex sentences where the subject and verb are separated, or where the subject itself has an unusual form.
+*The dog barks. The dogs bark.* One *s* goes and another comes. In *The man sings* and *The men sing*, only the *s* of the verb goes.
 
-The most common source of errors is **intervening phrases**. In "The box of chocolates is on the table," the subject is "box" (singular), not "chocolates." The phrase "of chocolates" is a prepositional phrase that modifies "box" — it describes which box — but it does not change what the subject is. Because the plural noun "chocolates" sits right next to the verb, it is easy to match the verb to it by mistake. The fix is straightforward: mentally cross out the prepositional phrase and ask what remains. "The box... is." Singular subject, singular verb.
+We say *I bark, you bark, they bark*, but *she barks*. We say *they are*, also for one person who uses *they*.
 
-A second complication arises with **compound subjects joined by or/nor**. "Either the captain or the players are responsible" might feel wrong because we expect subject-verb agreement to depend on the whole compound. But the rule for or/nor is proximity: the verb agrees with the subject closest to it. "Either the captain or the players are" (players is closest, plural). "Either the players or the captain is" (captain is closest, singular). This is called the proximity rule.
+About yesterday there is no such change: *barked*. Only *was* and *were* differ.
 
-**Collective nouns** present a different puzzle. Words like "team," "committee," "jury," and "class" name a group as a unit. In American English, they are nearly always treated as singular: "The team is practicing." The test is whether the group is acting as one unit or as individual members. "The jury has reached a verdict" (one unified action) vs. "The jury were divided in their opinions" (members acting individually, more common in British English). When in doubt, American usage defaults to singular for collective nouns.
+Words can stand in between. In *The keys to the shed are lost*, the keys count.
 
-Finally, many **indefinite pronouns** follow fixed agreement rules that must be learned. "Everyone," "someone," "nobody," "each," and "either" are always singular, even though they may seem to refer to multiple people: "Everyone is required to submit their form." "Few," "many," "both," and "several" are always plural. Knowing these prevents a reliable category of agreement errors that grammar checkers often miss.
+The subject can come after the verb: On the hill are nine goats.
+
+*Everyone, nobody* and *each* take *is*. *Both* and *few* take *are*. We say *the news is* and *the scissors are*.
+
+Two joined with *and* take *are*: My brother and I are here.
+
+Now look at *Neither the cat nor the dogs are here*. Tests go by the nearer one. If it sounds odd, write it another way.
+
+Americans mostly say *the team is*. In Britain, *the team are* is common.
+
+*She write poetry. We was late.* Many people say this at home. In African American English, the verb often has the same form for all persons. That is a rule, not carelessness. In school writing, add the *s*.
+
+Whoever knows two ways can choose.
 

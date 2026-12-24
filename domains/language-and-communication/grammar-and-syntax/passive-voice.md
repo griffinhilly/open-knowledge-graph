@@ -24,60 +24,83 @@ status: validated
 # Passive Voice
 
 ## Core Idea
-In passive voice, the subject of the sentence receives the action rather than performing it (The ball was thrown by Maria), reversing the typical agent-action-patient order of active voice (Maria threw the ball). Passive constructions use a form of "be" plus the past participle and may optionally include a "by" phrase to identify the agent. Passive voice is not inherently wrong — it is the appropriate choice when the receiver of the action matters more than the doer, when the doer is unknown, or when a writer wants to shift emphasis. Understanding when and why to choose passive over active voice is a key step toward controlling sentence-level style.
+In an **active** sentence, the subject does it: Maria threw the ball. In a **passive** sentence, it is done to the subject: The ball was thrown by Maria. The same thing happened, but now the sentence is about the ball. The passive uses a form of *be* and a form such as *thrown, eaten* or *washed*. You can leave out who did it: Our bike was stolen. It is not a mistake. It is one way to tell something.
 
 ## How It's Best Learned
-Convert active sentences to passive and vice versa, noting what information moves to the front of the sentence each time. Then examine scientific writing and news reporting, where passive voice is used strategically, and ask why the author chose it.
+1. Act it out with toys: *The goat follows the bear.* *The bear is followed by the goat.* Who walks behind?
+2. Turn sentences. Say what it was done to first, then *was* or *is*, then the verb, then *by*.
+3. Check that the same one still does it, and at the same time: *will paint* turns into *will be painted*.
+4. Leave out the *by* part. Who is missing now? Is that fair?
+5. Write how a paper boat is made, without naming anybody.
+
+If you are stuck, ask: is something done to the subject? Try to add *by somebody*.
 
 ## Common Misconceptions
-- Passive voice is not a grammatical error; it is a legitimate construction with specific rhetorical uses, though overuse can make writing feel evasive or flat.
-- "Was" does not automatically signal passive voice — "She was happy" is active (a linking verb with a predicate adjective), not passive.
+- You look for *was*. *She was happy* and *He was singing* are not passive.
+- You look for *by*. *We sat by the lake* is not passive.
+- You think the first one named does it. In *The king was fooled by the cook*, the cook did it.
+- You think it is a mistake. Some teachers ask for fewer passives, but it is good English.
+- You think somebody must be named. *The letter was sent on Monday* is passive too.
 
 ## Questions
 
 ```yaml
-- question: "A scientist writes: 'The samples were heated to 200°C.' An editor marks this passive construction as a grammar error and insists on: 'We heated the samples to 200°C.' Which statement best evaluates the editor's suggestion?"
+- question: "A sign says: This bridge was built in 1900. Why does it not say who built it?"
   type: multiple-choice
   options:
-    - "The editor is correct — passive voice is grammatically inferior and should always be converted to active"
-    - "The editor is wrong — the passive is appropriate here because scientific writing conventionally suppresses individual agents to foreground the procedure"
-    - "The editor is correct — the passive creates ambiguity about who performed the heating"
-    - "The editor is wrong — the original isn't passive because it omits a 'by' phrase"
-  answer: 1
-  explanation: "Passive voice is not a grammatical error; it is a rhetorical choice. Scientific writing routinely uses passive to depersonalize procedures and focus attention on what was done rather than who did it. 'The samples were heated' is appropriate here. Option D is also incorrect: a 'by' phrase is optional in passive constructions, not required."
+    - "since the sign has a mistake"
+    - "since the sign has no room for a name"
+    - "since the builders were never paid"
+    - "since the sign is about the bridge"
+  answer: 3
+  explanation: "The bridge is the topic, so who built it can be left out."
 
-- question: "Which of the following is a passive voice sentence?"
+- question: "Which sentence is passive?"
   type: multiple-choice
   options:
-    - "She was exhausted after the marathon."
-    - "The trophy was awarded to the champion by the committee."
-    - "He became interested in photography."
-    - "The storm was fierce and unexpected."
+    - "We sat by the lake."
+    - "I was bitten by a goose."
+    - "She was singing by the fire."
+    - "The goose was by the gate."
   answer: 1
-  explanation: "Option B uses 'be' + past participle ('was awarded') with an identifiable agent-patient relationship — the committee performed the action on the champion. Options A and D use 'was' as a linking verb with adjectives (exhausted, fierce), not past participles. Option C uses 'became' as a linking verb. The key test: is there an agent acting on a patient, with the patient in the subject position?"
+  explanation: "Something was done to me, and the goose did it. In the others by tells where."
 
-- question: "The sentence 'She was nervous before the speech' is in passive voice because it contains the word 'was.'"
+- question: "She was very happy is passive, since it has was in it."
   type: true-false
   answer: false
-  explanation: "'Was' here is a linking verb connecting the subject to an adjective ('nervous'). Passive voice requires a form of 'be' plus a *past participle*, with an underlying agent-patient relationship. 'Nervous' is an adjective, not a past participle, and no one performed an action on her. The reliable test is structural, not just the presence of 'was.'"
+  explanation: "Nothing is done to her. Was only links her with happy."
 
-- question: "Passive voice can be the better stylistic choice when the agent of an action is unknown or irrelevant to the point being made."
+- question: "If nobody knows who took the bike, Our bike was stolen is a good way to say it."
   type: true-false
   answer: true
-  explanation: "This is one of passive voice's core legitimate uses. 'The window was broken' efficiently reports a fact without speculating about who broke it. Forcing active voice ('Someone broke the window') would introduce an unknown and irrelevant agent. Passive is the right tool whenever the receiver of the action, or the action itself, matters more than the doer."
+  explanation: "It tells what is known and leaves out what is not."
 
-- question: "Explain why 'was' alone is not a reliable test for passive voice. What is the actual test?"
+- question: "The king was fooled by the cook. Who fooled whom, and how do you know?"
   type: short-answer
-  answer: "'Was' can appear as a linking verb (with adjectives) or in progressive constructions — neither of which is passive. The actual test is structural: passive voice requires (1) a form of 'be' plus a past participle, AND (2) an underlying agent-patient relationship where the grammatical subject is the thing acted upon. A useful check: can you add a meaningful 'by [agent]' phrase? 'The report was written by the intern' — yes. 'She was happy by the end' — no (no one performed an action on her)."
-  explanation: "Conflating 'was' with passive voice leads to mis-identifying linking-verb sentences as passive and to false corrections. The two-part test (be + past participle + agent-patient relationship) correctly identifies passive constructions and excludes false positives."
+  answer: "The cook fooled the king. Was fooled by shows that the one after by did it."
+  explanation: "In most sentences the first one does it, so this is easy to get wrong."
 ```
 
 ## Explainer
 
-You already understand verb phrases — the combinations of auxiliary and main verbs that form the predicate. Passive voice is a specific verb phrase construction: **a form of *be* plus the past participle**. "The report was written by the intern" contains the auxiliary *was* plus the past participle *written*. That two-part structure is the signature of passive voice. The optional *by* phrase tells you who the agent is; when it's omitted ("The report was written"), the agent disappears entirely from the sentence. This disappearing act is one of passive voice's most important rhetorical powers.
+Maria threw the ball. Here the subject, Maria, does it. This is **active**.
 
-The core transformation is about who occupies the subject position. In active voice — Maria threw the ball — the **agent** (the doer) is the subject, and the **patient** (the receiver of the action) is the object. Passive voice flips this: the patient (*the ball*) moves to the subject position, and the agent (*Maria*) either moves into a *by* phrase or vanishes. Nothing changes about what happened in the world; everything changes about what the sentence puts first and treats as its main topic. Because English readers instinctively foreground the grammatical subject, passive voice is a tool for redirecting attention.
+The ball was thrown by Maria. Here it is done to the subject, the ball. This is **passive**.
 
-This is why passive voice is not a grammatical error — it is a **rhetorical choice**. Three situations call for it reliably. First, when the agent is unknown or irrelevant: "The window was broken" efficiently reports a fact without speculating about who broke it. Second, when the receiver of the action is more important than the doer: "The suspect was questioned for three hours" emphasizes the suspect's experience, not the detective's action. Third, in scientific writing, where the convention is to suppress individual agents and foreground processes: "The samples were centrifuged at 3,000 rpm" sounds objective because the procedure matters, not who ran the centrifuge. Understanding these use cases turns passive voice from a mistake to avoid into a tool to deploy.
+Nothing else happened. The camera turned.
 
-The *was* test that trips up many writers is worth addressing directly. "She was happy" contains *was*, but it is not passive — *happy* is an adjective, not a past participle, and there is no agent-patient relationship at all. The reliable test for passive voice is: can you insert a *by* phrase identifying an agent? "The report was written by the intern" — yes, passive. "She was happy by the end" doesn't work in the same way — *happy* is not an action someone performed on her. The deeper test is structural: passive constructions transform transitive verbs, where someone acts on something. If there is no underlying agent-patient relationship, there is no passive construction.
+To make the passive, use *is, was, will be* or *has been*, and a form such as *thrown, eaten, sent* or *washed*. The one who did it comes after *by*, or is left out.
+
+Use the passive when nobody knows who did it: Our bike was stolen. Use it when it does not matter who does it: The mail is brought at noon. Use it when the story is about the one it was done to: The singer was lifted by the crowd.
+
+It can also hide somebody. *Mistakes were made.* By whom? You may ask.
+
+*Was* does not make a passive. *The bus was late* and *My uncle was building a bridge* are not passive. *By* does not either: We sat by the lake.
+
+Here is a test. Can you add *by somebody*? *The cups were washed by somebody* works. *The bus was late by somebody* does not.
+
+Some sentences can be read in two ways. In *The window was broken*, maybe somebody broke it, or maybe it had a hole. Both readings are fine.
+
+In talk, people often say *got*: The vase got broken.
+
+Many passives in a row make a text heavy, so mix them.

@@ -19,15 +19,26 @@ status: validated
 # Rounding to the Nearest Hundred
 
 ## Core Idea
-Rounding to the nearest hundred replaces a number with the closest multiple of 100. The tens digit determines rounding: 0–4 round down, 5–9 round up. For example, 247 rounds to 200 and 267 rounds to 300.
+Rounding to the nearest hundred means taking the closest full hundred. 247 is nearer to 200, and 267 is nearer to 300. The tens digit shows it: 0 to 4 go down, and 5 to 9 go up. A number that ends in 50 is just as far from both hundreds. The rule at school is to go up.
 
 ## How It's Best Learned
-Use a number line from 200 to 300 with 250 marked in the middle. Learners place 247 and 267 on it and see which hundred is closer. Then they underline the tens digit and connect it to the halfway mark. Include tricky cases: 349 (rounds to 300 even though the ones digit is 9), 350 (rounds up to 400), and 950 (rounds to 1,000).
+1. Get paper and a pencil.
+2. Draw a line from 200 to 300 and mark 250 in the middle.
+3. Put 247 and 267 on it. Which hundred is nearer to each? You get 200 and 300.
+4. 250 lies just in the middle, so neither hundred is nearer. The rule at school is to go up to 300.
+5. Now work without the line. Look at the tens digit and say the hundred. Check on a line.
+6. Try 349, 350 and 950. They round to 300, 400 and 1,000.
+7. Look for the smallest and the largest number that round to 300. They are 250 and 349.
+8. Round 347 in two steps, first to ten and then to a hundred. You get 350, then 400. In one step you get 300. The two steps went wrong.
+
+If you get stuck, count by hundreds. Between which two is your number? How far is it to each?
 
 ## Common Misconceptions
 - I look at the ones digit, so 349 rounds to 400. (Look at the tens digit. 349 is 49 past 300, less than halfway to 400, so it rounds down to 300.)
 - I can round in steps: 349 to 350, then 350 to 400. (Rounding twice can give the wrong hundred. Round the original number in one step: 349 is closer to 300.)
 - Rounding to the nearest hundred never changes the thousands. (Rounding up can carry: 960 rounds up to 1,000.)
+- 350 is nearer to 400. (It is 50 away from 300 and 50 away from 400. Going up is a rule people agreed on.)
+- Two numbers that round to the same hundred are equal. (251 and 349 both round to 300, and they are 98 apart.)
 
 ## Questions
 
@@ -36,7 +47,7 @@ Use a number line from 200 to 300 with 250 marked in the middle. Learners place 
   type: multiple-choice
   options:
     - "9 is indeed the largest digit, so rounding up to 400 is correct"
-    - "When rounding to the nearest hundred, you look at the tens digit (4), not the ones digit. Since 4 is in the range 0–4, 349 rounds DOWN to 300"
+    - "The tens digit decides, and 4 goes down to 300"
     - "349 rounds to 400 because it is an odd number"
     - "The student should have averaged 300 and 400 to get 350"
   answer: 1
@@ -46,11 +57,11 @@ Use a number line from 200 to 300 with 250 marked in the middle. Learners place 
   type: multiple-choice
   options:
     - "The ones digit, because it shows the smallest unit of the number"
-    - "The tens digit, because it determines whether the leftover amount is above or below the 50-unit halfway point between two hundreds"
+    - "The tens digit, because it shows which half you are in"
     - "The hundreds digit, because you are rounding to hundreds"
     - "The largest digit in the number"
   answer: 1
-  explanation: "The tens digit is the decision-maker. It represents the most significant part of the 'leftover' below the hundreds place. A tens digit of 5 or more means the leftover is at least 50 (closer to the next hundred); a tens digit of 4 or less means it's below 50 (closer to the current hundred). The ones digit can add at most 9, which cannot push a 4-tens leftover past 50 (40 + 9 = 49 < 50)."
+  explanation: "With a tens digit of 0 to 4, less than 50 is left over, so the lower hundred is nearer. With 5 to 9, 50 or more is left over, and from 51 the next hundred is nearer. At exactly 50 both are equally far, and the school rule is to go up. The ones digit cannot change it: with 4 tens you have 49 at most."
 
 - question: "The ones digit is irrelevant when rounding to the nearest hundred — only the tens digit determines which hundred a number rounds to."
   type: true-false
@@ -60,20 +71,24 @@ Use a number line from 200 to 300 with 250 marked in the middle. Learners place 
 - question: "Rounding 350 to the nearest hundred gives 300, because the hundreds digit is 3."
   type: true-false
   answer: false
-  explanation: "The hundreds digit tells you which hundred you are near — it does not determine rounding direction. To round 350, look at the tens digit: it is 5. Since 5 ≥ 5, round UP to 400. The hundreds digit (3) shows your current position; the tens digit (5) tells you which direction to go. Confusing these roles is the most common error when learning to round to hundreds."
+  explanation: "False. 350 lies between 300 and 400, 50 away from each, so neither is nearer. The rule at school is to go up from the middle, to 400. The hundreds digit tells only which hundred lies below."
 
 - question: "Explain why the tens digit — not the ones digit — determines which hundred a number rounds to."
   type: short-answer
-  answer: "When rounding to the nearest hundred, you are asking whether the leftover (everything below the hundreds place) is closer to 0 or to 100. That leftover ranges from 00 to 99, with 50 as the halfway point. The tens digit determines which side of 50 you are on: a tens digit of 5 or more means the leftover is at least 50 (round up); a tens digit of 4 or less means it is below 50 (round down). The ones digit adds at most 9, which cannot push a 4-tens leftover across the 50 threshold."
+  answer: "You ask which hundred is nearer. The tens and ones tell how far the number is past the lower hundred, and halfway is 50. 4 tens and any ones are 49 at most, so go down. 5 tens or more are 50 or more, so go up. At exactly 50 both are equally far, and going up is the school rule. The ones digit cannot push 4 tens over 50."
   explanation: "This is the same rule used for rounding to the nearest ten, just shifted one place to the left — instead of asking 'is the ones digit ≥ 5?', you ask 'is the tens digit ≥ 5?' The underlying logic is identical: you are looking at the digit that represents the 'halfway point' of the interval you're rounding within."
 ```
 
 ## Explainer
 
-You already know how to round to the nearest ten — you look at the ones digit to decide whether to round up or down. Rounding to the nearest hundred works by the exact same rule, just shifted one place to the left: now you look at the **tens digit** to decide, and the result is always a multiple of 100 (…100, 200, 300, 400, …).
+Rounding makes a number easier to say and to use. You might say that about 200 people came. The full hundreds are numbers such as 100, 200 and 300.
 
-Think of the multiples of 100 as "landmarks" on the number line. Every three-digit number lives between two of these landmarks. For example, 247 lives between 200 and 300. To decide which landmark is closer, look at the tens digit of 247, which is 4. The rule: tens digit 0–4 means you're closer to the lower hundred (round down to 200); tens digit 5–9 means you're closer to the upper hundred (round up to 300). So 247 → 200, and 267 → 300.
+Take 247. It lies between 200 and 300. It is 47 past 200 and 53 before 300, so it is nearer to 200. Now take 267. It is 67 past 200 and 33 before 300, so it is nearer to 300.
 
-Why the tens digit? Because the tens and ones together form a two-digit number between 00 and 99, and you're asking whether that part is closer to 00 (round down) or to 100 (round up). The halfway point is 50. If the tens digit is 5 or more, the leftover part is 50 or above — closer to the next hundred. If the tens digit is 4 or less, the leftover is below 50 — closer to the current hundred. The ones digit doesn't matter because even a ones digit of 9 doesn't push you over the halfway point once the tens digit is only 4 (49 < 50).
+There is a short way. Look at the tens digit. 0 to 4 go down, and 5 to 9 go up. Why not the ones digit? Think of 249. Its 9 is large, but the number is only 49 past 200.
 
-Rounding to the nearest hundred is one of the first tools you'll use for **estimation** in multiplication and division. When you need to estimate 4 × 247, rounding 247 to 200 turns it into 4 × 200 = 800 — a fact you can compute in your head. The rounder the numbers, the easier the mental math. That's the real payoff: rounding is not just about approximation for its own sake, it's a strategy that makes hard problems manageable.
+Now look at 250. It is 50 from each hundred. Nobody can say which is nearer. At school we go up, because people agreed on it. So all the numbers from 250 to 349 round to 300. Numbers from 950 to 999 round to 1,000. A full hundred such as 400 stays as it is.
+
+Round only once. It is wrong to take 347 to 350 and then to 400. 347 is nearer to 300.
+
+Rounding helps you guess a result. 4 × 247 is about 4 × 200 = 800. The exact answer is 988, which is quite a bit more. Something gets lost when you round. 149 and 151 are 2 apart, but they round to 100 and 200. When it matters, use the exact numbers.

@@ -1,0 +1,615 @@
+{
+ "topic": "telling-time-three-digit-precision-3rd",
+ "understand": {
+  "sixty": "an hour has 60 minutes, not 100; after 59 the minutes start again at 00 and the hour goes up",
+  "set": "to set a time, find how many fives are in the minutes, then add the single marks",
+  "twelve": "after 12:59 comes 1:00",
+  "both": "when the long hand goes once around, the short hand moves from one number to the next"
+ },
+ "can": {
+  "roll": {
+   "claim": "produce",
+   "does": "counts minutes on and back over the full hour"
+  },
+  "put": {
+   "claim": "produce",
+   "does": "says where the long hand is for a given minute"
+  },
+  "set": {
+   "claim": "transfer",
+   "does": "sets both hands for a time heard"
+  },
+  "sixty": {
+   "claim": "explain",
+   "does": "tells why there is no 1:60"
+  }
+ },
+ "errors": {
+  "one-hour-too-far": {
+   "looks": "the hour changed by two",
+   "suggests": "may change the hour twice",
+   "next": "say each minute aloud and listen for the new hour"
+  },
+  "one-minute-off": {
+   "looks": "one or two minutes off",
+   "suggests": "may lose count and go one step too far",
+   "next": "touch each minute on the dial while counting; the first step leads away from the start: 1:59, one, 2:00"
+  },
+  "counts-an-hour-as-a-hundred": {
+   "looks": "goes back from 100 and not from 60",
+   "suggests": "may take time for ordinary numbers",
+   "next": "ask: which minute comes just before 3:00?"
+  },
+  "forgets-the-new-hour": {
+   "looks": "the minutes are right, the hour stayed",
+   "suggests": "may count the minutes only",
+   "next": "ask: what did the short hand do when the long hand passed the 12?"
+  },
+  "goes-past-sixty": {
+   "looks": "writes 60 or more minutes",
+   "suggests": "may count on as with other numbers",
+   "next": "watch a digital clock change from 59"
+  },
+  "one-mark-off": {
+   "looks": "one small mark too many or too few",
+   "suggests": "may miscount the small marks, or count the number itself as the first one",
+   "next": "the first mark after the number is one"
+  },
+  "takes-the-digits-as-places": {
+   "looks": "puts 43 at 3 marks past the 4",
+   "suggests": "may take the two digits for number and marks",
+   "next": "count by fives around the dial: where is 40?"
+  },
+  "one-number-off": {
+   "looks": "one number too far or not far enough",
+   "suggests": "may lose count of the fives, or count the 12 as the first five",
+   "next": "start at the 12 with 0; the 1 is five"
+  }
+ },
+ "lines": {
+  "roll": "the time goes on or back; what time is it then?",
+  "put": "where does the long hand point?",
+  "roll.h1m59on1": "what time is it 1 minute later?",
+  "roll.h1m59on1.why": "1 minute to 2:00: 2:00; after 59 comes 00 and a new hour",
+  "roll.h4m58on4": "what time is it 4 minutes later?",
+  "roll.h4m58on4.why": "2 minutes to 5:00, then 2 more: 5:02; after 59 comes 00 and a new hour",
+  "roll.h12m57on5": "what time is it 5 minutes later?",
+  "roll.h12m57on5.why": "3 minutes to 1:00, then 2 more: 1:02; after 59 comes 00 and a new hour",
+  "roll.h11m59on2": "what time is it 2 minutes later?",
+  "roll.h11m59on2.why": "1 minute to 12:00, then 1 more: 12:01; after 59 comes 00 and a new hour",
+  "roll.h3m02back5": "what time is it 5 minutes earlier?",
+  "roll.h3m02back5.why": "2 minutes back to 3:00, then 3 more: 2:57",
+  "roll.h7m00back1": "what time is it 1 minute earlier?",
+  "roll.h7m00back1.why": "one hour before 7:00 has 60 minutes; go back 1: 6:59",
+  "roll.h1m03back4": "what time is it 4 minutes earlier?",
+  "roll.h1m03back4.why": "3 minutes back to 1:00, then 1 more: 12:59",
+  "roll.h12m01back3": "what time is it 3 minutes earlier?",
+  "roll.h12m01back3.why": "1 minute back to 12:00, then 2 more: 11:58",
+  "roll.h9m56on6": "what time is it 6 minutes later?",
+  "roll.h9m56on6.why": "4 minutes to 10:00, then 2 more: 10:02; after 59 comes 00 and a new hour",
+  "roll.h5m59on1": "what time is it 1 minute later?",
+  "roll.h5m59on1.why": "1 minute to 6:00: 6:00; after 59 comes 00 and a new hour",
+  "roll.h8m04back6": "what time is it 6 minutes earlier?",
+  "roll.h8m04back6.why": "4 minutes back to 8:00, then 2 more: 7:58",
+  "roll.h10m58on3": "what time is it 3 minutes later?",
+  "roll.h10m58on3.why": "2 minutes to 11:00, then 1 more: 11:01; after 59 comes 00 and a new hour",
+  "roll.h2m01back2": "what time is it 2 minutes earlier?",
+  "roll.h2m01back2.why": "1 minute back to 2:00, then 1 more: 1:59",
+  "roll.h6m55on8": "what time is it 8 minutes later?",
+  "roll.h6m55on8.why": "5 minutes to 7:00, then 3 more: 7:03; after 59 comes 00 and a new hour",
+  "roll.h12m59on1": "what time is it 1 minute later?",
+  "roll.h12m59on1.why": "1 minute to 1:00: 1:00; after 59 comes 00 and a new hour",
+  "roll.h4m00back3": "what time is it 3 minutes earlier?",
+  "roll.h4m00back3.why": "one hour before 4:00 has 60 minutes; go back 3: 3:57",
+  "roll.h11m57on4": "what time is it 4 minutes later?",
+  "roll.h11m57on4.why": "3 minutes to 12:00, then 1 more: 12:01; after 59 comes 00 and a new hour",
+  "roll.h9m03back7": "what time is it 7 minutes earlier?",
+  "roll.h9m03back7.why": "3 minutes back to 9:00, then 4 more: 8:56",
+  "put.m43": "where is the long hand?",
+  "put.m43.why": "count by fives: 8 fives are 40, so the 8; then 3 more: 43",
+  "put.m17": "where is the long hand?",
+  "put.m17.why": "count by fives: 3 fives are 15, so the 3; then 2 more: 17",
+  "put.m38": "where is the long hand?",
+  "put.m38.why": "count by fives: 7 fives are 35, so the 7; then 3 more: 38",
+  "put.m52": "where is the long hand?",
+  "put.m52.why": "count by fives: 10 fives are 50, so the 10; then 2 more: 52",
+  "put.m26": "where is the long hand?",
+  "put.m26.why": "count by fives: 5 fives are 25, so the 5; then 1 more: 26",
+  "put.m11": "where is the long hand?",
+  "put.m11.why": "count by fives: 2 fives are 10, so the 2; then 1 more: 11",
+  "put.m59": "where is the long hand?",
+  "put.m59.why": "count by fives: 11 fives are 55, so the 11; then 4 more: 59",
+  "put.m34": "where is the long hand?",
+  "put.m34.why": "count by fives: 6 fives are 30, so the 6; then 4 more: 34",
+  "put.m22": "where is the long hand?",
+  "put.m22.why": "count by fives: 4 fives are 20, so the 4; then 2 more: 22",
+  "put.m47": "where is the long hand?",
+  "put.m47.why": "count by fives: 9 fives are 45, so the 9; then 2 more: 47",
+  "put.m08": "where is the long hand?",
+  "put.m08.why": "count by fives: 1 five is 5, so the 1; then 3 more: 8",
+  "put.m56": "where is the long hand?",
+  "put.m56.why": "count by fives: 11 fives are 55, so the 11; then 1 more: 56",
+  "put.m31": "where is the long hand?",
+  "put.m31.why": "count by fives: 6 fives are 30, so the 6; then 1 more: 31",
+  "put.m13": "where is the long hand?",
+  "put.m13.why": "count by fives: 2 fives are 10, so the 2; then 3 more: 13",
+  "put.m49": "where is the long hand?",
+  "put.m49.why": "count by fives: 9 fives are 45, so the 9; then 4 more: 49",
+  "put.m28": "where is the long hand?",
+  "put.m28.why": "count by fives: 5 fives are 25, so the 5; then 3 more: 28"
+ },
+ "tasks": [
+  {
+   "id": "over-the-full-hour",
+   "can": "roll",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "roll",
+    "items": [
+     {
+      "id": "h1m59on1",
+      "show": "It is 1:59.",
+      "a": "2:00",
+      "no": {
+       "1:00": "forgets-the-new-hour",
+       "1:60": "goes-past-sixty"
+      }
+     },
+     {
+      "id": "h4m58on4",
+      "show": "It is 4:58.",
+      "a": "5:02",
+      "no": {
+       "4:02": "forgets-the-new-hour",
+       "5:03": "one-minute-off"
+      }
+     },
+     {
+      "id": "h12m57on5",
+      "show": "It is 12:57.",
+      "a": "1:02",
+      "no": {
+       "1:03": "one-minute-off",
+       "2:02": "one-hour-too-far"
+      }
+     },
+     {
+      "id": "h11m59on2",
+      "show": "It is 11:59.",
+      "a": "12:01",
+      "no": {
+       "11:01": "forgets-the-new-hour",
+       "11:61": "goes-past-sixty"
+      }
+     },
+     {
+      "id": "h3m02back5",
+      "show": "It is 3:02.",
+      "a": "2:57",
+      "no": {
+       "2:56": "one-minute-off",
+       "3:57": "forgets-the-new-hour"
+      }
+     },
+     {
+      "id": "h7m00back1",
+      "show": "It is 7:00.",
+      "a": "6:59",
+      "no": {
+       "7:59": "forgets-the-new-hour",
+       "6:99": "counts-an-hour-as-a-hundred"
+      }
+     },
+     {
+      "id": "h1m03back4",
+      "show": "It is 1:03.",
+      "a": "12:59",
+      "no": {
+       "12:58": "one-minute-off",
+       "11:59": "one-hour-too-far"
+      }
+     },
+     {
+      "id": "h12m01back3",
+      "show": "It is 12:01.",
+      "a": "11:58",
+      "no": {
+       "11:57": "one-minute-off",
+       "12:58": "forgets-the-new-hour"
+      }
+     },
+     {
+      "id": "h9m56on6",
+      "show": "It is 9:56.",
+      "a": "10:02",
+      "no": {
+       "10:03": "one-minute-off",
+       "11:02": "one-hour-too-far"
+      }
+     },
+     {
+      "id": "h5m59on1",
+      "show": "It is 5:59.",
+      "a": "6:00",
+      "no": {
+       "5:00": "forgets-the-new-hour",
+       "5:60": "goes-past-sixty"
+      }
+     },
+     {
+      "id": "h8m04back6",
+      "show": "It is 8:04.",
+      "a": "7:58",
+      "no": {
+       "7:57": "one-minute-off",
+       "8:58": "forgets-the-new-hour"
+      }
+     },
+     {
+      "id": "h10m58on3",
+      "show": "It is 10:58.",
+      "a": "11:01",
+      "no": {
+       "11:02": "one-minute-off",
+       "12:01": "one-hour-too-far"
+      }
+     },
+     {
+      "id": "h2m01back2",
+      "show": "It is 2:01.",
+      "a": "1:59",
+      "no": {
+       "1:58": "one-minute-off",
+       "12:59": "one-hour-too-far"
+      }
+     },
+     {
+      "id": "h6m55on8",
+      "show": "It is 6:55.",
+      "a": "7:03",
+      "no": {
+       "6:03": "forgets-the-new-hour",
+       "7:04": "one-minute-off"
+      }
+     },
+     {
+      "id": "h12m59on1",
+      "show": "It is 12:59.",
+      "a": "1:00",
+      "no": {
+       "1:01": "one-minute-off",
+       "2:00": "one-hour-too-far"
+      }
+     },
+     {
+      "id": "h4m00back3",
+      "show": "It is 4:00.",
+      "a": "3:57",
+      "no": {
+       "3:56": "one-minute-off",
+       "2:57": "one-hour-too-far"
+      }
+     },
+     {
+      "id": "h11m57on4",
+      "show": "It is 11:57.",
+      "a": "12:01",
+      "no": {
+       "11:01": "forgets-the-new-hour",
+       "12:02": "one-minute-off"
+      }
+     },
+     {
+      "id": "h9m03back7",
+      "show": "It is 9:03.",
+      "a": "8:56",
+      "no": {
+       "9:56": "forgets-the-new-hour",
+       "8:96": "counts-an-hour-as-a-hundred"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "place-the-long-hand",
+   "can": "put",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "put",
+    "items": [
+     {
+      "id": "m43",
+      "show": "43 minutes past the hour",
+      "a": "3 small marks past the 8",
+      "no": {
+       "3 small marks past the 4": "takes-the-digits-as-places",
+       "3 small marks past the 7": "one-number-off"
+      }
+     },
+     {
+      "id": "m17",
+      "show": "17 minutes past the hour",
+      "a": "2 small marks past the 3",
+      "no": {
+       "7 small marks past the 1": "takes-the-digits-as-places",
+       "3 small marks past the 3": "one-mark-off"
+      }
+     },
+     {
+      "id": "m38",
+      "show": "38 minutes past the hour",
+      "a": "3 small marks past the 7",
+      "no": {
+       "3 small marks past the 8": "one-number-off",
+       "4 small marks past the 7": "one-mark-off"
+      }
+     },
+     {
+      "id": "m52",
+      "show": "52 minutes past the hour",
+      "a": "2 small marks past the 10",
+      "no": {
+       "2 small marks past the 5": "takes-the-digits-as-places",
+       "2 small marks past the 11": "one-number-off"
+      }
+     },
+     {
+      "id": "m26",
+      "show": "26 minutes past the hour",
+      "a": "1 small mark past the 5",
+      "no": {
+       "6 small marks past the 2": "takes-the-digits-as-places",
+       "2 small marks past the 5": "one-mark-off"
+      }
+     },
+     {
+      "id": "m11",
+      "show": "11 minutes past the hour",
+      "a": "1 small mark past the 2",
+      "no": {
+       "1 small mark past the 3": "one-number-off",
+       "2 small marks past the 3": "one-number-off"
+      }
+     },
+     {
+      "id": "m59",
+      "show": "59 minutes past the hour",
+      "a": "4 small marks past the 11",
+      "no": {
+       "9 small marks past the 5": "takes-the-digits-as-places",
+       "4 small marks past the 10": "one-number-off"
+      }
+     },
+     {
+      "id": "m34",
+      "show": "34 minutes past the hour",
+      "a": "4 small marks past the 6",
+      "no": {
+       "4 small marks past the 3": "takes-the-digits-as-places",
+       "4 small marks past the 7": "one-number-off"
+      }
+     },
+     {
+      "id": "m22",
+      "show": "22 minutes past the hour",
+      "a": "2 small marks past the 4",
+      "no": {
+       "2 small marks past the 3": "one-number-off",
+       "3 small marks past the 3": "one-number-off"
+      }
+     },
+     {
+      "id": "m47",
+      "show": "47 minutes past the hour",
+      "a": "2 small marks past the 9",
+      "no": {
+       "7 small marks past the 4": "takes-the-digits-as-places",
+       "2 small marks past the 10": "one-number-off"
+      }
+     },
+     {
+      "id": "m08",
+      "show": "8 minutes past the hour",
+      "a": "3 small marks past the 1",
+      "no": {
+       "3 small marks past the 2": "one-number-off",
+       "4 small marks past the 1": "one-mark-off"
+      }
+     },
+     {
+      "id": "m56",
+      "show": "56 minutes past the hour",
+      "a": "1 small mark past the 11",
+      "no": {
+       "1 small mark past the 12": "one-number-off",
+       "2 small marks past the 12": "one-number-off"
+      }
+     },
+     {
+      "id": "m31",
+      "show": "31 minutes past the hour",
+      "a": "1 small mark past the 6",
+      "no": {
+       "1 small mark past the 7": "one-number-off",
+       "2 small marks past the 6": "one-mark-off"
+      }
+     },
+     {
+      "id": "m13",
+      "show": "13 minutes past the hour",
+      "a": "3 small marks past the 2",
+      "no": {
+       "3 small marks past the 1": "takes-the-digits-as-places",
+       "4 small marks past the 2": "one-mark-off"
+      }
+     },
+     {
+      "id": "m49",
+      "show": "49 minutes past the hour",
+      "a": "4 small marks past the 9",
+      "no": {
+       "9 small marks past the 4": "takes-the-digits-as-places",
+       "4 small marks past the 10": "one-number-off"
+      }
+     },
+     {
+      "id": "m28",
+      "show": "28 minutes past the hour",
+      "a": "3 small marks past the 5",
+      "no": {
+       "3 small marks past the 6": "one-number-off",
+       "4 small marks past the 5": "one-mark-off"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "set-it-by-ear",
+   "can": "set",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "3:17",
+      "l": "2 marks past the 3",
+      "s": "a little past the 3",
+      "x": "3:16 and 3:18"
+     },
+     {
+      "t": "6:44",
+      "l": "4 marks past the 8",
+      "s": "about three quarters of the way from the 6 to the 7",
+      "x": "6:43 and 6:45"
+     },
+     {
+      "t": "10:31",
+      "l": "1 mark past the 6",
+      "s": "halfway from the 10 to the 11",
+      "x": "10:30 and 10:32"
+     },
+     {
+      "t": "12:59",
+      "l": "4 marks past the 11",
+      "s": "almost at the 1",
+      "x": "12:58 and 1:00"
+     }
+    ]
+   },
+   "materials": "two drawn dials with small marks | two paper hands for each, a short and a long one, laid on, not fastened | pencil",
+   "setup": "sit back to back, a dial and two hands for each of you",
+   "ask": "say the time only once: {t} | both set it, then compare | ask: how did you find the place for the long hand? where exactly is the short hand? | then: what was it one minute before, what will it be one minute later? | answer: long hand {l}; short hand {s}; {x} | next time your child says a time for you",
+   "watch": [
+    {
+     "see": "long hand right, short hand right on a number",
+     "means": "may not think of the short hand creeping",
+     "next": "ask: how much of this hour is over?"
+    },
+    {
+     "see": "short hand near the wrong number late in the hour",
+     "means": "may set it by the hour that comes",
+     "next": "ask: has the next hour begun?"
+    },
+    {
+     "see": "counts all marks one by one from the 12",
+     "means": "right, only slow",
+     "next": "ask: where could you jump by fives?"
+    },
+    {
+     "see": "your two clocks differ",
+     "means": "one of you may be wrong; it can be you",
+     "next": "say your steps aloud, one after the other"
+    }
+   ],
+   "safety": "small paper hands: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "is-there-a-one-sixty",
+   "can": "sixty",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "1:58, 1:59, 1:60, 1:61",
+      "a": "2:00 and 2:01",
+      "w": "after 59 minutes the hour is full",
+      "v": "says it is right because the numbers go on",
+      "x": "may count time like ordinary numbers",
+      "y": "turn the long hand once around and count the marks"
+     },
+     {
+      "s": "12:58, 12:59, 13:00, 13:01",
+      "a": "both can be right: 1:00 and 1:01 on a clock with 12 hours; 13:00 and 13:01 on a clock with 24 hours",
+      "w": "some clocks and timetables count on to 24; one second before the new day it is 23:59",
+      "v": "says it is wrong because the dial has no 13",
+      "x": "right for this dial; may not have met a clock with 24 hours",
+      "y": "ask: where have you seen 13:00, on a phone or a timetable?"
+     },
+     {
+      "s": "4:02, 4:01, 4:00, 4:99",
+      "a": "3:59",
+      "w": "before the full hour comes minute 59, and it belongs to the hour before",
+      "v": "says it is right because 99 comes before 100",
+      "x": "may count time like ordinary numbers",
+      "y": "turn the long hand once around and count the marks"
+     }
+    ]
+   },
+   "materials": "paper and pencil | a dial with two paper hands",
+   "setup": "write these times in a row, one minute apart: {s}",
+   "ask": "say: somebody counted minutes like this | ask: is it right? show it with the hands | then: why do the minutes not go on to 99? where does the full hour go? | answer: {a}; {w}",
+   "watch": [
+    {
+     "see": "{v}",
+     "means": "{x}",
+     "next": "{y}"
+    },
+    {
+     "see": "says there is a new hour after 59",
+     "means": "may see that 60 minutes are packed into one hour",
+     "next": "ask: where else do we pack things: pennies, inches, days?"
+    },
+    {
+     "see": "knows clocks that show 13:00",
+     "means": "right for a clock with 24 hours",
+     "next": "ask: what does our clock show then?"
+    },
+    {
+     "see": "changes the minutes but not the hour",
+     "means": "may look at one part only",
+     "next": "ask: what did the short hand do?"
+    }
+   ],
+   "safety": "small paper hands: choking risk for a child under 3 or one who mouths things"
+  }
+ ],
+ "left_out": {
+  "reading both hands to the minute": "telling-time-minute-3rd",
+  "minutes to the hour": "time-to-the-minute",
+  "longer stretches of time": "elapsed-time-4th-grade"
+ },
+ "sources": [
+  "https://jnc.psychopen.eu/article/view/94"
+ ]
+}

@@ -1,0 +1,158 @@
+{
+ "title": "Nouns you can count and nouns you cannot",
+ "intro": "Your child is learning that some nouns take a number, such as chairs, and others do not in school English, such as furniture and homework. It is a habit of the language and not a fact about the thing.",
+ "errors": {
+  "small-means-uncounted": {
+   "means": "Your child may think that what is tiny or cannot be touched cannot be counted.",
+   "next": "Put two in front and say it aloud."
+  },
+  "goes-by-the-things": {
+   "means": "Your child is right that coins and bags can be counted. The word does not work that way.",
+   "next": "Try it aloud: \"Two furnitures? Two chairs?\""
+  },
+  "wrong-group": {
+   "means": "Your child may be guessing, or the groups may not be clear yet.",
+   "next": "Do two together and say the reason aloud each time."
+  },
+  "many-with-the-uncounted": {
+   "means": "Your child may be thinking of the pieces.",
+   "next": "Ask, \"How much or how many?\""
+  },
+  "much-with-the-counted": {
+   "means": "Your child may not have the pair yet.",
+   "next": "Ask, \"How many coins? How much money?\""
+  },
+  "leaves-out-the-piece": {
+   "means": "Your child may come from a language that puts the number right in front.",
+   "next": "Add a word for one piece: two pieces of luggage."
+  },
+  "loses-the-meaning": {
+   "means": "Your child may not see what the ending changes.",
+   "next": "Draw both."
+  }
+ },
+ "tasks": {
+  "can-you-put-two": {
+   "title": "Can you put two?",
+   "about": "This checks whether your child can tell nouns that take a number from nouns that do not."
+  },
+  "much-many-and-more": {
+   "title": "Much, many and more",
+   "about": "This checks whether your child can choose the words that go with each kind of noun."
+  },
+  "kitchen-orders": {
+   "title": "Kitchen orders",
+   "materials": "You need nothing.",
+   "setup": "Stand in front of {where}.",
+   "say": "Say, \"Ask me for eight things, one after the other. Start with how many or how much.\" For each how much, your child finds a word for one piece or one helping. For example: {ex}. Last, your child invents a word for one piece of rain, of noise and of luck.",
+   "watch": [
+    {
+     "see": "Switches between many and much without a slip.",
+     "means": "Your child may have the pair in the ear.",
+     "next": "Try hair, bread and light. They do both."
+    },
+    {
+     "see": "Uses how many for all.",
+     "means": "Your child may be thinking of the things and not of the word.",
+     "next": "Say, \"Two rices? Two eggs? What do you hear?\""
+    },
+    {
+     "see": "Asks for two breads or two waters.",
+     "means": "People say so for two kinds or two glasses. That is not a slip.",
+     "next": "Ask, \"Two what of bread?\""
+    },
+    {
+     "see": "Invents a fine word, such as a crumb of luck.",
+     "means": "That is how poets make them.",
+     "next": "Write it down."
+    }
+   ]
+  },
+  "draw-the-difference": {
+   "title": "Draw the difference",
+   "materials": "Paper and a pencil.",
+   "setup": "Write both sentences: {a}. {b}.",
+   "say": "Say, \"Draw one picture for each.\" A fair answer: {n}. Ask, \"Which small word or ending made the difference?\" Your child finds another word that does this: light, iron, room, time or work.",
+   "watch": [
+    {
+     "see": "Draws two clearly different things.",
+     "means": "Your child may see that the form carries meaning.",
+     "next": "Your child makes a riddle of it for somebody."
+    },
+    {
+     "see": "Draws the same thing twice.",
+     "means": "Your child may be reading past the small word.",
+     "next": "Read both aloud and lean on the small word."
+    },
+    {
+     "see": "Finds a word that switches but means nearly the same, such as cake and a cake.",
+     "means": "That is right: a part of it, or a whole one.",
+     "next": "Draw that too."
+    },
+    {
+     "see": "Asks for a rule.",
+     "means": "There is none for all words. You learn them one by one.",
+     "next": "Look one up in a dictionary for learners. It often marks C or U."
+    }
+   ]
+  },
+  "two-furnitures": {
+   "title": "Two furnitures",
+   "materials": "You need nothing.",
+   "setup": "Say, \"Somebody who is learning English says: {said}.\"",
+   "say": "Ask, \"Did you understand it? What did the speaker get right?\" Then ask, \"How would a school book say it?\" Answer: {m}. A likely reason: {why}. Ask, \"How would you tell that person, so that they are glad that you did?\" If your family speaks another language, ask, \"Which words can be counted there, and not here?\"",
+   "watch": [
+    {
+     "see": "Says what was right first.",
+     "means": "Your child sees the thought behind the form.",
+     "next": "Play it out: one learns, and one helps."
+    },
+    {
+     "see": "Says that it is silly or wrong.",
+     "means": "Your child has a good ear for school English.",
+     "next": "Ask, \"How many beds are there? So what is silly?\""
+    },
+    {
+     "see": "Would say it back in the school form and go on.",
+     "means": "That is a kind way that many people like.",
+     "next": "Ask, \"When is it better to say nothing?\""
+    },
+    {
+     "see": "Speaks the other language and corrects your reason.",
+     "means": "Trust that. Your child knows it better.",
+     "next": "Collect more words together."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "two": "In school English, can you put the number two right in front of this word? Add an s if you need it. Tap one. Then tap the check mark.",
+  "two.c": "You can say one, two, three, and it has a form for many.",
+  "two.n": "School English does not put a number right in front of it. Ask how much.",
+  "two.stuff": "The things in it can be counted, but the word cannot. It takes no number and no s, so ask how much.",
+  "fit.money": "What goes in the gap? Tap one. Then tap the check mark.",
+  "fit.money.why": "Money takes no number, so ask how much.",
+  "fit.coins": "What goes in the gap? Tap one. Then tap the check mark.",
+  "fit.coins.why": "Coins can be counted, so ask how many.",
+  "fit.old": "What goes in the gap? Tap one. Then tap the check mark.",
+  "fit.old.why": "However many chairs there are, furniture goes with is.",
+  "fit.advice": "What goes in the gap? Tap one. Then tap the check mark.",
+  "fit.advice.why": "Advice takes no number and no s. Some fits.",
+  "fit.bags": "Which one is right in school English? Tap one. Then tap the check mark.",
+  "fit.bags.why": "Luggage takes no number, so count the pieces.",
+  "fit.drink": "What do you take? Tap one. Then tap the check mark.",
+  "fit.drink.why": "Glass is the stuff a window is made of. A glass is a thing to drink from.",
+  "fit.yard": "Which one tells that? Tap one. Then tap the check mark.",
+  "fit.yard.why": "Chicken without a number is mostly the food. Three chickens are birds.",
+  "fit.trips": "What goes in the gap? Tap one. Then tap the check mark.",
+  "fit.trips.why": "Time that passes takes no number. Three times counts how often.",
+  "fit.cars": "What goes in the gap? Tap one. Then tap the check mark.",
+  "fit.cars.why": "Cars can be counted. Many people say less cars too, and school tests ask for fewer.",
+  "fit.noise": "What goes in the gap? Tap one. Then tap the check mark.",
+  "fit.noise.why": "Here noise means sound in general. It takes no number, so we say less noise.",
+  "fit.milk": "What goes in the gap? Tap one. Then tap the check mark.",
+  "fit.milk.why": "Milk takes no number, so we say a little milk. We say a few cups.",
+  "fit.homework": "What goes in the gap? Tap one. Then tap the check mark.",
+  "fit.homework.why": "Homework takes no number, so we say too much."
+ }
+}

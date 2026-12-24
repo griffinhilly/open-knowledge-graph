@@ -1,0 +1,172 @@
+{
+ "title": "Hundreds, tens and ones",
+ "intro": "Your child is learning that the same digit is worth 4, 40 or 400, depending on its place.",
+ "errors": {
+  "sign-the-other-way": {
+   "means": "Your child may know which is larger and mix up the signs, or may be going by the ones digit.",
+   "next": "First ask, \"Which is larger?\" Then ask, \"Where does the wide end go?\""
+  },
+  "calls-them-equal": {
+   "means": "Your child may have compared only one digit.",
+   "next": "Compare hundreds first, then tens, then ones."
+  },
+  "misses-equal": {
+   "means": "Your child may think that one side must be larger.",
+   "next": "Read both numbers aloud."
+  },
+  "changes-another-place": {
+   "means": "Your child may not be sure which place is meant.",
+   "next": "Say the number as hundreds, tens and ones first."
+  },
+  "forgets-the-next-place": {
+   "means": "Your child may be working with one digit alone.",
+   "next": "Lay it out with hundreds, tens and ones. Ask, \"What happens when there are ten tens?\""
+  },
+  "goes-the-other-way": {
+   "means": "Your child may have missed the word.",
+   "next": "Say in your own words whether it should be larger or smaller."
+  },
+  "stops-at-the-same-first-digit": {
+   "means": "Your child may think that the hundreds must be the same.",
+   "next": "Work out how far each one is: 498 is closer to 500 than 550."
+  },
+  "has-the-digits-in-another-order": {
+   "means": "Your child may not have tried all the orders.",
+   "next": "Write all six numbers and find the distance for each."
+  }
+ },
+ "tasks": {
+  "which-is-more": {
+   "title": "Which is more?",
+   "about": "This checks whether your child compares numbers with three digits."
+  },
+  "one-ten-or-a-hundred-more": {
+   "title": "More or less by one place",
+   "about": "This checks whether your child adds or takes away one, ten or a hundred, also past a full place."
+  },
+  "as-close-as-you-can": {
+   "title": "As close as you can",
+   "about": "This checks whether your child builds the number that lies closest to another."
+  },
+  "hidden-number": {
+   "title": "The hidden number",
+   "materials": "Paper and pencil for two.",
+   "setup": "Write {n} on a slip and hide it. Your child does not see it. In this number no digit comes twice.",
+   "say": "Say, \"I have hidden a number with three different digits. Guess it.\" After each guess say two things: how many of its digits are in your number, and how many of them stand in the right place. For the guess {g} say: {r}. For {g2} say: {r2}. Your child writes each guess with your answer. Now and then ask, \"What do you know for sure now?\" Then change places, and your child hides one.",
+   "watch": [
+    {
+     "see": "Guesses at random and does not use the answers.",
+     "means": "Your child may not see yet what an answer tells.",
+     "next": "Ask, \"Which digits can we cross out?\""
+    },
+    {
+     "see": "Repeats a digit that is ruled out.",
+     "means": "Your child may be losing track.",
+     "next": "Write the digits 0 to 9 and cross out."
+    },
+    {
+     "see": "Moves a digit to another place on purpose.",
+     "means": "Your child may be using the answer about places.",
+     "next": "Ask, \"Why did you move that one?\""
+    },
+    {
+     "see": "Guesses the hundreds first, then the rest.",
+     "means": "That is a plan of your child's own, and it works.",
+     "next": "Ask, \"Could one guess test two things at once?\""
+    }
+   ]
+  },
+  "two-digits-trade-places": {
+   "title": "Two digits trade places",
+   "materials": "Paper and a pencil, and a calculator to check.",
+   "setup": "Write {n}.",
+   "say": "Ask, \"What happens if the {s} trade places? Will the number be larger or smaller?\" Your child guesses how much, then writes the new number and works it out. Ask, \"Why so much? How much was each digit worth before, and how much now?\" Answer: {m}, which is {d} more: {w}. Then try {o}.",
+   "watch": [
+    {
+     "see": "Says it stays the same because the digits are the same.",
+     "means": "Your child may not be going by places.",
+     "next": "Ask, \"Which would you rather have in dollars?\""
+    },
+    {
+     "see": "Says how each digit changed in worth.",
+     "means": "Your child may see place value at work.",
+     "next": "Ask, \"Which trade would change the number most?\""
+    },
+    {
+     "see": "Gives only larger or smaller.",
+     "means": "That is a first step.",
+     "next": "Ask, \"About how much? More than ten? More than a hundred?\""
+    },
+    {
+     "see": "Works it out by taking away.",
+     "means": "That is right.",
+     "next": "Ask, \"Can you see it from the places too?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "step": "Add or take away one, ten or a hundred. What is the new number? Tap one. Then tap the check mark.",
+  "close": "Use all three digits, each one once. Tap one. Then tap the check mark.",
+  "step.n397more10": "What is ten more? Tap one. Then tap the check mark.",
+  "step.n397more10.why": "The place was full with 9, so the next place to the left goes up: 397 + 10 = 407.",
+  "step.n604less10": "What is ten less? Tap one. Then tap the check mark.",
+  "step.n604less10.why": "There was a 0 to take from, so the next place to the left gives one up: 604 − 10 = 594.",
+  "step.n299more1": "What is one more? Tap one. Then tap the check mark.",
+  "step.n299more1.why": "The ones and the tens were full with 9, so both start again at 0 and the hundreds go up: 299 + 1 = 300.",
+  "step.n500less1": "What is one less? Tap one. Then tap the check mark.",
+  "step.n500less1.why": "No ones and no tens to take from, so a hundred is opened: 500 − 1 = 499.",
+  "step.n380more100": "What is one hundred more? Tap one. Then tap the check mark.",
+  "step.n380more100.why": "Only the hundreds digit changes: 480.",
+  "step.n195more10": "What is ten more? Tap one. Then tap the check mark.",
+  "step.n195more10.why": "The place was full with 9, so the next place to the left goes up: 195 + 10 = 205.",
+  "step.n308less10": "What is ten less? Tap one. Then tap the check mark.",
+  "step.n308less10.why": "There was a 0 to take from, so the next place to the left gives one up: 308 − 10 = 298.",
+  "step.n710less100": "What is one hundred less? Tap one. Then tap the check mark.",
+  "step.n710less100.why": "Only the hundreds digit changes: 610.",
+  "step.n469more1": "What is one more? Tap one. Then tap the check mark.",
+  "step.n469more1.why": "The place was full with 9, so the next place to the left goes up: 469 + 1 = 470.",
+  "step.n800less10": "What is ten less? Tap one. Then tap the check mark.",
+  "step.n800less10.why": "There was a 0 to take from, so the next place to the left gives one up: 800 − 10 = 790.",
+  "step.n291more10": "What is ten more? Tap one. Then tap the check mark.",
+  "step.n291more10.why": "The place was full with 9, so the next place to the left goes up: 291 + 10 = 301.",
+  "step.n630less1": "What is one less? Tap one. Then tap the check mark.",
+  "step.n630less1.why": "There was a 0 to take from, so the next place to the left gives one up: 630 − 1 = 629.",
+  "step.n593more10": "What is ten more? Tap one. Then tap the check mark.",
+  "step.n593more10.why": "The place was full with 9, so the next place to the left goes up: 593 + 10 = 603.",
+  "step.n402less10": "What is ten less? Tap one. Then tap the check mark.",
+  "step.n402less10.why": "There was a 0 to take from, so the next place to the left gives one up: 402 − 10 = 392.",
+  "step.n699more1": "What is one more? Tap one. Then tap the check mark.",
+  "step.n699more1.why": "The ones and the tens were full with 9, so both start again at 0 and the hundreds go up: 699 + 1 = 700.",
+  "step.n148more100": "What is one hundred more? Tap one. Then tap the check mark.",
+  "step.n148more100.why": "Only the hundreds digit changes: 248.",
+  "close.d274t500": "Which number is closest to 500? Tap one. Then tap the check mark.",
+  "close.d274t500.why": "472 is only 28 away from 500. The next best, 427, is 73 away.",
+  "close.d381t300": "Which number is closest to 300? Tap one. Then tap the check mark.",
+  "close.d381t300.why": "318 is only 18 away from 300. The next best, 381, is 81 away.",
+  "close.d659t600": "Which number is closest to 600? Tap one. Then tap the check mark.",
+  "close.d659t600.why": "596 is only 4 away from 600. The next best, 569, is 31 away.",
+  "close.d149t400": "Which number is closest to 400? Tap one. Then tap the check mark.",
+  "close.d149t400.why": "419 is only 19 away from 400. The next best, 491, is 91 away.",
+  "close.d728t800": "Which number is closest to 800? Tap one. Then tap the check mark.",
+  "close.d728t800.why": "782 is only 18 away from 800. The next best, 827, is 27 away.",
+  "close.d536t400": "Which number is closest to 400? Tap one. Then tap the check mark.",
+  "close.d536t400.why": "365 is only 35 away from 400. The next best, 356, is 44 away.",
+  "close.d291t200": "Which number is closest to 200? Tap one. Then tap the check mark.",
+  "close.d291t200.why": "192 is only 8 away from 200. The next best, 219, is 19 away.",
+  "close.d486t700": "Which number is closest to 700? Tap one. Then tap the check mark.",
+  "close.d486t700.why": "684 is only 16 away from 700. The next best, 648, is 52 away.",
+  "close.d375t600": "Which number is closest to 600? Tap one. Then tap the check mark.",
+  "close.d375t600.why": "573 is only 27 away from 600. The next best, 537, is 63 away.",
+  "close.d168t200": "Which number is closest to 200? Tap one. Then tap the check mark.",
+  "close.d168t200.why": "186 is only 14 away from 200. The next best, 168, is 32 away.",
+  "close.d925t900": "Which number is closest to 900? Tap one. Then tap the check mark.",
+  "close.d925t900.why": "925 is only 25 away from 900. The next best, 952, is 52 away.",
+  "close.d437t400": "Which number is closest to 400? Tap one. Then tap the check mark.",
+  "close.d437t400.why": "374 is only 26 away from 400. The next best, 437, is 37 away.",
+  "close.d852t500": "Which number is closest to 500? Tap one. Then tap the check mark.",
+  "close.d852t500.why": "528 is only 28 away from 500. The next best, 582, is 82 away.",
+  "close.d173t700": "Which number is closest to 700? Tap one. Then tap the check mark.",
+  "close.d173t700.why": "713 is only 13 away from 700. The next best, 731, is 31 away."
+ }
+}

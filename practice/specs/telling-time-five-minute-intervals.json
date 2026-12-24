@@ -1,0 +1,704 @@
+{
+ "topic": "telling-time-five-minute-intervals",
+ "understand": {
+  "both": "the two hands belong together: while the long hand goes round once, the short one creeps to the next number",
+  "five": "from one number to the next the long hand needs 5 minutes",
+  "passed": "the hour is the number that the short hand has passed last",
+  "steps": "how much time has gone by is counted in steps between the numbers, not in numbers"
+ },
+ "can": {
+  "set": {
+   "claim": "produce",
+   "does": "knows where both hands go for a given time"
+  },
+  "move": {
+   "claim": "produce",
+   "does": "counts the minutes while the long hand moves"
+  },
+  "fits": {
+   "claim": "explain",
+   "does": "tells whether the two hands can belong together"
+  },
+  "make": {
+   "claim": "transfer",
+   "does": "sets a paper clock and checks a partner"
+  },
+  "wait": {
+   "claim": "transfer",
+   "does": "finds out how many fives are left until something starts"
+  }
+ },
+ "errors": {
+  "swaps-the-hands": {
+   "looks": "swaps the long hand and the short hand",
+   "suggests": "may not know yet which hand is which",
+   "next": "say: short for hours, long for minutes; then try again"
+  },
+  "sets-the-wrong-hour": {
+   "looks": "the short hand is one hour off",
+   "suggests": "may take the nearest number, or the hour that is coming",
+   "next": "say: the hour has begun, so the short hand has passed that number"
+  },
+  "one-step-too-few": {
+   "looks": "one step too few",
+   "suggests": "may lose a step on the way",
+   "next": "draw a hop from each number to the next, then count the hops"
+  },
+  "counts-numbers-not-minutes": {
+   "looks": "counts the numbers, not the minutes",
+   "suggests": "may read each number as one minute",
+   "next": "count by fives, a finger moving with the hand"
+  },
+  "reads-the-end-only": {
+   "looks": "reads the minutes where the hand ends",
+   "suggests": "may answer: what time is it now?",
+   "next": "ask: where did it start?"
+  },
+  "counts-the-start-too": {
+   "looks": "counts one step too many",
+   "suggests": "may count the number where the hand starts",
+   "next": "say nothing at the start, then 5 at the next number"
+  },
+  "wants-the-short-hand-on-a-number": {
+   "looks": "says that a right clock cannot be",
+   "suggests": "may think that the short hand always points right at a number",
+   "next": "watch a real clock for an hour: look at the short hand every now and then"
+  },
+  "thinks-it-is-never-right-at-a-number": {
+   "looks": "says that the short hand cannot point right at a number",
+   "suggests": "may think that it always stands between two numbers",
+   "next": "ask: what time is it when the long hand is at the 12?"
+  },
+  "looks-at-the-long-hand-only": {
+   "looks": "does not see that the short hand is in the wrong place",
+   "suggests": "may think that the short hand jumps at the full hour",
+   "next": "ask: how far round is the long hand? how far has the short one gone to the next number?"
+  }
+ },
+ "lines": {
+  "can": "Can a clock look like this?",
+  "can.yes": "the two hands tell the same time",
+  "can.no": "the short hand moves all the time, from one number to the next in an hour; here it is not where the long hand says",
+  "set.s4x7": "How do you set the hands?",
+  "set.s4x7.why": "count by fives to 35: the long hand is at the 7; the short hand has passed the 4 and is on the way to the 5",
+  "set.s2x1": "How do you set the hands?",
+  "set.s2x1.why": "count by fives to 5: the long hand is at the 1; the short hand has passed the 2 and is on the way to the 3",
+  "set.s9x11": "How do you set the hands?",
+  "set.s9x11.why": "count by fives to 55: the long hand is at the 11; the short hand has passed the 9 and is on the way to the 10",
+  "set.s6x9": "How do you set the hands?",
+  "set.s6x9.why": "count by fives to 45: the long hand is at the 9; the short hand has passed the 6 and is on the way to the 7",
+  "set.s11x4": "How do you set the hands?",
+  "set.s11x4.why": "count by fives to 20: the long hand is at the 4; the short hand has passed the 11 and is on the way to the 12",
+  "set.s1x8": "How do you set the hands?",
+  "set.s1x8.why": "count by fives to 40: the long hand is at the 8; the short hand has passed the 1 and is on the way to the 2",
+  "set.s7x3": "How do you set the hands?",
+  "set.s7x3.why": "count by fives to 15: the long hand is at the 3; the short hand has passed the 7 and is on the way to the 8",
+  "set.s3x10": "How do you set the hands?",
+  "set.s3x10.why": "count by fives to 50: the long hand is at the 10; the short hand has passed the 3 and is on the way to the 4",
+  "set.s10x5": "How do you set the hands?",
+  "set.s10x5.why": "count by fives to 25: the long hand is at the 5; the short hand has passed the 10 and is on the way to the 11",
+  "set.s5x1": "How do you set the hands?",
+  "set.s5x1.why": "count by fives to 5: the long hand is at the 1; the short hand has passed the 5 and is on the way to the 6",
+  "set.s8x4": "How do you set the hands?",
+  "set.s8x4.why": "count by fives to 20: the long hand is at the 4; the short hand has passed the 8 and is on the way to the 9",
+  "set.s12x7": "How do you set the hands?",
+  "set.s12x7.why": "count by fives to 35: the long hand is at the 7; the short hand has passed the 12 and is on the way to the 1",
+  "move.m4x7": "How many minutes have gone by?",
+  "move.m4x7.why": "from one number to the next is 5 minutes; 3 steps of 5 make 15",
+  "move.m1x3": "How many minutes have gone by?",
+  "move.m1x3.why": "from one number to the next is 5 minutes; 2 steps of 5 make 10",
+  "move.m12x5": "How many minutes have gone by?",
+  "move.m12x5.why": "from one number to the next is 5 minutes; 5 steps of 5 make 25",
+  "move.m2x8": "How many minutes have gone by?",
+  "move.m2x8.why": "from one number to the next is 5 minutes; 6 steps of 5 make 30",
+  "move.m6x10": "How many minutes have gone by?",
+  "move.m6x10.why": "from one number to the next is 5 minutes; 4 steps of 5 make 20",
+  "move.m12x9": "How many minutes have gone by?",
+  "move.m12x9.why": "from one number to the next is 5 minutes; 9 steps of 5 make 45",
+  "move.m3x4": "How many minutes have gone by?",
+  "move.m3x4.why": "from one number to the next is 5 minutes; 1 step of 5 makes 5",
+  "move.m7x9": "How many minutes have gone by?",
+  "move.m7x9.why": "from one number to the next is 5 minutes; 2 steps of 5 make 10",
+  "move.m8x12": "How many minutes have gone by?",
+  "move.m8x12.why": "from one number to the next is 5 minutes; 4 steps of 5 make 20",
+  "move.m5x11": "How many minutes have gone by?",
+  "move.m5x11.why": "from one number to the next is 5 minutes; 6 steps of 5 make 30",
+  "move.m1x7": "How many minutes have gone by?",
+  "move.m1x7.why": "from one number to the next is 5 minutes; 6 steps of 5 make 30",
+  "move.m9x11": "How many minutes have gone by?",
+  "move.m9x11.why": "from one number to the next is 5 minutes; 2 steps of 5 make 10"
+ },
+ "tasks": [
+  {
+   "id": "where-do-the-hands-go",
+   "can": "set",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "askAbout",
+   "params": {
+    "ask": "set",
+    "items": [
+     {
+      "id": "s4x7",
+      "show": "4:35",
+      "a": "long hand at the 7, short hand between the 4 and the 5",
+      "no": {
+       "long hand at the 7, short hand between the 5 and the 6": "sets-the-wrong-hour",
+       "long hand between the 5 and the 6, short hand at the 7": "swaps-the-hands"
+      }
+     },
+     {
+      "id": "s2x1",
+      "show": "2:05",
+      "a": "long hand at the 1, short hand just past the 2",
+      "no": {
+       "long hand at the 1, short hand just past the 1": "sets-the-wrong-hour",
+       "long hand just past the 2, short hand at the 1": "swaps-the-hands"
+      }
+     },
+     {
+      "id": "s9x11",
+      "show": "9:55",
+      "a": "long hand at the 11, short hand almost at the 10",
+      "no": {
+       "long hand at the 11, short hand almost at the 11": "sets-the-wrong-hour",
+       "long hand almost at the 11, short hand at the 11": "swaps-the-hands"
+      }
+     },
+     {
+      "id": "s6x9",
+      "show": "6:45",
+      "a": "long hand at the 9, short hand between the 6 and the 7",
+      "no": {
+       "long hand at the 9, short hand between the 7 and the 8": "sets-the-wrong-hour",
+       "long hand between the 6 and the 7, short hand at the 9": "swaps-the-hands"
+      }
+     },
+     {
+      "id": "s11x4",
+      "show": "11:20",
+      "a": "long hand at the 4, short hand between the 11 and the 12",
+      "no": {
+       "long hand at the 4, short hand between the 10 and the 11": "sets-the-wrong-hour",
+       "long hand between the 10 and the 11, short hand at the 4": "swaps-the-hands"
+      }
+     },
+     {
+      "id": "s1x8",
+      "show": "1:40",
+      "a": "long hand at the 8, short hand between the 1 and the 2",
+      "no": {
+       "long hand at the 8, short hand between the 2 and the 3": "sets-the-wrong-hour",
+       "long hand between the 1 and the 2, short hand at the 8": "swaps-the-hands"
+      }
+     },
+     {
+      "id": "s7x3",
+      "show": "7:15",
+      "a": "long hand at the 3, short hand between the 7 and the 8",
+      "no": {
+       "long hand at the 3, short hand between the 6 and the 7": "sets-the-wrong-hour",
+       "long hand between the 6 and the 7, short hand at the 3": "swaps-the-hands"
+      }
+     },
+     {
+      "id": "s3x10",
+      "show": "3:50",
+      "a": "long hand at the 10, short hand almost at the 4",
+      "no": {
+       "long hand at the 10, short hand almost at the 5": "sets-the-wrong-hour",
+       "long hand almost at the 4, short hand at the 10": "swaps-the-hands"
+      }
+     },
+     {
+      "id": "s10x5",
+      "show": "10:25",
+      "a": "long hand at the 5, short hand between the 10 and the 11",
+      "no": {
+       "long hand at the 5, short hand between the 9 and the 10": "sets-the-wrong-hour",
+       "long hand between the 9 and the 10, short hand at the 5": "swaps-the-hands"
+      }
+     },
+     {
+      "id": "s5x1",
+      "show": "5:05",
+      "a": "long hand at the 1, short hand just past the 5",
+      "no": {
+       "long hand at the 1, short hand just past the 4": "sets-the-wrong-hour",
+       "long hand just past the 5, short hand at the 1": "swaps-the-hands"
+      }
+     },
+     {
+      "id": "s8x4",
+      "show": "8:20",
+      "a": "long hand at the 4, short hand between the 8 and the 9",
+      "no": {
+       "long hand at the 4, short hand between the 7 and the 8": "sets-the-wrong-hour",
+       "long hand between the 7 and the 8, short hand at the 4": "swaps-the-hands"
+      }
+     },
+     {
+      "id": "s12x7",
+      "show": "12:35",
+      "a": "long hand at the 7, short hand between the 12 and the 1",
+      "no": {
+       "long hand at the 7, short hand between the 1 and the 2": "sets-the-wrong-hour",
+       "long hand between the 12 and the 1, short hand at the 7": "swaps-the-hands"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "the-long-hand-moves-on",
+   "can": "move",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "move",
+    "items": [
+     {
+      "id": "m4x7",
+      "show": "The long hand moves from the 4 to the 7.",
+      "a": "15 minutes",
+      "no": {
+       "35 minutes": "reads-the-end-only",
+       "20 minutes": "counts-the-start-too"
+      }
+     },
+     {
+      "id": "m1x3",
+      "show": "The long hand moves from the 1 to the 3.",
+      "a": "10 minutes",
+      "no": {
+       "2 minutes": "counts-numbers-not-minutes",
+       "15 minutes": "reads-the-end-only"
+      }
+     },
+     {
+      "id": "m12x5",
+      "show": "The long hand moves from the 12 to the 5.",
+      "a": "25 minutes",
+      "no": {
+       "5 minutes": "counts-numbers-not-minutes",
+       "20 minutes": "one-step-too-few"
+      }
+     },
+     {
+      "id": "m2x8",
+      "show": "The long hand moves from the 2 to the 8.",
+      "a": "30 minutes",
+      "no": {
+       "40 minutes": "reads-the-end-only",
+       "35 minutes": "counts-the-start-too"
+      }
+     },
+     {
+      "id": "m6x10",
+      "show": "The long hand moves from the 6 to the 10.",
+      "a": "20 minutes",
+      "no": {
+       "4 minutes": "counts-numbers-not-minutes",
+       "50 minutes": "reads-the-end-only"
+      }
+     },
+     {
+      "id": "m12x9",
+      "show": "The long hand moves from the 12 to the 9.",
+      "a": "45 minutes",
+      "no": {
+       "9 minutes": "counts-numbers-not-minutes",
+       "40 minutes": "one-step-too-few"
+      }
+     },
+     {
+      "id": "m3x4",
+      "show": "The long hand moves from the 3 to the 4.",
+      "a": "5 minutes",
+      "no": {
+       "20 minutes": "reads-the-end-only",
+       "10 minutes": "counts-the-start-too"
+      }
+     },
+     {
+      "id": "m7x9",
+      "show": "The long hand moves from the 7 to the 9.",
+      "a": "10 minutes",
+      "no": {
+       "2 minutes": "counts-numbers-not-minutes",
+       "45 minutes": "reads-the-end-only"
+      }
+     },
+     {
+      "id": "m8x12",
+      "show": "The long hand moves from the 8 to the 12.",
+      "a": "20 minutes",
+      "no": {
+       "4 minutes": "counts-numbers-not-minutes",
+       "15 minutes": "one-step-too-few"
+      }
+     },
+     {
+      "id": "m5x11",
+      "show": "The long hand moves from the 5 to the 11.",
+      "a": "30 minutes",
+      "no": {
+       "55 minutes": "reads-the-end-only",
+       "35 minutes": "counts-the-start-too"
+      }
+     },
+     {
+      "id": "m1x7",
+      "show": "The long hand moves from the 1 to the 7.",
+      "a": "30 minutes",
+      "no": {
+       "6 minutes": "counts-numbers-not-minutes",
+       "35 minutes": "reads-the-end-only"
+      }
+     },
+     {
+      "id": "m9x11",
+      "show": "The long hand moves from the 9 to the 11.",
+      "a": "10 minutes",
+      "no": {
+       "2 minutes": "counts-numbers-not-minutes",
+       "5 minutes": "one-step-too-few"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "can-that-be",
+   "can": "fits",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "can",
+    "groups": {
+     "yes": "yes, that can be",
+     "no": "no, the hands do not fit"
+    },
+    "items": [
+     {
+      "t": "The long hand is at the 6. The short hand is halfway from the 3 to the 4.",
+      "g": "yes",
+      "e": {
+       "no": "wants-the-short-hand-on-a-number"
+      }
+     },
+     {
+      "t": "The long hand is at the 11. The short hand is almost at the 9.",
+      "g": "yes",
+      "e": {
+       "no": "wants-the-short-hand-on-a-number"
+      }
+     },
+     {
+      "t": "The long hand is at the 1. The short hand is just past the 5.",
+      "g": "yes",
+      "e": {
+       "no": "wants-the-short-hand-on-a-number"
+      }
+     },
+     {
+      "t": "The long hand is at the 6. The short hand is halfway from the 12 to the 1.",
+      "g": "yes",
+      "e": {
+       "no": "wants-the-short-hand-on-a-number"
+      }
+     },
+     {
+      "t": "The long hand is at the 10. The short hand is almost at the 3.",
+      "g": "yes",
+      "e": {
+       "no": "wants-the-short-hand-on-a-number"
+      }
+     },
+     {
+      "t": "The long hand is at the 12. The short hand points right at the 7.",
+      "g": "yes",
+      "e": {
+       "no": "thinks-it-is-never-right-at-a-number"
+      }
+     },
+     {
+      "t": "The long hand is at the 12. The short hand points right at the 11.",
+      "g": "yes",
+      "e": {
+       "no": "thinks-it-is-never-right-at-a-number"
+      }
+     },
+     {
+      "t": "The long hand is at the 2. The short hand is just past the 10.",
+      "g": "yes",
+      "e": {
+       "no": "wants-the-short-hand-on-a-number"
+      }
+     },
+     {
+      "t": "The long hand is at the 11. The short hand is almost at the 5.",
+      "g": "yes",
+      "e": {
+       "no": "wants-the-short-hand-on-a-number"
+      }
+     },
+     {
+      "t": "The long hand is at the 6. The short hand is halfway from the 9 to the 10.",
+      "g": "yes",
+      "e": {
+       "no": "wants-the-short-hand-on-a-number"
+      }
+     },
+     {
+      "t": "The long hand is at the 10. The short hand is almost at the 2.",
+      "g": "yes",
+      "e": {
+       "no": "wants-the-short-hand-on-a-number"
+      }
+     },
+     {
+      "t": "The long hand is at the 1. The short hand is just past the 6.",
+      "g": "yes",
+      "e": {
+       "no": "wants-the-short-hand-on-a-number"
+      }
+     },
+     {
+      "t": "The long hand is at the 6. The short hand points right at the 3.",
+      "g": "no",
+      "e": {
+       "yes": "looks-at-the-long-hand-only"
+      }
+     },
+     {
+      "t": "The long hand is at the 6. The short hand points right at the 8.",
+      "g": "no",
+      "e": {
+       "yes": "looks-at-the-long-hand-only"
+      }
+     },
+     {
+      "t": "The long hand is at the 1. The short hand is almost at the 5.",
+      "g": "no",
+      "e": {
+       "yes": "looks-at-the-long-hand-only"
+      }
+     },
+     {
+      "t": "The long hand is at the 11. The short hand is just past the 9.",
+      "g": "no",
+      "e": {
+       "yes": "looks-at-the-long-hand-only"
+      }
+     },
+     {
+      "t": "The long hand is at the 12. The short hand is halfway from the 2 to the 3.",
+      "g": "no",
+      "e": {
+       "yes": "looks-at-the-long-hand-only"
+      }
+     },
+     {
+      "t": "The long hand is at the 10. The short hand is just past the 6.",
+      "g": "no",
+      "e": {
+       "yes": "looks-at-the-long-hand-only"
+      }
+     },
+     {
+      "t": "The long hand is at the 10. The short hand points right at the 10.",
+      "g": "no",
+      "e": {
+       "yes": "looks-at-the-long-hand-only"
+      }
+     },
+     {
+      "t": "The long hand is at the 2. The short hand is almost at the 7.",
+      "g": "no",
+      "e": {
+       "yes": "looks-at-the-long-hand-only"
+      }
+     },
+     {
+      "t": "The long hand is at the 1. The short hand is halfway from the 11 to the 12.",
+      "g": "no",
+      "e": {
+       "yes": "looks-at-the-long-hand-only"
+      }
+     },
+     {
+      "t": "The long hand is at the 6. The short hand is just past the 4.",
+      "g": "no",
+      "e": {
+       "yes": "looks-at-the-long-hand-only"
+      }
+     },
+     {
+      "t": "The long hand is at the 6. The short hand is almost at the 2.",
+      "g": "no",
+      "e": {
+       "yes": "looks-at-the-long-hand-only"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "two-loose-hands",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "3:35",
+      "p": "a bit more than halfway from the 3 to the 4",
+      "l": "the 7",
+      "nx": "3:40",
+      "nl": "the 8"
+     },
+     {
+      "a": "8:50",
+      "p": "almost at the 9",
+      "l": "the 10",
+      "nx": "8:55",
+      "nl": "the 11"
+     },
+     {
+      "a": "6:15",
+      "p": "a quarter of the way from the 6 to the 7",
+      "l": "the 3",
+      "nx": "6:20",
+      "nl": "the 4"
+     },
+     {
+      "a": "11:05",
+      "p": "just past the 11",
+      "l": "the 1",
+      "nx": "11:10",
+      "nl": "the 2"
+     }
+    ]
+   },
+   "materials": "a circle of paper with the numbers 1 to 12 | a long and a short strip of paper as hands, not fixed | a real clock with hands to compare, if you have one | blunt scissors",
+   "setup": "lay the two hands beside the circle",
+   "ask": "say: show me {a} | ask: where exactly is the short hand? why not right on a number? | then change places: child names a time, you set the hands and make one slip; can your child find it? | then: move on by 5 minutes; what has to move, and how far? | answer: long hand at {l}; short hand {p} | 5 minutes on: {nx}, long hand at {nl}, short hand a tiny bit further",
+   "watch": [
+    {
+     "see": "moves the short hand a little too",
+     "means": "may see that both hands belong together",
+     "next": "ask: where will it be when the long hand is back at the 12?"
+    },
+    {
+     "see": "puts the short hand right on the hour",
+     "means": "may think that it stands still until the next hour",
+     "next": "look at a real clock at half past"
+    },
+    {
+     "see": "sets the long hand first",
+     "means": "any order is fine",
+     "next": "ask: which one tells you more if you have only one?"
+    },
+    {
+     "see": "takes the short strip for minutes",
+     "means": "may mix up the hands",
+     "next": "write h on the short one and min on the long one"
+    }
+   ],
+   "safety": "blunt scissors, used sitting down | paper strips: small pieces: choking risk for a child under 3 or one who mouths things; count them out and back in"
+  },
+  {
+   "id": "how-many-fives-to-wait",
+   "can": "wait",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "4:20",
+      "e": "4:45",
+      "w": "a film begins",
+      "s": 5,
+      "m": 25
+     },
+     {
+      "n": "7:35",
+      "e": "7:55",
+      "w": "the bus comes",
+      "s": 4,
+      "m": 20
+     },
+     {
+      "n": "2:50",
+      "e": "3:10",
+      "w": "a friend rings the bell",
+      "s": 4,
+      "m": 20
+     },
+     {
+      "n": "9:40",
+      "e": "10:05",
+      "w": "the shop opens",
+      "s": 5,
+      "m": 25
+     }
+    ]
+   },
+   "materials": "a drawn clock face with the numbers 1 to 12 | pencil",
+   "setup": "say: it is {n}; at {e} {w}",
+   "ask": "ask: how many steps of five minutes until then? how many minutes is that? | child shows it on the clock face, one hop for each five | ask: what could you do in that time? | then take a time from your own day, a clock beside you | answer: {s} steps, {m} minutes",
+   "watch": [
+    {
+     "see": "hops from number to number and counts by fives",
+     "means": "may see the steps between the numbers",
+     "next": "ask: can you do it without the drawing?"
+    },
+    {
+     "see": "counts the number where the hand starts",
+     "means": "one step too many",
+     "next": "say: a hop ends on the next number"
+    },
+    {
+     "see": "stops at the 12, not sure how to go on",
+     "means": "the new hour is the hard place",
+     "next": "say: at the 12 the next hour begins; hop on"
+    },
+    {
+     "see": "takes the end time minus the start time as plain numbers",
+     "means": "works only inside one hour",
+     "next": "check it on the drawn clock"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "reading a drawn clock and typing the time, ten to and ten past": "telling-time-5-minute-intervals-2nd",
+  "hands between two numbers": "telling-time-to-5-minutes",
+  "longer times": "elapsed-time"
+ },
+ "sources": [
+  "https://jnc.psychopen.eu/index.php/jnc/article/view/5793",
+  "https://etheses.durham.ac.uk/id/eprint/6561 (abstract page)"
+ ]
+}

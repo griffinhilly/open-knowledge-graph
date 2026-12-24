@@ -1,0 +1,615 @@
+{
+ "topic": "partition-shapes-equal-parts",
+ "understand": {
+  "same": "equal parts cover the same amount; they may have different shapes",
+  "count": "counting parts is not enough: three unequal parts are not thirds",
+  "again": "cutting each part again multiplies: thirds cut in two make sixths",
+  "small": "more equal parts of the same whole means smaller parts"
+ },
+ "can": {
+  "see": {
+   "claim": "recognize",
+   "does": "picks the shape cut into 6, 7 or 8 equal parts"
+  },
+  "judge": {
+   "claim": "explain",
+   "does": "judges from the way it was cut whether the parts are equal"
+  },
+  "again": {
+   "claim": "produce",
+   "does": "names the piece when parts are cut again"
+  },
+  "clock": {
+   "claim": "transfer",
+   "does": "cuts a circle into equal parts with the help of clock marks"
+  },
+  "fold": {
+   "claim": "transfer",
+   "does": "plans folds for sixths, eighths and more"
+  }
+ },
+ "errors": {
+  "miscounts-the-parts": {
+   "looks": "takes the shape with one part too few",
+   "suggests": "may have gone too fast",
+   "next": "touch each part and count"
+  },
+  "counts-the-parts-only": {
+   "looks": "says that the parts are equal, though they are not",
+   "suggests": "may count parts, or look at the spaces between the lines",
+   "next": "draw it, cut it out, lay the parts on each other"
+  },
+  "counts-the-cuts": {
+   "looks": "takes the shape with one part too many",
+   "suggests": "may count the cuts, not the parts",
+   "next": "touch each part and count"
+  },
+  "goes-by-the-look": {
+   "looks": "says that parts of a different look cannot be equal",
+   "suggests": "may take equal for same shape",
+   "next": "cut one part up and lay it on the other"
+  },
+  "one-part-too-many": {
+   "looks": "gives a piece that is too small",
+   "suggests": "may count one part or one piece too many",
+   "next": "draw it and count the pieces in one part"
+  },
+  "names-it-by-the-last-cut": {
+   "looks": "halves cut into 3 give 1/3",
+   "suggests": "may forget the first cut; the name fits a piece of one part, not of the whole bar",
+   "next": "ask: how many of these fill the whole bar?"
+  },
+  "counts-the-pieces": {
+   "looks": "counts the pieces, though they are not equal",
+   "suggests": "may count all the pieces, though they are not equal",
+   "next": "lay the small piece along the whole: how often does it fit?"
+  },
+  "adds-the-two-numbers": {
+   "looks": "halves cut into 3 give 1/5",
+   "suggests": "may add the two numbers",
+   "next": "draw it: how many pieces are in each part, and how many parts?"
+  }
+ },
+ "lines": {
+  "again": "what part of the whole shape is one small piece?",
+  "again.all2x3": "what part of the whole bar is one of the small pieces?",
+  "again.all2x3.why": "2 parts with 3 pieces in each make 6 equal pieces",
+  "again.all2x4": "what part of the whole bar is one of the small pieces?",
+  "again.all2x4.why": "2 parts with 4 pieces in each make 8 equal pieces",
+  "again.all3x2": "what part of the whole bar is one of the small pieces?",
+  "again.all3x2.why": "3 parts with 2 pieces in each make 6 equal pieces",
+  "again.all4x2": "what part of the whole bar is one of the small pieces?",
+  "again.all4x2.why": "4 parts with 2 pieces in each make 8 equal pieces",
+  "again.all3x3": "what part of the whole bar is one of the small pieces?",
+  "again.all3x3.why": "3 parts with 3 pieces in each make 9 equal pieces",
+  "again.all2x5": "what part of the whole bar is one of the small pieces?",
+  "again.all2x5.why": "2 parts with 5 pieces in each make 10 equal pieces",
+  "again.all3x4": "what part of the whole bar is one of the small pieces?",
+  "again.all3x4.why": "3 parts with 4 pieces in each make 12 equal pieces",
+  "again.all2x2": "what part of the whole bar is one of the small pieces?",
+  "again.all2x2.why": "2 parts with 2 pieces in each make 4 equal pieces",
+  "again.one2x2": "what part of the whole bar is one of the small pieces?",
+  "again.one2x2.why": "the pieces are not all equal, so counting them does not help; if every half were cut like this, there would be 2 × 2 = 4",
+  "again.one2x3": "what part of the whole bar is one of the small pieces?",
+  "again.one2x3.why": "the pieces are not all equal, so counting them does not help; if every half were cut like this, there would be 2 × 3 = 6",
+  "again.one2x4": "what part of the whole bar is one of the small pieces?",
+  "again.one2x4.why": "the pieces are not all equal, so counting them does not help; if every half were cut like this, there would be 2 × 4 = 8",
+  "again.one3x2": "what part of the whole bar is one of the small pieces?",
+  "again.one3x2.why": "the pieces are not all equal, so counting them does not help; if every third were cut like this, there would be 3 × 2 = 6",
+  "again.one4x2": "what part of the whole bar is one of the small pieces?",
+  "again.one4x2.why": "the pieces are not all equal, so counting them does not help; if every fourth were cut like this, there would be 4 × 2 = 8",
+  "again.one3x3": "what part of the whole bar is one of the small pieces?",
+  "again.one3x3.why": "the pieces are not all equal, so counting them does not help; if every third were cut like this, there would be 3 × 3 = 9",
+  "again.one4x3": "what part of the whole bar is one of the small pieces?",
+  "again.one4x3.why": "the pieces are not all equal, so counting them does not help; if every fourth were cut like this, there would be 4 × 3 = 12",
+  "again.one2x6": "what part of the whole bar is one of the small pieces?",
+  "again.one2x6.why": "the pieces are not all equal, so counting them does not help; if every half were cut like this, there would be 2 × 6 = 12",
+  "cut.w0": "four triangles, all alike",
+  "cut.w1": "the triangles look different in pairs, but each covers a fourth; cut each in half, from the crossing point to the middle of its outer edge, and all eight bits fit on each other",
+  "cut.w2": "four strips of the same width and height",
+  "cut.w3": "two triangles that fit on each other",
+  "cut.w4": "four parts that fit on each other",
+  "cut.w5": "two halves, each cut into two equal parts; all four are fourths, though strips and squares look different",
+  "cut.w6": "four small rectangles that fit on each other",
+  "cut.w7": "three equal steps around the clock make three equal parts",
+  "cut.w8": "the two parts fit on each other when one is flipped",
+  "cut.w9": "two triangles that fit on each other after half a turn",
+  "cut.w10": "the middle part is larger than the two outer ones",
+  "cut.w11": "the strips are equally high, but the bottom one is far longer",
+  "cut.w12": "three parts: one half and two fourths",
+  "cut.w13": "the right part is the largest",
+  "cut.w14": "one part is half the circle, two are fourths",
+  "cut.w15": "the middle part is as large as the two outer ones together",
+  "cut.w16": "the two inner parts are larger than the two outer ones",
+  "cut.w17": "one part is larger than the other",
+  "cut.w18": "the top is only a fourth of the triangle",
+  "cut.w19": "four parts: one half and three smaller ones",
+  "cut": "do all the parts cover the same amount?"
+ },
+ "tasks": [
+  {
+   "id": "six-seven-or-eight",
+   "can": "see",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "equalCuts",
+   "params": {
+    "parts": [
+     6,
+     8
+    ],
+    "shapes": [
+     "bar",
+     "circle"
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "are-all-parts-equal",
+   "can": "judge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "cut",
+    "groups": {
+     "eq": "yes, all equal",
+     "no": "no, not all equal"
+    },
+    "items": [
+     {
+      "t": "A square, cut both ways from corner to corner",
+      "g": "eq",
+      "w": "w0",
+      "e": {
+       "no": "goes-by-the-look"
+      }
+     },
+     {
+      "t": "A long rectangle, cut both ways from corner to corner",
+      "g": "eq",
+      "w": "w1",
+      "e": {
+       "no": "goes-by-the-look"
+      }
+     },
+     {
+      "t": "A rectangle, cut by 3 upright lines, evenly spaced",
+      "g": "eq",
+      "w": "w2",
+      "e": {
+       "no": "counts-the-parts-only"
+      }
+     },
+     {
+      "t": "A square, cut once from corner to corner",
+      "g": "eq",
+      "w": "w3",
+      "e": {
+       "no": "goes-by-the-look"
+      }
+     },
+     {
+      "t": "A circle, cut twice through the center, squarely",
+      "g": "eq",
+      "w": "w4",
+      "e": {
+       "no": "goes-by-the-look"
+      }
+     },
+     {
+      "t": "A square: one half cut across, the other cut upright",
+      "g": "eq",
+      "w": "w5",
+      "e": {
+       "no": "goes-by-the-look"
+      }
+     },
+     {
+      "t": "A rectangle, cut in the middle both ways",
+      "g": "eq",
+      "w": "w6",
+      "e": {
+       "no": "goes-by-the-look"
+      }
+     },
+     {
+      "t": "A circle, cut from the center at 12, 4 and 8 o’clock",
+      "g": "eq",
+      "w": "w7",
+      "e": {
+       "no": "goes-by-the-look"
+      }
+     },
+     {
+      "t": "A triangle with equal sides, cut from one corner to the middle of the side across",
+      "g": "eq",
+      "w": "w8",
+      "e": {
+       "no": "goes-by-the-look"
+      }
+     },
+     {
+      "t": "A leaning parallelogram, cut once from corner to corner",
+      "g": "eq",
+      "w": "w9",
+      "e": {
+       "no": "goes-by-the-look"
+      }
+     },
+     {
+      "t": "A circle, cut by 2 upright lines, evenly spaced",
+      "g": "no",
+      "w": "w10",
+      "e": {
+       "eq": "counts-the-parts-only"
+      }
+     },
+     {
+      "t": "A triangle with equal sides, cut by 2 level lines, evenly spaced",
+      "g": "no",
+      "w": "w11",
+      "e": {
+       "eq": "counts-the-parts-only"
+      }
+     },
+     {
+      "t": "A square, cut in half, and one half cut in half again",
+      "g": "no",
+      "w": "w12",
+      "e": {
+       "eq": "counts-the-parts-only"
+      }
+     },
+     {
+      "t": "A rectangle, cut by 2 upright lines, both near the left edge",
+      "g": "no",
+      "w": "w13",
+      "e": {
+       "eq": "counts-the-parts-only"
+      }
+     },
+     {
+      "t": "A circle, cut from the center at 12, 3 and 6 o’clock",
+      "g": "no",
+      "w": "w14",
+      "e": {
+       "eq": "counts-the-parts-only"
+      }
+     },
+     {
+      "t": "A square, cut from one corner to the middles of the two sides across",
+      "g": "no",
+      "w": "w15",
+      "e": {
+       "eq": "counts-the-parts-only"
+      }
+     },
+     {
+      "t": "A circle, cut by 3 upright lines, evenly spaced",
+      "g": "no",
+      "w": "w16",
+      "e": {
+       "eq": "counts-the-parts-only"
+      }
+     },
+     {
+      "t": "A rectangle, cut by one slanting line that misses the corners and the middle",
+      "g": "no",
+      "w": "w17",
+      "e": {
+       "eq": "counts-the-parts-only"
+      }
+     },
+     {
+      "t": "A triangle, cut by one level line halfway up",
+      "g": "no",
+      "w": "w18",
+      "e": {
+       "eq": "counts-the-parts-only"
+      }
+     },
+     {
+      "t": "A rectangle, cut in the middle, then one part cut into three",
+      "g": "no",
+      "w": "w19",
+      "e": {
+       "eq": "counts-the-parts-only"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "cut-it-once-more",
+   "can": "again",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "again",
+    "items": [
+     {
+      "id": "all2x3",
+      "show": "A bar is cut into halves. Then every half is cut into 3 equal parts.",
+      "a": "1/6",
+      "no": {
+       "1/5": "adds-the-two-numbers",
+       "1/3": "names-it-by-the-last-cut"
+      }
+     },
+     {
+      "id": "all2x4",
+      "show": "A bar is cut into halves. Then every half is cut into 4 equal parts.",
+      "a": "1/8",
+      "no": {
+       "1/6": "adds-the-two-numbers",
+       "1/10": "one-part-too-many"
+      }
+     },
+     {
+      "id": "all3x2",
+      "show": "A bar is cut into thirds. Then every third is cut into 2 equal parts.",
+      "a": "1/6",
+      "no": {
+       "1/8": "one-part-too-many",
+       "1/9": "one-part-too-many"
+      }
+     },
+     {
+      "id": "all4x2",
+      "show": "A bar is cut into fourths. Then every fourth is cut into 2 equal parts.",
+      "a": "1/8",
+      "no": {
+       "1/6": "adds-the-two-numbers",
+       "1/2": "names-it-by-the-last-cut"
+      }
+     },
+     {
+      "id": "all3x3",
+      "show": "A bar is cut into thirds. Then every third is cut into 3 equal parts.",
+      "a": "1/9",
+      "no": {
+       "1/6": "adds-the-two-numbers",
+       "1/12": "one-part-too-many"
+      }
+     },
+     {
+      "id": "all2x5",
+      "show": "A bar is cut into halves. Then every half is cut into 5 equal parts.",
+      "a": "1/10",
+      "no": {
+       "1/12": "one-part-too-many",
+       "1/15": "one-part-too-many"
+      }
+     },
+     {
+      "id": "all3x4",
+      "show": "A bar is cut into thirds. Then every third is cut into 4 equal parts.",
+      "a": "1/12",
+      "no": {
+       "1/7": "adds-the-two-numbers",
+       "1/4": "names-it-by-the-last-cut"
+      }
+     },
+     {
+      "id": "all2x2",
+      "show": "A bar is cut into halves. Then every half is cut into 2 equal parts.",
+      "a": "1/4",
+      "no": {
+       "1/2": "names-it-by-the-last-cut",
+       "1/6": "one-part-too-many"
+      }
+     },
+     {
+      "id": "one2x2",
+      "show": "A bar is cut into halves. Then only one half is cut into 2 equal parts.",
+      "a": "1/4",
+      "no": {
+       "1/3": "counts-the-pieces",
+       "1/6": "one-part-too-many"
+      }
+     },
+     {
+      "id": "one2x3",
+      "show": "A bar is cut into halves. Then only one half is cut into 3 equal parts.",
+      "a": "1/6",
+      "no": {
+       "1/8": "one-part-too-many",
+       "1/9": "one-part-too-many"
+      }
+     },
+     {
+      "id": "one2x4",
+      "show": "A bar is cut into halves. Then only one half is cut into 4 equal parts.",
+      "a": "1/8",
+      "no": {
+       "1/5": "counts-the-pieces",
+       "1/6": "adds-the-two-numbers"
+      }
+     },
+     {
+      "id": "one3x2",
+      "show": "A bar is cut into thirds. Then only one third is cut into 2 equal parts.",
+      "a": "1/6",
+      "no": {
+       "1/4": "counts-the-pieces",
+       "1/9": "one-part-too-many"
+      }
+     },
+     {
+      "id": "one4x2",
+      "show": "A bar is cut into fourths. Then only one fourth is cut into 2 equal parts.",
+      "a": "1/8",
+      "no": {
+       "1/10": "one-part-too-many",
+       "1/12": "one-part-too-many"
+      }
+     },
+     {
+      "id": "one3x3",
+      "show": "A bar is cut into thirds. Then only one third is cut into 3 equal parts.",
+      "a": "1/9",
+      "no": {
+       "1/5": "counts-the-pieces",
+       "1/6": "adds-the-two-numbers"
+      }
+     },
+     {
+      "id": "one4x3",
+      "show": "A bar is cut into fourths. Then only one fourth is cut into 3 equal parts.",
+      "a": "1/12",
+      "no": {
+       "1/6": "counts-the-pieces",
+       "1/16": "one-part-too-many"
+      }
+     },
+     {
+      "id": "one2x6",
+      "show": "A bar is cut into halves. Then only one half is cut into 6 equal parts.",
+      "a": "1/12",
+      "no": {
+       "1/14": "one-part-too-many",
+       "1/18": "one-part-too-many"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "a-pie-with-clock-marks",
+   "can": "clock",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "3 equal parts",
+      "m": "12, 4 and 8",
+      "n": "one third, 1/3",
+      "k": "four clock steps from one line to the next, since 12 ÷ 3 = 4"
+     },
+     {
+      "p": "4 equal parts",
+      "m": "12, 3, 6 and 9",
+      "n": "one fourth, 1/4",
+      "k": "three clock steps from one line to the next, since 12 ÷ 4 = 3"
+     },
+     {
+      "p": "6 equal parts",
+      "m": "12, 2, 4, 6, 8 and 10",
+      "n": "one sixth, 1/6",
+      "k": "two clock steps from one line to the next, since 12 ÷ 6 = 2"
+     }
+    ]
+   },
+   "materials": "paper | a round plate or lid to trace | pencil | blunt scissors",
+   "setup": "trace a circle and cut it out | fold it in half twice to find the center, open it | write 12, 3, 6 and 9 where the folds end, then the other clock numbers between them, evenly",
+   "ask": "say: draw lines from the center so that the pie has {p} | wait; the clock numbers may help | ask: which numbers did you use, and why? | cut the parts out and lay them on each other | answer: lines to {m}; {k} | ask: what is one part called? answer: {n}",
+   "watch": [
+    {
+     "see": "draws lines straight across the circle, side by side",
+     "means": "works for a bar, not for a circle",
+     "next": "cut it out and compare the middle part with an outer one"
+    },
+    {
+     "see": "draws the lines by eye",
+     "means": "fourths come out well that way, thirds seldom",
+     "next": "ask: how many clock steps is it from one line to the next?"
+    },
+    {
+     "see": "counts the clock steps from one line to the next",
+     "means": "may use twelve equal steps to make equal parts",
+     "next": "ask: could you make 5 equal parts this way? why is that hard?"
+    },
+    {
+     "see": "the parts are a little off",
+     "means": "the clock numbers were not quite even",
+     "next": "ask: is it the plan or the drawing that is off?"
+    }
+   ],
+   "safety": "blunt scissors, used sitting down"
+  },
+  {
+   "id": "plan-the-folds",
+   "can": "fold",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 6,
+      "w": "into thirds, then in half",
+      "o": "or first in half, then into thirds",
+      "c": "3 × 2 = 6",
+      "f": "thirds and halves make 5"
+     },
+     {
+      "n": 8,
+      "w": "in half, in half again, and in half once more",
+      "o": "the folds may all go the same way, or cross",
+      "c": "2 × 2 × 2 = 8",
+      "f": "three folds in half make 6"
+     },
+     {
+      "n": 9,
+      "w": "into thirds, then into thirds again",
+      "o": "the second folds may go the same way or across",
+      "c": "3 × 3 = 9",
+      "f": "thirds and thirds make 6"
+     }
+    ]
+   },
+   "materials": "three or four strips or sheets of thin paper, all alike | pencil",
+   "setup": "nothing is folded yet",
+   "ask": "say: I want {n} equal parts, made only by folding | ask first: which folds will you make? what will come of it? | your child folds, opens, draws along the folds and counts | ask: how do you know that they are equal? what is one part called? | then: is there another way? | answer: {w}; {o}; {c}",
+   "watch": [
+    {
+     "see": "adds the folds: {f}",
+     "means": "may count folds, not parts",
+     "next": "open it after the first fold, then after the second, and count each time"
+    },
+    {
+     "see": "folds and folds without a plan",
+     "means": "a fair start",
+     "next": "ask: how many parts are there after one fold? after two?"
+    },
+    {
+     "see": "thirds are not equal",
+     "means": "folding thirds is hard",
+     "next": "roll the strip loosely into three layers, then press"
+    },
+    {
+     "see": "finds a second way",
+     "means": "may see that the order of the folds does not matter",
+     "next": "ask: which numbers of parts can you never get by folding in half only?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "halves, thirds and fourths; here is one part, draw the whole": "equal-parts-and-whole-shapes",
+  "coloring half in strange ways": "fractions-halves-thirds-fourths"
+ },
+ "sources": [
+  "https://topdrawer.aamt.edu.au/Fractions/Misunderstandings/Number-of-parts-only"
+ ]
+}

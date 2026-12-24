@@ -1,0 +1,136 @@
+{
+ "title": "Mine, yours, theirs",
+ "intro": "Your child is learning that my, your and their stand before a noun, while mine, yours and theirs stand alone. Which word is right depends on who is speaking.",
+ "errors": {
+  "needs-a-noun": {
+   "means": "Your child may not hear that something is missing.",
+   "next": "Ask, \"My what?\" If nothing follows, take mine."
+  },
+  "apostrophe-for-owning": {
+   "means": "Your child knows Ana's hat, where the apostrophe is right.",
+   "next": "Say it as two words and ask, \"Is it wing?\""
+  },
+  "short-form-missed": {
+   "means": "The two sound the same.",
+   "next": "Say it long: it is cold. Ask, \"Does it fit?\""
+  },
+  "wrong-word-for-one": {
+   "means": "Your child may be guessing.",
+   "next": "Ask, \"Whose is it?\""
+  },
+  "noun-follows": {
+   "means": "Your child may take the two words for one.",
+   "next": "Ask, \"Does the thing come right after?\""
+  },
+  "home-form": {
+   "means": "Many people say so. It has a pattern: yours, hers, mines.",
+   "next": "Keep it for home. School writing has mine."
+  },
+  "sounds-alike": {
+   "means": "The words sound nearly the same.",
+   "next": "Say it long: they are. If that fits, write they're. If a noun follows, write their."
+  },
+  "wrong-group": {
+   "means": "Your child may be guessing, or the groups may not be clear yet.",
+   "next": "Do two together and say the reason aloud each time."
+  }
+ },
+ "tasks": {
+  "which-one-fits": {
+   "title": "Which one fits?",
+   "about": "This checks whether your child can choose the form that fits, with or without a noun after it."
+  },
+  "their-theirs-theyre": {
+   "title": "Their, theirs, they're",
+   "about": "This checks whether your child can tell their, theirs and they're apart."
+  },
+  "whose-is-it-now": {
+   "title": "Whose is it now?",
+   "materials": "A few things that belong to different people.",
+   "setup": "Hold up {o}.",
+   "say": "Say whose it is with one word, without naming the thing. Your word: {a}. Then your child says whose it is, from where they stand. Your child's word: {b}. Ask, \"The thing did not change. Why did the word?\" Then your child holds up things and you answer.",
+   "watch": [
+    {
+     "see": "Changes the word when the speaker changes.",
+     "means": "Your child may take the place of the one who speaks.",
+     "next": "Let a toy speak and ask, \"Whose is it to the toy?\""
+    },
+    {
+     "see": "Repeats your word.",
+     "means": "Your child may be copying, or may need a moment to switch.",
+     "next": "Ask, \"Is it mine, when you say it?\""
+    },
+    {
+     "see": "Says mines.",
+     "means": "This is a form from home that many use.",
+     "next": "Say, \"At home we can say it so. In school writing it is mine.\""
+    },
+    {
+     "see": "Asks which word a person uses.",
+     "means": "That is a kind question.",
+     "next": "Use the name, or theirs, until you know."
+    }
+   ]
+  },
+  "mend-the-sign": {
+   "title": "Mend the sign",
+   "materials": "Paper and a pencil.",
+   "setup": "Write this on a sheet, like a sign: {s}",
+   "say": "Say, \"The one who made this sign asks you for help.\" Your child mends it and explains it kindly. Answer: {r}. Ask, \"Which test did you use?\" Then your child writes a sign with one slip for you.",
+   "watch": [
+    {
+     "see": "Says it long to test: it is, you are.",
+     "means": "Your child may have a test that works for new cases.",
+     "next": "Try let's and who's."
+    },
+    {
+     "see": "Finds it but gives no reason.",
+     "means": "Your child has a good eye.",
+     "next": "Ask, \"How could the sign maker find it alone?\""
+    },
+    {
+     "see": "Takes the apostrophe out everywhere.",
+     "means": "The rule went too far.",
+     "next": "Write \"Ana's hat\" and \"it's cold.\" These keep their apostrophes."
+    },
+    {
+     "see": "Says that everybody writes it so.",
+     "means": "Many do, and grown-ups do too.",
+     "next": "Ask, \"Could a reader stumble over it?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "fit.cup": "What goes in the gap? Tap one. Then tap the check mark.",
+  "fit.cup.why": "No noun follows, so it is mine. It needs no apostrophe.",
+  "fit.soup": "What goes in the gap? Tap one. Then tap the check mark.",
+  "fit.soup.why": "No noun follows. Yours stands for your soup, with no apostrophe.",
+  "fit.hat": "What goes in the gap? Tap one. Then tap the check mark.",
+  "fit.hat.why": "No noun follows. Hers stands for her hat, with no apostrophe.",
+  "fit.boat": "What goes in the gap? Tap one. Then tap the check mark.",
+  "fit.boat.why": "No noun follows. Ours stands for our boat, with no apostrophe.",
+  "fit.wing": "What goes in the gap? Tap one. Then tap the check mark.",
+  "fit.wing.why": "It's means it is, and hurt it is wing makes no sense.",
+  "fit.cold": "What goes in the gap? Tap one. Then tap the check mark.",
+  "fit.cold.why": "Say it long: it is cold. So it takes the apostrophe.",
+  "fit.friend": "What goes in the gap? Tap one. Then tap the check mark.",
+  "fit.friend.why": "After of, with no noun behind it, English says mine: a friend of mine.",
+  "fit.red": "What goes in the gap? Tap one. Then tap the check mark.",
+  "fit.red.why": "Mine stands for my bag, and it can come first.",
+  "fit.umbrella": "What goes in the gap? Tap one. Then tap the check mark.",
+  "fit.umbrella.why": "The noun umbrella follows, so it is my.",
+  "fit.shoes": "What goes in the gap? Tap one. Then tap the check mark.",
+  "fit.shoes.why": "The noun shoes follows, so it is your. You're means you are.",
+  "fit.right": "What goes in the gap? Tap one. Then tap the check mark.",
+  "fit.right.why": "Say it long: you are right.",
+  "fit.seat": "What goes in the gap in school English? Tap one. Then tap the check mark.",
+  "fit.seat.why": "Many people say mines at home. School English writes mine.",
+  "fit.garden": "What goes in the gap? Tap one. Then tap the check mark.",
+  "fit.garden.why": "No noun follows. Theirs stands for their garden, with no apostrophe.",
+  "their": "Which one goes in the gap? Tap one. Then tap the check mark.",
+  "their.r": "A noun for what belongs to them follows, as in their boat.",
+  "their.s": "No noun follows that belongs to them. Theirs stands for the whole group, such as their boat.",
+  "their.a": "Say it long: they are fits."
+ }
+}

@@ -1,0 +1,166 @@
+{
+ "title": "Telling time by fives",
+ "intro": "Your child is learning to read a clock in steps of five minutes, with both hands together.",
+ "errors": {
+  "swaps-the-hands": {
+   "means": "Your child may not know yet which hand is which.",
+   "next": "Say, \"Short for hours, long for minutes.\" Then try again."
+  },
+  "sets-the-wrong-hour": {
+   "means": "Your child may take the nearest number, or the hour that is coming.",
+   "next": "Say, \"The hour has begun, so the short hand has passed that number.\""
+  },
+  "one-step-too-few": {
+   "means": "Your child may lose a step on the way.",
+   "next": "Draw a hop from each number to the next, then count the hops."
+  },
+  "counts-numbers-not-minutes": {
+   "means": "Your child may read each number as one minute.",
+   "next": "Count by fives, with a finger moving with the hand."
+  },
+  "reads-the-end-only": {
+   "means": "Your child may have answered \"What time is it now?\"",
+   "next": "Ask, \"Where did it start?\""
+  },
+  "counts-the-start-too": {
+   "means": "Your child may count the number where the hand starts.",
+   "next": "Say nothing at the start, then 5 at the next number."
+  },
+  "wants-the-short-hand-on-a-number": {
+   "means": "Your child may think that the short hand always points right at a number.",
+   "next": "Watch a real clock for an hour, looking at the short hand every now and then."
+  },
+  "thinks-it-is-never-right-at-a-number": {
+   "means": "Your child may think that the short hand always stands between two numbers.",
+   "next": "Ask, \"What time is it when the long hand is at the 12?\""
+  },
+  "looks-at-the-long-hand-only": {
+   "means": "Your child may think that the short hand jumps at the full hour.",
+   "next": "Ask, \"How far round is the long hand? How far has the short one gone to the next number?\""
+  }
+ },
+ "tasks": {
+  "where-do-the-hands-go": {
+   "title": "Set the hands",
+   "about": "This checks whether your child can say where both hands go for a time."
+  },
+  "the-long-hand-moves-on": {
+   "title": "Minutes gone by",
+   "about": "This checks whether your child can find how many minutes pass as the long hand moves."
+  },
+  "can-that-be": {
+   "title": "Can that be?",
+   "about": "This checks whether your child can tell if the two hands of a clock fit together."
+  },
+  "two-loose-hands": {
+   "title": "Two loose hands",
+   "materials": "A circle of paper with the numbers 1 to 12, a long and a short paper strip as loose hands, and a real clock with hands if you have one. Blunt scissors.",
+   "setup": "Lay the two hands beside the circle.",
+   "say": "Say, \"Show me {a}.\" Ask, \"Where exactly is the short hand? Why not right on a number?\" Then change places: your child names a time, you set the hands and make one slip. Can your child find it? Then say, \"Move on by 5 minutes. What has to move, and how far?\" Answer: long hand at {l}; short hand {p}. 5 minutes on it is {nx}: long hand at {nl}, short hand a tiny bit further.",
+   "watch": [
+    {
+     "see": "Moves the short hand a little too.",
+     "means": "Your child may see that both hands belong together.",
+     "next": "Ask, \"Where will it be when the long hand is back at the 12?\""
+    },
+    {
+     "see": "Puts the short hand right on the hour.",
+     "means": "Your child may think that it stands still until the next hour.",
+     "next": "Look at a real clock at half past."
+    },
+    {
+     "see": "Sets the long hand first.",
+     "means": "Any order is fine.",
+     "next": "Ask, \"Which one tells you more if you have only one?\""
+    },
+    {
+     "see": "Takes the short strip for minutes.",
+     "means": "Your child may mix up the hands.",
+     "next": "Write h on the short one and min on the long one."
+    }
+   ],
+   "safety": "Use blunt scissors, sitting down. Paper strips are small pieces, a choking risk for a child under 3 or one who mouths things. Count them out and back in."
+  },
+  "how-many-fives-to-wait": {
+   "title": "Fives to wait",
+   "materials": "A drawn clock face with the numbers 1 to 12, and a pencil.",
+   "setup": "Say, \"It is {n}. At {e} {w}.\"",
+   "say": "Ask, \"How many steps of five minutes until then? How many minutes is that?\" Your child shows it on the clock face, one hop for each five. Ask, \"What could you do in that time?\" Then take a time from your own day, with a clock beside you. Answer: {s} steps, {m} minutes.",
+   "watch": [
+    {
+     "see": "Hops from number to number and counts by fives.",
+     "means": "Your child may see the steps between the numbers.",
+     "next": "Ask, \"Can you do it without the drawing?\""
+    },
+    {
+     "see": "Counts the number where the hand starts.",
+     "means": "That gives one step too many.",
+     "next": "Say, \"A hop ends on the next number.\""
+    },
+    {
+     "see": "Stops at the 12, not sure how to go on.",
+     "means": "The new hour is the hard place.",
+     "next": "Say, \"At the 12 the next hour begins. Hop on.\""
+    },
+    {
+     "see": "Takes the end time minus the start time as plain numbers.",
+     "means": "That works only inside one hour.",
+     "next": "Check it on the drawn clock."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "can": "Can a clock look like this? Tap one. Then tap the check mark.",
+  "can.yes": "Both hands tell the same time.",
+  "can.no": "The short hand creeps along all hour. Here it does not fit.",
+  "set.s4x7": "How do you set the hands? Tap one. Then tap the check mark.",
+  "set.s4x7.why": "Count by fives to 35, at the 7. The short hand is between 4 and 5.",
+  "set.s2x1": "How do you set the hands? Tap one. Then tap the check mark.",
+  "set.s2x1.why": "Count by fives to 5, at the 1. The short hand is between 2 and 3.",
+  "set.s9x11": "How do you set the hands? Tap one. Then tap the check mark.",
+  "set.s9x11.why": "Count by fives to 55, at the 11. The short hand is between 9 and 10.",
+  "set.s6x9": "How do you set the hands? Tap one. Then tap the check mark.",
+  "set.s6x9.why": "Count by fives to 45, at the 9. The short hand is between 6 and 7.",
+  "set.s11x4": "How do you set the hands? Tap one. Then tap the check mark.",
+  "set.s11x4.why": "Count by fives to 20, at the 4. The short hand is between 11 and 12.",
+  "set.s1x8": "How do you set the hands? Tap one. Then tap the check mark.",
+  "set.s1x8.why": "Count by fives to 40, at the 8. The short hand is between 1 and 2.",
+  "set.s7x3": "How do you set the hands? Tap one. Then tap the check mark.",
+  "set.s7x3.why": "Count by fives to 15, at the 3. The short hand is between 7 and 8.",
+  "set.s3x10": "How do you set the hands? Tap one. Then tap the check mark.",
+  "set.s3x10.why": "Count by fives to 50, at the 10. The short hand is between 3 and 4.",
+  "set.s10x5": "How do you set the hands? Tap one. Then tap the check mark.",
+  "set.s10x5.why": "Count by fives to 25, at the 5. The short hand is between 10 and 11.",
+  "set.s5x1": "How do you set the hands? Tap one. Then tap the check mark.",
+  "set.s5x1.why": "Count by fives to 5, at the 1. The short hand is between 5 and 6.",
+  "set.s8x4": "How do you set the hands? Tap one. Then tap the check mark.",
+  "set.s8x4.why": "Count by fives to 20, at the 4. The short hand is between 8 and 9.",
+  "set.s12x7": "How do you set the hands? Tap one. Then tap the check mark.",
+  "set.s12x7.why": "Count by fives to 35, at the 7. The short hand is between 12 and 1.",
+  "move.m4x7": "How many minutes have gone by? Tap one. Then tap the check mark.",
+  "move.m4x7.why": "Each step is 5 minutes. 3 steps of 5 make 15.",
+  "move.m1x3": "How many minutes have gone by? Tap one. Then tap the check mark.",
+  "move.m1x3.why": "Each step is 5 minutes. 2 steps of 5 make 10.",
+  "move.m12x5": "How many minutes have gone by? Tap one. Then tap the check mark.",
+  "move.m12x5.why": "Each step is 5 minutes. 5 steps of 5 make 25.",
+  "move.m2x8": "How many minutes have gone by? Tap one. Then tap the check mark.",
+  "move.m2x8.why": "Each step is 5 minutes. 6 steps of 5 make 30.",
+  "move.m6x10": "How many minutes have gone by? Tap one. Then tap the check mark.",
+  "move.m6x10.why": "Each step is 5 minutes. 4 steps of 5 make 20.",
+  "move.m12x9": "How many minutes have gone by? Tap one. Then tap the check mark.",
+  "move.m12x9.why": "Each step is 5 minutes. 9 steps of 5 make 45.",
+  "move.m3x4": "How many minutes have gone by? Tap one. Then tap the check mark.",
+  "move.m3x4.why": "Each step is 5 minutes. 1 step of 5 makes 5.",
+  "move.m7x9": "How many minutes have gone by? Tap one. Then tap the check mark.",
+  "move.m7x9.why": "Each step is 5 minutes. 2 steps of 5 make 10.",
+  "move.m8x12": "How many minutes have gone by? Tap one. Then tap the check mark.",
+  "move.m8x12.why": "Each step is 5 minutes. 4 steps of 5 make 20.",
+  "move.m5x11": "How many minutes have gone by? Tap one. Then tap the check mark.",
+  "move.m5x11.why": "Each step is 5 minutes. 6 steps of 5 make 30.",
+  "move.m1x7": "How many minutes have gone by? Tap one. Then tap the check mark.",
+  "move.m1x7.why": "Each step is 5 minutes. 6 steps of 5 make 30.",
+  "move.m9x11": "How many minutes have gone by? Tap one. Then tap the check mark.",
+  "move.m9x11.why": "Each step is 5 minutes. 2 steps of 5 make 10."
+ }
+}

@@ -1,0 +1,165 @@
+{
+ "title": "Plurals that go their own way",
+ "intro": "Your child is learning that most nouns add -s or -es, and a small number of very common ones do not, such as foot, mouse, sheep, leaf and child.",
+ "errors": {
+  "follows-the-look-alike": {
+   "means": "Your child may be using a pattern from another word.",
+   "next": "Each of these forms belongs to one word. Look it up."
+  },
+  "f-rule-too-far": {
+   "means": "Some words with f change, some do not, and a few do both.",
+   "next": "Keep a short list: leaf, loaf, wolf, shelf, knife."
+  },
+  "adds-s-as-usual": {
+   "means": "Your child is using the main rule, which is a sound guess.",
+   "next": "Say both aloud and ask, \"Which have you heard in stories?\""
+  },
+  "wrong-group": {
+   "means": "Your child may be guessing, or the groups may not be clear yet.",
+   "next": "Do two together and say the reason aloud each time."
+  },
+  "marks-it-twice": {
+   "means": "Your child may feel that more than one needs an s.",
+   "next": "Ask, \"Is feet one or more already?\""
+  },
+  "counts-one-for-many": {
+   "means": "Your child may be going by the look of the word.",
+   "next": "Look for a number, a or this."
+  },
+  "no-change-seen": {
+   "means": "Your child may be thinking of sheep.",
+   "next": "Say, \"one ..., two ...\" with the word in both places."
+  },
+  "apostrophe-left-out": {
+   "means": "Your child may hear the s and not know what it tells.",
+   "next": "Ask, \"Whose coats?\" The apostrophe goes between children and the s."
+  }
+ },
+ "tasks": {
+  "which-way-does-it-go": {
+   "title": "Which way?",
+   "about": "This checks whether your child knows which way a word goes, also among look-alikes."
+  },
+  "one-is-two-are": {
+   "title": "One is, two are",
+   "about": "This checks whether your child can find the right form in a sentence, also by the verb."
+  },
+  "a-clever-mistake": {
+   "title": "A clever mistake",
+   "materials": "You need nothing.",
+   "setup": "Say, \"A robot is learning English. It says: two {w}.\"",
+   "say": "Ask, \"How did the robot come to that? Which word may it have thought of?\" Answer: {r}. People say two {f}. Ask, \"How would you teach the robot without a rule?\" Then your child makes a new clever mistake, and you find the reason.",
+   "watch": [
+    {
+     "see": "Finds the rule behind the mistake.",
+     "means": "Your child may see that such forms are thought out.",
+     "next": "Ask, \"Did you say such words when you were small?\""
+    },
+    {
+     "see": "Only says the right form.",
+     "means": "Your child knows it by ear.",
+     "next": "Ask, \"But why did the robot not say something quite wild?\""
+    },
+    {
+     "see": "Finds another reason that works.",
+     "means": "That is fine. There can be two.",
+     "next": "Ask, \"Which other words would it get wrong then?\""
+    },
+    {
+     "see": "Says the wrong form too.",
+     "means": "The main rule is strong. That passes with hearing and reading.",
+     "next": "Put the right one into a silly rhyme."
+    }
+   ]
+  },
+  "two-in-the-dictionary": {
+   "title": "Two in the dictionary",
+   "materials": "A dictionary, a printed one or one online that a grown-up opens.",
+   "setup": "Write this: one {w}, two ...",
+   "say": "Say, \"Guess first and say why. Then look it up.\" What you may find: {a}. Ask, \"If two are right, which will you use? Will you stay with it in one text?\" Your child finds a word where the dictionary surprises you.",
+   "watch": [
+    {
+     "see": "Finds two forms and is not troubled.",
+     "means": "Your child may see that a dictionary tells what people use.",
+     "next": "Ask, \"Which one did you hear more?\""
+    },
+    {
+     "see": "Wants to know which is really right.",
+     "means": "Both are, if the dictionary gives both.",
+     "next": "Pick one and keep to it in one text."
+    },
+    {
+     "see": "Finds that dictionaries differ.",
+     "means": "They do at times.",
+     "next": "Write down which one said what."
+    },
+    {
+     "see": "Cannot find the plural.",
+     "means": "Many leave it out when it is the main rule.",
+     "next": "So when nothing is given, it mostly means add -s or -es."
+    }
+   ]
+  },
+  "the-silly-pairs": {
+   "title": "The silly pairs",
+   "materials": "Paper and a pencil.",
+   "setup": "Write this: one {a}, one {b}",
+   "say": "Say, \"Write two lines that rhyme, or two lines of nonsense, with more than one of both. Use the right forms first. Then use the wrong ones on purpose.\" Read both to somebody and let them find the wrong ones.",
+   "watch": [
+    {
+     "see": "Keeps right and wrong apart and enjoys it.",
+     "means": "Your child may hold the forms well.",
+     "next": "Try man and fan, or sheep and jeep."
+    },
+    {
+     "see": "Mixes them up on the way.",
+     "means": "The wrong ones stick too.",
+     "next": "End with the right one, said aloud three times."
+    },
+    {
+     "see": "Writes lines that do not rhyme.",
+     "means": "That does not matter.",
+     "next": "Nonsense is enough."
+    },
+    {
+     "see": "Would rather draw it.",
+     "means": "That is fine.",
+     "next": "Write the words under the picture."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "way": "How does this word go when there are two? Tap one. Then tap the check mark.",
+  "way.s": "It takes the main rule, like most words.",
+  "way.v": "The sound in the middle changes and no s is added, as in foot, feet and man, men and mouse, mice.",
+  "way.z": "For one or two, the word is the same. The number tells.",
+  "way.f": "It goes like leaf, leaves and knife, knives.",
+  "fit.feet": "What goes in the gap in school English? Tap one. Then tap the check mark.",
+  "fit.feet.why": "We say one foot, two feet. Feet is more than one already.",
+  "fit.children": "What goes in the gap in school English? Tap one. Then tap the check mark.",
+  "fit.children.why": "We say one child, two children. No s is added.",
+  "fit.coats": "What goes in the gap in school English? Tap one. Then tap the check mark.",
+  "fit.coats.why": "Here the s with its apostrophe tells whose coats. It does not count the children.",
+  "fit.mice": "What goes in the gap in school English? Tap one. Then tap the check mark.",
+  "fit.mice.why": "We say one mouse, two mice.",
+  "fit.geese": "What goes in the gap in school English? Tap one. Then tap the check mark.",
+  "fit.geese.why": "We say one goose, two geese.",
+  "fit.moose": "What goes in the gap in school English? Tap one. Then tap the check mark.",
+  "fit.moose.why": "Moose does not go like goose. We say one moose, two moose.",
+  "fit.sheep": "What goes in the gap in school English? Tap one. Then tap the check mark.",
+  "fit.sheep.why": "There are ten of them. The word stays the same, and the verb shows that there are many.",
+  "fit.deer": "What goes in the gap in school English? Tap one. Then tap the check mark.",
+  "fit.deer.why": "The words a and this tell that there is one.",
+  "fit.oxen": "What goes in the gap in school English? Tap one. Then tap the check mark.",
+  "fit.oxen.why": "We say one ox, two oxen, much like child, children.",
+  "fit.houses": "What goes in the gap in school English? Tap one. Then tap the check mark.",
+  "fit.houses.why": "House does not go like mouse. It adds an s.",
+  "fit.loaves": "What goes in the gap in school English? Tap one. Then tap the check mark.",
+  "fit.loaves.why": "We say one loaf, two loaves, like leaf and leaves.",
+  "fit.women": "What goes in the gap in school English? Tap one. Then tap the check mark.",
+  "fit.women.why": "We say one woman, two women. The vowel changes, and you hear it in the first part too.",
+  "fit.teeth": "What goes in the gap in school English? Tap one. Then tap the check mark.",
+  "fit.teeth.why": "We say one tooth, two teeth."
+ }
+}

@@ -1,0 +1,494 @@
+{
+ "topic": "mental-math-add-subtract-tens",
+ "understand": {
+  "ones": "a number such as 30 has no ones, so the ones digit stays the same",
+  "tens": "work with the tens as if they were small numbers: 4 tens and 3 tens are 7 tens",
+  "cross": "ten tens are a hundred: 7 tens and 4 tens are 11 tens, so 75 + 40 is 115; the ones digit stays here too",
+  "back": "take away the same tens to check"
+ },
+ "can": {
+  "bare": {
+   "claim": "produce",
+   "does": "adds and takes away tens, also past a hundred"
+  },
+  "mixed": {
+   "claim": "recognize",
+   "does": "adds tens to a number that has ones"
+  },
+  "row": {
+   "claim": "produce",
+   "does": "goes on by twenties"
+  },
+  "path": {
+   "claim": "explain",
+   "does": "uses arrows for ten and one and finds a short way"
+  },
+  "score": {
+   "claim": "transfer",
+   "does": "keeps a score in the head"
+  }
+ },
+ "errors": {
+  "other-sum": {
+   "looks": "takes away instead of adding, or adds instead of taking away",
+   "suggests": "may have read past the sign",
+   "next": "point to the sign and say aloud what it asks"
+  },
+  "smaller-from-larger": {
+   "looks": "takes the smaller digit from the larger in each place, so 52 − 27 comes out as 35",
+   "suggests": "may turn the two numbers round in one place",
+   "next": "say it in tens: 100 − 70 is 10 tens take away 7 tens"
+  },
+  "forgets-the-broken-ten": {
+   "looks": "ten too many",
+   "suggests": "may have opened the hundred and still counted a ten too many",
+   "next": "say it in tens: 10 tens take away 7 tens"
+  },
+  "forgets-the-new-ten": {
+   "looks": "one ten too few",
+   "suggests": "may leave out the new hundred",
+   "next": "ask: how many tens are 8 tens and 2 tens? ten tens are a hundred"
+  },
+  "writes-both-digits": {
+   "looks": "writes 612 for 47 + 25",
+   "suggests": "may write the number of tens and then more digits after it",
+   "next": "ask: how much are 12 tens? count 100, 110, 120"
+  },
+  "drops-the-ones": {
+   "looks": "leaves the ones out",
+   "suggests": "may work out the tens and stop",
+   "next": "ask: how many ones were there at the start? where did they go?"
+  },
+  "moves-the-ones": {
+   "looks": "adds or takes away the 3 of 30 as 3 ones",
+   "suggests": "may read the digit and not its place",
+   "next": "say the number of tens: 30 is three tens; then build it with strips"
+  },
+  "goes-the-other-way": {
+   "looks": "adds instead of taking away",
+   "suggests": "may have read past the sign",
+   "next": "point to the sign and say aloud what it asks"
+  },
+  "one-ten-off": {
+   "looks": "one ten too many or too few",
+   "suggests": "may slip while counting tens",
+   "next": "say each ten aloud, for 47 + 30: 57, 67, 77"
+  },
+  "changes-both-places": {
+   "looks": "changes the ones too",
+   "suggests": "may add the tens to both digits",
+   "next": "lay out the strips: do any single squares join?"
+  },
+  "counts-on-by-one": {
+   "looks": "goes on by one",
+   "suggests": "may not look at how far it is from one number to the next",
+   "next": "ask: how much is added each time?"
+  },
+  "goes-the-wrong-way": {
+   "looks": "goes up where the row goes down, or the other way round",
+   "suggests": "may have read the row from the right",
+   "next": "read it aloud from the left"
+  },
+  "gives-the-step": {
+   "looks": "types the step, not the next number",
+   "suggests": "may have answered: how much is added?",
+   "next": "say: good, that is the step; now use it"
+  }
+ },
+ "lines": {
+  "tens.s47p30": "How much is it?",
+  "tens.s47p30.why": "4 tens and 3 tens is 7 tens; the 7 in the ones place stays: 77",
+  "tens.s75p40": "How much is it?",
+  "tens.s75p40.why": "7 tens and 4 tens is 11 tens; the 5 in the ones place stays: 115",
+  "tens.s82m50": "How much is it?",
+  "tens.s82m50.why": "8 tens take away 5 tens is 3 tens; the 2 in the ones place stays: 32",
+  "tens.s68p50": "How much is it?",
+  "tens.s68p50.why": "6 tens and 5 tens is 11 tens; the 8 in the ones place stays: 118",
+  "tens.s113m40": "How much is it?",
+  "tens.s113m40.why": "11 tens take away 4 tens is 7 tens; the 3 in the ones place stays: 73",
+  "tens.s59p20": "How much is it?",
+  "tens.s59p20.why": "5 tens and 2 tens is 7 tens; the 9 in the ones place stays: 79",
+  "tens.s94p30": "How much is it?",
+  "tens.s94p30.why": "9 tens and 3 tens is 12 tens; the 4 in the ones place stays: 124",
+  "tens.s126m60": "How much is it?",
+  "tens.s126m60.why": "12 tens take away 6 tens is 6 tens; the 6 in the ones place stays: 66",
+  "tens.s36p80": "How much is it?",
+  "tens.s36p80.why": "3 tens and 8 tens is 11 tens; the 6 in the ones place stays: 116",
+  "tens.s71m30": "How much is it?",
+  "tens.s71m30.why": "7 tens take away 3 tens is 4 tens; the 1 in the ones place stays: 41",
+  "tens.s85p90": "How much is it?",
+  "tens.s85p90.why": "8 tens and 9 tens is 17 tens; the 5 in the ones place stays: 175",
+  "tens.s104m70": "How much is it?",
+  "tens.s104m70.why": "10 tens take away 7 tens is 3 tens; the 4 in the ones place stays: 34",
+  "tens.s63p20": "How much is it?",
+  "tens.s63p20.why": "6 tens and 2 tens is 8 tens; the 3 in the ones place stays: 83",
+  "tens.s57p60": "How much is it?",
+  "tens.s57p60.why": "5 tens and 6 tens is 11 tens; the 7 in the ones place stays: 117",
+  "tens.s138m90": "How much is it?",
+  "tens.s138m90.why": "13 tens take away 9 tens is 4 tens; the 8 in the ones place stays: 48",
+  "tens.s98m60": "How much is it?",
+  "tens.s98m60.why": "9 tens take away 6 tens is 3 tens; the 8 in the ones place stays: 38",
+  "tens.s45p50": "How much is it?",
+  "tens.s45p50.why": "4 tens and 5 tens is 9 tens; the 5 in the ones place stays: 95",
+  "tens.s62p70": "How much is it?",
+  "tens.s62p70.why": "6 tens and 7 tens is 13 tens; the 2 in the ones place stays: 132"
+ },
+ "tasks": [
+  {
+   "id": "tens-and-tens",
+   "can": "bare",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "calc",
+   "params": {
+    "op": [
+     "+",
+     "-"
+    ],
+    "a": [
+     5,
+     15
+    ],
+    "b": [
+     2,
+     9
+    ],
+    "of10": 10,
+    "max": 200
+   },
+   "items": 8
+  },
+  {
+   "id": "tens-with-ones",
+   "can": "mixed",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "tens",
+    "items": [
+     {
+      "id": "s47p30",
+      "show": "47 + 30",
+      "a": "77",
+      "no": {
+       "80": "changes-both-places",
+       "87": "one-ten-off"
+      }
+     },
+     {
+      "id": "s75p40",
+      "show": "75 + 40",
+      "a": "115",
+      "no": {
+       "79": "moves-the-ones",
+       "125": "one-ten-off"
+      }
+     },
+     {
+      "id": "s82m50",
+      "show": "82 − 50",
+      "a": "32",
+      "no": {
+       "22": "one-ten-off",
+       "30": "drops-the-ones"
+      }
+     },
+     {
+      "id": "s68p50",
+      "show": "68 + 50",
+      "a": "118",
+      "no": {
+       "123": "changes-both-places",
+       "128": "one-ten-off"
+      }
+     },
+     {
+      "id": "s113m40",
+      "show": "113 − 40",
+      "a": "73",
+      "no": {
+       "70": "drops-the-ones",
+       "109": "moves-the-ones"
+      }
+     },
+     {
+      "id": "s59p20",
+      "show": "59 + 20",
+      "a": "79",
+      "no": {
+       "61": "moves-the-ones",
+       "70": "drops-the-ones"
+      }
+     },
+     {
+      "id": "s94p30",
+      "show": "94 + 30",
+      "a": "124",
+      "no": {
+       "127": "changes-both-places",
+       "134": "one-ten-off"
+      }
+     },
+     {
+      "id": "s126m60",
+      "show": "126 − 60",
+      "a": "66",
+      "no": {
+       "60": "drops-the-ones",
+       "120": "moves-the-ones"
+      }
+     },
+     {
+      "id": "s36p80",
+      "show": "36 + 80",
+      "a": "116",
+      "no": {
+       "44": "moves-the-ones",
+       "110": "drops-the-ones"
+      }
+     },
+     {
+      "id": "s71m30",
+      "show": "71 − 30",
+      "a": "41",
+      "no": {
+       "68": "moves-the-ones",
+       "101": "goes-the-other-way"
+      }
+     },
+     {
+      "id": "s85p90",
+      "show": "85 + 90",
+      "a": "175",
+      "no": {
+       "94": "moves-the-ones",
+       "185": "one-ten-off"
+      }
+     },
+     {
+      "id": "s104m70",
+      "show": "104 − 70",
+      "a": "34",
+      "no": {
+       "24": "one-ten-off",
+       "30": "drops-the-ones"
+      }
+     },
+     {
+      "id": "s63p20",
+      "show": "63 + 20",
+      "a": "83",
+      "no": {
+       "85": "changes-both-places",
+       "93": "one-ten-off"
+      }
+     },
+     {
+      "id": "s57p60",
+      "show": "57 + 60",
+      "a": "117",
+      "no": {
+       "63": "moves-the-ones",
+       "127": "one-ten-off"
+      }
+     },
+     {
+      "id": "s138m90",
+      "show": "138 − 90",
+      "a": "48",
+      "no": {
+       "38": "one-ten-off",
+       "40": "drops-the-ones"
+      }
+     },
+     {
+      "id": "s98m60",
+      "show": "98 − 60",
+      "a": "38",
+      "no": {
+       "92": "moves-the-ones",
+       "158": "goes-the-other-way"
+      }
+     },
+     {
+      "id": "s45p50",
+      "show": "45 + 50",
+      "a": "95",
+      "no": {
+       "50": "moves-the-ones",
+       "105": "one-ten-off"
+      }
+     },
+     {
+      "id": "s62p70",
+      "show": "62 + 70",
+      "a": "132",
+      "no": {
+       "69": "moves-the-ones",
+       "130": "drops-the-ones"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "on-by-twenties",
+   "can": "row",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "numberRule",
+   "params": {
+    "kinds": [
+     "add",
+     "take"
+    ],
+    "step": [
+     20,
+     20
+    ],
+    "max": 199,
+    "missing": true
+   },
+   "items": 8
+  },
+  {
+   "id": "arrows-instead-of-numbers",
+   "can": "path",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": 34,
+      "p": "↓ ↓ → ↓",
+      "e": 65,
+      "t": 47,
+      "w": "↓ → → →"
+     },
+     {
+      "s": 52,
+      "p": "↓ ↓ ↓ ←",
+      "e": 81,
+      "t": 71,
+      "w": "↓ ↓ ←"
+     },
+     {
+      "s": 68,
+      "p": "↑ ↑ → ↑",
+      "e": 39,
+      "t": 50,
+      "w": "↑ ↑ → →, or any way that takes away 20 and adds 2"
+     },
+     {
+      "s": 27,
+      "p": "↓ ↓ ↓ ↓ → →",
+      "e": 69,
+      "t": 56,
+      "w": "↓ ↓ ↓ ←"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write what the arrows mean: ↓ ten more, ↑ ten less, → one more, ← one less | write: {s}, then {p}",
+   "ask": "ask: where do you land? do it in your head | ask: which digit does an up or down arrow change? why not the other one? | say: now go from {s} to {t}; which arrows? use as few as you can | then child writes a secret path for you | answer: {p} ends at {e} | from {s} to {t}: {w}; other paths can be right too",
+   "watch": [
+    {
+     "see": "puts the ten arrows together first",
+     "means": "may see that the order does not matter",
+     "next": "ask: how would you say these arrows as one sum?"
+    },
+    {
+     "see": "changes the ones for an up or down arrow",
+     "means": "may mix up ten more and one more",
+     "next": "draw {s} as long strips and small squares; draw one strip more, or cross one out"
+    },
+    {
+     "see": "draws a number chart to follow",
+     "means": "a fine help",
+     "next": "ask: can you do the next one with the chart covered?"
+    },
+    {
+     "see": "stops where one step changes both digits, as from 49 to 50",
+     "means": "crossing a ten by ones is the hard place",
+     "next": "ask: what is one more than 49? one less than 60?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "keep-the-score-in-your-head",
+   "can": "score",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 45,
+      "r": "plus 30, minus 20, plus 50, minus 10, plus 40",
+      "x": "75, 55, 105, 95, 135"
+     },
+     {
+      "a": 68,
+      "r": "minus 40, plus 20, plus 60, minus 30, plus 10",
+      "x": "28, 48, 108, 78, 88"
+     },
+     {
+      "a": 52,
+      "r": "plus 20, plus 40, minus 50, plus 30, minus 70",
+      "x": "72, 112, 62, 92, 22"
+     }
+    ]
+   },
+   "materials": "nothing | paper for you to check",
+   "setup": "say: in a game you have {a} points",
+   "ask": "read out one after the other: {r} | after each one child says the new score, nothing written | ask at the end: which digit never changed? why? | ask: which step was the hardest? | then child reads out steps for you | answer: {x}",
+   "watch": [
+    {
+     "see": "names the ones digit that stayed",
+     "means": "may see what tens do and do not change",
+     "next": "ask: which step would change it?"
+    },
+    {
+     "see": "gets stuck at the hundred",
+     "means": "the hard place",
+     "next": "say: ten tens are a hundred; how many tens do you have now?"
+    },
+    {
+     "see": "forgets the score",
+     "means": "too much to hold at once",
+     "next": "say the last score again and go on"
+    },
+    {
+     "see": "says the score and is off by ten",
+     "means": "a slip in counting the tens",
+     "next": "say only the tens: 7 tens, take away 2 tens"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "the first steps with strips": "adding-tens",
+  "numbers such as 29 and 31": "addition-mental-math-strategies-2nd, mental-math-two-digit-subtraction-2nd"
+ },
+ "sources": [
+  "https://ncetm.org.uk/classroom-resources/primm-114-addition-and-subtraction-two-digit-numbers-and-multiples-of-ten",
+  "https://www.oise.utoronto.ca/robertson/blog/using-clinical-interviews-uncover-students-place-value-misconceptions-2022-08-29"
+ ]
+}

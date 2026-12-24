@@ -1,0 +1,380 @@
+{
+ "topic": "division-introduction-grouping",
+ "understand": {
+  "hop": "how many groups means: how often can I take this many away until nothing is left",
+  "count": "the answer is the number of hops, not the numbers you land on",
+  "times": "? × 4 = 12 asks the same as 12 ÷ 4, so a times fact you know gives the answer",
+  "check": "the hops must end at 0 and each must be the same length"
+ },
+ "can": {
+  "fact": {
+   "claim": "produce",
+   "does": "finds how many groups with numbers only"
+  },
+  "read": {
+   "claim": "recognize",
+   "does": "reads hops back to 0 as a division"
+  },
+  "twice": {
+   "claim": "explain",
+   "does": "says what happens when each hop is twice as long"
+  },
+  "slip": {
+   "claim": "explain",
+   "does": "finds the slip in a row of take-aways"
+  }
+ },
+ "errors": {
+  "repeats-a-number": {
+   "looks": "gives the size of the group as the answer",
+   "suggests": "may repeat a number that is already there",
+   "next": "ask: how many hops did you make?"
+  },
+  "takes-away-instead": {
+   "looks": "takes the group away one time and stops",
+   "suggests": "may see a take-away, not a division",
+   "next": "say: go on until nothing is left"
+  },
+  "one-group-off": {
+   "looks": "one group too many or too few",
+   "suggests": "may slip while counting hops",
+   "next": "mark each hop with a stroke"
+  },
+  "counts-the-numbers-not-the-hops": {
+   "looks": "counts the numbers in the row, with the start",
+   "suggests": "may count where you stand, not the hops",
+   "next": "put a finger on each arrow and count the arrows"
+  },
+  "stops-one-hop-early": {
+   "looks": "misses the last hop",
+   "suggests": "may stop before 0",
+   "next": "ask: is anything left? then go on hopping until 0"
+  }
+ },
+ "lines": {
+  "row.r0": "Which division belongs to these hops?",
+  "row.r0.why": "each hop takes 5 away; there are 4 hops until 0",
+  "row.r1": "Which division belongs to these hops?",
+  "row.r1.why": "each hop takes 4 away; there are 3 hops until 0",
+  "row.r2": "Which division belongs to these hops?",
+  "row.r2.why": "each hop takes 6 away; there are 3 hops until 0",
+  "row.r3": "Which division belongs to these hops?",
+  "row.r3.why": "each hop takes 3 away; there are 5 hops until 0",
+  "row.r4": "Which division belongs to these hops?",
+  "row.r4.why": "each hop takes 8 away; there are 3 hops until 0",
+  "row.r5": "Which division belongs to these hops?",
+  "row.r5.why": "each hop takes 2 away; there are 8 hops until 0",
+  "row.r6": "Which division belongs to these hops?",
+  "row.r6.why": "each hop takes 7 away; there are 3 hops until 0",
+  "row.r7": "Which division belongs to these hops?",
+  "row.r7.why": "each hop takes 10 away; there are 3 hops until 0",
+  "row.r8": "Which division belongs to these hops?",
+  "row.r8.why": "each hop takes 7 away; there are 4 hops until 0",
+  "row.r9": "Which division belongs to these hops?",
+  "row.r9.why": "each hop takes 9 away; there are 3 hops until 0",
+  "row.r10": "Which division belongs to these hops?",
+  "row.r10.why": "each hop takes 9 away; there are 4 hops until 0",
+  "row.r11": "Which division belongs to these hops?",
+  "row.r11.why": "each hop takes 2 away; there are 7 hops until 0",
+  "row.r12": "Which division belongs to these hops?",
+  "row.r12.why": "each hop takes 5 away; there are 6 hops until 0",
+  "row.r13": "Which division belongs to these hops?",
+  "row.r13.why": "each hop takes 8 away; there are 4 hops until 0"
+ },
+ "tasks": [
+  {
+   "id": "how-many-groups",
+   "can": "fact",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "calc",
+   "params": {
+    "op": "÷",
+    "a": [
+     2,
+     9
+    ],
+    "b": [
+     3,
+     6
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "read-the-hops",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "askAbout",
+   "params": {
+    "ask": "row",
+    "items": [
+     {
+      "id": "r0",
+      "show": "20 → 15 → 10 → 5 → 0",
+      "a": "20 ÷ 5 = 4",
+      "no": {
+       "20 ÷ 5 = 5": "counts-the-numbers-not-the-hops",
+       "20 ÷ 5 = 15": "takes-away-instead"
+      }
+     },
+     {
+      "id": "r1",
+      "show": "12 → 8 → 4 → 0",
+      "a": "12 ÷ 4 = 3",
+      "no": {
+       "12 ÷ 4 = 2": "stops-one-hop-early",
+       "12 ÷ 4 = 4": "counts-the-numbers-not-the-hops"
+      }
+     },
+     {
+      "id": "r2",
+      "show": "18 → 12 → 6 → 0",
+      "a": "18 ÷ 6 = 3",
+      "no": {
+       "18 ÷ 6 = 2": "stops-one-hop-early",
+       "18 ÷ 6 = 1": "stops-one-hop-early"
+      }
+     },
+     {
+      "id": "r3",
+      "show": "15 → 12 → 9 → 6 → 3 → 0",
+      "a": "15 ÷ 3 = 5",
+      "no": {
+       "15 ÷ 3 = 6": "counts-the-numbers-not-the-hops",
+       "15 ÷ 3 = 12": "takes-away-instead"
+      }
+     },
+     {
+      "id": "r4",
+      "show": "24 → 16 → 8 → 0",
+      "a": "24 ÷ 8 = 3",
+      "no": {
+       "24 ÷ 8 = 2": "stops-one-hop-early",
+       "24 ÷ 8 = 4": "counts-the-numbers-not-the-hops"
+      }
+     },
+     {
+      "id": "r5",
+      "show": "16 → 14 → 12 → 10 → 8 → 6 → 4 → 2 → 0",
+      "a": "16 ÷ 2 = 8",
+      "no": {
+       "16 ÷ 2 = 7": "stops-one-hop-early",
+       "16 ÷ 2 = 2": "repeats-a-number"
+      }
+     },
+     {
+      "id": "r6",
+      "show": "21 → 14 → 7 → 0",
+      "a": "21 ÷ 7 = 3",
+      "no": {
+       "21 ÷ 7 = 4": "counts-the-numbers-not-the-hops",
+       "21 ÷ 7 = 7": "repeats-a-number"
+      }
+     },
+     {
+      "id": "r7",
+      "show": "30 → 20 → 10 → 0",
+      "a": "30 ÷ 10 = 3",
+      "no": {
+       "30 ÷ 10 = 2": "stops-one-hop-early",
+       "30 ÷ 10 = 4": "counts-the-numbers-not-the-hops"
+      }
+     },
+     {
+      "id": "r8",
+      "show": "28 → 21 → 14 → 7 → 0",
+      "a": "28 ÷ 7 = 4",
+      "no": {
+       "28 ÷ 7 = 3": "stops-one-hop-early",
+       "28 ÷ 7 = 2": "stops-one-hop-early"
+      }
+     },
+     {
+      "id": "r9",
+      "show": "27 → 18 → 9 → 0",
+      "a": "27 ÷ 9 = 3",
+      "no": {
+       "27 ÷ 9 = 4": "counts-the-numbers-not-the-hops",
+       "27 ÷ 9 = 9": "repeats-a-number"
+      }
+     },
+     {
+      "id": "r10",
+      "show": "36 → 27 → 18 → 9 → 0",
+      "a": "36 ÷ 9 = 4",
+      "no": {
+       "36 ÷ 9 = 3": "stops-one-hop-early",
+       "36 ÷ 9 = 5": "counts-the-numbers-not-the-hops"
+      }
+     },
+     {
+      "id": "r11",
+      "show": "14 → 12 → 10 → 8 → 6 → 4 → 2 → 0",
+      "a": "14 ÷ 2 = 7",
+      "no": {
+       "14 ÷ 2 = 6": "stops-one-hop-early",
+       "14 ÷ 2 = 2": "repeats-a-number"
+      }
+     },
+     {
+      "id": "r12",
+      "show": "30 → 25 → 20 → 15 → 10 → 5 → 0",
+      "a": "30 ÷ 5 = 6",
+      "no": {
+       "30 ÷ 5 = 7": "counts-the-numbers-not-the-hops",
+       "30 ÷ 5 = 25": "takes-away-instead"
+      }
+     },
+     {
+      "id": "r13",
+      "show": "32 → 24 → 16 → 8 → 0",
+      "a": "32 ÷ 8 = 4",
+      "no": {
+       "32 ÷ 8 = 3": "stops-one-hop-early",
+       "32 ÷ 8 = 5": "counts-the-numbers-not-the-hops"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "twice-as-long-hops",
+   "can": "twice",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 24,
+      "d": 3,
+      "k": 8,
+      "e": 6,
+      "h": 4
+     },
+     {
+      "n": 20,
+      "d": 2,
+      "k": 10,
+      "e": 4,
+      "h": 5
+     },
+     {
+      "n": 16,
+      "d": 2,
+      "k": 8,
+      "e": 4,
+      "h": 4
+     },
+     {
+      "n": 30,
+      "d": 5,
+      "k": 6,
+      "e": 10,
+      "h": 3
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "draw a line with marks from 0 to {n}",
+   "ask": "say: you stand on {n}; hop back by {d} each time until you stand on 0 | ask before you draw: how many hops? | draw them and count | then ask: now every hop is {e} long; will there be more hops or fewer? how many? why? | write both with ÷ | answer: {n} ÷ {d} = {k}, {n} ÷ {e} = {h}: twice as long, half as many",
+   "watch": [
+    {
+     "see": "says fewer, half as many, before drawing",
+     "means": "may see how size and number of groups hang together",
+     "next": "ask: and if each hop were only 1 long?"
+    },
+    {
+     "see": "says twice as many",
+     "means": "may think that everything doubles",
+     "next": "draw one long hop over two short ones"
+    },
+    {
+     "see": "counts the marks, not the hops",
+     "means": "gets one too many",
+     "next": "draw each hop as an arc and count the arcs"
+    },
+    {
+     "see": "uses a times fact, such as {k} × {d} = {n}",
+     "means": "a quick and right way",
+     "next": "ask: which times fact helps with the long hops?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "where-did-it-go-wrong",
+   "can": "slip",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "18 − 3 − 3 − 3 − 3 − 3 = 3, so 18 ÷ 3 = 5",
+      "a": "one hop is missing: 3 are still left, so 18 ÷ 3 = 6"
+     },
+     {
+      "w": "20 − 5 − 5 − 5 − 5 = 0, so 20 ÷ 5 = 4",
+      "a": "nothing to mend: four hops, nothing left"
+     },
+     {
+      "w": "24 → 18 → 12 → 6 → 0, so 24 ÷ 6 = 5",
+      "a": "the numbers were counted, not the hops: 24 ÷ 6 = 4"
+     },
+     {
+      "w": "16 − 4 − 4 − 3 − 5 = 0, so 16 ÷ 4 = 4",
+      "a": "the answer is right by luck: the hops must all be 4, and here one is 3 and one is 5"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write: {w}",
+   "ask": "say: somebody worked it out by taking away the same amount again and again | ask: is it right? show me how you check | ask: what would you tell this person? | then: which times fact tells the answer in one step? | answer: {a}",
+   "watch": [
+    {
+     "see": "looks at the end first: is it 0?",
+     "means": "may know when to stop",
+     "next": "ask: what else must be true of every hop?"
+    },
+    {
+     "see": "checks only the answer",
+     "means": "may miss a slip on the way",
+     "next": "say: read the hops aloud one by one"
+    },
+    {
+     "see": "says wrong at once",
+     "means": "may expect a slip every time",
+     "next": "say: prove it with a drawing"
+    },
+    {
+     "see": "uses a times fact to check",
+     "means": "sees that times and division belong together",
+     "next": "ask: which one, and why does it fit?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "stories, cars and bracelets": "division-as-grouping",
+  "what the answer counts": "division-grouping-2nd",
+  "does it come out even": "division-equal-sharing-2nd"
+ },
+ "sources": [
+  "https://www.ncetm.org.uk/media/gplnzed3/pska-mult-q6.pdf"
+ ]
+}

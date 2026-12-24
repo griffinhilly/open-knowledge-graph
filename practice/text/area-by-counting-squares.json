@@ -1,0 +1,162 @@
+{
+ "title": "Area: counting squares",
+ "intro": "Your child is learning that area is how much flat surface a shape covers. On squared paper you count the squares inside.",
+ "errors": {
+  "goes-around-instead": {
+   "means": "Your child may be mixing up area and the way around.",
+   "next": "Color every square inside while counting."
+  },
+  "adds-two-sides": {
+   "means": "Your child may be counting along two edges and not inside.",
+   "next": "Put a finger on every square inside."
+  },
+  "one-row-off": {
+   "means": "Your child may be losing track of the rows.",
+   "next": "Write the total so far at the end of each row."
+  },
+  "fills-the-gaps": {
+   "means": "Your child may be multiplying where the rows differ.",
+   "next": "Draw the rows and see where squares are missing."
+  },
+  "counts-the-rows": {
+   "means": "Your child may be counting each row as one.",
+   "next": "Color one row and ask, \"How many squares is that?\""
+  },
+  "leaves-a-row-out": {
+   "means": "Your child may be losing the place while adding.",
+   "next": "Cross off each row number as it is added."
+  },
+  "counts-a-row-twice": {
+   "means": "Your child may be starting again at the first row.",
+   "next": "Write the total so far behind each row."
+  },
+  "mixes-inside-and-edge": {
+   "means": "Your child may not yet tell area from the way around.",
+   "next": "Draw it, color the inside, then trace the edge with another color."
+  },
+  "mixes-edge-and-corners": {
+   "means": "Your child may not have checked the number.",
+   "next": "Draw 1 row of 2 squares: 6 steps around and 6 points. Then draw 2 rows of 2: 8 steps and 9 points."
+  },
+  "mixes-squares-and-corners": {
+   "means": "Your child may not have checked the number.",
+   "next": "Draw 1 row of 2 squares and count 2 squares and 6 points."
+  }
+ },
+ "tasks": {
+  "count-by-rows": {
+   "title": "Count row by row",
+   "about": "This checks whether your child finds how many squares a rectangle covers, row by row."
+  },
+  "rows-that-differ": {
+   "title": "Rows that differ",
+   "about": "This checks whether your child adds rows that are not alike."
+  },
+  "what-did-kim-count": {
+   "title": "What did Kim count?",
+   "about": "This checks whether your child tells from a wrong number what somebody counted."
+  },
+  "some-squares-are-covered": {
+   "title": "Some squares are covered",
+   "materials": "Squared paper, a pencil and a piece of plain paper as a cover.",
+   "setup": "Draw a rectangle on the squared paper, {r}. Lay the plain paper {n}.",
+   "say": "Say, \"A paper has fallen on my rectangle.\" Ask, \"How many squares does the whole rectangle cover, the hidden ones too? How do you know without looking?\" Then lift the paper and check. Answer: {a}.",
+   "watch": [
+    {
+     "see": "Counts only the squares in sight.",
+     "means": "Your child may take area for what can be seen.",
+     "next": "Ask, \"Are there squares under the paper? How many are in this row, from edge to edge?\""
+    },
+    {
+     "see": "Counts one row and the number of rows.",
+     "means": "Your child may see that all rows of a rectangle are alike.",
+     "next": "Ask, \"Would that work if the shape had a bite taken out of it?\""
+    },
+    {
+     "see": "Draws the missing lines on the cover and counts.",
+     "means": "That is a good way, and your child may not need it later.",
+     "next": "Ask, \"Is there a faster way, now that you see the rows?\""
+    },
+    {
+     "see": "Adds the row and the column and says {z}.",
+     "means": "Your child may add the two edges. That is not the area.",
+     "next": "Color one full row, then the next, and count the rows."
+    }
+   ],
+   "safety": "Keep pencil points away from faces."
+  },
+  "which-letter-covers-more": {
+   "title": "Which letter covers more?",
+   "materials": "Squared paper and two colors.",
+   "setup": "Draw two block letters, {l}, each 3 squares wide and 5 high. The rows from top to bottom are {d}.",
+   "say": "Before counting ask, \"Which letter covers more paper, or is it the same?\" Then count and compare. Ask, \"How did you count so that no square was missed?\" Answer: {a}. Then your child draws a letter of their own, 3 wide and 5 high, and finds its area.",
+   "watch": [
+    {
+     "see": "Says 15 for both.",
+     "means": "Your child may be multiplying 3 by 5, as if there were no gaps.",
+     "next": "Ask, \"Is this white square part of the letter?\""
+    },
+    {
+     "see": "Counts a square twice or skips one.",
+     "means": "Your child may have no order yet.",
+     "next": "Mark each square with a dot, row by row."
+    },
+    {
+     "see": "Counts the steps along the edge.",
+     "means": "Your child may be mixing up area and the way around.",
+     "next": "Ask, \"Which of these squares would you color?\""
+    },
+    {
+     "see": "Says the bigger-looking one covers more and counts afterward.",
+     "means": "That is a fair guess, and the count decides.",
+     "next": "Ask, \"What made it look bigger?\""
+    }
+   ],
+   "safety": "Keep pencil points away from faces.",
+   "values": {
+    "L: 1, 1, 1, 1, 3 squares, all from the left edge | T: 3 squares, then 1, 1, 1, 1 in the middle": "for L: 1, 1, 1, 1, 3 squares, all from the left edge; for T: 3 squares, then 1, 1, 1, 1 in the middle",
+    "H: 2, 2, 3, 2, 2, with the gap in the middle | O: 3, 2, 2, 2, 3, with the gap in the middle": "for H: 2, 2, 3, 2, 2, with the gap in the middle; for O: 3, 2, 2, 2, 3, with the gap in the middle",
+    "C: 3, 1, 1, 1, 3, single squares at the left | P: 3, 2, 3, 1, 1, the 2 with a gap in the middle and the single squares at the left": "for C: 3, 1, 1, 1, 3, with the single squares at the left; for P: 3, 2, 3, 1, 1, with a gap in the middle of the 2 and the single squares at the left"
+   }
+  }
+ },
+ "lines": {
+  "rows": "The shape is in one piece on squared paper. Its rows go from top to bottom. How many squares does it cover? Tap one. Then tap the check mark.",
+  "rows.r3552": "How many squares does the shape cover? Tap one. Then tap the check mark.",
+  "rows.r3552.why": "Add the rows: 3 + 5 + 5 + 2 = 15. The rows are not all alike, so one row times the number of rows does not work.",
+  "rows.r135": "How many squares does the shape cover? Tap one. Then tap the check mark.",
+  "rows.r135.why": "Add the rows: 1 + 3 + 5 = 9. The rows are not all alike, so one row times the number of rows does not work.",
+  "rows.r4411": "How many squares does the shape cover? Tap one. Then tap the check mark.",
+  "rows.r4411.why": "Add the rows: 4 + 4 + 1 + 1 = 10. The rows are not all alike, so one row times the number of rows does not work.",
+  "rows.r266": "How many squares does the shape cover? Tap one. Then tap the check mark.",
+  "rows.r266.why": "Add the rows: 2 + 6 + 6 = 14. The rows are not all alike, so one row times the number of rows does not work.",
+  "rows.r6222": "How many squares does the shape cover? Tap one. Then tap the check mark.",
+  "rows.r6222.why": "Add the rows: 6 + 2 + 2 + 2 = 12. The rows are not all alike, so one row times the number of rows does not work.",
+  "rows.r535": "How many squares does the shape cover? Tap one. Then tap the check mark.",
+  "rows.r535.why": "Add the rows: 5 + 3 + 5 = 13. The rows are not all alike, so one row times the number of rows does not work.",
+  "rows.r1234": "How many squares does the shape cover? Tap one. Then tap the check mark.",
+  "rows.r1234.why": "Add the rows: 1 + 2 + 3 + 4 = 10. The rows are not all alike, so one row times the number of rows does not work.",
+  "rows.r773": "How many squares does the shape cover? Tap one. Then tap the check mark.",
+  "rows.r773.why": "Add the rows: 7 + 7 + 3 = 17. The rows are not all alike, so one row times the number of rows does not work.",
+  "rows.r4664": "How many squares does the shape cover? Tap one. Then tap the check mark.",
+  "rows.r4664.why": "Add the rows: 4 + 6 + 6 + 4 = 20. The rows are not all alike, so one row times the number of rows does not work.",
+  "rows.r833": "How many squares does the shape cover? Tap one. Then tap the check mark.",
+  "rows.r833.why": "Add the rows: 8 + 3 + 3 = 14. The rows are not all alike, so one row times the number of rows does not work.",
+  "rows.r227": "How many squares does the shape cover? Tap one. Then tap the check mark.",
+  "rows.r227.why": "Add the rows: 2 + 2 + 7 = 11. The rows are not all alike, so one row times the number of rows does not work.",
+  "rows.r5551": "How many squares does the shape cover? Tap one. Then tap the check mark.",
+  "rows.r5551.why": "Add the rows: 5 + 5 + 5 + 1 = 16. The rows are not all alike, so one row times the number of rows does not work.",
+  "rows.r3113": "How many squares does the shape cover? Tap one. Then tap the check mark.",
+  "rows.r3113.why": "Add the rows: 3 + 1 + 1 + 3 = 8. The rows are not all alike, so one row times the number of rows does not work.",
+  "rows.r642": "How many squares does the shape cover? Tap one. Then tap the check mark.",
+  "rows.r642.why": "Add the rows: 6 + 4 + 2 = 12. The rows are not all alike, so one row times the number of rows does not work.",
+  "rows.r955": "How many squares does the shape cover? Tap one. Then tap the check mark.",
+  "rows.r955.why": "Add the rows: 9 + 5 + 5 = 19. The rows are not all alike, so one row times the number of rows does not work.",
+  "rows.r2442": "How many squares does the shape cover? Tap one. Then tap the check mark.",
+  "rows.r2442.why": "Add the rows: 2 + 4 + 4 + 2 = 12. The rows are not all alike, so one row times the number of rows does not work.",
+  "count": "What did Kim count? Tap one. Then tap the check mark.",
+  "count.in": "Rows times squares in a row gives this number: these are the squares inside, the area.",
+  "count.edge": "Two long sides and two short sides together give this number: these are the steps around the edge, not the area.",
+  "count.dots": "Each way there is one more line than there are squares. Lines times lines gives this number: these are the points where lines cross or meet, not the area."
+ }
+}

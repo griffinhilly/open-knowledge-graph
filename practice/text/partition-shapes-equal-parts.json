@@ -1,0 +1,165 @@
+{
+ "title": "Equal parts of a shape",
+ "intro": "Your child is learning that equal parts cover the same amount, even when their shapes differ. More equal parts of the same whole means smaller parts.",
+ "errors": {
+  "miscounts-the-parts": {
+   "means": "Your child may have gone too fast.",
+   "next": "Touch each part and count."
+  },
+  "counts-the-parts-only": {
+   "means": "Your child may be counting parts, or looking at the spaces between the lines.",
+   "next": "Draw it, cut it out and lay the parts on each other."
+  },
+  "counts-the-cuts": {
+   "means": "Your child may be counting the cuts, not the parts.",
+   "next": "Touch each part and count."
+  },
+  "goes-by-the-look": {
+   "means": "Your child may take equal for same shape.",
+   "next": "Cut one part up and lay it on the other."
+  },
+  "one-part-too-many": {
+   "means": "Your child may count one part or one piece too many.",
+   "next": "Draw it and count the pieces in one part."
+  },
+  "names-it-by-the-last-cut": {
+   "means": "Your child may forget the first cut. The name fits a piece of one part, not of the whole bar.",
+   "next": "Ask, \"How many of these fill the whole bar?\""
+  },
+  "counts-the-pieces": {
+   "means": "Your child may count all the pieces, though they are not equal.",
+   "next": "Lay the small piece along the whole. Ask, \"How often does it fit?\""
+  },
+  "adds-the-two-numbers": {
+   "means": "Your child may be adding the two numbers.",
+   "next": "Draw it and ask, \"How many pieces are in each part, and how many parts?\""
+  }
+ },
+ "tasks": {
+  "six-seven-or-eight": {
+   "title": "Six, seven or eight parts",
+   "about": "This checks whether your child picks the shape cut into 6, 7 or 8 equal parts."
+  },
+  "are-all-parts-equal": {
+   "title": "Are all parts equal?",
+   "about": "This checks whether your child judges from the way it was cut whether the parts are equal."
+  },
+  "cut-it-once-more": {
+   "title": "Cut it once more",
+   "about": "This checks whether your child names the piece when parts are cut again."
+  },
+  "a-pie-with-clock-marks": {
+   "title": "A pie with clock numbers",
+   "materials": "Paper, a round plate or lid to trace, a pencil and blunt scissors.",
+   "setup": "Trace a circle and cut it out. Fold it in half twice to find the center, and open it. Write 12, 3, 6 and 9 where the folds end, then the other clock numbers between them, evenly.",
+   "say": "Say, \"Draw lines from the center so that the pie has {p}.\" Wait, since the clock numbers may help. Ask, \"Which numbers did you use, and why?\" Cut the parts out and lay them on each other. Answer: lines to {m}, {k}. Ask, \"What is one part called?\" Answer: {n}.",
+   "watch": [
+    {
+     "see": "Draws lines straight across the circle, side by side.",
+     "means": "That works for a bar, not for a circle.",
+     "next": "Cut it out and compare the middle part with an outer one."
+    },
+    {
+     "see": "Draws the lines by eye.",
+     "means": "Fourths come out well that way, thirds seldom.",
+     "next": "Ask, \"How many clock steps is it from one line to the next?\""
+    },
+    {
+     "see": "Counts the clock steps from one line to the next.",
+     "means": "Your child may be using twelve equal steps to make equal parts.",
+     "next": "Ask, \"Could you make 5 equal parts this way? Why is that hard?\""
+    },
+    {
+     "see": "Gets the parts a little off.",
+     "means": "The clock numbers were not quite even.",
+     "next": "Ask, \"Is it the plan or the drawing that is off?\""
+    }
+   ],
+   "safety": "Use blunt scissors, sitting down."
+  },
+  "plan-the-folds": {
+   "title": "Plan the folds",
+   "materials": "Three or four strips or sheets of thin paper, all alike, and a pencil.",
+   "setup": "Start with nothing folded.",
+   "say": "Say, \"I want {n} equal parts, made only by folding.\" First ask, \"Which folds will you make? What will come of it?\" Your child folds, opens, draws along the folds and counts. Ask, \"How do you know that they are equal? What is one part called? Is there another way?\" Answer: {w}; {o}; {c}.",
+   "watch": [
+    {
+     "see": "Adds the folds, so that {f}.",
+     "means": "Your child may be counting folds, not parts.",
+     "next": "Open it after the first fold, then after the second, and count each time."
+    },
+    {
+     "see": "Folds and folds without a plan.",
+     "means": "That is a fair start.",
+     "next": "Ask, \"How many parts are there after one fold? After two?\""
+    },
+    {
+     "see": "Gets thirds that are not equal.",
+     "means": "Folding thirds is hard.",
+     "next": "Roll the strip loosely into three layers, then press."
+    },
+    {
+     "see": "Finds a second way.",
+     "means": "Your child may see that the order of the folds does not matter.",
+     "next": "Ask, \"Which numbers of parts can you never get by folding in half only?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "again": "What part of the whole shape is one small piece? Tap one. Then tap the check mark.",
+  "again.all2x3": "What part of the whole bar is one of the small pieces? Tap one. Then tap the check mark.",
+  "again.all2x3.why": "2 parts with 3 pieces in each make 6 equal pieces.",
+  "again.all2x4": "What part of the whole bar is one of the small pieces? Tap one. Then tap the check mark.",
+  "again.all2x4.why": "2 parts with 4 pieces in each make 8 equal pieces.",
+  "again.all3x2": "What part of the whole bar is one of the small pieces? Tap one. Then tap the check mark.",
+  "again.all3x2.why": "3 parts with 2 pieces in each make 6 equal pieces.",
+  "again.all4x2": "What part of the whole bar is one of the small pieces? Tap one. Then tap the check mark.",
+  "again.all4x2.why": "4 parts with 2 pieces in each make 8 equal pieces.",
+  "again.all3x3": "What part of the whole bar is one of the small pieces? Tap one. Then tap the check mark.",
+  "again.all3x3.why": "3 parts with 3 pieces in each make 9 equal pieces.",
+  "again.all2x5": "What part of the whole bar is one of the small pieces? Tap one. Then tap the check mark.",
+  "again.all2x5.why": "2 parts with 5 pieces in each make 10 equal pieces.",
+  "again.all3x4": "What part of the whole bar is one of the small pieces? Tap one. Then tap the check mark.",
+  "again.all3x4.why": "3 parts with 4 pieces in each make 12 equal pieces.",
+  "again.all2x2": "What part of the whole bar is one of the small pieces? Tap one. Then tap the check mark.",
+  "again.all2x2.why": "2 parts with 2 pieces in each make 4 equal pieces.",
+  "again.one2x2": "What part of the whole bar is one of the small pieces? Tap one. Then tap the check mark.",
+  "again.one2x2.why": "The pieces are not all equal, so counting them does not help. If every half were cut like this, there would be 2 × 2 = 4.",
+  "again.one2x3": "What part of the whole bar is one of the small pieces? Tap one. Then tap the check mark.",
+  "again.one2x3.why": "The pieces are not all equal, so counting them does not help. If every half were cut like this, there would be 2 × 3 = 6.",
+  "again.one2x4": "What part of the whole bar is one of the small pieces? Tap one. Then tap the check mark.",
+  "again.one2x4.why": "The pieces are not all equal, so counting them does not help. If every half were cut like this, there would be 2 × 4 = 8.",
+  "again.one3x2": "What part of the whole bar is one of the small pieces? Tap one. Then tap the check mark.",
+  "again.one3x2.why": "The pieces are not all equal, so counting them does not help. If every third were cut like this, there would be 3 × 2 = 6.",
+  "again.one4x2": "What part of the whole bar is one of the small pieces? Tap one. Then tap the check mark.",
+  "again.one4x2.why": "The pieces are not all equal, so counting them does not help. If every fourth were cut like this, there would be 4 × 2 = 8.",
+  "again.one3x3": "What part of the whole bar is one of the small pieces? Tap one. Then tap the check mark.",
+  "again.one3x3.why": "The pieces are not all equal, so counting them does not help. If every third were cut like this, there would be 3 × 3 = 9.",
+  "again.one4x3": "What part of the whole bar is one of the small pieces? Tap one. Then tap the check mark.",
+  "again.one4x3.why": "The pieces are not all equal, so counting them does not help. If every fourth were cut like this, there would be 4 × 3 = 12.",
+  "again.one2x6": "What part of the whole bar is one of the small pieces? Tap one. Then tap the check mark.",
+  "again.one2x6.why": "The pieces are not all equal, so counting them does not help. If every half were cut like this, there would be 2 × 6 = 12.",
+  "cut.w0": "Four triangles, all alike.",
+  "cut.w1": "The triangles look different in pairs, but each covers a fourth. Cut each in half, from the crossing point to the middle of its outer edge. Then all eight bits fit on each other.",
+  "cut.w2": "Four strips of the same width and height.",
+  "cut.w3": "Two triangles that fit on each other.",
+  "cut.w4": "Four parts that fit on each other.",
+  "cut.w5": "Two halves, each cut into two equal parts. All four are fourths, though strips and squares look different.",
+  "cut.w6": "Four small rectangles that fit on each other.",
+  "cut.w7": "Three equal steps around the clock make three equal parts.",
+  "cut.w8": "The two parts fit on each other when one is flipped.",
+  "cut.w9": "Two triangles that fit on each other after half a turn.",
+  "cut.w10": "The middle part is larger than the two outer ones.",
+  "cut.w11": "The strips are equally high, but the bottom one is far longer.",
+  "cut.w12": "Three parts: one half and two fourths.",
+  "cut.w13": "The right part is the largest.",
+  "cut.w14": "One part is half the circle, two are fourths.",
+  "cut.w15": "The middle part is as large as the two outer ones together.",
+  "cut.w16": "The two inner parts are larger than the two outer ones.",
+  "cut.w17": "One part is larger than the other.",
+  "cut.w18": "The top is only a fourth of the triangle.",
+  "cut.w19": "Four parts: one half and three smaller ones.",
+  "cut": "Do all the parts cover the same amount? Tap one. Then tap the check mark."
+ }
+}

@@ -1,0 +1,544 @@
+{
+ "topic": "pronoun-types-and-usage",
+ "understand": {
+  "kinds": "personal: I, you, they, them; whose: mine, yours, hers; pointing: this, that, these, those; asking: who, what, which; -self words: myself, themselves",
+  "job": "look at the job, not only the word: who asks in who called?; it joins in the girl who called",
+  "self": "a -self word points back to somebody named already: she cut herself",
+  "strong": "or it makes strong: I baked it myself; leave it out and the sentence says the same, only less strongly",
+  "me": "send it to Tom and me; myself needs an I before it in that sentence; many people say Tom and myself to be polite; school English says me",
+  "who": "who for people, what for things, which when you choose from some",
+  "forms": "himself, themselves in school English; hisself and theirselves in some home speech, made after myself and yourself"
+ },
+ "can": {
+  "kind": {
+   "claim": "recognize",
+   "does": "tells what kind of pronoun a word is by what it does"
+  },
+  "self": {
+   "claim": "recognize",
+   "does": "tells a -self word that points back from one that makes strong"
+  },
+  "act": {
+   "claim": "explain",
+   "does": "shows the difference between him and himself"
+  },
+  "me": {
+   "claim": "transfer",
+   "does": "chooses me or myself in messages"
+  }
+ },
+ "errors": {
+  "asks-or-points": {
+   "looks": "takes each this or what for the same kind",
+   "suggests": "may go by the question mark",
+   "next": "ask what this one word does"
+  },
+  "whose-or-who": {
+   "looks": "mixes hers with her, or mine with me",
+   "suggests": "they look alike",
+   "next": "ask: does it tell whose?"
+  },
+  "takes-it-for-a-name-word": {
+   "looks": "calls a pointing or asking word personal",
+   "suggests": "may think: it stands for a person",
+   "next": "ask: does it point, ask, or just name?"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "do two together and say the reason aloud each time"
+  },
+  "lifts-out-a-needed-word": {
+   "looks": "says that it only makes strong, though it is needed",
+   "suggests": "may go by the ending -self",
+   "next": "leave it out: does it still say the same?"
+  },
+  "points-back-is-all": {
+   "looks": "says that it is needed, though it only makes strong",
+   "suggests": "has learned that -self points back, which is true here as well",
+   "next": "leave it out: is anything missing but the strength?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-kind",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "kind",
+    "groups": {
+     "n": "names who or what (personal)",
+     "w": "tells whose it is",
+     "p": "points to something",
+     "a": "asks a question"
+    },
+    "items": [
+     {
+      "t": "Did WE win?",
+      "g": "n",
+      "e": {
+       "a": "asks-or-points"
+      }
+     },
+     {
+      "t": "Call THEM later.",
+      "g": "n"
+     },
+     {
+      "t": "Do YOU know?",
+      "g": "n",
+      "e": {
+       "a": "asks-or-points"
+      }
+     },
+     {
+      "t": "Give IT back.",
+      "g": "n"
+     },
+     {
+      "t": "Can THEY swim?",
+      "g": "n",
+      "e": {
+       "a": "asks-or-points"
+      }
+     },
+     {
+      "t": "Did you hear HER?",
+      "g": "n",
+      "e": {
+       "w": "whose-or-who",
+       "a": "asks-or-points"
+      }
+     },
+     {
+      "t": "That hat is MINE.",
+      "g": "w",
+      "e": {
+       "n": "whose-or-who"
+      }
+     },
+     {
+      "t": "HERS is blue.",
+      "g": "w",
+      "e": {
+       "n": "whose-or-who"
+      }
+     },
+     {
+      "t": "Is this YOURS?",
+      "g": "w",
+      "e": {
+       "n": "whose-or-who",
+       "a": "asks-or-points"
+      }
+     },
+     {
+      "t": "OURS broke.",
+      "g": "w",
+      "e": {
+       "n": "whose-or-who"
+      }
+     },
+     {
+      "t": "Is THEIRS faster?",
+      "g": "w",
+      "e": {
+       "n": "whose-or-who",
+       "a": "asks-or-points"
+      }
+     },
+     {
+      "t": "The red one is HIS.",
+      "g": "w",
+      "e": {
+       "n": "whose-or-who"
+      }
+     },
+     {
+      "t": "THIS is heavy.",
+      "g": "p",
+      "e": {
+       "n": "takes-it-for-a-name-word"
+      }
+     },
+     {
+      "t": "Are THESE ripe?",
+      "g": "p",
+      "e": {
+       "n": "takes-it-for-a-name-word",
+       "a": "asks-or-points"
+      }
+     },
+     {
+      "t": "Do you want THAT?",
+      "g": "p",
+      "e": {
+       "n": "takes-it-for-a-name-word",
+       "a": "asks-or-points"
+      }
+     },
+     {
+      "t": "THOSE are mine.",
+      "g": "p",
+      "e": {
+       "n": "takes-it-for-a-name-word"
+      }
+     },
+     {
+      "t": "What is THIS?",
+      "g": "p",
+      "e": {
+       "a": "asks-or-points"
+      }
+     },
+     {
+      "t": "Who took THESE?",
+      "g": "p",
+      "e": {
+       "a": "asks-or-points"
+      }
+     },
+     {
+      "t": "WHO ate it?",
+      "g": "a",
+      "e": {
+       "n": "takes-it-for-a-name-word"
+      }
+     },
+     {
+      "t": "WHAT fell down?",
+      "g": "a",
+      "e": {
+       "n": "takes-it-for-a-name-word"
+      }
+     },
+     {
+      "t": "WHICH is yours?",
+      "g": "a",
+      "e": {
+       "p": "asks-or-points"
+      }
+     },
+     {
+      "t": "But WHO are they?",
+      "g": "a",
+      "e": {
+       "n": "takes-it-for-a-name-word"
+      }
+     },
+     {
+      "t": "Then WHAT is that?",
+      "g": "a",
+      "e": {
+       "p": "asks-or-points"
+      }
+     },
+     {
+      "t": "WHICH do you want?",
+      "g": "a",
+      "e": {
+       "p": "asks-or-points"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "needed-or-strong",
+   "can": "self",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "self",
+    "groups": {
+     "r": "no, the word is needed",
+     "s": "yes, it only makes strong"
+    },
+    "items": [
+     {
+      "t": "He hurt HIMSELF.",
+      "g": "r",
+      "e": {
+       "s": "lifts-out-a-needed-word"
+      }
+     },
+     {
+      "t": "I saw MYSELF in the lake.",
+      "g": "r",
+      "e": {
+       "s": "lifts-out-a-needed-word"
+      }
+     },
+     {
+      "t": "She is proud of HERSELF.",
+      "g": "r",
+      "e": {
+       "s": "lifts-out-a-needed-word"
+      }
+     },
+     {
+      "t": "The bird saw ITSELF in the mirror.",
+      "g": "r",
+      "e": {
+       "s": "lifts-out-a-needed-word"
+      }
+     },
+     {
+      "t": "Help YOURSELF to some soup.",
+      "g": "r",
+      "e": {
+       "s": "lifts-out-a-needed-word"
+      }
+     },
+     {
+      "t": "They dried THEMSELVES with a towel.",
+      "g": "r",
+      "e": {
+       "s": "lifts-out-a-needed-word"
+      }
+     },
+     {
+      "t": "He taught HIMSELF to read.",
+      "g": "r",
+      "e": {
+       "s": "lifts-out-a-needed-word"
+      }
+     },
+     {
+      "t": "Do not blame YOURSELF.",
+      "g": "r",
+      "e": {
+       "s": "lifts-out-a-needed-word"
+      }
+     },
+     {
+      "t": "She was talking to HERSELF.",
+      "g": "r",
+      "e": {
+       "s": "lifts-out-a-needed-word"
+      }
+     },
+     {
+      "t": "We looked at OURSELVES.",
+      "g": "r",
+      "e": {
+       "s": "lifts-out-a-needed-word"
+      }
+     },
+     {
+      "t": "I baked this bread MYSELF.",
+      "g": "s",
+      "e": {
+       "r": "points-back-is-all"
+      }
+     },
+     {
+      "t": "The queen HERSELF opened the door.",
+      "g": "s",
+      "e": {
+       "r": "points-back-is-all"
+      }
+     },
+     {
+      "t": "He built the boat HIMSELF.",
+      "g": "s",
+      "e": {
+       "r": "points-back-is-all"
+      }
+     },
+     {
+      "t": "The twins painted it THEMSELVES.",
+      "g": "s",
+      "e": {
+       "r": "points-back-is-all"
+      }
+     },
+     {
+      "t": "You said so YOURSELF.",
+      "g": "s",
+      "e": {
+       "r": "points-back-is-all"
+      }
+     },
+     {
+      "t": "The house ITSELF is old.",
+      "g": "s",
+      "e": {
+       "r": "points-back-is-all"
+      }
+     },
+     {
+      "t": "We carried it home OURSELVES.",
+      "g": "s",
+      "e": {
+       "r": "points-back-is-all"
+      }
+     },
+     {
+      "t": "I MYSELF have never been there.",
+      "g": "s",
+      "e": {
+       "r": "points-back-is-all"
+      }
+     },
+     {
+      "t": "She fixed the car HERSELF.",
+      "g": "s",
+      "e": {
+       "r": "points-back-is-all"
+      }
+     },
+     {
+      "t": "The king HIMSELF came.",
+      "g": "s",
+      "e": {
+       "r": "points-back-is-all"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "him-or-himself",
+   "can": "act",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "The bear looks at him",
+      "b": "The bear looks at himself",
+      "n": "at another one; at his own paws, or in a mirror"
+     },
+     {
+      "a": "The doll brushed her",
+      "b": "The doll brushed herself",
+      "n": "another one gets brushed; her own hair gets brushed"
+     },
+     {
+      "a": "They tickled them",
+      "b": "They tickled themselves",
+      "n": "other ones get tickled; each tickles its own tummy, or they tickle one another"
+     }
+    ]
+   },
+   "materials": "three or four toys",
+   "setup": "say the two lines, one after the other: {a} | {b}",
+   "ask": "child plays each with the toys | a fair picture: {n} | ask: how many toys did you need for each? how does the word tell you? | then child plays something, and you say it",
+   "watch": [
+    {
+     "see": "needs another toy for the first line only",
+     "means": "may see that -self points back",
+     "next": "try: he bought him a hat; he bought himself a hat"
+    },
+    {
+     "see": "plays both alike",
+     "means": "may read past -self",
+     "next": "ask: who gets brushed?"
+    },
+    {
+     "see": "says hisself or theirselves",
+     "means": "a form some families use, made like myself",
+     "next": "say: at home so; in school writing himself, themselves"
+    },
+    {
+     "see": "asks: and each other?",
+     "means": "a sharp question: they tickled each other",
+     "next": "play that as a third one"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "tom-and-me",
+   "can": "me",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "Please send the photos to Tom and myself.",
+      "a": "to Tom and me; no I comes before it; many people write myself there since it sounds polite to them"
+     },
+     {
+      "l": "I made myself a sandwich.",
+      "a": "fine as it is: I comes before it, and both are the same person"
+     },
+     {
+      "l": "My sister and myself will come at noon.",
+      "a": "my sister and I will come; many people write myself there since it sounds polite to them"
+     },
+     {
+      "l": "I will carry it myself.",
+      "a": "fine as it is: it makes strong who does it"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "say: this stood in a message: {l}",
+   "ask": "ask: would a school book write it so? how can you find out? | test: look for an I earlier in the sentence; or leave out the other person | answer: {a} | child writes a message with me or myself in it",
+   "watch": [
+    {
+     "see": "looks for the I that myself points back to",
+     "means": "may use the real rule",
+     "next": "try himself and herself"
+    },
+    {
+     "see": "goes by the sound",
+     "means": "often works",
+     "next": "ask for the test too"
+    },
+    {
+     "see": "says that myself is always wrong",
+     "means": "the rule went too far",
+     "next": "say: I hurt me? what do we say?"
+    },
+    {
+     "see": "has heard grown-ups write it",
+     "means": "many do, to be polite",
+     "next": "ask: could a reader misunderstand it? mostly not"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "whose as a question": "asks and tells whose, so it fits two groups",
+  "who that joins": "relative clauses are a later topic",
+  "somebody, nobody": "named in the lesson, not sorted"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/English_pronouns",
+  "https://en.wikipedia.org/wiki/Intensive_pronoun",
+  "https://en.wikipedia.org/wiki/English_personal_pronouns"
+ ],
+ "lines": {
+  "kind": "what does the word in capitals do?",
+  "kind.n": "it stands in for a person or a thing, and does not tell whose, point or ask",
+  "kind.w": "it stands for a thing and its owner: mine is my hat, or whatever thing of mine is meant",
+  "kind.p": "this, that, these and those point, near or far",
+  "kind.a": "it stands where the answer will stand",
+  "self": "leave out the word in capitals. does the sentence still say the same, only less strongly?",
+  "self.r": "without it something is missing: whom, or what? it points back: the same one does it and gets it",
+  "self.s": "without it the sentence says the same; the word only leans on who did it, or on that very one"
+ }
+}

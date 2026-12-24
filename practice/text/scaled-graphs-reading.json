@@ -1,0 +1,169 @@
+{
+ "title": "Reading graphs with a scale",
+ "intro": "Your child is learning to find what one step on a graph is worth, and to use that step only once.",
+ "errors": {
+  "counts-the-lines": {
+   "means": "Your child may be taking each line for 1.",
+   "next": "Say what the first line above 0 is worth, then count up by that."
+  },
+  "adds-instead": {
+   "means": "Your child may be putting the numbers in sight together.",
+   "next": "Say it square by square: 5, 10, 15."
+  },
+  "reads-one-bar": {
+   "means": "Your child may stop after the first number.",
+   "next": "Ask, \"And the other one?\""
+  },
+  "reads-the-wrong-bar": {
+   "means": "Your child may be slipping to the next bar.",
+   "next": "Put a finger on the name and go straight up."
+  },
+  "one-line-off": {
+   "means": "Your child may slip while going across from the top of the bar.",
+   "next": "Lay a ruler from the top of the bar to the numbers."
+  },
+  "multiplies-a-printed-number": {
+   "means": "Your child may be using the step twice.",
+   "next": "Ask, \"Who already counted by the step, you or the one who wrote the numbers?\""
+  },
+  "counts-the-squares": {
+   "means": "Your child may take one square for one.",
+   "next": "Ask, \"How many people is one square?\""
+  },
+  "one-step-off": {
+   "means": "Your child may be losing count.",
+   "next": "Count by the step with a finger on each square."
+  },
+  "gives-the-step": {
+   "means": "Your child may stop after finding the step.",
+   "next": "Ask, \"And where does the bar end?\""
+  },
+  "goes-by-the-height": {
+   "means": "Your child may be comparing squares, not people.",
+   "next": "Work out both numbers first."
+  },
+  "does-not-work-it-out": {
+   "means": "Your child may be guessing.",
+   "next": "Work out both numbers and write them down."
+  },
+  "goes-by-the-step": {
+   "means": "Your child may be looking at the step only.",
+   "next": "Work out both numbers first."
+  }
+ },
+ "tasks": {
+  "twos-quarters-fifties": {
+   "title": "Steps of 2, 25 and 50",
+   "about": "This checks whether your child reads bars with steps of 2, 25 and 50."
+  },
+  "counted-or-printed": {
+   "title": "Counted or printed?",
+   "about": "This checks whether your child tells a counted square from a printed number."
+  },
+  "two-graphs-side-by-side": {
+   "title": "Two graphs side by side",
+   "about": "This checks whether your child compares bars from two graphs with different steps."
+  },
+  "did-lee-use-it-twice": {
+   "title": "Is Lee right?",
+   "materials": "Paper and a pencil, and squared paper if you have it.",
+   "setup": "Draw a side line with {s}, one number on each line. Draw a bar that ends at the line with {b}.",
+   "say": "Say, \"Lee looks at this bar and says: {l}.\" Ask, \"Is Lee right? How would you explain it to Lee?\" Answer: {a}; {h}.",
+   "watch": [
+    {
+     "see": "Agrees with Lee without looking at the graph.",
+     "means": "Your child may trust a sure voice.",
+     "next": "Ask, \"Which number stands beside the top of the bar?\""
+    },
+    {
+     "see": "Points to the printed number.",
+     "means": "Your child may read the side directly.",
+     "next": "Ask, \"And if no numbers were printed, only the step?\""
+    },
+    {
+     "see": "Says Lee is always wrong.",
+     "means": "Your child may expect a trick.",
+     "next": "Check it line by line."
+    },
+    {
+     "see": "Explains when to multiply and when not.",
+     "means": "Your child may see that the step is used once.",
+     "next": "Ask, \"How is it in a picture graph with a key?\""
+    }
+   ]
+  },
+  "from-pictures-to-bars": {
+   "title": "From pictures to bars",
+   "materials": "Squared paper, a ruler and a pencil.",
+   "setup": "Draw this picture graph: {p}.",
+   "say": "Say, \"Make a bar graph that tells just the same. Let one square be worth {s}.\" Your child writes the numbers at the side and draws the bars. Then ask, \"Is anything lost? Which graph is quicker to read? Why does the bar not have as many squares as there were stars?\" Answer: {a}; {q}.",
+   "watch": [
+    {
+     "see": "Draws as many squares as there were stars.",
+     "means": "Your child may be carrying over the pictures, not the people.",
+     "next": "Ask, \"How many people are three stars? How many squares is that?\""
+    },
+    {
+     "see": "Works out the people first, then the squares.",
+     "means": "Your child may hold on to the amount while the picture changes.",
+     "next": "Ask, \"Could you skip the middle step?\""
+    },
+    {
+     "see": "Leaves the half star out.",
+     "means": "Your child may think that a half does not count.",
+     "next": "Ask, \"What is half a star worth here?\""
+    },
+    {
+     "see": "Writes only the squares and no numbers at the side.",
+     "means": "Your child may think that everybody knows the step.",
+     "next": "Ask, \"How will a stranger know?\""
+    }
+   ],
+   "safety": "Keep pencil points away from faces.",
+   "values": {
+    "key: one star is 10 people | swim 3 stars, run 5, dance 2 and a half": "key: one star is 10 people; swim 3 stars, run 5, dance 2 and a half",
+    "key: one star is 4 people | swim 5 stars, run 2, dance 3 and a half": "key: one star is 4 people; swim 5 stars, run 2, dance 3 and a half",
+    "key: one star is 6 people | swim 2 stars, run 4, dance 1 and a half": "key: one star is 6 people; swim 2 stars, run 4, dance 1 and a half"
+   }
+  }
+ },
+ "lines": {
+  "print": "How many people does the bar stand for? Tap one. Then tap the check mark.",
+  "two": "Two graphs have different steps. Which bar stands for more people? Tap one. Then tap the check mark.",
+  "print.sq5x3": "How many people? Tap one. Then tap the check mark.",
+  "print.sq5x3.why": "Here the squares were counted, so multiply: 3 × 5 = 15.",
+  "print.pr5x3": "How many people? Tap one. Then tap the check mark.",
+  "print.pr5x3.why": "The printed number is the amount already: 15. The step has done its work.",
+  "print.sq10x4": "How many people? Tap one. Then tap the check mark.",
+  "print.sq10x4.why": "Here the squares were counted, so multiply: 4 × 10 = 40.",
+  "print.pr10x4": "How many people? Tap one. Then tap the check mark.",
+  "print.pr10x4.why": "The printed number is the amount already: 40. The step has done its work.",
+  "print.sq2x7": "How many people? Tap one. Then tap the check mark.",
+  "print.sq2x7.why": "Here the squares were counted, so multiply: 7 × 2 = 14.",
+  "print.pr2x7": "How many people? Tap one. Then tap the check mark.",
+  "print.pr2x7.why": "The printed number is the amount already: 14. The step has done its work.",
+  "print.sq20x3": "How many people? Tap one. Then tap the check mark.",
+  "print.sq20x3.why": "Here the squares were counted, so multiply: 3 × 20 = 60.",
+  "print.pr20x3": "How many people? Tap one. Then tap the check mark.",
+  "print.pr20x3.why": "The printed number is the amount already: 60. The step has done its work.",
+  "print.sq4x6": "How many people? Tap one. Then tap the check mark.",
+  "print.sq4x6.why": "Here the squares were counted, so multiply: 6 × 4 = 24.",
+  "print.pr4x6": "How many people? Tap one. Then tap the check mark.",
+  "print.pr4x6.why": "The printed number is the amount already: 24. The step has done its work.",
+  "print.sq50x3": "How many people? Tap one. Then tap the check mark.",
+  "print.sq50x3.why": "Here the squares were counted, so multiply: 3 × 50 = 150.",
+  "print.pr50x3": "How many people? Tap one. Then tap the check mark.",
+  "print.pr50x3.why": "The printed number is the amount already: 150. The step has done its work.",
+  "print.sq25x4": "How many people? Tap one. Then tap the check mark.",
+  "print.sq25x4.why": "Here the squares were counted, so multiply: 4 × 25 = 100.",
+  "print.pr25x4": "How many people? Tap one. Then tap the check mark.",
+  "print.pr25x4.why": "The printed number is the amount already: 100. The step has done its work.",
+  "print.sq3x8": "How many people? Tap one. Then tap the check mark.",
+  "print.sq3x8.why": "Here the squares were counted, so multiply: 8 × 3 = 24.",
+  "print.pr3x8": "How many people? Tap one. Then tap the check mark.",
+  "print.pr3x8.why": "The printed number is the amount already: 24. The step has done its work.",
+  "two.a": "Squares times step gives more for A.",
+  "two.b": "Squares times step gives more for B.",
+  "two.s": "Squares times step gives the same number for both."
+ }
+}

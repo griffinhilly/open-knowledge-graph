@@ -1,0 +1,168 @@
+{
+ "title": "Appositives: naming the same one again",
+ "intro": "Your child is learning that an appositive is a noun phrase set right beside another one, and both name the same person or thing. Commas show whether the added part is extra or is needed to tell which one.",
+ "errors": {
+  "needs-the-name-of-a-job": {
+   "means": "Your child may be looking for commas or for a job.",
+   "next": "Put is between the two: the planet is Mars. It is the same one."
+  },
+  "any-extra-part": {
+   "means": "Your child may be taking every added part for the same thing.",
+   "next": "Ask, \"Does it have a verb of its own?\""
+  },
+  "any-noun-beside-it": {
+   "means": "Your child may be looking at the place only.",
+   "next": "Put is between the two and ask, \"Is lunch my sister?\""
+  },
+  "wrong-group": {
+   "means": "Your child may be guessing, or the groups may not be clear yet.",
+   "next": "Do two together and say the reason aloud each time."
+  },
+  "reads-past-the-commas": {
+   "means": "Your child may not know what the pair of commas tells.",
+   "next": "Lift out what stands between the commas. The writer thinks we still know who it is."
+  },
+  "comma-left-out": {
+   "means": "Your child may not hear the two small stops.",
+   "next": "Lift the part out and ask, \"Do we still know who is meant?\" If so, it needs its two commas."
+  },
+  "one-comma-only": {
+   "means": "Your child may be marking the start and forgetting the end.",
+   "next": "The commas work like two handles, one on each side."
+  },
+  "commas-around-what-is-needed": {
+   "means": "Your child may have learned that every appositive takes commas.",
+   "next": "Lift it out and ask, \"Do we still know which one?\""
+  },
+  "comma-at-one-end-of-a-name": {
+   "means": "Your child may be putting a comma where the voice rests.",
+   "next": "Lift the name out. We no longer know which one, so it takes no comma at all."
+  },
+  "says-it-of-the-wrong-one": {
+   "means": "Your child may not see that the place decides who is meant.",
+   "next": "Put is between each of the two people and the part, and ask, \"Who is the pilot?\""
+  }
+ },
+ "tasks": {
+  "same-one-again": {
+   "title": "The same one again",
+   "about": "This checks whether your child can tell an appositive from other groups of words between commas."
+  },
+  "what-the-commas-say": {
+   "title": "What the commas say",
+   "about": "This checks whether your child can use commas to show who is meant and what can be lifted out."
+  },
+  "two-into-one": {
+   "title": "Two into one",
+   "materials": "Paper and a pencil.",
+   "setup": "Write both sentences: {a} {b}",
+   "say": "Say, \"Make one sentence out of the two. The word is must go.\" One way: {ex}. Your child reads it aloud and makes a small stop at each comma. Then your child writes two short sentences for you to join.",
+   "watch": [
+    {
+     "see": "Sets the part right beside the name, with its commas.",
+     "means": "Your child may see that both name the same one.",
+     "next": "Ask, \"Could it stand in front of the name too?\""
+    },
+    {
+     "see": "Writes who is our neighbor.",
+     "means": "That is also a good sentence. It keeps the verb.",
+     "next": "Ask, \"Can you say it without who is?\""
+    },
+    {
+     "see": "Turns it round: Our neighbor, Tariq, fixes clocks.",
+     "means": "That is right too. Each of the two can be the added one.",
+     "next": "Ask, \"What does the reader hear first now?\""
+    },
+    {
+     "see": "Puts one comma.",
+     "means": "Your child may be forgetting the end of the part.",
+     "next": "Your child holds up a hand at the start and at the end of the part."
+    }
+   ]
+  },
+  "cover-it-up": {
+   "title": "Cover it up",
+   "materials": "Paper, a pencil and a strip of paper to cover words.",
+   "setup": "Write this: {line}",
+   "say": "Cover these words with the strip: {part}. Your child reads what is left. Ask, \"Do we still know who or what is meant?\" Answer: {ans}. Ask, \"What do the commas tell a reader?\" Then your child finds such a sentence in a book and tries the strip on it.",
+   "watch": [
+    {
+     "see": "Says that a pair of commas means this can be lifted out.",
+     "means": "Your child may have the reason as well as the rule.",
+     "next": "Your child makes one of each kind."
+    },
+    {
+     "see": "Says the sentence is still a sentence, so the part can go.",
+     "means": "It is true that it is still a sentence. The question is whether we know who is meant.",
+     "next": "Ask, \"Which one? Could I point to it?\""
+    },
+    {
+     "see": "Thinks that long parts can go and short ones stay.",
+     "means": "Your child may be going by length.",
+     "next": "Try \"my cat, Bo,\" and one long name."
+    },
+    {
+     "see": "Finds one in a book that keeps the rule loosely.",
+     "means": "Writers do differ, mostly with short names.",
+     "next": "Ask, \"Is anybody confused by it?\""
+    }
+   ]
+  },
+  "may-i-introduce": {
+   "title": "May I introduce",
+   "materials": "You need nothing.",
+   "setup": "Choose {who}.",
+   "say": "Say, \"Introduce each one in one sentence, as if on a stage. Give a name, what that one is, and one thing that one does.\" For example: Bo, the oldest bear on the shelf, is afraid of the dark. Then you say one with the part beside the wrong name, and your child mends it.",
+   "watch": [
+    {
+     "see": "Uses the pattern with ease.",
+     "means": "Your child may have it as a tool.",
+     "next": "Ask for one with the added part first: The oldest bear on the shelf, Bo is ..."
+    },
+    {
+     "see": "Says who is each time.",
+     "means": "That is fine too.",
+     "next": "Try one without who is."
+    },
+    {
+     "see": "Makes a long string of facts.",
+     "means": "Your child has much to tell.",
+     "next": "Ask, \"Which one fact fits this stage?\""
+    },
+    {
+     "see": "Is shy about performing.",
+     "means": "The stage is not the point.",
+     "next": "A toy can speak, or your child whispers it to you."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "same": "What do the words in capitals do? Tap one. Then tap the check mark.",
+  "same.a": "Put is between the two and it works. Both name the same one.",
+  "same.v": "Who, which or that begins it, and it has a verb of its own. So it is not an appositive.",
+  "same.o": "Put is between it and the noun before it. That does not work, because they are not the same.",
+  "comma.nathan": "The writer keeps the school comma rule. How many brothers does the writer have? Tap one. Then tap the check mark.",
+  "comma.nathan.why": "The commas say that the name could be lifted out. My brother is clear without it, so there is one.",
+  "comma.nora": "The writer keeps the school comma rule. How many cousins does the writer have? Tap one. Then tap the check mark.",
+  "comma.nora.why": "There are no commas. The name is needed to tell which cousin.",
+  "comma.dentist": "Which one is right in school writing? Tap one. Then tap the check mark.",
+  "comma.dentist.why": "A dentist is extra, so it stands between two commas.",
+  "comma.poet": "Which one is right in school writing? Tap one. Then tap the check mark.",
+  "comma.poet.why": "Without the name we would not know which poet, so there are no commas.",
+  "comma.mars": "Which one is right in school writing? Tap one. Then tap the check mark.",
+  "comma.mars.why": "Without the name we would not know which planet, so there are no commas.",
+  "comma.paris": "Which one is right in school writing? Tap one. Then tap the check mark.",
+  "comma.paris.why": "France has only one capital. The name is extra, so it stands between two commas.",
+  "comma.dogs": "Which one is right in school writing? Tap one. Then tap the check mark.",
+  "comma.dogs.why": "Without the name we would not know which of the three dogs, so there are no commas.",
+  "comma.boat": "Which one is right in school writing? Tap one. Then tap the check mark.",
+  "comma.boat.why": "Our old boat is extra, because the name already says which one. It takes two commas.",
+  "comma.ana": "Which sentence says so? Tap one. Then tap the check mark.",
+  "comma.ana.why": "A pilot stands right beside Ana, so it names Ana.",
+  "comma.aunt": "Which sentence says so? Tap one. Then tap the check mark.",
+  "comma.aunt.why": "A pilot stands right beside my aunt, so it names my aunt.",
+  "comma.cook": "Which sentence says so? Tap one. Then tap the check mark.",
+  "comma.cook.why": "Once a cook stands right beside our neighbor, so it tells about our neighbor."
+ }
+}

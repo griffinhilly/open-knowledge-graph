@@ -1,0 +1,581 @@
+{
+ "topic": "division-grouping-2nd",
+ "understand": {
+  "two": "the same division can ask two things: how many groups, or how many in each",
+  "answer": "the answer needs a word: 4 boxes is not the same as 4 pens",
+  "size": "with the same amount, larger groups make fewer groups",
+  "back": "groups times the size of a group, and what is left, makes the whole again"
+ },
+ "can": {
+  "means": {
+   "claim": "recognize",
+   "does": "says what the answer of a division counts"
+  },
+  "more": {
+   "claim": "explain",
+   "does": "tells which makes more groups"
+  },
+  "full": {
+   "claim": "produce",
+   "does": "finds every group size with nothing left"
+  },
+  "back": {
+   "claim": "transfer",
+   "does": "finds the whole from groups and leftovers"
+  }
+ },
+ "errors": {
+  "takes-it-for-the-total": {
+   "looks": "takes the answer for the whole amount",
+   "suggests": "may not have the three numbers apart",
+   "next": "ask: which number tells how many there are altogether?"
+  },
+  "mixes-up-groups-and-size": {
+   "looks": "takes the number of groups for the size of a group, or the other way round",
+   "suggests": "may read the numbers without what they count",
+   "next": "draw what the story tells: one full group, or the row of empty groups"
+  },
+  "goes-by-the-total": {
+   "looks": "goes by the larger amount",
+   "suggests": "may leave out the size of the groups",
+   "next": "draw both and count the groups"
+  },
+  "does-not-count-the-groups": {
+   "looks": "picks an answer without counting the groups",
+   "suggests": "may have slipped, or guessed",
+   "next": "hop up to the amount by the size of the group, count the hops"
+  },
+  "bigger-groups-seem-more": {
+   "looks": "thinks that larger groups make more groups",
+   "suggests": "may take a large number for more",
+   "next": "pack 12 things in twos, then in sixes"
+  }
+ },
+ "lines": {
+  "many": "All groups are full. Which one makes more groups?",
+  "many.a": "count how often the group fits: the first makes more groups",
+  "many.b": "count how often the group fits: the second makes more groups",
+  "many.same": "count how often the group fits: both make the same number",
+  "means.t0": "What does the 4 count?",
+  "means.t0.why": "the story tells how many are in one group; the 4 is the number of groups: boxes",
+  "means.t1": "What does the 4 count?",
+  "means.t1.why": "the story tells how many groups there are; the 4 is how many in each: pens for each person",
+  "means.t2": "What does the 3 count?",
+  "means.t2.why": "the story tells how many are in one group; the 3 is the number of groups: shelves",
+  "means.t3": "What does the 3 count?",
+  "means.t3.why": "the story tells how many groups there are; the 3 is how many in each: books on each shelf",
+  "means.t4": "What does the 5 count?",
+  "means.t4.why": "the story tells how many are in one group; the 5 is the number of groups: vases",
+  "means.t5": "What does the 5 count?",
+  "means.t5.why": "the story tells how many groups there are; the 5 is how many in each: flowers in each vase",
+  "means.t6": "What does the 2 count?",
+  "means.t6.why": "the story tells how many are in one group; the 2 is the number of groups: teams",
+  "means.t7": "What does the 2 count?",
+  "means.t7.why": "the story tells how many groups there are; the 2 is how many in each: players in each team",
+  "means.t8": "What does the 6 count?",
+  "means.t8.why": "the story tells how many are in one group; the 6 is the number of groups: songs",
+  "means.t9": "What does the 6 count?",
+  "means.t9.why": "the story tells how many groups there are; the 6 is how many in each: minutes for each song",
+  "means.t10": "What does the 4 count?",
+  "means.t10.why": "the story tells how many are in one group; the 4 is the number of groups: weeks",
+  "means.t11": "What does the 4 count?",
+  "means.t11.why": "the story tells how many groups there are; the 4 is how many in each: tiles in each row"
+ },
+ "tasks": [
+  {
+   "id": "what-does-the-answer-count",
+   "can": "means",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "means",
+    "items": [
+     {
+      "id": "t0",
+      "show": "24 pens, 6 in each box. 24 ÷ 6 = 4.",
+      "a": "boxes",
+      "no": {
+       "pens in each box": "mixes-up-groups-and-size",
+       "all the pens": "takes-it-for-the-total"
+      }
+     },
+     {
+      "id": "t1",
+      "show": "24 pens for 6 people, all get the same. 24 ÷ 6 = 4.",
+      "a": "pens for each person",
+      "no": {
+       "people": "mixes-up-groups-and-size",
+       "all the pens": "takes-it-for-the-total"
+      }
+     },
+     {
+      "id": "t2",
+      "show": "15 books, 5 on each shelf. 15 ÷ 5 = 3.",
+      "a": "shelves",
+      "no": {
+       "books on each shelf": "mixes-up-groups-and-size",
+       "all the books": "takes-it-for-the-total"
+      }
+     },
+     {
+      "id": "t3",
+      "show": "15 books on 5 shelves, the same on each. 15 ÷ 5 = 3.",
+      "a": "books on each shelf",
+      "no": {
+       "shelves": "mixes-up-groups-and-size",
+       "all the books": "takes-it-for-the-total"
+      }
+     },
+     {
+      "id": "t4",
+      "show": "20 flowers, 4 in each vase. 20 ÷ 4 = 5.",
+      "a": "vases",
+      "no": {
+       "flowers in each vase": "mixes-up-groups-and-size",
+       "all the flowers": "takes-it-for-the-total"
+      }
+     },
+     {
+      "id": "t5",
+      "show": "20 flowers in 4 vases, the same in each. 20 ÷ 4 = 5.",
+      "a": "flowers in each vase",
+      "no": {
+       "vases": "mixes-up-groups-and-size",
+       "all the flowers": "takes-it-for-the-total"
+      }
+     },
+     {
+      "id": "t6",
+      "show": "18 players, 9 in each team. 18 ÷ 9 = 2.",
+      "a": "teams",
+      "no": {
+       "players in each team": "mixes-up-groups-and-size",
+       "all the players": "takes-it-for-the-total"
+      }
+     },
+     {
+      "id": "t7",
+      "show": "18 players make 9 equal teams. 18 ÷ 9 = 2.",
+      "a": "players in each team",
+      "no": {
+       "teams": "mixes-up-groups-and-size",
+       "all the players": "takes-it-for-the-total"
+      }
+     },
+     {
+      "id": "t8",
+      "show": "30 minutes, 5 minutes for each song. 30 ÷ 5 = 6.",
+      "a": "songs",
+      "no": {
+       "minutes for each song": "mixes-up-groups-and-size",
+       "all the minutes": "takes-it-for-the-total"
+      }
+     },
+     {
+      "id": "t9",
+      "show": "30 minutes for 5 songs, all equally long. 30 ÷ 5 = 6.",
+      "a": "minutes for each song",
+      "no": {
+       "songs": "mixes-up-groups-and-size",
+       "all the minutes": "takes-it-for-the-total"
+      }
+     },
+     {
+      "id": "t10",
+      "show": "28 days, 7 days in each week. 28 ÷ 7 = 4.",
+      "a": "weeks",
+      "no": {
+       "days in each week": "mixes-up-groups-and-size",
+       "all the days": "takes-it-for-the-total"
+      }
+     },
+     {
+      "id": "t11",
+      "show": "28 tiles in 7 equal rows. 28 ÷ 7 = 4.",
+      "a": "tiles in each row",
+      "no": {
+       "rows": "mixes-up-groups-and-size",
+       "all the tiles": "takes-it-for-the-total"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "who-gets-more-groups",
+   "can": "more",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "many",
+    "groups": {
+     "a": "the first",
+     "b": "the second",
+     "same": "both the same"
+    },
+    "items": [
+     {
+      "t": "First: 24 in groups of 4. Second: 24 in groups of 6.",
+      "g": "a",
+      "e": {
+       "b": "bigger-groups-seem-more",
+       "same": "does-not-count-the-groups"
+      }
+     },
+     {
+      "t": "First: 20 in groups of 5. Second: 20 in groups of 2.",
+      "g": "b",
+      "e": {
+       "a": "bigger-groups-seem-more",
+       "same": "does-not-count-the-groups"
+      }
+     },
+     {
+      "t": "First: 18 in groups of 3. Second: 12 in groups of 2.",
+      "g": "same",
+      "e": {
+       "a": "goes-by-the-total",
+       "b": "does-not-count-the-groups"
+      }
+     },
+     {
+      "t": "First: 30 in groups of 6. Second: 15 in groups of 3.",
+      "g": "same",
+      "e": {
+       "a": "goes-by-the-total",
+       "b": "does-not-count-the-groups"
+      }
+     },
+     {
+      "t": "First: 30 in groups of 5. Second: 30 in groups of 10.",
+      "g": "a",
+      "e": {
+       "b": "bigger-groups-seem-more",
+       "same": "does-not-count-the-groups"
+      }
+     },
+     {
+      "t": "First: 16 in groups of 8. Second: 16 in groups of 2.",
+      "g": "b",
+      "e": {
+       "a": "bigger-groups-seem-more",
+       "same": "does-not-count-the-groups"
+      }
+     },
+     {
+      "t": "First: 12 in groups of 3. Second: 20 in groups of 5.",
+      "g": "same",
+      "e": {
+       "a": "does-not-count-the-groups",
+       "b": "goes-by-the-total"
+      }
+     },
+     {
+      "t": "First: 40 in groups of 10. Second: 15 in groups of 5.",
+      "g": "a",
+      "e": {
+       "b": "does-not-count-the-groups",
+       "same": "does-not-count-the-groups"
+      }
+     },
+     {
+      "t": "First: 28 in groups of 4. Second: 18 in groups of 2.",
+      "g": "b",
+      "e": {
+       "a": "goes-by-the-total",
+       "same": "does-not-count-the-groups"
+      }
+     },
+     {
+      "t": "First: 36 in groups of 6. Second: 21 in groups of 3.",
+      "g": "b",
+      "e": {
+       "a": "goes-by-the-total",
+       "same": "does-not-count-the-groups"
+      }
+     },
+     {
+      "t": "First: 24 in groups of 8. Second: 9 in groups of 3.",
+      "g": "same",
+      "e": {
+       "a": "goes-by-the-total",
+       "b": "does-not-count-the-groups"
+      }
+     },
+     {
+      "t": "First: 35 in groups of 5. Second: 42 in groups of 6.",
+      "g": "same",
+      "e": {
+       "a": "does-not-count-the-groups",
+       "b": "goes-by-the-total"
+      }
+     },
+     {
+      "t": "First: 27 in groups of 9. Second: 16 in groups of 4.",
+      "g": "b",
+      "e": {
+       "a": "goes-by-the-total",
+       "same": "does-not-count-the-groups"
+      }
+     },
+     {
+      "t": "First: 45 in groups of 5. Second: 50 in groups of 10.",
+      "g": "a",
+      "e": {
+       "b": "goes-by-the-total",
+       "same": "does-not-count-the-groups"
+      }
+     },
+     {
+      "t": "First: 14 in groups of 2. Second: 32 in groups of 4.",
+      "g": "b",
+      "e": {
+       "a": "does-not-count-the-groups",
+       "same": "does-not-count-the-groups"
+      }
+     },
+     {
+      "t": "First: 48 in groups of 6. Second: 24 in groups of 3.",
+      "g": "same",
+      "e": {
+       "a": "goes-by-the-total",
+       "b": "does-not-count-the-groups"
+      }
+     },
+     {
+      "t": "First: 10 in groups of 2. Second: 40 in groups of 8.",
+      "g": "same",
+      "e": {
+       "a": "does-not-count-the-groups",
+       "b": "goes-by-the-total"
+      }
+     },
+     {
+      "t": "First: 30 in groups of 3. Second: 40 in groups of 5.",
+      "g": "a",
+      "e": {
+       "b": "goes-by-the-total",
+       "same": "does-not-count-the-groups"
+      }
+     },
+     {
+      "t": "First: 18 in groups of 9. Second: 20 in groups of 5.",
+      "g": "b",
+      "e": {
+       "a": "bigger-groups-seem-more",
+       "same": "does-not-count-the-groups"
+      }
+     },
+     {
+      "t": "First: 25 in groups of 5. Second: 24 in groups of 4.",
+      "g": "b",
+      "e": {
+       "a": "goes-by-the-total",
+       "same": "does-not-count-the-groups"
+      }
+     },
+     {
+      "t": "First: 32 in groups of 8. Second: 12 in groups of 2.",
+      "g": "b",
+      "e": {
+       "a": "goes-by-the-total",
+       "same": "does-not-count-the-groups"
+      }
+     },
+     {
+      "t": "First: 21 in groups of 7. Second: 27 in groups of 9.",
+      "g": "same",
+      "e": {
+       "a": "does-not-count-the-groups",
+       "b": "goes-by-the-total"
+      }
+     },
+     {
+      "t": "First: 54 in groups of 6. Second: 36 in groups of 9.",
+      "g": "a",
+      "e": {
+       "b": "bigger-groups-seem-more",
+       "same": "does-not-count-the-groups"
+      }
+     },
+     {
+      "t": "First: 8 in groups of 2. Second: 28 in groups of 7.",
+      "g": "same",
+      "e": {
+       "a": "does-not-count-the-groups",
+       "b": "goes-by-the-total"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "every-box-must-be-full",
+   "can": "full",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 12,
+      "a": "1, 2, 3, 4, 6 and 12",
+      "x": 5,
+      "m": 13,
+      "y": "1 and 13",
+      "v": "3 boxes of 4 and 4 boxes of 3"
+     },
+     {
+      "n": 18,
+      "a": "1, 2, 3, 6, 9 and 18",
+      "x": 4,
+      "m": 17,
+      "y": "1 and 17",
+      "v": "3 boxes of 6 and 6 boxes of 3"
+     },
+     {
+      "n": 20,
+      "a": "1, 2, 4, 5, 10 and 20",
+      "x": 3,
+      "m": 19,
+      "y": "1 and 19",
+      "v": "4 boxes of 5 and 5 boxes of 4"
+     },
+     {
+      "n": 24,
+      "a": "1, 2, 3, 4, 6, 8, 12 and 24",
+      "x": 5,
+      "m": 23,
+      "y": "1 and 23",
+      "v": "4 boxes of 6 and 6 boxes of 4"
+     }
+    ]
+   },
+   "materials": "24 small things of one kind, such as buttons or paper squares | paper and pencil",
+   "setup": "lay out {n} things",
+   "ask": "say: these must go into boxes; every box holds the same number and every box is full | ask: how many can go into one box? find all the ways; write each one with ÷ | ask: what happens with {x} in a box? | then ask: what if there were {m} things? | answer: {a} in a box | {x} does not work, some are left over | with {m} only {y} work",
+   "watch": [
+    {
+     "see": "finds pairs, such as {v}",
+     "means": "sees that two answers come together",
+     "next": "ask: how do you know that you have them all?"
+    },
+    {
+     "see": "takes boxes that are not all full",
+     "means": "may forget the rule",
+     "next": "ask: which box is not full? does that fit the rule?"
+    },
+    {
+     "see": "leaves out 1 and {n}",
+     "means": "they feel strange, and they fit",
+     "next": "ask: could there be one single box?"
+    },
+    {
+     "see": "mixes up boxes and things in a box when writing it down",
+     "means": "may not know yet what the answer counts",
+     "next": "write a word behind each number"
+    }
+   ],
+   "safety": "small pieces: choking risk for a child under 3 or one who mouths things; count them out and back in"
+  },
+  {
+   "id": "how-many-were-there",
+   "can": "back",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": 4,
+      "k": 5,
+      "r": 2,
+      "n": 22,
+      "n0": 20,
+      "t": "stickers",
+      "b": "envelopes",
+      "f": 2
+     },
+     {
+      "s": 6,
+      "k": 4,
+      "r": 3,
+      "n": 27,
+      "n0": 24,
+      "t": "eggs",
+      "b": "cartons",
+      "f": 3
+     },
+     {
+      "s": 5,
+      "k": 4,
+      "r": 3,
+      "n": 23,
+      "n0": 20,
+      "t": "pencils",
+      "b": "boxes",
+      "f": 2
+     },
+     {
+      "s": 3,
+      "k": 8,
+      "r": 2,
+      "n": 26,
+      "n0": 24,
+      "t": "tennis balls",
+      "b": "cans",
+      "f": 1
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "tell: somebody packed {t}, {s} in each of the {b}; now there are {k} full {b} and {r} loose {t}",
+   "ask": "ask: how many {t} were there at first? how do you know? | child draws it or works it out | then ask: how many more {t} would fill one more? | then child makes such a riddle for you | answer: {k} × {s} = {n0}, and {r} make {n} | {f} more would fill one more",
+   "watch": [
+    {
+     "see": "works out the packed ones, then adds the loose ones",
+     "means": "may see that packing can be undone",
+     "next": "ask: which division belongs to it?"
+    },
+    {
+     "see": "adds the three numbers",
+     "means": "may not see that each number counts something else",
+     "next": "draw one full pack: how many are in it?"
+    },
+    {
+     "see": "forgets the loose ones",
+     "means": "may stop after the first step",
+     "next": "ask: is everything counted that was there?"
+    },
+    {
+     "see": "counts one by one in a drawing",
+     "means": "a safe way",
+     "next": "ask: could you count by the pack?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "which question a story asks, and what a leftover means": "division-as-grouping",
+  "taking away again and again": "division-introduction-grouping",
+  "sharing out": "division-equal-sharing-2nd"
+ },
+ "sources": [
+  "https://www.ncetm.org.uk/media/gplnzed3/pska-mult-q6.pdf"
+ ]
+}

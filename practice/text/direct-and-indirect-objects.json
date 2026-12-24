@@ -1,0 +1,167 @@
+{
+ "title": "Direct and indirect objects",
+ "intro": "Your child is learning that the direct object answers what or whom after the verb, and the indirect object tells who gets it. The order of the words carries the meaning.",
+ "errors": {
+  "thing-for-the-getter": {
+   "means": "Your child may have the two names the wrong way round.",
+   "next": "Ask, \"What was sent? And who got it?\""
+  },
+  "person-must-be-the-getter": {
+   "means": "Your child may think that persons always get something.",
+   "next": "Ask, \"What else is in the sentence that could be given?\""
+  },
+  "getter-for-the-thing": {
+   "means": "Your child may be taking the noun right after the verb.",
+   "next": "Ask, \"What was sent? Not the friend.\""
+  },
+  "link-takes-no-object": {
+   "means": "Your child may ask what and stop there.",
+   "next": "Try is: Maria is a doctor. The two are the same person."
+  },
+  "subject-or-time": {
+   "means": "Your child may be guessing.",
+   "next": "Find the verb. Then ask, \"What? And who gets it?\""
+  },
+  "wrong-group": {
+   "means": "Your child may be guessing, or the groups may not be clear yet.",
+   "next": "Do two together and say the reason aloud each time."
+  },
+  "swaps-gift-and-getter": {
+   "means": "Your child may be keeping the order and only adding to.",
+   "next": "Ask, \"Which of the two moves?\""
+  },
+  "to-and-for": {
+   "means": "Use to when it goes there, and use for when it is done for that one.",
+   "next": "Ask, \"Does it move to somebody, or is it made or found for somebody?\""
+  },
+  "uses-the-short-form-everywhere": {
+   "means": "Other verbs work like that, and so do other languages.",
+   "next": "Learn the few verbs that need to: explain, say, describe."
+  }
+ },
+ "tasks": {
+  "which-job": {
+   "title": "Which job?",
+   "about": "This checks whether your child can tell the direct object, the indirect object and other words apart."
+  },
+  "turn-it-round": {
+   "title": "Turn it round",
+   "about": "This checks whether your child can say the same thing with to or for."
+  },
+  "give-it-and-say-it": {
+   "title": "Give it, say it",
+   "materials": "Two or three toys, and a spoon, a sock and a book.",
+   "setup": "Give {g} to {t}, without a word.",
+   "say": "Say, \"Tell me what I did, in two ways.\" {a}. {b}. Ask, \"What was given? Who got it?\" Then your child does it with other things, and you say it. Last, try throw, show, lend and bring with the toys.",
+   "watch": [
+    {
+     "see": "Says it in both ways.",
+     "means": "Your child may have both patterns ready.",
+     "next": "Ask, \"When would you use each?\" The end sounds stronger."
+    },
+    {
+     "see": "Says only the one with to.",
+     "means": "That is right. Many children find that one first.",
+     "next": "Ask, \"Can you do it without to?\""
+    },
+    {
+     "see": "Says, \"You gave the spoon a bear.\"",
+     "means": "The order went wrong, but the thought may be sound.",
+     "next": "Play that the spoon gets the bear. Ask, \"Is that what happened?\""
+    },
+    {
+     "see": "Tells only what was given.",
+     "means": "Your child answers the first question.",
+     "next": "Ask, \"Who has it now?\""
+    }
+   ]
+  },
+  "who-gets-whom": {
+   "title": "Who gets whom?",
+   "materials": "Paper and a pencil.",
+   "setup": "Write both sentences: {a}. {b}.",
+   "say": "Say, \"Draw one picture for each.\" Answer: {n}. Ask, \"Only two words changed places. What else changed?\" Your child says both with to or for, to make sure. Then your child writes such a pair.",
+   "watch": [
+    {
+     "see": "Draws two different pictures.",
+     "means": "Your child may see that order carries the meaning.",
+     "next": "Ask, \"What happens if you put to in front?\""
+    },
+    {
+     "see": "Draws the sensible one twice.",
+     "means": "Your child may be reading what is likely and not what is written.",
+     "next": "Point to the word right after the verb and say, \"This one gets it.\""
+    },
+    {
+     "see": "Laughs and asks if one may say that.",
+     "means": "It is silly, but it is a whole sentence.",
+     "next": "Your child writes a sillier one."
+    },
+    {
+     "see": "Gets one of the two round the wrong way.",
+     "means": "The pattern is hard when both could get something.",
+     "next": "Act it out with toys."
+    }
+   ]
+  },
+  "try-the-verb": {
+   "title": "Try the verb",
+   "materials": "Paper and a pencil.",
+   "setup": "Write the three verbs: {v}.",
+   "say": "Say, \"Try each verb like this: ... me the ... Say aloud what sounds like school English.\" Answer: {ans}. Your child makes two lists, one for verbs that work without to and one for verbs that need to. Then your child adds four more verbs.",
+   "watch": [
+    {
+     "see": "Trusts the ear and checks with a sentence.",
+     "means": "That is a good way for new verbs.",
+     "next": "Try send, lend, teach and sing."
+    },
+    {
+     "see": "Says that explain me is fine.",
+     "means": "In many languages and in some places, people say so.",
+     "next": "School English does it with to. Learn those few."
+    },
+    {
+     "see": "Finds that eat me a cake sounds odd.",
+     "means": "Eating gives nothing to anybody.",
+     "next": "Ask, \"What do the verbs in the first list have in common?\""
+    },
+    {
+     "see": "Asks for the rule.",
+     "means": "There is no simple one. Even experts still discuss it.",
+     "next": "Keep the list and add to it."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "job": "What job do the words in capitals do? Tap one. Then tap the check mark.",
+  "job.d": "Find the verb, and then ask what or whom. This is the answer.",
+  "job.i": "It tells who gets the thing, and the thing stands right after it.",
+  "job.x": "It is not the answer to what or whom, and it is not the one who gets something.",
+  "job.link": "The verb only links. Both name the same one, so it is no object.",
+  "job.subj": "This one does the action. It is the subject.",
+  "job.time": "It tells when or how long.",
+  "turn.letter": "Which one tells the same? Tap one. Then tap the check mark.",
+  "turn.letter.why": "The letter goes to the friend. For her friend could mean that she posted it in the place of the friend.",
+  "turn.soup": "Which one tells the same? Tap one. Then tap the check mark.",
+  "turn.soup.why": "With make, cook, buy and find, the word is for.",
+  "turn.bed": "Which one tells the same? Tap one. Then tap the check mark.",
+  "turn.bed.why": "The bed is bought, and the cat gets it. With buy, the word is for.",
+  "turn.twins": "Which one tells the same? Tap one. Then tap the check mark.",
+  "turn.twins.why": "The story is told, and the twins hear it.",
+  "turn.plant": "Which one tells the same? Tap one. Then tap the check mark.",
+  "turn.plant.why": "The water is given, and the plant gets it.",
+  "turn.seat": "Which one tells the same? Tap one. Then tap the check mark.",
+  "turn.seat.why": "The seat is found. With find, the word is for.",
+  "turn.room": "Which one tells the same? Tap one. Then tap the check mark.",
+  "turn.room.why": "I see the room. He showed me to his room says that he led me there.",
+  "turn.cake": "Which one tells the same? Tap one. Then tap the check mark.",
+  "turn.cake.why": "The cake is baked, and luckily the aunt is not. With bake, the word is for.",
+  "turn.bike": "Which one tells the same? Tap one. Then tap the check mark.",
+  "turn.bike.why": "The bike is lent, and Rosa has it now.",
+  "turn.explain": "Which one is right in school English? Tap one. Then tap the check mark.",
+  "turn.explain.why": "Explain always takes to in school English. Show and tell can do without it.",
+  "turn.hello": "Which one tells the same in school English? Tap one. Then tap the check mark.",
+  "turn.hello.why": "Say takes to: He said hello to me."
+ }
+}

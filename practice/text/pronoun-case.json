@@ -1,0 +1,133 @@
+{
+ "title": "I or me, she or her",
+ "intro": "Your child is learning that many pronouns have two forms. In school English, I, he and she are for the subject of the verb, and me, him and her come after a verb or a word such as for.",
+ "errors": {
+  "me-in-front-of-the-verb": {
+   "means": "Your child may speak that way at home, where it is quite usual.",
+   "next": "Leave the other one out: Me made soup? In school writing it is I made soup."
+  },
+  "and-i-is-always-right": {
+   "means": "Your child may often have been told to say Ben and I.",
+   "next": "Leave Ben out and ask, \"She called I?\""
+  },
+  "wrong-group": {
+   "means": "Your child may be guessing, or the groups may not be clear yet.",
+   "next": "Do two together and say the reason aloud each time."
+  },
+  "object-form-in-front": {
+   "means": "Your child may speak that way at home.",
+   "next": "Leave the other one out and listen."
+  },
+  "owner-form": {
+   "means": "Your child may be guessing, since nothing is owned here.",
+   "next": "Ask, \"His what?\""
+  },
+  "subject-form-after": {
+   "means": "Your child may think it sounds more correct.",
+   "next": "Leave the other one out and listen."
+  }
+ },
+ "tasks": {
+  "i-or-me": {
+   "title": "I or me?",
+   "about": "This checks whether your child can choose I or me in a pair."
+  },
+  "the-others-too": {
+   "title": "The others too",
+   "about": "This checks whether your child can choose the form for he, she, we and they too."
+  },
+  "leave-one-out": {
+   "title": "Leave one out",
+   "materials": "Paper, a pencil and a strip of paper.",
+   "setup": "Write this: {l}",
+   "say": "Ask, \"Would a school book write it so?\" Your child covers the other person and the word and, reads what is left aloud, and decides. Answer: {a}. Ask, \"Why is it so much easier with one person?\" Then your child writes one for you, right or not.",
+   "watch": [
+    {
+     "see": "Uses the test without being told.",
+     "means": "Your child may have a tool for new sentences.",
+     "next": "Try we or us with a noun, as in us kids."
+    },
+    {
+     "see": "Finds that the short form sounds fine too, as in her built a raft.",
+     "means": "This may be the way your family speaks. It has its own rules.",
+     "next": "Say, \"At home we can say it so. A school book has she built.\""
+    },
+    {
+     "see": "Changes all to I, to be on the safe side.",
+     "means": "That is how between you and I began.",
+     "next": "Ask, \"Would you say, Give it to I?\""
+    },
+    {
+     "see": "Wants to put the other person first.",
+     "means": "That is a matter of being polite, not of grammar.",
+     "next": "Both orders are possible."
+    }
+   ]
+  },
+  "friend-or-report": {
+   "title": "Friend or report?",
+   "materials": "You need nothing.",
+   "setup": "Set the scene: {s}.",
+   "say": "Say, \"Say it as to a good friend. Then say it as for a school report or a king.\" One answer: {a} Ask, \"Which one would sound odd in the wrong place?\" Ask, \"Does anybody at home say it in still another way?\"",
+   "watch": [
+    {
+     "see": "Switches with ease.",
+     "means": "Your child may hear that speech fits the place.",
+     "next": "Play it with a king who speaks like a friend."
+    },
+    {
+     "see": "Says that the friend's form is wrong.",
+     "means": "Your child has learned the school rule. It is not the only one.",
+     "next": "Ask, \"Do your friends understand it? Who says it so?\""
+    },
+    {
+     "see": "Has no form for the report.",
+     "means": "Your child may hear it less.",
+     "next": "Use the test and leave Sam out."
+    },
+    {
+     "see": "Brings a form from another place or language.",
+     "means": "That is worth hearing.",
+     "next": "Collect them and ask, \"Who says that, and where?\""
+    }
+   ],
+   "values": {
+    "to a friend many say me and Sam built it; in a report: Sam and I built it": "to a friend, many say me and Sam built it. In a report it is Sam and I built it.",
+    "nearly everybody says it's me; it is I sounds like a king in a play": "nearly everybody says it's me. It is I sounds like a king in a play.",
+    "most say who did you give it to?; very formal: to whom did you give it?": "most people say, \"Who did you give it to?\" The very formal way is, \"To whom did you give it?\"",
+    "most say taller than me; very formal: taller than I am": "most people say taller than me. The very formal way is taller than I am."
+   }
+  }
+ },
+ "lines": {
+  "ime": "Which one goes in the gap in school English? Tap one. Then tap the check mark.",
+  "ime.i": "Leave the other one out and you get I, as in I did it. The pair is the subject of the verb.",
+  "ime.m": "Leave the other one out and you get me, as in she called me or it is for me. The pair comes after a verb, or after a word such as for or behind.",
+  "form.sing": "What goes in the gap in school English? Tap one. Then tap the check mark.",
+  "form.sing.why": "Leave Ana out: He sings well.",
+  "form.leo": "What goes in the gap in school English? Tap one. Then tap the check mark.",
+  "form.leo.why": "Leave Leo out: I sat behind her.",
+  "form.prize": "What goes in the gap in school English? Tap one. Then tap the check mark.",
+  "form.prize.why": "Leave Kim out: The prize goes to them.",
+  "form.we": "What goes in the gap in school English? Tap one. Then tap the check mark.",
+  "form.we.why": "Leave two out: We are the last ones.",
+  "form.thanks": "What goes in the gap in school English? Tap one. Then tap the check mark.",
+  "form.thanks.why": "Leave all out: The coach is proud of us.",
+  "form.cat": "What goes in the gap in school English? Tap one. Then tap the check mark.",
+  "form.cat.why": "Leave the cat out: She lives upstairs.",
+  "form.uncle": "What goes in the gap in school English? Tap one. Then tap the check mark.",
+  "form.uncle.why": "Leave Mei out: My uncle took him along.",
+  "form.cook": "What goes in the gap in school English? Tap one. Then tap the check mark.",
+  "form.cook.why": "Leave the twins out: What did they cook?",
+  "form.letter": "What goes in the gap in school English? Tap one. Then tap the check mark.",
+  "form.letter.why": "Leave Rosa out: The letter is from her.",
+  "form.guard": "What goes in the gap in school English? Tap one. Then tap the check mark.",
+  "form.guard.why": "Leave Omar out: She was seen. She is the subject, though the guard does the seeing.",
+  "form.ball": "What goes in the gap in school English? Tap one. Then tap the check mark.",
+  "form.ball.why": "Leave the dog out, and the ball lay near him.",
+  "form.noon": "What goes in the gap in school English? Tap one. Then tap the check mark.",
+  "form.noon.why": "Leave Kim out: They left the house.",
+  "form.told": "What goes in the gap in school English? Tap one. Then tap the check mark.",
+  "form.told.why": "Leave you out: Who told them?"
+ }
+}

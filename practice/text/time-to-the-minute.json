@@ -1,0 +1,166 @@
+{
+ "title": "Minutes past and minutes to",
+ "intro": "Your child is learning that 3:47 and 13 minutes to 4 are the same moment, seen from two sides.",
+ "errors": {
+  "mixes-past-and-to": {
+   "means": "Your child may be missing the small word.",
+   "next": "Show the full hour on the dial and ask, \"Are we before it or after it?\""
+  },
+  "keeps-the-hour": {
+   "means": "Your child may not know that to names the hour that comes.",
+   "next": "Ask, \"Which hour are we waiting for?\""
+  },
+  "miscounts-the-minutes": {
+   "means": "Your child may slip while counting up.",
+   "next": "Jump by tens and fives to 60, then check that both add up to 60."
+  },
+  "counts-an-hour-as-a-hundred": {
+   "means": "Your child may forget that an hour has 60 minutes.",
+   "next": "Ask, \"How many minutes to the next full hour?\""
+  },
+  "stops-at-the-hour": {
+   "means": "Your child may stop too early.",
+   "next": "Ask, \"Does the bus leave on the hour?\""
+  },
+  "counts-from-the-hour-only": {
+   "means": "Your child may be counting from the full hour and not from now.",
+   "next": "Ask, \"What time is it now?\" Start counting there."
+  },
+  "one-minute-off": {
+   "means": "Your child may count the start as one, or lose one on the way.",
+   "next": "Count the steps, not the times."
+  }
+ },
+ "tasks": {
+  "to-or-past": {
+   "title": "To or past?",
+   "about": "This checks whether your child changes between minutes past and minutes to."
+  },
+  "how-long-until-the-bus": {
+   "title": "How long until the bus?",
+   "about": "This checks whether your child finds how many minutes are left."
+  },
+  "will-we-catch-it": {
+   "title": "Will we catch it?",
+   "materials": "Paper and a pencil, and a dial with two paper hands if it helps.",
+   "setup": "Tell it as a story: {b}. The way there takes {w}, and you want {o} to spare.",
+   "say": "Ask, \"When must we leave at the latest?\" Your child shows the way back on a line or a dial. Then ask, \"It is five minutes later than that now. What could we still do?\" Answer: {a}; {c}. Then plan a real way with your own times.",
+   "watch": [
+    {
+     "see": "Adds the minutes to the time.",
+     "means": "Your child may be going forward where the story goes back.",
+     "next": "Ask, \"Do we leave before or after that?\""
+    },
+    {
+     "see": "Takes away as with ordinary numbers and gets 60 or more minutes.",
+     "means": "Your child may forget that an hour has 60 minutes.",
+     "next": "Go back to the full hour first."
+    },
+    {
+     "see": "Takes away the way only.",
+     "means": "Your child may forget the time to spare.",
+     "next": "Read the story again and mark each number."
+    },
+    {
+     "see": "Checks by going forward from the start.",
+     "means": "Your child may trust a check more than a feeling.",
+     "next": "Ask, \"What if the way takes 3 minutes longer?\""
+    }
+   ],
+   "safety": "Small paper hands are a choking risk for a child under 3 or one who mouths things."
+  },
+  "say-it-so-that-it-helps": {
+   "title": "Say it so that it helps",
+   "materials": "A drawn dial with small marks and two paper hands.",
+   "setup": "Set the hands to {t}.",
+   "say": "Say, \"Here is the case: {q}.\" Ask, \"What time is it, and how would you say it to that person? Say it in another way too. When is one way better than the other?\" Answer: this may help most: {a}; the other way: {o}. Both are right.",
+   "watch": [
+    {
+     "see": "Can say it one way only.",
+     "means": "Many people today use mostly one way.",
+     "next": "Show the full hour and ask, \"How far is it from there?\""
+    },
+    {
+     "see": "Mixes up to and past.",
+     "means": "Your child may not think of the full hour as the middle.",
+     "next": "Ask, \"Is the full hour still coming, or over?\""
+    },
+    {
+     "see": "Chooses the other way with a good reason.",
+     "means": "That is just as right.",
+     "next": "Ask, \"Who would like it better the other way?\""
+    },
+    {
+     "see": "Rounds to {r}.",
+     "means": "That is fine for a quick word, not for writing it down.",
+     "next": "Ask, \"When must it be exact?\""
+    }
+   ],
+   "safety": "Small paper hands are a choking risk for a child under 3 or one who mouths things."
+  }
+ },
+ "lines": {
+  "say": "Say the time in another way. Tap one. Then tap the check mark.",
+  "bus": "How many minutes are left? Tap one. Then tap the check mark.",
+  "say.t3m47": "Which one means the same? Tap one. Then tap the check mark.",
+  "say.t3m47.why": "From 3:47 it is 13 minutes until 4:00, since 47 + 13 = 60.",
+  "say.t6m52": "Which one means the same? Tap one. Then tap the check mark.",
+  "say.t6m52.why": "From 6:52 it is 8 minutes until 7:00, since 52 + 8 = 60.",
+  "say.t8m38": "Which one means the same? Tap one. Then tap the check mark.",
+  "say.t8m38.why": "From 8:38 it is 22 minutes until 9:00, since 38 + 22 = 60.",
+  "say.t1m56": "Which one means the same? Tap one. Then tap the check mark.",
+  "say.t1m56.why": "From 1:56 it is 4 minutes until 2:00, since 56 + 4 = 60.",
+  "say.t11m41": "Which one means the same? Tap one. Then tap the check mark.",
+  "say.t11m41.why": "From 11:41 it is 19 minutes until 12:00, since 41 + 19 = 60.",
+  "say.t4m49": "Which one means the same? Tap one. Then tap the check mark.",
+  "say.t4m49.why": "From 4:49 it is 11 minutes until 5:00, since 49 + 11 = 60.",
+  "say.t9m33": "Which one means the same? Tap one. Then tap the check mark.",
+  "say.t9m33.why": "From 9:33 it is 27 minutes until 10:00, since 33 + 27 = 60.",
+  "say.t12m53": "Which one means the same? Tap one. Then tap the check mark.",
+  "say.t12m53.why": "From 12:53 it is 7 minutes until 1:00, since 53 + 7 = 60.",
+  "say.b8to7": "Which time is that? Tap one. Then tap the check mark.",
+  "say.b8to7.why": "It is not 7 yet. 8 minutes before 7:00 it is 52 minutes past 6.",
+  "say.b14to3": "Which time is that? Tap one. Then tap the check mark.",
+  "say.b14to3.why": "It is not 3 yet. 14 minutes before 3:00 it is 46 minutes past 2.",
+  "say.b21to10": "Which time is that? Tap one. Then tap the check mark.",
+  "say.b21to10.why": "It is not 10 yet. 21 minutes before 10:00 it is 39 minutes past 9.",
+  "say.b4to1": "Which time is that? Tap one. Then tap the check mark.",
+  "say.b4to1.why": "It is not 1 yet. 4 minutes before 1:00 it is 56 minutes past 12.",
+  "say.b17to6": "Which time is that? Tap one. Then tap the check mark.",
+  "say.b17to6.why": "It is not 6 yet. 17 minutes before 6:00 it is 43 minutes past 5.",
+  "say.b26to12": "Which time is that? Tap one. Then tap the check mark.",
+  "say.b26to12.why": "It is not 12 yet. 26 minutes before 12:00 it is 34 minutes past 11.",
+  "say.b12to9": "Which time is that? Tap one. Then tap the check mark.",
+  "say.b12to9.why": "It is not 9 yet. 12 minutes before 9:00 it is 48 minutes past 8.",
+  "say.b23to5": "Which time is that? Tap one. Then tap the check mark.",
+  "say.b23to5.why": "It is not 5 yet. 23 minutes before 5:00 it is 37 minutes past 4.",
+  "bus.n758g805": "How many minutes are left? Tap one. Then tap the check mark.",
+  "bus.n758g805.why": "2 minutes to 8:00, and 5 more: 7.",
+  "bus.n347g402": "How many minutes are left? Tap one. Then tap the check mark.",
+  "bus.n347g402.why": "13 minutes to 4:00, and 2 more: 15.",
+  "bus.n1152g1210": "How many minutes are left? Tap one. Then tap the check mark.",
+  "bus.n1152g1210.why": "8 minutes to 12:00, and 10 more: 18.",
+  "bus.n539g600": "How many minutes are left? Tap one. Then tap the check mark.",
+  "bus.n539g600.why": "It is 21 minutes to 6:00, and the bus leaves then.",
+  "bus.n944g1013": "How many minutes are left? Tap one. Then tap the check mark.",
+  "bus.n944g1013.why": "16 minutes to 10:00, and 13 more: 29.",
+  "bus.n1255g108": "How many minutes are left? Tap one. Then tap the check mark.",
+  "bus.n1255g108.why": "5 minutes to 1:00, and 8 more: 13.",
+  "bus.n236g301": "How many minutes are left? Tap one. Then tap the check mark.",
+  "bus.n236g301.why": "24 minutes to 3:00, and 1 more: 25.",
+  "bus.n651g720": "How many minutes are left? Tap one. Then tap the check mark.",
+  "bus.n651g720.why": "9 minutes to 7:00, and 20 more: 29.",
+  "bus.n817g845": "How many minutes are left? Tap one. Then tap the check mark.",
+  "bus.n817g845.why": "From minute 17 to minute 45 it is 45 − 17 = 28.",
+  "bus.n408g431": "How many minutes are left? Tap one. Then tap the check mark.",
+  "bus.n408g431.why": "From minute 8 to minute 31 it is 31 − 8 = 23.",
+  "bus.n1029g1052": "How many minutes are left? Tap one. Then tap the check mark.",
+  "bus.n1029g1052.why": "From minute 29 to minute 52 it is 52 − 29 = 23.",
+  "bus.n148g206": "How many minutes are left? Tap one. Then tap the check mark.",
+  "bus.n148g206.why": "12 minutes to 2:00, and 6 more: 18.",
+  "bus.n733g804": "How many minutes are left? Tap one. Then tap the check mark.",
+  "bus.n733g804.why": "27 minutes to 8:00, and 4 more: 31.",
+  "bus.n1157g1219": "How many minutes are left? Tap one. Then tap the check mark.",
+  "bus.n1157g1219.why": "3 minutes to 12:00, and 19 more: 22."
+ }
+}

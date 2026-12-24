@@ -1,0 +1,584 @@
+{
+ "topic": "appositives",
+ "understand": {
+  "what": "an appositive is a noun phrase set right beside another noun phrase; both name the same person or thing: my neighbor, a retired cook, grows tomatoes",
+  "test": "put is or was between the two: my neighbor is a retired cook; it works, so they are the same one",
+  "notwho": "who used to cook has a verb of its own; it tells about the neighbor but is not an appositive",
+  "pair": "two commas, one on each side, when the reader knows already who is meant; you could lift that part out",
+  "none": "no commas when the reader needs it to know which one: the poet Langston Hughes",
+  "tells": "by the school rule my brother, Nathan, means one brother; my brother Nathan means that there are more",
+  "front": "it can stand in front too: a quick little dog, Skip won the race"
+ },
+ "can": {
+  "same": {
+   "claim": "recognize",
+   "does": "tells an appositive from other groups of words between commas"
+  },
+  "comma": {
+   "claim": "recognize",
+   "does": "uses the commas to show who is meant and what can be lifted out"
+  },
+  "join": {
+   "claim": "produce",
+   "does": "joins two short sentences with an appositive"
+  },
+  "lift": {
+   "claim": "explain",
+   "does": "shows by reading aloud what can go and what must stay"
+  },
+  "intro": {
+   "claim": "transfer",
+   "does": "introduces people and things in one sentence each"
+  }
+ },
+ "errors": {
+  "needs-the-name-of-a-job": {
+   "looks": "does not see an appositive in a name, such as the planet Mars",
+   "suggests": "may look for commas or for a job",
+   "next": "put is between: the planet is Mars; the same one"
+  },
+  "any-extra-part": {
+   "looks": "calls a part with who, which or that an appositive",
+   "suggests": "may take every added part for the same thing",
+   "next": "ask: does it have a verb of its own?"
+  },
+  "any-noun-beside-it": {
+   "looks": "calls a noun an appositive because it stands beside another",
+   "suggests": "may look at the place only",
+   "next": "put is between the two: is lunch my sister?"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "do two together and say the reason aloud each time"
+  },
+  "reads-past-the-commas": {
+   "looks": "gets the number of brothers the wrong way round, or says that nobody can tell",
+   "suggests": "may not know what the pair of commas tells",
+   "next": "lift out what stands between commas: the writer thinks we still know who it is"
+  },
+  "comma-left-out": {
+   "looks": "leaves out both commas where the part is extra",
+   "suggests": "may not hear the two small stops",
+   "next": "lift the part out: do we still know who is meant? then it needs its two commas"
+  },
+  "one-comma-only": {
+   "looks": "puts one comma where a pair is needed",
+   "suggests": "may mark the start and forget the end",
+   "next": "the commas work like two handles: one on each side"
+  },
+  "commas-around-what-is-needed": {
+   "looks": "puts commas around a name that tells which one",
+   "suggests": "may have learned that every appositive takes commas",
+   "next": "lift it out: do we still know which one?"
+  },
+  "comma-at-one-end-of-a-name": {
+   "looks": "puts one comma beside a name that needs none",
+   "suggests": "may put a comma where the voice rests",
+   "next": "lift the name out: we no longer know which one, so it takes no comma at all"
+  },
+  "says-it-of-the-wrong-one": {
+   "looks": "sets the part beside the other person",
+   "suggests": "may not see that place decides who is meant",
+   "next": "put is between the two neighbors: who is the pilot?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "same-one-again",
+   "can": "same",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "same",
+    "groups": {
+     "a": "names the same one again (appositive)",
+     "v": "tells more, with its own verb",
+     "o": "names somebody or something else"
+    },
+    "items": [
+     {
+      "t": "My neighbor, A RETIRED COOK, grows tomatoes.",
+      "g": "a"
+     },
+     {
+      "t": "Duck, OUR OLD BOAT, leaks and creaks.",
+      "g": "a"
+     },
+     {
+      "t": "We met Dr. Lin, THE NEW DENTIST.",
+      "g": "a"
+     },
+     {
+      "t": "My aunt, A PILOT, flies to Chile and Peru.",
+      "g": "a"
+     },
+     {
+      "t": "Pip, THE SMALLEST PUPPY, barked and ran.",
+      "g": "a"
+     },
+     {
+      "t": "Give this to Mr. Sosa, OUR NEIGHBOR.",
+      "g": "a"
+     },
+     {
+      "t": "The planet MARS looks red.",
+      "g": "a",
+      "e": {
+       "v": "needs-the-name-of-a-job",
+       "o": "needs-the-name-of-a-job"
+      }
+     },
+     {
+      "t": "The poet LANGSTON HUGHES wrote this.",
+      "g": "a",
+      "e": {
+       "v": "needs-the-name-of-a-job",
+       "o": "needs-the-name-of-a-job"
+      }
+     },
+     {
+      "t": "My neighbor, WHO USED TO COOK, grows tomatoes.",
+      "g": "v",
+      "e": {
+       "a": "any-extra-part"
+      }
+     },
+     {
+      "t": "Duck, WHICH IS OUR OLD BOAT, leaks.",
+      "g": "v",
+      "e": {
+       "a": "any-extra-part"
+      }
+     },
+     {
+      "t": "We met Dr. Lin, WHO FIXES TEETH.",
+      "g": "v",
+      "e": {
+       "a": "any-extra-part"
+      }
+     },
+     {
+      "t": "My aunt, WHO FLIES PLANES, lives in Chile.",
+      "g": "v",
+      "e": {
+       "a": "any-extra-part"
+      }
+     },
+     {
+      "t": "Pip, WHO IS THE SMALLEST, barked and ran.",
+      "g": "v",
+      "e": {
+       "a": "any-extra-part"
+      }
+     },
+     {
+      "t": "The dog THAT BIT ME ran off.",
+      "g": "v",
+      "e": {
+       "a": "any-extra-part"
+      }
+     },
+     {
+      "t": "The bread THAT WE BAKED is gone.",
+      "g": "v",
+      "e": {
+       "a": "any-extra-part"
+      }
+     },
+     {
+      "t": "The teacher WHO TAUGHT US left.",
+      "g": "v",
+      "e": {
+       "a": "any-extra-part"
+      }
+     },
+     {
+      "t": "After lunch, MY SISTER slept.",
+      "g": "o",
+      "e": {
+       "a": "any-noun-beside-it"
+      }
+     },
+     {
+      "t": "In the end, THE FOX won.",
+      "g": "o",
+      "e": {
+       "a": "any-noun-beside-it"
+      }
+     },
+     {
+      "t": "After the rain, THE GOATS hid.",
+      "g": "o",
+      "e": {
+       "a": "any-noun-beside-it"
+      }
+     },
+     {
+      "t": "Omar, THE SOUP is hot!",
+      "g": "o",
+      "e": {
+       "a": "any-noun-beside-it"
+      }
+     },
+     {
+      "t": "We saw a fox, AN OWL and two deer.",
+      "g": "o",
+      "e": {
+       "a": "any-noun-beside-it"
+      }
+     },
+     {
+      "t": "We bought rice, BEANS and a pot.",
+      "g": "o",
+      "e": {
+       "a": "any-noun-beside-it"
+      }
+     },
+     {
+      "t": "Under the bridge, A TROLL sang.",
+      "g": "o",
+      "e": {
+       "a": "any-noun-beside-it"
+      }
+     },
+     {
+      "t": "She plays drums, GUITAR and flute.",
+      "g": "o",
+      "e": {
+       "a": "any-noun-beside-it"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-the-commas-say",
+   "can": "comma",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "comma",
+    "items": [
+     {
+      "id": "nathan",
+      "show": "My brother, Nathan, plays chess.",
+      "a": "just one",
+      "no": {
+       "more than one": "reads-past-the-commas",
+       "nobody can tell": "reads-past-the-commas"
+      }
+     },
+     {
+      "id": "nora",
+      "show": "My cousin Nora plays chess.",
+      "a": "more than one",
+      "no": {
+       "just one": "reads-past-the-commas",
+       "nobody can tell": "reads-past-the-commas"
+      }
+     },
+     {
+      "id": "dentist",
+      "show": "The writer has one sister. She is a dentist.",
+      "a": "My sister, a dentist, lives in Rome.",
+      "no": {
+       "My sister a dentist lives in Rome.": "comma-left-out",
+       "My sister, a dentist lives in Rome.": "one-comma-only"
+      }
+     },
+     {
+      "id": "poet",
+      "show": "There are many poets. The name tells which one.",
+      "a": "The poet Langston Hughes wrote it.",
+      "no": {
+       "The poet, Langston Hughes, wrote it.": "commas-around-what-is-needed",
+       "The poet, Langston Hughes wrote it.": "comma-at-one-end-of-a-name"
+      }
+     },
+     {
+      "id": "mars",
+      "show": "There are eight planets. The name tells which one.",
+      "a": "The planet Mars looks red.",
+      "no": {
+       "The planet, Mars, looks red.": "commas-around-what-is-needed",
+       "The planet, Mars looks red.": "comma-at-one-end-of-a-name"
+      }
+     },
+     {
+      "id": "paris",
+      "show": "France has one capital.",
+      "a": "The capital of France, Paris, is old.",
+      "no": {
+       "The capital of France Paris is old.": "comma-left-out",
+       "The capital of France Paris, is old.": "one-comma-only"
+      }
+     },
+     {
+      "id": "dogs",
+      "show": "The writer has three dogs. The name tells which one.",
+      "a": "My dog Pip is asleep.",
+      "no": {
+       "My dog, Pip, is asleep.": "commas-around-what-is-needed",
+       "My dog, Pip is asleep.": "comma-at-one-end-of-a-name"
+      }
+     },
+     {
+      "id": "boat",
+      "show": "Duck is the name of our boat. It is old.",
+      "a": "Duck, our old boat, has a leak.",
+      "no": {
+       "Duck our old boat has a leak.": "comma-left-out",
+       "Duck, our old boat has a leak.": "one-comma-only"
+      }
+     },
+     {
+      "id": "ana",
+      "show": "Ana is a pilot.",
+      "a": "Ana, a pilot, met my aunt.",
+      "no": {
+       "Ana met my aunt, a pilot.": "says-it-of-the-wrong-one",
+       "My aunt, a pilot, met Ana.": "says-it-of-the-wrong-one"
+      }
+     },
+     {
+      "id": "aunt",
+      "show": "My aunt is a pilot.",
+      "a": "Ana met my aunt, a pilot.",
+      "no": {
+       "Ana, a pilot, met my aunt.": "says-it-of-the-wrong-one",
+       "A pilot, Ana met my aunt.": "says-it-of-the-wrong-one"
+      }
+     },
+     {
+      "id": "cook",
+      "show": "Our neighbor used to be a cook.",
+      "a": "Our neighbor, once a cook, waved to Ben.",
+      "no": {
+       "Our neighbor waved to Ben, once a cook.": "says-it-of-the-wrong-one",
+       "Once a cook, Ben waved to our neighbor.": "says-it-of-the-wrong-one"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-into-one",
+   "can": "join",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "Tariq fixes clocks.",
+      "b": "Tariq is our neighbor.",
+      "ex": "Tariq, our neighbor, fixes clocks"
+     },
+     {
+      "a": "The okapi has striped legs.",
+      "b": "The okapi is a relative of the giraffe.",
+      "ex": "The okapi, a relative of the giraffe, has striped legs"
+     },
+     {
+      "a": "We crossed the lake in Duck.",
+      "b": "Duck is our old boat.",
+      "ex": "We crossed the lake in Duck, our old boat"
+     },
+     {
+      "a": "Coco stole my sock.",
+      "b": "Coco is the smallest puppy.",
+      "ex": "Coco, the smallest puppy, stole my sock"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write both: {a} {b}",
+   "ask": "child makes one sentence out of the two, and the word is must go | one way: {ex} | child reads it aloud and makes a small stop at each comma | then child writes two short sentences for you to join",
+   "watch": [
+    {
+     "see": "sets the part right beside the name, with its commas",
+     "means": "may see that both name the same one",
+     "next": "ask: could it stand in front of the name too?"
+    },
+    {
+     "see": "writes who is our neighbor",
+     "means": "also a good sentence; it keeps the verb",
+     "next": "ask: can you say it without who is?"
+    },
+    {
+     "see": "turns it round: our neighbor, Tariq, fixes clocks",
+     "means": "right too: each of the two can be the added one",
+     "next": "ask: what does the reader hear first now?"
+    },
+    {
+     "see": "puts one comma",
+     "means": "may forget the end of the part",
+     "next": "child holds up a hand at the start and at the end of the part"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "cover-it-up",
+   "can": "lift",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "line": "My aunt, a pilot, brought me this hat.",
+      "part": "a pilot",
+      "ans": "yes; it is extra, so it has two commas"
+     },
+     {
+      "line": "The writer Beatrix Potter also painted mushrooms.",
+      "part": "Beatrix Potter",
+      "ans": "no; which writer? it must stay, so it has no commas"
+     },
+     {
+      "line": "The Nile, a river in Africa, flows north.",
+      "part": "a river in Africa",
+      "ans": "yes; the name says which river, so it has two commas"
+     },
+     {
+      "line": "The word banana has six letters.",
+      "part": "banana",
+      "ans": "no; which word? it must stay, so it has no commas"
+     }
+    ]
+   },
+   "materials": "paper, pencil, a strip of paper to cover words",
+   "setup": "write: {line}",
+   "ask": "cover these words with the strip: {part} | child reads what is left | ask: do we still know who or what is meant? | answer: {ans} | ask: what do the commas tell a reader? | then child finds such a sentence in a book and tries the strip on it",
+   "watch": [
+    {
+     "see": "says that a pair of commas means: this can be lifted out",
+     "means": "may have the reason, not only the rule",
+     "next": "child makes one of each kind"
+    },
+    {
+     "see": "says the sentence is still a sentence, so it can go",
+     "means": "true: it is still a sentence; the question is whether we know who is meant",
+     "next": "ask: which one? could I point to it?"
+    },
+    {
+     "see": "thinks that long parts can go and short ones stay",
+     "means": "may go by length",
+     "next": "try my cat, Bo, and one long name"
+    },
+    {
+     "see": "finds one in a book that keeps the rule loosely",
+     "means": "writers do differ, mostly with short names",
+     "next": "ask: is anybody confused by it?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "may-i-introduce",
+   "can": "intro",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "three people in a story you both know"
+     },
+     {
+      "who": "three toys or things on a shelf"
+     },
+     {
+      "who": "three animals, real or made up"
+     },
+     {
+      "who": "three made-up players of a team"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "choose {who}",
+   "ask": "child introduces each in one sentence, as if on a stage: a name, what that one is, and one thing that one does | for example: Bo, the oldest bear on the shelf, is afraid of the dark | then you say one with the part beside the wrong name, and child mends it",
+   "watch": [
+    {
+     "see": "uses the pattern with ease",
+     "means": "may have it as a tool",
+     "next": "ask for one with the added part first: the oldest bear on the shelf, Bo is ..."
+    },
+    {
+     "see": "says who is each time",
+     "means": "fine too",
+     "next": "try one without who is"
+    },
+    {
+     "see": "makes a long string of facts",
+     "means": "has much to tell",
+     "next": "ask: which one fact fits this stage?"
+    },
+    {
+     "see": "is shy about performing",
+     "means": "the stage is not the point",
+     "next": "a toy can speak, or child whispers it to you"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "short names such as my wife Mary": "writers differ; the game says that the writer keeps the school rule",
+  "dashes and parentheses": "another topic"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Apposition",
+  "https://owl.purdue.edu/owl/general_writing/grammar/appositives.html"
+ ],
+ "lines": {
+  "same": "what do the words in capitals do?",
+  "same.a": "put is between the two names and it works: both name the same one",
+  "same.v": "who, which or that begins it, and it has a verb of its own; so it is no appositive",
+  "same.o": "put is between it and the noun before it: that does not work, for they are not the same",
+  "comma.nathan": "the writer keeps the school comma rule. how many brothers has the writer?",
+  "comma.nathan.why": "the commas say that the name could be lifted out; my brother is clear without it, so there is one",
+  "comma.nora": "the writer keeps the school comma rule. how many cousins has the writer?",
+  "comma.nora.why": "no commas: the name is needed to tell which cousin",
+  "comma.dentist": "which one is right in school writing?",
+  "comma.dentist.why": "a dentist is extra, so it stands between two commas",
+  "comma.poet": "which one is right in school writing?",
+  "comma.poet.why": "without the name we would not know which poet, so there are no commas",
+  "comma.mars": "which one is right in school writing?",
+  "comma.mars.why": "without the name we would not know which planet, so there are no commas",
+  "comma.paris": "which one is right in school writing?",
+  "comma.paris.why": "there is only one capital of France, so the name is extra and stands between two commas",
+  "comma.dogs": "which one is right in school writing?",
+  "comma.dogs.why": "without the name we would not know which of the three dogs, so there are no commas",
+  "comma.boat": "which one is right in school writing?",
+  "comma.boat.why": "our old boat is extra, for the name says it; two commas",
+  "comma.ana": "which sentence says so?",
+  "comma.ana.why": "a pilot stands right beside Ana, so it names Ana",
+  "comma.aunt": "which sentence says so?",
+  "comma.aunt.why": "a pilot stands right beside my aunt, so it names her",
+  "comma.cook": "which sentence says so?",
+  "comma.cook.why": "once a cook stands right beside our neighbor"
+ }
+}

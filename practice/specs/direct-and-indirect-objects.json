@@ -1,0 +1,634 @@
+{
+ "topic": "direct-and-indirect-objects",
+ "understand": {
+  "direct": "the direct object answers what or whom right after the verb: she sent a letter",
+  "indirect": "the indirect object tells who gets it; it stands between the verb and the direct object: she sent her friend a letter",
+  "both": "an indirect object needs a direct one beside it",
+  "turn": "it can be turned round with to or for: she sent a letter to her friend; he made soup for us; most school books then no longer call it an indirect object",
+  "not": "some verbs only go with to: explain the game to me",
+  "link": "after is, became or seems comes no object: Maria became a doctor; Maria is the doctor",
+  "order": "the order carries the meaning: she gave the dog the cat; she gave the cat the dog"
+ },
+ "can": {
+  "job": {
+   "claim": "recognize",
+   "does": "tells the direct object, the indirect object and other words apart"
+  },
+  "turn": {
+   "claim": "recognize",
+   "does": "says the same with to or for"
+  },
+  "act": {
+   "claim": "produce",
+   "does": "gives real things to toys and says it in two ways"
+  },
+  "order": {
+   "claim": "explain",
+   "does": "shows how the order decides who gets whom"
+  },
+  "verbs": {
+   "claim": "transfer",
+   "does": "finds out by trying which verbs take two objects"
+  }
+ },
+ "errors": {
+  "thing-for-the-getter": {
+   "looks": "calls the thing the indirect object",
+   "suggests": "may have the two names the wrong way round",
+   "next": "ask: what was sent? and who got it?"
+  },
+  "person-must-be-the-getter": {
+   "looks": "calls a person or animal the one who gets it, though it is the direct object",
+   "suggests": "may think that persons always get something",
+   "next": "ask: what else is in the sentence that could be given?"
+  },
+  "getter-for-the-thing": {
+   "looks": "calls the one who gets it the direct object",
+   "suggests": "may take the noun right after the verb",
+   "next": "ask: what was sent? not the friend"
+  },
+  "link-takes-no-object": {
+   "looks": "calls a word after became or is an object",
+   "suggests": "may ask what and stop there",
+   "next": "try is: Maria is a doctor; the two are the same person"
+  },
+  "subject-or-time": {
+   "looks": "calls the doer or a word for time an object",
+   "suggests": "may be guessing",
+   "next": "find the verb, then ask: what? and who gets it?"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "do two together and say the reason aloud each time"
+  },
+  "swaps-gift-and-getter": {
+   "looks": "sends the friend to the letter",
+   "suggests": "may keep the order and only add to",
+   "next": "ask: which of the two moves?"
+  },
+  "to-and-for": {
+   "looks": "uses for where it should be to, or to where it should be for",
+   "suggests": "to: it goes there; for: it is done for that one",
+   "next": "ask: does it move to somebody, or is it made or found for somebody?"
+  },
+  "uses-the-short-form-everywhere": {
+   "looks": "says explain me the game",
+   "suggests": "other verbs work like that, and so do other languages",
+   "next": "learn the few verbs that need to: explain, say, describe"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-job",
+   "can": "job",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "job",
+    "groups": {
+     "d": "direct object: what? or whom?",
+     "i": "indirect object: who gets it?",
+     "x": "no object"
+    },
+    "items": [
+     {
+      "t": "She sent her friend A LETTER.",
+      "g": "d",
+      "e": {
+       "i": "thing-for-the-getter"
+      }
+     },
+     {
+      "t": "Tom gave the dog A BONE.",
+      "g": "d",
+      "e": {
+       "i": "thing-for-the-getter"
+      }
+     },
+     {
+      "t": "He showed me HIS ROOM.",
+      "g": "d",
+      "e": {
+       "i": "thing-for-the-getter"
+      }
+     },
+     {
+      "t": "The cook made us SOUP.",
+      "g": "d",
+      "e": {
+       "i": "thing-for-the-getter"
+      }
+     },
+     {
+      "t": "I lent Rosa MY BIKE.",
+      "g": "d",
+      "e": {
+       "i": "thing-for-the-getter"
+      }
+     },
+     {
+      "t": "The wind broke THE WINDOW last night.",
+      "g": "d",
+      "e": {
+       "i": "thing-for-the-getter"
+      }
+     },
+     {
+      "t": "Mei drew HER SISTER in the garden.",
+      "g": "d",
+      "e": {
+       "i": "person-must-be-the-getter"
+      }
+     },
+     {
+      "t": "The dog chased THE BOY down the hill.",
+      "g": "d",
+      "e": {
+       "i": "person-must-be-the-getter"
+      }
+     },
+     {
+      "t": "We met THE NEW TEACHER at noon.",
+      "g": "d",
+      "e": {
+       "i": "person-must-be-the-getter"
+      }
+     },
+     {
+      "t": "She sent HER FRIEND a letter.",
+      "g": "i",
+      "e": {
+       "d": "getter-for-the-thing"
+      }
+     },
+     {
+      "t": "Tom gave THE DOG a bone.",
+      "g": "i",
+      "e": {
+       "d": "getter-for-the-thing"
+      }
+     },
+     {
+      "t": "He showed ME his room.",
+      "g": "i",
+      "e": {
+       "d": "getter-for-the-thing"
+      }
+     },
+     {
+      "t": "The cook made US soup.",
+      "g": "i",
+      "e": {
+       "d": "getter-for-the-thing"
+      }
+     },
+     {
+      "t": "I lent ROSA my bike.",
+      "g": "i",
+      "e": {
+       "d": "getter-for-the-thing"
+      }
+     },
+     {
+      "t": "Grandpa told THE TWINS a story.",
+      "g": "i",
+      "e": {
+       "d": "getter-for-the-thing"
+      }
+     },
+     {
+      "t": "She bought HER CAT a bed.",
+      "g": "i",
+      "e": {
+       "d": "getter-for-the-thing"
+      }
+     },
+     {
+      "t": "I gave THE PLANT some water.",
+      "g": "i",
+      "e": {
+       "d": "getter-for-the-thing"
+      }
+     },
+     {
+      "t": "We threw THE HENS some corn.",
+      "g": "i",
+      "e": {
+       "d": "getter-for-the-thing"
+      }
+     },
+     {
+      "t": "Maria became A DOCTOR.",
+      "g": "x",
+      "e": {
+       "d": "link-takes-no-object",
+       "i": "link-takes-no-object"
+      },
+      "w": "link"
+     },
+     {
+      "t": "My uncle was A PILOT for many years.",
+      "g": "x",
+      "e": {
+       "d": "link-takes-no-object",
+       "i": "link-takes-no-object"
+      },
+      "w": "link"
+     },
+     {
+      "t": "That was MY BEST HAT.",
+      "g": "x",
+      "e": {
+       "d": "link-takes-no-object",
+       "i": "link-takes-no-object"
+      },
+      "w": "link"
+     },
+     {
+      "t": "THE COACH gave us a prize.",
+      "g": "x",
+      "e": {
+       "d": "subject-or-time",
+       "i": "subject-or-time"
+      },
+      "w": "subj"
+     },
+     {
+      "t": "ANA sent me a card.",
+      "g": "x",
+      "e": {
+       "d": "subject-or-time",
+       "i": "subject-or-time"
+      },
+      "w": "subj"
+     },
+     {
+      "t": "THE BOY chased the dog.",
+      "g": "x",
+      "e": {
+       "d": "subject-or-time",
+       "i": "subject-or-time"
+      },
+      "w": "subj"
+     },
+     {
+      "t": "They ran ALL DAY in the hills.",
+      "g": "x",
+      "e": {
+       "d": "subject-or-time",
+       "i": "subject-or-time"
+      },
+      "w": "time"
+     },
+     {
+      "t": "We leave NEXT WEEK.",
+      "g": "x",
+      "e": {
+       "d": "subject-or-time",
+       "i": "subject-or-time"
+      },
+      "w": "time"
+     },
+     {
+      "t": "I saw her THIS MORNING.",
+      "g": "x",
+      "e": {
+       "d": "subject-or-time",
+       "i": "subject-or-time"
+      },
+      "w": "time"
+     }
+    ]
+   }
+  },
+  {
+   "id": "turn-it-round",
+   "can": "turn",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "turn",
+    "items": [
+     {
+      "id": "letter",
+      "show": "She sent her friend a letter.",
+      "a": "She sent a letter to her friend.",
+      "no": {
+       "She sent her friend to a letter.": "swaps-gift-and-getter",
+       "She sent a letter for her friend.": "to-and-for"
+      }
+     },
+     {
+      "id": "soup",
+      "show": "The cook made us soup.",
+      "a": "The cook made soup for us.",
+      "no": {
+       "The cook made us for soup.": "swaps-gift-and-getter",
+       "The cook made soup to us.": "to-and-for"
+      }
+     },
+     {
+      "id": "bed",
+      "show": "She bought her cat a bed.",
+      "a": "She bought a bed for her cat.",
+      "no": {
+       "She bought her cat for a bed.": "swaps-gift-and-getter",
+       "She bought a bed to her cat.": "to-and-for"
+      }
+     },
+     {
+      "id": "twins",
+      "show": "Grandpa told the twins a story.",
+      "a": "Grandpa told a story to the twins.",
+      "no": {
+       "Grandpa told the twins to a story.": "swaps-gift-and-getter",
+       "Grandpa told the twins for a story.": "swaps-gift-and-getter"
+      }
+     },
+     {
+      "id": "plant",
+      "show": "I gave the plant some water.",
+      "a": "I gave some water to the plant.",
+      "no": {
+       "I gave the plant to some water.": "swaps-gift-and-getter",
+       "I gave the plant for some water.": "swaps-gift-and-getter"
+      }
+     },
+     {
+      "id": "seat",
+      "show": "He found me a seat.",
+      "a": "He found a seat for me.",
+      "no": {
+       "He found me for a seat.": "swaps-gift-and-getter",
+       "He found a seat to me.": "to-and-for"
+      }
+     },
+     {
+      "id": "room",
+      "show": "He showed me his room.",
+      "a": "He showed his room to me.",
+      "no": {
+       "He showed me to his room.": "swaps-gift-and-getter",
+       "He showed me for his room.": "swaps-gift-and-getter"
+      }
+     },
+     {
+      "id": "cake",
+      "show": "Ben baked his aunt a cake.",
+      "a": "Ben baked a cake for his aunt.",
+      "no": {
+       "Ben baked his aunt for a cake.": "swaps-gift-and-getter",
+       "Ben baked a cake to his aunt.": "to-and-for"
+      }
+     },
+     {
+      "id": "bike",
+      "show": "I lent Rosa my bike.",
+      "a": "I lent my bike to Rosa.",
+      "no": {
+       "I lent Rosa to my bike.": "swaps-gift-and-getter",
+       "I lent Rosa for my bike.": "swaps-gift-and-getter"
+      }
+     },
+     {
+      "id": "explain",
+      "show": "You do not know the rules of a game. You ask for help.",
+      "a": "Please explain the game to me.",
+      "no": {
+       "Please explain me the game, would you?": "uses-the-short-form-everywhere",
+       "Please explain me to the game.": "swaps-gift-and-getter"
+      }
+     },
+     {
+      "id": "hello",
+      "show": "Omar greeted me.",
+      "a": "He said hello to me.",
+      "no": {
+       "He said me a friendly hello.": "uses-the-short-form-everywhere",
+       "He said me to hello.": "swaps-gift-and-getter"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "give-it-and-say-it",
+   "can": "act",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "g": "a spoon",
+      "t": "a bear",
+      "a": "You gave the bear a spoon",
+      "b": "You gave a spoon to the bear"
+     },
+     {
+      "g": "a sock",
+      "t": "a doll",
+      "a": "You gave the doll a sock",
+      "b": "You gave a sock to the doll"
+     },
+     {
+      "g": "a book",
+      "t": "a toy dog",
+      "a": "You gave the dog a book",
+      "b": "You gave a book to the dog"
+     }
+    ]
+   },
+   "materials": "two or three toys, and a spoon, a sock and a book",
+   "setup": "give {g} to {t}, without a word",
+   "ask": "child says what you did, in two ways | {a} | {b} | ask: what was given? who got it? | then child does it with other things, and you say it | last: throw, show, lend and bring, with toys",
+   "watch": [
+    {
+     "see": "says it in both ways",
+     "means": "may have both patterns ready",
+     "next": "ask: when would you use each? the end sounds stronger"
+    },
+    {
+     "see": "says only the one with to",
+     "means": "right; many children find that one first",
+     "next": "say: can you do it without to?"
+    },
+    {
+     "see": "says: you gave the spoon a bear",
+     "means": "the order went wrong; the thought may be sound",
+     "next": "play that: the spoon gets the bear; is that what happened?"
+    },
+    {
+     "see": "tells only what was given",
+     "means": "answers the first question",
+     "next": "ask: who has it now?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "who-gets-whom",
+   "can": "order",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "Grandma baked the cat a cake",
+      "b": "Grandma baked the cake a cat",
+      "n": "in the first the cat gets a cake; in the second the cake gets a cat made of dough"
+     },
+     {
+      "a": "The king sent the frog a prince",
+      "b": "The king sent the prince a frog",
+      "n": "in the first the frog gets a visitor; in the second the prince gets a frog"
+     },
+     {
+      "a": "We showed the owl the baby",
+      "b": "We showed the baby the owl",
+      "n": "in the first the owl looks; in the second the baby looks"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write both: {a} | {b}",
+   "ask": "child draws one picture for each | answer: {n} | ask: only two words changed places; what else changed? | child says both with to or for, to make sure | then child writes such a pair",
+   "watch": [
+    {
+     "see": "draws two different pictures",
+     "means": "may see that order carries the meaning",
+     "next": "ask: what happens if you put to in front?"
+    },
+    {
+     "see": "draws the sensible one twice",
+     "means": "may read what is likely, not what is written",
+     "next": "point to the word right after the verb: this one gets it"
+    },
+    {
+     "see": "laughs and asks if one may say that",
+     "means": "silly, but a whole sentence",
+     "next": "write a sillier one"
+    },
+    {
+     "see": "gets one of the two round the wrong way",
+     "means": "the pattern is hard when both could get something",
+     "next": "act it with toys"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "try-the-verb",
+   "can": "verbs",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "v": "give, show, explain",
+      "ans": "give me the map and show me the map work; explain needs to: explain the map to me"
+     },
+     {
+      "v": "read, tell, say",
+      "ans": "read me a poem and tell me a poem work; say needs to: say a poem to me"
+     },
+     {
+      "v": "bring, throw, eat",
+      "ans": "bring me the bread and throw me the bread work; eat takes one object only"
+     },
+     {
+      "v": "make, save, describe",
+      "ans": "make me a cake and save me a cake work; describe needs to: describe the cake to me"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write the three verbs: {v}",
+   "ask": "child tries each: ... me the ..., and says aloud what sounds like school English | answer: {ans} | child makes two lists: works without to; needs to; and adds four more verbs",
+   "watch": [
+    {
+     "see": "trusts the ear and checks with a sentence",
+     "means": "a good way for new verbs",
+     "next": "try send, lend, teach, sing"
+    },
+    {
+     "see": "says that explain me is fine",
+     "means": "in many languages and in some places people say so",
+     "next": "school English does it with to; learn those few"
+    },
+    {
+     "see": "finds that eat me a cake sounds odd",
+     "means": "eating gives nothing to anybody",
+     "next": "ask: what do the verbs in the first list have in common?"
+    },
+    {
+     "see": "asks for the rule",
+     "means": "there is no simple one; even experts still discuss it",
+     "next": "keep the list and add to it"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "is to her friend an indirect object": "books differ; named in the lesson, not asked",
+  "they made him king": "a later topic"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Object_(grammar)",
+  "https://en.wikipedia.org/wiki/Dative_shift"
+ ],
+ "lines": {
+  "job": "what job do the words in capitals do?",
+  "job.d": "verb and then what or whom: this is the answer",
+  "job.i": "it tells who gets the thing, and the thing stands right after it",
+  "job.x": "not the answer to what or whom, and not the one who gets something",
+  "job.link": "the verb only links: both name the same one, so it is no object",
+  "job.subj": "this one does the action; it is the subject",
+  "job.time": "it tells when or how long",
+  "turn.letter": "which one tells the same?",
+  "turn.letter.why": "the letter goes to the friend; for her friend could mean that she posted it in the place of the friend",
+  "turn.soup": "which one tells the same?",
+  "turn.soup.why": "with make, cook, buy and find it is for",
+  "turn.bed": "which one tells the same?",
+  "turn.bed.why": "the bed is bought; the cat gets it; with buy it is for",
+  "turn.twins": "which one tells the same?",
+  "turn.twins.why": "the story is told; the twins hear it",
+  "turn.plant": "which one tells the same?",
+  "turn.plant.why": "the water is given; the plant gets it",
+  "turn.seat": "which one tells the same?",
+  "turn.seat.why": "the seat is found; with find it is for",
+  "turn.room": "which one tells the same?",
+  "turn.room.why": "I see the room; he showed me to his room says that he led me there",
+  "turn.cake": "which one tells the same?",
+  "turn.cake.why": "the cake is baked, luckily not the aunt; with bake it is for",
+  "turn.bike": "which one tells the same?",
+  "turn.bike.why": "the bike is lent; Rosa has it now",
+  "turn.explain": "which one is right in school English?",
+  "turn.explain.why": "explain always takes to in school English; show and tell can do without",
+  "turn.hello": "which one tells the same in school English?",
+  "turn.hello.why": "say takes to: he said hello to me"
+ }
+}

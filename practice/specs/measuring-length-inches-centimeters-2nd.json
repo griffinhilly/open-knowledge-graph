@@ -1,0 +1,598 @@
+{
+ "topic": "measuring-length-inches-centimeters-2nd",
+ "understand": {
+  "two": "a ruler often has two edges: one for inches, one for centimeters; the thing does not change, the number does",
+  "link": "2 inches are about 5 centimeters, so an inch is about two and a half centimeters",
+  "zero": "measure from the 0 mark; from the 1 the number at the end is one too large",
+  "word": "a length needs its unit"
+ },
+ "can": {
+  "read": {
+   "claim": "produce",
+   "does": "reads a length, also when the bar starts at the 1"
+  },
+  "about": {
+   "claim": "produce",
+   "does": "goes from inches to about how many centimeters, and back"
+  },
+  "pair": {
+   "claim": "explain",
+   "does": "tells whether two measurements can belong to one thing"
+  },
+  "hunt": {
+   "claim": "transfer",
+   "does": "finds a thing by its length"
+  },
+  "edges": {
+   "claim": "explain",
+   "does": "uses both edges of a ruler to foretell a number"
+  }
+ },
+ "errors": {
+  "reads-only-the-end": {
+   "looks": "gives the number at the end, though the bar starts at the 1",
+   "suggests": "may read one end only",
+   "next": "ask: where does it start? count the steps from there"
+  },
+  "one-off": {
+   "looks": "one too few",
+   "suggests": "may have lost a step, or typed the wrong number",
+   "next": "count again, one hop for each space"
+  },
+  "counts-the-marks": {
+   "looks": "one too many",
+   "suggests": "may count the marks, not the steps between them",
+   "next": "slide a finger from mark to mark: one step, two steps"
+  },
+  "adds-instead-of-packing": {
+   "looks": "adds 5 to the inches",
+   "suggests": "may know that 5 is in it, not how",
+   "next": "lay down pieces of 2 inches: each one is about 5 centimeters"
+  },
+  "keeps-the-number": {
+   "looks": "gives the same number with the other unit",
+   "suggests": "may think that only the word changes",
+   "next": "measure one thing with both edges"
+  },
+  "slips-while-counting": {
+   "looks": "one inch too few",
+   "suggests": "may slip while counting on by twos",
+   "next": "write 2, 4, 6 and 5, 10, 15 below each other"
+  },
+  "stops-too-early": {
+   "looks": "forgets that 5 centimeters go with 2 inches, not with 1",
+   "suggests": "may know one of the two numbers and lose the other",
+   "next": "say both together: 2 inches, 5 centimeters"
+  },
+  "goes-the-wrong-way-round": {
+   "looks": "makes the number smaller where it must grow, or larger where it must shrink",
+   "suggests": "may not picture which unit is smaller",
+   "next": "ask: which one do you need more of?"
+  },
+  "far-too-many": {
+   "looks": "ten times too many",
+   "suggests": "may take an inch for a very long thing",
+   "next": "show 1 inch and 1 centimeter with two fingers"
+  },
+  "overlooks-the-size-of-the-units": {
+   "looks": "accepts two numbers that cannot fit",
+   "suggests": "may not think of the size of the units",
+   "next": "look at a ruler with both edges: where is 5 centimeters, where is 5 inches?"
+  },
+  "mixes-the-two-slips": {
+   "looks": "sees that it is wrong, but not how",
+   "suggests": "may be halfway there",
+   "next": "ask: which number should be larger?"
+  },
+  "sees-a-slip-that-is-not-there": {
+   "looks": "calls a fitting pair wrong",
+   "suggests": "may expect a slip, or two numbers that are alike",
+   "next": "check with 2 inches and 5 centimeters"
+  }
+ },
+ "lines": {
+  "about.i2": "About how many centimeters is that?",
+  "about.i2.why": "2 inches are about 5 centimeters; in 2 inches that fits 1 time: 1 × 5 = 5",
+  "about.i4": "About how many centimeters is that?",
+  "about.i4.why": "2 inches are about 5 centimeters; in 4 inches that fits 2 times: 2 × 5 = 10",
+  "about.i6": "About how many centimeters is that?",
+  "about.i6.why": "2 inches are about 5 centimeters; in 6 inches that fits 3 times: 3 × 5 = 15",
+  "about.i8": "About how many centimeters is that?",
+  "about.i8.why": "2 inches are about 5 centimeters; in 8 inches that fits 4 times: 4 × 5 = 20",
+  "about.i10": "About how many centimeters is that?",
+  "about.i10.why": "2 inches are about 5 centimeters; in 10 inches that fits 5 times: 5 × 5 = 25",
+  "about.i12": "About how many centimeters is that?",
+  "about.i12.why": "2 inches are about 5 centimeters; in 12 inches that fits 6 times: 6 × 5 = 30",
+  "about.c5": "About how many inches is that?",
+  "about.c5.why": "5 centimeters are about 2 inches; in 5 centimeters that fits 1 time: 1 × 2 = 2",
+  "about.c10": "About how many inches is that?",
+  "about.c10.why": "5 centimeters are about 2 inches; in 10 centimeters that fits 2 times: 2 × 2 = 4",
+  "about.c15": "About how many inches is that?",
+  "about.c15.why": "5 centimeters are about 2 inches; in 15 centimeters that fits 3 times: 3 × 2 = 6",
+  "about.c20": "About how many inches is that?",
+  "about.c20.why": "5 centimeters are about 2 inches; in 20 centimeters that fits 4 times: 4 × 2 = 8",
+  "about.c25": "About how many inches is that?",
+  "about.c25.why": "5 centimeters are about 2 inches; in 25 centimeters that fits 5 times: 5 × 2 = 10",
+  "about.c30": "About how many inches is that?",
+  "about.c30.why": "5 centimeters are about 2 inches; in 30 centimeters that fits 6 times: 6 × 2 = 12",
+  "pair": "Somebody measured one ribbon twice. What do you think?",
+  "pair.ok": "an inch is about two and a half centimeters, and the numbers fit that",
+  "pair.near": "a centimeter is much shorter than an inch, so its number must be about two and a half times as large",
+  "pair.turned": "the smaller unit must have the larger number; here it is the other way round"
+ },
+ "tasks": [
+  {
+   "id": "from-the-zero-or-the-one",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "ruler",
+   "params": {
+    "long": [
+     3,
+     10
+    ],
+    "start": [
+     0,
+     1
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "five-for-every-two",
+   "can": "about",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "about",
+    "items": [
+     {
+      "id": "i2",
+      "show": "A ribbon is 2 inches long.",
+      "a": "5",
+      "no": {
+       "7": "adds-instead-of-packing",
+       "10": "stops-too-early"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A ribbon is 4 inches long.",
+      "a": "10",
+      "no": {
+       "4": "keeps-the-number",
+       "20": "stops-too-early"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A ribbon is 6 inches long.",
+      "a": "15",
+      "no": {
+       "6": "keeps-the-number",
+       "11": "adds-instead-of-packing"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A ribbon is 8 inches long.",
+      "a": "20",
+      "no": {
+       "40": "stops-too-early",
+       "200": "far-too-many"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A ribbon is 10 inches long.",
+      "a": "25",
+      "no": {
+       "10": "keeps-the-number",
+       "50": "stops-too-early"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A ribbon is 12 inches long.",
+      "a": "30",
+      "no": {
+       "12": "keeps-the-number",
+       "17": "adds-instead-of-packing"
+      }
+     },
+     {
+      "id": "c5",
+      "show": "A ribbon is 5 centimeters long.",
+      "a": "2",
+      "no": {
+       "5": "keeps-the-number",
+       "10": "goes-the-wrong-way-round"
+      }
+     },
+     {
+      "id": "c10",
+      "show": "A ribbon is 10 centimeters long.",
+      "a": "4",
+      "no": {
+       "2": "stops-too-early",
+       "10": "keeps-the-number"
+      }
+     },
+     {
+      "id": "c15",
+      "show": "A ribbon is 15 centimeters long.",
+      "a": "6",
+      "no": {
+       "3": "stops-too-early",
+       "5": "slips-while-counting"
+      }
+     },
+     {
+      "id": "c20",
+      "show": "A ribbon is 20 centimeters long.",
+      "a": "8",
+      "no": {
+       "20": "keeps-the-number",
+       "40": "goes-the-wrong-way-round"
+      }
+     },
+     {
+      "id": "c25",
+      "show": "A ribbon is 25 centimeters long.",
+      "a": "10",
+      "no": {
+       "5": "stops-too-early",
+       "25": "keeps-the-number"
+      }
+     },
+     {
+      "id": "c30",
+      "show": "A ribbon is 30 centimeters long.",
+      "a": "12",
+      "no": {
+       "6": "stops-too-early",
+       "11": "slips-while-counting"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "can-both-be-true",
+   "can": "pair",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "pair",
+    "groups": {
+     "ok": "both can be right",
+     "near": "not swapped, but too few centimeters",
+     "turned": "the two units are swapped"
+    },
+    "items": [
+     {
+      "t": "3 inches and 8 centimeters",
+      "g": "ok",
+      "e": {
+       "near": "sees-a-slip-that-is-not-there",
+       "turned": "sees-a-slip-that-is-not-there"
+      }
+     },
+     {
+      "t": "4 inches and 10 centimeters",
+      "g": "ok",
+      "e": {
+       "near": "sees-a-slip-that-is-not-there",
+       "turned": "sees-a-slip-that-is-not-there"
+      }
+     },
+     {
+      "t": "6 inches and 15 centimeters",
+      "g": "ok",
+      "e": {
+       "near": "sees-a-slip-that-is-not-there",
+       "turned": "sees-a-slip-that-is-not-there"
+      }
+     },
+     {
+      "t": "8 inches and 20 centimeters",
+      "g": "ok",
+      "e": {
+       "near": "sees-a-slip-that-is-not-there",
+       "turned": "sees-a-slip-that-is-not-there"
+      }
+     },
+     {
+      "t": "5 inches and 13 centimeters",
+      "g": "ok",
+      "e": {
+       "near": "sees-a-slip-that-is-not-there",
+       "turned": "sees-a-slip-that-is-not-there"
+      }
+     },
+     {
+      "t": "10 inches and 25 centimeters",
+      "g": "ok",
+      "e": {
+       "near": "sees-a-slip-that-is-not-there",
+       "turned": "sees-a-slip-that-is-not-there"
+      }
+     },
+     {
+      "t": "7 inches and 18 centimeters",
+      "g": "ok",
+      "e": {
+       "near": "sees-a-slip-that-is-not-there",
+       "turned": "sees-a-slip-that-is-not-there"
+      }
+     },
+     {
+      "t": "12 inches and 30 centimeters",
+      "g": "ok",
+      "e": {
+       "near": "sees-a-slip-that-is-not-there",
+       "turned": "sees-a-slip-that-is-not-there"
+      }
+     },
+     {
+      "t": "5 inches and 5 centimeters",
+      "g": "near",
+      "e": {
+       "ok": "overlooks-the-size-of-the-units",
+       "turned": "mixes-the-two-slips"
+      }
+     },
+     {
+      "t": "8 inches and 8 centimeters",
+      "g": "near",
+      "e": {
+       "ok": "overlooks-the-size-of-the-units",
+       "turned": "mixes-the-two-slips"
+      }
+     },
+     {
+      "t": "10 inches and 10 centimeters",
+      "g": "near",
+      "e": {
+       "ok": "overlooks-the-size-of-the-units",
+       "turned": "mixes-the-two-slips"
+      }
+     },
+     {
+      "t": "3 inches and 3 centimeters",
+      "g": "near",
+      "e": {
+       "ok": "overlooks-the-size-of-the-units",
+       "turned": "mixes-the-two-slips"
+      }
+     },
+     {
+      "t": "6 inches and 9 centimeters",
+      "g": "near",
+      "e": {
+       "ok": "overlooks-the-size-of-the-units",
+       "turned": "mixes-the-two-slips"
+      }
+     },
+     {
+      "t": "9 inches and 12 centimeters",
+      "g": "near",
+      "e": {
+       "ok": "overlooks-the-size-of-the-units",
+       "turned": "mixes-the-two-slips"
+      }
+     },
+     {
+      "t": "12 inches and 15 centimeters",
+      "g": "near",
+      "e": {
+       "ok": "overlooks-the-size-of-the-units",
+       "turned": "mixes-the-two-slips"
+      }
+     },
+     {
+      "t": "4 inches and 7 centimeters",
+      "g": "near",
+      "e": {
+       "ok": "overlooks-the-size-of-the-units",
+       "turned": "mixes-the-two-slips"
+      }
+     },
+     {
+      "t": "10 inches and 4 centimeters",
+      "g": "turned",
+      "e": {
+       "ok": "overlooks-the-size-of-the-units",
+       "near": "mixes-the-two-slips"
+      }
+     },
+     {
+      "t": "15 inches and 6 centimeters",
+      "g": "turned",
+      "e": {
+       "ok": "overlooks-the-size-of-the-units",
+       "near": "mixes-the-two-slips"
+      }
+     },
+     {
+      "t": "20 inches and 8 centimeters",
+      "g": "turned",
+      "e": {
+       "ok": "overlooks-the-size-of-the-units",
+       "near": "mixes-the-two-slips"
+      }
+     },
+     {
+      "t": "25 inches and 10 centimeters",
+      "g": "turned",
+      "e": {
+       "ok": "overlooks-the-size-of-the-units",
+       "near": "mixes-the-two-slips"
+      }
+     },
+     {
+      "t": "8 inches and 3 centimeters",
+      "g": "turned",
+      "e": {
+       "ok": "overlooks-the-size-of-the-units",
+       "near": "mixes-the-two-slips"
+      }
+     },
+     {
+      "t": "30 inches and 12 centimeters",
+      "g": "turned",
+      "e": {
+       "ok": "overlooks-the-size-of-the-units",
+       "near": "mixes-the-two-slips"
+      }
+     },
+     {
+      "t": "13 inches and 5 centimeters",
+      "g": "turned",
+      "e": {
+       "ok": "overlooks-the-size-of-the-units",
+       "near": "mixes-the-two-slips"
+      }
+     },
+     {
+      "t": "18 inches and 7 centimeters",
+      "g": "turned",
+      "e": {
+       "ok": "overlooks-the-size-of-the-units",
+       "near": "mixes-the-two-slips"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "find-my-secret-thing",
+   "can": "hunt",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "u": "inches",
+      "s": "centimeters",
+      "b": "larger"
+     },
+     {
+      "u": "centimeters",
+      "s": "inches",
+      "b": "smaller"
+     }
+    ]
+   },
+   "materials": "a ruler with inches and centimeters, one for both of you | five or six harmless things on the table, such as a spoon, a book, a sock, an envelope, a pencil",
+   "setup": "secretly choose one of the things and measure it in {u}, from the 0, to the nearest whole number",
+   "ask": "say only the number and the unit | child looks at all the things, picks one with the eyes only, then measures to check | not the right one: look again | then ask: what would I have said in {s}: a larger or a smaller number? about what? | then child chooses a thing for you | the other number is {b}",
+   "watch": [
+    {
+     "see": "rules things out by looking first",
+     "means": "may have a picture of how long a unit is",
+     "next": "ask: which one was hard to rule out?"
+    },
+    {
+     "see": "measures every thing in a row",
+     "means": "sure, but slow",
+     "next": "say: before you measure, tell me what you expect"
+    },
+    {
+     "see": "measures with the wrong edge",
+     "means": "may not read which edge is which",
+     "next": "find the letters in and cm on the ruler"
+    },
+    {
+     "see": "two things have the same number",
+     "means": "can be: both are right",
+     "next": "ask: how could my clue have been better?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "where-the-two-edges-meet",
+   "can": "edges",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "i": 6,
+      "c": 15,
+      "p": 3,
+      "dd": 12
+     },
+     {
+      "i": 8,
+      "c": 20,
+      "p": 4,
+      "dd": 16
+     },
+     {
+      "i": 10,
+      "c": 25,
+      "p": 5,
+      "dd": 20
+     }
+    ]
+   },
+   "materials": "a ruler with an inch edge and a centimeter edge | two sheets of paper | pencil",
+   "setup": "on some rulers the two edges run in opposite directions; then child draws two lines below each other, both from the same start | on one line mark the inches, on the other the centimeters, up to {i} inches",
+   "ask": "ask: which centimeter mark is closest to 2 inches? and to 4 inches? | ask: do you see a pattern? how many centimeters will {i} inches be? say it before you look | then look | ask: why are there always more centimeters? | answer: 2 inches is about 5, 4 inches about 10, {i} inches about {c}: that is {p} pieces of 5 | it is not exact: 2 inches are a tiny bit more than 5 centimeters",
+   "watch": [
+    {
+     "see": "uses the steps of 5",
+     "means": "sees the pattern between the two edges",
+     "next": "ask: and 12 inches?"
+    },
+    {
+     "see": "doubles, so says {dd} centimeters for {i} inches",
+     "means": "close, but too few: it is two and a half, not two",
+     "next": "look at 2 inches again: 4 or 5?"
+    },
+    {
+     "see": "the marks do not meet exactly",
+     "means": "well seen: about, not exactly",
+     "next": "say: people who need it exact use 2.54"
+    },
+    {
+     "see": "starts one line at the edge of the ruler, not at the 0",
+     "means": "then nothing fits",
+     "next": "find the 0 mark on both edges first"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "which unit fits which thing": "measuring-length-with-ruler-2nd-grade",
+  "red and blue strips in two units": "measuring-length-standard-units-2nd",
+  "half inches": "line plot topics in third grade"
+ },
+ "sources": [
+  "https://familymath.stanford.edu/for-educators/measurement-all-about",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC4130829/ (summary only)",
+  "https://www.nist.gov/pml/owm/metric-si/everyday-estimation (from the spec of the twin, not opened again)"
+ ]
+}
