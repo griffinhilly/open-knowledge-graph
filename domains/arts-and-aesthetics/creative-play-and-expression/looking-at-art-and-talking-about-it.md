@@ -49,13 +49,13 @@ If your child is stuck, say one thing you notice and wait, or cover most of the 
 ```yaml
 - question: "What helps you notice more in a painting?"
   type: multiple-choice
-  options: ["Guess how much it cost", "Look slowly at the colors, shapes, and details", "Walk away quickly", "Close your eyes"]
+  options: ["Guess how much money it cost", "Look slowly at all its parts", "Walk away quickly", "Close your eyes"]
   answer: 1
   explanation: "When you look slowly, you may see small things you missed. You can say what you like at any time."
 
 - question: "When someone shows you their artwork, what is a kind thing to say?"
   type: multiple-choice
-  options: ["That is ugly", "I like the colors you used, tell me about it", "I could do better", "Nothing at all"]
+  options: ["That is ugly, I would not hang it up", "I like the colors you used, tell me about it", "I could do much better than that if I tried", "Nothing at all"]
   answer: 1
   explanation: "Saying something kind and specific, like 'I like the colors you used,' and asking the artist to tell you about it shows respect and interest."
 

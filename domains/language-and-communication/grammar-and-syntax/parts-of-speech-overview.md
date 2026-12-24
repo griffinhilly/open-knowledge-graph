@@ -48,7 +48,7 @@ A dictionary lists all the jobs a word can do.
 - question: "In the sentence 'She runs fast,' what part of speech is the word 'fast'?"
   type: multiple-choice
   options:
-    - "Adverb — it modifies the verb 'runs,' telling us how she runs"
+    - "Adverb — it tells how she runs"
     - "Adjective — it describes the subject 'she'"
     - "Noun — it names the quality of her running"
     - "Verb — it describes an action she is performing"

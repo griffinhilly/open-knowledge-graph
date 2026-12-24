@@ -1,0 +1,120 @@
+{
+ "title": "Musical phrases",
+ "intro": "Your child is learning that a phrase is a small piece of a tune that sounds like one thought, about as long as you can sing in one breath. Even musicians do not always agree where one ends.",
+ "errors": {
+  "breaks-inside-a-thought": {
+   "means": "Your child may be breathing when the air is gone.",
+   "next": "Sing both ways and ask, \"Which one sounds torn?\""
+  },
+  "hears-only-the-start": {
+   "means": "The beginning is what we notice first, and your child may be going by it.",
+   "next": "Compare the last two numbers."
+  },
+  "hears-only-the-end": {
+   "means": "Your child may be listening to the last notes.",
+   "next": "Compare the first two numbers."
+  },
+  "expects-a-change": {
+   "means": "Your child may expect a trick.",
+   "next": "Point along both rows at the same time."
+  },
+  "every-pair-is-an-answer": {
+   "means": "Two phrases side by side feel like a pair to many people, and your child may be going by that.",
+   "next": "Compare the first two numbers."
+  },
+  "wrong-group": {
+   "means": "The groups may not be clear yet, or it may be a guess.",
+   "next": "Put one row right under the other and compare number by number."
+  }
+ },
+ "tasks": {
+  "where-to-breathe": {
+   "title": "Where to breathe",
+   "about": "This checks whether your child can choose breathing places that fit the phrase."
+  },
+  "the-second-phrase": {
+   "title": "The second phrase",
+   "about": "This checks whether your child can tell whether a second phrase is the same, has a new end, or is new."
+  },
+  "arches-in-the-air": {
+   "title": "Arches in the air",
+   "materials": "Music from a radio, phone or library, or your voices. Paper and pencil.",
+   "setup": "Choose {music}.",
+   "say": "Listen once. The second time, each of you draws an arch in the air with one hand, like a rainbow, as long as one thought lasts. When a new thought begins, draw a new arch. Do not look at each other. The third time, draw the arches on paper. Compare: how many? All equally long? Ask, \"What told you it was over: a long note, a rest, a breath, a note like home?\" Different numbers can both make sense.",
+   "watch": [
+    {
+     "see": "Draws arches that differ from yours.",
+     "means": "That is usual, for musicians too.",
+     "next": "Listen to that place again and say what each of you heard."
+    },
+    {
+     "see": "Draws an arch for each note.",
+     "means": "Your child may be following single notes.",
+     "next": "Hum along and make a new arch only when you breathe."
+    },
+    {
+     "see": "Draws one arch for it all.",
+     "means": "Your child may have heard one long line.",
+     "next": "Play only the first half minute."
+    },
+    {
+     "see": "Names the long note or the rest.",
+     "means": "Your child is using a good sign.",
+     "next": "Find a phrase that ends without one."
+    }
+   ],
+   "safety": "Sing, do not shout. Nothing loud close to an ear. Keep music at a volume you can talk over."
+  },
+  "ask-and-answer-with-tunes": {
+   "title": "Ask and answer",
+   "materials": "Voices, or an instrument with notes in a row.",
+   "setup": "The numbers are rungs: 1 is a low note and home, each number up is the next note. Practice this open phrase: {open}. Exact notes do not matter, but it must not end at home.",
+   "say": "Hum it on la and ask, \"Does it sound finished?\" Your child hums an answer that comes home. One of many: {close}. Swap: your child asks, you answer. Then answer in a way that does not come home, and ask what it feels like. Ask, \"Which one was the end of the talk?\"",
+   "watch": [
+    {
+     "see": "Ends the answer on your lowest note.",
+     "means": "Your child may feel where home is.",
+     "next": "Let the answer begin as the question did and change only the end."
+    },
+    {
+     "see": "Repeats your phrase.",
+     "means": "That is an echo, a good start.",
+     "next": "Say, \"Same start, new end.\""
+    },
+    {
+     "see": "Goes on and on.",
+     "means": "Your child may not have found home yet.",
+     "next": "Give the last note softly and let your child slide to it."
+    },
+    {
+     "see": "Would rather not sing.",
+     "means": "That is fine.",
+     "next": "Play it, or use speaking voices: up at the end, down at the end."
+    }
+   ],
+   "safety": "Sing, do not shout. Nothing loud close to an ear. Keep music at a volume you can talk over."
+  }
+ },
+ "lines": {
+  "second": "Two short phrases, written in numbers. What about the second one? Tap one. Then tap the check mark.",
+  "second.s": "All four numbers are the same.",
+  "second.h": "It starts the same way and ends another way. Such a pair often sounds like question and answer.",
+  "second.n": "It starts and ends another way.",
+  "breath.tw": "You sing this, and the line / is a breath. Which fits best? Tap one. Then tap the check mark.",
+  "breath.tw.why": "Both halves end on a long note.",
+  "breath.hi": "You sing this, and the line / is a breath. Which fits best? Tap one. Then tap the check mark.",
+  "breath.hi.why": "The rhyme words dock and clock close the two halves.",
+  "breath.hu": "You sing this, and the line / is a breath. Which fits best? Tap one. Then tap the check mark.",
+  "breath.hu.why": "Wall and fall close the two halves.",
+  "breath.bl": "You sing this, and the line / is a breath. Which fits best? Tap one. Then tap the check mark.",
+  "breath.bl.why": "The tune rests on mice and on run.",
+  "breath.ja": "You sing this, and the line / is a breath. Which fits best? Tap one. Then tap the check mark.",
+  "breath.ja.why": "The first thought ends with hill.",
+  "breath.hc": "You sing this, and the line / is a breath. Which fits best? Tap one. Then tap the check mark.",
+  "breath.hc.why": "The last three words are a small phrase of their own.",
+  "breath.di": "You sing this, and the line / is a breath. Which fits best? Tap one. Then tap the check mark.",
+  "breath.di.why": "Diddle and fiddle close the two halves.",
+  "breath.bb": "You sing this, and the line / is a breath. Which fits best? Tap one. Then tap the check mark.",
+  "breath.bb.why": "First the call to him, then what he should do."
+ }
+}

@@ -54,7 +54,7 @@ If no guess comes, offer two, one that fits the pattern and one that does not, o
 ```yaml
 - question: "What is a predictable book?"
   type: multiple-choice
-  options: ["A book with no pictures", "A book that follows a clear pattern so you can guess what comes next", "A book that has no words", "A book with only numbers"]
+  options: ["A book with no pictures", "A book with a repeating pattern", "A book that has no words at all", "A book with only numbers"]
   answer: 1
   explanation: "A predictable book has a pattern that repeats, so once you catch on, you can guess what happens next."
 
@@ -70,7 +70,7 @@ If no guess comes, offer two, one that fits the pattern and one that does not, o
 
 - question: "How can a predictable book help someone who is starting to read?"
   type: multiple-choice
-  options: ["It has no words", "The same words come back, so you can join in and begin to look at how they are printed", "It reads itself", "You never have to look at the words"]
+  options: ["It has no words", "Words come back, so you can find them", "It reads itself", "You never have to look at the words"]
   answer: 1
   explanation: "You know what the line says, so you can point to its words and find them again on the next page."
 

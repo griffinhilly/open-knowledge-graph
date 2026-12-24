@@ -1,0 +1,509 @@
+{
+ "topic": "tempo-fast-and-slow",
+ "understand": {
+  "what": "tempo is the speed of the beat",
+  "count": "it is counted in beats per minute: 60 is one beat each second, 120 is two",
+  "notes": "many quick notes can stand over a slow beat, so do not go by the number of notes",
+  "other": "fast is not loud, high or happy",
+  "change": "tempo can change on purpose: accelerando, faster bit by bit; ritardando, slower bit by bit",
+  "two": "two people may feel a beat twice as fast or half as fast in the same song; both can be right",
+  "job": "the right tempo depends on what the music is for and on who has to sing or dance it"
+ },
+ "can": {
+  "count": {
+   "claim": "recognize",
+   "does": "turns a short count into beats per minute"
+  },
+  "apart": {
+   "claim": "explain",
+   "does": "keeps tempo apart from note lengths, loudness and mood"
+  },
+  "hear": {
+   "claim": "recognize",
+   "does": "hears which of two close tempos is faster"
+  },
+  "measure": {
+   "claim": "transfer",
+   "does": "measures the tempo of real things"
+  },
+  "choose": {
+   "claim": "produce",
+   "does": "finds and keeps a tempo that suits the job"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "picks a number close by",
+   "suggests": "has the way of counting and slips in the numbers",
+   "next": "ask: how many of these pieces make a minute? then count by that number"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks one that does not fit at all",
+   "suggests": "may be new, or a guess",
+   "next": "how many times do 10 seconds fit into 60?"
+  },
+  "many-notes-means-fast": {
+   "looks": "goes by how many notes there are",
+   "suggests": "quick notes sound fast",
+   "next": "tap your foot: how often does it come down?"
+  },
+  "tempo-is-rhythm": {
+   "looks": "mixes up the speed and the pattern",
+   "suggests": "both change how it sounds in time",
+   "next": "clap one pattern slowly and quickly"
+  },
+  "tempo-is-loudness": {
+   "looks": "takes louder for faster, or softer for slower",
+   "suggests": "they often come together",
+   "next": "tap fast and very softly"
+  },
+  "one-right-tap": {
+   "looks": "thinks only one of the two can be right",
+   "suggests": "may have learned that there is one beat",
+   "next": "tap both ways together: they meet at every second tap"
+  },
+  "tempo-never-changes": {
+   "looks": "takes a change for a mistake",
+   "suggests": "a steady beat is what we practice",
+   "next": "listen for the end of a slow song"
+  },
+  "does-not-link-to-the-clock": {
+   "looks": "does not link beats and seconds",
+   "suggests": "per minute may be a new idea",
+   "next": "look at a clock that ticks and tap along"
+  },
+  "tempo-decides-mood": {
+   "looks": "thinks slow means one mood",
+   "suggests": "it often helps, but is not all",
+   "next": "hum a slow tune gently, then with a dark voice"
+  },
+  "mixed-up": {
+   "looks": "picks the opposite, again and again",
+   "suggests": "may hear it well and have the words the wrong way around",
+   "next": "tap quickly and say faster; tap slowly and say slower"
+  },
+  "picks-faster-always": {
+   "looks": "picks the faster one, also when asked for the slower",
+   "suggests": "may not have heard the question to the end",
+   "next": "listen for the word slower first"
+  },
+  "picks-slower-always": {
+   "looks": "picks the slower one, also when asked for the faster",
+   "suggests": "may not have heard the question to the end",
+   "next": "listen for the word faster first"
+  },
+  "follows-the-loudness": {
+   "looks": "picks by loudness",
+   "suggests": "loud and fast are mixed",
+   "next": "tap fast and softly, then slowly and strongly"
+  }
+ },
+ "tasks": [
+  {
+   "id": "beats-in-a-minute",
+   "can": "count",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "items": 9,
+   "params": {
+    "ask": "bpm",
+    "pairs": [
+     {
+      "q": "10 beats in 10 seconds",
+      "a": "60 beats in a minute",
+      "near": [
+       "52 beats in a minute",
+       "72 beats in a minute"
+      ],
+      "w": "w10"
+     },
+     {
+      "q": "20 beats in 10 seconds",
+      "a": "120 beats in a minute",
+      "near": [
+       "114 beats in a minute",
+       "108 beats in a minute"
+      ],
+      "w": "w10"
+     },
+     {
+      "q": "15 beats in 10 seconds",
+      "a": "90 beats in a minute",
+      "near": [
+       "92 beats in a minute",
+       "84 beats in a minute"
+      ],
+      "w": "w10"
+     },
+     {
+      "q": "12 beats in 10 seconds",
+      "a": "72 beats in a minute",
+      "near": [
+       "74 beats in a minute",
+       "76 beats in a minute"
+      ],
+      "w": "w10"
+     },
+     {
+      "q": "8 beats in 10 seconds",
+      "a": "48 beats in a minute",
+      "near": [
+       "44 beats in a minute",
+       "52 beats in a minute"
+      ],
+      "w": "w10"
+     },
+     {
+      "q": "18 beats in 10 seconds",
+      "a": "108 beats in a minute",
+      "near": [
+       "114 beats in a minute",
+       "120 beats in a minute"
+      ],
+      "w": "w10"
+     },
+     {
+      "q": "25 beats in 10 seconds",
+      "a": "150 beats in a minute",
+      "near": [
+       "140 beats in a minute",
+       "132 beats in a minute"
+      ],
+      "w": "w10"
+     },
+     {
+      "q": "11 beats in 15 seconds",
+      "a": "44 beats in a minute",
+      "near": [
+       "48 beats in a minute",
+       "52 beats in a minute"
+      ],
+      "w": "w15"
+     },
+     {
+      "q": "21 beats in 15 seconds",
+      "a": "84 beats in a minute",
+      "near": [
+       "90 beats in a minute",
+       "92 beats in a minute"
+      ],
+      "w": "w15"
+     },
+     {
+      "q": "35 beats in 15 seconds",
+      "a": "140 beats in a minute",
+      "near": [
+       "132 beats in a minute",
+       "150 beats in a minute"
+      ],
+      "w": "w15"
+     },
+     {
+      "q": "23 beats in 15 seconds",
+      "a": "92 beats in a minute",
+      "near": [
+       "90 beats in a minute",
+       "84 beats in a minute"
+      ],
+      "w": "w15"
+     },
+     {
+      "q": "19 beats in 15 seconds",
+      "a": "76 beats in a minute",
+      "near": [
+       "74 beats in a minute",
+       "72 beats in a minute"
+      ],
+      "w": "w15"
+     },
+     {
+      "q": "26 beats in 30 seconds",
+      "a": "52 beats in a minute",
+      "near": [
+       "48 beats in a minute",
+       "60 beats in a minute"
+      ],
+      "w": "w30"
+     },
+     {
+      "q": "37 beats in 30 seconds",
+      "a": "74 beats in a minute",
+      "near": [
+       "72 beats in a minute",
+       "76 beats in a minute"
+      ],
+      "w": "w30"
+     },
+     {
+      "q": "66 beats in 30 seconds",
+      "a": "132 beats in a minute",
+      "near": [
+       "140 beats in a minute",
+       "120 beats in a minute"
+      ],
+      "w": "w30"
+     },
+     {
+      "q": "57 beats in 30 seconds",
+      "a": "114 beats in a minute",
+      "near": [
+       "120 beats in a minute",
+       "108 beats in a minute"
+      ],
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-about-the-tempo",
+   "can": "apart",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "tempo",
+    "items": [
+     {
+      "id": "many",
+      "show": "A pianist’s left hand plays one slow, even note after another. The right hand plays four quick notes on each of them.",
+      "a": "slow, with many short notes",
+      "no": {
+       "fast, with slow notes in between": "many-notes-means-fast",
+       "it changes with every note": "tempo-is-rhythm"
+      }
+     },
+     {
+      "id": "few",
+      "show": "The drummer’s foot beats very quickly. The singer holds one note for eight of these beats.",
+      "a": "fast, with a long note",
+      "no": {
+       "slow, since the note is long": "many-notes-means-fast",
+       "there is no tempo": "tempo-is-rhythm"
+      }
+     },
+     {
+      "id": "loud",
+      "show": "A song gets louder and louder. The dancers go on at the same speed.",
+      "a": "nothing",
+      "no": {
+       "it went up": "tempo-is-loudness",
+       "it went down": "tempo-is-loudness"
+      }
+     },
+     {
+      "id": "half",
+      "show": "Bea taps 60 times in a minute. Cem taps 120 times to the same song, and both fit.",
+      "a": "both; Cem taps twice for each of hers",
+      "no": {
+       "only Bea; slower is right": "one-right-tap",
+       "only Cem; more is right": "one-right-tap"
+      }
+     },
+     {
+      "id": "rit",
+      "show": "Near the end the beats come farther and farther apart. The page says rit.",
+      "a": "the music slows down on purpose",
+      "no": {
+       "the players are tired": "tempo-never-changes",
+       "the music fades away": "tempo-is-loudness"
+      }
+     },
+     {
+      "id": "same",
+      "show": "You clap long, short, short. Then you clap it again with a quicker beat.",
+      "a": "the pattern",
+      "no": {
+       "the tempo": "tempo-is-rhythm",
+       "the time it takes": "tempo-is-rhythm"
+      }
+     },
+     {
+      "id": "sixty",
+      "show": "The paper says: 60 beats in a minute. Next to you a clock ticks once a second.",
+      "a": "one beat for each tick",
+      "no": {
+       "one beat for each minute": "does-not-link-to-the-clock",
+       "sixty beats for each tick": "does-not-link-to-the-clock"
+      }
+     },
+     {
+      "id": "mood",
+      "show": "Tara plays a slow piece. Her sister finds it scary; her brother finds it peaceful.",
+      "a": "Tempo alone does not decide the mood.",
+      "no": {
+       "Slow music is always peaceful.": "tempo-decides-mood",
+       "One of them did not listen.": "tempo-decides-mood"
+      }
+     },
+     {
+      "id": "lullaby",
+      "show": "Dad sings a lullaby. He sings it as fast as a race, and the baby is wide awake.",
+      "a": "the tempo",
+      "no": {
+       "the title": "does-not-link-to-the-clock",
+       "the order of the notes": "tempo-is-rhythm"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-tempos-very-close",
+   "can": "hear",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "soundPair",
+   "items": 8,
+   "params": {
+    "by": "speed",
+    "ratio": 1.3
+   },
+   "note": "two rows of short notes; one is only a little faster | wrong answers may come from the words or a tired moment | they do not show what your child can hear | keep the volume low, no earbuds"
+  },
+  {
+   "id": "measure-the-beat",
+   "can": "measure",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "what": [
+      "your feet when you walk at an easy pace on the spot",
+      "a song that both of you sing",
+      "a clock or a kitchen timer that ticks",
+      "a slow song from the radio",
+      "music for dancing"
+     ]
+    }
+   },
+   "materials": "a clock with seconds | paper and pencil",
+   "setup": "today: {what}",
+   "ask": "bet: how many beats in a minute? | one watches the clock and says go and stop, the other taps along and counts for 15 seconds | times four: beats per minute | do it twice: nearly the same? | write it down | ask: what would be faster than this? what would be slower? | make a list from slow to fast and add to it all week",
+   "watch": [
+    {
+     "see": "two counts differ by a few",
+     "means": "usual: the first tap and the stop are never exact",
+     "next": "count for 30 seconds and double it"
+    },
+    {
+     "see": "counts one as soon as you say go",
+     "means": "then it is one too many",
+     "next": "start with zero on go"
+    },
+    {
+     "see": "one of you taps twice as fast",
+     "means": "both can fit",
+     "next": "write down both numbers"
+    },
+    {
+     "see": "taps the words",
+     "means": "took the rhythm for the beat",
+     "next": "walk to it, then count the steps"
+    }
+   ],
+   "safety": "clear floor, shoes or bare feet, not socks; step softly | easy pace, no race | music at a volume you can talk over"
+  },
+  {
+   "id": "the-right-speed-for-the-job",
+   "can": "choose",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "job": "a song to rock a doll or a pillow to sleep",
+      "test": "rock it in your arms: does the rocking stay gentle?"
+     },
+     {
+      "job": "a song for walking around the room side by side",
+      "test": "walk to it: does anybody have to run or wait?"
+     },
+     {
+      "job": "a song with a tongue twister in it, such as: red leather, yellow leather",
+      "test": "is every word still clear?"
+     },
+     {
+      "job": "a song for tidying up",
+      "test": "do one thing on each fourth beat: is there time?"
+     }
+    ]
+   },
+   "materials": "a song you both know, or la la la",
+   "setup": "the job: {job}",
+   "ask": "child sings or hums it in three tempos: slow, middle, fast | test each one: {test} | child chooses the best tempo and says why | then keeps it: stop, talk for a little while, start again: is it still the same tempo? | then make it slow down bit by bit to the end | swap",
+   "watch": [
+    {
+     "see": "tests and changes the tempo",
+     "means": "lets the job decide",
+     "next": "ask: what would be right for a grandparent, or for a two-year-old?"
+    },
+    {
+     "see": "picks the fastest",
+     "means": "fast is fun",
+     "next": "test the words, or the rocking"
+    },
+    {
+     "see": "starts again in another tempo",
+     "means": "very common",
+     "next": "think the first line in your head before you start"
+    },
+    {
+     "see": "speeds up and does not notice",
+     "means": "it happens to bands too",
+     "next": "one of you taps softly along"
+    }
+   ],
+   "safety": "sing, do not shout; nothing loud close to an ear; music at a volume you can talk over | clear floor, shoes or bare feet, not socks; step softly"
+  }
+ ],
+ "left_out": {
+  "heartbeats": "bodies are not compared, and a fast heart can worry a child",
+  "which tempo is happy": "no right answer",
+  "fast and slow in the first sense": "fast-and-slow has it",
+  "Italian names": "tempo-allegro-and-adagio has them"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Tempo"
+ ],
+ "lines": {
+  "bpm": "somebody counted: how fast is that?",
+  "bpm.why": "find out how many of these pieces make 60 seconds, then count by that number",
+  "bpm.w10": "six times 10 seconds make a minute, so take the beats six times",
+  "bpm.w15": "four times 15 seconds make a minute, so take the beats four times",
+  "bpm.w30": "two times 30 seconds make a minute, so take the beats two times",
+  "tempo.many": "what about the tempo?",
+  "tempo.many.why": "tempo is the speed of the beat, and the beat is slow here",
+  "tempo.few": "what about the tempo?",
+  "tempo.few.why": "the beat goes on quickly under the long note",
+  "tempo.loud": "what happened to the tempo?",
+  "tempo.loud.why": "louder is not faster; the feet tell the tempo",
+  "tempo.half": "who is right?",
+  "tempo.half.why": "you can feel a slower or a quicker beat in many songs; one goes twice into the other",
+  "tempo.rit": "what is going on?",
+  "tempo.rit.why": "rit. is short for ritardando: slow down bit by bit; accelerando means speed up",
+  "tempo.same": "what stays the same?",
+  "tempo.same.why": "long, short, short is still long, short, short; it is only over sooner",
+  "tempo.sixty": "how do you find the tempo?",
+  "tempo.sixty.why": "a minute has 60 seconds, so 60 beats in a minute is one each second",
+  "tempo.mood": "what does this tell us?",
+  "tempo.mood.why": "loudness, notes, words and memories count too",
+  "tempo.lullaby": "what could he change first?",
+  "tempo.lullaby.why": "many people rock and sing a baby to sleep with a slow, even beat; the notes can stay as they are"
+ }
+}

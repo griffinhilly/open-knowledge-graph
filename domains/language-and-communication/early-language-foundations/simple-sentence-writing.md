@@ -23,60 +23,94 @@ status: validated
 # Simple Sentence Writing
 
 ## Core Idea
-Simple sentence writing is the ability to compose complete written sentences with a subject and verb, beginning with a capital letter and ending with a period. It brings together multiple skills: the child must formulate an idea, choose words, spell them (conventionally or inventively), apply basic conventions, and physically write the text. This is the point where children transition from writing isolated words to expressing complete thoughts in writing.
+A written sentence tells who or what it is about, and what that does or is. It starts with a capital letter and ends with a mark: a period (.), a question mark (?) or an exclamation point (!).
+
+Writing one means doing many things at once: you think, hold the words, spell and write. So take them one after the other. First the thought, then the marks, then the spelling.
 
 ## How It's Best Learned
-Use sentence frames to scaffold ("I like ___." "The ___ is ___." "I can see a ___.") and gradually release children to write independently. Model the process aloud: "I want to write about my dog. My sentence is: My dog is fluffy. Capital M at the beginning... period at the end." Teach a simple checklist: Does my sentence start with a capital letter? Does it end with a period? Does it make sense? Have children read their sentences aloud to check for completeness.
+1. Say your sentence aloud before you write it.
+2. Say it again and put up a finger for each word.
+3. Write it. Spell hard words by their sounds, and draw a line under them.
+4. Read it aloud and touch each word. Are they all there?
+5. Check: capital at the start? Mark at the end? Who, and what happens?
+6. Look up the words with a line under them.
+7. Try joining two short ones. "The cat is old. The cat sleeps." can become "The old cat sleeps."
+
+Use your sentences in a note, on a sign or in words under a photo.
+
+Stuck for an idea? Look around and begin with "The ... is ...".
+
+Stuck because writing is slow? Tell your sentence to somebody who writes it down, or type it. Then you check the marks.
 
 ## Common Misconceptions
-- That children should produce perfectly spelled sentences from the start -- developmental spelling combined with correct sentence structure is the appropriate expectation at this stage.
-- That writing sentences is purely a language skill -- it also requires working memory (holding the sentence in mind while writing each word) and is cognitively demanding for young children.
+- You think a long line must be a sentence. "My big brown dog in the yard." What does he do?
+- You think a short one cannot be a sentence. "Ben ran." is whole.
+- You put a period at the end of each line of the paper. It goes where the thought stops.
+- You string everything together with and. Put a stop in.
+- You stop at each hard word to spell it and lose the rest. Write on and look it up later.
+- You put capitals on words that seem important. They go on the first word, on names and on I.
 
 ## Questions
 
 ```yaml
-- question: "A child writes: 'My big fluffy dog.' The teacher says this is not a complete sentence. The child argues it should be, because it says something about a dog. Who is right, and why?"
+- question: "My big fluffy dog. What does this still need?"
   type: multiple-choice
   options:
-    - "The child is right — it includes a subject (dog), so it qualifies as a sentence"
-    - "The teacher is right — the phrase has no verb, so it doesn't express what the dog does or is; it's an incomplete thought"
-    - "The teacher is right — sentences must always begin with 'I' or 'The'"
-    - "The child is right — verbs are optional in early writing"
+    - "a longer and better word for big"
+    - "words that tell what the dog does"
+    - "a capital letter in the middle"
+    - "a second dog"
   answer: 1
-  explanation: "A complete sentence requires both a subject (who or what it's about) and a verb (what the subject does or is). 'My big fluffy dog' tells us what the subject is, but nothing about what it does or is — it leaves the reader waiting. Without a verb, there is no complete thought. The child's reasoning confuses having a subject with having a complete sentence."
+  explanation: "We know who, and wait to hear what happens. “My big fluffy dog snores.” is whole."
 
-- question: "Why does every sentence begin with a capital letter and end with a period?"
+- question: "Why do we write a capital at the start and a mark at the end?"
   type: multiple-choice
   options:
-    - "It's a decoration that makes writing look more formal and polished"
-    - "It's an arbitrary rule that students must memorize without any underlying logic"
-    - "These are signals to the reader: the capital marks where a new sentence begins, and the period marks where the thought is complete"
-    - "Capital letters are used for all important words, not just the start of sentences"
+    - "to make the page look neat"
+    - "to show which words are long or hard"
+    - "to show where a thought starts and stops"
+    - "to fill the line right to its very end"
   answer: 2
-  explanation: "Capitalization and end punctuation are reader signals, not arbitrary rules. Without them, a reader can't tell where one idea ends and another begins — especially in multi-sentence writing. Think of the capital as a door opening (new thought starting) and the period as the door closing (thought complete). These conventions exist to serve communication."
+  explanation: "The reader cannot hear you stop, so the marks do it for you. The end mark can be a period, a question mark or an exclamation point."
 
-- question: "A sentence that has a subject and several descriptive words about that subject is a complete sentence, even if it has no verb."
+- question: "The tall, friendly man at the front of the bus. This is a whole sentence."
   type: true-false
   answer: false
-  explanation: "Descriptive words (adjectives, prepositional phrases) only add detail to the subject — they don't make the sentence complete. A sentence is complete only when it has both a subject and a verb. 'The tall, friendly, smiling teacher at the front of the room' is still a fragment because it tells us nothing about what the teacher does or is. Adding a verb ('smiled at us' or 'is kind') completes the thought."
+  explanation: "It has many words, but it does not tell what the man does or is. “The tall man at the front waved.” is whole."
 
-- question: "Saying a sentence aloud before writing it down is a useful strategy because it helps the writer hold the complete thought in working memory before committing it word by word to paper."
+- question: "It helps to say a sentence aloud before you write it down."
   type: true-false
   answer: true
-  explanation: "Writing a sentence requires holding the whole intended thought in mind while producing it one word at a time — a genuine working memory demand. Saying the sentence aloud first establishes the full thought before the writing process begins, reducing the chance of forgetting the end of the sentence mid-word. This strategy directly addresses one of the hardest parts of writing for young students."
+  explanation: "You hear the whole thought, and it is easier to keep the end in mind while you write the beginning."
 
-- question: "What two parts must every complete sentence have, and how can you check that your sentence includes both?"
+- question: "Mend this so that a reader can follow: the wind blew my hat flew off"
   type: short-answer
-  answer: "Every complete sentence must have a subject (who or what the sentence is about) and a verb (what the subject does or is). To check, ask two questions: 'Who or what is this sentence about?' — that should give you the subject. 'What does it do, or what is it?' — that should give you the verb. If you can't answer both questions from your sentence, it's incomplete."
-  explanation: "This two-question checklist is the most practical self-editing tool for young writers. It focuses attention on the structural requirements of a sentence rather than surface features like length or detail. A long sentence can still be a fragment; a short one like 'Dogs bark.' is complete."
+  answer: "The wind blew. My hat flew off. Or: The wind blew, and my hat flew off."
+  explanation: "Two thoughts ran together. A stop or a joining word puts them right, and each sentence needs its capital and its end mark."
 ```
 
 ## Explainer
 
-You already know how to write letters and words — you've practiced forming each letter of the alphabet, learned how sounds connect to letters, and can write recognizable words, even if your spelling isn't always perfect yet. You also know what a simple sentence *means* from your reading — you've heard and understood sentences in books, conversations, and stories. Now comes the challenge of **producing** a complete sentence yourself in writing. That is a different skill from understanding one, and it requires bringing together several things at the same time.
+Writing a sentence is like carrying water in your hands. Some of it gets lost on the way.
 
-A **complete sentence** has two essential parts: a **subject** (who or what the sentence is about) and a **verb** (what the subject does or is). "The dog runs." — *The dog* is the subject; *runs* is the verb. Without a subject, it's not a sentence: "Runs fast" leaves us asking who. Without a verb, it's not a sentence either: "The big brown dog" tells us nothing about what the dog does or is. Learning to check for both parts is the single most important habit to build, and you can do it by asking two questions: *Who or what is this sentence about?* and *What does it do or what is it?*
+So say your sentence first. Then count the words on your fingers. Then write.
 
-The conventions — starting with a **capital letter** and ending with a **period** — are not arbitrary rules. They are signals to the reader: the capital letter says "a new sentence is beginning here," and the period says "this thought is complete." Without them, a reader can't tell where one idea ends and another begins. When you're writing several sentences in a row, these signals become even more important. Think of the capital letter as a door opening and the period as the door closing. Every sentence gets its own door.
+A whole sentence has two parts: who or what, and what they do or are. "Frogs jump." "My soup is hot."
 
-The hardest part of writing a sentence is not spelling or punctuation — it's holding the whole sentence in your mind while you write it down one word at a time. This is called **working memory**, and it's genuinely demanding for beginning writers. A good strategy is to say your sentence aloud before you write it: get the whole thought clearly in your head first, then write. If you forget the end of your sentence halfway through, read back what you've written so far to remind yourself where you were headed. Over time, this becomes automatic — but at first, it takes real effort, and that effort is completely normal.
+Test this one: "My big brown dog." We wait. What does he do? "My big brown dog snores." Now it is whole.
+
+Length does not matter. "Ben ran." is whole.
+
+The capital says: here a thought starts. The mark at the end says: here it stops.
+
+There are three end marks. A period (.) is for telling. A question mark (?) is for asking. An exclamation point (!) is for a strong feeling or a call.
+
+Capitals also go on names, days, months and the word I.
+
+Try to read this: the bell rang we went in. Where is the stop?
+
+Do one thing at a time: the thought, then the marks, then the spelling. All writers go back and mend.
+
+Two short sentences can become one: "The old cat sleeps all day."
+
+On signs and in stories you will find pieces, such as "Closed on Monday". That is fine there.

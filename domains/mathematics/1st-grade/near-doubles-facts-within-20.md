@@ -52,7 +52,7 @@ Small objects are a choking risk for a child under 3 or one who mouths things. U
 - question: "A student knows that 7 + 7 = 14. Using the near-doubles strategy, what is 7 + 8?"
   type: multiple-choice
   options:
-    - "15 — because 8 is one more than 7, so the sum is one more than 14"
+    - "15 — because 8 is one more than 7, so add one more to 14"
     - "14 — use the doubles fact directly since 8 is close to 7"
     - "16 — round 8 up to 9 and use 7 + 9 instead"
     - "You must count from 1 to find a fact you haven't memorized"

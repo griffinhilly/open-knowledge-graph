@@ -55,7 +55,7 @@ If your child is stuck, use two cards only, one of them well known. Or put dots 
   type: multiple-choice
   options:
     - "She counted eight clocks"
-    - "She may be matching by the look of things, round 8 and round clock, and not by how many there are"
+    - "She may be matching round shapes, not how many there are"
     - "She correctly matched 8 to the clock since clocks have 8 numbers on them"
     - "She forgot the cardinality principle"
   answer: 1
@@ -65,7 +65,7 @@ If your child is stuck, use two cards only, one of them well known. Or put dots 
   type: multiple-choice
   options:
     - "It doesn't — addition is a separate skill that doesn't depend on numeral recognition"
-    - "Because '5 + 3' only makes sense if '5' already means a specific counted quantity, not just a shape"
+    - "Because '5 + 3' only makes sense if '5' means an amount, not just a shape"
     - "Because addition requires knowing what numeral comes after 5 in sequence"
     - "Because you need to recognize numerals before you can write them"
   answer: 1

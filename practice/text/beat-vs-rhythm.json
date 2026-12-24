@@ -1,0 +1,138 @@
+{
+ "title": "Beat and rhythm",
+ "intro": "Your child is learning that the beat is the even pulse you can walk or tap to. The rhythm is the pattern of long and short sounds and silences, and it can change while the beat goes on.",
+ "errors": {
+  "speed-taken-for-rhythm": {
+   "means": "The claps come sooner, so it may feel like another pattern to your child.",
+   "next": "Clap one pattern slowly, then quickly, and ask, \"Is it still long, short, short?\""
+  },
+  "rhythm-taken-for-beat": {
+   "means": "Your child may be listening to the claps and not to the feet.",
+   "next": "Let the feet walk evenly and change only the claps."
+  },
+  "every-change-counts": {
+   "means": "Something is different, so to your child it may seem to count.",
+   "next": "Ask, \"Did the feet change? Did long and short change?\""
+  },
+  "wrong-group": {
+   "means": "The groups may not be clear yet, or it may be a guess.",
+   "next": "Walk it, then clap it, and ask, \"Which of the two is different?\""
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may be counting all claps and not looking where they come.",
+   "next": "Put a finger on each box and say one word."
+  },
+  "does-not-know-it-yet": {
+   "means": "This may be new to your child, or it may be a guess.",
+   "next": "Say plum for X and cherry for XX, one box at a time."
+  }
+ },
+ "tasks": {
+  "claps-and-words": {
+   "title": "Claps and words",
+   "about": "This checks whether your child can match a pattern of claps to words, beat by beat."
+  },
+  "what-was-changed": {
+   "title": "What was changed?",
+   "about": "This checks whether your child can tell whether the beat or the rhythm was changed."
+  },
+  "one-walks-one-talks": {
+   "title": "One taps, one talks",
+   "setup": "Sit or stand side by side. The word chain is {chain}.",
+   "say": "Tap your knees evenly and slowly: that is the beat. Both say the chain, one word for each tap, round and round. Then your child claps each part of each word, while you go on tapping. Claps in one round: {claps}. Now stop tapping and keep only the claps. Ask, \"Is the beat still there in your head?\" Swap jobs. Then your child makes a chain of four.",
+   "watch": [
+    {
+     "see": "Claps on while your taps stay even.",
+     "means": "Both layers may be there.",
+     "next": "Your child tries both alone: feet for the beat, hands for the words."
+    },
+    {
+     "see": "Turns the claps into taps.",
+     "means": "The beat may be pulling the hands along, which is usual.",
+     "next": "Go slower and say the words louder than the taps."
+    },
+    {
+     "see": "Stops counting at shh.",
+     "means": "Silence is hard to hold.",
+     "next": "Both nod on shh."
+    },
+    {
+     "see": "Finds only one of the two fun.",
+     "means": "That is fine.",
+     "next": "Let your child keep that job and you do the other."
+    }
+   ],
+   "safety": "Tap and clap softly, not close to an ear."
+  },
+  "clap-in-the-gap": {
+   "title": "Clap in the gap",
+   "setup": "Begin slowly: {how}.",
+   "say": "Say it together first: \"One-and-two-and-three-and-four-and.\" Numbers are on the beat, and \"and\" is in the gap. Do eight beats, stop, breathe, and do them again. Then {then}. Ask, \"Does the beat change when claps fall into the gaps?\" No: the beat stays, and the rhythm is a new one.",
+   "watch": [
+    {
+     "see": "Lands in the gaps.",
+     "means": "Your child may feel the beat without clapping it.",
+     "next": "Leave out one gap and keep going."
+    },
+    {
+     "see": "Slides back onto the beat.",
+     "means": "The beat is strong. It happens to grown-ups too.",
+     "next": "Go much slower, and say \"and\" aloud."
+    },
+    {
+     "see": "Gets quicker and quicker.",
+     "means": "Gaps may feel like waiting.",
+     "next": "Swing an arm in the gap."
+    },
+    {
+     "see": "Laughs and gives up.",
+     "means": "It is a tricky game.",
+     "next": "Clap only one gap in four."
+    }
+   ],
+   "safety": "Tap and clap softly, not close to an ear.",
+   "values": {
+    "you tap your foot, child claps between the taps": "you tap your foot, and your child claps between the taps",
+    "you tap the table, child says “and” between the taps": "you tap the table, and your child says “and” between the taps",
+    "you say “one, two, three, four”, child claps between the numbers": "you say “one, two, three, four”, and your child claps between the numbers"
+   }
+  },
+  "where-is-the-beat": {
+   "title": "Where is the beat?",
+   "materials": "Music from a radio, phone or library. A grown-up chooses it.",
+   "setup": "Find {kind}.",
+   "say": "Listen to a minute and sit still. Then walk on the spot or tap, and ask, \"Where is your even pulse?\" Now clap what the singer or one instrument does. Ask, \"Which of the two did the drum play?\" and \"Do your feet and mine agree?\" Twice as fast or half as fast can both be right. If there is no pulse to find, say so. That is an answer.",
+   "watch": [
+    {
+     "see": "Keeps the feet even and the hands busy.",
+     "means": "Your child may hear two layers.",
+     "next": "Choose another instrument and clap that one."
+    },
+    {
+     "see": "Taps the words.",
+     "means": "Your child may have taken the rhythm for the beat.",
+     "next": "Ask, \"Could you walk to that without tripping?\""
+    },
+    {
+     "see": "Taps twice as fast as you.",
+     "means": "Both fit.",
+     "next": "Try each other’s way."
+    },
+    {
+     "see": "Finds no beat.",
+     "means": "That may be so in this piece.",
+     "next": "Compare it with a march."
+    }
+   ],
+   "safety": "Sing, do not shout. Nothing loud close to an ear. Keep music at a volume you can talk over. Clear the floor. Wear shoes or go barefoot, not socks. Step softly."
+  }
+ },
+ "lines": {
+  "grid": "Each box is one beat. X is one clap, XX two quick ones. Which words fit? Tap one. Then tap the check mark.",
+  "grid.why": "All boxes last equally long. Plum has one part and cherry has two, so cherry needs XX.",
+  "changed": "You know a song, and now something is different. What was changed? Tap one. Then tap the check mark.",
+  "changed.b": "The pulse under the music comes quicker or slower now.",
+  "changed.r": "The pulse goes on as before. The pattern of long, short and silence is new.",
+  "changed.n": "Pulse and pattern are as before. Only the sound is different."
+ }
+}

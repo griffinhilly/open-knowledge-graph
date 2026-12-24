@@ -63,7 +63,7 @@ If your child is stuck, go back to hands: one more hand is five more fingers. Th
   type: multiple-choice
   options:
     - "4 minutes — because the minute hand is pointing at the 4"
-    - "20 minutes — because skip counting by 5s four times gives 5, 10, 15, 20"
+    - "20 minutes — because four 5s are 5, 10, 15, 20"
     - "15 minutes — because the 3 on the clock means quarter past"
     - "40 minutes — because 4 × 10 = 40"
   answer: 1

@@ -46,7 +46,7 @@ If you do not know who speaks, go back to the last name and count the turns. If 
 ```yaml
 - question: "What is dialogue?"
   type: multiple-choice
-  options: ["What the teller says about a place", "What a person in a story thinks", "What the reader says about a book", "What people in a story say to each other"]
+  options: ["What the teller says about a place", "What a person in a story thinks", "What the reader says about a book", "Talk between people in a story"]
   answer: 3
   explanation: "Dialogue is talk. In English books it stands between quotation marks."
 

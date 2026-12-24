@@ -49,7 +49,7 @@ Count slowly to ten before you turn the page. Any idea is fine if your child can
 ```yaml
 - question: "What is an illustration?"
   type: multiple-choice
-  options: ["Just a decoration", "A picture that helps tell the story", "Something that is not important", "Only on the cover"]
+  options: ["Just a decoration", "A picture that helps tell a story", "Something that is not important", "Only on the cover"]
   answer: 1
   explanation: "Illustrations are pictures that are part of telling the story. They show characters, places, feelings, and important details."
 
@@ -65,7 +65,7 @@ Count slowly to ten before you turn the page. Any idea is fine if your child can
 
 - question: "Why is it important to look at the pictures when you read a story?"
   type: multiple-choice
-  options: ["Because they take up space", "Because they show characters, places, feelings, and details that make the story complete", "Pictures are not important", "Only little kids need to look at pictures"]
+  options: ["Because they take up space", "Because they show more about the story", "Pictures are not important", "Only little kids need to look at pictures"]
   answer: 1
   explanation: "Pictures are a big part of telling the story! They show you important information and help you understand and imagine better."
 

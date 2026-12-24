@@ -55,7 +55,7 @@ If the child is stuck or leaves two or more over, ask whether the leftovers coul
   type: multiple-choice
   options:
     - "Yes — odd + odd = odd, because odd numbers never become even"
-    - "No — odd + odd = even, because each odd number's one leftover pairs up with the other's leftover"
+    - "No — odd + odd = even, because the two leftovers pair up"
     - "It depends on which odd numbers you pick"
     - "It alternates — sometimes odd, sometimes even"
   answer: 1

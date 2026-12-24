@@ -55,7 +55,7 @@ Ask one or two questions a book, then enjoy the story. If your child points to t
   type: multiple-choice
   options:
     - "The child needs more vocabulary practice before phonics can work"
-    - "The child may not understand left-to-right directionality or word boundaries, so phonics knowledge has no frame to apply to"
+    - "The child needs to learn which way print goes and where words stop"
     - "The child needs to learn uppercase letters before lowercase"
     - "This is a hearing problem, not a print concept problem"
   answer: 1
@@ -65,7 +65,7 @@ Ask one or two questions a book, then enjoy the story. If your child points to t
   type: multiple-choice
   options:
     - "Knowing that some words are longer than other words"
-    - "Understanding that the spaces between letter clusters signal separate words, each carrying distinct meaning"
+    - "Knowing that the spaces show where words begin and end"
     - "Being able to count the letters in a word"
     - "Recognizing that sentences start with capital letters"
   answer: 1

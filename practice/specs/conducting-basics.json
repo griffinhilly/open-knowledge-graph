@@ -1,0 +1,482 @@
+{
+ "topic": "conducting-basics",
+ "understand": {
+  "job": "a conductor helps a group to start, stay and stop together, and shapes how loud, how fast and in what mood it is played",
+  "silent": "it all goes by signs that can be seen",
+  "ready": "the most useful sign comes before the first note: a breath and an upbeat, in the speed of the music",
+  "one": "beat one goes down; the last beat goes up",
+  "four": "right hand in four: down, across your body, out, up; in three: down, out, up; in two: down, up; a left-hander may mirror it",
+  "listen": "players watch, and they listen to each other",
+  "many": "many groups play very well with no conductor: small groups, bands",
+  "rehearse": "most of the work is done in rehearsal"
+ },
+ "can": {
+  "sign": {
+   "claim": "recognize",
+   "does": "tells what a sign asks for"
+  },
+  "path": {
+   "claim": "recognize",
+   "does": "knows the way of the hand in two, three and four"
+  },
+  "start": {
+   "claim": "produce",
+   "does": "starts and stops others with one sign"
+  },
+  "lead": {
+   "claim": "transfer",
+   "does": "leads speed and loudness without a word"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "says what a conductor adds"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "picks the opposite sign",
+   "suggests": "may know the family of the sign, not yet its direction",
+   "next": "do both signs one after the other and hum along"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks one that does not fit at all",
+   "suggests": "may be new, or a guess",
+   "next": "do the move yourself: what would you want to do if you saw it?"
+  },
+  "always-down": {
+   "looks": "sends the hand down again",
+   "suggests": "may show each beat with the same move",
+   "next": "say the way aloud for the count in the question; in two: down, up; in three: down, out, up; in four: down, across, out, up"
+  },
+  "other-pattern": {
+   "looks": "goes on as in another pattern",
+   "suggests": "two patterns are mixed",
+   "next": "draw the pattern as a line on paper and trace it"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-does-the-sign-say",
+   "can": "sign",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "matchUp",
+   "items": 9,
+   "params": {
+    "ask": "sign",
+    "pairs": [
+     {
+      "q": "palm down, the hand sinks slowly",
+      "a": "softer, bit by bit",
+      "near": [
+       "louder, bit by bit"
+      ]
+     },
+     {
+      "q": "palm up, the hand rises slowly",
+      "a": "louder, bit by bit",
+      "near": [
+       "softer, bit by bit"
+      ]
+     },
+     {
+      "q": "both hands go up, and the conductor breathes in",
+      "a": "get ready to start",
+      "near": [
+       "stop together"
+      ],
+      "w": "ready"
+     },
+     {
+      "q": "a small circle in the air that closes",
+      "a": "stop together",
+      "near": [
+       "get ready to start"
+      ],
+      "w": "stop"
+     },
+     {
+      "q": "looks at the flute player and opens a hand to her",
+      "a": "your turn now",
+      "near": [
+       "get ready to start"
+      ],
+      "w": "turn"
+     },
+     {
+      "q": "the beats of the hand come closer and closer together",
+      "a": "speed up",
+      "near": [
+       "slow down"
+      ]
+     },
+     {
+      "q": "the beats of the hand come farther and farther apart",
+      "a": "slow down",
+      "near": [
+       "speed up"
+      ]
+     },
+     {
+      "q": "round, flowing moves with no corners",
+      "a": "smooth, joined notes",
+      "near": [
+       "short, separate notes"
+      ],
+      "w": "joined"
+     },
+     {
+      "q": "tiny, crisp flicks",
+      "a": "short, separate notes",
+      "near": [
+       "smooth, joined notes"
+      ],
+      "w": "short"
+     }
+    ]
+   }
+  },
+  {
+   "id": "where-next",
+   "can": "path",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "next",
+    "items": [
+     {
+      "id": "t1",
+      "show": "You conduct with your right hand and count in two. The hand has just gone down.",
+      "a": "up",
+      "no": {
+       "down": "always-down",
+       "across your body": "other-pattern"
+      }
+     },
+     {
+      "id": "t2",
+      "show": "You conduct with your right hand and count in two. The hand is up again.",
+      "a": "down",
+      "no": {
+       "across your body": "other-pattern",
+       "out to the side": "other-pattern"
+      }
+     },
+     {
+      "id": "h1",
+      "show": "You conduct with your right hand and count in three. The hand has just gone down.",
+      "a": "out to the side",
+      "no": {
+       "down": "always-down",
+       "across your body": "other-pattern"
+      }
+     },
+     {
+      "id": "h2",
+      "show": "You conduct with your right hand and count in three. The hand has gone out to the side.",
+      "a": "up",
+      "no": {
+       "down": "always-down",
+       "across your body": "other-pattern"
+      }
+     },
+     {
+      "id": "h3",
+      "show": "You conduct with your right hand and count in three. The hand is up again.",
+      "a": "down",
+      "no": {
+       "out to the side": "other-pattern",
+       "across your body": "other-pattern"
+      }
+     },
+     {
+      "id": "f1",
+      "show": "You conduct with your right hand and count in four. The hand has just gone down.",
+      "a": "across your body",
+      "no": {
+       "down": "always-down",
+       "out to the side": "other-pattern"
+      }
+     },
+     {
+      "id": "f2",
+      "show": "You conduct with your right hand and count in four. The hand has gone across your body.",
+      "a": "out to the side",
+      "no": {
+       "down": "always-down",
+       "up": "other-pattern"
+      }
+     },
+     {
+      "id": "f3",
+      "show": "You conduct with your right hand and count in four. The hand has gone out to the side.",
+      "a": "up",
+      "no": {
+       "down": "always-down",
+       "across your body": "other-pattern"
+      }
+     },
+     {
+      "id": "f4",
+      "show": "You conduct with your right hand and count in four. The hand is up again.",
+      "a": "down",
+      "no": {
+       "out to the side": "other-pattern",
+       "across your body": "other-pattern"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "start-and-stop",
+   "can": "start",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "sound": [
+      "hum one note",
+      "tap the table evenly",
+      "say la la la",
+      "rub your hands together"
+     ],
+     "people": [
+      "you alone",
+      "you and one or two others",
+      "you with a row of soft toys that you give a voice"
+     ]
+    }
+   },
+   "materials": "",
+   "setup": "the players: {people} | the players will {sound}",
+   "ask": "child may not speak | say: get us to start all at the same moment | players start only when they are sure | then child stops you, all at once | three tries | ask the players: when did you know that it was about to start? | a tip: breathe in and lift the hand first, then down | then swap",
+   "watch": [
+    {
+     "see": "lifts the hand and breathes before the start",
+     "means": "may see that players need a warning",
+     "next": "start softly once, then strongly: can the lift show it?"
+    },
+    {
+     "see": "drops the hand with no warning",
+     "means": "usual at first",
+     "next": "ask the players to say how it was for them"
+    },
+    {
+     "see": "uses the voice",
+     "means": "it is hard to stay silent",
+     "next": "cover the mouth with the other hand"
+    },
+    {
+     "see": "is shy in front of others",
+     "means": "to lead is a lot",
+     "next": "begin with toys, or conduct a recording"
+    }
+   ],
+   "safety": "nobody stands close to the moving arm | no stick, spoon or pencil in the hand | sing, do not shout; nothing loud close to an ear; music at a volume you can talk over"
+  },
+  {
+   "id": "draw-it-in-the-air",
+   "can": "path",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "two",
+      "way": "down, up",
+      "fit": "a march: left, right"
+     },
+     {
+      "n": "three",
+      "way": "down, out, up",
+      "fit": "a waltz: ONE two three"
+     },
+     {
+      "n": "four",
+      "way": "down, across your body, out, up",
+      "fit": "Twinkle, Twinkle, Little Star, and very many songs"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "today in {n}: {way} | this is for the right hand; a left-hander may do it as in a mirror",
+   "ask": "draw the way on paper as one line with corners | trace it with a finger and count | then in the air, big and slow, at the height of your chest | you count aloud, child conducts; then child conducts and you count from the hand | try it with music that fits: {fit} | ask: which beat could a player find even from far away? | beat one: it goes down",
+   "watch": [
+    {
+     "see": "you can count from the hand",
+     "means": "the beats are clear",
+     "next": "try it smaller: still clear?"
+    },
+    {
+     "see": "the hand goes round in circles",
+     "means": "the corners are lost",
+     "next": "pretend to tap a drum at each beat"
+    },
+    {
+     "see": "out and across are swapped",
+     "means": "very common, and in the mirror it looks the other way",
+     "next": "stand side by side, not face to face"
+    },
+    {
+     "see": "the arm gets tired",
+     "means": "holding it up is work",
+     "next": "rest it; smaller moves"
+    }
+   ],
+   "safety": "nobody stands close to the moving arm | no stick, spoon or pencil in the hand"
+  },
+  {
+   "id": "lead-without-a-word",
+   "can": "lead",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "task": "make us begin softly, grow, and be soft again at the end"
+     },
+     {
+      "task": "make us slow down bit by bit until we stop"
+     },
+     {
+      "task": "let one of us play alone, then all"
+     },
+     {
+      "task": "make us play in short, separate notes, then in smooth ones"
+     }
+    ]
+   },
+   "materials": "a table to tap or voices",
+   "setup": "players sing, hum or tap a song that you all know | tell only child, in a whisper: {task}",
+   "ask": "child conducts it, with hands and face, no words | players do exactly what they see, no more | then the players say what they think the task was | ask: which sign worked? which one did we miss? | child changes the sign and tries again | swap",
+   "watch": [
+    {
+     "see": "players can tell the task",
+     "means": "the signs say what is meant",
+     "next": "mix two tasks"
+    },
+    {
+     "see": "moves bigger for everything",
+     "means": "big is the first sign we all know",
+     "next": "ask: how could you show soft?"
+    },
+    {
+     "see": "players run ahead",
+     "means": "may be listening to themselves",
+     "next": "players look at the hand and tap only when it lands"
+    },
+    {
+     "see": "somebody finds a sign of their own",
+     "means": "fine, if all agree on it",
+     "next": "write down your signs"
+    }
+   ],
+   "safety": "nobody stands close to the moving arm | no stick, spoon or pencil in the hand | sing, do not shout; nothing loud close to an ear; music at a volume you can talk over"
+  },
+  {
+   "id": "is-that-so",
+   "can": "why",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "says": "A conductor just waves the arms to the music.",
+      "view": "the hand goes before the sound: players follow it; try it: conduct a little late and see what happens"
+     },
+     {
+      "says": "The players look at the conductor, so they need not listen.",
+      "view": "they do both; the hand gives the time, the ears help to fit in"
+     },
+     {
+      "says": "Without a conductor nobody can play together.",
+      "view": "string quartets, bands and many choirs do it with looks, breath and listening; in a big group a conductor helps"
+     },
+     {
+      "says": "Conductors make no sound, so they make no music.",
+      "view": "they shape how it sounds, and most of that work is done in rehearsal"
+     }
+    ]
+   },
+   "materials": "",
+   "setup": "say: somebody told me: {says}",
+   "ask": "ask: is that so? how could we find out? | try it out with tapping or singing if you can | one view: {view} | ask: when have you played or worked in a group without a leader? how did you keep together?",
+   "watch": [
+    {
+     "see": "tests it",
+     "means": "wants to know, not only to be right",
+     "next": "try the opposite too"
+    },
+    {
+     "see": "agrees at once",
+     "means": "it does look so from outside",
+     "next": "watch a film of an orchestra together: who moves first?"
+    },
+    {
+     "see": "compares it with sport or cooking",
+     "means": "a good way to think",
+     "next": "ask: what is the same? what is different?"
+    }
+   ],
+   "safety": "sing, do not shout; nothing loud close to an ear; music at a volume you can talk over"
+  }
+ ],
+ "left_out": {
+  "a stick": "a hand is enough, and a stick near faces is a risk",
+  "signs that differ from conductor to conductor": "the game keeps to nine that most people read at once",
+  "filming the child": "not needed"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Conducting",
+  "https://human.libretexts.org/Courses/Sierra_College/Equipping_the_Musical_Ear/02%3A_Simple_Meters/2.05%3A_Quadruple_Meter/2.5.01%3A_Quadruple_Conducting_Pattern"
+ ],
+ "lines": {
+  "sign": "the conductor does this: what does it most likely ask for?",
+  "sign.why": "the sign looks like the sound: rising for more, sinking for less, close beats for quick ones",
+  "next.t1": "where does the hand go next?",
+  "next.t1.why": "in two: down, up",
+  "next.t2": "where does the hand go next?",
+  "next.t2.why": "in two: down, up, and beat one is down again",
+  "next.h1": "where does the hand go next?",
+  "next.h1.why": "in three: down, out, up",
+  "next.h2": "where does the hand go next?",
+  "next.h2.why": "in three: down, out, up",
+  "next.h3": "where does the hand go next?",
+  "next.h3.why": "beat one is always down",
+  "next.f1": "where does the hand go next?",
+  "next.f1.why": "in four: down, across, out, up",
+  "next.f2": "where does the hand go next?",
+  "next.f2.why": "in four: down, across, out, up",
+  "next.f3": "where does the hand go next?",
+  "next.f3.why": "in four: down, across, out, up",
+  "next.f4": "where does the hand go next?",
+  "next.f4.why": "beat one is always down",
+  "sign.ready": "the lift and the breath come just before the sound, so all can begin together",
+  "sign.stop": "the circle closes, and at that moment the sound ends",
+  "sign.turn": "the look tells who is meant, and the open hand invites her to play",
+  "sign.joined": "the hand flows with no break, and so do the notes",
+  "sign.short": "the hand moves in quick little flicks, and the notes are short too"
+ }
+}

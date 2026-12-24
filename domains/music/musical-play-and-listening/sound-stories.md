@@ -53,13 +53,13 @@ If your child is stuck, begin the sentence for them, such as "It was night, and 
 ```yaml
 - question: "What is a sound story?"
   type: multiple-choice
-  options: ["A book you read", "A story told using sounds and music instead of words", "A song with lots of words", "A quiet activity"]
+  options: ["A book you read", "A story told with sounds", "A song with lots of words", "A quiet activity"]
   answer: 1
   explanation: "A sound story is told with sounds, music and noises, and with few words or none. You hear the sounds and imagine the story in your mind!"
 
 - question: "How do you listen to a sound story?"
   type: multiple-choice
-  options: ["You read it from a book", "You watch a video", "You listen carefully and use your imagination to picture what is happening", "You sing along with words"]
+  options: ["You read it from a book", "You watch a video", "You listen and imagine", "You sing along with words"]
   answer: 2
   explanation: "You listen closely to the sounds and let your imagination create the pictures and story. Your mind paints the scene based on what your ears hear!"
 

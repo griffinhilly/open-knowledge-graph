@@ -47,7 +47,7 @@ If your child is stuck, or gets one too many, have them put a finger in the firs
   type: multiple-choice
   options:
     - "6 inches — reading the number at the far end always gives the length"
-    - "4 inches — she should subtract where it starts from where it ends (6 − 2 = 4)"
+    - "4 inches — she should take away the start mark (6 − 2 = 4)"
     - "8 inches — she should add 2 + 6"
     - "2 inches — she needs to restart from the physical edge of the ruler"
   answer: 1
@@ -57,7 +57,7 @@ If your child is stuck, or gets one too many, have them put a finger in the firs
   type: multiple-choice
   options:
     - "Paper clips are too small to measure most objects accurately"
-    - "Standard units are always the same size everywhere, so measurements are consistent between people"
+    - "A standard unit is the same size for everyone"
     - "Rulers are easier to hold than rows of paper clips"
     - "Non-standard units cannot measure in a straight line"
   answer: 1

@@ -46,7 +46,7 @@ If your child is stuck, go back to big movements and do them together. If a numb
 ```yaml
 - question: "Where should you start when writing the numeral 2?"
   type: multiple-choice
-  options: ["At the bottom, drawing upward", "In the middle, drawing a circle", "At the top, curving to the right and ending with a flat line at the bottom", "It does not matter where you start"]
+  options: ["At the bottom, drawing upward", "In the middle, drawing a circle", "At the top, curving to the right", "It does not matter where you start"]
   answer: 2
   explanation: "The numeral 2 starts at the top. You curve up and to the right, come back down and around to the left, and finish with a flat horizontal line at the bottom. Starting at the top is important because it helps you form the number the same way every time, making it easy to read and hard to confuse with other numbers."
 
@@ -54,7 +54,7 @@ If your child is stuck, go back to big movements and do them together. If a numb
   type: multiple-choice
   options:
     - "It checks whether the child can count to 7, which is a completely separate skill"
-    - "It reinforces that the written symbol connects to a real quantity — that a numeral is not just a shape to copy but a symbol that means something"
+    - "It links the written symbol to a real amount, so it is more than a shape"
     - "It corrects any errors in the child's stroke direction"
     - "It tests fine motor control by requiring the child to pick up small objects"
   answer: 1

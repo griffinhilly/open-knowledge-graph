@@ -20,48 +20,59 @@ status: draft
 # Beat vs. Rhythm
 
 ## Core Idea
-Beat and rhythm are related but different. The beat is the steady, unchanging pulse of the music. Rhythm is the pattern of long and short sounds that rides on top of the beat. In "Twinkle Twinkle Little Star," the beat stays even while the rhythm follows the pattern of the words.
+The beat is the even pulse you can walk to. The rhythm is the pattern of long sounds, short sounds and silences on top of it. The beat goes on while the rhythm changes. In Twinkle, Twinkle, Little Star you can walk evenly while the word star is held for two steps.
 
 ## How It's Best Learned
-Have half the class clap the steady beat while the other half claps the rhythm of a song's words. Switch roles and discuss how they feel different. Write the words of a song on a board and mark which syllables fall on the beat.
+1. Walk slowly and evenly on the spot. That is the beat.
+2. Keep walking and say "plum, plum, cherry, plum", one word for each step.
+3. Clap each part of each word. Cherry gets two claps.
+4. Put in a silence: "plum, shh, cherry, plum". Your feet go on.
+5. Clap in the gaps between the steps.
+6. Listen to a song. Walk the beat, then clap the words.
+
+With a friend, one walks and one claps. Then swap. Keep steps and claps soft, on a clear floor. Wear shoes or go barefoot, not socks. Sing, and do not shout. Keep anything loud away from ears, and keep music at a volume you can talk over.
+
+Stuck? Go much slower, or let somebody else keep the beat.
 
 ## Common Misconceptions
-- Thinking beat and rhythm are the same thing; the beat is steady, but the rhythm changes with the melody.
-- Believing a song only has one rhythm; different instruments and voice parts may have different rhythms simultaneously.
-- Assuming the rhythm always lines up with the beat; some rhythms deliberately fall between beats.
+- You clap the words when you want to clap the beat. Try to walk to it: if you trip, it was the rhythm.
+- You think a quicker beat makes a new rhythm. Long, short, short stays long, short, short.
+- You think the beat stops when it is quiet. It goes on in the silence.
+- You think each clap falls on a beat. Many fall in the gaps.
+- You think all music has a beat to tap. Some has not.
 
 ## Questions
 
 ```yaml
-- question: What is the difference between the beat and the rhythm?
+- question: "You walk evenly to a song and clap its words. What are your feet doing?"
   type: multiple-choice
   options:
-  - The beat is steady while rhythm is the pattern of sounds
-  - They are the same thing
-  - The rhythm is steady and the beat changes
-  - The beat only happens in fast songs
-  answer: 0
-  explanation: The beat is the steady, unchanging pulse like a heartbeat, while rhythm is the pattern of long and short sounds that sits on top of it.
+  - "the rhythm"
+  - "the beat"
+  - "the tune"
+  - "the loudness"
+  answer: 1
+  explanation: "Your feet make the even pulse. Your hands make the pattern of long and short."
 
-- question: In a song, can the rhythm and beat ever be different?
+- question: "The beat can stay the same while the rhythm changes."
   type: true-false
   answer: true
-  explanation: Yes! The beat stays steady, but the rhythm of the words or melody changes. They work together like a clock ticking and music dancing.
+  explanation: "The feet walk on evenly, and the claps go from long, long to long, short, short."
 
-- question: If you clap the steady beat while a song plays, what are you clapping?
+- question: "While a song plays, you clap the beat. What are you clapping?"
   type: multiple-choice
   options:
-  - The melody
-  - The rhythm of the words
-  - The steady pulse underneath the music
-  - The notes in the song
+  - "The melody"
+  - "The rhythm of the words in the song"
+  - "The even pulse under the music"
+  - "The high notes in the song"
   answer: 2
-  explanation: You're clapping the steady pulse that underlies everything in the song. It's like the heartbeat of the music.
+  explanation: "You are clapping the pulse that goes on under everything in the song."
 
-- question: The rhythm always lines up exactly with the beat.
+- question: "Every clap in a rhythm falls on a beat."
   type: true-false
   answer: false
-  explanation: Sometimes the rhythm falls between the beats on purpose, creating interesting patterns. The beat and rhythm are two different layers.
+  explanation: "Claps can fall in the gap between two beats. Say one-and-two-and: the and is in the gap."
 
 - question: Describe how you could show the difference between beat and rhythm to a friend using clapping.
   type: short-answer
@@ -71,8 +82,16 @@ Have half the class clap the steady beat while the other half claps the rhythm o
 
 ## Explainer
 
-The **beat** is the steady, unchanging pulse of music—like the ticking of a clock or the rhythm of your heartbeat. Every song has a beat, and it keeps going at the same speed the whole time. You can hear it in the regular "thump-thump-thump" that makes you want to tap your foot. The **rhythm** is different: it's the pattern of long and short sounds that sits on top of the beat. Think of it like the beat is a steady drum, and the rhythm is a dancer jumping and sliding around in time with that drum.
+Walk evenly on the spot and say: plum, plum, cherry, plum. Your feet make the **beat**. Your voice makes the **rhythm**.
 
-When you listen to a song like "Twinkle Twinkle Little Star," the beat is steady and regular, but if you say the words along with the song, you'll notice the rhythm of the words doesn't always match the beat exactly. Some beats might have a short sound, some might have a long sound, and some might have no sound at all. This is what makes music interesting! The beat gives structure, and the rhythm adds color and movement.
+The beat is like even steps. You can feel it even in silence. The rhythm is a pattern of long sounds, short sounds and silent spots.
 
-You can practice feeling both at the same time. Have a friend clap the steady beat while you clap the rhythm of the song's words. Or tap your foot for the beat while you clap the rhythm. At first it feels hard, but with practice, your body learns to feel both layers of the music working together. This is one of the most important skills in music, because it helps you understand how songs are put together and how to play or sing with others.
+Try it with Twinkle, Twinkle, Little Star. You clap seven times in the first line. The last word, star, lasts for two steps.
+
+You can change one and keep the other. Let your feet go on and clap a new pattern. Or let your feet go quicker and clap the same pattern.
+
+Claps do not have to land on the beat. Say one-and-two-and, and clap only on "and". Now you clap in the gaps.
+
+Music can speed up or slow down on purpose. Then everybody goes along. And some music has no beat that you could tap.
+
+In a band, different players can have different rhythms over one beat.

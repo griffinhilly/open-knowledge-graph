@@ -64,7 +64,7 @@ If your child says 12 for every clock, take the long hand off and read the short
   type: multiple-choice
   options:
     - "No mistake — the student is correct"
-    - "The student confused which hand is which and read the minute hand as the hour"
+    - "The student read the minute hand as the hour"
     - "The student should have added the two numbers together"
     - "The student forgot to check whether the time is AM or PM"
   answer: 1

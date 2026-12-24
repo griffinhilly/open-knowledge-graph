@@ -53,13 +53,13 @@ Crayon bits, marker caps and other small pieces are a choking risk for a child u
 ```yaml
 - question: "What is a group art project?"
   type: multiple-choice
-  options: ["Art that only one person makes", "Art that several people create together", "Art that nobody makes", "Art that only the teacher makes"]
+  options: ["Art that only one person makes", "Art that many people make", "Art that nobody makes", "Art that only the teacher makes"]
   answer: 1
   explanation: "A group art project is when several people work together to create one piece of art. Everyone contributes their part!"
 
 - question: "What is one important skill you practice during a group art project?"
   type: multiple-choice
-  options: ["Working alone and not talking to anyone", "Sharing materials and listening to other people's ideas", "Making sure only your ideas are used", "Finishing as fast as possible"]
+  options: ["Working alone and not talking to anyone", "Sharing and listening to others", "Making sure only your ideas are used", "Finishing as fast as possible"]
   answer: 1
   explanation: "Group art teaches you to share, listen, and cooperate. These are important skills for making art and for life!"
 

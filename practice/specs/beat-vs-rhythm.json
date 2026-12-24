@@ -1,0 +1,580 @@
+{
+ "topic": "beat-vs-rhythm",
+ "understand": {
+  "beat": "the beat is the even pulse you can walk or tap to",
+  "rhythm": "rhythm is the pattern of long and short sounds and silences; it can change from line to line while the beat goes on",
+  "change": "you can change one and keep the other: same beat, new pattern; same pattern, quicker beat",
+  "between": "claps may fall on the beat, between beats, or not at all",
+  "silent": "the beat goes on when nobody plays",
+  "free": "some music has no beat you could tap; and a beat may slow down or speed up on purpose"
+ },
+ "can": {
+  "read": {
+   "claim": "recognize",
+   "does": "matches a pattern of claps to words, beat by beat"
+  },
+  "tell": {
+   "claim": "recognize",
+   "does": "tells whether the beat or the rhythm was changed"
+  },
+  "both": {
+   "claim": "produce",
+   "does": "keeps one of the two while a partner does the other"
+  },
+  "off": {
+   "claim": "produce",
+   "does": "claps between the beats"
+  },
+  "find": {
+   "claim": "transfer",
+   "does": "finds the beat in unknown music, or finds that there is none"
+  }
+ },
+ "errors": {
+  "speed-taken-for-rhythm": {
+   "looks": "calls a quicker or slower pulse a new rhythm",
+   "suggests": "the claps come sooner, so it feels like another pattern",
+   "next": "clap one pattern slowly, then quickly: is it still long, short, short?"
+  },
+  "rhythm-taken-for-beat": {
+   "looks": "calls a new pattern a new beat",
+   "suggests": "may listen to the claps and not to the feet",
+   "next": "let the feet walk evenly and change only the claps"
+  },
+  "every-change-counts": {
+   "looks": "finds a change of beat or rhythm where only the sound changed",
+   "suggests": "something is different, so it seems to count",
+   "next": "ask: did the feet change? did long and short change?"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "the groups may not be clear yet, or it is a guess",
+   "next": "walk it, then clap it: which of the two is different?"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks a line with the quick word in another place",
+   "suggests": "may count all claps and not look where they come",
+   "next": "put a finger on each box and say one word"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks one that does not fit at all",
+   "suggests": "may be new, or a guess",
+   "next": "say plum for X and cherry for XX, one box at a time"
+  }
+ },
+ "tasks": [
+  {
+   "id": "claps-and-words",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "grid",
+    "pairs": [
+     {
+      "q": "X | X | X | XX",
+      "a": "plum, plum, plum, cherry",
+      "near": [
+       "plum, plum, cherry, plum",
+       "plum, cherry, plum, plum",
+       "cherry, plum, plum, plum"
+      ]
+     },
+     {
+      "q": "X | X | XX | X",
+      "a": "plum, plum, cherry, plum",
+      "near": [
+       "plum, plum, plum, cherry",
+       "plum, cherry, plum, plum",
+       "cherry, plum, plum, plum"
+      ]
+     },
+     {
+      "q": "X | X | XX | XX",
+      "a": "plum, plum, cherry, cherry",
+      "near": [
+       "plum, cherry, plum, cherry",
+       "plum, cherry, cherry, plum",
+       "cherry, plum, plum, cherry",
+       "cherry, plum, cherry, plum",
+       "cherry, cherry, plum, plum"
+      ]
+     },
+     {
+      "q": "X | XX | X | X",
+      "a": "plum, cherry, plum, plum",
+      "near": [
+       "plum, plum, plum, cherry",
+       "plum, plum, cherry, plum",
+       "cherry, plum, plum, plum"
+      ]
+     },
+     {
+      "q": "X | XX | X | XX",
+      "a": "plum, cherry, plum, cherry",
+      "near": [
+       "plum, plum, cherry, cherry",
+       "plum, cherry, cherry, plum",
+       "cherry, plum, plum, cherry",
+       "cherry, plum, cherry, plum",
+       "cherry, cherry, plum, plum"
+      ]
+     },
+     {
+      "q": "X | XX | XX | X",
+      "a": "plum, cherry, cherry, plum",
+      "near": [
+       "plum, plum, cherry, cherry",
+       "plum, cherry, plum, cherry",
+       "cherry, plum, plum, cherry",
+       "cherry, plum, cherry, plum",
+       "cherry, cherry, plum, plum"
+      ]
+     },
+     {
+      "q": "X | XX | XX | XX",
+      "a": "plum, cherry, cherry, cherry",
+      "near": [
+       "cherry, plum, cherry, cherry",
+       "cherry, cherry, plum, cherry",
+       "cherry, cherry, cherry, plum"
+      ]
+     },
+     {
+      "q": "XX | X | X | X",
+      "a": "cherry, plum, plum, plum",
+      "near": [
+       "plum, plum, plum, cherry",
+       "plum, plum, cherry, plum",
+       "plum, cherry, plum, plum"
+      ]
+     },
+     {
+      "q": "XX | X | X | XX",
+      "a": "cherry, plum, plum, cherry",
+      "near": [
+       "plum, plum, cherry, cherry",
+       "plum, cherry, plum, cherry",
+       "plum, cherry, cherry, plum",
+       "cherry, plum, cherry, plum",
+       "cherry, cherry, plum, plum"
+      ]
+     },
+     {
+      "q": "XX | X | XX | X",
+      "a": "cherry, plum, cherry, plum",
+      "near": [
+       "plum, plum, cherry, cherry",
+       "plum, cherry, plum, cherry",
+       "plum, cherry, cherry, plum",
+       "cherry, plum, plum, cherry",
+       "cherry, cherry, plum, plum"
+      ]
+     },
+     {
+      "q": "XX | X | XX | XX",
+      "a": "cherry, plum, cherry, cherry",
+      "near": [
+       "plum, cherry, cherry, cherry",
+       "cherry, cherry, plum, cherry",
+       "cherry, cherry, cherry, plum"
+      ]
+     },
+     {
+      "q": "XX | XX | X | X",
+      "a": "cherry, cherry, plum, plum",
+      "near": [
+       "plum, plum, cherry, cherry",
+       "plum, cherry, plum, cherry",
+       "plum, cherry, cherry, plum",
+       "cherry, plum, plum, cherry",
+       "cherry, plum, cherry, plum"
+      ]
+     },
+     {
+      "q": "XX | XX | X | XX",
+      "a": "cherry, cherry, plum, cherry",
+      "near": [
+       "plum, cherry, cherry, cherry",
+       "cherry, plum, cherry, cherry",
+       "cherry, cherry, cherry, plum"
+      ]
+     },
+     {
+      "q": "XX | XX | XX | X",
+      "a": "cherry, cherry, cherry, plum",
+      "near": [
+       "plum, cherry, cherry, cherry",
+       "cherry, plum, cherry, cherry",
+       "cherry, cherry, plum, cherry"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-was-changed",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "ask": "changed",
+    "groups": {
+     "b": "the beat",
+     "r": "the rhythm",
+     "n": "neither of them"
+    },
+    "items": [
+     {
+      "t": "Every step comes a little sooner.",
+      "g": "b",
+      "e": {
+       "r": "speed-taken-for-rhythm",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "The feet of the marchers slow down.",
+      "g": "b",
+      "e": {
+       "r": "speed-taken-for-rhythm",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "The drummer lets the pulse get quicker.",
+      "g": "b",
+      "e": {
+       "r": "speed-taken-for-rhythm",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "The dancers have to walk faster now.",
+      "g": "b",
+      "e": {
+       "r": "speed-taken-for-rhythm",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "The ticking under the song slows down.",
+      "g": "b",
+      "e": {
+       "r": "speed-taken-for-rhythm",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "The clicks of the metronome come closer together.",
+      "g": "b",
+      "e": {
+       "r": "speed-taken-for-rhythm",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "You tap your foot more slowly than before.",
+      "g": "b",
+      "e": {
+       "r": "speed-taken-for-rhythm",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "One long note turns into two short ones.",
+      "g": "r",
+      "e": {
+       "b": "rhythm-taken-for-beat",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "The first note is held for two beats now.",
+      "g": "r",
+      "e": {
+       "b": "rhythm-taken-for-beat",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "Your foot goes on as before; you clap long, short, short.",
+      "g": "r",
+      "e": {
+       "b": "rhythm-taken-for-beat",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "Two quick claps are added between the steps.",
+      "g": "r",
+      "e": {
+       "b": "rhythm-taken-for-beat",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "The singer waits one beat before the last word.",
+      "g": "r",
+      "e": {
+       "b": "rhythm-taken-for-beat",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "It was short, short, long; now it is long, short, short.",
+      "g": "r",
+      "e": {
+       "b": "rhythm-taken-for-beat",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "The feet go on as before; the claps leave one step out.",
+      "g": "r",
+      "e": {
+       "b": "rhythm-taken-for-beat",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "The same claps, only softer.",
+      "g": "n",
+      "e": {
+       "b": "every-change-counts",
+       "r": "every-change-counts"
+      }
+     },
+     {
+      "t": "A flute plays it now, note for note.",
+      "g": "n",
+      "e": {
+       "b": "every-change-counts",
+       "r": "every-change-counts"
+      }
+     },
+     {
+      "t": "The whole tune moves up a little higher.",
+      "g": "n",
+      "e": {
+       "b": "every-change-counts",
+       "r": "every-change-counts"
+      }
+     },
+     {
+      "t": "Ten people clap it, not two.",
+      "g": "n",
+      "e": {
+       "b": "every-change-counts",
+       "r": "every-change-counts"
+      }
+     },
+     {
+      "t": "It is clapped on knees, not with hands.",
+      "g": "n",
+      "e": {
+       "b": "every-change-counts",
+       "r": "every-change-counts"
+      }
+     },
+     {
+      "t": "They sing it on la, with no words.",
+      "g": "n",
+      "e": {
+       "b": "every-change-counts",
+       "r": "every-change-counts"
+      }
+     },
+     {
+      "t": "The same song, sung in the kitchen.",
+      "g": "n",
+      "e": {
+       "b": "every-change-counts",
+       "r": "every-change-counts"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-walks-one-talks",
+   "can": "both",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "chain": "plum, plum, cherry, plum",
+      "claps": "five"
+     },
+     {
+      "chain": "cherry, plum, cherry, plum",
+      "claps": "six"
+     },
+     {
+      "chain": "plum, shh, cherry, plum",
+      "claps": "four; on shh the hands stay still"
+     },
+     {
+      "chain": "cherry, cherry, shh, plum",
+      "claps": "five; on shh the hands stay still"
+     },
+     {
+      "chain": "watermelon, plum, cherry, plum",
+      "claps": "eight; the four parts of watermelon share one beat"
+     }
+    ]
+   },
+   "materials": "",
+   "setup": "sit or stand side by side | the word chain: {chain}",
+   "ask": "you tap your knees evenly and slowly: that is the beat | both say the chain, one word for each tap, round and round | then child claps each part of each word, while you go on tapping | claps in one round: {claps} | now stop tapping, only claps: is the beat still there in your head? | swap jobs | then child makes a chain of four",
+   "watch": [
+    {
+     "see": "the claps go on and your taps stay even",
+     "means": "both layers are there",
+     "next": "child tries both alone: feet for the beat, hands for the words"
+    },
+    {
+     "see": "the claps turn into taps",
+     "means": "the beat pulls the hands along; usual",
+     "next": "go slower and say the words louder than the taps"
+    },
+    {
+     "see": "stops counting in the silent box",
+     "means": "silence is hard to hold",
+     "next": "both nod on shh"
+    },
+    {
+     "see": "only one of the two is fun",
+     "means": "fine",
+     "next": "let child keep that job and you do the other"
+    }
+   ],
+   "safety": "tap and clap softly, not close to an ear"
+  },
+  {
+   "id": "clap-in-the-gap",
+   "can": "off",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "how": [
+      "you tap your foot, child claps between the taps",
+      "you tap the table, child says “and” between the taps",
+      "you say “one, two, three, four”, child claps between the numbers"
+     ],
+     "then": [
+      "swap jobs",
+      "both do it alone: foot down, hands when the foot is up",
+      "go a little slower, then a little faster"
+     ]
+    }
+   },
+   "materials": "",
+   "setup": "begin slowly: {how}",
+   "ask": "say it together first: one-and-two-and-three-and-four-and | numbers are on the beat, and is in the gap | do eight beats, stop, breathe, again | then {then} | ask: does the beat change when claps fall into the gaps? | no: the beat stays, the rhythm is a new one",
+   "watch": [
+    {
+     "see": "lands in the gaps",
+     "means": "may feel the beat without clapping it",
+     "next": "leave out one gap and keep going"
+    },
+    {
+     "see": "slides back onto the beat",
+     "means": "the beat is strong; it happens to grown-ups too",
+     "next": "much slower, and say and aloud"
+    },
+    {
+     "see": "gets quicker and quicker",
+     "means": "gaps feel like waiting",
+     "next": "swing an arm in the gap"
+    },
+    {
+     "see": "laughs and gives up",
+     "means": "it is a tricky game",
+     "next": "clap only one gap in four"
+    }
+   ],
+   "safety": "tap and clap softly, not close to an ear"
+  },
+  {
+   "id": "where-is-the-beat",
+   "can": "find",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "kind": [
+      "music for dancing",
+      "a slow song with long notes",
+      "a march",
+      "a piece in which the drum plays a busy pattern",
+      "a piece with hardly any beat, such as slow music for falling asleep"
+     ]
+    }
+   },
+   "materials": "music from a radio, phone or library; a grown-up chooses it",
+   "setup": "find {kind}",
+   "ask": "listen to a minute, sit still | then walk on the spot or tap: where is your even pulse? | now clap what the singer or one instrument does | ask: which of the two did the drum play? | do your feet and mine agree? twice as fast or half as fast can both be right | if there is no pulse to find, say so: that is an answer",
+   "watch": [
+    {
+     "see": "feet even, hands busy",
+     "means": "hears two layers",
+     "next": "choose another instrument and clap that one"
+    },
+    {
+     "see": "taps the words",
+     "means": "took the rhythm for the beat",
+     "next": "ask: could you walk to that without tripping?"
+    },
+    {
+     "see": "taps twice as fast as you",
+     "means": "both fit",
+     "next": "try each other’s way"
+    },
+    {
+     "see": "finds no beat",
+     "means": "may be so in this piece",
+     "next": "compare with a march"
+    }
+   ],
+   "safety": "sing, do not shout; nothing loud close to an ear; music at a volume you can talk over | clear floor, shoes or bare feet, not socks; step softly"
+  }
+ ],
+ "left_out": {
+  "tapping along on the screen": "nobody knows a fair pass mark, and screens react late",
+  "beat and rhythm of nursery songs with feet and hands": "steady-beat has it",
+  "listening to recordings on the page": "the page can play only single tones"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Beat_(music)"
+ ],
+ "lines": {
+  "grid": "each box is one beat, X is one clap, XX is two quick claps: which words fit?",
+  "grid.why": "all boxes last equally long; plum has one part and cherry has two, so cherry needs XX",
+  "changed": "you know a song, and now something is different: what was changed?",
+  "changed.b": "the pulse under the music comes quicker or slower now",
+  "changed.r": "the pulse goes on as before; the pattern of long, short and silence is a new one",
+  "changed.n": "pulse and pattern are as before; only the sound is different"
+ }
+}

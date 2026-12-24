@@ -53,7 +53,7 @@ If you are stuck, go back to cups and things. Give out one round at a time, or t
   options:
     - "The number of stickers each child receives"
     - "The total number of stickers"
-    - "The number of children the stickers are shared among"
+    - "The number of children sharing the stickers"
     - "The answer to the division problem"
   answer: 2
   explanation: "In partitive (sharing) division, the divisor is the number of groups — here, 6 children. The quotient (4) is what you solve for: the size of each group. A common error is confusing the divisor with the quotient, since both are 'numbers of things.' The key question to ask: the divisor answers 'how many groups?' and the quotient answers 'how many in each group?'"

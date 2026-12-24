@@ -44,7 +44,7 @@ Movement is the principle of guiding the viewer's eye through a composition usin
   type: multiple-choice
   options:
     - "Draw the road darker"
-    - "Add a figure at the right edge who looks into the picture"
+    - "Add a figure there who looks back in"
     - "Add an arrow that points to the right"
     - "Leave more empty space at the right edge"
   answer: 1

@@ -74,7 +74,7 @@ If your child is stuck, use small numbers in sight and move one group to the oth
     - "0 — adding zero gives you zero"
     - "1 — zero counts as the next number"
     - "9 — zero comes right after 8"
-    - "8 — adding zero leaves the number unchanged"
+    - "8 — adding zero changes nothing"
   answer: 3
   explanation: "Adding zero means joining a group of 8 things with NO additional things, so the total stays 8. The misconception in option A confuses adding zero with multiplying by zero or replacing a number. Option C confuses adding zero with counting forward one step. The rule 0 + n = n (and n + 0 = n) is one of the most important basic facts to recognize automatically."
 

@@ -1,0 +1,456 @@
+{
+ "topic": "division-equal-sharing-2nd",
+ "understand": {
+  "same": "equal sharing: everyone has the same number",
+  "order": "6 ÷ 3 and 3 ÷ 6 are different stories: the first number is what is shared, the second is how many share",
+  "odd": "whether it comes out even depends on both numbers, not on the total being odd or even",
+  "level": "uneven piles can be made equal; the total and the number of piles tell the share"
+ },
+ "can": {
+  "share": {
+   "claim": "produce",
+   "does": "types the share"
+  },
+  "even": {
+   "claim": "recognize",
+   "does": "sees whether a sharing comes out with nothing left"
+  },
+  "order": {
+   "claim": "explain",
+   "does": "tells two stories with the numbers swapped apart"
+  },
+  "level": {
+   "claim": "transfer",
+   "does": "makes uneven piles equal and writes the division"
+  },
+  "hidden": {
+   "claim": "explain",
+   "does": "finds what is under each cup from the total"
+  }
+ },
+ "errors": {
+  "takes-away-instead": {
+   "looks": "takes the second number from the first, so 20 ÷ 4 is 16",
+   "suggests": "may read the sign as minus",
+   "next": "draw 20 dots and share them among 4 circles: how many in one?"
+  },
+  "one-group-off": {
+   "looks": "one group too many or too few",
+   "suggests": "may lose track of the groups while counting on",
+   "next": "write the total so far after each group, then count the groups"
+  },
+  "repeats-a-number": {
+   "looks": "types a number that is already there",
+   "suggests": "may mix up what is known and what is asked",
+   "next": "ask: what does each number in the line tell?"
+  },
+  "wrong-group": {
+   "looks": "picks a group that does not fit",
+   "suggests": "may be guessing, or may not know yet what the question means",
+   "next": "say in your own words what the question asks, then try one with drawn dots"
+  },
+  "goes-by-odd-or-even": {
+   "looks": "says that an odd total leaves some over, or that an even total comes out",
+   "suggests": "may think only of sharing between two",
+   "next": "share 9 among 3 with drawn circles, then 10 among 3"
+  }
+ },
+ "tasks": [
+  {
+   "id": "how-many-for-each",
+   "can": "share",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "calc",
+   "params": {
+    "op": "÷",
+    "a": [
+     3,
+     10
+    ],
+    "b": [
+     2,
+     6
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "does-it-come-out",
+   "can": "even",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "comes-out",
+    "groups": {
+     "out": "nothing is left over",
+     "rest": "some are left over"
+    },
+    "items": [
+     {
+      "t": "9 shared among 3",
+      "g": "out",
+      "e": {
+       "rest": "goes-by-odd-or-even"
+      }
+     },
+     {
+      "t": "15 shared among 5",
+      "g": "out",
+      "e": {
+       "rest": "goes-by-odd-or-even"
+      }
+     },
+     {
+      "t": "21 shared among 3",
+      "g": "out",
+      "e": {
+       "rest": "goes-by-odd-or-even"
+      }
+     },
+     {
+      "t": "15 shared among 3",
+      "g": "out",
+      "e": {
+       "rest": "goes-by-odd-or-even"
+      }
+     },
+     {
+      "t": "25 shared among 5",
+      "g": "out",
+      "e": {
+       "rest": "goes-by-odd-or-even"
+      }
+     },
+     {
+      "t": "27 shared among 3",
+      "g": "out",
+      "e": {
+       "rest": "goes-by-odd-or-even"
+      }
+     },
+     {
+      "t": "12 shared among 4",
+      "g": "out"
+     },
+     {
+      "t": "16 shared among 4",
+      "g": "out"
+     },
+     {
+      "t": "20 shared among 5",
+      "g": "out"
+     },
+     {
+      "t": "18 shared among 3",
+      "g": "out"
+     },
+     {
+      "t": "14 shared among 2",
+      "g": "out"
+     },
+     {
+      "t": "24 shared among 4",
+      "g": "out"
+     },
+     {
+      "t": "14 shared among 4",
+      "g": "rest",
+      "e": {
+       "out": "goes-by-odd-or-even"
+      }
+     },
+     {
+      "t": "10 shared among 3",
+      "g": "rest",
+      "e": {
+       "out": "goes-by-odd-or-even"
+      }
+     },
+     {
+      "t": "16 shared among 3",
+      "g": "rest",
+      "e": {
+       "out": "goes-by-odd-or-even"
+      }
+     },
+     {
+      "t": "22 shared among 5",
+      "g": "rest",
+      "e": {
+       "out": "goes-by-odd-or-even"
+      }
+     },
+     {
+      "t": "18 shared among 4",
+      "g": "rest",
+      "e": {
+       "out": "goes-by-odd-or-even"
+      }
+     },
+     {
+      "t": "20 shared among 3",
+      "g": "rest",
+      "e": {
+       "out": "goes-by-odd-or-even"
+      }
+     },
+     {
+      "t": "7 shared among 2",
+      "g": "rest"
+     },
+     {
+      "t": "13 shared among 3",
+      "g": "rest"
+     },
+     {
+      "t": "17 shared among 5",
+      "g": "rest"
+     },
+     {
+      "t": "11 shared among 4",
+      "g": "rest"
+     },
+     {
+      "t": "19 shared among 2",
+      "g": "rest"
+     },
+     {
+      "t": "23 shared among 5",
+      "g": "rest"
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "make-the-piles-equal",
+   "can": "level",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "7, 3 and 5",
+      "t": 15,
+      "e": 5
+     },
+     {
+      "p": "6, 2 and 4",
+      "t": 12,
+      "e": 4
+     },
+     {
+      "p": "8, 4 and 3",
+      "t": 15,
+      "e": 5
+     },
+     {
+      "p": "9, 1 and 2",
+      "t": 12,
+      "e": 4
+     },
+     {
+      "p": "5, 5 and 2",
+      "t": 12,
+      "e": 4
+     },
+     {
+      "p": "10, 6 and 2",
+      "t": 18,
+      "e": 6
+     }
+    ]
+   },
+   "materials": "{t} small things of one kind, such as blocks or coins",
+   "setup": "make 3 piles or towers with {p}",
+   "ask": "say: make them equal; nothing goes away, nothing is added | ask: how many are in each now? could you have known it before you moved any? how? | then: write a division for it | answer: {e} in each | all together {t}, so {t} ÷ 3 = {e}",
+   "watch": [
+    {
+     "see": "moves things from the tall pile to the short one",
+     "means": "may see that the total stays",
+     "next": "ask: how many did you have to move?"
+    },
+    {
+     "see": "puts everything together and shares it out again",
+     "means": "right | shows that only the total matters",
+     "next": "ask: does it matter how the piles looked before?"
+    },
+    {
+     "see": "cuts the tall pile down and leaves the rest aside",
+     "means": "may forget that nothing goes away",
+     "next": "ask: where do these belong?"
+    },
+    {
+     "see": "has equal piles, cannot write the division",
+     "means": "the doing comes first, the signs later",
+     "next": "ask: how many are there in all? how many piles? now read the line together"
+    }
+   ],
+   "safety": "small things such as buttons or dry beans: choking risk for a child under 3 or one who mouths things | count them out and back in"
+  },
+  {
+   "id": "turn-the-story-round",
+   "can": "order",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 8,
+      "b": 2,
+      "x": "4",
+      "y": "a quarter of a pancake"
+     },
+     {
+      "a": 4,
+      "b": 2,
+      "x": "2",
+      "y": "half a pancake"
+     },
+     {
+      "a": 10,
+      "b": 5,
+      "x": "2",
+      "y": "half a pancake"
+     },
+     {
+      "a": 6,
+      "b": 3,
+      "x": "2",
+      "y": "half a pancake"
+     },
+     {
+      "a": 12,
+      "b": 3,
+      "x": "4",
+      "y": "a quarter of a pancake"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "draw two tables | first table: {a} pancakes for {b} people | second table: {b} pancakes for {a} people",
+   "ask": "ask: at which table would you get more? how much for each person here, and there? | then: how do you write each one with ÷? | answer: first table {a} ÷ {b}: {x} each | second table {b} ÷ {a}: less than one, {y} each",
+   "watch": [
+    {
+     "see": "sees that people get less than one pancake at the second table",
+     "means": "may know that the order in ÷ matters",
+     "next": "ask: could the two tables ever give the same? when?"
+    },
+    {
+     "see": "says that both give the same because the numbers are the same",
+     "means": "may think that ÷ can be turned round like ×",
+     "next": "draw the people at each table and give out the pancakes"
+    },
+    {
+     "see": "says that the second one cannot be done",
+     "means": "may think only of whole pancakes",
+     "next": "ask: what could you do if one pancake has to do for several people?"
+    },
+    {
+     "see": "writes the larger number first both times",
+     "means": "may have a rule that the larger number comes first",
+     "next": "ask: what is being shared? that number stands first"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "the-same-under-each-cup",
+   "can": "hidden",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 15,
+      "k": 3,
+      "e": 5,
+      "m": 18
+     },
+     {
+      "n": 20,
+      "k": 4,
+      "e": 5,
+      "m": 24
+     },
+     {
+      "n": 12,
+      "k": 2,
+      "e": 6,
+      "m": 14
+     },
+     {
+      "n": 18,
+      "k": 3,
+      "e": 6,
+      "m": 21
+     },
+     {
+      "n": 16,
+      "k": 2,
+      "e": 8,
+      "m": 18
+     }
+    ]
+   },
+   "materials": "{m} small things, such as coins or buttons | {k} cups you cannot see through",
+   "setup": "your child looks away | you put {e} things under each of the {k} cups and keep the other {k} in your hand",
+   "ask": "say: there is the same number under each cup, {n} altogether | ask: how many are under one? how do you know? | lift one cup to check | then: I put one more under each; how many are there altogether now? | answer: {e}, because {k} × {e} = {n} | then {m}",
+   "watch": [
+    {
+     "see": "says {e} and how it was found",
+     "means": "may use the total and the number of cups",
+     "next": "swap: your child hides, you say it"
+    },
+    {
+     "see": "says {n}",
+     "means": "may think of the total, not of one cup",
+     "next": "ask: are all of them under this one cup?"
+    },
+    {
+     "see": "tries numbers: 3 under each? 4 under each?",
+     "means": "a good way",
+     "next": "ask: is that too many or too few in all? what do you try next?"
+    },
+    {
+     "see": "says that there is now 1 more in all",
+     "means": "may forget that every cup got one",
+     "next": "point to each cup in turn: did this one get one?"
+    }
+   ],
+   "safety": "small things such as buttons or dry beans: choking risk for a child under 3 or one who mouths things | count them out and back in"
+  }
+ ],
+ "left_out": {
+  "what to do with leftovers": "division-as-equal-sharing",
+  "what each number tells": "division-introduction-sharing",
+  "exact amounts under one, such as 2 shared among 6": "equal shares and fractions pages"
+ },
+ "sources": [
+  "https://www.ncetm.org.uk/media/gplnzed3/pska-mult-q6.pdf",
+  "https://nrich.maths.org/5450 (opened for the twin page)"
+ ],
+ "lines": {
+  "comes-out": "Everyone gets the same number of whole ones, as many as possible. Is anything left over?",
+  "comes-out.out": "everyone gets the same number, and all of them are given out",
+  "comes-out.rest": "after everyone has the same number, too few are left for one more round"
+ }
+}

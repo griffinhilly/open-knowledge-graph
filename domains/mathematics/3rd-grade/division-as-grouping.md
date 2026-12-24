@@ -26,11 +26,24 @@ status: validated
 Measurement (grouping) division answers: if we have a total and know the size of each group, how many groups can we make? For example, 12 cookies with 4 per bag — how many bags? The group size is known; the number of groups is unknown. This is the repeated-subtraction interpretation of division.
 
 ## How It's Best Learned
-Have students physically place objects into groups of a given size and count how many complete groups they make. Connect to repeated subtraction: starting at 12, subtract 4 repeatedly until reaching 0 — three times.
+1. Take 12 buttons and make groups of 3. Count the groups: 4. Write 12 ÷ 3 = 4.
+2. Draw a number line from 0 to 12. Hop back by 3s until you are at 0. Count the hops, not the numbers: 4.
+3. Now share 12 among 3 people: 4 each. These are the same numbers, but another question.
+4. See why. One round of sharing gives 1 to each of 3 people and uses 3 buttons, just like one group of 3.
+5. Before you work out a story, say what you know: how many groups, or how many in one.
+6. Try 14 in groups of 4. You get 3 full groups and 2 left. If you are filling bags, you fill 3. If cars hold 4 and 14 people are going, you need 4 cars.
+
+Small things such as buttons or dry beans are a choking risk for a child under 3 or one who mouths things.
+
+If you are stuck, draw one full group first, then ask how often it fits.
 
 ## Common Misconceptions
-- Students new to this model may confuse total ÷ group-size with total ÷ number-of-groups.
-- Both interpretations always produce the same arithmetic result, which is mathematically important but can confuse students who try to apply the 'wrong' story.
+- You mix up how many groups and how many in one. Ask, "What do I know already?" Draw that first.
+- You think that both stories must have different answers. Do one round of sharing beside one group.
+- You stop hopping one group too early. Go on until you stand at 0.
+- You count the numbers on the line, not the hops. Draw each hop as an arc and count the arcs.
+- You forget the last few. Ask the story whether they need a car or box of their own.
+- You take away once and stop. Keep taking the same group away.
 
 ## Questions
 
@@ -63,7 +76,7 @@ Have students physically place objects into groups of a given size and count how
 - question: "In a measurement (grouping) division problem, the number of groups is what you know at the start."
   type: true-false
   answer: false
-  explanation: "In measurement division, what you know at the start is the size of each group — that's the 'measure' you're using. What you find is the number of groups. For example: '12 cookies, 4 per bag — how many bags?' The group size (4) is given; the number of groups (3) is the answer. Confusing these roles — swapping what's known and what's unknown — is the most common error when applying division story types."
+  explanation: "What you know at the start is the size of each group, here 4 cookies in a bag. What you find is the number of groups, here 3 bags. If you mix them up, draw what the story tells you first."
 
 - question: "A problem says: 'There are 24 students and the teacher puts them into groups of 4. How many groups are there?' Explain which division model this uses and show how repeated subtraction gives the answer."
   type: short-answer
@@ -79,4 +92,4 @@ You've already learned division as **equal sharing** (partitive division): if 12
 
 The clearest physical model is repeated subtraction. Start at 12. Remove one group of 4 — you have 8 left. Remove another group of 4 — you have 4 left. Remove one more — you reach 0. You subtracted three times, so you made three bags. This is why division is sometimes defined as repeated subtraction, just as multiplication is repeated addition (which you already know). The connection is tight: if 3 × 4 = 12, then 12 ÷ 4 = 3 by the same relationship, regardless of which story you use.
 
-Here's the important mathematical fact that often surprises students: **both division stories always give the same numerical answer**. 12 ÷ 4 = 3 whether you're sharing among 4 people or making groups of 4. The arithmetic is identical; only the story changes. This means the division symbol (÷) captures both situations at once. Being able to recognize which story a word problem is telling — and pick the interpretation that makes the problem concrete — is the real skill this lesson develops.
+Here's the important mathematical fact that often surprises students: **both division stories always give the same numerical answer**. 12 ÷ 4 = 3 whether you're sharing among 4 people or making groups of 4. The arithmetic is the same; only the story changes. Here is why. When you share among 4 people, each round uses 4 cookies, as many as one bag of 4. So 3 rounds match 3 bags. This means the division symbol (÷) captures both situations at once. Being able to recognize which story a word problem is telling — and pick the interpretation that makes the problem concrete — is the real skill this lesson develops.

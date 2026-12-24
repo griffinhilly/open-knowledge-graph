@@ -1,0 +1,138 @@
+{
+ "title": "Verse and chorus",
+ "intro": "Your child is learning to tell verse from chorus by what comes back. In a verse the tune returns, mostly with new words. In a chorus both tune and words return.",
+ "errors": {
+  "mixes-up-verse-and-chorus": {
+   "means": "Both parts come back, and one brings new words, so your child may swap the names.",
+   "next": "Ask, \"Could I sing it the second time without new words?\""
+  },
+  "misses-the-sign": {
+   "means": "Your child may be careful, or may be waiting for a louder sign.",
+   "next": "Ask, \"What comes back: the tune, the words or both?\""
+  },
+  "loud-or-liked-means-chorus": {
+   "means": "Many choruses are loud, high or best-loved, but verses can be too.",
+   "next": "Think of a song with a quiet chorus."
+  },
+  "first-means-verse": {
+   "means": "Many songs do begin with a verse, not all. Your child may be going by the place or the size.",
+   "next": "Ask, \"What would happen if the song began with the chorus?\""
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may have read only the first letters.",
+   "next": "Sing it on two notes: low for V, high for C."
+  },
+  "does-not-know-it-yet": {
+   "means": "This may be new to your child, or it may be a guess.",
+   "next": "Say verse or chorus for each letter, one after the other."
+  },
+  "no-sign-in-it": {
+   "means": "Your child may be going by something that both parts can have.",
+   "next": "Ask, \"Could the other part be like that too?\""
+  }
+ },
+ "tasks": {
+  "verse-chorus-or-cannot-tell": {
+   "title": "Verse, chorus or neither?",
+   "about": "This checks whether your child can decide by what comes back whether a part is a verse or a chorus."
+  },
+  "plan-in-letters": {
+   "title": "A plan in letters",
+   "about": "This checks whether your child can read the plan of a song in letters."
+  },
+  "cards-up": {
+   "title": "Cards up",
+   "materials": "Slips of paper marked V, C and ?. A song, sung or played; a grown-up checks the words first.",
+   "setup": "Choose {song}.",
+   "say": "Listen once with nothing to do. The second time, your child holds up V, C or ? as it goes. Lay the slips in a row as the plan of the song. Ask, \"How did you know that it was the chorus?\" Ask, \"Is there a part that comes only once?\" Put ? for it. Sing or play it again and point along the row. Compare with a second song: same plan or another?",
+   "watch": [
+    {
+     "see": "Waits until a part comes back before deciding.",
+     "means": "Your child is using the right test.",
+     "next": "Try a song that begins with its chorus."
+    },
+    {
+     "see": "Puts up C for the loudest part.",
+     "means": "That is often right, not always.",
+     "next": "Ask, \"Do the words come back?\""
+    },
+    {
+     "see": "Finds no chorus.",
+     "means": "That can well be so.",
+     "next": "Count how often the tune comes back: it may be a song of verses only."
+    },
+    {
+     "see": "Disagrees with you.",
+     "means": "Some songs are not clear.",
+     "next": "Say what each of you heard. Both plans can stand."
+    }
+   ],
+   "safety": "Sing, do not shout. Nothing loud close to an ear. Keep music at a volume you can talk over.",
+   "values": {
+    "a song child knows by heart": "a song your child knows by heart"
+   }
+  },
+  "new-verses-for-a-chorus": {
+   "title": "New verses for a chorus",
+   "materials": "Paper and pencil.",
+   "setup": "This chorus was made up for this page: {chorus} And the first verse: {first}",
+   "say": "Say or sing both on any tune, or on two notes. Your child writes a second and a third verse that carry the story on, to the tune of the first. Then perform: verse, chorus, verse, chorus, verse, chorus. Everybody joins in the chorus. Ask, \"Why can they join in there and not in the verses?\"",
+   "watch": [
+    {
+     "see": "Writes new words, and the tune still fits.",
+     "means": "Your child may have the idea of a verse.",
+     "next": "Add a part that comes only once."
+    },
+    {
+     "see": "Puts too many words for the tune.",
+     "means": "That is usual.",
+     "next": "Tap the first verse and fit the new words to the taps."
+    },
+    {
+     "see": "Changes the chorus too.",
+     "means": "Some song writers do, a little.",
+     "next": "Ask, \"Can the others still join in?\""
+    },
+    {
+     "see": "Writes with no rhyme.",
+     "means": "Rhymes are not needed.",
+     "next": "Sing it and ask, \"Does it go well?\""
+    }
+   ],
+   "safety": "Sing, do not shout. Nothing loud close to an ear. Keep music at a volume you can talk over."
+  },
+  "take-a-part-away": {
+   "title": "Take a part away",
+   "materials": "A song with verses and a chorus that both of you know.",
+   "setup": "First sing the song as it is.",
+   "say": "Ask, \"What will be lost, or get better, if you {what}?\" Try it. Ask, \"Does the story still work? Could a stranger join in? Which way would you choose for a bus trip, and which for telling a story?\" Say in one line what a verse does, and in one line what a chorus does.",
+   "watch": [
+    {
+     "see": "Says that verses move on and the chorus comes home.",
+     "means": "That is the heart of it.",
+     "next": "Look for a song with no chorus and ask, \"What comes home there?\""
+    },
+    {
+     "see": "Says nothing is lost.",
+     "means": "That is true for some songs.",
+     "next": "Try it on a song with a story."
+    },
+    {
+     "see": "Likes the changed way better.",
+     "means": "That is fine.",
+     "next": "Write down its plan in letters."
+    }
+   ],
+   "safety": "Sing, do not shout. Nothing loud close to an ear. Keep music at a volume you can talk over."
+  }
+ },
+ "lines": {
+  "part": "Somebody tells you about one part of a song. Which part is it? Tap one. Then tap the check mark.",
+  "part.v": "The tune comes back and the words are new. That is a verse.",
+  "part.c": "Words and tune come back unchanged. That is the chorus.",
+  "part.q": "A verse can be like that, and a chorus too. You must know what comes back.",
+  "map": "V is a verse, C is the chorus. Which plan fits? Tap one. Then tap the check mark.",
+  "map.flip": "V is a verse, C is the chorus. Which words fit this plan? Tap one. Then tap the check mark.",
+  "map.why": "Read the letters from left to right, as you would hear the parts."
+ }
+}

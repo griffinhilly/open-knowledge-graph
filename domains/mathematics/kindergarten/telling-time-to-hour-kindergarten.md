@@ -62,7 +62,7 @@ Paper hands and paper cards are not for a child who mouths things. Crayon bits a
   type: multiple-choice
   options:
     - "She read the short hand correctly but forgot to say 'o'clock'"
-    - "She read the long (minute) hand instead of the short (hour) hand to get the hour"
+    - "She used the long hand, not the short hand, to get the hour"
     - "She should have looked at the 12 on the clock first"
     - "The clock must be showing an unusual time that can't be read this way"
   answer: 1

@@ -1,0 +1,155 @@
+{
+ "title": "Fast and slow",
+ "intro": "Your child is learning that tempo is the speed of the beat, counted in beats per minute. Fast is not the same as loud, high or happy.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "Your child may have the way of counting and be slipping in the numbers.",
+   "next": "Ask, \"How many of these pieces make a minute?\" Then count by that number."
+  },
+  "does-not-know-it-yet": {
+   "means": "This may be new to your child, or it may be a guess.",
+   "next": "Ask, \"How many times do 10 seconds fit into 60?\""
+  },
+  "many-notes-means-fast": {
+   "means": "Quick notes sound fast, so your child may be going by how many there are.",
+   "next": "Tap your foot and ask, \"How often does it come down?\""
+  },
+  "tempo-is-rhythm": {
+   "means": "Both change how it sounds in time, so your child may mix up speed and pattern.",
+   "next": "Clap one pattern slowly and quickly."
+  },
+  "tempo-is-loudness": {
+   "means": "They often come together, so your child may take louder for faster.",
+   "next": "Tap fast and very softly."
+  },
+  "one-right-tap": {
+   "means": "Your child may have learned that there is one beat.",
+   "next": "Tap both ways together. They meet at every second tap."
+  },
+  "tempo-never-changes": {
+   "means": "A steady beat is what we practice, so your child may take a change for a mistake.",
+   "next": "Listen for the end of a slow song."
+  },
+  "does-not-link-to-the-clock": {
+   "means": "Per minute may be a new idea for your child.",
+   "next": "Look at a clock that ticks and tap along."
+  },
+  "tempo-decides-mood": {
+   "means": "Slow often helps a mood, but it is not all. Your child may think slow means one mood.",
+   "next": "Hum a slow tune gently, then with a dark voice."
+  },
+  "mixed-up": {
+   "means": "Your child may hear it well and have the words the wrong way around.",
+   "next": "Tap quickly and say \"faster\". Tap slowly and say \"slower\"."
+  },
+  "picks-faster-always": {
+   "means": "Your child may not have heard the question to the end.",
+   "next": "Listen for the word slower first."
+  },
+  "picks-slower-always": {
+   "means": "Your child may not have heard the question to the end.",
+   "next": "Listen for the word faster first."
+  },
+  "follows-the-loudness": {
+   "means": "Your child may be mixing loud and fast.",
+   "next": "Tap fast and softly, then slowly and strongly."
+  }
+ },
+ "tasks": {
+  "beats-in-a-minute": {
+   "title": "Beats in a minute",
+   "about": "This checks whether your child can turn a short count into beats per minute."
+  },
+  "what-about-the-tempo": {
+   "title": "What about the tempo?",
+   "about": "This checks whether your child can keep tempo apart from note lengths, loudness and mood."
+  },
+  "two-tempos-very-close": {
+   "title": "Two close tempos",
+   "about": "This plays two rows of short notes, one only a little faster, to practice hearing which is faster. A wrong answer may come from the words or a tired moment, and does not show what your child can hear. Keep the volume low, with no earbuds."
+  },
+  "measure-the-beat": {
+   "title": "Measure the beat",
+   "materials": "A clock with seconds. Paper and pencil.",
+   "setup": "Today: {what}.",
+   "say": "Ask first, \"How many beats in a minute?\" One watches the clock and says go and stop, the other taps along and counts for 15 seconds. Times four gives beats per minute. Do it twice: nearly the same? Write it down. Ask, \"What would be faster than this? What would be slower?\" Make a list from slow to fast and add to it all week.",
+   "watch": [
+    {
+     "see": "Gets two counts that differ by a few.",
+     "means": "That is usual: the first tap and the stop are never exact.",
+     "next": "Count for 30 seconds and double it."
+    },
+    {
+     "see": "Counts one as soon as you say go.",
+     "means": "Then it is one too many.",
+     "next": "Start with zero on go."
+    },
+    {
+     "see": "Taps twice as fast as you.",
+     "means": "Both can fit.",
+     "next": "Write down both numbers."
+    },
+    {
+     "see": "Taps the words.",
+     "means": "Your child may have taken the rhythm for the beat.",
+     "next": "Walk to it, then count the steps."
+    }
+   ],
+   "safety": "Clear the floor. Wear shoes or go barefoot, not socks. Step softly. Walk at an easy pace, with no race. Keep music at a volume you can talk over."
+  },
+  "the-right-speed-for-the-job": {
+   "title": "The right speed",
+   "materials": "A song you both know, or la la la.",
+   "setup": "The job: {job}.",
+   "say": "Your child sings or hums it in three tempos: slow, middle, fast. Test each one: {test} Your child chooses the best tempo and says why. Then they keep it: stop, talk for a little while, start again. Ask, \"Is it still the same tempo?\" Then make it slow down bit by bit to the end. Swap.",
+   "watch": [
+    {
+     "see": "Tests and changes the tempo.",
+     "means": "Your child is letting the job decide.",
+     "next": "Ask, \"What would be right for a grandparent, or for a two-year-old?\""
+    },
+    {
+     "see": "Picks the fastest.",
+     "means": "Fast is fun.",
+     "next": "Test the words, or the rocking."
+    },
+    {
+     "see": "Starts again in another tempo.",
+     "means": "That is very common.",
+     "next": "Think the first line in your head before you start."
+    },
+    {
+     "see": "Speeds up and does not notice.",
+     "means": "It happens to bands too.",
+     "next": "One of you taps softly along."
+    }
+   ],
+   "safety": "Sing, do not shout. Nothing loud close to an ear. Keep music at a volume you can talk over. Clear the floor. Wear shoes or go barefoot, not socks. Step softly."
+  }
+ },
+ "lines": {
+  "bpm": "Somebody counted. How fast is that? Tap one. Then tap the check mark.",
+  "bpm.why": "Find how many of these pieces make 60 seconds, then count by that number.",
+  "bpm.w10": "Six times 10 seconds make a minute, so take the beats six times.",
+  "bpm.w15": "Four times 15 seconds make a minute, so take the beats four times.",
+  "bpm.w30": "Two times 30 seconds make a minute, so take the beats two times.",
+  "tempo.many": "What about the tempo? Tap one. Then tap the check mark.",
+  "tempo.many.why": "Tempo is the speed of the beat, and the beat is slow here.",
+  "tempo.few": "What about the tempo? Tap one. Then tap the check mark.",
+  "tempo.few.why": "The beat goes on quickly under the long note.",
+  "tempo.loud": "What happened to the tempo? Tap one. Then tap the check mark.",
+  "tempo.loud.why": "Louder is not faster. The feet tell the tempo.",
+  "tempo.half": "Who is right? Tap one. Then tap the check mark.",
+  "tempo.half.why": "Many songs have a slower and a quicker beat you can feel. One goes twice into the other.",
+  "tempo.rit": "What is going on? Tap one. Then tap the check mark.",
+  "tempo.rit.why": "Rit. is short for ritardando: slow down bit by bit. Accelerando means speed up.",
+  "tempo.same": "What stays the same? Tap one. Then tap the check mark.",
+  "tempo.same.why": "Long, short, short is still long, short, short. It is only over sooner.",
+  "tempo.sixty": "How do you find the tempo? Tap one. Then tap the check mark.",
+  "tempo.sixty.why": "A minute has 60 seconds, so 60 beats in a minute is one each second.",
+  "tempo.mood": "What does this tell us? Tap one. Then tap the check mark.",
+  "tempo.mood.why": "Loudness, notes, words and memories count too.",
+  "tempo.lullaby": "What could he change first? Tap one. Then tap the check mark.",
+  "tempo.lullaby.why": "Many people rock and sing a baby to sleep with a slow, even beat. The notes can stay."
+ }
+}

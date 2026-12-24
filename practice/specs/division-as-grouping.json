@@ -1,0 +1,441 @@
+{
+ "topic": "division-as-grouping",
+ "understand": {
+  "known": "grouping: you know how many there are and how many go in one group; you look for how many groups",
+  "other": "sharing: you know how many groups; you look for how many in one",
+  "same-number": "12 ÷ 4 is 3 in both stories: one round of sharing among 4 people takes 4 things, just like one group of 4",
+  "back": "number of groups × size of one = what there was",
+  "left": "what is left over may or may not need a group of its own; the story decides"
+ },
+ "can": {
+  "known": {
+   "claim": "recognize",
+   "does": "tells what a story leaves to find out"
+  },
+  "choose": {
+   "claim": "recognize",
+   "does": "picks the sign that fits a story"
+  },
+  "left": {
+   "claim": "transfer",
+   "does": "works out groups when some are left over"
+  },
+  "cut": {
+   "claim": "produce",
+   "does": "finds the number of pieces before cutting"
+  },
+  "both": {
+   "claim": "explain",
+   "does": "says why sharing and grouping give the same number"
+  }
+ },
+ "errors": {
+  "mixes-up-the-two-questions": {
+   "looks": "looks for the size of a group when the number of groups is asked, or the other way round",
+   "suggests": "may read the numbers without what they count",
+   "next": "draw what is known: one full box, or the row of empty boxes"
+  },
+  "chooses-another-way": {
+   "looks": "picks a sign that does not fit the story",
+   "suggests": "may go by one word or by the numbers, not by what happens",
+   "next": "act it out with small numbers first"
+  },
+  "forgets-the-leftover": {
+   "looks": "does not count the car for the last few",
+   "suggests": "may stop when the division is done",
+   "next": "ask: where do the ones that are left over sit?"
+  },
+  "counts-a-part-as-full": {
+   "looks": "counts a bracelet that has too few beads",
+   "suggests": "may always round up",
+   "next": "ask: are there enough beads for this one?"
+  },
+  "gives-the-rest": {
+   "looks": "gives what is left, not how many groups",
+   "suggests": "may answer another question",
+   "next": "ask: what did the story want to know?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-is-still-to-find-out",
+   "can": "known",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "find-out",
+    "groups": {
+     "groups": "how many groups",
+     "size": "how much in each one"
+    },
+    "items": [
+     {
+      "t": "18 eggs, 6 in a box",
+      "g": "groups",
+      "e": {
+       "size": "mixes-up-the-two-questions"
+      }
+     },
+     {
+      "t": "20 rolls, 5 in a bag",
+      "g": "groups",
+      "e": {
+       "size": "mixes-up-the-two-questions"
+      }
+     },
+     {
+      "t": "24 players in teams of 4",
+      "g": "groups",
+      "e": {
+       "size": "mixes-up-the-two-questions"
+      }
+     },
+     {
+      "t": "a 12-foot rope cut into 3-foot pieces",
+      "g": "groups",
+      "e": {
+       "size": "mixes-up-the-two-questions"
+      }
+     },
+     {
+      "t": "30 pages, 5 pages a day",
+      "g": "groups",
+      "e": {
+       "size": "mixes-up-the-two-questions"
+      }
+     },
+     {
+      "t": "16 wheels, 4 on a car",
+      "g": "groups",
+      "e": {
+       "size": "mixes-up-the-two-questions"
+      }
+     },
+     {
+      "t": "$21 for tickets at $3",
+      "g": "groups",
+      "e": {
+       "size": "mixes-up-the-two-questions"
+      }
+     },
+     {
+      "t": "28 pencils, 7 for each friend",
+      "g": "groups",
+      "e": {
+       "size": "mixes-up-the-two-questions"
+      }
+     },
+     {
+      "t": "15 photos, 3 on a page",
+      "g": "groups",
+      "e": {
+       "size": "mixes-up-the-two-questions"
+      }
+     },
+     {
+      "t": "40 plums, 10 in a bowl",
+      "g": "groups",
+      "e": {
+       "size": "mixes-up-the-two-questions"
+      }
+     },
+     {
+      "t": "32 ounces in 8-ounce cups",
+      "g": "groups",
+      "e": {
+       "size": "mixes-up-the-two-questions"
+      }
+     },
+     {
+      "t": "18 eggs in 6 boxes",
+      "g": "size",
+      "e": {
+       "groups": "mixes-up-the-two-questions"
+      }
+     },
+     {
+      "t": "20 rolls in 5 bags",
+      "g": "size",
+      "e": {
+       "groups": "mixes-up-the-two-questions"
+      }
+     },
+     {
+      "t": "24 players in 4 teams",
+      "g": "size",
+      "e": {
+       "groups": "mixes-up-the-two-questions"
+      }
+     },
+     {
+      "t": "a 12-foot rope cut into 3 pieces",
+      "g": "size",
+      "e": {
+       "groups": "mixes-up-the-two-questions"
+      }
+     },
+     {
+      "t": "30 pages in 5 days",
+      "g": "size",
+      "e": {
+       "groups": "mixes-up-the-two-questions"
+      }
+     },
+     {
+      "t": "16 wheels on 4 cars",
+      "g": "size",
+      "e": {
+       "groups": "mixes-up-the-two-questions"
+      }
+     },
+     {
+      "t": "$21 for 3 tickets",
+      "g": "size",
+      "e": {
+       "groups": "mixes-up-the-two-questions"
+      }
+     },
+     {
+      "t": "28 pencils for 7 friends",
+      "g": "size",
+      "e": {
+       "groups": "mixes-up-the-two-questions"
+      }
+     },
+     {
+      "t": "15 photos on 3 pages",
+      "g": "size",
+      "e": {
+       "groups": "mixes-up-the-two-questions"
+      }
+     },
+     {
+      "t": "40 plums in 10 bowls",
+      "g": "size",
+      "e": {
+       "groups": "mixes-up-the-two-questions"
+      }
+     },
+     {
+      "t": "32 ounces in 8 cups",
+      "g": "size",
+      "e": {
+       "groups": "mixes-up-the-two-questions"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "which-sign-fits",
+   "can": "choose",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "whichSum",
+   "params": {
+    "ops": [
+     "÷",
+     "×",
+     "−"
+    ],
+    "small": [
+     3,
+     9
+    ],
+    "max": 60,
+    "only": [
+     "fill-boxes",
+     "cut-up",
+     "in-each",
+     "left",
+     "the-others"
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "cars-and-bracelets",
+   "can": "left",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "leftSense",
+   "params": {
+    "size": [
+     3,
+     9
+    ],
+    "each": [
+     2,
+     8
+    ],
+    "asks": [
+     "up",
+     "down"
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "cut-the-strip",
+   "can": "cut",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 18,
+      "d": 3,
+      "k": 6,
+      "c": 5,
+      "m": 19
+     },
+     {
+      "n": 24,
+      "d": 6,
+      "k": 4,
+      "c": 3,
+      "m": 25
+     },
+     {
+      "n": 15,
+      "d": 5,
+      "k": 3,
+      "c": 2,
+      "m": 16
+     },
+     {
+      "n": 24,
+      "d": 4,
+      "k": 6,
+      "c": 5,
+      "m": 25
+     },
+     {
+      "n": 16,
+      "d": 2,
+      "k": 8,
+      "c": 7,
+      "m": 17
+     }
+    ]
+   },
+   "materials": "squared paper | scissors | pencil",
+   "setup": "cut a strip one square high and {n} squares long",
+   "ask": "say: I want pieces {d} squares long | ask before cutting: how many pieces will there be? how do you know? | then cut and count | ask: how many cuts was that? | then: what if the strip were 1 square longer? | answer: {k} pieces, {n} ÷ {d} = {k} | {c} cuts | with {m} squares: still {k} full pieces, 1 square left",
+   "watch": [
+    {
+     "see": "counts by {d}s up to {n}, or uses a × fact",
+     "means": "may see how many groups fit",
+     "next": "ask: which × fact tells the same?"
+    },
+    {
+     "see": "takes {d} away again and again and counts how often",
+     "means": "a good way",
+     "next": "ask: when do you stop? why there?"
+    },
+    {
+     "see": "says {c}",
+     "means": "may count the cuts, not the pieces",
+     "next": "lay the pieces out and count them"
+    },
+    {
+     "see": "stops one piece too early",
+     "means": "may not count the last piece, since no cut is needed for it",
+     "next": "ask: is what is left a full piece, too?"
+    }
+   ],
+   "safety": "scissors: sitting down, blunt ones | paper bits: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "two-stories-one-answer",
+   "can": "both",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 12,
+      "d": 4,
+      "q": 3
+     },
+     {
+      "n": 15,
+      "d": 5,
+      "q": 3
+     },
+     {
+      "n": 20,
+      "d": 5,
+      "q": 4
+     },
+     {
+      "n": 14,
+      "d": 2,
+      "q": 7
+     },
+     {
+      "n": 18,
+      "d": 3,
+      "q": 6
+     }
+    ]
+   },
+   "materials": "{n} small things, such as buttons or paper squares | paper and pencil",
+   "setup": "write {n} ÷ {d} | first story: {n} cookies for {d} friends | second story: {n} cookies, {d} in each bag",
+   "ask": "say: act out the first story, one round at a time; now the second | ask: what does the {d} mean here, and there? what does the answer mean? | then: why do both give the same number? look at one round of sharing | answer: {q} cookies for each friend; {q} bags | one round gives 1 to each of the {d} friends, so it uses {d} cookies, as many as one bag; {q} rounds, {q} bags",
+   "watch": [
+    {
+     "see": "sees that one round uses as many as one bag holds",
+     "means": "may know why the two stories agree",
+     "next": "ask: is it so with other numbers? how do you know?"
+    },
+    {
+     "see": "says that they agree because the numbers are the same",
+     "means": "true so far | not a reason yet",
+     "next": "lay one round in a row beside one bag"
+    },
+    {
+     "see": "acts out both in the same way",
+     "means": "may not hear what is known in each story",
+     "next": "ask: do we know how many friends, or how many in a bag?"
+    },
+    {
+     "see": "says that only one of them is division",
+     "means": "may know one kind only",
+     "next": "both ask how {n} splits into equal parts; one asks for the size, one for how many"
+    }
+   ],
+   "safety": "small things such as buttons or dry beans: choking risk for a child under 3 or one who mouths things | count them out and back in"
+  }
+ ],
+ "left_out": {
+  "bare division facts": "division facts pages; screen games here stay with stories",
+  "what is left when sharing": "division-as-equal-sharing",
+  "the words partitive and quotitive": "names for teachers"
+ },
+ "sources": [
+  "https://www.ncetm.org.uk/media/gplnzed3/pska-mult-q6.pdf",
+  "https://eprints.soton.ac.uk/448573/1/George_Voutsina2021_CJSMTE.pdf (summary only)"
+ ],
+ "lines": {
+  "find-out": "All groups are the same size. What is still to find out?",
+  "find-out.groups": "the story tells how much there is and how much goes in one group; the number of groups is missing",
+  "find-out.size": "the story tells how much there is and how many groups there are; the size of one group is missing"
+ }
+}

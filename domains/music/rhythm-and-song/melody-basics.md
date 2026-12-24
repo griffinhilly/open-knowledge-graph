@@ -49,7 +49,7 @@ If you are stuck because you cannot tell up from down, take only two notes, far 
   - The melody
   - The words and the loudness
   - The rhythm
-  - The highest note
+  - The highest note in the tune
   answer: 1
   explanation: The melody is the line of notes, high and low, long and short. Your friend kept it, and left out the words.
 ```

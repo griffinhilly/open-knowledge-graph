@@ -48,7 +48,7 @@ If your child only listens, that is fine. Hum it later in the day. If your child
 ```yaml
 - question: "What is a story with a song?"
   type: multiple-choice
-  options: ["A book with no words", "A story that includes songs or is based on a song you can sing along to", "A book about musicians", "Just a song without a story"]
+  options: ["A book with no words", "A story that has songs in it", "A book about musicians", "Just a song without a story"]
   answer: 1
   explanation: "It can be a story with a song in it, or a song that tells a story. It may come from a book or not."
 
@@ -64,7 +64,7 @@ If your child only listens, that is fine. Hum it later in the day. If your child
 
 - question: "Do you need to be a really good singer to enjoy stories with songs?"
   type: multiple-choice
-  options: ["Yes, only great singers can enjoy them", "No, singing at any skill level is fun and the point is to enjoy it", "Only if you are in a choir", "Only if you practice"]
+  options: ["Yes, only great singers can enjoy them", "No, anyone can sing and have fun", "Only if you are in a choir", "Only if you practice"]
   answer: 1
   explanation: "You do not have to be a good singer! The point is to have fun singing together, no matter what your voice sounds like."
 

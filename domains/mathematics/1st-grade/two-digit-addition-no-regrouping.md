@@ -58,7 +58,7 @@ If your child is stuck, go back to the drawing. Do the tens first, say the numbe
   type: multiple-choice
   options:
     - "Because the tens digits are always larger, so you save them for last"
-    - "Because place value keeps tens and ones in separate groups that don't affect each other"
+    - "Because tens and ones are separate groups you can add on their own"
     - "Because that is just the rule for addition — always start with the ones"
     - "Because the ones column must finish before the tens column can have a value"
   answer: 1

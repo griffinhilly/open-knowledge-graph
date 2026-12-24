@@ -66,7 +66,7 @@ If the book stays upside down, look for a face or animal in a picture. Which way
 
 - question: "Why should you turn one page at a time instead of many pages at once?"
   type: multiple-choice
-  options: ["To go faster", "So you can see every part of the story and the pictures", "Because it makes the book longer", "It does not matter"]
+  options: ["To go faster", "So you do not miss any of the story", "Because it makes the book longer", "It does not matter"]
   answer: 1
   explanation: "Turning one page at a time helps you see all the pictures and understand the whole story."
 

@@ -1,0 +1,510 @@
+{
+ "topic": "reading-comprehension-strategies-early",
+ "understand": {
+  "what": "a strategy is something you do on purpose in your head while you read, so that you understand more",
+  "tools": "link it to what you know | guess what comes next | ask | picture it | check: do I still follow? | say it in your own words",
+  "check": "the check comes first: a good reader notices the moment when it stops making sense, and does something",
+  "mend": "ways to mend it: read that part again, look back for a name, make a sketch, use the rest of the line, ask somebody",
+  "known": "what you know helps, but the text has the last word",
+  "words": "getting each word right is not the same as understanding"
+ },
+ "can": {
+  "clash": {
+   "claim": "recognize",
+   "does": "notices two things in a text that cannot both be so"
+  },
+  "mend": {
+   "claim": "recognize",
+   "does": "picks a move that fits the trouble"
+  },
+  "flag": {
+   "claim": "produce",
+   "does": "stops reading or listening where the meaning breaks and says why"
+  },
+  "know": {
+   "claim": "explain",
+   "does": "checks own knowledge against a page"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "says instructions back in own words so that somebody can follow them"
+  }
+ },
+ "errors": {
+  "odd-taken-for-impossible": {
+   "looks": "picks something strange that can well happen",
+   "suggests": "may look for what is odd, not for what cannot be",
+   "next": "ask: could both of these be true at the same time?"
+  },
+  "pushes-on": {
+   "looks": "reads on although the thread is lost",
+   "suggests": "may hope that it will clear up by itself",
+   "next": "say: sometimes it does; first find the place where you last followed"
+  },
+  "louder-or-faster-mends-it": {
+   "looks": "wants to read louder, faster or once more in the same way",
+   "suggests": "may think that reading is saying the words",
+   "next": "ask: what would show you what is going on?"
+  },
+  "gives-up": {
+   "looks": "stops reading at the first hard spot",
+   "suggests": "may think that good readers never get stuck",
+   "next": "tell about a time when you got stuck in a text and what you did"
+  },
+  "keeps-the-first-idea": {
+   "looks": "holds on to the first guess",
+   "suggests": "may think that a changed idea is a wrong one",
+   "next": "say: new clue, new idea; that is the game"
+  },
+  "own-idea-over-the-text": {
+   "looks": "goes by own experience, against the words",
+   "suggests": "what we know is quick to speak",
+   "next": "ask: which words say so?"
+  },
+  "knowing-does-not-count": {
+   "looks": "leaves own knowledge out",
+   "suggests": "may think that only the book counts",
+   "next": "ask before reading: what do you know about this already?"
+  },
+  "pages-are-not-understanding": {
+   "looks": "counts pages or minutes",
+   "suggests": "numbers are easy to see, understanding is not",
+   "next": "let them tell you one thing from the page"
+  }
+ },
+ "tasks": [
+  {
+   "id": "cannot-both-be-so",
+   "can": "clash",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 8,
+   "params": {
+    "ask": "clash",
+    "items": [
+     {
+      "id": "eggs",
+      "show": "Omar baked without eggs. The cake came out flat. You could taste the two eggs in it.",
+      "a": "no eggs, and two eggs in the cake",
+      "no": {
+       "no eggs, and a cake that came out quite flat": "odd-taken-for-impossible",
+       "a cake that came out quite flat, and two eggs in the cake": "odd-taken-for-impossible"
+      }
+     },
+     {
+      "id": "bus",
+      "show": "Kofi walked all the way home. He got off the bus at his door. His feet were sore.",
+      "a": "walked all the way, and got off the bus",
+      "no": {
+       "walked all the way, and sore feet": "odd-taken-for-impossible",
+       "sore feet, and got off the bus": "odd-taken-for-impossible"
+      }
+     },
+     {
+      "id": "lamp",
+      "show": "Rosa read until midnight. The whole street had no power. The ceiling lamp was on above her.",
+      "a": "no power, and the ceiling lamp was on",
+      "no": {
+       "no power, and reading until midnight": "odd-taken-for-impossible",
+       "reading until midnight, and the ceiling lamp was on": "odd-taken-for-impossible"
+      }
+     },
+     {
+      "id": "sister",
+      "show": "Mina is the youngest in her family. She shares a room. Her little sister snores.",
+      "a": "the youngest, and a little sister",
+      "no": {
+       "the youngest, and a room that she shares": "odd-taken-for-impossible",
+       "a room that she shares, and a little sister": "odd-taken-for-impossible"
+      }
+     },
+     {
+      "id": "pond",
+      "show": "Grandpa wore two coats. There was ice from shore to shore on the pond. A little boat sailed across.",
+      "a": "ice from shore to shore, and a boat sailed across",
+      "no": {
+       "ice from shore to shore, and a man in two coats": "odd-taken-for-impossible",
+       "a man in two coats, and a boat sailed across": "odd-taken-for-impossible"
+      }
+     },
+     {
+      "id": "library",
+      "show": "It rained outside. Sam was alone in the library. The girl beside him laughed.",
+      "a": "Sam was alone, and the girl beside him",
+      "no": {
+       "Sam was alone, and it rained outside": "odd-taken-for-impossible",
+       "it rained outside, and the girl beside him": "odd-taken-for-impossible"
+      }
+     },
+     {
+      "id": "shoes",
+      "show": "The river took Tess’s only shoes. She laughed. Then she tied her laces and ran home.",
+      "a": "her only shoes were gone, and she tied her laces",
+      "no": {
+       "her only shoes were gone, and she laughed": "odd-taken-for-impossible",
+       "she laughed, and she tied her laces": "odd-taken-for-impossible"
+      }
+     },
+     {
+      "id": "twins",
+      "show": "Leo is nine today. His twin sister is already ten. He wants no party.",
+      "a": "Leo is nine today, and his twin is ten",
+      "no": {
+       "Leo is nine today, and he does not want any party": "odd-taken-for-impossible",
+       "he does not want any party, and his twin is ten": "odd-taken-for-impossible"
+      }
+     },
+     {
+      "id": "shop",
+      "show": "The baker sings while he works. His shop is shut on Sundays. Every Sunday we go in and buy rolls there.",
+      "a": "shut on Sundays, and rolls from there every Sunday",
+      "no": {
+       "shut on Sundays, and a baker who sings": "odd-taken-for-impossible",
+       "a baker who sings, and rolls from there every Sunday": "odd-taken-for-impossible"
+      }
+     },
+     {
+      "id": "race",
+      "show": "Ida came last in the race. Two others ran in after her. She smiled.",
+      "a": "Ida came last, and two ran in after her",
+      "no": {
+       "Ida came last, and she smiled all the same": "odd-taken-for-impossible",
+       "she smiled all the same, and two ran in after her": "odd-taken-for-impossible"
+      }
+     },
+     {
+      "id": "yard",
+      "show": "Our dog barks at leaves. It has never left the yard. Last week it swam in the lake across town.",
+      "a": "the dog never left the yard, and it swam across town",
+      "no": {
+       "the dog never left the yard, and it barks at leaves": "odd-taken-for-impossible",
+       "it barks at leaves, and it swam across town": "odd-taken-for-impossible"
+      }
+     },
+     {
+      "id": "snow",
+      "show": "The snowman stood in the yard all week. It had a purple hat. There was hot sun every day.",
+      "a": "the snowman stood all week, and hot sun every day",
+      "no": {
+       "the snowman stood all week, and a purple hat": "odd-taken-for-impossible",
+       "a purple hat, and hot sun every day": "odd-taken-for-impossible"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-now",
+   "can": "mend",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "now",
+    "items": [
+     {
+      "id": "drift",
+      "show": "Ben’s eyes reached the bottom of the page. All the time he was thinking about lunch.",
+      "a": "go back to the last part he remembers",
+      "no": {
+       "turn the page and read the next one quickly": "pushes-on",
+       "read the last line once more, louder": "louder-or-faster-mends-it"
+      }
+     },
+     {
+      "id": "who",
+      "show": "“He gave it to him,” says the page. Ada has lost track of who is who.",
+      "a": "look back for the two names",
+      "no": {
+       "count the words in the line": "louder-or-faster-mends-it",
+       "pick two names and read on": "pushes-on"
+      }
+     },
+     {
+      "id": "map",
+      "show": "A page tells where the well, the barn and the gate stand. Ravi is muddled.",
+      "a": "make a quick sketch",
+      "no": {
+       "read it aloud with more force": "louder-or-faster-mends-it",
+       "jump to the last page": "pushes-on"
+      }
+     },
+     {
+      "id": "thief",
+      "show": "Mia thought that the cook took the spoons. Now a spoon vanishes while the cook is far away.",
+      "a": "change her idea and read on",
+      "no": {
+       "keep it, since it was her first idea": "keeps-the-first-idea",
+       "stop having ideas about the book": "gives-up"
+      }
+     },
+     {
+      "id": "bath",
+      "show": "All the dogs Tom knows love water. In his book, Rex hides when the tub is filled.",
+      "a": "go by what the book says about Rex",
+      "no": {
+       "say that Rex loves the tub": "own-idea-over-the-text",
+       "think that the book has it wrong": "own-idea-over-the-text"
+      }
+     },
+     {
+      "id": "bees",
+      "show": "Lin starts a page called How Bees Make Honey. Her uncle keeps bees.",
+      "a": "recall what she knows, then check it",
+      "no": {
+       "skip the page, she knows it all": "own-idea-over-the-text",
+       "forget her uncle while she reads": "knowing-does-not-count"
+      }
+     },
+     {
+      "id": "flood",
+      "show": "Sam has read about a flood. He wants to find out how much he took in.",
+      "a": "tell it without looking",
+      "no": {
+       "count the pages he has read": "pages-are-not-understanding",
+       "see how many minutes he needed": "pages-are-not-understanding"
+      }
+     },
+     {
+      "id": "three",
+      "show": "Every word goes well. After three pages Noor cannot say what it is about.",
+      "a": "stop and ask: who, where, what so far?",
+      "no": {
+       "speed up to reach the end": "louder-or-faster-mends-it",
+       "go on, since every word was right": "pushes-on"
+      }
+     },
+     {
+      "id": "settee",
+      "show": "“The cat crept under the settee and looked out at our feet.” Jo does not know the word settee.",
+      "a": "use the rest of the line as a clue",
+      "no": {
+       "close the book there": "gives-up",
+       "say the word again and again": "louder-or-faster-mends-it"
+      }
+     },
+     {
+      "id": "later",
+      "show": "A strange thing happens on page one, and nobody says why. Eli wonders about it.",
+      "a": "keep the question and read on",
+      "no": {
+       "put the book down as too hard": "gives-up",
+       "decide that the writer made a mistake": "own-idea-over-the-text"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "raise-the-flag",
+   "can": "flag",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "text": "Nia and Pia shared one umbrella. She held it. Her shoes got wet.",
+      "spot": "at she and her: nobody can tell which girl it is",
+      "mend": "ask the writer, or put a name in"
+     },
+     {
+      "text": "The bank was steep. Joe slid down with his fishing rod. The bank opens at nine.",
+      "spot": "at opens at nine: a river bank does not open",
+      "mend": "one word, two meanings: the edge of a river, and a place for money; the writer should say which"
+     },
+     {
+      "text": "Uncle Bo fed the baby. He sang to it. Then he put it back in the fish tank.",
+      "spot": "at fish tank: a human baby does not live there",
+      "mend": "go back and change the picture: it may be a baby turtle"
+     },
+     {
+      "text": "We left home at seven. The drive took two hours. We were there at six.",
+      "spot": "at six: nobody gets there before they leave",
+      "mend": "check the times again: at least one of them must be wrong"
+     }
+    ]
+   },
+   "materials": "a small flag or a sheet of paper to raise",
+   "setup": "read this aloud slowly, or write it out for child to read: {text}",
+   "ask": "say: raise the flag as soon as something does not fit, or when you cannot tell who or what is meant | stop there | ask: what is the trouble? | the place: {spot} | ask: what could a reader do? | one way: {mend} | then child makes up three lines with a snag in them, and you raise the flag",
+   "watch": [
+    {
+     "see": "raises it at the right spot and says why",
+     "means": "may be listening to itself reading",
+     "next": "use the flag once today with a real book"
+    },
+    {
+     "see": "raises it at the end only",
+     "means": "noticed it, but late",
+     "next": "read it again, one sentence at a time"
+    },
+    {
+     "see": "does not raise it",
+     "means": "many people smooth it over without noticing; you may too",
+     "next": "ask: tell me what is happening so far"
+    },
+    {
+     "see": "raises it somewhere else, with a good reason",
+     "means": "right too",
+     "next": "say: I had not seen that one"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "what-we-knew",
+   "can": "know",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "subject": [
+      "an animal you have both seen",
+      "how a food is made",
+      "a kind of weather",
+      "a machine that you use at home"
+     ]
+    }
+   },
+   "materials": "a short page about real things, from a book or a site that a grown-up chose | paper and pencil",
+   "setup": "find a short page about {subject} | keep it covered",
+   "ask": "child says or writes three things they think are so about it | then read the page together | mark each one: the page says so | the page says something else | the page does not tell | write one thing that was new | ask: where in the page does it say that? how could we check it in a second place?",
+   "watch": [
+    {
+     "see": "changes an idea after reading",
+     "means": "may let the page correct what it knew",
+     "next": "ask: which words changed your mind?"
+    },
+    {
+     "see": "says the page is wrong",
+     "means": "pages can be wrong",
+     "next": "look it up in a second place together"
+    },
+    {
+     "see": "knows nothing about it yet",
+     "means": "fine: then questions do the same job",
+     "next": "write down three questions first"
+    },
+    {
+     "see": "marks all as: the page says so",
+     "means": "may be reading what it hoped for",
+     "next": "put a finger on the line for each one"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "say-it-back-and-do-it",
+   "can": "use",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "job": [
+      "the rules of a game that is new to one of you",
+      "how to fold a paper hat or boat",
+      "how to look after a plant",
+      "how a made-up club takes in new members: write four rules first"
+     ]
+    }
+   },
+   "materials": "the text: a leaflet, a book or your own four lines | what the job needs, such as paper or the game",
+   "setup": "choose a short text: {job}",
+   "ask": "child reads it, or you read it aloud | then the text is covered | child tells you in own words what to do | you do exactly that and no more | stop when it goes wrong | look at the text again: which part was lost? | child tells that part again | ask: what did you do in your head to keep it?",
+   "watch": [
+    {
+     "see": "you can do it from what child says",
+     "means": "may have understood it, not only read it",
+     "next": "try a longer one"
+    },
+    {
+     "see": "says it in nearly the same words as the text",
+     "means": "may be memory more than meaning",
+     "next": "ask: how would you tell it to a little one?"
+    },
+    {
+     "see": "one step is missing",
+     "means": "usual, also for grown-ups",
+     "next": "make a sketch of each step, then tell it again"
+    },
+    {
+     "see": "prefers to show it",
+     "means": "that is telling too",
+     "next": "let them show it, and you put it into words"
+    }
+   ],
+   "safety": "nothing with heat, blades or cleaning products"
+  }
+ ],
+ "left_out": {
+  "guessing what comes next": "making-predictions has it",
+  "making pictures in the mind": "visualizing-while-reading has it",
+  "own questions at stops": "asking-questions-while-reading has it",
+  "naming the strategy a reader uses": "the name is not the aim; the federal guide warns against learning strategies by heart"
+ },
+ "sources": [
+  "https://ies.ed.gov/sites/default/files/rel-west/document/2025/01/Improving%20Reading%20Comprehension%20in%20Kindergarten%20Through%203rd%20Grade.pdf"
+ ],
+ "lines": {
+  "clash.eggs": "which two cannot both be so?",
+  "clash.eggs.why": "without eggs there can be no two eggs in it; a flat cake can happen",
+  "clash.bus": "which two cannot both be so?",
+  "clash.bus.why": "who walks all the way does not come by bus; sore feet fit well with a long walk",
+  "clash.lamp": "which two cannot both be so?",
+  "clash.lamp.why": "a ceiling lamp needs power; she could read until midnight with a flashlight",
+  "clash.sister": "which two cannot both be so?",
+  "clash.sister.why": "the youngest one has no little sister; she may share a room with an older one",
+  "clash.pond": "which two cannot both be so?",
+  "clash.pond.why": "a little boat cannot sail across solid ice; two coats are odd, yet possible",
+  "clash.library": "which two cannot both be so?",
+  "clash.library.why": "if a girl sits beside him, he is not alone; rain has nothing to do with it",
+  "clash.shoes": "which two cannot both be so?",
+  "clash.shoes.why": "with no shoes there are no laces to tie; some people do laugh when things go wrong",
+  "clash.twins": "which two cannot both be so?",
+  "clash.twins.why": "twins are born at nearly the same time, so one cannot be nine and the other already ten; no party is his choice",
+  "clash.shop": "which two cannot both be so?",
+  "clash.shop.why": "nobody can buy in a shop that is shut; a baker may sing",
+  "clash.race": "which two cannot both be so?",
+  "clash.race.why": "if two came after her, she was not last; one can be last and smile",
+  "clash.yard": "which two cannot both be so?",
+  "clash.yard.why": "to swim across town it had to leave the yard; barking at leaves is only funny",
+  "clash.snow": "which two cannot both be so?",
+  "clash.snow.why": "snow melts in hot sun, so it could not stand all week; a purple hat is only unusual",
+  "now.drift": "what helps him most?",
+  "now.drift.why": "his eyes moved, but he took nothing in; it happens to everybody; he starts again where he lost the thread",
+  "now.who": "what helps her most?",
+  "now.who.why": "he and him stand for names that came before, so she looks back for them",
+  "now.map": "what helps him most?",
+  "now.map.why": "a sketch shows where each thing is and which one is still missing",
+  "now.thief": "what does a good reader do?",
+  "now.thief.why": "a new clue speaks against the cook; to change an idea is good reading",
+  "now.bath": "what should he do?",
+  "now.bath.why": "what he knows helps him start, but this book tells about this dog",
+  "now.bees": "what helps her most?",
+  "now.bees.why": "what she knows gives the new facts a place, and the page may add to it or correct it",
+  "now.flood": "what shows him that?",
+  "now.flood.why": "what he can tell in his own words, he took in; pages and minutes do not show it",
+  "now.three": "what helps her most?",
+  "now.three.why": "getting the words right is one half; the other half is what they tell",
+  "now.settee": "what helps most?",
+  "now.settee.why": "a cat can creep under it and see feet, so it may be a piece of furniture; a settee is a sofa",
+  "now.later": "what does a good reader do?",
+  "now.later.why": "writers often tell later on; a question in mind helps to spot the answer"
+ }
+}

@@ -1,0 +1,654 @@
+{
+ "topic": "multiples-of-ten",
+ "understand": {
+  "why": "30 × 40 is 3 tens × 4 tens: 12 hundreds, because ten tens make a hundred",
+  "move": "times 10: every digit moves one place to the left; in whole numbers a 0 fills the empty ones place",
+  "own-zero": "50 × 80: 5 × 8 = 40 has a 0 of its own, then two more: 4,000",
+  "trade": "6 × 70 and 60 × 7 are the same: the ten can go with either number",
+  "not-a-rule": "writing a 0 at the end does not work for 0.5: ten times 0.5 is 5"
+ },
+ "can": {
+  "one": {
+   "claim": "produce",
+   "does": "types a one-digit number times tens"
+  },
+  "both": {
+   "claim": "recognize",
+   "does": "finds the product of two numbers with zeros"
+  },
+  "trade": {
+   "claim": "recognize",
+   "does": "sees whether two products are the same without working them out"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "shows with blocks of a hundred why tens times tens are hundreds"
+  },
+  "decimal": {
+   "claim": "explain",
+   "does": "says when writing a 0 at the end works and when not"
+  },
+  "book": {
+   "claim": "transfer",
+   "does": "estimates a large number with rounded factors"
+  }
+ },
+ "errors": {
+  "adds-instead": {
+   "looks": "adds the two numbers, so 6 × 50 is 56",
+   "suggests": "may not look at the sign",
+   "next": "ask: is that 6 fifties?"
+  },
+  "one-group-off": {
+   "looks": "one group too many or too few",
+   "suggests": "may lose track of the groups while counting on",
+   "next": "write the total so far after each group, then count the groups"
+  },
+  "mixes-up-near-ones": {
+   "looks": "one zero too many or too few",
+   "suggests": "may count the zeros of one number only, or forget a zero that belongs to the product, as in 5 × 8 = 40",
+   "next": "say it in tens: 5 tens × 8 tens are 40 hundreds"
+  },
+  "counts-no-zeros": {
+   "looks": "says the same though the zeros do not match",
+   "suggests": "may look at the first digits only",
+   "next": "say how many tens are in each number, then multiply"
+  },
+  "goes-by-the-look": {
+   "looks": "says different because the zeros moved to the other number",
+   "suggests": "may not see that the ten can go with either number",
+   "next": "write 6 × 70 as 6 × 7 × 10 and 60 × 7 as 6 × 10 × 7"
+  }
+ },
+ "tasks": [
+  {
+   "id": "times-tens",
+   "can": "one",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "calc",
+   "params": {
+    "op": "×",
+    "a": [
+     2,
+     9
+    ],
+    "b": [
+     3,
+     9
+    ],
+    "of10": 10
+   },
+   "items": 8
+  },
+  {
+   "id": "zeros-in-both",
+   "can": "both",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "params": {
+    "ask": "product",
+    "pairs": [
+     {
+      "q": "3 × 40",
+      "a": "120",
+      "near": [
+       "1,200",
+       "12,000"
+      ]
+     },
+     {
+      "q": "30 × 40",
+      "a": "1,200",
+      "near": [
+       "120",
+       "12,000"
+      ]
+     },
+     {
+      "q": "300 × 40",
+      "a": "12,000",
+      "near": [
+       "120",
+       "1,200"
+      ]
+     },
+     {
+      "q": "5 × 80",
+      "a": "400",
+      "near": [
+       "4,000",
+       "40,000"
+      ]
+     },
+     {
+      "q": "50 × 80",
+      "a": "4,000",
+      "near": [
+       "400",
+       "40,000"
+      ]
+     },
+     {
+      "q": "500 × 80",
+      "a": "40,000",
+      "near": [
+       "400",
+       "4,000"
+      ]
+     },
+     {
+      "q": "6 × 70",
+      "a": "420",
+      "near": [
+       "4,200",
+       "42,000"
+      ]
+     },
+     {
+      "q": "60 × 70",
+      "a": "4,200",
+      "near": [
+       "420",
+       "42,000"
+      ]
+     },
+     {
+      "q": "600 × 70",
+      "a": "42,000",
+      "near": [
+       "420",
+       "4,200"
+      ]
+     },
+     {
+      "q": "2 × 90",
+      "a": "180",
+      "near": [
+       "1,800",
+       "18,000"
+      ]
+     },
+     {
+      "q": "20 × 90",
+      "a": "1,800",
+      "near": [
+       "180",
+       "18,000"
+      ]
+     },
+     {
+      "q": "200 × 90",
+      "a": "18,000",
+      "near": [
+       "180",
+       "1,800"
+      ]
+     },
+     {
+      "q": "4 × 50",
+      "a": "200",
+      "near": [
+       "2,000",
+       "20,000"
+      ]
+     },
+     {
+      "q": "40 × 50",
+      "a": "2,000",
+      "near": [
+       "200",
+       "20,000"
+      ]
+     },
+     {
+      "q": "400 × 50",
+      "a": "20,000",
+      "near": [
+       "200",
+       "2,000"
+      ]
+     },
+     {
+      "q": "7 × 80",
+      "a": "560",
+      "near": [
+       "5,600",
+       "56,000"
+      ]
+     },
+     {
+      "q": "70 × 80",
+      "a": "5,600",
+      "near": [
+       "560",
+       "56,000"
+      ]
+     },
+     {
+      "q": "700 × 80",
+      "a": "56,000",
+      "near": [
+       "560",
+       "5,600"
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "is-it-the-same",
+   "can": "trade",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "trade",
+    "groups": {
+     "same": "the same",
+     "other": "not the same"
+    },
+    "items": [
+     {
+      "t": "6 × 70 and 60 × 7",
+      "g": "same",
+      "e": {
+       "other": "goes-by-the-look"
+      }
+     },
+     {
+      "t": "30 × 40 and 300 × 4",
+      "g": "same",
+      "e": {
+       "other": "goes-by-the-look"
+      }
+     },
+     {
+      "t": "5 × 80 and 50 × 8",
+      "g": "same",
+      "e": {
+       "other": "goes-by-the-look"
+      }
+     },
+     {
+      "t": "20 × 300 and 2 × 3,000",
+      "g": "same",
+      "e": {
+       "other": "goes-by-the-look"
+      }
+     },
+     {
+      "t": "40 × 50 and 4 × 500",
+      "g": "same",
+      "e": {
+       "other": "goes-by-the-look"
+      }
+     },
+     {
+      "t": "90 × 20 and 9 × 200",
+      "g": "same",
+      "e": {
+       "other": "goes-by-the-look"
+      }
+     },
+     {
+      "t": "60 × 30 and 600 × 3",
+      "g": "same",
+      "e": {
+       "other": "goes-by-the-look"
+      }
+     },
+     {
+      "t": "8 × 700 and 80 × 70",
+      "g": "same",
+      "e": {
+       "other": "goes-by-the-look"
+      }
+     },
+     {
+      "t": "10 × 50 and 5 × 100",
+      "g": "same",
+      "e": {
+       "other": "goes-by-the-look"
+      }
+     },
+     {
+      "t": "4 × 60 and 40 × 6",
+      "g": "same",
+      "e": {
+       "other": "goes-by-the-look"
+      }
+     },
+     {
+      "t": "20 × 90 and 200 × 9",
+      "g": "same",
+      "e": {
+       "other": "goes-by-the-look"
+      }
+     },
+     {
+      "t": "60 × 70 and 6 × 70",
+      "g": "other",
+      "e": {
+       "same": "counts-no-zeros"
+      }
+     },
+     {
+      "t": "30 × 40 and 3 × 40",
+      "g": "other",
+      "e": {
+       "same": "counts-no-zeros"
+      }
+     },
+     {
+      "t": "50 × 8 and 5 × 800",
+      "g": "other",
+      "e": {
+       "same": "counts-no-zeros"
+      }
+     },
+     {
+      "t": "200 × 3 and 20 × 300",
+      "g": "other",
+      "e": {
+       "same": "counts-no-zeros"
+      }
+     },
+     {
+      "t": "40 × 5 and 40 × 50",
+      "g": "other",
+      "e": {
+       "same": "counts-no-zeros"
+      }
+     },
+     {
+      "t": "9 × 20 and 90 × 20",
+      "g": "other",
+      "e": {
+       "same": "counts-no-zeros"
+      }
+     },
+     {
+      "t": "600 × 3 and 60 × 3",
+      "g": "other",
+      "e": {
+       "same": "counts-no-zeros"
+      }
+     },
+     {
+      "t": "80 × 70 and 800 × 70",
+      "g": "other",
+      "e": {
+       "same": "counts-no-zeros"
+      }
+     },
+     {
+      "t": "5 × 10 and 50 × 10",
+      "g": "other",
+      "e": {
+       "same": "counts-no-zeros"
+      }
+     },
+     {
+      "t": "4 × 600 and 40 × 6",
+      "g": "other",
+      "e": {
+       "same": "counts-no-zeros"
+      }
+     },
+     {
+      "t": "20 × 9 and 2 × 900",
+      "g": "other",
+      "e": {
+       "same": "counts-no-zeros"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "blocks-of-a-hundred",
+   "can": "why",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": 30,
+      "y": 40,
+      "a": 3,
+      "b": 4,
+      "k": 12,
+      "t": "1,200",
+      "bad": 120
+     },
+     {
+      "x": 20,
+      "y": 50,
+      "a": 2,
+      "b": 5,
+      "k": 10,
+      "t": "1,000",
+      "bad": 100
+     },
+     {
+      "x": 60,
+      "y": 30,
+      "a": 6,
+      "b": 3,
+      "k": 18,
+      "t": "1,800",
+      "bad": 180
+     },
+     {
+      "x": 50,
+      "y": 80,
+      "a": 5,
+      "b": 8,
+      "k": 40,
+      "t": "4,000",
+      "bad": 400
+     }
+    ]
+   },
+   "materials": "squared paper | pencil",
+   "setup": "draw a rectangle {a} squares high and {b} squares wide | say: each square stands for a block of 10 by 10 chairs",
+   "ask": "ask: how many chairs are in one block? how many blocks? how many chairs? | then: how many rows of chairs is that, and how many chairs in a row? write it as × | ask: so why does {x} × {y} end in two zeros more than {a} × {b}? | answer: 100 in one block, {k} blocks, {t} chairs | {x} rows of {y} | each block is ten tens",
+   "watch": [
+    {
+     "see": "says that tens times tens make hundreds",
+     "means": "may see where the zeros come from",
+     "next": "ask: what would 100 by 10 chairs be?"
+    },
+    {
+     "see": "says {bad}",
+     "means": "may count the ten in one number only",
+     "next": "ask: how many chairs are in just one block?"
+    },
+    {
+     "see": "counts the zeros, gets {t}, has no reason",
+     "means": "the short way works | the drawing gives the reason",
+     "next": "ask: where are the hundreds in the drawing?"
+    },
+    {
+     "see": "is puzzled that one square stands for 100",
+     "means": "a big step",
+     "next": "draw one block of 10 by 10 dots by itself"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "just-write-a-zero",
+   "can": "decimal",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "0.5",
+      "w": "0.50",
+      "r": "5",
+      "s": "10 bottles with 0.5 liter in each",
+      "ok": "not right",
+      "y": "0.50 is the same as 0.5, so nothing changed"
+     },
+     {
+      "x": "0.2",
+      "w": "0.20",
+      "r": "2",
+      "s": "10 pieces of ribbon, 0.2 meter each",
+      "ok": "not right",
+      "y": "0.20 is the same as 0.2, so nothing changed"
+     },
+     {
+      "x": "1.5",
+      "w": "1.50",
+      "r": "15",
+      "s": "10 bags with 1.5 pounds in each",
+      "ok": "not right",
+      "y": "1.50 is the same as 1.5, so nothing changed"
+     },
+     {
+      "x": "4",
+      "w": "40",
+      "r": "40",
+      "s": "10 boxes with 4 pens in each",
+      "ok": "right",
+      "y": "the 4 moved from the ones to the tens, and the 0 fills the empty place"
+     },
+     {
+      "x": "70",
+      "w": "700",
+      "r": "700",
+      "s": "10 packs with 70 sheets in each",
+      "ok": "right",
+      "y": "the 7 moved from the tens to the hundreds, and a 0 fills the empty place"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write 10 × {x} = {w} | the story: {s}",
+   "ask": "say: someone wrote a 0 at the end to multiply by 10 | ask: does it fit the story? | then: what does times 10 do to each digit? | answer: {ok}: it is {r} | {y}",
+   "watch": [
+    {
+     "see": "uses the story to see whether the answer makes sense",
+     "means": "may check a rule against what it means",
+     "next": "ask: when is it safe to write a 0 at the end?"
+    },
+    {
+     "see": "says that the rule always works",
+     "means": "it does for whole numbers",
+     "next": "take 10 half apples: how many whole ones?"
+    },
+    {
+     "see": "says that the rule never works",
+     "means": "may be too careful",
+     "next": "try it with 10 boxes of 6"
+    },
+    {
+     "see": "has not met numbers with a point",
+     "means": "that is fine",
+     "next": "use money: ten times $0.50 is $5.00, but $0.500 is still 50 cents; or take a version with whole numbers"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "how-many-in-a-book",
+   "can": "book",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "lines in a whole book",
+      "one": "lines on one full page",
+      "two": "pages",
+      "ex": "32 lines and 187 pages: about 30 × 200 = 6,000; 32 went down and 187 went up, so one cannot tell without working it out"
+     },
+     {
+      "q": "words in a whole chapter",
+      "one": "words on one full page",
+      "two": "pages of the chapter",
+      "ex": "212 words and 18 pages: about 200 × 20 = 4,000; 212 went down and 18 went up, so one cannot tell without working it out"
+     },
+     {
+      "q": "letters on one page",
+      "one": "letters in one full line",
+      "two": "lines on the page",
+      "ex": "43 letters and 31 lines: about 40 × 30 = 1,200; both went down, so the real number is larger"
+     },
+     {
+      "q": "small squares on a sheet of squared paper",
+      "one": "squares in one row",
+      "two": "rows",
+      "ex": "38 squares and 52 rows: about 40 × 50 = 2,000; 38 went up and 52 went down, so one cannot tell without working it out"
+     }
+    ]
+   },
+   "materials": "a book, or a sheet of squared paper | paper and pencil",
+   "setup": "choose a book or sheet together",
+   "ask": "say: about how many {q}? guess first and write it down | then: count the {one} and the {two}, round both so that you can multiply in your head | ask: did each number go up or down when you rounded? can you tell whether the real answer is larger or smaller? | both up: smaller; both down: larger; one up and one down: one cannot tell that way | answer: {one} × {two} | for example {ex}",
+   "watch": [
+    {
+     "see": "rounds both, multiplies, tells whether it is too high or too low, or says that one cannot tell when one went up and one down",
+     "means": "may use zeros with sense",
+     "next": "ask: how would you get closer?"
+    },
+    {
+     "see": "has one zero too many or too few",
+     "means": "the most common slip",
+     "next": "do it in two steps: first times the tens digit, then times 10"
+    },
+    {
+     "see": "wants to count them all",
+     "means": "too long, and not needed for about",
+     "next": "ask: how many in ten rows, lines or pages?"
+    },
+    {
+     "see": "the guess is far away",
+     "means": "normal | large numbers are hard to feel",
+     "next": "keep the guess and try another book"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "numbers such as 46 × 38": "multi-digit-multiplication",
+  "decimals in general": "later pages; one card here shows why the short rule stops"
+ },
+ "sources": [
+  "https://ncetm.org.uk/features/multiplying-by-10-is-it-ok-to-just-put-a-zero",
+  "https://www.thenational.academy/teachers/lessons/use-place-value-to-explain-placing-a-zero-after-the-final-digit-when-we-multiply-whole-numbers-by-10 (summary only)"
+ ],
+ "lines": {
+  "product": "Which is the right answer?",
+  "product.why": "say each number in ones, tens or hundreds; ten tens are a hundred, ten hundreds are a thousand",
+  "trade": "Do both have the same answer? Try to see it without working it out.",
+  "trade.same": "the ones, tens and hundreds only moved from one number to the other",
+  "trade.other": "one side has more tens in it than the other"
+ }
+}

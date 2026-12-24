@@ -1,0 +1,164 @@
+{
+ "title": "Spelling patterns",
+ "intro": "Your child is learning that some groups of letters often go with one sound, as in cat and hat or rain and train. Patterns are a good first try, not a law.",
+ "errors": {
+  "right-sound-wrong-place": {
+   "means": "Your child may know the sound pattern already, but not where it goes.",
+   "next": "Look at five other words that end in this sound and ask, \"How do they end?\""
+  },
+  "sound-only": {
+   "means": "Your child may be spelling by ear only, which is a good first step.",
+   "next": "Write both and ask, \"Which one have you seen before?\""
+  },
+  "doubts-the-pattern": {
+   "means": "Your child may have learned that there are many exceptions.",
+   "next": "Say the name of the letter, then the word: a, cake."
+  },
+  "pattern-always-wins": {
+   "means": "Your child may be trusting the letters and not listening to the word.",
+   "next": "Say the word as you always do and ask, \"Do you hear the name of the letter?\""
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may not be looking at the one or two consonants in the middle.",
+   "next": "Cover the ending and ask, \"Hop or hope?\""
+  },
+  "does-not-know-it-yet": {
+   "means": "This may be new to your child, or it may be a guess.",
+   "next": "Talk about what the word means, then look at it once more."
+  }
+ },
+ "tasks": {
+  "which-one-is-in-the-book": {
+   "title": "Which one is right?",
+   "about": "This checks whether your child can choose the letters that suit the place in the word."
+  },
+  "hopping-or-hoping": {
+   "title": "Hopping or hoping?",
+   "about": "This checks whether your child can tell hopping from hoping and other word pairs like them."
+  },
+  "does-the-vowel-say-its-name": {
+   "title": "Does it say its name?",
+   "about": "This checks whether your child can tell which words with a silent e break the pattern."
+  },
+  "find-the-rule": {
+   "title": "Find the rule",
+   "materials": "Nine slips of paper and a pencil.",
+   "setup": "Write one word on each slip and mix them: {words}.",
+   "say": "Your child reads them all aloud and sorts them into piles that belong together, any way they like. Then they sort by the letters at the end or in the middle. Ask, \"When is it written one way, and when the other? Say it as a rule.\" One way to say it: {rule}. Then show some that break it: {odd}. Hunt in a book for two more that fit.",
+   "watch": [
+    {
+     "see": "Finds a rule in their own words.",
+     "means": "Your child may be seeing the system in it.",
+     "next": "Let your child test it on ten words in a book."
+    },
+    {
+     "see": "Sorts by meaning or by first letter.",
+     "means": "That is fair, since you said any way.",
+     "next": "Ask for another way: look only at the last letters."
+    },
+    {
+     "see": "Says two words do not sound alike, and you think they do.",
+     "means": "Accents differ, and nobody is wrong.",
+     "next": "Sort by the letters, not by the sound."
+    },
+    {
+     "see": "Cannot find it.",
+     "means": "Nine at once is a lot.",
+     "next": "Take away three and look again."
+    }
+   ]
+  },
+  "which-part-is-odd": {
+   "title": "Which part is odd?",
+   "materials": "Paper. A pencil in two colors, or underline and circle.",
+   "setup": "Write the word large: {word}",
+   "say": "Say it together. Your child underlines the letters that do what they mostly do, and circles the odd part. Answer: {odd}. Ask, \"How could you remember the odd part?\" Your child makes their own trick, a silly way to say it or a little drawing. Then they write it from memory and compare. Last, find another word with a hard part.",
+   "watch": [
+    {
+     "see": "Circles only one spot.",
+     "means": "Your child may see that even an odd word is mostly regular.",
+     "next": "Write the word three times today, in three places."
+    },
+    {
+     "see": "Circles everything.",
+     "means": "The word may feel like a pile of letters.",
+     "next": "Say it slowly, point and ask, \"Which sound is this?\""
+    },
+    {
+     "see": "Makes a funny trick.",
+     "means": "Many people remember by such things.",
+     "next": "Let your child teach it to somebody."
+    },
+    {
+     "see": "Says a letter is heard that you do not hear.",
+     "means": "It may be so in another accent.",
+     "next": "Write down both ways of saying it."
+    }
+   ]
+  },
+  "try-it-three-ways": {
+   "title": "Try it three ways",
+   "materials": "Paper and pencil. A dictionary, or a grown-up with one on a phone.",
+   "setup": "Say the word, and do not show it: {word}.",
+   "say": "Your child writes it in two or three ways that could be right. They put a dot beside the one that looks best and say why. Then look it up. Ask, \"Which part did you have right at once? What other word has the same pattern?\" Then your child gives you a word.",
+   "watch": [
+    {
+     "see": "Writes ways that differ in the hard spot only.",
+     "means": "Your child may know which part is sure.",
+     "next": "Use this trick when writing a story: go on, and look it up later."
+    },
+    {
+     "see": "Writes the same thing three times.",
+     "means": "Your child may be sure, or may see no other way.",
+     "next": "Ask, \"What else can make that sound?\""
+    },
+    {
+     "see": "Puts the dot on the wrong one.",
+     "means": "That is usual while learning.",
+     "next": "Compare letter by letter and keep the right one on a list."
+    },
+    {
+     "see": "Is upset about mistakes.",
+     "means": "Spelling may feel like a test.",
+     "next": "Try a hard word yourself, get it wrong, and look it up."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "twins": "Which word fits? Tap one. Then tap the check mark.",
+  "twins.why": "Two consonants after the vowel keep it short, as in hopping. With one, it says its name, as in hoping.",
+  "name": "Does the vowel before the consonant say its own name, like a in cake? Tap one. Then tap the check mark.",
+  "name.y": "You hear the name of the letter. The e at the end is silent and gives the signal.",
+  "name.v": "The vowel does not say its name. The e is there because English words hardly ever end in v.",
+  "name.o": "The o does not say its name. This is one of a few very common words that break the pattern.",
+  "name.gone": "Gone looks like bone, but the o does not say its name.",
+  "name.one": "One is odd: it even begins with the sound of w.",
+  "name.c": "Two consonants stand before the e. The e shows that c sounds like s.",
+  "name.n": "The vowel does not say its name.",
+  "book.play": "Which spelling is right? Tap one. Then tap the check mark.",
+  "book.play.why": "At the end of a word this sound is mostly written ay. The ai stands inside, as in rain.",
+  "book.rain": "Which spelling is right? Tap one. Then tap the check mark.",
+  "book.rain.why": "Inside a word it is often ai. The ay mostly stands at the end.",
+  "book.boy": "Which spelling is right? Tap one. Then tap the check mark.",
+  "book.boy.why": "At the end of a word this sound is mostly oy. The oi stands inside, as in coin.",
+  "book.coin": "Which spelling is right? Tap one. Then tap the check mark.",
+  "book.coin.why": "Inside a word it is mostly oi. The oy mostly stands at the end.",
+  "book.duck": "Which spelling is right? Tap one. Then tap the check mark.",
+  "book.duck.why": "Right after one short vowel, at the end of a one-beat word, it is mostly ck.",
+  "book.milk": "Which spelling is right? Tap one. Then tap the check mark.",
+  "book.milk.why": "After a consonant such as l there is a plain k.",
+  "book.bake": "Which spelling is right? Tap one. Then tap the check mark.",
+  "book.bake.why": "After a long vowel there is a plain k. Here the e at the end shows the long vowel.",
+  "book.have": "Which spelling is right? Tap one. Then tap the check mark.",
+  "book.have.why": "English words hardly ever end in v. So an e stands behind it, though the vowel is short.",
+  "book.catch": "Which spelling is right? Tap one. Then tap the check mark.",
+  "book.catch.why": "Right after a short vowel it is mostly tch. Much, such, rich and which go without the t.",
+  "book.bridge": "Which spelling is right? Tap one. Then tap the check mark.",
+  "book.bridge.why": "After a short vowel it is dge. English words hardly ever end in j.",
+  "book.huge": "Which spelling is right? Tap one. Then tap the check mark.",
+  "book.huge.why": "After a long vowel it is ge, with no d. English words hardly ever end in j.",
+  "book.glass": "Which spelling is right? Tap one. Then tap the check mark.",
+  "book.glass.why": "Many one-beat words double s, f or l after one vowel: glass, cliff, hill. Bus and gas do not."
+ }
+}

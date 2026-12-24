@@ -1,0 +1,163 @@
+{
+ "title": "Writing a whole sentence",
+ "intro": "Your child is learning to write sentences that tell who or what, and what that does or is. A capital at the start and a mark at the end show a reader where each thought begins and stops.",
+ "errors": {
+  "misses-the-capital": {
+   "means": "Your child may be reading for the meaning and skipping the marks.",
+   "next": "Put a finger on the very first letter."
+  },
+  "misses-the-end-mark": {
+   "means": "Your child may hear the stop in their head and not see that it is gone.",
+   "next": "Put a finger on the very last place."
+  },
+  "piece-looks-whole": {
+   "means": "A capital and a period may make it look done to your child.",
+   "next": "Ask, \"What does it do, or what is it like?\""
+  },
+  "short-means-not-ready": {
+   "means": "Your child may be going by length.",
+   "next": "Ask, \"Who? And what do they do? Are both there?\""
+  },
+  "sees-a-fault-that-is-not-there": {
+   "means": "Your child may expect a trap each time.",
+   "next": "Check three things: the start, the end, and whether somebody does or is something."
+  },
+  "wrong-group": {
+   "means": "The groups may not be clear yet, or it may be a guess.",
+   "next": "Check in this order: first letter, last mark, what happens."
+  },
+  "cuts-inside-a-thought": {
+   "means": "Your child may be going by length or by a feeling for the middle.",
+   "next": "Read each part aloud alone and ask, \"Does it tell something?\""
+  },
+  "taps-another-word": {
+   "means": "Your child may be guessing, or may think that big words need capitals.",
+   "next": "Ask, \"Is it the first word, a name, or I?\""
+  }
+ },
+ "tasks": {
+  "what-does-it-need": {
+   "title": "What does it need?",
+   "about": "This checks whether your child can find what a sentence still needs."
+  },
+  "put-in-the-stop": {
+   "title": "Put in the stop",
+   "about": "This checks whether your child can see where one sentence stops and the next begins."
+  },
+  "which-word-needs-a-capital": {
+   "title": "Which word needs a capital?",
+   "about": "This checks whether your child can find the word that needs a capital."
+  },
+  "say-hold-write": {
+   "title": "Say, hold, write",
+   "materials": "Paper and pencil, or a keyboard.",
+   "setup": "Choose together: {about}.",
+   "say": "Your child says one sentence about it aloud, then says it again and puts up a finger for each word. They write it down. A hard word goes down by its sounds, with a line under it. They read it aloud and touch each word. Then check: capital? End mark? Who, and what happens? Last, look up the underlined words. Ask, \"What was hardest to keep in mind?\"",
+   "watch": [
+    {
+     "see": "Writes all the words.",
+     "means": "Your child may be holding the sentence while writing.",
+     "next": "Try a longer one."
+    },
+    {
+     "see": "Leaves out a word.",
+     "means": "The hand is slower than the thought. This happens to all writers.",
+     "next": "Count fingers and written words."
+    },
+    {
+     "see": "Writes very little, or says a lot and writes nothing.",
+     "means": "The writing itself may be the hard part.",
+     "next": "Your child tells it, you write it, and they check the marks. Or use a keyboard."
+    },
+    {
+     "see": "Goes on and on with and, and, and.",
+     "means": "Many thoughts came at once.",
+     "next": "Find the place for a stop."
+    }
+   ]
+  },
+  "two-into-one": {
+   "title": "Two into one",
+   "materials": "Paper and pencil.",
+   "setup": "Write: {bits}",
+   "say": "Your child makes one sentence that tells it all. They say it aloud first, then write it. One way: {one} Ask, \"Is there another way?\" Write that too. Ask, \"Which one do you like better, and why?\" Then your child writes two short ones for you to join. Any whole sentence that keeps the meaning is right.",
+   "watch": [
+    {
+     "see": "Leaves out the word that came twice.",
+     "means": "Your child may feel how a sentence packs things.",
+     "next": "Try it on two lines of their own writing."
+    },
+    {
+     "see": "Joins with and each time.",
+     "means": "That is right, and there are other ways.",
+     "next": "Offer but, so, because or who."
+    },
+    {
+     "see": "Loses something.",
+     "means": "It is a lot to hold at once.",
+     "next": "Tick off each fact."
+    },
+    {
+     "see": "Likes the short ones better.",
+     "means": "Short can be stronger.",
+     "next": "Ask, \"Where would you use each?\""
+    }
+   ]
+  },
+  "words-for-a-picture": {
+   "title": "Words for a picture",
+   "materials": "The pictures or the thing, strips of paper and a pencil.",
+   "setup": "Take {what}.",
+   "say": "Your child writes one sentence for each, for somebody who was not there. Put it up where others can read it. Somebody reads it aloud. Ask the reader, \"What else would you like to know?\"",
+   "watch": [
+    {
+     "see": "Writes a whole sentence.",
+     "means": "Your child is using it for real readers.",
+     "next": "Ask for one more that tells what came next."
+    },
+    {
+     "see": "Writes only a name or two words.",
+     "means": "That is fine for a label.",
+     "next": "Ask, \"What is happening there?\""
+    },
+    {
+     "see": "Is not sure of a spelling.",
+     "means": "That is usual.",
+     "next": "Write it by sound and look it up before it goes on the wall."
+    }
+   ],
+   "values": {
+    "a drawing child made": "a drawing your child made"
+   }
+  }
+ },
+ "lines": {
+  "need": "What does it still need? Tap one. Then tap the check mark.",
+  "need.c": "The first letter is small. A sentence starts with a capital.",
+  "need.e": "Nothing stands at the end. A period, question mark or exclamation point shows where it stops.",
+  "need.v": "It names somebody or something, but not what they do or are like.",
+  "need.ok": "It has a capital and an end mark. It tells who, and what they do or are.",
+  "cap": "One word needs a capital. Which one? Tap one. Then tap the check mark.",
+  "cap.why": "Capitals go on the first word, on names, days and months, and on the word I.",
+  "cut.c1": "Two sentences ran together. Which way puts them right? Tap one. Then tap the check mark.",
+  "cut.c1.why": "\"The dog barked\" is one thought. \"We ran home\" is the next one.",
+  "cut.c2": "Two sentences ran together. Which way puts them right? Tap one. Then tap the check mark.",
+  "cut.c2.why": "\"My soup is hot\" is one thought. \"I will wait\" is the next one.",
+  "cut.c3": "Two sentences ran together. Which way puts them right? Tap one. Then tap the check mark.",
+  "cut.c3.why": "\"It got dark\" is one thought. \"The owl woke up\" is the next one.",
+  "cut.c4": "Two sentences ran together. Which way puts them right? Tap one. Then tap the check mark.",
+  "cut.c4.why": "\"Lena has a kite\" is one thought. \"It is red\" is the next one.",
+  "cut.c5": "Two sentences ran together. Which way puts them right? Tap one. Then tap the check mark.",
+  "cut.c5.why": "\"The wind blew\" is one thought. \"My hat flew off\" is the next one.",
+  "cut.c6": "Two sentences ran together. Which way puts them right? Tap one. Then tap the check mark.",
+  "cut.c6.why": "\"We were late\" is one thought. \"The bus had left\" is the next one.",
+  "cut.c7": "Two sentences ran together. Which way puts them right? Tap one. Then tap the check mark.",
+  "cut.c7.why": "\"Sam fell\" is one thought. \"He hurt his knee\" is the next one.",
+  "cut.c8": "Two sentences ran together. Which way puts them right? Tap one. Then tap the check mark.",
+  "cut.c8.why": "\"The baby slept\" is one thought. \"Nobody spoke\" is the next one.",
+  "cut.c9": "Two sentences ran together. Which way puts them right? Tap one. Then tap the check mark.",
+  "cut.c9.why": "\"My boots leak\" is one thought. \"I need new ones\" is the next one.",
+  "cut.c10": "Two sentences ran together. Which way puts them right? Tap one. Then tap the check mark.",
+  "cut.c10.why": "\"The door opened\" is one thought. \"A goat came in\" is the next one."
+ }
+}

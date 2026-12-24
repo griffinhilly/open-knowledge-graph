@@ -64,7 +64,7 @@ Small objects are a choking risk for a child under 3 or one who mouths things. U
   type: multiple-choice
   options:
     - "Because 10 is the largest number students know at this stage"
-    - "Because ten and a number from 1 to 9 is easy to name: 10 and 3 more is 13"
+    - "Because 10 and some more is easy to name, like 10 + 3 = 13"
     - "Because 10 is always the middle of any addition problem"
     - "Because 10 is even, making it easier to split"
   answer: 1

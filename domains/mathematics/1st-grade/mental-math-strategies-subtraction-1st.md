@@ -66,7 +66,7 @@ Small objects are a choking risk for a child under 3 or one who mouths things. U
   options:
     - "Counting back from 15 one step at a time"
     - "Thinking addition — asking '8 + what = 15?'"
-    - "Decomposing 8 into 5 + 3 to subtract in two easier steps"
+    - "Splitting 8 into 5 + 3 to take away in two steps"
     - "Using a related multiplication fact"
   answer: 2
   explanation: "The student broke 8 into 5 + 3 and subtracted in two steps — first landing on 10, then subtracting the remaining 3. This is decomposition: splitting a harder subtraction into two easier ones. Counting back (A) would involve going back 8 steps one at a time. Thinking addition (B) would mean asking '8 + 7 = 15, so the answer is 7' — valid but a different approach."

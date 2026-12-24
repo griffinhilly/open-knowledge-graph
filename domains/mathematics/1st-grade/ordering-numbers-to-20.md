@@ -67,7 +67,7 @@ If your child is stuck, count aloud from one together, slowly. Your child takes 
   type: multiple-choice
   options:
     - "Yes, no number has more digits than 20"
-    - "No, 20 comes last only if it is the greatest number in the list; in 13, 20, 45 it does not"
+    - "No, in 13, 20, 45 it is not last"
     - "No, 20 comes first because it starts with 2"
     - "Yes, 20 is the greatest number there is"
   answer: 1

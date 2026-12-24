@@ -48,7 +48,7 @@ If you are stuck, write the first ten numbers of the table under one another. Lo
   type: multiple-choice
   options:
     - "47 is a multiple of 9 because 11 is close to 9"
-    - "47 is not a multiple of 9 because 11 does not equal 9 or a multiple of 9"
+    - "47 is not a multiple of 9 because 11 is not one"
     - "She needs to check if 47 ends in 7 before deciding"
     - "The digit-sum pattern only works for numbers less than 40"
   answer: 1

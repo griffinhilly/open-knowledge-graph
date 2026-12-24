@@ -61,7 +61,7 @@ Crayon bits and marker caps are a choking risk for a child under 3 or one who mo
   type: multiple-choice
   options:
     - "To make the graph look more colorful and interesting"
-    - "To tell the reader what each symbol stands for so they can calculate the correct amounts"
+    - "To tell what each symbol stands for"
     - "To show which category got the most votes"
     - "To label each row with its category name"
   answer: 1

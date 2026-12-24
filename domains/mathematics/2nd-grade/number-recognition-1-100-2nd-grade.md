@@ -47,7 +47,7 @@ If your child is stuck, cover the right digit and say the tens: forty. Uncover i
   options:
     - "Nothing — 47 and 74 are close in value because they share the same digits"
     - "The digits are the same so the numbers are the same; they just look different"
-    - "The position of each digit changes its value: in 47 the 4 means 4 tens (40), but in 74 the 4 means only 4 ones (4)"
+    - "A digit's place sets its value: the 4 is 40 in 47 but only 4 in 74"
     - "47 and 74 are different only because of how they are written, not because of their actual values"
   answer: 2
   explanation: "Position is everything in our number system. In 47, the 4 is in the tens place, meaning 4 × 10 = 40. In 74, the 4 is in the ones place, meaning just 4. So 47 = 40 + 7 and 74 = 70 + 4 — completely different values separated by 27. The misconception that the same digits make a 'similar' number ignores that place value, not the digit alone, determines what a numeral represents."

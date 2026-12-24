@@ -61,7 +61,7 @@ If you are stuck, draw rows of dots and turn the paper.
   type: multiple-choice
   options:
     - "No — the problem says 5 shelves with 8 books each, so only 5 × 8 is valid"
-    - "Yes — the commutative property guarantees the product is the same regardless of order"
+    - "Yes — changing the order of the factors gives the same product"
     - "No — 8 × 5 means 8 shelves with 5 books, which is a different total"
     - "Only if the student explains why the order was switched"
   answer: 1

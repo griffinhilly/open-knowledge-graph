@@ -68,7 +68,7 @@ Paper hands are not for a child who mouths things. You do the cutting and keep t
   type: multiple-choice
   options:
     - "Because the minute hand is pointing down instead of up"
-    - "Because 30 minutes is exactly half of one full hour, and that half-hour has elapsed since 7 o'clock"
+    - "Because half an hour has gone by since 7 o'clock"
     - "Because the hour hand is closer to 7 than to 8"
     - "Because the short hand points straight at the 7"
   answer: 1

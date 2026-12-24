@@ -1,0 +1,464 @@
+{
+ "topic": "musical-phrases",
+ "understand": {
+  "what": "a phrase is a small piece of a tune that sounds like one thought; you could sing it in one breath or so",
+  "end": "phrases often end with a long note, a rest, or a note that sounds like home",
+  "pair": "often two belong together: the first sounds open, like a question; the second closes, like an answer",
+  "size": "phrases can be short or long; many are equally long",
+  "line": "in songs a phrase is often one line of the words, but not always",
+  "fuzzy": "even musicians do not always agree where one ends"
+ },
+ "can": {
+  "breath": {
+   "claim": "recognize",
+   "does": "chooses breathing places that fit the phrase"
+  },
+  "compare": {
+   "claim": "recognize",
+   "does": "tells whether the second phrase is the same, has a new end, or is new"
+  },
+  "arch": {
+   "claim": "transfer",
+   "does": "follows phrases in music without words"
+  },
+  "answer": {
+   "claim": "produce",
+   "does": "closes an open phrase"
+  }
+ },
+ "errors": {
+  "breaks-inside-a-thought": {
+   "looks": "takes a breath in the middle of a phrase",
+   "suggests": "may breathe when the air is gone",
+   "next": "sing both ways: which one sounds torn?"
+  },
+  "hears-only-the-start": {
+   "looks": "says the same, though the end is new",
+   "suggests": "the beginning is what we notice first",
+   "next": "compare the last two numbers"
+  },
+  "hears-only-the-end": {
+   "looks": "says all new, though the start comes back",
+   "suggests": "may listen to the last notes",
+   "next": "compare the first two numbers"
+  },
+  "expects-a-change": {
+   "looks": "finds a difference where there is none",
+   "suggests": "may expect a trick",
+   "next": "point along both rows at the same time"
+  },
+  "every-pair-is-an-answer": {
+   "looks": "says the start comes back, though it is new",
+   "suggests": "two phrases side by side feel like a pair",
+   "next": "compare the first two numbers"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "the groups may not be clear yet, or it is a guess",
+   "next": "put one row right under the other and compare number by number"
+  }
+ },
+ "tasks": [
+  {
+   "id": "where-to-breathe",
+   "can": "breath",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "askAbout",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "breath",
+    "items": [
+     {
+      "id": "tw",
+      "a": "Twinkle twinkle little star / how I wonder what you are",
+      "no": {
+       "Twinkle twinkle little / star how I wonder what you are": "breaks-inside-a-thought",
+       "Twinkle / twinkle little star how I wonder / what you are": "breaks-inside-a-thought"
+      }
+     },
+     {
+      "id": "hi",
+      "a": "Hickory dickory dock / the mouse ran up the clock",
+      "no": {
+       "Hickory dickory dock the mouse / ran up the clock": "breaks-inside-a-thought",
+       "Hickory / dickory dock the mouse ran up the / clock": "breaks-inside-a-thought"
+      }
+     },
+     {
+      "id": "hu",
+      "a": "Humpty Dumpty sat on a wall / Humpty Dumpty had a great fall",
+      "no": {
+       "Humpty Dumpty sat / on a wall Humpty Dumpty had a great fall": "breaks-inside-a-thought",
+       "Humpty Dumpty sat on a / wall Humpty Dumpty had a great / fall": "breaks-inside-a-thought"
+      }
+     },
+     {
+      "id": "bl",
+      "a": "Three blind mice / see how they run",
+      "no": {
+       "Three blind / mice see how they run": "breaks-inside-a-thought",
+       "Three blind mice see / how they run": "breaks-inside-a-thought"
+      }
+     },
+     {
+      "id": "ja",
+      "a": "Jack and Jill went up the hill / to fetch a pail of water",
+      "no": {
+       "Jack and Jill went up / the hill to fetch a pail of water": "breaks-inside-a-thought",
+       "Jack and Jill went up the hill to fetch / a pail of water": "breaks-inside-a-thought"
+      }
+     },
+     {
+      "id": "hc",
+      "a": "One a penny two a penny / hot cross buns",
+      "no": {
+       "One a penny two a / penny hot cross buns": "breaks-inside-a-thought",
+       "One a / penny two a penny hot cross / buns": "breaks-inside-a-thought"
+      }
+     },
+     {
+      "id": "di",
+      "a": "Hey diddle diddle / the cat and the fiddle",
+      "no": {
+       "Hey diddle diddle the cat / and the fiddle": "breaks-inside-a-thought",
+       "Hey / diddle diddle the cat and the / fiddle": "breaks-inside-a-thought"
+      }
+     },
+     {
+      "id": "bb",
+      "a": "Little Boy Blue / come blow your horn",
+      "no": {
+       "Little Boy Blue come / blow your horn": "breaks-inside-a-thought",
+       "Little Boy / Blue come blow your horn": "breaks-inside-a-thought"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-second-phrase",
+   "can": "compare",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "ask": "second",
+    "groups": {
+     "s": "it is the same",
+     "h": "same start, new end",
+     "n": "it is all new"
+    },
+    "items": [
+     {
+      "t": "3 4 5 3 / 3 4 5 3",
+      "g": "s",
+      "e": {
+       "h": "expects-a-change",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "3 4 5 3 / 3 4 5 1",
+      "g": "h",
+      "e": {
+       "s": "hears-only-the-start",
+       "n": "hears-only-the-end"
+      }
+     },
+     {
+      "t": "3 4 5 3 / 6 6 5 2",
+      "g": "n",
+      "e": {
+       "s": "wrong-group",
+       "h": "every-pair-is-an-answer"
+      }
+     },
+     {
+      "t": "1 2 3 2 / 1 2 3 2",
+      "g": "s",
+      "e": {
+       "h": "expects-a-change",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "1 2 3 2 / 1 2 3 1",
+      "g": "h",
+      "e": {
+       "s": "hears-only-the-start",
+       "n": "hears-only-the-end"
+      }
+     },
+     {
+      "t": "1 2 3 2 / 5 4 4 3",
+      "g": "n",
+      "e": {
+       "s": "wrong-group",
+       "h": "every-pair-is-an-answer"
+      }
+     },
+     {
+      "t": "5 5 6 5 / 5 5 6 5",
+      "g": "s",
+      "e": {
+       "h": "expects-a-change",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "5 5 6 5 / 5 5 3 1",
+      "g": "h",
+      "e": {
+       "s": "hears-only-the-start",
+       "n": "hears-only-the-end"
+      }
+     },
+     {
+      "t": "5 5 6 5 / 2 3 2 1",
+      "g": "n",
+      "e": {
+       "s": "wrong-group",
+       "h": "every-pair-is-an-answer"
+      }
+     },
+     {
+      "t": "1 3 5 5 / 1 3 5 5",
+      "g": "s",
+      "e": {
+       "h": "expects-a-change",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "1 3 5 5 / 1 3 2 1",
+      "g": "h",
+      "e": {
+       "s": "hears-only-the-start",
+       "n": "hears-only-the-end"
+      }
+     },
+     {
+      "t": "1 3 5 5 / 6 5 4 4",
+      "g": "n",
+      "e": {
+       "s": "wrong-group",
+       "h": "every-pair-is-an-answer"
+      }
+     },
+     {
+      "t": "5 4 3 2 / 5 4 3 2",
+      "g": "s",
+      "e": {
+       "h": "expects-a-change",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "5 4 3 2 / 5 4 2 1",
+      "g": "h",
+      "e": {
+       "s": "hears-only-the-start",
+       "n": "hears-only-the-end"
+      }
+     },
+     {
+      "t": "5 4 3 2 / 1 1 3 3",
+      "g": "n",
+      "e": {
+       "s": "wrong-group",
+       "h": "every-pair-is-an-answer"
+      }
+     },
+     {
+      "t": "2 2 3 4 / 2 2 3 4",
+      "g": "s",
+      "e": {
+       "h": "expects-a-change",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "2 2 3 4 / 2 2 1 1",
+      "g": "h",
+      "e": {
+       "s": "hears-only-the-start",
+       "n": "hears-only-the-end"
+      }
+     },
+     {
+      "t": "2 2 3 4 / 6 5 6 3",
+      "g": "n",
+      "e": {
+       "s": "wrong-group",
+       "h": "every-pair-is-an-answer"
+      }
+     },
+     {
+      "t": "6 5 4 5 / 6 5 4 5",
+      "g": "s",
+      "e": {
+       "h": "expects-a-change",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "6 5 4 5 / 6 5 3 1",
+      "g": "h",
+      "e": {
+       "s": "hears-only-the-start",
+       "n": "hears-only-the-end"
+      }
+     },
+     {
+      "t": "6 5 4 5 / 2 1 2 3",
+      "g": "n",
+      "e": {
+       "s": "wrong-group",
+       "h": "every-pair-is-an-answer"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "arches-in-the-air",
+   "can": "arch",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "music": [
+      "a slow tune on a flute or violin",
+      "a song with words in a language you do not know",
+      "a tune for piano",
+      "a song you know well, hummed with no words"
+     ]
+    }
+   },
+   "materials": "music from a radio, phone or library, or your voices | paper and pencil",
+   "setup": "choose {music}",
+   "ask": "listen once | second time: one hand draws an arch in the air, like a rainbow, as long as one thought lasts | when a new thought begins, a new arch | both of you do it, without looking at each other | third time: draw the arches on paper | compare: how many? all equally long? | ask: what told you that it was over: a long note, a rest, a breath, a note like home? | different numbers can both make sense",
+   "watch": [
+    {
+     "see": "your arches differ",
+     "means": "usual, for musicians too",
+     "next": "listen to that place again and say what each of you heard"
+    },
+    {
+     "see": "draws an arch for each note",
+     "means": "may follow single notes",
+     "next": "hum along and make a new arch only when you breathe"
+    },
+    {
+     "see": "draws one arch for it all",
+     "means": "heard one long line",
+     "next": "play only the first half minute"
+    },
+    {
+     "see": "names the long note or the rest",
+     "means": "uses a good sign",
+     "next": "find a phrase that ends without one"
+    }
+   ],
+   "safety": "sing, do not shout; nothing loud close to an ear; music at a volume you can talk over"
+  },
+  {
+   "id": "ask-and-answer-with-tunes",
+   "can": "answer",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "open": "1 2 3 2",
+      "close": "1 2 3 1"
+     },
+     {
+      "open": "3 4 5 5",
+      "close": "5 4 2 1"
+     },
+     {
+      "open": "1 1 3 5",
+      "close": "4 3 2 1"
+     },
+     {
+      "open": "5 3 4 2",
+      "close": "3 2 2 1"
+     }
+    ]
+   },
+   "materials": "voices, or an instrument with notes in a row",
+   "setup": "the numbers are rungs: 1 is a low note and home, each number up is the next note | practice this open phrase: {open} | exact notes do not matter; it must not end at home",
+   "ask": "you hum it on la: does it sound finished? | child hums an answer that comes home | one of many: {close} | swap: child asks, you answer | then answer in a way that does not come home: what does it feel like? | ask: which one was the end of the talk?",
+   "watch": [
+    {
+     "see": "the answer ends on your lowest note",
+     "means": "may feel where home is",
+     "next": "let the answer begin as the question did and change only the end"
+    },
+    {
+     "see": "repeats your phrase",
+     "means": "an echo, a good start",
+     "next": "say: same start, new end"
+    },
+    {
+     "see": "goes on and on",
+     "means": "has not found home yet",
+     "next": "give the last note softly, let child slide to it"
+    },
+    {
+     "see": "would rather not sing",
+     "means": "fine",
+     "next": "play it, or do it with speaking voices: up at the end, down at the end"
+    }
+   ],
+   "safety": "sing, do not shout; nothing loud close to an ear; music at a volume you can talk over"
+  }
+ ],
+ "left_out": {
+  "how many bars a phrase has": "often four, not always; needs written music",
+  "one right number of phrases": "listeners differ",
+  "long breaths as a contest": "not safe and not the point"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Phrase_(music)",
+  "https://en.wikipedia.org/wiki/Three_Blind_Mice",
+  "https://en.wikipedia.org/wiki/Twinkle,_Twinkle,_Little_Star"
+ ],
+ "lines": {
+  "second": "two short phrases, written in numbers: what about the second one?",
+  "second.s": "all four numbers are the same",
+  "second.h": "it starts in the same way and ends in another; such a pair often sounds like question and answer",
+  "second.n": "it starts and ends in another way",
+  "breath.tw": "you sing this and the line / is a breath: which one fits best?",
+  "breath.tw.why": "both halves end on a long note",
+  "breath.hi": "you sing this and the line / is a breath: which one fits best?",
+  "breath.hi.why": "the rhyme words dock and clock close the two halves",
+  "breath.hu": "you sing this and the line / is a breath: which one fits best?",
+  "breath.hu.why": "wall and fall close the two halves",
+  "breath.bl": "you sing this and the line / is a breath: which one fits best?",
+  "breath.bl.why": "the tune rests on mice and on run",
+  "breath.ja": "you sing this and the line / is a breath: which one fits best?",
+  "breath.ja.why": "the first thought ends with hill",
+  "breath.hc": "you sing this and the line / is a breath: which one fits best?",
+  "breath.hc.why": "the last three words are a small phrase of their own",
+  "breath.di": "you sing this and the line / is a breath: which one fits best?",
+  "breath.di.why": "diddle and fiddle close the two halves",
+  "breath.bb": "you sing this and the line / is a breath: which one fits best?",
+  "breath.bb.why": "first the call to him, then what he should do"
+ }
+}

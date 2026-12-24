@@ -53,7 +53,7 @@ Stuck because it is not solved? Say so. Some stories end with the problem still 
 ```yaml
 - question: "What is a **problem** in a story?"
   type: multiple-choice
-  options: ["The place where the story happens", "Something that stands in the way of what a character wants", "The first thing a character tries", "The way the story ends"]
+  options: ["The place where the story happens", "What gets in a character's way", "The first thing a character tries", "The way the story ends"]
   answer: 1
   explanation: "Somebody wants something and something is in the way. Place, tries and ending are other parts of the story."
 
@@ -64,7 +64,7 @@ Stuck because it is not solved? Say so. Some stories end with the problem still 
 
 - question: "What is a **solution**?"
   type: multiple-choice
-  options: ["Everything the characters try", "How the problem is ended or settled", "The lesson of the story", "The trouble at the start"]
+  options: ["Everything the characters try", "How the problem gets settled", "The lesson of the story", "The trouble at the start"]
   answer: 1
   explanation: "A try may fail. The solution is what ends the problem or settles it."
 

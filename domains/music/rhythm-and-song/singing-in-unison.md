@@ -74,7 +74,7 @@ If you are stuck because it is too high, begin lower. The tune stays the same.
   type: multiple-choice
   options:
     - "To move his lips without a sound"
-    - "To stand near a singer he can hear well"
+    - "To stand by someone he can hear"
     - "To sing as loudly as he can"
     - "To wait until his voice is older"
   answer: 1

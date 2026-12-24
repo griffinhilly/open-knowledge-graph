@@ -51,7 +51,7 @@ Smooth counting comes from short, frequent practice. Do not race or use timers. 
   type: multiple-choice
   options:
     - "Yes — fluency just means being able to get the right answer"
-    - "No — fluency means the pattern is fast and automatic, not just correct with effort"
+    - "No — fluency means quick and easy, not just correct"
     - "Yes — as long as the answers are correct, speed does not matter"
     - "No — the student should be counting by 5s instead"
   answer: 1
@@ -62,7 +62,7 @@ Smooth counting comes from short, frequent practice. Do not race or use timers. 
   options:
     - "The ones digit — it changes to a new number each time"
     - "The hundreds digit — it increases by 1 each step"
-    - "The tens digit — it increases by 1 while the ones digit stays at 0"
+    - "The tens digit — it goes up by 1 each step"
     - "Both digits change in equal amounts"
   answer: 2
   explanation: "After 90 comes 100: ten tens make one hundred, so a new digit appears. From 10 to 90, only the tens digit changes, from 1 to 9, and the ones digit stays 0. This is because skip counting by 10 means adding one ten — you are not adding any ones, so the ones digit never changes. This is the place value pattern that makes the sequence so predictable."

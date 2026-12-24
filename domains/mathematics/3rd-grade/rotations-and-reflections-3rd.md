@@ -45,7 +45,7 @@ If you are stuck, cut out a big F with blunt scissors, sitting down, and do ever
   type: multiple-choice
   options:
     - "b — unchanged, because folding preserves the shape"
-    - "d — a mirror image where the bump faces the other direction"
+    - "d — a mirror image with the bump on the other side"
     - "q — the letter rotated 180°"
     - "p — the letter both flipped and rotated"
   answer: 1

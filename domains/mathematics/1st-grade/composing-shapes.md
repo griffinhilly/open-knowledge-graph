@@ -59,7 +59,7 @@ With pattern blocks, if you have them, fill a hexagon with 2 trapezoids, 3 rhomb
   type: multiple-choice
   options:
     - "She is correct; splitting a square always produces two smaller squares"
-    - "She is wrong; a square can be decomposed into two triangles, two rectangles, or other combinations"
+    - "She is wrong; it can be split into two triangles or two rectangles"
     - "She is wrong; a square can only be split into four smaller squares"
     - "She is correct, but only when using a diagonal cut"
   answer: 1

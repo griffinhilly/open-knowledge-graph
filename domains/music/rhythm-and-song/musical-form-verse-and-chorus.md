@@ -22,55 +22,89 @@ status: draft
 # Musical Form: Verse and Chorus
 
 ## Core Idea
-Most songs have a structure built from verses and choruses. The verse tells the story and changes its words each time, while the chorus stays the same and is usually the most memorable part. This pattern of same and different sections gives songs their shape.
+Many songs have verses and a chorus. In a verse the tune comes back, the words are new, and they tell the story. In a chorus, tune and words come back the same. Some songs have only verses, and others work in another way.
 
 ## How It's Best Learned
-Listen to a familiar pop or folk song and identify when the verse happens and when the chorus comes back. Write V for verse and C for chorus on cards and hold up the right card as the song plays. Discuss what makes the chorus recognizable, like a repeated melody or familiar words.
+1. Choose a song you know well. A grown-up checks the words first.
+2. Listen or sing. Which part comes back with the same words? That is the chorus.
+3. Which tune comes back with new words? That is the verse.
+4. Hold up V or C as the song goes. Lay the letters in a row, such as V C V C.
+5. Try a second song. Is the plan the same?
+6. Write a new verse to an old tune.
+7. Leave the chorus out and hear what is missing.
+
+Sing, and do not shout. Keep anything loud away from ears, and keep music at a volume you can talk over.
+
+Stuck? Wait. You can only be sure when a part has come twice.
 
 ## Common Misconceptions
-- Thinking every song has a verse and chorus; some songs use different structures entirely.
-- Confusing the verse with the chorus; the chorus repeats the same words each time while verse lyrics change.
-- Believing the chorus is always louder than the verse; it is often more memorable, but not necessarily louder.
+- You go by the loudest part. Ask what comes back.
+- You think the first part must be the verse. Some songs open with the chorus.
+- You think a verse is new all through. Mostly the tune comes back, and only the words are new.
+- You think each song has a chorus. Some songs are all verses.
+- You think a part that comes only once is a mistake. Many songs have one, often called the bridge.
 
 ## Questions
 
 ```yaml
-- question: What is the verse of a song?
+- question: "A part of a song comes back with the same tune and new words. What is it most likely?"
   type: multiple-choice
   options:
-  - The loud part
-  - The section where the melody and words usually stay the same
-  - The section where the melody and words change, usually telling a story
-  - The ending of the song
-  answer: 2
-  explanation: Verses are sections that change.
-
-- question: The chorus repeats with the same words and melody each time.
-  type: true-false
-  answer: true
-  explanation: Yes!
-
-- question: Why do songs use verses and choruses?
-  type: multiple-choice
-  options:
-  - To make songs longer
-  - To create variety and structure with verses telling a story and a chorus giving the main idea
-  - Because all songs are required to
-  - To confuse the listener
+  - "the chorus"
+  - "a verse"
+  - "the ending"
+  - "a round"
   answer: 1
-  explanation: Structure gives songs variety.
+  explanation: "A verse keeps its tune and carries the story on. The chorus keeps its words too."
 
-- question: A song can have a chorus without verses.
+- question: "You can tell the chorus because it is always the loudest part."
+  type: true-false
+  answer: false
+  explanation: "Many choruses are strong, but some are quiet. The sign is that the same words and tune come back."
+
+- question: "At a campfire nobody knows the song. After the second time they all join in at one part. Which one, and why?"
+  type: multiple-choice
+  options:
+  - "the verse; it is slower"
+  - "the chorus; its words come back"
+  - "the first line; it comes first"
+  - "the last verse; it is sad"
+  answer: 1
+  explanation: "They have heard its words before. Each verse brings new ones."
+
+- question: "A song can have verses and no chorus."
   type: true-false
   answer: true
-  explanation: Some songs just repeat the chorus.
+  explanation: "Many old songs tell a story in verse after verse, all to one tune."
 
-- question: Name a song and describe its verse-chorus structure.
+- question: "Choose a song you know. Write its plan with V for verse and C for chorus. How did you know which was which?"
   type: short-answer
-  answer: Verses tell a story and the chorus sums up the main emotion.
-  explanation: A good answer shows understanding.
+  answer: "For example V C V C C. The chorus came back with the same words, and the verses had new words to the same tune."
+  explanation: "Any plan counts that goes by what comes back. Put a question mark for a part that comes only once."
 ```
 
 ## Explainer
 
-Most popular songs use verses and choruses. The verse is where the story happens. The chorus is the repeated part. This structure makes songs easier to learn and remember.
+Here is a made-up song.
+
+Verse 1: The cat went out at half past two, and came back in with one wet shoe.
+
+Chorus: Rain on the window, rain on the door, rain on the boots that we left on the floor.
+
+Verse 2: The dog went out at half past three, and came back in with a branch of a tree.
+
+Then comes the chorus again.
+
+Look at what comes back. In the **chorus**, both words and tune return. In the **verse**, only the tune returns. The verse carries the story on. The chorus comes home.
+
+You can write the plan in letters: V C V C.
+
+Why is this good? Everybody can join in the chorus. The verses keep you curious.
+
+There are other plans too. A song can start with the chorus. It can have two verses before the chorus. It can have a new part that comes once, often called a bridge. Some songs have only verses.
+
+How can you find out? Listen until a part comes back. Do not go by how loud it is.
+
+Other kinds of music have quite different plans.
+
+Now you can write a third verse. What did the goat bring in?

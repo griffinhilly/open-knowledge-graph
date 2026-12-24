@@ -54,7 +54,7 @@ If your child is stuck, write 10 under each whole picture and 5 under the half, 
   options:
     - "3 students — there are 3 stars"
     - "8 students — add 3 and 5"
-    - "15 students — multiply 3 stars × 5 students each"
+    - "15 students — 3 groups of 5"
     - "2 students — subtract 5 minus 3"
   answer: 2
   explanation: "In a scaled picture graph, each symbol represents the scale value, not 1. So 3 stars × 5 students per star = 15 students. Reading each star as '1 student' is an easy slip to make — it ignores  the key entirely and treats the graph like a one-to-one picture graph."

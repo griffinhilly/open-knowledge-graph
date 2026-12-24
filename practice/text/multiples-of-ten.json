@@ -1,0 +1,131 @@
+{
+ "title": "Multiplying tens and hundreds",
+ "intro": "Your child is learning that 30 × 40 is 3 tens × 4 tens, which is 12 hundreds, because ten tens make a hundred. Times 10 moves every digit one place to the left.",
+ "errors": {
+  "adds-instead": {
+   "means": "Your child may not be looking at the sign.",
+   "next": "Ask, \"Is that 6 fifties?\""
+  },
+  "one-group-off": {
+   "means": "Your child may lose track of the groups while counting on.",
+   "next": "Write the total so far after each group, then count the groups."
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may count the zeros of one number only, or forget a zero that belongs to the product, as in 5 × 8 = 40.",
+   "next": "Say it in tens: 5 tens × 8 tens are 40 hundreds."
+  },
+  "counts-no-zeros": {
+   "means": "Your child may be looking at the first digits only.",
+   "next": "Say how many tens are in each number, then multiply."
+  },
+  "goes-by-the-look": {
+   "means": "Your child may not see that the ten can go with either number.",
+   "next": "Write 6 × 70 as 6 × 7 × 10, and 60 × 7 as 6 × 10 × 7."
+  }
+ },
+ "tasks": {
+  "times-tens": {
+   "title": "Times tens",
+   "about": "This checks whether your child can type a one-digit number times tens."
+  },
+  "zeros-in-both": {
+   "title": "Zeros in both",
+   "about": "This checks whether your child can find the product of two numbers with zeros."
+  },
+  "is-it-the-same": {
+   "title": "Is it the same?",
+   "about": "This checks whether your child can see that two products are the same without working them out."
+  },
+  "blocks-of-a-hundred": {
+   "title": "Blocks of a hundred",
+   "materials": "Squared paper and a pencil.",
+   "setup": "Draw a rectangle {a} squares high and {b} squares wide. Say, \"Each square stands for a block of 10 by 10 chairs.\"",
+   "say": "Ask, \"How many chairs are in one block? How many blocks? How many chairs?\" Then ask, \"How many rows of chairs is that, and how many chairs in a row? Write it with ×.\" Ask, \"So why does {x} × {y} end in two zeros more than {a} × {b}?\" Answer: 100 in one block, {k} blocks and {t} chairs, in {x} rows of {y}. Each block is ten tens.",
+   "watch": [
+    {
+     "see": "Says that tens times tens make hundreds.",
+     "means": "Your child may see where the zeros come from.",
+     "next": "Ask, \"What would 100 by 10 chairs be?\""
+    },
+    {
+     "see": "Says {bad}.",
+     "means": "Your child may count the ten in one number only.",
+     "next": "Ask, \"How many chairs are in just one block?\""
+    },
+    {
+     "see": "Counts the zeros and gets {t}, but has no reason.",
+     "means": "The short way works, and the drawing gives the reason.",
+     "next": "Ask, \"Where are the hundreds in the drawing?\""
+    },
+    {
+     "see": "Is puzzled that one square stands for 100.",
+     "means": "That is a big step.",
+     "next": "Draw one block of 10 by 10 dots by itself."
+    }
+   ]
+  },
+  "just-write-a-zero": {
+   "title": "Just write a zero?",
+   "materials": "Paper and a pencil.",
+   "setup": "Write 10 × {x} = {w}. The story is {s}.",
+   "say": "\"Someone wrote a 0 at the end to multiply by 10. Does it fit the story?\" Then ask, \"What does times 10 do to each digit?\" Answer: {ok}. It is {r}, and {y}.",
+   "watch": [
+    {
+     "see": "Uses the story to see whether the answer makes sense.",
+     "means": "Your child may check a rule against what it means.",
+     "next": "Ask, \"When is it safe to write a 0 at the end?\""
+    },
+    {
+     "see": "Says that the rule always works.",
+     "means": "It does for whole numbers.",
+     "next": "Take 10 half apples and ask, \"How many whole ones?\""
+    },
+    {
+     "see": "Says that the rule never works.",
+     "means": "Your child may be too careful.",
+     "next": "Try it with 10 boxes of 6."
+    },
+    {
+     "see": "Has not met numbers with a point.",
+     "means": "That is fine.",
+     "next": "Use money: ten times $0.50 is $5.00, but $0.500 is still 50 cents. Or take a version with whole numbers."
+    }
+   ]
+  },
+  "how-many-in-a-book": {
+   "title": "How many in a book?",
+   "materials": "A book or a sheet of squared paper, and paper and a pencil.",
+   "setup": "Choose a book or sheet together.",
+   "say": "\"About how many {q}? Guess first and write it down.\" Then say, \"Count the {one} and the {two}. Round both so that you can multiply in your head.\" Ask, \"Did each number go up or down when you rounded? Can you tell whether the real answer is larger or smaller?\" Both up means it is smaller. Both down means it is larger. With one up and one down, one cannot tell that way. Answer: {one} × {two}. For example, {ex}.",
+   "watch": [
+    {
+     "see": "Rounds both, multiplies and tells whether it is too high or too low, or says that one cannot tell when one went up and one down.",
+     "means": "Your child may be using zeros with sense.",
+     "next": "Ask, \"How would you get closer?\""
+    },
+    {
+     "see": "Has one zero too many or too few.",
+     "means": "This is the most common slip.",
+     "next": "Do it in two steps: first times the tens digit, then times 10."
+    },
+    {
+     "see": "Wants to count them all.",
+     "means": "That takes too long, and is not needed for \"about.\"",
+     "next": "Ask, \"How many are in ten rows, lines or pages?\""
+    },
+    {
+     "see": "Makes a guess that is far away.",
+     "means": "That is normal. Large numbers are hard to feel.",
+     "next": "Keep the guess and try another book."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "product": "Which is the right answer? Tap one. Then tap the check mark.",
+  "product.why": "Say each number in ones, tens or hundreds. Ten tens are a hundred, and ten hundreds are a thousand.",
+  "trade": "Do both have the same answer? Try to see it without working it out. Tap one. Then tap the check mark.",
+  "trade.same": "The ones, tens and hundreds only moved from one number to the other.",
+  "trade.other": "One side has more tens in it than the other."
+ }
+}

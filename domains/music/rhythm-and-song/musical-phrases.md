@@ -25,31 +25,44 @@ status: draft
 A musical phrase is like a sentence in language: it is a complete musical thought that feels like it has a beginning, middle, and end. Phrases often end with a moment where the music breathes or pauses before the next phrase begins. Songs are built from phrases strung together, just as paragraphs are built from sentences.
 
 ## How It's Best Learned
-Sing a song and raise a hand at the end of each phrase, where you would naturally take a breath. Compare the length of different phrases in the same song. Try singing a phrase and then answering it with a contrasting phrase to feel the question-and-answer quality.
+1. Sing a song you know and notice where you breathe.
+2. Try a breath in a silly place: "Twinkle, twinkle, little / star". Hear how it tears.
+3. Draw an arch in the air for each phrase.
+4. Find the sign of the end: a long note, a rest or a note like home.
+5. Hum an open phrase and let a friend close it.
+6. Try music with no words.
+
+Breathe whenever you need to. It is no contest. Sing, and do not shout. Keep anything loud away from ears, and keep music at a volume you can talk over.
+
+You and a friend may hear different ends, and both can make sense.
+
+Stuck? Hum along and make a new arch when you want to breathe.
 
 ## Common Misconceptions
-- Thinking phrases are always the same length; phrases can be different lengths even within the same piece.
-- Confusing phrases with measures or bars; a phrase usually spans several measures.
-- Believing phrase endings are always obvious; recognizing phrases takes practice and improves with experience.
+- You think each note is a phrase. A phrase is a whole small thought.
+- You breathe when the air is gone. Plan the breath for the end of the phrase.
+- You think all phrases are equally long. Many are, but not all.
+- You think a phrase is always one line of the words. It mostly is, but not always.
+- You think there is one right answer. Even musicians disagree about some.
 
 ## Questions
 
 ```yaml
-- question: "What is a musical phrase most similar to?"
+- question: "You sing: Twinkle, twinkle, little star, how I wonder what you are. Where does a breath fit best?"
   type: multiple-choice
-  options: ["A single note", "A sentence in language", "An entire book", "A musical instrument"]
-  answer: 1
-  explanation: "A musical phrase is like a sentence: it is a complete musical thought with a beginning, middle, and end, just as a sentence expresses a complete idea."
+  options: ["after star", "after little", "after how", "after what"]
+  answer: 0
+  explanation: "Star is a long note and closes the first phrase. The other places tear a thought apart."
 
 - question: "All musical phrases in a song are the same length."
   type: true-false
   answer: false
   explanation: "Phrases can be different lengths even within the same piece. Some phrases are longer and some are shorter, just like sentences in a paragraph."
 
-- question: "A musical phrase is the same thing as a single measure or bar."
+- question: "Two people can hear the end of a phrase in different places, and both can have good reasons."
   type: true-false
-  answer: false
-  explanation: "A phrase usually spans several measures. A measure is just one small unit of time, while a phrase is a complete musical thought that typically covers multiple measures."
+  answer: true
+  explanation: "A long note, a rest or a note like home are signs, but they do not always come together."
 
 - question: "How can you tell where one musical phrase ends and another begins?"
   type: short-answer
@@ -58,7 +71,7 @@ Sing a song and raise a hand at the end of each phrase, where you would naturall
 
 - question: "What is the 'question-and-answer' quality in musical phrases?"
   type: multiple-choice
-  options: ["When the audience asks the performer a question", "When one phrase feels incomplete and the next phrase completes the idea", "When the music gets louder then softer", "When two instruments play at the same time"]
+  options: ["When the audience asks the performer a question", "When one phrase feels unfinished and the next completes it", "When the music gets louder then softer", "When two instruments play the same tune at the same time"]
   answer: 1
   explanation: "In music, a 'question' phrase feels like it is asking something because it sounds incomplete, and the 'answer' phrase responds by bringing the musical idea to a satisfying conclusion."
 ```
@@ -67,8 +80,8 @@ Sing a song and raise a hand at the end of each phrase, where you would naturall
 
 A **musical phrase** is like a sentence in language. Just as a sentence expresses one complete thought, a musical phrase is one complete musical idea. It has a beginning, a middle, and an end. When you sing a song, the places where you naturally take a breath are usually the ends of phrases.
 
-Think about the song "Twinkle, Twinkle, Little Star." The first phrase is "Twinkle, twinkle, little star." You naturally pause and breathe before singing "How I wonder what you are." That second part is the next phrase. Each phrase feels complete on its own, but they connect together to build the whole song, just like sentences build a paragraph.
+Think about the song "Twinkle, Twinkle, Little Star." The first phrase is "Twinkle, twinkle, little star." The word star is held for longer. That long note closes the first phrase, and many singers breathe there. The words "How I wonder what you are" are the next phrase. Each phrase is a small thought of its own, and they connect together to build the whole song, just like sentences build a paragraph.
 
-One interesting thing about phrases is that they often come in **pairs** that feel like a **question and answer**. The first phrase might sound like it is asking something because it does not feel quite finished. The second phrase then "answers" it by ending in a way that feels more complete and settled. You can hear this in many songs if you listen carefully. Try singing the first line of a song and stopping. Does it feel finished? Usually it does not, because it is the "question" half waiting for its "answer."
+One interesting thing about phrases is that they often come in **pairs** that feel like a **question and answer**. The first phrase might sound like it is asking something because it does not feel quite finished. The second phrase then "answers" it by ending in a way that feels more complete and settled. You can hear this in many songs if you listen carefully. Sing the first line of a song and stop. Does it feel finished, or do you want to go on? If you want to go on, it may be the "question" half, waiting for its "answer."
 
-Phrases are not always the same length. Some might be four beats long, while others stretch to eight or more. Even within the same song, phrases can be different lengths, which keeps the music from sounding too predictable. Learning to hear where phrases begin and end takes practice, but it is one of the most useful skills in music because it helps you understand how songs are built from smaller pieces into larger ones.
+Phrases are not always the same length. Some are short, and some are long. In many songs they are equally long. Even musicians do not always agree where a phrase ends. Learning to hear where phrases begin and end takes practice, but it is one of the most useful skills in music because it helps you understand how songs are built from smaller pieces into larger ones.

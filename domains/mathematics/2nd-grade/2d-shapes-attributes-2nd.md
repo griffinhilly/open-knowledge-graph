@@ -49,7 +49,7 @@ If your child is stuck, use one shape and ask one question: how many corners? Do
   options:
     - "A square — any 4-sided shape with right angles is a square"
     - "Not a real shape — rectangles must have all four sides equal"
-    - "A rectangle — rectangles require 4 right angles but sides do not need to be equal"
+    - "A rectangle — it needs 4 right angles, not 4 equal sides"
     - "A rhombus — any quadrilateral with unequal sides is a rhombus"
   answer: 2
   explanation: "A rectangle is defined by two attributes: 4 sides (making it a quadrilateral) and 4 right angles. Side lengths can vary — a rectangle 3 cm × 7 cm is still a rectangle. A square is a special rectangle where all four sides are also equal. Option A confuses rectangles and squares; option D confuses rectangles and rhombuses (which have equal sides but not necessarily right angles)."

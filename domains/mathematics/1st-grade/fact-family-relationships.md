@@ -66,7 +66,7 @@ If your child is stuck, go back to blocks and small numbers, such as 3 and 2. Do
   type: multiple-choice
   options:
     - "Because addition and subtraction always produce numbers in the same family"
-    - "Because 9, 4, and 13 have a part-whole relationship that works in all four directions"
+    - "Because 9 and 4 are parts of 13, which gives four facts"
     - "Because 13 is always connected to 9 in the times tables"
     - "Because you can always add 3 to find the next fact"
   answer: 1

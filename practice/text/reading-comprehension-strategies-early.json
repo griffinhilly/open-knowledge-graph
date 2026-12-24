@@ -1,0 +1,179 @@
+{
+ "title": "Understanding what you read",
+ "intro": "Your child is learning things to do on purpose while reading, to understand more. The first one is to notice when the text stops making sense, and then to do something.",
+ "errors": {
+  "odd-taken-for-impossible": {
+   "means": "Your child may be looking for what is odd instead of what cannot be.",
+   "next": "Ask, \"Could both of these be true at the same time?\""
+  },
+  "pushes-on": {
+   "means": "Your child may hope that it will clear up by itself.",
+   "next": "Say, \"Sometimes it does. First find the place where you last followed.\""
+  },
+  "louder-or-faster-mends-it": {
+   "means": "Your child may think that reading is saying the words.",
+   "next": "Ask, \"What would show you what is going on?\""
+  },
+  "gives-up": {
+   "means": "Your child may think that good readers never get stuck.",
+   "next": "Tell about a time when you got stuck in a text and what you did."
+  },
+  "keeps-the-first-idea": {
+   "means": "Your child may think that a changed idea is a wrong one.",
+   "next": "Say, \"New clue, new idea. That is the game.\""
+  },
+  "own-idea-over-the-text": {
+   "means": "What we know is quick to speak. Your child may be going by it, against the words.",
+   "next": "Ask, \"Which words say so?\""
+  },
+  "knowing-does-not-count": {
+   "means": "Your child may think that only the book counts.",
+   "next": "Before reading, ask, \"What do you know about this already?\""
+  },
+  "pages-are-not-understanding": {
+   "means": "Pages and minutes are easy to see, understanding is not. Your child may be going by the numbers.",
+   "next": "Let your child tell you one thing from the page."
+  }
+ },
+ "tasks": {
+  "cannot-both-be-so": {
+   "title": "Both cannot be so",
+   "about": "This checks whether your child can notice two things in a text that cannot both be so."
+  },
+  "what-now": {
+   "title": "What now?",
+   "about": "This checks whether your child can pick a move that fits the trouble while reading."
+  },
+  "raise-the-flag": {
+   "title": "Raise the flag",
+   "materials": "A small flag or a sheet of paper to raise.",
+   "setup": "Read this aloud slowly, or write it out for your child to read: {text}",
+   "say": "Say, \"Raise the flag as soon as something does not fit, or when you cannot tell who or what is meant.\" Stop there. Ask, \"What is the trouble?\" The place is {spot}. Ask, \"What could a reader do?\" One way: {mend}. Then your child makes up three lines with a snag in them, and you raise the flag.",
+   "watch": [
+    {
+     "see": "Raises it at the right spot and says why.",
+     "means": "Your child may be listening to the meaning while reading.",
+     "next": "Use the flag once today with a real book."
+    },
+    {
+     "see": "Raises it at the end only.",
+     "means": "Your child noticed it, but late.",
+     "next": "Read it again, one sentence at a time."
+    },
+    {
+     "see": "Does not raise it.",
+     "means": "Many people smooth it over without noticing. You may too.",
+     "next": "Ask, \"Tell me what is happening so far.\""
+    },
+    {
+     "see": "Raises it somewhere else, with a good reason.",
+     "means": "That is right too.",
+     "next": "Say, \"I had not seen that one.\""
+    }
+   ]
+  },
+  "what-we-knew": {
+   "title": "What we knew",
+   "materials": "A short page about real things, from a book or a site that a grown-up chose. Paper and pencil.",
+   "setup": "Find a short page about {subject}. Keep it covered.",
+   "say": "Your child says or writes three things they think are so about it. Then read the page together. Mark each one: the page says so, the page says something else, or the page does not tell. Write one thing that was new. Ask, \"Where in the page does it say that? How could we check it in a second place?\"",
+   "watch": [
+    {
+     "see": "Changes an idea after reading.",
+     "means": "Your child may be letting the page correct what they knew.",
+     "next": "Ask, \"Which words changed your mind?\""
+    },
+    {
+     "see": "Says the page is wrong.",
+     "means": "Pages can be wrong.",
+     "next": "Look it up in a second place together."
+    },
+    {
+     "see": "Knows nothing about it yet.",
+     "means": "That is fine. Questions do the same job.",
+     "next": "Write down three questions first."
+    },
+    {
+     "see": "Marks all of them as: the page says so.",
+     "means": "Your child may be reading what they hoped for.",
+     "next": "Put a finger on the line for each one."
+    }
+   ]
+  },
+  "say-it-back-and-do-it": {
+   "title": "Say it back and do it",
+   "materials": "The text: a leaflet, a book or your own four lines. What the job needs, such as paper or the game.",
+   "setup": "Choose a short text: {job}.",
+   "say": "Your child reads it, or you read it aloud. Then cover the text. Your child tells you in their own words what to do. You do exactly that and no more. Stop when it goes wrong. Look at the text again and ask which part was lost. Your child tells that part again. Ask, \"What did you do in your head to keep it?\"",
+   "watch": [
+    {
+     "see": "You can do it from what your child says.",
+     "means": "Your child may have understood it, not only read it.",
+     "next": "Try a longer one."
+    },
+    {
+     "see": "Says it in nearly the same words as the text.",
+     "means": "It may be memory more than meaning.",
+     "next": "Ask, \"How would you tell it to a little one?\""
+    },
+    {
+     "see": "Leaves one step out.",
+     "means": "That is usual, also for grown-ups.",
+     "next": "Make a sketch of each step, then tell it again."
+    },
+    {
+     "see": "Prefers to show it.",
+     "means": "That is telling too.",
+     "next": "Let your child show it, and you put it into words."
+    }
+   ],
+   "safety": "Nothing with heat, blades or cleaning products."
+  }
+ },
+ "lines": {
+  "clash.eggs": "Which two cannot both be so? Tap one. Then tap the check mark.",
+  "clash.eggs.why": "Without eggs there can be no two eggs in it. A flat cake can happen.",
+  "clash.bus": "Which two cannot both be so? Tap one. Then tap the check mark.",
+  "clash.bus.why": "Who walks all the way does not come by bus. Sore feet fit a long walk.",
+  "clash.lamp": "Which two cannot both be so? Tap one. Then tap the check mark.",
+  "clash.lamp.why": "A ceiling lamp needs power. She could read until midnight with a flashlight.",
+  "clash.sister": "Which two cannot both be so? Tap one. Then tap the check mark.",
+  "clash.sister.why": "The youngest one has no little sister. She may share a room with an older one.",
+  "clash.pond": "Which two cannot both be so? Tap one. Then tap the check mark.",
+  "clash.pond.why": "A little boat cannot sail across solid ice. Two coats are odd, yet possible.",
+  "clash.library": "Which two cannot both be so? Tap one. Then tap the check mark.",
+  "clash.library.why": "If a girl sits beside him, he is not alone. Rain has nothing to do with it.",
+  "clash.shoes": "Which two cannot both be so? Tap one. Then tap the check mark.",
+  "clash.shoes.why": "With no shoes there are no laces to tie. Some people do laugh when things go wrong.",
+  "clash.twins": "Which two cannot both be so? Tap one. Then tap the check mark.",
+  "clash.twins.why": "Twins are born at nearly the same time. One cannot be nine and the other already ten. Having no party is his choice.",
+  "clash.shop": "Which two cannot both be so? Tap one. Then tap the check mark.",
+  "clash.shop.why": "Nobody can buy in a shop that is shut. A baker may sing.",
+  "clash.race": "Which two cannot both be so? Tap one. Then tap the check mark.",
+  "clash.race.why": "If two came after her, she was not last. One can be last and smile.",
+  "clash.yard": "Which two cannot both be so? Tap one. Then tap the check mark.",
+  "clash.yard.why": "To swim across town, it had to leave the yard. Barking at leaves is only funny.",
+  "clash.snow": "Which two cannot both be so? Tap one. Then tap the check mark.",
+  "clash.snow.why": "Snow melts in hot sun, so it could not stand all week. A purple hat is only unusual.",
+  "now.drift": "What helps him most? Tap one. Then tap the check mark.",
+  "now.drift.why": "His eyes moved, but he took nothing in. It happens to everybody. He starts again where he lost the thread.",
+  "now.who": "What helps her most? Tap one. Then tap the check mark.",
+  "now.who.why": "He and him stand for names that came before, so she looks back for them.",
+  "now.map": "What helps him most? Tap one. Then tap the check mark.",
+  "now.map.why": "A sketch shows where each thing is and which one is still missing.",
+  "now.thief": "What does a good reader do? Tap one. Then tap the check mark.",
+  "now.thief.why": "A new clue speaks against the cook. Changing your idea is good reading.",
+  "now.bath": "What should he do? Tap one. Then tap the check mark.",
+  "now.bath.why": "What he knows helps him start, but this book tells about this dog.",
+  "now.bees": "What helps her most? Tap one. Then tap the check mark.",
+  "now.bees.why": "What she knows gives the new facts a place. The page may add to it or correct it.",
+  "now.flood": "What shows him that? Tap one. Then tap the check mark.",
+  "now.flood.why": "What he can tell in his own words, he took in. Pages and minutes do not show it.",
+  "now.three": "What helps her most? Tap one. Then tap the check mark.",
+  "now.three.why": "Getting the words right is one half. The other half is what they tell.",
+  "now.settee": "What helps most? Tap one. Then tap the check mark.",
+  "now.settee.why": "A cat can creep under it and see feet, so it may be furniture. A settee is a sofa.",
+  "now.later": "What does a good reader do? Tap one. Then tap the check mark.",
+  "now.later.why": "Writers often tell later on. A question in mind helps you spot the answer."
+ }
+}

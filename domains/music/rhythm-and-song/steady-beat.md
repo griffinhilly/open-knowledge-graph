@@ -49,7 +49,7 @@ If you are stuck, use big movements, which are easier than a finger. A person is
   type: multiple-choice
   options:
   - Ana taps on every word
-  - Ben taps evenly, also in the pauses
+  - Ben taps evenly, even in pauses
   - Cleo taps on the loud notes
   - Dev taps when the tune goes up
   answer: 1
@@ -64,7 +64,7 @@ If you are stuck, use big movements, which are easier than a finger. A person is
   type: multiple-choice
   options:
   - The beat stops completely
-  - The beat keeps going, even though you might not hear other sounds
+  - The beat keeps going
   - The beat gets faster
   - The beat gets quieter
   answer: 1

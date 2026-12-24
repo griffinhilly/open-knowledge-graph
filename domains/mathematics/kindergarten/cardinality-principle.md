@@ -63,7 +63,7 @@ If your child is stuck or starts counting again, they may only have heard your q
   type: multiple-choice
   options:
     - "4, because one block is always at the boundary between directions"
-    - "5, because the total doesn't change when you recount in a different order"
+    - "5, because a new counting order keeps the same total"
     - "6, because she is counting in both directions"
     - "It depends on which block she starts with"
   answer: 1

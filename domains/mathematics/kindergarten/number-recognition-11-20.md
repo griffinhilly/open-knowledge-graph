@@ -64,7 +64,7 @@ Crayon bits and marker caps are a choking risk for a child under 3 or one who mo
   type: multiple-choice
   options:
     - "They forgot how to write the digit 1"
-    - "They wrote the digit they heard first — the 'six' in 'six-teen' — and put it before the 1"
+    - "They wrote the 6 first because they heard 'six' first"
     - "They confused 16 with 61 because both digits add up to 7"
     - "They have not yet learned any numbers above 10"
   answer: 1

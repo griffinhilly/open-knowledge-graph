@@ -25,12 +25,23 @@ status: validated
 Division by sharing answers the question: 'If I divide objects into equal groups, how many does each group get?' For example, 12 ÷ 3 means sharing 12 objects fairly among 3 people; each gets 4.
 
 ## How It's Best Learned
-Physically distribute objects one at a time into groups until all are distributed. Use manipulatives consistently. Relate back to multiplication: 3 groups of 4 equals 12, so 12 ÷ 3 = 4.
+1. Put out 10 buttons and 2 cups. Your child gives one to each cup, round after round, until none are left, so there are 5 in each.
+2. Write 10 ÷ 2 = 5 and point. 10 is all there is, 2 is how many cups share and 5 is how many for one cup.
+3. Next take 18 buttons and 3 cups. Give several at a time, such as 5 to each, then the last 3 one by one: 6 in each.
+4. Check without sharing again. 3 cups with 6 are 18, so all are used and every cup has the same.
+5. Change one number. With twice as many buttons and the same cups, the share is twice as big. With the same buttons and twice as many cups, the share is half as big.
+
+Small things such as buttons or dry beans are a choking risk for a child under 3 or one who mouths things.
+
+If your child is stuck, go back to one at a time, and ask after each round, "Does every cup have the same?"
 
 ## Common Misconceptions
-- Confusing the divisor (number of groups) with the dividend (total to share).
-- Not making groups truly equal.
-- Not connecting division to multiplication facts.
+- Your child mixes up how many share and how many each one gets. Draw a circle for each friend first, then the things in it.
+- Your child takes the first number for a share. Ask, "Which number was there before the sharing began?"
+- Your child gives one cup more. Count each cup aloud.
+- Your child stops while there is still enough for another round. Ask, "Could every cup get one more?"
+- Your child types 16 for 20 ÷ 4, which is 20 take away 4. Draw 4 circles and share out 20 dots.
+- Your child shares out anew each time. Ask, "How many times 4 is 20?"
 
 ## Questions
 
@@ -53,17 +64,17 @@ Physically distribute objects one at a time into groups until all are distribute
     - "No — the quotient refers to the total being shared (20)"
     - "Yes — because 20 ÷ 4 = 4"
   answer: 1
-  explanation: "The quotient is the answer to a division problem — what each group receives. In 20 ÷ 4 = 5, the dividend (20) is the total, the divisor (4) is the number of groups, and the quotient (5) is how many each group gets. Confusing the divisor with the quotient is one of the most common errors. The 4 boxes are the divisor, not the answer."
+  explanation: "The quotient is the answer to a division, here what each box gets, 5. 20 is all the crayons (dividend), 4 is how many boxes (divisor) and 5 is the quotient. The student was right about 5 per box and mixed up the names."
 
 - question: "Because 4 × 7 = 28, you can immediately know that 28 ÷ 4 = 7 without any separate calculation."
   type: true-false
   answer: true
   explanation: "Division is the inverse of multiplication. The three numbers 4, 7, and 28 are locked together: multiply the two factors to get the product, or divide the product by either factor to get the other. Knowing the multiplication fact gives you both division facts (28 ÷ 4 = 7 and 28 ÷ 7 = 4) for free."
 
-- question: "In the problem 24 ÷ 6 = 4, the number 6 represents how many items each group gets."
+- question: "24 grapes are shared equally among 6 bowls. In 24 ÷ 6 = 4, the number 6 tells how many grapes each bowl gets."
   type: true-false
   answer: false
-  explanation: "6 is the DIVISOR — the number of groups you are sharing into. 4 is the QUOTIENT — what each group receives. 24 is the DIVIDEND — the total being shared. A helpful memory check: division answers 'how many per group?' The quotient (4) is the answer to that question; the divisor (6) is the number of groups you made."
+  explanation: "In this story 6 is how many bowls share, 4 is how many grapes one bowl gets and 24 is all the grapes. The names are 24 dividend, 6 divisor and 4 quotient. In another story, 24 grapes in bags of 6, the 6 would be the size of a group."
 
 - question: "Explain how the fair sharing model of division connects to multiplication. Use the example 15 ÷ 3 = 5."
   type: short-answer
@@ -77,4 +88,4 @@ You already know that multiplication builds equal groups — 3 groups of 4 equal
 
 Notice the relationship to multiplication you already know. Because 3 × 4 = 12, it must be true that 12 ÷ 3 = 4. They're two descriptions of the same fact. Division undoes multiplication. This connection is why knowing your multiplication facts makes division much easier — instead of distributing objects one at a time, you can ask: "What times 3 equals 12?" and get the answer instantly.
 
-The trickiest part is keeping track of which number plays which role. The **dividend** is the total you're sharing (12 — the stickers). The **divisor** is the number of groups you're sharing into (3 — the friends). The **quotient** is what each group gets (4). A useful check: always make sure your groups are truly equal. If you end up with groups of 4, 4, and 4, you know the answer is right. If the groups are uneven, something went wrong in the distribution.
+The trickiest part is keeping track of which number plays which role. The **dividend** is the total you're sharing (12 — the stickers). The **divisor** is the number of groups you're sharing into (3 — the friends). The **quotient** is what each group gets (4). A useful check has two parts: every group has the same, and nothing is left that could go round once more. If you have 4, 4 and 4 with none left, then 12 ÷ 3 = 4 is right, and 3 × 4 = 12 shows it too. If the groups are uneven, move things until they match. If too few are left for a full round, they are left over.

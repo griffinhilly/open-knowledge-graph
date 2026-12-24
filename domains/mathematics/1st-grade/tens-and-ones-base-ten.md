@@ -66,7 +66,7 @@ If your child calls the 2 in 26 just two, ask how many squares are in the two st
   type: multiple-choice
   options:
     - "Nothing — 17 is indeed 1 plus 7"
-    - "The 1 represents one ten (10), not just one, so 17 = 10 + 7 = 17"
+    - "The 1 means one ten, so 17 is 10 + 7"
     - "You should multiply: 1 × 7 = 7"
     - "The order of digits doesn't matter in addition"
   answer: 1

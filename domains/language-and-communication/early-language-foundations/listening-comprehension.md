@@ -52,7 +52,7 @@ If your child is stuck, go back to a story of two or three sentences. Tell it ag
 ```yaml
 - question: "Listen to this short story: 'The bird flew to the tree because it started raining. It hid under the leaves until the rain stopped.' Why did the bird fly to the tree?"
   type: multiple-choice
-  options: ["Because it was hungry and looking for food", "Because it started raining and the bird wanted to stay dry", "Because it saw another bird in the tree", "Because the tree had fallen down"]
+  options: ["Because it was hungry and looking for food", "Because it started raining", "Because it saw another bird in the tree", "Because the tree had fallen down"]
   answer: 1
   explanation: "The story says the bird flew to the tree 'because it started raining' and then 'hid under the leaves until the rain stopped.' Understanding why the bird moved requires connecting the cause (rain) with the action (flying to the tree). This is listening comprehension — making meaning from what you hear, not just hearing the words."
 
@@ -60,7 +60,7 @@ If your child is stuck, go back to a story of two or three sentences. Tell it ag
   type: multiple-choice
   options:
     - "Because he was hungry"
-    - "Because the rain washed away the smells he knew"
+    - "Because the rain took the smells"
     - "Because someone closed the door"
     - "Because he was asleep"
   answer: 1

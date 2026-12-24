@@ -49,7 +49,7 @@ If you are stuck, act the question out with small numbers, such as 5 and 2.
   options:
     - "Add up all the bar values to find the total"
     - "Identify the tallest and shortest bars"
-    - "Read the question to know which data values are needed"
+    - "Read the question to see what is needed"
     - "Write down every value shown on the graph"
   answer: 2
   explanation: "Reading the question first tells you which data you actually need from the graph, preventing you from getting lost in irrelevant information. If the question asks 'how many more students chose soccer than basketball?', you only need two values. If you read the entire graph first without knowing the question, you may record unnecessary data and lose track of what you're solving."

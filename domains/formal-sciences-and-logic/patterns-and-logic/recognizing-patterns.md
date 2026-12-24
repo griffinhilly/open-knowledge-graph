@@ -52,7 +52,7 @@ If you are stuck, read the row aloud and listen for where it starts again. If it
   type: multiple-choice
   options:
     - "Red, blue, green, yellow, orange — five different colors in a row"
-    - "Circle, square, circle, square, circle, square — the same two shapes repeating"
+    - "Circle, square, circle, square, circle, square — repeating"
     - "7, 3, 9, 1, 5 — five random numbers"
     - "A pile of mixed buttons on a table"
   answer: 1

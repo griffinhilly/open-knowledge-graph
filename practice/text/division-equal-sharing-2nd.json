@@ -1,0 +1,127 @@
+{
+ "title": "Sharing equally",
+ "intro": "Your child is learning that in equal sharing everyone has the same number. The order matters: 6 ÷ 3 and 3 ÷ 6 are different stories, where the first number is what is shared and the second is how many share.",
+ "errors": {
+  "takes-away-instead": {
+   "means": "Your child may be reading the sign as minus.",
+   "next": "Draw 20 dots and share them among 4 circles. Ask, \"How many in one?\""
+  },
+  "one-group-off": {
+   "means": "Your child may lose track of the groups while counting on.",
+   "next": "Write the total so far after each group, then count the groups."
+  },
+  "repeats-a-number": {
+   "means": "Your child may be mixing up what is known and what is asked.",
+   "next": "Ask, \"What does each number in the line tell?\""
+  },
+  "wrong-group": {
+   "means": "Your child may be guessing, or may not know yet what the question means.",
+   "next": "Say in your own words what the question asks, then try one with drawn dots."
+  },
+  "goes-by-odd-or-even": {
+   "means": "Your child may be thinking only of sharing between two.",
+   "next": "Share 9 among 3 with drawn circles, then 10 among 3."
+  }
+ },
+ "tasks": {
+  "how-many-for-each": {
+   "title": "How many for each?",
+   "about": "This checks whether your child can type the share in an equal sharing."
+  },
+  "does-it-come-out": {
+   "title": "Does it come out?",
+   "about": "This checks whether your child can see whether a sharing comes out with nothing left."
+  },
+  "make-the-piles-equal": {
+   "title": "Make the piles equal",
+   "materials": "{t} small things of one kind, such as blocks or coins.",
+   "setup": "Make 3 piles or towers with {p}.",
+   "say": "\"Make them equal. Nothing goes away, and nothing is added.\" Ask, \"How many are in each now? Could you have known it before you moved any? How?\" Then ask your child to write a division for it. Answer: {e} in each. There are {t} all together, so {t} ÷ 3 = {e}.",
+   "watch": [
+    {
+     "see": "Moves things from the tall pile to the short one.",
+     "means": "Your child may see that the total stays.",
+     "next": "Ask, \"How many did you have to move?\""
+    },
+    {
+     "see": "Puts everything together and shares it out again.",
+     "means": "That is right. It shows that only the total matters.",
+     "next": "Ask, \"Does it matter how the piles looked before?\""
+    },
+    {
+     "see": "Cuts the tall pile down and leaves the rest aside.",
+     "means": "Your child may forget that nothing goes away.",
+     "next": "Ask, \"Where do these belong?\""
+    },
+    {
+     "see": "Has equal piles, but cannot write the division.",
+     "means": "The doing comes first and the signs later.",
+     "next": "Ask, \"How many are there in all? How many piles? Now read the line together.\""
+    }
+   ],
+   "safety": "Small things such as buttons or dry beans are a choking risk for a child under 3 or one who mouths things. Count them out and back in."
+  },
+  "turn-the-story-round": {
+   "title": "Turn the story round",
+   "materials": "Paper and a pencil.",
+   "setup": "Draw two tables. The first table has {a} pancakes for {b} people. The second table has {b} pancakes for {a} people.",
+   "say": "\"At which table would you get more? How much for each person here, and there?\" Then ask, \"How do you write each one with ÷?\" Answer: the first table is {a} ÷ {b}, with {x} each. The second table is {b} ÷ {a}, less than one, with {y} each.",
+   "watch": [
+    {
+     "see": "Sees that people get less than one pancake at the second table.",
+     "means": "Your child may know that the order in ÷ matters.",
+     "next": "Ask, \"Could the two tables ever give the same? When?\""
+    },
+    {
+     "see": "Says that both give the same because the numbers are the same.",
+     "means": "Your child may think that ÷ can be turned round like ×.",
+     "next": "Draw the people at each table and give out the pancakes."
+    },
+    {
+     "see": "Says that the second one cannot be done.",
+     "means": "Your child may be thinking only of whole pancakes.",
+     "next": "Ask, \"What could you do if one pancake has to do for several people?\""
+    },
+    {
+     "see": "Writes the larger number first both times.",
+     "means": "Your child may have a rule that the larger number comes first.",
+     "next": "Ask, \"What is being shared?\" That number stands first."
+    }
+   ]
+  },
+  "the-same-under-each-cup": {
+   "title": "The same under each cup",
+   "materials": "{m} small things, such as coins or buttons, and {k} cups you cannot see through.",
+   "setup": "Your child looks away. Put {e} things under each of the {k} cups and keep the other {k} in your hand.",
+   "say": "\"There is the same number under each cup, {n} altogether. How many are under one? How do you know?\" Lift one cup to check. Then say, \"I put one more under each. How many are there altogether now?\" Answer: {e}, because {k} × {e} = {n}. Then {m}.",
+   "watch": [
+    {
+     "see": "Says {e} and how it was found.",
+     "means": "Your child may be using the total and the number of cups.",
+     "next": "Swap, so your child hides and you say it."
+    },
+    {
+     "see": "Says {n}.",
+     "means": "Your child may be thinking of the total and not of one cup.",
+     "next": "Ask, \"Are all of them under this one cup?\""
+    },
+    {
+     "see": "Tries numbers: 3 under each? 4 under each?",
+     "means": "That is a good way.",
+     "next": "Ask, \"Is that too many or too few in all? What do you try next?\""
+    },
+    {
+     "see": "Says that there is now 1 more in all.",
+     "means": "Your child may forget that every cup got one.",
+     "next": "Point to each cup in turn and ask, \"Did this one get one?\""
+    }
+   ],
+   "safety": "Small things such as buttons or dry beans are a choking risk for a child under 3 or one who mouths things. Count them out and back in."
+  }
+ },
+ "lines": {
+  "comes-out": "Everyone gets the same number of whole ones, as many as possible. Is anything left over? Tap one. Then tap the check mark.",
+  "comes-out.out": "Everyone gets the same number, and all of them are given out.",
+  "comes-out.rest": "After everyone has the same number, too few are left for one more round."
+ }
+}

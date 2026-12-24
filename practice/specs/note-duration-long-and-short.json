@@ -1,0 +1,596 @@
+{
+ "topic": "note-duration-long-and-short",
+ "understand": {
+  "dur": "duration is how long a note lasts; musicians count it in beats, not in seconds",
+  "names": "when a quarter note lasts one beat: half note two beats, whole note four, eighth note half a beat",
+  "cut": "the names are parts of a whole, like a cake: a half is longer than a quarter",
+  "rest": "a rest is a silence with a length",
+  "own": "long says nothing about loud, high or slow",
+  "end": "a note of two beats lasts until the next beat begins",
+  "uk": "other countries have other names: crotchet, minim"
+ },
+ "can": {
+  "fill": {
+   "claim": "recognize",
+   "does": "adds up note lengths to four beats"
+  },
+  "apart": {
+   "claim": "explain",
+   "does": "keeps length apart from loudness, pitch and seconds"
+  },
+  "hear": {
+   "claim": "recognize",
+   "does": "hears which of two close lengths is longer"
+  },
+  "hold": {
+   "claim": "produce",
+   "does": "holds a note for a number of beats"
+  },
+  "strip": {
+   "claim": "transfer",
+   "does": "builds a rhythm from paper strips and plays it"
+  }
+ },
+ "errors": {
+  "counts-notes-not-beats": {
+   "looks": "counts the notes, not their length",
+   "suggests": "each note looks like one",
+   "next": "tap the beats while you say: half, two; quarter, one; two eighths, one"
+  },
+  "half-is-one-beat": {
+   "looks": "gives a half note one beat, or half a beat",
+   "suggests": "the word half sounds small",
+   "next": "fold a strip of paper: half of a whole is two of the four parts"
+  },
+  "sound-gone-note-over": {
+   "looks": "goes on as soon as the sound stops",
+   "suggests": "the ear says it is over",
+   "next": "go on counting in the silence"
+  },
+  "does-not-count-on": {
+   "looks": "is one beat off at the end",
+   "suggests": "may count the starts, not the time between",
+   "next": "hold a hum while you put up fingers one to four; stop when a fifth would come"
+  },
+  "beats-are-seconds": {
+   "looks": "thinks two beats are always equally long",
+   "suggests": "clock time is what we know",
+   "next": "sing it with quick taps, then with slow ones"
+  },
+  "length-is-loudness": {
+   "looks": "takes loud for long",
+   "suggests": "in daily life big things are often both",
+   "next": "hum a long note as softly as you can"
+  },
+  "length-is-pitch": {
+   "looks": "takes low for long",
+   "suggests": "big, low instruments seem slow",
+   "next": "hum one long high note"
+  },
+  "rests-do-not-count": {
+   "looks": "leaves the silence out",
+   "suggests": "nothing is heard, so it seems to be nothing",
+   "next": "nod for each beat, also in the rest"
+  },
+  "one-name-only": {
+   "looks": "thinks one name must be wrong",
+   "suggests": "one has been learned, the other not",
+   "next": "compare: elevator and lift"
+  },
+  "bigger-number-longer": {
+   "looks": "thinks an eighth is longer than a quarter",
+   "suggests": "eight is more than four",
+   "next": "fold one strip of paper into four and one just as long into eight: which part is longer?"
+  },
+  "mixed-up": {
+   "looks": "picks the opposite, again and again",
+   "suggests": "may hear it well and have the words the wrong way around",
+   "next": "hum long and say long; hum short and say short"
+  },
+  "picks-longer-always": {
+   "looks": "picks the longer one, also when asked for the shorter",
+   "suggests": "may not have heard the question to the end",
+   "next": "listen for the word shorter first"
+  },
+  "picks-shorter-always": {
+   "looks": "picks the shorter one, also when asked for the longer",
+   "suggests": "may not have heard the question to the end",
+   "next": "listen for the word longer first"
+  },
+  "follows-the-loudness": {
+   "looks": "picks by loudness",
+   "suggests": "loud and long are mixed",
+   "next": "hum long and softly, then short and strong"
+  }
+ },
+ "tasks": [
+  {
+   "id": "fill-four-beats",
+   "can": "fill",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "ask": "fill",
+    "groups": {
+     "q": "a quarter note",
+     "h": "a half note",
+     "f": "nothing, it is full",
+     "o": "nothing, it is too full"
+    },
+    "items": [
+     {
+      "t": "half + quarter",
+      "g": "q",
+      "e": {
+       "h": "half-is-one-beat",
+       "f": "counts-notes-not-beats",
+       "o": "counts-notes-not-beats"
+      }
+     },
+     {
+      "t": "quarter + half",
+      "g": "q",
+      "e": {
+       "h": "half-is-one-beat",
+       "f": "counts-notes-not-beats",
+       "o": "counts-notes-not-beats"
+      }
+     },
+     {
+      "t": "quarter + quarter + quarter",
+      "g": "q",
+      "e": {
+       "h": "half-is-one-beat",
+       "f": "counts-notes-not-beats",
+       "o": "counts-notes-not-beats"
+      }
+     },
+     {
+      "t": "quarter + quarter",
+      "g": "h",
+      "e": {
+       "q": "counts-notes-not-beats",
+       "f": "counts-notes-not-beats",
+       "o": "counts-notes-not-beats"
+      }
+     },
+     {
+      "t": "half",
+      "g": "h",
+      "e": {
+       "q": "half-is-one-beat",
+       "f": "counts-notes-not-beats",
+       "o": "counts-notes-not-beats"
+      }
+     },
+     {
+      "t": "eighth + eighth + half",
+      "g": "q",
+      "e": {
+       "h": "half-is-one-beat",
+       "f": "counts-notes-not-beats",
+       "o": "counts-notes-not-beats"
+      }
+     },
+     {
+      "t": "half + eighth + eighth",
+      "g": "q",
+      "e": {
+       "h": "half-is-one-beat",
+       "f": "counts-notes-not-beats",
+       "o": "counts-notes-not-beats"
+      }
+     },
+     {
+      "t": "quarter + eighth + eighth + quarter",
+      "g": "q",
+      "e": {
+       "h": "half-is-one-beat",
+       "f": "counts-notes-not-beats",
+       "o": "counts-notes-not-beats"
+      }
+     },
+     {
+      "t": "eighth + eighth + quarter",
+      "g": "h",
+      "e": {
+       "q": "counts-notes-not-beats",
+       "f": "counts-notes-not-beats",
+       "o": "counts-notes-not-beats"
+      }
+     },
+     {
+      "t": "quarter + eighth + eighth",
+      "g": "h",
+      "e": {
+       "q": "counts-notes-not-beats",
+       "f": "counts-notes-not-beats",
+       "o": "counts-notes-not-beats"
+      }
+     },
+     {
+      "t": "eighth + quarter + eighth",
+      "g": "h",
+      "e": {
+       "q": "counts-notes-not-beats",
+       "f": "counts-notes-not-beats",
+       "o": "counts-notes-not-beats"
+      }
+     },
+     {
+      "t": "eighth + eighth + eighth + eighth",
+      "g": "h",
+      "e": {
+       "q": "counts-notes-not-beats",
+       "f": "counts-notes-not-beats",
+       "o": "counts-notes-not-beats"
+      }
+     },
+     {
+      "t": "half + half",
+      "g": "f",
+      "e": {
+       "q": "counts-notes-not-beats",
+       "h": "half-is-one-beat",
+       "o": "counts-notes-not-beats"
+      }
+     },
+     {
+      "t": "whole",
+      "g": "f",
+      "e": {
+       "q": "counts-notes-not-beats",
+       "h": "counts-notes-not-beats",
+       "o": "counts-notes-not-beats"
+      }
+     },
+     {
+      "t": "quarter + quarter + half",
+      "g": "f",
+      "e": {
+       "q": "counts-notes-not-beats",
+       "h": "half-is-one-beat",
+       "o": "counts-notes-not-beats"
+      }
+     },
+     {
+      "t": "quarter + half + quarter",
+      "g": "f",
+      "e": {
+       "q": "counts-notes-not-beats",
+       "h": "half-is-one-beat",
+       "o": "counts-notes-not-beats"
+      }
+     },
+     {
+      "t": "quarter + quarter + quarter + quarter",
+      "g": "f",
+      "e": {
+       "q": "counts-notes-not-beats",
+       "h": "counts-notes-not-beats",
+       "o": "counts-notes-not-beats"
+      }
+     },
+     {
+      "t": "half + quarter + quarter",
+      "g": "f",
+      "e": {
+       "q": "counts-notes-not-beats",
+       "h": "half-is-one-beat",
+       "o": "counts-notes-not-beats"
+      }
+     },
+     {
+      "t": "half + half + quarter",
+      "g": "o",
+      "e": {
+       "q": "counts-notes-not-beats",
+       "h": "half-is-one-beat",
+       "f": "counts-notes-not-beats"
+      }
+     },
+     {
+      "t": "whole + quarter",
+      "g": "o",
+      "e": {
+       "q": "counts-notes-not-beats",
+       "h": "counts-notes-not-beats",
+       "f": "counts-notes-not-beats"
+      }
+     },
+     {
+      "t": "half + quarter + half",
+      "g": "o",
+      "e": {
+       "q": "counts-notes-not-beats",
+       "h": "half-is-one-beat",
+       "f": "counts-notes-not-beats"
+      }
+     },
+     {
+      "t": "quarter + quarter + quarter + half",
+      "g": "o",
+      "e": {
+       "q": "counts-notes-not-beats",
+       "h": "half-is-one-beat",
+       "f": "counts-notes-not-beats"
+      }
+     },
+     {
+      "t": "whole + half",
+      "g": "o",
+      "e": {
+       "q": "counts-notes-not-beats",
+       "h": "half-is-one-beat",
+       "f": "counts-notes-not-beats"
+      }
+     },
+     {
+      "t": "quarter + half + half",
+      "g": "o",
+      "e": {
+       "q": "counts-notes-not-beats",
+       "h": "half-is-one-beat",
+       "f": "counts-notes-not-beats"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "long-is-only-long",
+   "can": "apart",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "dur",
+    "items": [
+     {
+      "id": "drum",
+      "show": "A drum note lasts two beats on the page. After one stroke the drum is silent at once.",
+      "a": "after two beats",
+      "no": {
+       "right away, the sound is gone": "sound-gone-note-over",
+       "after a rest of two more beats": "does-not-count-on"
+      }
+     },
+     {
+      "id": "fastslow",
+      "show": "You sing a note of two beats, first softly in a fast song, then strongly in a slow song.",
+      "a": "the number of beats",
+      "no": {
+       "the number of seconds": "beats-are-seconds",
+       "the loudness": "length-is-loudness"
+      }
+     },
+     {
+      "id": "loud",
+      "show": "One note is long and very soft. The next one is short and very loud.",
+      "a": "the soft one",
+      "no": {
+       "the loud one": "length-is-loudness",
+       "both the same": "length-is-loudness"
+      }
+     },
+     {
+      "id": "high",
+      "show": "A flute plays a high note for four beats. A tuba plays a low note for one beat.",
+      "a": "the high one",
+      "no": {
+       "the low one": "length-is-pitch",
+       "neither; each is one note": "counts-notes-not-beats"
+      }
+     },
+     {
+      "id": "count",
+      "show": "A singer holds a note for four beats. She starts it on beat one.",
+      "a": "when beat four is over",
+      "no": {
+       "as soon as beat four begins": "does-not-count-on",
+       "when beat three is over": "does-not-count-on"
+      }
+     },
+     {
+      "id": "two",
+      "show": "Two quarter notes follow each other on the same pitch. Beside them stands one half note.",
+      "a": "the first way has two starts",
+      "no": {
+       "the first way takes longer": "counts-notes-not-beats",
+       "the half note takes longer": "counts-notes-not-beats"
+      }
+     },
+     {
+      "id": "rest",
+      "show": "The page shows: one beat of sound, one beat of rest, two beats of sound.",
+      "a": "four beats",
+      "no": {
+       "three beats": "rests-do-not-count",
+       "two beats": "counts-notes-not-beats"
+      }
+     },
+     {
+      "id": "name",
+      "show": "In the United States it is called a quarter note. In England many call it a crotchet.",
+      "a": "both",
+      "no": {
+       "only the United States": "one-name-only",
+       "only England": "one-name-only"
+      }
+     },
+     {
+      "id": "eighth",
+      "show": "In this song a quarter note lasts one beat. Two eighth notes fit into it.",
+      "a": "half a beat",
+      "no": {
+       "eight beats": "bigger-number-longer",
+       "two beats": "bigger-number-longer"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-lengths-very-close",
+   "can": "hear",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "soundPair",
+   "items": 8,
+   "params": {
+    "by": "length",
+    "ratio": 1.5
+   },
+   "note": "two single notes; one is half as long again as the other | wrong answers may come from the words or a tired moment | they do not show what your child can hear | keep the volume low, no earbuds"
+  },
+  {
+   "id": "hold-it-for-the-beats",
+   "can": "hold",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "row": "1, 1, 2, 4"
+     },
+     {
+      "row": "2, 1, 1, 2, 2"
+     },
+     {
+      "row": "4, 2, 1, 1"
+     },
+     {
+      "row": "1, 2, 1, 3, 1"
+     },
+     {
+      "row": "3, 1, 3, 1"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write the row: {row} | each number is one note and tells how many beats it lasts",
+   "ask": "you tap a slow even beat with your foot | child sings each note on la for as many beats as the number says | a new la starts right when the old one ends | all beats together: eight | again, with clapping: what is hard now? | a clap cannot be held; keep the hands together until the note is over | swap | then child writes a row of eight beats for you",
+   "watch": [
+    {
+     "see": "starts each note on time",
+     "means": "may count on in the head",
+     "next": "do it with a faster beat: still the same numbers?"
+    },
+    {
+     "see": "cuts long notes short",
+     "means": "waiting is harder than starting",
+     "next": "move the hand slowly to the side while the note lasts"
+    },
+    {
+     "see": "claps once for each beat",
+     "means": "claps the beat, not the notes",
+     "next": "say: only the start gets a clap"
+    },
+    {
+     "see": "runs out of breath",
+     "means": "fine",
+     "next": "faster beat, or hum"
+    }
+   ],
+   "safety": "sing, do not shout; nothing loud close to an ear; music at a volume you can talk over"
+  },
+  {
+   "id": "paper-strip-music",
+   "can": "strip",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "take": "one half and two quarters"
+     },
+     {
+      "take": "two quarters, and one half turned over as a rest"
+     },
+     {
+      "take": "one half, one quarter, and one quarter turned over as a rest"
+     },
+     {
+      "take": "four quarters, one of them turned over as a rest"
+     }
+    ]
+   },
+   "materials": "four strips of paper, equally long | pencil",
+   "setup": "one strip stays whole: 4 beats | fold one in two and tear it: half notes, 2 beats each | fold two of them twice and tear: quarter notes, 1 beat each | write whole, half, quarter on them",
+   "ask": "child lays a row just as long as the whole strip, with {take} | in any order | then plays it: say long names slowly, or tap and hold, while you tap four beats | change the order: what is different now? | ask: how can you tell without playing that it fills four beats? | play two rows in a row as a piece",
+   "watch": [
+    {
+     "see": "uses the length of the strips to check",
+     "means": "sees time as length",
+     "next": "tear a quarter in two: what are these called, and how long are they?"
+    },
+    {
+     "see": "says the rest is nothing",
+     "means": "silence has a length too",
+     "next": "play it with and without the gap"
+    },
+    {
+     "see": "all notes come out equally long",
+     "means": "reads them as a list",
+     "next": "slide a finger along the strips while you tap"
+    },
+    {
+     "see": "the strips are uneven",
+     "means": "tearing is not exact",
+     "next": "measure against the whole strip, or draw lines with a ruler"
+    }
+   ],
+   "safety": "paper is torn or folded; nothing is cut"
+  }
+ ],
+ "left_out": {
+  "how the notes look": "basic-rhythm-notation comes next",
+  "long notes feel calm": "habit and taste; a long note can be frightening",
+  "long and short in the first sense": "long-and-short-sounds has it"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Note_value"
+ ],
+ "lines": {
+  "fill": "four beats are to be filled; an eighth lasts half a beat, a quarter one, a half two, a whole four: what is still missing?",
+  "fill.q": "three beats are there; one more makes four",
+  "fill.h": "two beats are there; two more make four",
+  "fill.f": "the beats add up to four",
+  "fill.o": "the beats add up to more than four",
+  "dur.drum": "when does the next stroke come?",
+  "dur.drum.why": "the note takes up its two beats, also when the sound dies early",
+  "dur.fastslow": "what is the same both times?",
+  "dur.fastslow.why": "in the slow song the beats are farther apart, so the note takes more time, but it is still two beats",
+  "dur.loud": "which one lasts for more beats?",
+  "dur.loud.why": "long is about time; soft is about loudness",
+  "dur.high": "which one is longer?",
+  "dur.high.why": "high and low say nothing about how long it lasts",
+  "dur.count": "when does the note end?",
+  "dur.count.why": "beats one, two, three and four all belong to it; it ends when the next one would begin",
+  "dur.two": "what is different?",
+  "dur.two.why": "both take two beats; two notes start twice, a held note starts once",
+  "dur.rest": "how many beats is that?",
+  "dur.rest.why": "silence takes its time too: one, one and two make four",
+  "dur.name": "who has the right name?",
+  "dur.name.why": "the sign is the same; the names differ from country to country",
+  "dur.eighth": "how long is one eighth note?",
+  "dur.eighth.why": "eighth is a part of a whole note, like a slice of a cake cut into eight"
+ }
+}

@@ -1,0 +1,502 @@
+{
+ "topic": "number-patterns-and-relationships",
+ "understand": {
+  "along-and-across": "along a row: how one pattern grows; across: how the two patterns go together at the same place",
+  "both-zero": "when both start at 0, the steps tell how many times one is the other",
+  "head-start": "with the same step and another start, one is always so much more",
+  "pairs": "numbers at the same place make a pair, a point on a grid",
+  "line": "two patterns that each grow by the same step every time give points on a straight line; when both start at 0, it goes through (0, 0)"
+ },
+ "can": {
+  "grow": {
+   "claim": "produce",
+   "does": "finds the missing number of a pattern"
+  },
+  "across": {
+   "claim": "recognize",
+   "does": "says how two patterns go together at every place"
+  },
+  "point": {
+   "claim": "recognize",
+   "does": "links a pair of numbers with a point"
+  },
+  "save": {
+   "claim": "transfer",
+   "does": "uses two patterns to look far ahead in a story"
+  },
+  "plot": {
+   "claim": "explain",
+   "does": "draws the points and says why they lie as they do"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "makes two rules with a wanted relationship"
+  }
+ },
+ "errors": {
+  "counts-on-by-one": {
+   "looks": "goes on by one",
+   "suggests": "may have dropped the jump and gone back to ones",
+   "next": "ask: how much is it from each number to the next? add that again"
+  },
+  "goes-the-wrong-way": {
+   "looks": "goes back where the row goes on, or the other way round",
+   "suggests": "may have lost the way the row runs",
+   "next": "ask: do the numbers get larger or smaller?"
+  },
+  "gives-the-step": {
+   "looks": "types the size of the jump, not the number",
+   "suggests": "may have found the rule and stopped there",
+   "next": "say: that is the rule; now use it once"
+  },
+  "looks-at-one-pair": {
+   "looks": "names something that fits one pair only",
+   "suggests": "may stop after the first pair that fits",
+   "next": "test it on the next pair"
+  },
+  "reads-along-the-row": {
+   "looks": "gives the step of a row, not how the two rows go together",
+   "suggests": "may read along, not across",
+   "next": "cover all but one place; look at the number of A and the number of B there"
+  },
+  "takes-plus-for-times": {
+   "looks": "says so many times where it is so many more",
+   "suggests": "may mix up more than and times as many",
+   "next": "try both on a later pair"
+  },
+  "turns-it-round": {
+   "looks": "says that B is twice A when A is twice B",
+   "suggests": "may mix up which one is larger",
+   "next": "ask: which row has the larger numbers?"
+  },
+  "up-before-across": {
+   "looks": "gives (3, 5) for (5, 3)",
+   "suggests": "may read the way up first",
+   "next": "lay a finger on 0, go across first and say that number first"
+  },
+  "one-line-off": {
+   "looks": "one line too far or too short",
+   "suggests": "may start to count at 1, not at 0",
+   "next": "start with the finger on 0 and count the steps"
+  }
+ },
+ "tasks": [
+  {
+   "id": "keep-it-going",
+   "can": "grow",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "numberRule",
+   "params": {
+    "kinds": [
+     "add"
+    ],
+    "step": [
+     3,
+     12
+    ],
+    "max": 100,
+    "missing": true
+   },
+   "items": 8
+  },
+  {
+   "id": "what-is-always-true",
+   "can": "across",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "pair",
+    "items": [
+     {
+      "id": "p1",
+      "show": "A: 0, 3, 6, 9 … B: 0, 6, 12, 18 …",
+      "a": "B is 2 times A",
+      "no": {
+       "B is 3 more than A": "looks-at-one-pair",
+       "B is half of A": "turns-it-round"
+      }
+     },
+     {
+      "id": "p2",
+      "show": "A: 0, 3, 6, 9 … B: 5, 8, 11, 14 …",
+      "a": "B is 5 more than A",
+      "no": {
+       "B is 3 more than A": "reads-along-the-row",
+       "B is 5 times A": "takes-plus-for-times"
+      }
+     },
+     {
+      "id": "p3",
+      "show": "A: 0, 6, 12, 18 … B: 0, 3, 6, 9 …",
+      "a": "B is half of A",
+      "no": {
+       "B is 3 less than A": "looks-at-one-pair",
+       "B is 2 times A": "turns-it-round"
+      }
+     },
+     {
+      "id": "p4",
+      "show": "A: 0, 2, 4, 6 … B: 0, 6, 12, 18 …",
+      "a": "B is 3 times A",
+      "no": {
+       "B is 4 more than A": "looks-at-one-pair",
+       "B is 6 more than A": "reads-along-the-row"
+      }
+     },
+     {
+      "id": "p5",
+      "show": "A: 0, 4, 8, 12 … B: 10, 14, 18, 22 …",
+      "a": "B is 10 more than A",
+      "no": {
+       "B is 4 more than A": "reads-along-the-row",
+       "B is 10 times A": "takes-plus-for-times"
+      }
+     },
+     {
+      "id": "p6",
+      "show": "A: 0, 4, 8, 12 … B: 0, 16, 32, 48 …",
+      "a": "B is 4 times A",
+      "no": {
+       "B is 12 more than A": "looks-at-one-pair",
+       "B is 16 more than A": "reads-along-the-row"
+      }
+     },
+     {
+      "id": "p7",
+      "show": "A: 2, 7, 12, 17 … B: 6, 11, 16, 21 …",
+      "a": "B is 4 more than A",
+      "no": {
+       "B is 5 more than A": "reads-along-the-row",
+       "B is 4 times A": "takes-plus-for-times"
+      }
+     },
+     {
+      "id": "p8",
+      "show": "A: 0, 10, 20, 30 … B: 0, 5, 10, 15 …",
+      "a": "B is half of A",
+      "no": {
+       "B is 5 less than A": "looks-at-one-pair",
+       "B is 2 times A": "turns-it-round"
+      }
+     },
+     {
+      "id": "p9",
+      "show": "A: 0, 5, 10, 15 … B: 0, 15, 30, 45 …",
+      "a": "B is 3 times A",
+      "no": {
+       "B is 10 more than A": "looks-at-one-pair",
+       "B is 15 more than A": "reads-along-the-row"
+      }
+     },
+     {
+      "id": "p10",
+      "show": "A: 1, 3, 5, 7 … B: 8, 10, 12, 14 …",
+      "a": "B is 7 more than A",
+      "no": {
+       "B is 2 more than A": "reads-along-the-row",
+       "B is 7 times A": "takes-plus-for-times"
+      }
+     },
+     {
+      "id": "p11",
+      "show": "A: 0, 8, 16, 24 … B: 0, 4, 8, 12 …",
+      "a": "B is half of A",
+      "no": {
+       "B is 4 less than A": "looks-at-one-pair",
+       "B is 2 times A": "turns-it-round"
+      }
+     },
+     {
+      "id": "p12",
+      "show": "A: 0, 2, 4, 6 … B: 0, 10, 20, 30 …",
+      "a": "B is 5 times A",
+      "no": {
+       "B is 8 more than A": "looks-at-one-pair",
+       "B is 10 more than A": "reads-along-the-row"
+      }
+     },
+     {
+      "id": "p13",
+      "show": "A: 0, 6, 12, 18 … B: 3, 9, 15, 21 …",
+      "a": "B is 3 more than A",
+      "no": {
+       "B is 6 more than A": "reads-along-the-row",
+       "B is 3 times A": "takes-plus-for-times"
+      }
+     },
+     {
+      "id": "p14",
+      "show": "A: 0, 4, 8, 12 … B: 0, 8, 16, 24 …",
+      "a": "B is 2 times A",
+      "no": {
+       "B is 4 more than A": "looks-at-one-pair",
+       "B is half of A": "turns-it-round"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "pairs-as-points",
+   "can": "point",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "gridPoint",
+   "params": {
+    "max": 10
+   },
+   "items": 8
+  },
+  {
+   "id": "two-savers",
+   "can": "save",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "Ana starts with $0 and saves $3 a week",
+      "y": "Ben starts with $0 and saves $6 a week",
+      "p": "0 and 0; 3 and 6; 6 and 12; 9 and 18",
+      "t": "30 and 60",
+      "r": "Ben always has twice as much",
+      "why": "both start at 0 and Ben saves twice as much each week"
+     },
+     {
+      "x": "Ana starts with $0 and saves $4 a week",
+      "y": "Ben starts with $10 and saves $4 a week",
+      "p": "0 and 10; 4 and 14; 8 and 18; 12 and 22",
+      "t": "40 and 50",
+      "r": "Ben always has $10 more",
+      "why": "both save the same, so the head start stays"
+     },
+     {
+      "x": "Ana starts with $0 and saves $5 a week",
+      "y": "Ben starts with $5 and saves $10 a week",
+      "p": "0 and 5; 5 and 15; 10 and 25; 15 and 35",
+      "t": "50 and 105",
+      "r": "Ben always has twice as much and $5 more",
+      "why": "Ben saves twice as much each week and had $5 before"
+     },
+     {
+      "x": "Ana starts with $0 and saves $2 a week",
+      "y": "Ben starts with $0 and saves $6 a week",
+      "p": "0 and 0; 2 and 6; 4 and 12; 6 and 18",
+      "t": "20 and 60",
+      "r": "Ben always has three times as much",
+      "why": "both start at 0 and Ben saves three times as much each week"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "say: {x}; {y}",
+   "ask": "say: make a table: the start, then weeks 1, 2 and 3 | ask: how does the money of Ben go with the money of Ana, each time? | then: what will they have after 10 weeks? find it without writing every week | ask: why does it stay like that? | answer: {p} | after 10 weeks {t} | {r}, because {why}",
+   "watch": [
+    {
+     "see": "finds what is true each week and uses it for week 10",
+     "means": "may see the rule across, not only the steps",
+     "next": "ask: how could we change one number so that it is no longer so?"
+    },
+    {
+     "see": "tells only how much each one gets a week",
+     "means": "reads along the row",
+     "next": "point to one week: how do these two numbers go together?"
+    },
+    {
+     "see": "finds a rule that fits one week only",
+     "means": "a good start",
+     "next": "say: try it on the next week"
+    },
+    {
+     "see": "leaves out the start, or takes it for week 1",
+     "means": "week 0 is the start, before anything is saved",
+     "next": "write 0 beside the start"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "where-will-the-next-dot-be",
+   "can": "plot",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "start at 0, add 1",
+      "b": "start at 0, add 2",
+      "p": "(0, 0), (1, 2), (2, 4), (3, 6)",
+      "n": "(4, 8)",
+      "s": "a straight line through the corner (0, 0)",
+      "why": "each time one across and two up"
+     },
+     {
+      "a": "start at 0, add 2",
+      "b": "start at 0, add 1",
+      "p": "(0, 0), (2, 1), (4, 2), (6, 3)",
+      "n": "(8, 4)",
+      "s": "a straight line through the corner (0, 0)",
+      "why": "each time two across and one up"
+     },
+     {
+      "a": "start at 0, add 1",
+      "b": "start at 3, add 1",
+      "p": "(0, 3), (1, 4), (2, 5), (3, 6)",
+      "n": "(4, 7)",
+      "s": "a straight line that starts at 3 on the side, not at the corner",
+      "why": "each time one across and one up; B had a head start of 3"
+     },
+     {
+      "a": "start at 0, add 1",
+      "b": "start at 1, double each time",
+      "p": "(0, 1), (1, 2), (2, 4), (3, 8)",
+      "n": "(4, 16), far up, perhaps off the paper",
+      "s": "not straight: it bends up",
+      "why": "each time one across, but the steps up grow"
+     }
+    ]
+   },
+   "materials": "squared paper | pencil",
+   "setup": "draw a grid with numbers from 0 along the bottom and up the side | write the rules: A: {a} | B: {b}",
+   "ask": "say: write the first four numbers of A and of B, make pairs, draw a dot for each: A across, B up | ask before the next dot: where will it be? why? | then: what do the dots look like? why? | answer: {p} | next {n} | {s}: {why}",
+   "watch": [
+    {
+     "see": "uses the steps across and up to place the next dot",
+     "means": "may link the rule and the picture",
+     "next": "ask: how would it look if B went up faster?"
+    },
+    {
+     "see": "pairs the first of A with the second of B",
+     "means": "may lose the place",
+     "next": "write the two rows under one another, ring what stands together"
+    },
+    {
+     "see": "goes up first, then across",
+     "means": "the best-known slip on a grid",
+     "next": "say each time: A across, B up"
+    },
+    {
+     "see": "says that dots always make a straight line",
+     "means": "true only when both steps stay the same",
+     "next": "ask: what must the rule do for a bend?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "make-the-rules",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "B is always 4 times A",
+      "e": "A: start 0, add 2; B: start 0, add 8",
+      "k": "B starts at 4 times the start of A (0 and 0 is easiest), and the step of B is 4 times the step of A"
+     },
+     {
+      "w": "B is always 7 more than A",
+      "e": "A: start 0, add 3; B: start 7, add 3",
+      "k": "the same step, and B starts 7 higher"
+     },
+     {
+      "w": "B is always half of A",
+      "e": "A: start 0, add 10; B: start 0, add 5",
+      "k": "B starts at half of the start of A, and its step is half as large"
+     },
+     {
+      "w": "B is always 2 less than A",
+      "e": "A: start 5, add 4; B: start 3, add 4",
+      "k": "the same step, and B starts 2 lower"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write at the top: {w}",
+   "ask": "say: make two rules, each with a start and a step, so that this is always true | write the first five numbers of both and check | ask: how did you choose the start? and the step? | answer: for example {e} | what matters: {k}",
+   "watch": [
+    {
+     "see": "chooses start and step on purpose, checks every place",
+     "means": "may know what makes the relationship",
+     "next": "say: find a very different pair of rules for the same"
+    },
+    {
+     "see": "writes B from A number by number, then looks for its rule",
+     "means": "a clever way",
+     "next": "ask: what is the step of B?"
+    },
+    {
+     "see": "has it true at one place only",
+     "means": "may have looked at the first pair or the step alone",
+     "next": "check the third place together: what has to change?"
+    },
+    {
+     "see": "does not know where to begin",
+     "means": "may need a start",
+     "next": "say: take any A you like; what must B be at the first place?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "finding the rule from a table": "input-output-tables",
+  "reading and drawing points": "coordinate-plane-intro",
+  "writing y = 2x": "later pages"
+ },
+ "sources": [
+  "https://doe.sd.gov/ContentStandards/documents/math/OA-5B.pdf"
+ ],
+ "lines": {
+  "pair.p1": "Compare the numbers at the same place. What is always true?",
+  "pair.p1.why": "at every place: A × 2 = B; it starts 0 and 0, and B grows 2 times as fast",
+  "pair.p2": "Compare the numbers at the same place. What is always true?",
+  "pair.p2.why": "both grow by 3, so the head start of 5 stays",
+  "pair.p3": "Compare the numbers at the same place. What is always true?",
+  "pair.p3.why": "at every place two of B make one of A",
+  "pair.p4": "Compare the numbers at the same place. What is always true?",
+  "pair.p4.why": "at every place: A × 3 = B; it starts 0 and 0, and B grows 3 times as fast",
+  "pair.p5": "Compare the numbers at the same place. What is always true?",
+  "pair.p5.why": "both grow by 4, so the head start of 10 stays",
+  "pair.p6": "Compare the numbers at the same place. What is always true?",
+  "pair.p6.why": "at every place: A × 4 = B; it starts 0 and 0, and B grows 4 times as fast",
+  "pair.p7": "Compare the numbers at the same place. What is always true?",
+  "pair.p7.why": "both grow by 5, so the head start of 4 stays",
+  "pair.p8": "Compare the numbers at the same place. What is always true?",
+  "pair.p8.why": "at every place two of B make one of A",
+  "pair.p9": "Compare the numbers at the same place. What is always true?",
+  "pair.p9.why": "at every place: A × 3 = B; it starts 0 and 0, and B grows 3 times as fast",
+  "pair.p10": "Compare the numbers at the same place. What is always true?",
+  "pair.p10.why": "both grow by 2, so the head start of 7 stays",
+  "pair.p11": "Compare the numbers at the same place. What is always true?",
+  "pair.p11.why": "at every place two of B make one of A",
+  "pair.p12": "Compare the numbers at the same place. What is always true?",
+  "pair.p12.why": "at every place: A × 5 = B; it starts 0 and 0, and B grows 5 times as fast",
+  "pair.p13": "Compare the numbers at the same place. What is always true?",
+  "pair.p13.why": "both grow by 6, so the head start of 3 stays",
+  "pair.p14": "Compare the numbers at the same place. What is always true?",
+  "pair.p14.why": "at every place: A × 2 = B; it starts 0 and 0, and B grows 2 times as fast"
+ }
+}

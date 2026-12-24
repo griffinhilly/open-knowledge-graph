@@ -52,7 +52,7 @@ If you are stuck, turn the sentence round: "Three goats ran down the road." You 
     - "Into the quiet library"
     - "the quiet library"
     - "a young student with a heavy backpack"
-    - "walked"
+    - "walked, the word that tells what happened"
   answer: 2
   explanation: "The verb is 'walked' — who walked? 'A young student with a heavy backpack.' That whole noun phrase is the subject, even though it appears after the verb in this inverted sentence. The phrase 'Into the quiet library' is a prepositional phrase that comes first but is not the subject. This tests the key misconception that the subject must be the first word or phrase."
 

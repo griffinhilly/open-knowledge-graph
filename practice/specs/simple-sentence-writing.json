@@ -1,0 +1,669 @@
+{
+ "topic": "simple-sentence-writing",
+ "understand": {
+  "whole": "a written sentence tells who or what it is about and what that does or is",
+  "marks": "a capital at the start and a mark at the end (. ? !) show the reader where each thought begins and stops",
+  "hard": "the hard part is keeping the whole sentence in mind while writing it word by word; saying it first helps",
+  "order": "first get the thought down, then look for capital, end mark and spelling",
+  "spell": "write a hard word by its sounds and look it up afterwards",
+  "short": "short sentences can be whole: Ben ran",
+  "use": "on signs, in talk and in stories pieces are fine; here you practice whole ones"
+ },
+ "can": {
+  "check": {
+   "claim": "recognize",
+   "does": "finds what a sentence still needs"
+  },
+  "cut": {
+   "claim": "recognize",
+   "does": "sees where one sentence stops and the next begins"
+  },
+  "caps": {
+   "claim": "recognize",
+   "does": "finds the word that needs a capital"
+  },
+  "write": {
+   "claim": "produce",
+   "does": "says, holds, writes and checks own sentence"
+  },
+  "join": {
+   "claim": "transfer",
+   "does": "makes one good sentence out of two or three"
+  }
+ },
+ "errors": {
+  "misses-the-capital": {
+   "looks": "says ready although the first letter is small",
+   "suggests": "may read for the meaning and skip the marks",
+   "next": "put a finger on the very first letter"
+  },
+  "misses-the-end-mark": {
+   "looks": "says ready although the end mark is missing",
+   "suggests": "may hear the stop in the head and not see that it is gone",
+   "next": "put a finger on the very last place"
+  },
+  "piece-looks-whole": {
+   "looks": "says ready although nothing happens in it",
+   "suggests": "capital and period make it look done",
+   "next": "ask: what does it do, or what is it like?"
+  },
+  "short-means-not-ready": {
+   "looks": "wants something more in a whole short sentence",
+   "suggests": "may go by length",
+   "next": "ask: who? and what do they do? both there?"
+  },
+  "sees-a-fault-that-is-not-there": {
+   "looks": "finds a fault in a sentence that is ready",
+   "suggests": "may expect a trap each time",
+   "next": "check three things: start, end, somebody does or is something"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "the groups may not be clear yet, or it is a guess",
+   "next": "check in this order: first letter, last mark, what happens"
+  },
+  "cuts-inside-a-thought": {
+   "looks": "puts the period inside a thought",
+   "suggests": "may go by length or by a feeling for the middle",
+   "next": "read each part aloud alone: does it tell something?"
+  },
+  "taps-another-word": {
+   "looks": "taps a word that is fine",
+   "suggests": "may be guessing, or think that big words need capitals",
+   "next": "ask: is it the first word, a name, or I?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-does-it-need",
+   "can": "check",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "need",
+    "groups": {
+     "c": "a capital at the start",
+     "e": "a mark at the end",
+     "v": "words that tell what happens",
+     "ok": "nothing: it is ready"
+    },
+    "items": [
+     {
+      "t": "the frog sat on a log.",
+      "g": "c",
+      "e": {
+       "ok": "misses-the-capital",
+       "e": "wrong-group",
+       "v": "wrong-group"
+      }
+     },
+     {
+      "t": "my shoes are wet.",
+      "g": "c",
+      "e": {
+       "ok": "misses-the-capital",
+       "e": "wrong-group",
+       "v": "wrong-group"
+      }
+     },
+     {
+      "t": "we saw Ben at the pool.",
+      "g": "c",
+      "e": {
+       "ok": "misses-the-capital",
+       "e": "wrong-group",
+       "v": "wrong-group"
+      }
+     },
+     {
+      "t": "where is the ladder?",
+      "g": "c",
+      "e": {
+       "ok": "misses-the-capital",
+       "e": "wrong-group",
+       "v": "wrong-group"
+      }
+     },
+     {
+      "t": "it rained all day.",
+      "g": "c",
+      "e": {
+       "ok": "misses-the-capital",
+       "e": "wrong-group",
+       "v": "wrong-group"
+      }
+     },
+     {
+      "t": "our cat is called Pepper.",
+      "g": "c",
+      "e": {
+       "ok": "misses-the-capital",
+       "e": "wrong-group",
+       "v": "wrong-group"
+      }
+     },
+     {
+      "t": "The soup is hot",
+      "g": "e",
+      "e": {
+       "ok": "misses-the-end-mark",
+       "c": "wrong-group",
+       "v": "wrong-group"
+      }
+     },
+     {
+      "t": "Where is my other sock",
+      "g": "e",
+      "e": {
+       "ok": "misses-the-end-mark",
+       "c": "wrong-group",
+       "v": "wrong-group"
+      }
+     },
+     {
+      "t": "Birds sing",
+      "g": "e",
+      "e": {
+       "ok": "misses-the-end-mark",
+       "c": "wrong-group",
+       "v": "wrong-group"
+      }
+     },
+     {
+      "t": "Lena and I built a raft",
+      "g": "e",
+      "e": {
+       "ok": "misses-the-end-mark",
+       "c": "wrong-group",
+       "v": "wrong-group"
+      }
+     },
+     {
+      "t": "The bus was late again",
+      "g": "e",
+      "e": {
+       "ok": "misses-the-end-mark",
+       "c": "wrong-group",
+       "v": "wrong-group"
+      }
+     },
+     {
+      "t": "My tooth fell out on Monday",
+      "g": "e",
+      "e": {
+       "ok": "misses-the-end-mark",
+       "c": "wrong-group",
+       "v": "wrong-group"
+      }
+     },
+     {
+      "t": "My big brown dog.",
+      "g": "v",
+      "e": {
+       "ok": "piece-looks-whole",
+       "c": "wrong-group",
+       "e": "wrong-group"
+      }
+     },
+     {
+      "t": "The boy in the yellow boots.",
+      "g": "v",
+      "e": {
+       "ok": "piece-looks-whole",
+       "c": "wrong-group",
+       "e": "wrong-group"
+      }
+     },
+     {
+      "t": "A long, cold, windy night.",
+      "g": "v",
+      "e": {
+       "ok": "piece-looks-whole",
+       "c": "wrong-group",
+       "e": "wrong-group"
+      }
+     },
+     {
+      "t": "Three eggs in a nest.",
+      "g": "v",
+      "e": {
+       "ok": "piece-looks-whole",
+       "c": "wrong-group",
+       "e": "wrong-group"
+      }
+     },
+     {
+      "t": "The old bus with a flat tire.",
+      "g": "v",
+      "e": {
+       "ok": "piece-looks-whole",
+       "c": "wrong-group",
+       "e": "wrong-group"
+      }
+     },
+     {
+      "t": "Lena and her best friend.",
+      "g": "v",
+      "e": {
+       "ok": "piece-looks-whole",
+       "c": "wrong-group",
+       "e": "wrong-group"
+      }
+     },
+     {
+      "t": "Frogs jump.",
+      "g": "ok",
+      "e": {
+       "c": "sees-a-fault-that-is-not-there",
+       "e": "sees-a-fault-that-is-not-there",
+       "v": "short-means-not-ready"
+      }
+     },
+     {
+      "t": "It is cold.",
+      "g": "ok",
+      "e": {
+       "c": "sees-a-fault-that-is-not-there",
+       "e": "sees-a-fault-that-is-not-there",
+       "v": "short-means-not-ready"
+      }
+     },
+     {
+      "t": "My aunt has two goats.",
+      "g": "ok",
+      "e": {
+       "c": "sees-a-fault-that-is-not-there",
+       "e": "sees-a-fault-that-is-not-there",
+       "v": "short-means-not-ready"
+      }
+     },
+     {
+      "t": "Can you hear the rain?",
+      "g": "ok",
+      "e": {
+       "c": "sees-a-fault-that-is-not-there",
+       "e": "sees-a-fault-that-is-not-there",
+       "v": "short-means-not-ready"
+      }
+     },
+     {
+      "t": "Ben ran.",
+      "g": "ok",
+      "e": {
+       "c": "sees-a-fault-that-is-not-there",
+       "e": "sees-a-fault-that-is-not-there",
+       "v": "short-means-not-ready"
+      }
+     },
+     {
+      "t": "The cake was a surprise.",
+      "g": "ok",
+      "e": {
+       "c": "sees-a-fault-that-is-not-there",
+       "e": "sees-a-fault-that-is-not-there",
+       "v": "short-means-not-ready"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "put-in-the-stop",
+   "can": "cut",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "cut",
+    "items": [
+     {
+      "id": "c1",
+      "show": "the dog barked we ran home",
+      "a": "The dog barked. We ran home.",
+      "no": {
+       "The dog. Barked we ran home.": "cuts-inside-a-thought",
+       "The dog barked we. Ran home.": "cuts-inside-a-thought"
+      }
+     },
+     {
+      "id": "c2",
+      "show": "my soup is hot I will wait",
+      "a": "My soup is hot. I will wait.",
+      "no": {
+       "My soup is. Hot I will wait.": "cuts-inside-a-thought",
+       "My soup is hot I. Will wait.": "cuts-inside-a-thought"
+      }
+     },
+     {
+      "id": "c3",
+      "show": "it got dark the owl woke up",
+      "a": "It got dark. The owl woke up.",
+      "no": {
+       "It got. Dark the owl woke up.": "cuts-inside-a-thought",
+       "It got dark the. Owl woke up.": "cuts-inside-a-thought"
+      }
+     },
+     {
+      "id": "c4",
+      "show": "Lena has a kite it is red",
+      "a": "Lena has a kite. It is red.",
+      "no": {
+       "Lena has a. Kite it is red.": "cuts-inside-a-thought",
+       "Lena has a kite it. Is red.": "cuts-inside-a-thought"
+      }
+     },
+     {
+      "id": "c5",
+      "show": "the wind blew my hat flew off",
+      "a": "The wind blew. My hat flew off.",
+      "no": {
+       "The wind blew my hat. Flew off.": "cuts-inside-a-thought",
+       "The wind. Blew my hat flew off.": "cuts-inside-a-thought"
+      }
+     },
+     {
+      "id": "c6",
+      "show": "we were late the bus had left",
+      "a": "We were late. The bus had left.",
+      "no": {
+       "We were. Late the bus had left.": "cuts-inside-a-thought",
+       "We were late the bus. Had left.": "cuts-inside-a-thought"
+      }
+     },
+     {
+      "id": "c7",
+      "show": "Sam fell he hurt his knee",
+      "a": "Sam fell. He hurt his knee.",
+      "no": {
+       "Sam. Fell he hurt his knee.": "cuts-inside-a-thought",
+       "Sam fell he. Hurt his knee.": "cuts-inside-a-thought"
+      }
+     },
+     {
+      "id": "c8",
+      "show": "the baby slept nobody spoke",
+      "a": "The baby slept. Nobody spoke.",
+      "no": {
+       "The baby. Slept nobody spoke.": "cuts-inside-a-thought",
+       "The baby slept nobody. Spoke.": "cuts-inside-a-thought"
+      }
+     },
+     {
+      "id": "c9",
+      "show": "my boots leak I need new ones",
+      "a": "My boots leak. I need new ones.",
+      "no": {
+       "My boots. Leak I need new ones.": "cuts-inside-a-thought",
+       "My boots leak I. Need new ones.": "cuts-inside-a-thought"
+      }
+     },
+     {
+      "id": "c10",
+      "show": "the door opened a goat came in",
+      "a": "The door opened. A goat came in.",
+      "no": {
+       "The door. Opened a goat came in.": "cuts-inside-a-thought",
+       "The door opened a goat. Came in.": "cuts-inside-a-thought"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-word-needs-a-capital",
+   "can": "caps",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "tapWord",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "cap",
+    "items": [
+     {
+      "s": "yesterday we baked bread.",
+      "a": "yesterday"
+     },
+     {
+      "s": "my boots are full of sand.",
+      "a": "my"
+     },
+     {
+      "s": "there is a bee on your sleeve.",
+      "a": "there"
+     },
+     {
+      "s": "nobody saw the tiny door.",
+      "a": "nobody"
+     },
+     {
+      "s": "Yesterday i found a coin.",
+      "a": "i"
+     },
+     {
+      "s": "Mom and i painted the fence.",
+      "a": "i"
+     },
+     {
+      "s": "When it rains, i read.",
+      "a": "i"
+     },
+     {
+      "s": "Last week we met ben at the pool.",
+      "a": "ben"
+     },
+     {
+      "s": "My cousin lives in chicago now.",
+      "a": "chicago"
+     },
+     {
+      "s": "Our club meets on friday after lunch.",
+      "a": "friday"
+     },
+     {
+      "s": "We plant beans in may every year.",
+      "a": "may"
+     },
+     {
+      "s": "Her dog is called pepper.",
+      "a": "pepper"
+     }
+    ]
+   }
+  },
+  {
+   "id": "say-hold-write",
+   "can": "write",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "about": [
+      "something you can see from where you sit",
+      "something that made a noise today",
+      "something you would like to build",
+      "what an animal is doing right now",
+      "the best thing in the kitchen"
+     ]
+    }
+   },
+   "materials": "paper and pencil, or a keyboard",
+   "setup": "choose together: {about}",
+   "ask": "child says one sentence about it aloud | says it again and puts up a finger for each word | writes it down; a hard word goes down by its sounds, with a line under it | reads it aloud and touches each word | then checks: capital? end mark? who, and what happens? | last: looks up the underlined words | ask: what was hardest to keep in mind?",
+   "watch": [
+    {
+     "see": "all the words are there",
+     "means": "may be holding the sentence while writing",
+     "next": "try a longer one"
+    },
+    {
+     "see": "a word is missing",
+     "means": "the hand is slower than the thought; this happens to all writers",
+     "next": "count fingers and written words"
+    },
+    {
+     "see": "writes very little, or says a lot and writes nothing",
+     "means": "the writing itself may be the hard part",
+     "next": "child tells it, you write it, child checks the marks; or use a keyboard"
+    },
+    {
+     "see": "the sentence goes on with and, and, and",
+     "means": "many thoughts at once",
+     "next": "find the place for a stop"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "two-into-one",
+   "can": "join",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "bits": "The cat is old. The cat sleeps all day.",
+      "one": "The old cat sleeps all day."
+     },
+     {
+      "bits": "We have a boat. The boat is small. The boat is blue.",
+      "one": "We have a small blue boat."
+     },
+     {
+      "bits": "Ben ran to the bus. Ben forgot his bag.",
+      "one": "Ben ran to the bus but forgot his bag."
+     },
+     {
+      "bits": "It rained. We played inside.",
+      "one": "It rained, so we played inside."
+     },
+     {
+      "bits": "Lena opened the box. The box was full of buttons.",
+      "one": "Lena opened the box, which was full of buttons."
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write: {bits}",
+   "ask": "child makes one sentence that tells it all | says it aloud first, then writes it | one way: {one} | ask: is there another way? | write that too | which one do you like better, and why? | then child writes two short ones for you to join | any whole sentence that keeps the meaning is right",
+   "watch": [
+    {
+     "see": "leaves out the word that came twice",
+     "means": "may feel how a sentence packs things",
+     "next": "try it on two lines of own writing"
+    },
+    {
+     "see": "joins with and each time",
+     "means": "right, and there are other ways",
+     "next": "offer: but, so, because, who"
+    },
+    {
+     "see": "something is lost",
+     "means": "a lot to hold at once",
+     "next": "tick off each fact"
+    },
+    {
+     "see": "likes the short ones better",
+     "means": "short can be stronger",
+     "next": "ask: where would you use each?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "words-for-a-picture",
+   "can": "write",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "what": [
+      "a photo of your family, a pet or a trip",
+      "a drawing child made",
+      "a thing on a shelf, as in a museum",
+      "three pictures that tell a story"
+     ]
+    }
+   },
+   "materials": "the pictures or the thing | strips of paper | pencil",
+   "setup": "take {what}",
+   "ask": "child writes one sentence for each, for somebody who was not there | put it up where others can read it | somebody reads it aloud | ask the reader: what else would you like to know?",
+   "watch": [
+    {
+     "see": "writes a whole sentence",
+     "means": "uses it for real readers",
+     "next": "ask for one more that tells what came next"
+    },
+    {
+     "see": "writes only a name or two words",
+     "means": "fine for a label",
+     "next": "ask: what is happening there?"
+    },
+    {
+     "see": "is not sure of a spelling",
+     "means": "usual",
+     "next": "write it by sound and look it up before it goes on the wall"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "subject and predicate": "sentence-structure-basics has it",
+  "perfect spelling at once": "it stops the thought; look words up afterwards",
+  "pieces in stories and on signs": "they are fine there; the card on captions says so"
+ },
+ "sources": [
+  "https://www.readingrockets.org/article/56378/"
+ ],
+ "lines": {
+  "need": "what does it still need?",
+  "need.c": "the first letter is small; a sentence starts with a capital",
+  "need.e": "nothing stands at the end; a period, a question mark or an exclamation point shows where it stops",
+  "need.v": "it names somebody or something, but not what they do or what they are like",
+  "need.ok": "capital, end mark, somebody or something, and what they do or are: all there",
+  "cap": "one word needs a capital: which one?",
+  "cap.why": "capitals go on the first word, on names of people, pets, places, days and months, and on the word I",
+  "cut.c1": "two sentences ran together: which way are they put right?",
+  "cut.c1.why": "The dog barked is one thought; We ran home is the next one",
+  "cut.c2": "two sentences ran together: which way are they put right?",
+  "cut.c2.why": "My soup is hot is one thought; I will wait is the next one",
+  "cut.c3": "two sentences ran together: which way are they put right?",
+  "cut.c3.why": "It got dark is one thought; The owl woke up is the next one",
+  "cut.c4": "two sentences ran together: which way are they put right?",
+  "cut.c4.why": "Lena has a kite is one thought; It is red is the next one",
+  "cut.c5": "two sentences ran together: which way are they put right?",
+  "cut.c5.why": "The wind blew is one thought; My hat flew off is the next one",
+  "cut.c6": "two sentences ran together: which way are they put right?",
+  "cut.c6.why": "We were late is one thought; The bus had left is the next one",
+  "cut.c7": "two sentences ran together: which way are they put right?",
+  "cut.c7.why": "Sam fell is one thought; He hurt his knee is the next one",
+  "cut.c8": "two sentences ran together: which way are they put right?",
+  "cut.c8.why": "The baby slept is one thought; Nobody spoke is the next one",
+  "cut.c9": "two sentences ran together: which way are they put right?",
+  "cut.c9.why": "My boots leak is one thought; I need new ones is the next one",
+  "cut.c10": "two sentences ran together: which way are they put right?",
+  "cut.c10.why": "The door opened is one thought; A goat came in is the next one"
+ }
+}

@@ -56,7 +56,7 @@ If you cannot choose between a period and an exclamation mark, both can be right
   type: multiple-choice
   options:
     - "Close the window before it rains."
-    - "Did you hear what happened?"
+    - "Did you hear what happened at school today?"
     - "I cannot believe we won the championship!"
     - "The game starts at three o'clock."
   answer: 2

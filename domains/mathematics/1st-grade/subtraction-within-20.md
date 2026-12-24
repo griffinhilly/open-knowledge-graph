@@ -53,7 +53,7 @@ Small objects are a choking risk for a child under 3 or one who mouths things. U
   type: multiple-choice
   options:
     - "The student used the wrong strategy — they should have drawn a ten frame"
-    - "The student counted the starting number (13) as one of the steps; counting back from 13 means the first step lands on 12, not 13"
+    - "The student counted the starting number, 13, as one of the steps"
     - "The student subtracted in the wrong direction — you should always count forward"
     - "The student stopped too early; they should have counted back 9 steps"
   answer: 1

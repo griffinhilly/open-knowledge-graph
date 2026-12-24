@@ -56,7 +56,7 @@ Small objects are a choking risk for a child under 3 or one who mouths things. U
   type: multiple-choice
   options:
     - "Break the 9 into 5 + 4, then add 5 + 6 = 11, then add 4"
-    - "Break the 6 into 1 + 5, since 9 needs 1 more to reach 10; then compute 10 + 5 = 15"
+    - "Break the 6 into 1 + 5, make 9 + 1 = 10, then add 5"
     - "Break the 6 into 3 + 3, add 9 + 3 = 12, then add 3 more"
     - "Break both numbers in half and add the halves separately"
   answer: 1
@@ -66,7 +66,7 @@ Small objects are a choking risk for a child under 3 or one who mouths things. U
   type: multiple-choice
   options:
     - "Because 10 is the largest single-digit number"
-    - "Because our number system is organized around tens, so adding to 10 is fast and easy"
+    - "Because we count in tens, so adding on to 10 is easy"
     - "Because 10 is always exactly in the middle between any two numbers"
     - "Because you can split 10 evenly, which makes the math simpler"
   answer: 1

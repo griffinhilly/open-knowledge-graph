@@ -61,7 +61,7 @@ If you are stuck, do not guess. Go from a fact you know: 4 × 9 is 4 × 10 less 
   type: multiple-choice
   options:
     - "Because fluency requires knowing the formal definition of multiplication"
-    - "Because fluency also means getting the answer quickly, without building the groups again each time"
+    - "Because fluency also means knowing the answer quickly, without building groups"
     - "Because 5 × 8 and 8 × 5 are different facts and must be memorized separately"
     - "Because skip-counting by 5s to reach 40 is actually faster than recalling a stored fact"
   answer: 1

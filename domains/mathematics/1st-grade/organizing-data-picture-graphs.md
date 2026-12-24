@@ -56,7 +56,7 @@ Small objects are a choking risk for a child under 3 or one who mouths things: u
   type: multiple-choice
   options:
     - "The exact count for each category — something the number list cannot show"
-    - "Which category is biggest at a glance, without needing to compare individual numbers"
+    - "Which fruit is picked most, at a glance"
     - "The names of the students who voted"
     - "The total number of students in the class"
   answer: 1

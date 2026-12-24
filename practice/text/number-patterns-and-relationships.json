@@ -1,0 +1,170 @@
+{
+ "title": "Two patterns side by side",
+ "intro": "Your child is learning to look along a row to see how one pattern grows, and across to see how two patterns go together at the same place. Numbers at the same place make a pair, which is a point on a grid.",
+ "errors": {
+  "counts-on-by-one": {
+   "means": "Your child may have dropped the jump and gone back to ones.",
+   "next": "Ask, \"How much is it from each number to the next?\" Add that again."
+  },
+  "goes-the-wrong-way": {
+   "means": "Your child may have lost the way the row runs.",
+   "next": "Ask, \"Do the numbers get larger or smaller?\""
+  },
+  "gives-the-step": {
+   "means": "Your child may have found the rule and stopped there.",
+   "next": "Say, \"That is the rule. Now use it once.\""
+  },
+  "looks-at-one-pair": {
+   "means": "Your child may stop after the first pair that fits.",
+   "next": "Test it on the next pair."
+  },
+  "reads-along-the-row": {
+   "means": "Your child may be reading along, and not across.",
+   "next": "Cover all but one place. Look at the number of A and the number of B there."
+  },
+  "takes-plus-for-times": {
+   "means": "Your child may be mixing up \"more than\" and \"times as many.\"",
+   "next": "Try both on a later pair."
+  },
+  "turns-it-round": {
+   "means": "Your child may be mixing up which one is larger.",
+   "next": "Ask, \"Which row has the larger numbers?\""
+  },
+  "up-before-across": {
+   "means": "Your child may read the way up first.",
+   "next": "Lay a finger on 0, go across first and say that number first."
+  },
+  "one-line-off": {
+   "means": "Your child may start to count at 1, and not at 0.",
+   "next": "Start with the finger on 0 and count the steps."
+  }
+ },
+ "tasks": {
+  "keep-it-going": {
+   "title": "Keep it going",
+   "about": "This checks whether your child can find the missing number of a pattern."
+  },
+  "what-is-always-true": {
+   "title": "What is always true?",
+   "about": "This checks whether your child can say how two patterns go together at every place."
+  },
+  "pairs-as-points": {
+   "title": "Pairs as points",
+   "about": "This checks whether your child can link a pair of numbers with a point."
+  },
+  "two-savers": {
+   "title": "Two savers",
+   "materials": "Paper and a pencil.",
+   "setup": "Say, \"{x}. {y}.\"",
+   "say": "\"Make a table: the start, then weeks 1, 2 and 3.\" Ask, \"How does the money of Ben go with the money of Ana, each time?\" Then ask, \"What will they have after 10 weeks? Find it without writing every week.\" Ask, \"Why does it stay like that?\" Answer: {p}. After 10 weeks they have {t}. {r}, because {why}.",
+   "watch": [
+    {
+     "see": "Finds what is true each week and uses it for week 10.",
+     "means": "Your child may see the rule across, and not only the steps.",
+     "next": "Ask, \"How could we change one number so that it is no longer so?\""
+    },
+    {
+     "see": "Tells only how much each one gets a week.",
+     "means": "Your child is reading along the row.",
+     "next": "Point to one week and ask, \"How do these two numbers go together?\""
+    },
+    {
+     "see": "Finds a rule that fits one week only.",
+     "means": "That is a good start.",
+     "next": "Say, \"Try it on the next week.\""
+    },
+    {
+     "see": "Leaves out the start, or takes it for week 1.",
+     "means": "Week 0 is the start, before anything is saved.",
+     "next": "Write 0 beside the start."
+    }
+   ]
+  },
+  "where-will-the-next-dot-be": {
+   "title": "Where is the next dot?",
+   "materials": "Squared paper and a pencil.",
+   "setup": "Draw a grid with numbers from 0 along the bottom and up the side. Write the rules. A: {a}. B: {b}.",
+   "say": "\"Write the first four numbers of A and of B, make pairs, and draw a dot for each: A across, B up.\" Before the next dot, ask, \"Where will it be? Why?\" Then ask, \"What do the dots look like? Why?\" Answer: {p}, and next {n}. It is {s}: {why}.",
+   "watch": [
+    {
+     "see": "Uses the steps across and up to place the next dot.",
+     "means": "Your child may link the rule and the picture.",
+     "next": "Ask, \"How would it look if B went up faster?\""
+    },
+    {
+     "see": "Pairs the first of A with the second of B.",
+     "means": "Your child may lose the place.",
+     "next": "Write the two rows under one another and ring what stands together."
+    },
+    {
+     "see": "Goes up first, then across.",
+     "means": "This is the best-known slip on a grid.",
+     "next": "Say each time, \"A across, B up.\""
+    },
+    {
+     "see": "Says that dots always make a straight line.",
+     "means": "That is true only when both steps stay the same.",
+     "next": "Ask, \"What must the rule do for a bend?\""
+    }
+   ]
+  },
+  "make-the-rules": {
+   "title": "Make the rules",
+   "materials": "Paper and a pencil.",
+   "setup": "Write at the top: {w}.",
+   "say": "\"Make two rules, each with a start and a step, so that this is always true. Write the first five numbers of both and check.\" Ask, \"How did you choose the start? And the step?\" Answer: for example, {e}. What matters is that {k}.",
+   "watch": [
+    {
+     "see": "Chooses start and step on purpose and checks every place.",
+     "means": "Your child may know what makes the relationship.",
+     "next": "Say, \"Find a very different pair of rules for the same.\""
+    },
+    {
+     "see": "Writes B from A number by number, then looks for its rule.",
+     "means": "That is a clever way.",
+     "next": "Ask, \"What is the step of B?\""
+    },
+    {
+     "see": "Has it true at one place only.",
+     "means": "Your child may have looked at the first pair or the step alone.",
+     "next": "Check the third place together and ask, \"What has to change?\""
+    },
+    {
+     "see": "Does not know where to begin.",
+     "means": "Your child may need a start.",
+     "next": "Say, \"Take any A you like. What must B be at the first place?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "pair.p1": "Compare the numbers at the same place. What is always true? Tap one. Then tap the check mark.",
+  "pair.p1.why": "At every place: A × 2 = B; it starts 0 and 0, and B grows 2 times as fast.",
+  "pair.p2": "Compare the numbers at the same place. What is always true? Tap one. Then tap the check mark.",
+  "pair.p2.why": "Both grow by 3, so the head start of 5 stays.",
+  "pair.p3": "Compare the numbers at the same place. What is always true? Tap one. Then tap the check mark.",
+  "pair.p3.why": "At every place two of B make one of A.",
+  "pair.p4": "Compare the numbers at the same place. What is always true? Tap one. Then tap the check mark.",
+  "pair.p4.why": "At every place: A × 3 = B; it starts 0 and 0, and B grows 3 times as fast.",
+  "pair.p5": "Compare the numbers at the same place. What is always true? Tap one. Then tap the check mark.",
+  "pair.p5.why": "Both grow by 4, so the head start of 10 stays.",
+  "pair.p6": "Compare the numbers at the same place. What is always true? Tap one. Then tap the check mark.",
+  "pair.p6.why": "At every place: A × 4 = B; it starts 0 and 0, and B grows 4 times as fast.",
+  "pair.p7": "Compare the numbers at the same place. What is always true? Tap one. Then tap the check mark.",
+  "pair.p7.why": "Both grow by 5, so the head start of 4 stays.",
+  "pair.p8": "Compare the numbers at the same place. What is always true? Tap one. Then tap the check mark.",
+  "pair.p8.why": "At every place two of B make one of A.",
+  "pair.p9": "Compare the numbers at the same place. What is always true? Tap one. Then tap the check mark.",
+  "pair.p9.why": "At every place: A × 3 = B; it starts 0 and 0, and B grows 3 times as fast.",
+  "pair.p10": "Compare the numbers at the same place. What is always true? Tap one. Then tap the check mark.",
+  "pair.p10.why": "Both grow by 2, so the head start of 7 stays.",
+  "pair.p11": "Compare the numbers at the same place. What is always true? Tap one. Then tap the check mark.",
+  "pair.p11.why": "At every place two of B make one of A.",
+  "pair.p12": "Compare the numbers at the same place. What is always true? Tap one. Then tap the check mark.",
+  "pair.p12.why": "At every place: A × 5 = B; it starts 0 and 0, and B grows 5 times as fast.",
+  "pair.p13": "Compare the numbers at the same place. What is always true? Tap one. Then tap the check mark.",
+  "pair.p13.why": "Both grow by 6, so the head start of 3 stays.",
+  "pair.p14": "Compare the numbers at the same place. What is always true? Tap one. Then tap the check mark.",
+  "pair.p14.why": "At every place: A × 2 = B; it starts 0 and 0, and B grows 2 times as fast."
+ }
+}

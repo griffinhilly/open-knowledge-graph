@@ -64,7 +64,7 @@ If stuck, use 3 things, hide 1 and ask who is still here.
 - question: "A child starts with 7 blocks, hides 3 under a cup, and counts the remaining 4. What is the 'whole' in this situation, and what are the two 'parts'?"
   type: multiple-choice
   options:
-    - "Whole = 7; Parts = 3 (hidden) and 4 (remaining)"
+    - "Whole = 7; Parts = 3 and 4"
     - "Whole = 4; Parts = 3 and 7"
     - "Whole = 3; Parts = 4 and 7"
     - "Whole = 7; Parts = 7 and 0"

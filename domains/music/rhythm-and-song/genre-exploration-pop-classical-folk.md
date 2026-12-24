@@ -47,7 +47,7 @@ If you are stuck, listen for one thing only, such as the drums.
 ```yaml
 - question: "What is a genre in music?"
   type: multiple-choice
-  options: ["A type of instrument", "A category of music with shared characteristics", "A way to play drums", "The speed of a song"]
+  options: ["A type of instrument used in a band", "A kind of music with shared features", "A way to play drums", "The speed of a song"]
   answer: 1
   explanation: "A genre is a category or group of music that shares certain characteristics like instruments, form, and style."
 
@@ -70,7 +70,7 @@ If you are stuck, listen for one thing only, such as the drums.
   type: multiple-choice
   options:
     - "The singers cannot remember music"
-    - "People learned it by ear from each other"
+    - "People learned it from others by ear"
     - "The printed notes were wrong"
     - "It was written for an orchestra"
   answer: 1

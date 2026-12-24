@@ -60,7 +60,7 @@ If the child is stuck, say the whole row from the start and leave a pause for th
   type: multiple-choice
   options:
     - "They are right — a real pattern never changes at all"
-    - "The colors do change, but they change in a predictable, repeating way — that is exactly what makes it a pattern"
+    - "The colors change in a repeating way, so it is a pattern"
     - "It is only a pattern if there are more than six items"
     - "Colors cannot form patterns — only shapes can"
   answer: 1

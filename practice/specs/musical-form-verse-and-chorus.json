@@ -1,0 +1,510 @@
+{
+ "topic": "musical-form-verse-and-chorus",
+ "understand": {
+  "verse": "verse: the tune comes back, mostly with new words; it carries the story on",
+  "chorus": "chorus: tune and words come back, the same each time",
+  "test": "to tell them apart, wait until each has come twice",
+  "not": "loud, first, short or best-loved does not make a chorus, though many choruses are strong",
+  "forms": "some songs have only verses, some begin with the chorus, some have a new part once (often called a bridge)",
+  "why": "what comes back lets people join in; what changes keeps them listening"
+ },
+ "can": {
+  "tell": {
+   "claim": "recognize",
+   "does": "decides by what comes back whether it is verse or chorus"
+  },
+  "map": {
+   "claim": "recognize",
+   "does": "reads and writes the plan of a song in letters"
+  },
+  "hear": {
+   "claim": "transfer",
+   "does": "follows the plan of a real song by ear"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "writes new verses for a chorus"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "finds out what each part does by leaving it out"
+  }
+ },
+ "errors": {
+  "mixes-up-verse-and-chorus": {
+   "looks": "swaps the two names",
+   "suggests": "both come back; one brings new words",
+   "next": "ask: could I sing it the second time without new words?"
+  },
+  "misses-the-sign": {
+   "looks": "says you cannot tell, though the words or the tune come back",
+   "suggests": "may be careful, or may wait for a louder sign",
+   "next": "ask: what comes back: the tune, the words or both?"
+  },
+  "loud-or-liked-means-chorus": {
+   "looks": "goes by loud, high or best-loved",
+   "suggests": "many choruses are like that, but verses can be too",
+   "next": "think of a song with a quiet chorus"
+  },
+  "first-means-verse": {
+   "looks": "goes by the place or by the size",
+   "suggests": "many songs do begin with a verse, not all",
+   "next": "ask: what would happen if the song began with the chorus?"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks a plan that is nearly the same",
+   "suggests": "may have read only the first letters",
+   "next": "sing it on two notes: low for V, high for C"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks one that does not fit at all",
+   "suggests": "may be new, or a guess",
+   "next": "say verse or chorus for each letter, one after the other"
+  },
+  "no-sign-in-it": {
+   "looks": "chooses verse or chorus where neither can be told",
+   "suggests": "may be going by something that both parts can have",
+   "next": "ask: could the other part be like that too?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "verse-chorus-or-cannot-tell",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "ask": "part",
+    "groups": {
+     "v": "the verse",
+     "c": "the chorus",
+     "q": "you cannot tell from this"
+    },
+    "items": [
+     {
+      "t": "Its words come back each time just as they were.",
+      "g": "c",
+      "e": {
+       "v": "mixes-up-verse-and-chorus",
+       "q": "misses-the-sign"
+      }
+     },
+     {
+      "t": "It returns after each part of the story, word for word.",
+      "g": "c",
+      "e": {
+       "v": "mixes-up-verse-and-chorus",
+       "q": "misses-the-sign"
+      }
+     },
+     {
+      "t": "You could sing it the third time without having learned new words.",
+      "g": "c",
+      "e": {
+       "v": "mixes-up-verse-and-chorus",
+       "q": "misses-the-sign"
+      }
+     },
+     {
+      "t": "Everybody joins in, since its words never change.",
+      "g": "c",
+      "e": {
+       "v": "mixes-up-verse-and-chorus",
+       "q": "misses-the-sign"
+      }
+     },
+     {
+      "t": "You hear it four times, always with the same words and tune.",
+      "g": "c",
+      "e": {
+       "v": "mixes-up-verse-and-chorus",
+       "q": "misses-the-sign"
+      }
+     },
+     {
+      "t": "Its words and tune are the same at the start, in the middle and at the end.",
+      "g": "c",
+      "e": {
+       "v": "mixes-up-verse-and-chorus",
+       "q": "misses-the-sign"
+      }
+     },
+     {
+      "t": "It is written once on the page, with the note: sing again after 1, 2 and 3.",
+      "g": "c",
+      "e": {
+       "v": "mixes-up-verse-and-chorus",
+       "q": "misses-the-sign"
+      }
+     },
+     {
+      "t": "The tune is the one from before, and the words tell what happened next.",
+      "g": "v",
+      "e": {
+       "c": "mixes-up-verse-and-chorus",
+       "q": "misses-the-sign"
+      }
+     },
+     {
+      "t": "Its tune comes three times, each time with new words.",
+      "g": "v",
+      "e": {
+       "c": "mixes-up-verse-and-chorus",
+       "q": "misses-the-sign"
+      }
+     },
+     {
+      "t": "It carries the story on, to the tune of the first part.",
+      "g": "v",
+      "e": {
+       "c": "mixes-up-verse-and-chorus",
+       "q": "misses-the-sign"
+      }
+     },
+     {
+      "t": "You need the sheet here: the words are different each time.",
+      "g": "v",
+      "e": {
+       "c": "mixes-up-verse-and-chorus",
+       "q": "misses-the-sign"
+      }
+     },
+     {
+      "t": "It has the numbers 1, 2 and 3 on the page, each with its own words.",
+      "g": "v",
+      "e": {
+       "c": "mixes-up-verse-and-chorus",
+       "q": "misses-the-sign"
+      }
+     },
+     {
+      "t": "First the ship leaves, then it sinks, and the tune is the same.",
+      "g": "v",
+      "e": {
+       "c": "mixes-up-verse-and-chorus",
+       "q": "misses-the-sign"
+      }
+     },
+     {
+      "t": "The tune returns, but the words are new.",
+      "g": "v",
+      "e": {
+       "c": "mixes-up-verse-and-chorus",
+       "q": "misses-the-sign"
+      }
+     },
+     {
+      "t": "It is a good deal louder than all the rest of the song.",
+      "g": "q",
+      "e": {
+       "c": "loud-or-liked-means-chorus",
+       "v": "no-sign-in-it"
+      }
+     },
+     {
+      "t": "It is the very first thing you hear when the song begins.",
+      "g": "q",
+      "e": {
+       "c": "no-sign-in-it",
+       "v": "first-means-verse"
+      }
+     },
+     {
+      "t": "A drum joins in here, and people begin to clap along.",
+      "g": "q",
+      "e": {
+       "c": "loud-or-liked-means-chorus",
+       "v": "no-sign-in-it"
+      }
+     },
+     {
+      "t": "It is the part Ben likes best and hums on the way home.",
+      "g": "q",
+      "e": {
+       "c": "loud-or-liked-means-chorus",
+       "v": "no-sign-in-it"
+      }
+     },
+     {
+      "t": "It is quite short, only two lines, and soon over.",
+      "g": "q",
+      "e": {
+       "c": "no-sign-in-it",
+       "v": "first-means-verse"
+      }
+     },
+     {
+      "t": "Two people sing it together, one high and one low.",
+      "g": "q",
+      "e": {
+       "c": "no-sign-in-it",
+       "v": "no-sign-in-it"
+      }
+     },
+     {
+      "t": "It has the highest notes of the song, and they are long.",
+      "g": "q",
+      "e": {
+       "c": "loud-or-liked-means-chorus",
+       "v": "no-sign-in-it"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "plan-in-letters",
+   "can": "map",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "items": 9,
+   "params": {
+    "ask": "map",
+    "flip": true,
+    "pairs": [
+     {
+      "q": "story, chorus, story, chorus",
+      "a": "V C V C",
+      "near": [
+       "V C V C V",
+       "V C V C C"
+      ]
+     },
+     {
+      "q": "it opens with the chorus, then story and chorus take turns",
+      "a": "C V C V C",
+      "near": [
+       "V C V C",
+       "V C V C V"
+      ]
+     },
+     {
+      "q": "just two verses before the first chorus",
+      "a": "V V C V C",
+      "near": [
+       "V V V C",
+       "V C V C"
+      ]
+     },
+     {
+      "q": "it has verses and no chorus",
+      "a": "V V V V",
+      "near": [
+       "V V V C",
+       "C C C C"
+      ]
+     },
+     {
+      "q": "story, chorus, story, then the chorus twice in a row",
+      "a": "V C V C C",
+      "near": [
+       "V C V C",
+       "V C V C B C"
+      ]
+     },
+     {
+      "q": "a new part, B, comes just once, right before the last chorus",
+      "a": "V C V C B C",
+      "near": [
+       "B V C V C",
+       "V C V C C"
+      ]
+     },
+     {
+      "q": "verse and chorus take turns, and a verse comes last",
+      "a": "V C V C V",
+      "near": [
+       "V C V C",
+       "C V C V C"
+      ]
+     },
+     {
+      "q": "three verses, with one chorus at the very end",
+      "a": "V V V C",
+      "near": [
+       "V V C V C",
+       "V V V V"
+      ]
+     },
+     {
+      "q": "it opens with a new part, B, that never comes back",
+      "a": "B V C V C",
+      "near": [
+       "V C V C B C",
+       "V C V C"
+      ]
+     },
+     {
+      "q": "only the chorus, again and again",
+      "a": "C C C C",
+      "near": [
+       "V V V V",
+       "C V C V C"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "cards-up",
+   "can": "hear",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "song": [
+      "a song child knows by heart",
+      "a song from the radio",
+      "a song an older person in your family likes",
+      "a song in a language you do not speak"
+     ]
+    }
+   },
+   "materials": "slips of paper marked V, C and ? | the song, sung or played; a grown-up checks the words first",
+   "setup": "choose {song}",
+   "ask": "listen once with nothing to do | second time: child holds up V, C or ? as it goes | lay the slips in a row as the plan of the song | ask: how did you know that it was the chorus? | is there a part that comes only once? put ? | sing or play it again and point along the row | compare with a second song: same plan or another?",
+   "watch": [
+    {
+     "see": "waits until a part comes back before deciding",
+     "means": "uses the right test",
+     "next": "try a song that begins with its chorus"
+    },
+    {
+     "see": "puts up C for the loudest part",
+     "means": "often right, not always",
+     "next": "ask: do the words come back?"
+    },
+    {
+     "see": "finds no chorus",
+     "means": "can well be so",
+     "next": "count how often the tune comes back: a song of verses only"
+    },
+    {
+     "see": "you two disagree",
+     "means": "some songs are not clear",
+     "next": "say what each of you heard; both plans can stand"
+    }
+   ],
+   "safety": "sing, do not shout; nothing loud close to an ear; music at a volume you can talk over"
+  },
+  {
+   "id": "new-verses-for-a-chorus",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "chorus": "Rain on the window, rain on the door, rain on the boots that we left on the floor.",
+      "first": "The cat went out at half past two, and came back in with one wet shoe."
+     },
+     {
+      "chorus": "Up, up, up goes the big red kite, over the town and out of sight.",
+      "first": "It passed a baker on the way, who gave it bread and said good day."
+     },
+     {
+      "chorus": "Who has my hat? Who has my hat? Is it the dog or is it the cat?",
+      "first": "I looked for it below the bed, and found a pair of socks instead."
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "this is the chorus, made up for this page: {chorus} | and the first verse: {first}",
+   "ask": "say or sing both on any tune, or on two notes | child writes a second and a third verse that carry the story on, to the tune of the first | then perform: verse, chorus, verse, chorus, verse, chorus | everybody joins in the chorus | ask: why can they join in there and not in the verses?",
+   "watch": [
+    {
+     "see": "new words, and the tune still fits",
+     "means": "may have the idea of a verse",
+     "next": "add a part that comes only once"
+    },
+    {
+     "see": "too many words for the tune",
+     "means": "usual",
+     "next": "tap the first verse and fit the new words to the taps"
+    },
+    {
+     "see": "changes the chorus too",
+     "means": "some song writers do, a little",
+     "next": "ask: can the others still join in?"
+    },
+    {
+     "see": "writes with no rhyme",
+     "means": "rhymes are not needed",
+     "next": "sing it: does it go well?"
+    }
+   ],
+   "safety": "sing, do not shout; nothing loud close to an ear; music at a volume you can talk over"
+  },
+  {
+   "id": "take-a-part-away",
+   "can": "why",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "what": [
+      "sing it with no chorus at all",
+      "sing only the chorus, four times",
+      "swap the second verse with the first",
+      "sing the chorus first"
+     ]
+    }
+   },
+   "materials": "a song with verses and a chorus that both of you know",
+   "setup": "first sing the song as it is",
+   "ask": "bet: what will be lost, or better, if you {what}? | try it | ask: does the story still work? could a stranger join in? which way would you choose for a bus trip, and which for telling a story? | say in one line what a verse does, and in one line what a chorus does",
+   "watch": [
+    {
+     "see": "says that verses move on and the chorus comes home",
+     "means": "the heart of it",
+     "next": "look for a song with no chorus: what comes home there?"
+    },
+    {
+     "see": "says nothing is lost",
+     "means": "true for some songs",
+     "next": "try it on a song with a story"
+    },
+    {
+     "see": "likes the changed way better",
+     "means": "fine",
+     "next": "write down its plan in letters"
+    }
+   ],
+   "safety": "sing, do not shout; nothing loud close to an ear; music at a volume you can talk over"
+  }
+ ],
+ "left_out": {
+  "pop songs by name": "they change quickly, and their words belong to somebody",
+  "the word refrain": "people use it in different ways",
+  "which is louder": "proves nothing"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Verse–chorus_form"
+ ],
+ "lines": {
+  "part": "somebody tells you about one part of a song: which part is it?",
+  "part.v": "the tune comes back and the words are new: a verse",
+  "part.c": "words and tune come back unchanged: the chorus",
+  "part.q": "a verse can be like that, and a chorus too; you must know what comes back",
+  "map": "V is a verse, C is the chorus: which plan fits?",
+  "map.flip": "V is a verse, C is the chorus: which words fit this plan?",
+  "map.why": "read the letters from left to right, as you would hear the parts"
+ }
+}

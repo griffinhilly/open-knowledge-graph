@@ -53,7 +53,7 @@ Wiggling is fine. Do not quiz.
 ```yaml
 - question: "What do you do when someone reads a story to you?"
   type: multiple-choice
-  options: ["You read the words by yourself", "You sit very, very still and do not move", "You listen, look at pictures, and imagine what happens", "You take a nap"]
+  options: ["You read the words by yourself", "You sit very, very still and do not move", "You listen and picture what happens", "You take a nap"]
   answer: 2
   explanation: "When someone reads to you, you listen carefully, watch the pictures, and use your imagination to picture the story in your mind."
 
@@ -69,7 +69,7 @@ Wiggling is fine. Do not quiz.
 
 - question: "Is it okay to wiggle, move around, or point at pictures while being read to?"
   type: multiple-choice
-  options: ["No, you must sit completely still", "Yes, it is fine to move and react while listening", "Only on certain days", "Only in the morning"]
+  options: ["No, you must sit completely still", "Yes, moving a little is fine", "Only on certain days", "Only in the morning"]
   answer: 1
   explanation: "It is totally fine to wiggle, point, clap, or react while listening. Your body can move while you listen!"
 

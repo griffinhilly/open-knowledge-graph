@@ -53,7 +53,7 @@ If your child is stuck or shy, use toys as listeners, or tell it yourself and le
 ```yaml
 - question: "What does it mean to share a story?"
   type: multiple-choice
-  options: ["You have to give away your book", "You tell someone about a story you love or show them the pictures", "Only grown-ups can share stories", "You cannot keep the book after sharing"]
+  options: ["You have to give away your book", "You tell someone about a story you love", "Only grown-ups can share stories", "You cannot keep the book after sharing"]
   answer: 1
   explanation: "Sharing a story means telling someone else about a book you love or showing them the pictures so they can enjoy it too."
 
@@ -69,7 +69,7 @@ If your child is stuck or shy, use toys as listeners, or tell it yourself and le
 
 - question: "Why is it good to share stories with other people?"
   type: multiple-choice
-  options: ["Because you have to follow the rules", "Because it helps people discover stories they might enjoy and creates connection", "Because no one cares about stories", "Stories should be kept secret"]
+  options: ["Because you have to follow the rules", "Because others may enjoy them too", "Because no one cares about stories", "Stories should be kept secret"]
   answer: 1
   explanation: "Someone may find a new favorite, and two people who know the same story have something to talk and laugh about."
 

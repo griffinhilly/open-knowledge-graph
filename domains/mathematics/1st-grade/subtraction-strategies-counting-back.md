@@ -56,7 +56,7 @@ Small objects are a choking risk for a child under 3 or one who mouths things. U
   type: multiple-choice
   options:
     - "She used the wrong starting number — she should have started at 3"
-    - "She counted the starting number (9) as one of her three steps instead of just her starting position"
+    - "She counted the starting number, 9, as one of her three steps"
     - "She counted forward instead of backward"
     - "She took one step too many; she should have stopped at 8"
   answer: 1

@@ -48,7 +48,7 @@ If you are stuck, ask only one thing: is the opening smaller or larger than the 
   options:
     - "The large clock's angle is bigger because its hands are longer"
     - "The small clock's angle is bigger because the hands are closer together"
-    - "The angles are equal — angle size depends on rotation, not the length of the rays"
+    - "The angles are equal — size depends on turn, not hand length"
     - "You cannot compare angles on clocks of different sizes"
   answer: 2
   explanation: "Angle size is the amount of rotation between two rays — how far you'd turn one ray to land on the other. Both clock faces show 3:00, so both pairs of hands are rotated the same amount apart. The length of the hands (the rays) is irrelevant. This is why angles are measured in degrees (a unit of rotation), not inches."

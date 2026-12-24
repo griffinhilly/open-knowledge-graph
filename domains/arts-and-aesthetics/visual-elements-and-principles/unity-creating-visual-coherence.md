@@ -55,7 +55,7 @@ Stuck because it falls apart? Let one color or one shape come back in three plac
   options:
     - "Make one of them bigger"
     - "Add a cloud and a shoe"
-    - "Give each one the same red stripe"
+    - "Add one red stripe to each"
     - "Turn the sheet over"
   answer: 2
   explanation: "Something that comes back in all of them makes them look like a set."

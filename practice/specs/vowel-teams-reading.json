@@ -1,0 +1,776 @@
+{
+ "topic": "vowel-teams-reading",
+ "understand": {
+  "what": "a vowel team is two or more letters that stand together for one vowel sound: ai in rain, oa in boat, ow in snow",
+  "y": "y and w can be in a team too: ay in play, ow in cow",
+  "two": "many teams have two common sounds: ea in seat and bread, ow in snow and cow",
+  "flex": "try the sound you know best; if that is no word, or does not fit the line, try the other",
+  "part": "sometimes two vowels stand side by side and are no team: li-on, qui-et",
+  "saying": "the saying that the first of two vowels does the talking is true for less than half of the words",
+  "accent": "accents differ: roof, root, been and aunt are said in more than one way; none is wrong"
+ },
+ "can": {
+  "team": {
+   "claim": "recognize",
+   "does": "tells a team from two vowels that part"
+  },
+  "two": {
+   "claim": "recognize",
+   "does": "sorts words with ow by their sound"
+  },
+  "fit": {
+   "claim": "transfer",
+   "does": "uses the meaning to choose the sound"
+  },
+  "test": {
+   "claim": "explain",
+   "does": "tests a well-known saying on real words"
+  },
+  "build": {
+   "claim": "produce",
+   "does": "makes words by changing the team"
+  }
+ },
+ "errors": {
+  "splits-a-team": {
+   "looks": "gives a one-beat word two beats",
+   "suggests": "may say a sound for each letter",
+   "next": "say the word as you always do and clap it"
+  },
+  "two-vowels-must-be-a-team": {
+   "looks": "reads lion or quiet in one beat",
+   "suggests": "may have learned that two vowels always join",
+   "next": "try both; which one is a word you know?"
+  },
+  "one-sound-for-a-team": {
+   "looks": "uses the other sound of ow",
+   "suggests": "may have met one of the two sounds much more often",
+   "next": "say it both ways; which one is a word?"
+  },
+  "does-not-use-the-meaning": {
+   "looks": "picks the other sound of the same letters",
+   "suggests": "may read the word before the line is finished",
+   "next": "read to the end of the line, then say the word"
+  },
+  "wrong-sound-altogether": {
+   "looks": "picks a word that fits neither sound",
+   "suggests": "may be guessing, or go by the letters at the ends",
+   "next": "say the word aloud, then each choice"
+  }
+ },
+ "tasks": [
+  {
+   "id": "team-or-two-beats",
+   "can": "team",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "team",
+    "groups": {
+     "one": "1 beat: a team",
+     "two": "2 beats: they part"
+    },
+    "items": [
+     {
+      "t": "boat",
+      "g": "one",
+      "e": {
+       "two": "splits-a-team"
+      }
+     },
+     {
+      "t": "rain",
+      "g": "one",
+      "e": {
+       "two": "splits-a-team"
+      }
+     },
+     {
+      "t": "green",
+      "g": "one",
+      "e": {
+       "two": "splits-a-team"
+      }
+     },
+     {
+      "t": "moon",
+      "g": "one",
+      "e": {
+       "two": "splits-a-team"
+      }
+     },
+     {
+      "t": "toast",
+      "g": "one",
+      "e": {
+       "two": "splits-a-team"
+      }
+     },
+     {
+      "t": "train",
+      "g": "one",
+      "e": {
+       "two": "splits-a-team"
+      }
+     },
+     {
+      "t": "bread",
+      "g": "one",
+      "e": {
+       "two": "splits-a-team"
+      }
+     },
+     {
+      "t": "cheese",
+      "g": "one",
+      "e": {
+       "two": "splits-a-team"
+      }
+     },
+     {
+      "t": "goat",
+      "g": "one",
+      "e": {
+       "two": "splits-a-team"
+      }
+     },
+     {
+      "t": "steak",
+      "g": "one",
+      "e": {
+       "two": "splits-a-team"
+      }
+     },
+     {
+      "t": "juice",
+      "g": "one",
+      "e": {
+       "two": "splits-a-team"
+      }
+     },
+     {
+      "t": "cloud",
+      "g": "one",
+      "e": {
+       "two": "splits-a-team"
+      }
+     },
+     {
+      "t": "house",
+      "g": "one",
+      "e": {
+       "two": "splits-a-team"
+      }
+     },
+     {
+      "t": "piece",
+      "g": "one",
+      "e": {
+       "two": "splits-a-team"
+      }
+     },
+     {
+      "t": "lion",
+      "g": "two",
+      "e": {
+       "one": "two-vowels-must-be-a-team"
+      }
+     },
+     {
+      "t": "giant",
+      "g": "two",
+      "e": {
+       "one": "two-vowels-must-be-a-team"
+      }
+     },
+     {
+      "t": "diet",
+      "g": "two",
+      "e": {
+       "one": "two-vowels-must-be-a-team"
+      }
+     },
+     {
+      "t": "quiet",
+      "g": "two",
+      "e": {
+       "one": "two-vowels-must-be-a-team"
+      }
+     },
+     {
+      "t": "create",
+      "g": "two",
+      "e": {
+       "one": "two-vowels-must-be-a-team"
+      }
+     },
+     {
+      "t": "react",
+      "g": "two",
+      "e": {
+       "one": "two-vowels-must-be-a-team"
+      }
+     },
+     {
+      "t": "fluid",
+      "g": "two",
+      "e": {
+       "one": "two-vowels-must-be-a-team"
+      }
+     },
+     {
+      "t": "neon",
+      "g": "two",
+      "e": {
+       "one": "two-vowels-must-be-a-team"
+      }
+     },
+     {
+      "t": "chaos",
+      "g": "two",
+      "e": {
+       "one": "two-vowels-must-be-a-team"
+      }
+     },
+     {
+      "t": "ruin",
+      "g": "two",
+      "e": {
+       "one": "two-vowels-must-be-a-team"
+      }
+     },
+     {
+      "t": "duet",
+      "g": "two",
+      "e": {
+       "one": "two-vowels-must-be-a-team"
+      }
+     },
+     {
+      "t": "poet",
+      "g": "two",
+      "e": {
+       "one": "two-vowels-must-be-a-team"
+      }
+     },
+     {
+      "t": "riot",
+      "g": "two",
+      "e": {
+       "one": "two-vowels-must-be-a-team"
+      }
+     },
+     {
+      "t": "science",
+      "g": "two",
+      "e": {
+       "one": "two-vowels-must-be-a-team"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "snow-or-cow",
+   "can": "two",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "ow",
+    "groups": {
+     "snow": "as in snow",
+     "cow": "as in cow"
+    },
+    "items": [
+     {
+      "t": "blow",
+      "g": "snow",
+      "e": {
+       "cow": "one-sound-for-a-team"
+      }
+     },
+     {
+      "t": "show",
+      "g": "snow",
+      "e": {
+       "cow": "one-sound-for-a-team"
+      }
+     },
+     {
+      "t": "grow",
+      "g": "snow",
+      "e": {
+       "cow": "one-sound-for-a-team"
+      }
+     },
+     {
+      "t": "low",
+      "g": "snow",
+      "e": {
+       "cow": "one-sound-for-a-team"
+      }
+     },
+     {
+      "t": "throw",
+      "g": "snow",
+      "e": {
+       "cow": "one-sound-for-a-team"
+      }
+     },
+     {
+      "t": "window",
+      "g": "snow",
+      "e": {
+       "cow": "one-sound-for-a-team"
+      }
+     },
+     {
+      "t": "yellow",
+      "g": "snow",
+      "e": {
+       "cow": "one-sound-for-a-team"
+      }
+     },
+     {
+      "t": "slow",
+      "g": "snow",
+      "e": {
+       "cow": "one-sound-for-a-team"
+      }
+     },
+     {
+      "t": "pillow",
+      "g": "snow",
+      "e": {
+       "cow": "one-sound-for-a-team"
+      }
+     },
+     {
+      "t": "crow",
+      "g": "snow",
+      "e": {
+       "cow": "one-sound-for-a-team"
+      }
+     },
+     {
+      "t": "rainbow",
+      "g": "snow",
+      "e": {
+       "cow": "one-sound-for-a-team"
+      }
+     },
+     {
+      "t": "elbow",
+      "g": "snow",
+      "e": {
+       "cow": "one-sound-for-a-team"
+      }
+     },
+     {
+      "t": "now",
+      "g": "cow",
+      "e": {
+       "snow": "one-sound-for-a-team"
+      }
+     },
+     {
+      "t": "brown",
+      "g": "cow",
+      "e": {
+       "snow": "one-sound-for-a-team"
+      }
+     },
+     {
+      "t": "town",
+      "g": "cow",
+      "e": {
+       "snow": "one-sound-for-a-team"
+      }
+     },
+     {
+      "t": "crowd",
+      "g": "cow",
+      "e": {
+       "snow": "one-sound-for-a-team"
+      }
+     },
+     {
+      "t": "flower",
+      "g": "cow",
+      "e": {
+       "snow": "one-sound-for-a-team"
+      }
+     },
+     {
+      "t": "down",
+      "g": "cow",
+      "e": {
+       "snow": "one-sound-for-a-team"
+      }
+     },
+     {
+      "t": "clown",
+      "g": "cow",
+      "e": {
+       "snow": "one-sound-for-a-team"
+      }
+     },
+     {
+      "t": "crown",
+      "g": "cow",
+      "e": {
+       "snow": "one-sound-for-a-team"
+      }
+     },
+     {
+      "t": "wow",
+      "g": "cow",
+      "e": {
+       "snow": "one-sound-for-a-team"
+      }
+     },
+     {
+      "t": "frown",
+      "g": "cow",
+      "e": {
+       "snow": "one-sound-for-a-team"
+      }
+     },
+     {
+      "t": "powder",
+      "g": "cow",
+      "e": {
+       "snow": "one-sound-for-a-team"
+      }
+     },
+     {
+      "t": "eyebrow",
+      "g": "cow",
+      "e": {
+       "snow": "one-sound-for-a-team"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-it-rhyme-with",
+   "can": "fit",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "rhyme",
+    "items": [
+     {
+      "id": "r1",
+      "show": "Last night I read the whole book.",
+      "a": "bed",
+      "no": {
+       "seed": "does-not-use-the-meaning",
+       "ride": "wrong-sound-altogether"
+      }
+     },
+     {
+      "id": "r2",
+      "show": "I want to read this book tomorrow.",
+      "a": "seed",
+      "no": {
+       "bed": "does-not-use-the-meaning",
+       "ride": "wrong-sound-altogether"
+      }
+     },
+     {
+      "id": "l1",
+      "show": "You go first and lead the way.",
+      "a": "need",
+      "no": {
+       "bed": "does-not-use-the-meaning",
+       "load": "wrong-sound-altogether"
+      }
+     },
+     {
+      "id": "l2",
+      "show": "The old pipe was made of lead, a heavy metal.",
+      "a": "bed",
+      "no": {
+       "need": "does-not-use-the-meaning",
+       "load": "wrong-sound-altogether"
+      }
+     },
+     {
+      "id": "b1",
+      "show": "She tied a red bow in her hair.",
+      "a": "go",
+      "no": {
+       "now": "does-not-use-the-meaning",
+       "boo": "wrong-sound-altogether"
+      }
+     },
+     {
+      "id": "b2",
+      "show": "The actors take a bow when we clap.",
+      "a": "now",
+      "no": {
+       "go": "does-not-use-the-meaning",
+       "boo": "wrong-sound-altogether"
+      }
+     },
+     {
+      "id": "wo1",
+      "show": "The nurse put a clean bandage on the wound.",
+      "a": "tuned",
+      "no": {
+       "round": "does-not-use-the-meaning",
+       "wand": "wrong-sound-altogether"
+      }
+     },
+     {
+      "id": "wo2",
+      "show": "She wound the yarn into a ball.",
+      "a": "round",
+      "no": {
+       "tuned": "does-not-use-the-meaning",
+       "wand": "wrong-sound-altogether"
+      }
+     },
+     {
+      "id": "w1",
+      "show": "The farmer will sow the seeds in spring.",
+      "a": "go",
+      "no": {
+       "now": "does-not-use-the-meaning",
+       "saw": "wrong-sound-altogether"
+      }
+     },
+     {
+      "id": "w2",
+      "show": "The sow lay in the mud with her piglets.",
+      "a": "now",
+      "no": {
+       "go": "does-not-use-the-meaning",
+       "saw": "wrong-sound-altogether"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "does-the-first-one-talk",
+   "can": "test",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "place": [
+      "one page of a story",
+      "a page about animals or machines",
+      "the rules of a game",
+      "a page from a cookbook"
+     ]
+    }
+   },
+   "materials": "a page with print, which a grown-up may copy or let you mark lightly | paper in three columns | pencil",
+   "setup": "say: some people teach this: when two vowels go walking, the first one does the talking; it says its name | is that so? choose {place}",
+   "ask": "first each of you bets: true for most words, for half, or for fewer? | child hunts 20 words with two vowels side by side: a, e, i, o, u | says each one aloud | column 1: the first one says its name, as in rain | column 2: it does not, as in bread | column 3: the vowels part, as in lion | count | in a big study it was true for less than half | ask: would you still teach the saying? what would you teach instead?",
+   "watch": [
+    {
+     "see": "counts and then changes own mind",
+     "means": "may trust the count more than the saying",
+     "next": "ask: which team kept the promise most often?"
+    },
+    {
+     "see": "finds that it is true for most",
+     "means": "can happen on one page",
+     "next": "take a second page and add up"
+    },
+    {
+     "see": "you two do not agree about a word",
+     "means": "accents differ",
+     "next": "put it aside or count it twice, once for each of you"
+    },
+    {
+     "see": "20 words are too many",
+     "means": "a lot of reading",
+     "next": "take ten, or share the page"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "change-the-team",
+   "can": "build",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "frame": "b _ _ t",
+      "words": "boat, beat, beet, boot, bait, bout"
+     },
+     {
+      "frame": "r _ _ d",
+      "words": "road, raid, read, reed"
+     },
+     {
+      "frame": "m _ _ n",
+      "words": "moon, moan, main, mean"
+     },
+     {
+      "frame": "s _ _ p",
+      "words": "soap, soup, seep"
+     },
+     {
+      "frame": "l _ _ n",
+      "words": "loan, lean, loon; lion fits the frame too, but there the vowels part"
+     }
+    ]
+   },
+   "materials": "slips of paper with ea, ee, ai, oa, oo, ou, io | paper and pencil",
+   "setup": "write the frame large: {frame}",
+   "ask": "child puts one slip after the other into the gap and reads it | real word or not? | write down the real ones | say what each one means, or use it in a line | some that are real: {words} | ask: which team can you say in two ways here? | then child makes a frame for you",
+   "watch": [
+    {
+     "see": "reads the made-up ones too",
+     "means": "may be reading the letters, not guessing",
+     "next": "let child give a made-up word a meaning"
+    },
+    {
+     "see": "says a real word is none",
+     "means": "the word may be new",
+     "next": "look it up together"
+    },
+    {
+     "see": "reads the letters one by one",
+     "means": "the team is not yet one thing",
+     "next": "put a finger under both letters at once"
+    },
+    {
+     "see": "finds one we did not list",
+     "means": "the list is not complete",
+     "next": "look it up and add it"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "how-do-you-say-it",
+   "can": "test",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "words": "roof, root, hoof",
+      "note": "some say them with the sound in moon, some with the sound in book"
+     },
+     {
+      "words": "pool, pull",
+      "note": "for some people these two sound the same"
+     },
+     {
+      "words": "feel, fill",
+      "note": "for some people these two sound the same"
+     },
+     {
+      "words": "been, seen",
+      "note": "been rhymes with seen for some people, with bin or with ten for others"
+     },
+     {
+      "words": "aunt, ant",
+      "note": "for some people they sound the same, for others not"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write: {words}",
+   "ask": "each of you says the words | the same or not? | ask two or three more people whom you know, if you can: how do you say them? | write down what you hear | what you may find: {note} | ask: can you both spell them the same, though you say them differently? | nobody says it wrong",
+   "watch": [
+    {
+     "see": "is curious about the differences",
+     "means": "may see that spelling is shared and sound is not",
+     "next": "listen for one more word that somebody says in another way"
+    },
+    {
+     "see": "laughs at a way of speaking",
+     "means": "it sounds new",
+     "next": "say: for them it is yours that sounds new"
+    },
+    {
+     "see": "all of you say it the same",
+     "means": "fine: you may come from the same place",
+     "next": "ask somebody from farther away, or read the note"
+    },
+    {
+     "see": "feels own way is wrong",
+     "means": "may have been corrected before",
+     "next": "say: your way is right too; only the spelling is fixed"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "the names long and short for each team": "the names help few readers; sample words such as snow and cow do the job",
+  "rhymes with roof, been, aunt or words that end in l": "they rhyme for some speakers only",
+  "spelling: ai or ay": "spelling-patterns has it"
+ },
+ "sources": [
+  "https://literacyworldwide.org/blog/literacy-now/2014/04/16/limitations-of-broad-phonics-generalizations-when-two-vowels-go-walking-the-first-one-doesn-t-necessarily-do-the-talking",
+  "https://en.wikipedia.org/wiki/English-language_vowel_changes_before_historic_/l/",
+  "https://en.wikipedia.org/wiki/Phonological_history_of_English_close_back_vowels"
+ ],
+ "lines": {
+  "team": "say the word aloud: how many beats?",
+  "team.one": "the vowels work as a team: one beat, one vowel sound",
+  "team.two": "the two vowels do not make a team here: each one gets its own beat",
+  "ow": "how does ow sound in this word?",
+  "ow.snow": "here ow sounds as in snow",
+  "ow.cow": "here ow sounds as in cow",
+  "rhyme.r1": "which word does read rhyme with here?",
+  "rhyme.r1.why": "last night: it is over, so read sounds like the color red",
+  "rhyme.r2": "which word does read rhyme with here?",
+  "rhyme.r2.why": "to read tomorrow: here it sounds like the plant reed",
+  "rhyme.l1": "which word does lead rhyme with here?",
+  "rhyme.l1.why": "to lead means to go in front; it rhymes with need",
+  "rhyme.l2": "which word does lead rhyme with here?",
+  "rhyme.l2.why": "the metal lead rhymes with bed",
+  "rhyme.b1": "which word does bow rhyme with here?",
+  "rhyme.b1.why": "the bow that you tie rhymes with go",
+  "rhyme.b2": "which word does bow rhyme with here?",
+  "rhyme.b2.why": "to bend forward is to bow; it rhymes with now",
+  "rhyme.w1": "which word does sow rhyme with here?",
+  "rhyme.w1.why": "to put seeds into the ground is to sow; it rhymes with go",
+  "rhyme.w2": "which word does sow rhyme with here?",
+  "rhyme.w2.why": "a sow is a mother pig; it rhymes with now",
+  "rhyme.wo1": "which word does wound rhyme with here?",
+  "rhyme.wo1.why": "a wound is a hurt place; it rhymes with tuned",
+  "rhyme.wo2": "which word does wound rhyme with here?",
+  "rhyme.wo2.why": "here wound means turned round and round; it rhymes with round"
+ }
+}

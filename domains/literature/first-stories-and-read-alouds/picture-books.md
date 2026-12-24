@@ -50,7 +50,7 @@ Different answers can fit one picture, so ask for the clue. If your child names 
 ```yaml
 - question: "In a picture book, what are the words and pictures doing together?"
   type: multiple-choice
-  options: ["Only the words tell the story", "Both words and pictures work together to tell the story", "Only the pictures matter", "Neither tells the story"]
+  options: ["Only the words tell the story", "Both of them tell the story", "Only the pictures matter", "Neither tells the story"]
   answer: 1
   explanation: "In a picture book, the words and pictures are teammates! They work together to tell one story."
 
@@ -66,7 +66,7 @@ Different answers can fit one picture, so ask for the clue. If your child names 
 
 - question: "What can you learn from the pictures in a picture book?"
   type: multiple-choice
-  options: ["Nothing, you only learn from the words", "What characters look like, where the story happens, how characters feel, and details the words do not mention", "The pictures are just decoration", "You should ignore the pictures"]
+  options: ["Nothing, you only learn from the words", "How characters look and feel", "The pictures are just decoration", "You should ignore the pictures"]
   answer: 1
   explanation: "Pictures show you so much! They show the world of the story and add important information."
 

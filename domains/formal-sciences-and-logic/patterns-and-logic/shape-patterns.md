@@ -54,7 +54,7 @@ Stuck? Put one step on top of the next. What sticks out is new.
   options:
     - "Only the shape"
     - "Only the color"
-    - "The shape and the color"
+    - "Shape and color"
     - "The size"
   answer: 2
   explanation: "Circle and square take turns, and so do red and blue. The size stays the same."

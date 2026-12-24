@@ -48,13 +48,13 @@ If your child is stuck or only listens, keep singing, slow down and leave the la
 ```yaml
 - question: "What is a familiar song?"
   type: multiple-choice
-  options: ["A song you have never heard before", "A song you know and hear again and again", "A song that is too long", "A sad song"]
+  options: ["A song you have never heard before", "A song you know and have heard a lot", "A song that is too long", "A sad song"]
   answer: 1
   explanation: "A familiar song is one you have heard often, so some of it stays with you: a line, the tune or the moves. For many children in English-speaking homes, one is 'Twinkle, Twinkle, Little Star.'"
 
 - question: "Why are familiar songs good for learning?"
   type: multiple-choice
-  options: ["Because they are boring", "Because you already know them, so you can focus on other things like pitch or rhythm", "Because they are always slow", "Because they have no meaning"]
+  options: ["Because they are boring", "Because you know them, so you can notice more", "Because they are always slow and very easy", "Because they have no meaning"]
   answer: 1
   explanation: "Because you already know a familiar song, you can sing along easily. Then you can pay attention to things like how high or low the notes are, or the beat of the song."
 

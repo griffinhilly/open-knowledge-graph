@@ -52,7 +52,7 @@ If your child is stuck, use 1 and 4, and walk round the table to see the row fro
 - question: "A student says: 'I know 4 + 7 = 11, but I still need to separately memorize 7 + 4 as a different fact.' What is wrong with this thinking?"
   type: multiple-choice
   options:
-    - "The commutative property guarantees both expressions have the same sum, so knowing one gives you the other for free"
+    - "Switching the order keeps the sum the same, so knowing one fact gives you the other"
     - "Actually, 4 + 7 and 7 + 4 can give different answers depending on which number you count on from"
     - "The student is correct — they are different problems that require separate memory"
     - "You only need to memorize 7 + 4, not 4 + 7, because you should always start with the larger number"

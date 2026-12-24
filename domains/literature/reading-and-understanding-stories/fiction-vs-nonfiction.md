@@ -59,7 +59,7 @@ Still stuck? Leave the book on the third pile and ask a librarian.
 
 - question: "Which of these is fiction?"
   type: multiple-choice
-  options: ["A book about how penguins live", "A story about a penguin who learns to dance", "A book with facts about polar animals", "A biography of a famous scientist"]
+  options: ["A book about how penguins live", "A story about a penguin who learns to dance", "A book with facts about polar animals", "A biography of a scientist who studied ice"]
   answer: 1
   explanation: "A penguin who learns to dance is not real—it is made up, so it is fiction."
 

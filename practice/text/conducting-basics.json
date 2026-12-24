@@ -1,0 +1,168 @@
+{
+ "title": "Conducting",
+ "intro": "Your child is learning how a conductor helps a group start, stay and stop together, and shapes how loud and how fast it plays. It all goes by signs that can be seen.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "Your child may know the family of the sign, but not yet its direction.",
+   "next": "Do both signs one after the other and hum along."
+  },
+  "does-not-know-it-yet": {
+   "means": "This may be new to your child, or it may be a guess.",
+   "next": "Do the move yourself and ask, \"What would you want to do if you saw it?\""
+  },
+  "always-down": {
+   "means": "Your child may be showing each beat with the same move.",
+   "next": "Say the way aloud for the count in the question. In two: down, up. In three: down, out, up. In four: down, across, out, up."
+  },
+  "other-pattern": {
+   "means": "Your child may be mixing two patterns.",
+   "next": "Draw the pattern as a line on paper and trace it."
+  }
+ },
+ "tasks": {
+  "what-does-the-sign-say": {
+   "title": "What does the sign say?",
+   "about": "This checks whether your child can tell what a conductor’s sign asks for."
+  },
+  "where-next": {
+   "title": "Where next?",
+   "about": "This checks whether your child can follow the way of the hand in two, three and four."
+  },
+  "start-and-stop": {
+   "title": "Start and stop",
+   "setup": "The players are {people}. The players will {sound}.",
+   "say": "Your child may not speak. Say, \"Get us to start all at the same moment.\" Players start only when they are sure. Then your child stops you, all at once. Have three tries. Ask the players, \"When did you know that it was about to start?\" A tip: breathe in and lift the hand first, then bring it down. Then swap.",
+   "watch": [
+    {
+     "see": "Lifts the hand and breathes before the start.",
+     "means": "Your child may see that players need a warning.",
+     "next": "Start softly once, then strongly, and ask, \"Can the lift show it?\""
+    },
+    {
+     "see": "Drops the hand with no warning.",
+     "means": "That is usual at first.",
+     "next": "Ask the players to say how it was for them."
+    },
+    {
+     "see": "Uses the voice.",
+     "means": "It is hard to stay silent.",
+     "next": "Cover your mouth with the other hand."
+    },
+    {
+     "see": "Is shy in front of others.",
+     "means": "To lead is a lot.",
+     "next": "Begin with toys, or conduct a recording."
+    }
+   ],
+   "safety": "Nobody stands close to the moving arm. No stick, spoon or pencil in the hand. Sing, do not shout. Nothing loud close to an ear. Keep music at a volume you can talk over."
+  },
+  "draw-it-in-the-air": {
+   "title": "Draw it in the air",
+   "materials": "Paper and pencil.",
+   "setup": "Today in {n}: {way}. This is for the right hand. A left-hander may do it as in a mirror.",
+   "say": "Draw the way on paper as one line with corners. Trace it with a finger and count. Then do it in the air, big and slow, at chest height. Count aloud while your child conducts. Then your child conducts and you count from the hand. Try it with music that fits: {fit}. Ask, \"Which beat could a player find even from far away?\" It is beat one, which goes down.",
+   "watch": [
+    {
+     "see": "Moves so that you can count from the hand.",
+     "means": "The beats may be clear.",
+     "next": "Try it smaller. Ask, \"Is it still clear?\""
+    },
+    {
+     "see": "Moves the hand round in circles.",
+     "means": "The corners may be getting lost.",
+     "next": "Pretend to tap a drum at each beat."
+    },
+    {
+     "see": "Swaps out and across.",
+     "means": "This is very common, and in the mirror it looks the other way.",
+     "next": "Stand side by side, not face to face."
+    },
+    {
+     "see": "Gets a tired arm.",
+     "means": "Holding it up is work.",
+     "next": "Rest it, and make smaller moves."
+    }
+   ],
+   "safety": "Nobody stands close to the moving arm. No stick, spoon or pencil in the hand."
+  },
+  "lead-without-a-word": {
+   "title": "Lead without a word",
+   "materials": "A table to tap, or voices.",
+   "setup": "Players sing, hum or tap a song you all know. Tell only your child, in a whisper: \"Your job is to {task}.\"",
+   "say": "Your child conducts it with hands and face, and no words. Players do exactly what they see, no more. Then the players say what they think the task was. Ask, \"Which sign worked? Which one did we miss?\" Your child changes the sign and tries again. Swap.",
+   "watch": [
+    {
+     "see": "Leads so that players can tell the task.",
+     "means": "The signs may say what is meant.",
+     "next": "Mix two tasks."
+    },
+    {
+     "see": "Makes moves bigger for everything.",
+     "means": "Big is the first sign we all know.",
+     "next": "Ask, \"How could you show soft?\""
+    },
+    {
+     "see": "Has players who run ahead.",
+     "means": "They may be listening to themselves.",
+     "next": "Players look at the hand and tap only when it lands."
+    },
+    {
+     "see": "Sees somebody find a sign of their own.",
+     "means": "That is fine, if all agree on it.",
+     "next": "Write down your signs."
+    }
+   ],
+   "safety": "Nobody stands close to the moving arm. No stick, spoon or pencil in the hand. Sing, do not shout. Nothing loud close to an ear. Keep music at a volume you can talk over."
+  },
+  "is-that-so": {
+   "title": "Is that so?",
+   "setup": "Say, \"Somebody told me: {says}\"",
+   "say": "Ask, \"Is that so? How could we find out?\" Try it out with tapping or singing if you can. One view: {view}. Ask, \"When have you played or worked in a group without a leader? How did you keep together?\"",
+   "watch": [
+    {
+     "see": "Tests it.",
+     "means": "Your child may want to know, not only to be right.",
+     "next": "Try the opposite too."
+    },
+    {
+     "see": "Agrees at once.",
+     "means": "It does look so from outside.",
+     "next": "Watch a film of an orchestra together and ask, \"Who moves first?\""
+    },
+    {
+     "see": "Compares it with sport or cooking.",
+     "means": "That is a good way to think.",
+     "next": "Ask, \"What is the same? What is different?\""
+    }
+   ],
+   "safety": "Sing, do not shout. Nothing loud close to an ear. Keep music at a volume you can talk over."
+  }
+ },
+ "lines": {
+  "sign": "The conductor does this. What does it most likely ask for? Tap one. Then tap the check mark.",
+  "sign.why": "The sign looks like the sound: rising for more, sinking for less, close beats for quick ones.",
+  "next.t1": "Where does the hand go next? Tap one. Then tap the check mark.",
+  "next.t1.why": "In two the hand goes down, up.",
+  "next.t2": "Where does the hand go next? Tap one. Then tap the check mark.",
+  "next.t2.why": "In two it goes down, up, and then beat one is down again.",
+  "next.h1": "Where does the hand go next? Tap one. Then tap the check mark.",
+  "next.h1.why": "In three the hand goes down, out, up.",
+  "next.h2": "Where does the hand go next? Tap one. Then tap the check mark.",
+  "next.h2.why": "In three the hand goes down, out, up.",
+  "next.h3": "Where does the hand go next? Tap one. Then tap the check mark.",
+  "next.h3.why": "Beat one is always down.",
+  "next.f1": "Where does the hand go next? Tap one. Then tap the check mark.",
+  "next.f1.why": "In four the hand goes down, across, out, up.",
+  "next.f2": "Where does the hand go next? Tap one. Then tap the check mark.",
+  "next.f2.why": "In four the hand goes down, across, out, up.",
+  "next.f3": "Where does the hand go next? Tap one. Then tap the check mark.",
+  "next.f3.why": "In four the hand goes down, across, out, up.",
+  "next.f4": "Where does the hand go next? Tap one. Then tap the check mark.",
+  "next.f4.why": "Beat one is always down.",
+  "sign.ready": "The lift and breath come just before the sound, so all begin together.",
+  "sign.stop": "The circle closes, and at that moment the sound ends.",
+  "sign.turn": "The look tells who is meant. The open hand invites her to play.",
+  "sign.joined": "The hand flows with no break, and so do the notes.",
+  "sign.short": "The hand moves in quick little flicks, and the notes are short too."
+ }
+}

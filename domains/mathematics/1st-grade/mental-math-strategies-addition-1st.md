@@ -56,7 +56,7 @@ Small objects are a choking risk for a child under 3 or one who mouths things. U
   type: multiple-choice
   options:
     - "Start at 1 and count all the way up to the total"
-    - "Break 6 into 2 + 4, give the 2 to the 8 to make 10, then add 4"
+    - "Split 6 into 2 + 4, add 8 + 2 = 10, then add 4"
     - "Start at 6 and count on 8 more steps"
     - "Double the 6 to get 12, then add 2 more"
   answer: 1

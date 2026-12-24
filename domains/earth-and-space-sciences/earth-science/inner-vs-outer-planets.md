@@ -49,7 +49,7 @@ The number of moons grows as better telescopes find more, so look it up on a NAS
   type: multiple-choice
   options:
     - "The inner ones are old, the outer ones quite new"
-    - "The inner ones are small and rocky, the outer ones giants"
+    - "The inner ones are small and rocky, the outer ones huge"
     - "The inner ones are icy cold, the outer ones hot"
     - "The inner ones have many moons, the outer ones few"
   answer: 1

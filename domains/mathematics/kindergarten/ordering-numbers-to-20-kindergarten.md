@@ -61,7 +61,7 @@ A long paper with the numbers 1 to 20 in a row helps. Hide it again when it is n
   type: multiple-choice
   options:
     - "Nothing is wrong — numbers that appear earlier in counting are always larger"
-    - "Coming earlier in counting means a number is less than what comes after it, so 9 is less than 10"
+    - "A number that comes earlier when counting is less, so 9 is less than 10"
     - "The student is right for single-digit numbers but wrong for two-digit numbers"
     - "The comparison only works if both numbers are on the same number line"
   answer: 1

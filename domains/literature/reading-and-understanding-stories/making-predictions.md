@@ -58,7 +58,7 @@ If you have no idea, ask what the character wants and what is in the way. If you
 
 - question: "Ivy packs a towel and goggles. What is the best prediction, and why?"
   type: multiple-choice
-  options: ["She will find a coin, because that would be fun", "She will swim, because a towel and goggles are for that", "She will stay in bed, because I like that", "She will paint, because painting can be messy"]
+  options: ["She will find a coin, because that would be fun", "She will swim, because both are for that", "She will stay in bed, because I like that", "She will paint, because painting can be messy"]
   answer: 1
   explanation: "Two things in the text point to swimming. The others could happen, but nothing in the text points there. It may still turn out another way."
 

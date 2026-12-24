@@ -51,7 +51,7 @@ Small objects are a choking risk for a child under 3 or one who mouths things. U
   type: multiple-choice
   options:
     - "Blue is a better color than red"
-    - "6 children chose red as their favorite color"
+    - "6 children picked red as a favorite"
     - "There are 6 red crayons in the class"
     - "Blue was counted 4 times more than red"
   answer: 1
@@ -61,7 +61,7 @@ Small objects are a choking risk for a child under 3 or one who mouths things. U
   type: multiple-choice
   options:
     - "Yes — she should be able to show how strongly she feels about her choice"
-    - "No — each person gets exactly one picture, so a second sticker breaks the one-to-one rule"
+    - "No — each person gets just one picture on the graph"
     - "Yes — adding more pictures makes the graph more accurate"
     - "Yes — as long as both stickers go in the same column"
   answer: 1

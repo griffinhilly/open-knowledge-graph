@@ -1,0 +1,119 @@
+{
+ "title": "Steps and leaps in a tune",
+ "intro": "Your child is learning that from one note to the next a tune can stay, step to the next-door note, or leap over one or more. Each step or leap goes up or down.",
+ "errors": {
+  "counts-repeats": {
+   "means": "Your child may be counting every new sound.",
+   "next": "Put a finger on the rung and ask, \"Did it move?\""
+  },
+  "counts-steps": {
+   "means": "Your child may be mixing up the two words.",
+   "next": "Say, \"A step goes to the next rung. A leap leaves at least one rung out.\""
+  },
+  "wrong-count": {
+   "means": "Your child may have lost the place in the row.",
+   "next": "Touch each pair of numbers and say stay, step or leap."
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may have checked only one half of the tune.",
+   "next": "Draw the numbers as dots on a ladder."
+  },
+  "does-not-know-it-yet": {
+   "means": "This may be new to your child, or it may be a guess.",
+   "next": "Let a finger climb the numbers, then read the words again."
+  },
+  "mixed-up": {
+   "means": "Your child may hear the two notes well and have the words high and low the wrong way around.",
+   "next": "Hum a note, slide up and say \"higher\"."
+  },
+  "picks-higher-always": {
+   "means": "Your child may not have heard the question to the end.",
+   "next": "Listen for the word lower first."
+  },
+  "picks-lower-always": {
+   "means": "Your child may not have heard the question to the end.",
+   "next": "Listen for the word higher first."
+  }
+ },
+ "tasks": {
+  "count-the-leaps": {
+   "title": "Count the leaps",
+   "about": "This checks whether your child can find the leaps in a row of notes."
+  },
+  "which-tune-goes-so": {
+   "title": "Which tune goes so?",
+   "about": "This checks whether your child can match words to the way of a tune."
+  },
+  "one-step-apart": {
+   "title": "One step apart",
+   "about": "This plays two notes only one step apart, to practice hearing which is higher. That is hard for many people, grown-ups too. A wrong answer may come from the words high and low, a small speaker or a tired moment, and does not show what your child can hear. Keep the volume low, with no earbuds."
+  },
+  "hand-on-the-ladder": {
+   "title": "Hand on the ladder",
+   "materials": "Your voice, or an instrument with notes in a row.",
+   "setup": "The numbers are rungs of a ladder: 1 is a low note, each number up is the next note. Practice this out of your child’s hearing: {tune}. Exact notes do not matter; near or far does.",
+   "say": "Agree on signs: flat hand still means stay, a small hand move means step, a hand jump means leap. Hum the tune slowly, twice. Your child shows each move with one hand, then draws dots, high and low. The way it went: {way}. Hum it once more and point to the dots. Then your child hums or plays four notes for you.",
+   "watch": [
+    {
+     "see": "Shows the direction, not the size.",
+     "means": "Up and down may be coming before near and far.",
+     "next": "Hum only two notes: near ones, then far ones."
+    },
+    {
+     "see": "Moves with each sound, also when it stays.",
+     "means": "Your child may be following the rhythm.",
+     "next": "Hum one note four times and let the hand rest."
+    },
+    {
+     "see": "Stretches higher for louder notes.",
+     "means": "Loud and high may be mixed.",
+     "next": "Hum a high note very softly."
+    },
+    {
+     "see": "Does it well.",
+     "means": "Your child may hear the shape of the tune.",
+     "next": "Try it with the first line of a song you know."
+    }
+   ],
+   "safety": "Sing, do not shout. Nothing loud close to an ear. Keep music at a volume you can talk over."
+  },
+  "swap-a-step-for-a-leap": {
+   "title": "Swap a step for a leap",
+   "materials": "Paper and pencil. Your voice, or an instrument with notes in a row.",
+   "setup": "The numbers are rungs of a ladder: 1 is a low note, each number up is the next note. Write {start}. This is {name}.",
+   "say": "Find it together by humming or playing, slowly. Your child marks each move: stay, step or leap. Then they change two moves, a step into a leap or a leap into steps. Ask first, \"How will it sound? Easier or harder to sing?\" Try it. Ask, \"Which one do you like for a lullaby? For a trumpet call?\" All choices are fine. Write the new tune down.",
+   "watch": [
+    {
+     "see": "Finds that leaps are harder to sing.",
+     "means": "Most singers say so.",
+     "next": "Try the leap slowly: slide up, then without the slide."
+    },
+    {
+     "see": "Changes only the end.",
+     "means": "That is fine.",
+     "next": "Ask, \"What if the leap comes at the start?\""
+    },
+    {
+     "see": "Gets no help from the numbers.",
+     "means": "It is a new way to write music.",
+     "next": "Draw dots, high and low, and forget the numbers."
+    },
+    {
+     "see": "Cannot sing the leap.",
+     "means": "Nobody has to.",
+     "next": "Play it, or tap it on a drawn ladder."
+    }
+   ],
+   "safety": "Sing, do not shout. Nothing loud close to an ear. Keep music at a volume you can talk over."
+  }
+ },
+ "lines": {
+  "leaps": "Each number is a rung on a ladder of notes. How many leaps? Tap one. Then tap the check mark.",
+  "leaps.l0": "Each move goes to the next rung or stays where it is.",
+  "leaps.l1": "In just one place a rung is left out.",
+  "leaps.l2": "In two places at least one rung is left out. The same note again is no leap.",
+  "leaps.l3": "In three places at least one rung is left out.",
+  "shape": "Each number is a rung on a ladder of notes. Which tune goes this way? Tap one. Then tap the check mark.",
+  "shape.why": "The next rung is a step, the same rung is a stay, and a leap leaves rungs out."
+ }
+}

@@ -53,7 +53,7 @@ If you are stuck, read one row aloud as a sentence: 12 people said summer.
   type: multiple-choice
   options:
     - "There are 8 different kinds of dogs"
-    - "8 students chose 'dog' as their favorite pet"
+    - "8 students picked dog as a favorite"
     - "'Dog' is the 8th category on the graph"
     - "The word 'dog' equals 8"
   answer: 1

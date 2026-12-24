@@ -71,7 +71,7 @@ Make slips too big to swallow. Crayon bits and marker caps are a choking risk fo
   type: multiple-choice
   options:
     - "Sight words carry the main meaning of most sentences"
-    - "Automatic recognition frees up cognitive attention that would otherwise go to decoding, leaving more capacity for comprehension"
+    - "Knowing them at once leaves more attention free for the meaning"
     - "Children who know sight words have larger vocabularies and understand more words"
     - "Sight words appear so rarely that knowing them saves time at key moments"
   answer: 1

@@ -1,0 +1,103 @@
+{
+ "title": "Division as making groups",
+ "intro": "Your child is learning about grouping, where they know how many there are and how many go in one group, and look for how many groups. In sharing, they know how many groups and look for how many are in one.",
+ "errors": {
+  "mixes-up-the-two-questions": {
+   "means": "Your child may be reading the numbers without what they count.",
+   "next": "Draw what is known: one full box, or the row of empty boxes."
+  },
+  "chooses-another-way": {
+   "means": "Your child may be going by one word or by the numbers, and not by what happens.",
+   "next": "Act it out with small numbers first."
+  },
+  "forgets-the-leftover": {
+   "means": "Your child may stop when the division is done.",
+   "next": "Ask, \"Where do the ones that are left over sit?\""
+  },
+  "counts-a-part-as-full": {
+   "means": "Your child may always round up.",
+   "next": "Ask, \"Are there enough beads for this one?\""
+  },
+  "gives-the-rest": {
+   "means": "Your child may be answering another question.",
+   "next": "Ask, \"What did the story want to know?\""
+  }
+ },
+ "tasks": {
+  "what-is-still-to-find-out": {
+   "title": "What is still missing?",
+   "about": "This checks whether your child can tell what a story leaves to find out."
+  },
+  "which-sign-fits": {
+   "title": "Which sign fits?",
+   "about": "This checks whether your child can pick the sign that fits a story."
+  },
+  "cars-and-bracelets": {
+   "title": "Cars and bracelets",
+   "about": "This checks whether your child can work out groups when some are left over."
+  },
+  "cut-the-strip": {
+   "title": "Cut the strip",
+   "materials": "Squared paper, scissors and a pencil.",
+   "setup": "Cut a strip one square high and {n} squares long.",
+   "say": "\"I want pieces {d} squares long.\" Before cutting, ask, \"How many pieces will there be? How do you know?\" Then cut and count. Ask, \"How many cuts was that?\" Then ask, \"What if the strip were 1 square longer?\" Answer: {k} pieces, since {n} ÷ {d} = {k}, and {c} cuts. With {m} squares there are still {k} full pieces, with 1 square left.",
+   "watch": [
+    {
+     "see": "Counts by {d}s up to {n}, or uses a × fact.",
+     "means": "Your child may see how many groups fit.",
+     "next": "Ask, \"Which × fact tells the same?\""
+    },
+    {
+     "see": "Takes {d} away again and again and counts how often.",
+     "means": "That is a good way.",
+     "next": "Ask, \"When do you stop? Why there?\""
+    },
+    {
+     "see": "Says {c}.",
+     "means": "Your child may be counting the cuts and not the pieces.",
+     "next": "Lay the pieces out and count them."
+    },
+    {
+     "see": "Stops one piece too early.",
+     "means": "Your child may not count the last piece, since no cut is needed for it.",
+     "next": "Ask, \"Is what is left a full piece, too?\""
+    }
+   ],
+   "safety": "Use blunt scissors, sitting down. Paper bits are a choking risk for a child under 3 or one who mouths things."
+  },
+  "two-stories-one-answer": {
+   "title": "Two stories, one answer",
+   "materials": "{n} small things, such as buttons or paper squares, and paper and a pencil.",
+   "setup": "Write {n} ÷ {d}. The first story is {n} cookies for {d} friends. The second story is {n} cookies, with {d} in each bag.",
+   "say": "\"Act out the first story, one round at a time. Now the second.\" Ask, \"What does the {d} mean here, and there? What does the answer mean?\" Then ask, \"Why do both give the same number? Look at one round of sharing.\" Answer: {q} cookies for each friend, or {q} bags. One round gives 1 to each of the {d} friends, so it uses {d} cookies, as many as one bag. So {q} rounds make {q} bags.",
+   "watch": [
+    {
+     "see": "Sees that one round uses as many as one bag holds.",
+     "means": "Your child may know why the two stories agree.",
+     "next": "Ask, \"Is it so with other numbers? How do you know?\""
+    },
+    {
+     "see": "Says that they agree because the numbers are the same.",
+     "means": "That is true so far, but it is not a reason yet.",
+     "next": "Lay one round in a row beside one bag."
+    },
+    {
+     "see": "Acts out both in the same way.",
+     "means": "Your child may not hear what is known in each story.",
+     "next": "Ask, \"Do we know how many friends, or how many in a bag?\""
+    },
+    {
+     "see": "Says that only one of them is division.",
+     "means": "Your child may know one kind only.",
+     "next": "Say that both ask how {n} splits into equal parts. One asks for the size, and one asks how many."
+    }
+   ],
+   "safety": "Small things such as buttons or dry beans are a choking risk for a child under 3 or one who mouths things. Count them out and back in."
+  }
+ },
+ "lines": {
+  "find-out": "All groups are the same size. What is still to find out? Tap one. Then tap the check mark.",
+  "find-out.groups": "The story tells how much there is and how much goes in one group. The number of groups is missing.",
+  "find-out.size": "The story tells how much there is and how many groups there are. The size of one group is missing."
+ }
+}

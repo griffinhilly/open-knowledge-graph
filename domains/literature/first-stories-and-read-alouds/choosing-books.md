@@ -66,7 +66,7 @@ If your child cannot choose, offer two books instead of a shelf, or choose today
 
 - question: "You have to always have someone else pick your books for you. You cannot choose them yourself."
   type: multiple-choice
-  options: ["True, adults always choose books", "False, you can learn to pick books yourself", "Only if you are very young", "Only at school"]
+  options: ["True, adults always choose books", "False, you can learn to pick books", "Only if you are very young", "Only at school"]
   answer: 1
   explanation: "Learning to choose your own books is an important skill! You can look at covers, ask for help, or pick by topic. It is a great skill to learn."
 

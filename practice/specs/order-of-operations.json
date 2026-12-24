@@ -1,0 +1,597 @@
+{
+ "topic": "order-of-operations",
+ "understand": {
+  "levels": "four levels: parentheses; powers; × and ÷ together; + and − together",
+  "ties": "on one level go from left to right",
+  "inside": "parentheses inside parentheses: start with the innermost",
+  "power": "in 2 × 3² the small 2 belongs to the 3 only",
+  "agreement": "the order is an agreement; another one could have been chosen, but one line must mean one thing"
+ },
+ "can": {
+  "value": {
+   "claim": "produce",
+   "does": "works out a line with two signs of any kind"
+  },
+  "power": {
+   "claim": "recognize",
+   "does": "works out lines with squares and cubes"
+  },
+  "nested": {
+   "claim": "recognize",
+   "does": "works out parentheses inside parentheses"
+  },
+  "target": {
+   "claim": "produce",
+   "does": "builds a line that gives a chosen number"
+  },
+  "find": {
+   "claim": "explain",
+   "does": "finds the wrong step in worked lines with powers"
+  },
+  "machine": {
+   "claim": "transfer",
+   "does": "finds out in which order a calculator works"
+  }
+ },
+ "errors": {
+  "works-left-to-right": {
+   "looks": "goes from left to right though a later part comes first",
+   "suggests": "may read the line like a sentence",
+   "next": "ring the part that goes first, then write the next line"
+  },
+  "adds-or-takes-first": {
+   "looks": "does the + or − first, though a × stands before it",
+   "suggests": "may think that + comes first",
+   "next": "ring the ×, work it out first"
+  },
+  "skips-the-parentheses": {
+   "looks": "leaves out a pair of parentheses, or does the inside too late",
+   "suggests": "may lose one pair when there are several",
+   "next": "cover all but the innermost pair; work it out, write the line again"
+  },
+  "adds-before-it-takes-away": {
+   "looks": "does + before − in 10 − 4 + 3",
+   "suggests": "may think that + always beats −",
+   "next": "they are on one level: go from the left"
+  },
+  "multiplies-before-it-divides": {
+   "looks": "does × before ÷ in 12 ÷ 4 × 3",
+   "suggests": "may think that × always beats ÷",
+   "next": "they are on one level: go from the left"
+  },
+  "takes-the-power-last": {
+   "looks": "uses the power on more than its own number: 2 + 3² is 25",
+   "suggests": "may work from the left and square at the end",
+   "next": "write 3² as 3 × 3 first"
+  },
+  "doubles-for-a-square": {
+   "looks": "takes 3² for 3 × 2",
+   "suggests": "may read the small 2 as times 2",
+   "next": "draw a square 3 by 3 and count"
+  },
+  "squares-each-part": {
+   "looks": "squares each number in the parentheses: (2 + 3)² is 4 + 9",
+   "suggests": "may not see that the inside is one number",
+   "next": "work out the inside first: 5; then 5 × 5"
+  },
+  "does-another-sign": {
+   "looks": "adds where the line takes away",
+   "suggests": "may be a slip",
+   "next": "read the line aloud"
+  }
+ },
+ "tasks": [
+  {
+   "id": "two-signs",
+   "can": "value",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "expr",
+   "params": {
+    "kinds": [
+     "a+b×c",
+     "a−b×c",
+     "a×b−c",
+     "(a+b)×c",
+     "a×(b−c)",
+     "a−(b−c)",
+     "a−b+c",
+     "a÷b×c"
+    ],
+    "nums": [
+     2,
+     9
+    ],
+    "max": 100
+   },
+   "items": 10
+  },
+  {
+   "id": "with-powers",
+   "can": "power",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "powers",
+    "items": [
+     {
+      "id": "p1",
+      "show": "2 + 3²",
+      "a": "11",
+      "no": {
+       "25": "takes-the-power-last",
+       "8": "doubles-for-a-square"
+      }
+     },
+     {
+      "id": "p2",
+      "show": "(2 + 3)²",
+      "a": "25",
+      "no": {
+       "13": "squares-each-part",
+       "10": "doubles-for-a-square"
+      }
+     },
+     {
+      "id": "p3",
+      "show": "2 × 3²",
+      "a": "18",
+      "no": {
+       "36": "takes-the-power-last",
+       "12": "doubles-for-a-square"
+      }
+     },
+     {
+      "id": "p4",
+      "show": "(2 × 3)²",
+      "a": "36",
+      "no": {
+       "18": "skips-the-parentheses",
+       "12": "doubles-for-a-square"
+      }
+     },
+     {
+      "id": "p5",
+      "show": "4² + 1",
+      "a": "17",
+      "no": {
+       "25": "takes-the-power-last",
+       "9": "doubles-for-a-square"
+      }
+     },
+     {
+      "id": "p6",
+      "show": "3 + 2 × 4²",
+      "a": "35",
+      "no": {
+       "67": "takes-the-power-last",
+       "19": "doubles-for-a-square"
+      }
+     },
+     {
+      "id": "p7",
+      "show": "5² − 3²",
+      "a": "16",
+      "no": {
+       "4": "takes-the-power-last",
+       "34": "does-another-sign"
+      }
+     },
+     {
+      "id": "p8",
+      "show": "(7 − 4)²",
+      "a": "9",
+      "no": {
+       "33": "squares-each-part",
+       "6": "doubles-for-a-square"
+      }
+     },
+     {
+      "id": "p9",
+      "show": "40 − 6²",
+      "a": "4",
+      "no": {
+       "1156": "takes-the-power-last",
+       "28": "doubles-for-a-square"
+      }
+     },
+     {
+      "id": "p10",
+      "show": "30 − 5²",
+      "a": "5",
+      "no": {
+       "625": "takes-the-power-last",
+       "20": "doubles-for-a-square"
+      }
+     },
+     {
+      "id": "p11",
+      "show": "(1 + 5)²",
+      "a": "36",
+      "no": {
+       "26": "skips-the-parentheses",
+       "12": "doubles-for-a-square"
+      }
+     },
+     {
+      "id": "p12",
+      "show": "6² ÷ 2",
+      "a": "18",
+      "no": {
+       "9": "takes-the-power-last",
+       "6": "doubles-for-a-square"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "inside-the-inside",
+   "can": "nested",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "nested",
+    "items": [
+     {
+      "id": "n1",
+      "show": "3 × (10 − (3 + 2))",
+      "a": "15",
+      "no": {
+       "27": "skips-the-parentheses",
+       "25": "skips-the-parentheses"
+      }
+     },
+     {
+      "id": "n2",
+      "show": "20 − (2 × (3 + 4))",
+      "a": "6",
+      "no": {
+       "10": "skips-the-parentheses",
+       "126": "works-left-to-right"
+      }
+     },
+     {
+      "id": "n3",
+      "show": "(2 + 3) × (4 + 1)",
+      "a": "25",
+      "no": {
+       "15": "skips-the-parentheses",
+       "21": "skips-the-parentheses"
+      }
+     },
+     {
+      "id": "n4",
+      "show": "4 × (8 − (6 ÷ 2))",
+      "a": "20",
+      "no": {
+       "29": "skips-the-parentheses",
+       "4": "works-left-to-right"
+      }
+     },
+     {
+      "id": "n5",
+      "show": "2 × (3 + (4 × 2))",
+      "a": "22",
+      "no": {
+       "14": "skips-the-parentheses",
+       "28": "works-left-to-right"
+      }
+     },
+     {
+      "id": "n6",
+      "show": "30 − (4 × (5 − 2))",
+      "a": "18",
+      "no": {
+       "12": "skips-the-parentheses",
+       "78": "works-left-to-right"
+      }
+     },
+     {
+      "id": "n7",
+      "show": "(12 − (2 + 3)) × 2",
+      "a": "14",
+      "no": {
+       "26": "skips-the-parentheses",
+       "2": "skips-the-parentheses"
+      }
+     },
+     {
+      "id": "n8",
+      "show": "5 × (9 − (4 + 3))",
+      "a": "10",
+      "no": {
+       "40": "skips-the-parentheses",
+       "38": "skips-the-parentheses"
+      }
+     },
+     {
+      "id": "n9",
+      "show": "(6 + 2) × (7 − 4)",
+      "a": "24",
+      "no": {
+       "16": "skips-the-parentheses",
+       "52": "skips-the-parentheses"
+      }
+     },
+     {
+      "id": "n10",
+      "show": "50 − (3 × (8 + 2))",
+      "a": "20",
+      "no": {
+       "24": "skips-the-parentheses",
+       "470": "works-left-to-right"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "hit-the-number",
+   "can": "target",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "2, 3 and 4",
+      "g": "14, then 20, then 10",
+      "a": "2 + 3 × 4 = 14; (2 + 3) × 4 = 20; 2 × 3 + 4 = 10"
+     },
+     {
+      "n": "2, 4 and 5",
+      "g": "22, then 30, then 13",
+      "a": "2 + 4 × 5 = 22; (2 + 4) × 5 = 30; 2 × 4 + 5 = 13"
+     },
+     {
+      "n": "1, 5 and 6",
+      "g": "31, then 36, then 25",
+      "a": "1 + 5 × 6 = 31; (1 + 5) × 6 = 36; (6 − 1) × 5 = 25"
+     },
+     {
+      "n": "2, 3 and 6",
+      "g": "16, then 12, then 4",
+      "a": "3 × 6 − 2 = 16; (6 − 2) × 3 = 12; 6 ÷ 3 + 2 = 4"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write the numbers {n}",
+   "ask": "say: use each of the three numbers once, with any signs and with parentheses if you like; make {g} | write each one as one line | ask: do you need the parentheses here? what is it without them? | answer: for example {a} | other ways count too, if the line really gives the number",
+   "watch": [
+    {
+     "see": "changes the parentheses or the order to get another number",
+     "means": "may use the order as a tool",
+     "next": "ask: what is the largest number you can make?"
+    },
+    {
+     "see": "finds the number in two separate steps, not one line",
+     "means": "the thinking is right | the line is the next step",
+     "next": "say: now write it in one line so that anyone reads it as you mean it"
+    },
+    {
+     "see": "writes parentheses that are not needed",
+     "means": "not wrong | they change nothing",
+     "next": "ask: what happens if you leave them out?"
+    },
+    {
+     "see": "is stuck",
+     "means": "many tries are part of it",
+     "next": "say: get near it with ×, then use the third number"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "where-is-the-wrong-step",
+   "can": "find",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "2 × 3² = 6² = 36",
+      "a": "not right: first 3² = 9, then 2 × 9 = 18",
+      "w": "multiplied before the power",
+      "o": 36
+     },
+     {
+      "l": "(2 + 3)² = 4 + 9 = 13",
+      "a": "not right: first 2 + 3 = 5, then 5² = 25",
+      "w": "squared each number by itself",
+      "o": 13
+     },
+     {
+      "l": "20 − 2³ = 20 − 8 = 12",
+      "a": "right: 2 × 2 × 2 = 8",
+      "w": "nothing",
+      "o": 12
+     },
+     {
+      "l": "18 ÷ 3 × 2 = 18 ÷ 6 = 3",
+      "a": "not right: from the left 6 × 2 = 12",
+      "w": "multiplied first, though × and ÷ are on one level",
+      "o": 3
+     },
+     {
+      "l": "1 + 5² = 1 + 10 = 11",
+      "a": "not right: 5² is 5 × 5 = 25, so 26",
+      "w": "took 5 × 2 for 5²",
+      "o": 11
+     },
+     {
+      "l": "5 + 4² ÷ 2 = 5 + 8 = 13",
+      "a": "right: 16 ÷ 2 = 8",
+      "w": "nothing",
+      "o": 13
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write {l}",
+   "ask": "say: someone worked this out | ask: is it right? if not, which step went wrong, and what did they think? | then: write it again, one step under another | answer: {a} | what went wrong: {w}",
+   "watch": [
+    {
+     "see": "points to the step and says what the other person thought",
+     "means": "may understand the order, not only follow it",
+     "next": "say: write one with a hidden mistake for me"
+    },
+    {
+     "see": "works it out alone and compares the end",
+     "means": "a good check",
+     "next": "ask: at which step did the other one leave your way?"
+    },
+    {
+     "see": "takes {o} because it looks tidy",
+     "means": "may read the steps without checking them",
+     "next": "cover the end; ask: what would you do first?"
+    },
+    {
+     "see": "names a string of letters for the order, such as PEMDAS",
+     "means": "can help | it has four levels, not six",
+     "next": "ask: which letters share a level?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "ask-a-calculator",
+   "can": "machine",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "e": "2 + 3 × 4",
+      "v": 14,
+      "w": 20,
+      "s": "2 + 3 first"
+     },
+     {
+      "e": "10 − 2 × 3",
+      "v": 4,
+      "w": 24,
+      "s": "10 − 2 first"
+     },
+     {
+      "e": "1 + 5 × 2",
+      "v": 11,
+      "w": 12,
+      "s": "1 + 5 first"
+     },
+     {
+      "e": "20 − 8 ÷ 4",
+      "v": 18,
+      "w": 3,
+      "s": "20 − 8 first"
+     }
+    ]
+   },
+   "materials": "two calculators or calculator apps, if you can, a very simple one and another | paper and pencil",
+   "setup": "write {e} | no calculator yet",
+   "ask": "ask: what is it, as people have agreed? what would a machine say that works from the left? | then type it just as it stands, sign by sign | ask: which one did it do? what can you do to be sure with any calculator? | answer: {v} | from the left: {w}, with {s} | many simple ones do each step at once and show {w}, many others show {v} | to be sure: type the first part, note it, then go on",
+   "watch": [
+    {
+     "see": "says both numbers before typing",
+     "means": "may know the rule and the usual slip",
+     "next": "ask: try one where both kinds give the same"
+    },
+    {
+     "see": "believes whatever the machine shows",
+     "means": "may think that a machine cannot be misread",
+     "next": "do it with drawn things or a story: which number fits?"
+    },
+    {
+     "see": "says that the machine is broken",
+     "means": "it does what it was built for",
+     "next": "ask: in which order did it work?"
+    },
+    {
+     "see": "has only one calculator",
+     "means": "that is enough",
+     "next": "work out the other way by hand"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "one × with one + or −, stories, why there is an order": "order-of-operations-intro",
+  "fraction bars and square brackets": "told in the lesson; the screen cannot draw a fraction bar with sums yet",
+  "writing 6 ÷ 2(1 + 2)": "people really read it in two ways; not a fair question"
+ },
+ "sources": [
+  "https://par.nsf.gov/servlets/purl/10443583",
+  "https://par.nsf.gov/servlets/purl/10591633 (opened for the twin page)",
+  "https://math.libretexts.org/Bookshelves/PreAlgebra/Prealgebra_(Arnold)/02:_The_Integers/2.05:_Order_of_Operations",
+  "https://en.wikipedia.org/wiki/Order_of_operations"
+ ],
+ "lines": {
+  "powers.p1": "What is it worth?",
+  "powers.p1.why": "the power belongs to the 3 only: 3 × 3 = 9; then 2 + 9 = 11",
+  "powers.p2": "What is it worth?",
+  "powers.p2.why": "parentheses first: 5; then 5 × 5 = 25",
+  "powers.p3": "What is it worth?",
+  "powers.p3.why": "the power belongs to the 3 only: 9; then 2 × 9 = 18",
+  "powers.p4": "What is it worth?",
+  "powers.p4.why": "parentheses first: 6; then 6 × 6 = 36",
+  "powers.p5": "What is it worth?",
+  "powers.p5.why": "4 × 4 = 16; then 16 + 1 = 17",
+  "powers.p6": "What is it worth?",
+  "powers.p6.why": "4 × 4 = 16; 2 × 16 = 32; 3 + 32 = 35",
+  "powers.p7": "What is it worth?",
+  "powers.p7.why": "25 and 9; then 25 − 9 = 16",
+  "powers.p8": "What is it worth?",
+  "powers.p8.why": "parentheses first: 3; then 3 × 3 = 9",
+  "powers.p9": "What is it worth?",
+  "powers.p9.why": "6 × 6 = 36; then 40 − 36 = 4",
+  "powers.p10": "What is it worth?",
+  "powers.p10.why": "5 × 5 = 25; then 30 − 25 = 5",
+  "powers.p11": "What is it worth?",
+  "powers.p11.why": "parentheses first: 6; then 6 × 6 = 36",
+  "powers.p12": "What is it worth?",
+  "powers.p12.why": "6 × 6 = 36; then 36 ÷ 2 = 18",
+  "nested.n1": "What is it worth?",
+  "nested.n1.why": "3 + 2 = 5; 10 − 5 = 5; 3 × 5 = 15",
+  "nested.n2": "What is it worth?",
+  "nested.n2.why": "3 + 4 = 7; 2 × 7 = 14; 20 − 14 = 6",
+  "nested.n3": "What is it worth?",
+  "nested.n3.why": "2 + 3 = 5 and 4 + 1 = 5; 5 × 5 = 25",
+  "nested.n4": "What is it worth?",
+  "nested.n4.why": "6 ÷ 2 = 3; 8 − 3 = 5; 4 × 5 = 20",
+  "nested.n5": "What is it worth?",
+  "nested.n5.why": "4 × 2 = 8; 3 + 8 = 11; 2 × 11 = 22",
+  "nested.n6": "What is it worth?",
+  "nested.n6.why": "5 − 2 = 3; 4 × 3 = 12; 30 − 12 = 18",
+  "nested.n7": "What is it worth?",
+  "nested.n7.why": "2 + 3 = 5; 12 − 5 = 7; 7 × 2 = 14",
+  "nested.n8": "What is it worth?",
+  "nested.n8.why": "4 + 3 = 7; 9 − 7 = 2; 5 × 2 = 10",
+  "nested.n9": "What is it worth?",
+  "nested.n9.why": "6 + 2 = 8 and 7 − 4 = 3; 8 × 3 = 24",
+  "nested.n10": "What is it worth?",
+  "nested.n10.why": "8 + 2 = 10; 3 × 10 = 30; 50 − 30 = 20"
+ }
+}

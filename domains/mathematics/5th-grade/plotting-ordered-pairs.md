@@ -47,7 +47,7 @@ If you are stuck, say across, then up, while your finger moves. Every pair start
   type: multiple-choice
   options:
     - "She should have moved left instead of right for positive coordinates"
-    - "She reversed the coordinates — she should have moved 3 units right, then 7 units up"
+    - "She swapped them — it should be 3 units right, then 7 up"
     - "She should not have started at the origin"
     - "She plotted the point correctly — both methods land on the same location"
   answer: 1

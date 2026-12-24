@@ -59,7 +59,7 @@ Putting three pictures in order can be hard for young children even when they kn
   type: multiple-choice
   options:
     - "There is no problem — she can put on shoes before socks"
-    - "She did them in the wrong order — socks must go on before shoes"
+    - "The order is wrong — socks must go on before shoes"
     - "She forgot to tie her shoes at the end"
     - "She should put on both at exactly the same time"
   answer: 1

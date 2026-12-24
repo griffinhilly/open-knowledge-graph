@@ -1,0 +1,186 @@
+{
+ "title": "Order of operations",
+ "intro": "There are four levels: parentheses, then powers, then × and ÷ together, then + and − together, and on one level you go from left to right. The order is an agreement, so that one line means one thing.",
+ "errors": {
+  "works-left-to-right": {
+   "means": "Your child may read the line like a sentence.",
+   "next": "Ring the part that goes first, then write the next line."
+  },
+  "adds-or-takes-first": {
+   "means": "Your child may think that + comes first.",
+   "next": "Ring the ×, and work it out first."
+  },
+  "skips-the-parentheses": {
+   "means": "Your child may lose one pair when there are several.",
+   "next": "Cover all but the innermost pair. Work it out and write the line again."
+  },
+  "adds-before-it-takes-away": {
+   "means": "Your child may think that + always beats −.",
+   "next": "They are on one level, so go from the left."
+  },
+  "multiplies-before-it-divides": {
+   "means": "Your child may think that × always beats ÷.",
+   "next": "They are on one level, so go from the left."
+  },
+  "takes-the-power-last": {
+   "means": "Your child may work from the left and square at the end.",
+   "next": "Write 3² as 3 × 3 first."
+  },
+  "doubles-for-a-square": {
+   "means": "Your child may read the small 2 as \"times 2.\"",
+   "next": "Draw a square 3 by 3 and count."
+  },
+  "squares-each-part": {
+   "means": "Your child may not see that the inside is one number.",
+   "next": "Work out the inside first, 5, then 5 × 5."
+  },
+  "does-another-sign": {
+   "means": "This may be a slip.",
+   "next": "Read the line aloud."
+  }
+ },
+ "tasks": {
+  "two-signs": {
+   "title": "Two signs",
+   "about": "This checks whether your child can work out a line with two signs."
+  },
+  "with-powers": {
+   "title": "With powers",
+   "about": "This checks whether your child can work out lines with squares."
+  },
+  "inside-the-inside": {
+   "title": "Inside the inside",
+   "about": "This checks whether your child can work out parentheses inside parentheses."
+  },
+  "hit-the-number": {
+   "title": "Hit the number",
+   "materials": "Paper and a pencil.",
+   "setup": "Write the numbers {n}.",
+   "say": "\"Use each of the three numbers once, with any signs, and with parentheses if you like. Make {g}. Write each one as one line.\" Ask, \"Do you need the parentheses here? What is it without them?\" Answer: for example, {a}. Other ways count too, if the line really gives the number.",
+   "watch": [
+    {
+     "see": "Changes the parentheses or the order to get another number.",
+     "means": "Your child may be using the order as a tool.",
+     "next": "Ask, \"What is the largest number you can make?\""
+    },
+    {
+     "see": "Finds the number in two separate steps, not one line.",
+     "means": "The thinking is right, and the line is the next step.",
+     "next": "Say, \"Now write it in one line so that anyone reads it as you mean it.\""
+    },
+    {
+     "see": "Writes parentheses that are not needed.",
+     "means": "That is not wrong. They change nothing.",
+     "next": "Ask, \"What happens if you leave them out?\""
+    },
+    {
+     "see": "Is stuck.",
+     "means": "Many tries are part of it.",
+     "next": "Say, \"Get near it with ×, then use the third number.\""
+    }
+   ]
+  },
+  "where-is-the-wrong-step": {
+   "title": "Where is the wrong step?",
+   "materials": "Paper and a pencil.",
+   "setup": "Write {l}.",
+   "say": "\"Someone worked this out. Is it right? If not, which step went wrong, and what did they think?\" Then say, \"Write it again, one step under another.\" Answer: {a}. What went wrong: {w}.",
+   "watch": [
+    {
+     "see": "Points to the step and says what the other person thought.",
+     "means": "Your child may understand the order, and not only follow it.",
+     "next": "Say, \"Write one with a hidden mistake for me.\""
+    },
+    {
+     "see": "Works it out alone and compares the end.",
+     "means": "That is a good check.",
+     "next": "Ask, \"At which step did the other one leave your way?\""
+    },
+    {
+     "see": "Takes {o} because it looks tidy.",
+     "means": "Your child may read the steps without checking them.",
+     "next": "Cover the end and ask, \"What would you do first?\""
+    },
+    {
+     "see": "Names a string of letters for the order, such as PEMDAS.",
+     "means": "It can help. It has four levels, not six.",
+     "next": "Ask, \"Which letters share a level?\""
+    }
+   ]
+  },
+  "ask-a-calculator": {
+   "title": "Ask a calculator",
+   "materials": "Two calculators or calculator apps, if you can, a very simple one and another. Paper and a pencil.",
+   "setup": "Write {e}. No calculator yet.",
+   "say": "\"What is it, as people have agreed? What would a machine say that works from the left?\" Then say, \"Type it just as it stands, sign by sign.\" Ask, \"Which one did it do? What can you do to be sure with any calculator?\" Answer: {v}. From the left it is {w}, with {s}. Many simple ones do each step at once and show {w}, and many others show {v}. To be sure, type the first part, note it, then go on.",
+   "watch": [
+    {
+     "see": "Says both numbers before typing.",
+     "means": "Your child may know the rule and the usual slip.",
+     "next": "Ask, \"Can you try one where both kinds give the same?\""
+    },
+    {
+     "see": "Believes whatever the machine shows.",
+     "means": "Your child may think that a machine cannot be misread.",
+     "next": "Do it with drawn things or a story and ask, \"Which number fits?\""
+    },
+    {
+     "see": "Says that the machine is broken.",
+     "means": "It does what it was built for.",
+     "next": "Ask, \"In which order did it work?\""
+    },
+    {
+     "see": "Has only one calculator.",
+     "means": "That is enough.",
+     "next": "Work out the other way by hand."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "powers.p1": "What is it worth? Tap one. Then tap the check mark.",
+  "powers.p1.why": "The power belongs to the 3 only: 3 × 3 = 9; then 2 + 9 = 11.",
+  "powers.p2": "What is it worth? Tap one. Then tap the check mark.",
+  "powers.p2.why": "Parentheses first: 5; then 5 × 5 = 25.",
+  "powers.p3": "What is it worth? Tap one. Then tap the check mark.",
+  "powers.p3.why": "The power belongs to the 3 only: 9; then 2 × 9 = 18.",
+  "powers.p4": "What is it worth? Tap one. Then tap the check mark.",
+  "powers.p4.why": "Parentheses first: 6; then 6 × 6 = 36.",
+  "powers.p5": "What is it worth? Tap one. Then tap the check mark.",
+  "powers.p5.why": "4 × 4 = 16; then 16 + 1 = 17.",
+  "powers.p6": "What is it worth? Tap one. Then tap the check mark.",
+  "powers.p6.why": "4 × 4 = 16; 2 × 16 = 32; 3 + 32 = 35.",
+  "powers.p7": "What is it worth? Tap one. Then tap the check mark.",
+  "powers.p7.why": "25 and 9; then 25 − 9 = 16.",
+  "powers.p8": "What is it worth? Tap one. Then tap the check mark.",
+  "powers.p8.why": "Parentheses first: 3; then 3 × 3 = 9.",
+  "powers.p9": "What is it worth? Tap one. Then tap the check mark.",
+  "powers.p9.why": "6 × 6 = 36; then 40 − 36 = 4.",
+  "powers.p10": "What is it worth? Tap one. Then tap the check mark.",
+  "powers.p10.why": "5 × 5 = 25; then 30 − 25 = 5.",
+  "powers.p11": "What is it worth? Tap one. Then tap the check mark.",
+  "powers.p11.why": "Parentheses first: 6; then 6 × 6 = 36.",
+  "powers.p12": "What is it worth? Tap one. Then tap the check mark.",
+  "powers.p12.why": "6 × 6 = 36; then 36 ÷ 2 = 18.",
+  "nested.n1": "What is it worth? Tap one. Then tap the check mark.",
+  "nested.n1.why": "3 + 2 = 5; 10 − 5 = 5; 3 × 5 = 15.",
+  "nested.n2": "What is it worth? Tap one. Then tap the check mark.",
+  "nested.n2.why": "3 + 4 = 7; 2 × 7 = 14; 20 − 14 = 6.",
+  "nested.n3": "What is it worth? Tap one. Then tap the check mark.",
+  "nested.n3.why": "2 + 3 = 5 and 4 + 1 = 5; 5 × 5 = 25.",
+  "nested.n4": "What is it worth? Tap one. Then tap the check mark.",
+  "nested.n4.why": "6 ÷ 2 = 3; 8 − 3 = 5; 4 × 5 = 20.",
+  "nested.n5": "What is it worth? Tap one. Then tap the check mark.",
+  "nested.n5.why": "4 × 2 = 8; 3 + 8 = 11; 2 × 11 = 22.",
+  "nested.n6": "What is it worth? Tap one. Then tap the check mark.",
+  "nested.n6.why": "5 − 2 = 3; 4 × 3 = 12; 30 − 12 = 18.",
+  "nested.n7": "What is it worth? Tap one. Then tap the check mark.",
+  "nested.n7.why": "2 + 3 = 5; 12 − 5 = 7; 7 × 2 = 14.",
+  "nested.n8": "What is it worth? Tap one. Then tap the check mark.",
+  "nested.n8.why": "4 + 3 = 7; 9 − 7 = 2; 5 × 2 = 10.",
+  "nested.n9": "What is it worth? Tap one. Then tap the check mark.",
+  "nested.n9.why": "6 + 2 = 8 and 7 − 4 = 3; 8 × 3 = 24.",
+  "nested.n10": "What is it worth? Tap one. Then tap the check mark.",
+  "nested.n10.why": "8 + 2 = 10; 3 × 10 = 30; 50 − 30 = 20."
+ }
+}

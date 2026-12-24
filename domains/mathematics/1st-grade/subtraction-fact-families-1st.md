@@ -61,7 +61,7 @@ If your child is stuck, use up to 5 blocks. Hide a part behind your back or in a
   options:
     - "Addition and subtraction always produce the same numerical answer"
     - "8 is less than 13, so subtraction is not needed"
-    - "Subtraction is the inverse of addition, so 13 − 8 = ? is the same question as 8 + ? = 13"
+    - "Subtraction undoes addition, so 8 + ? = 13 asks the same thing"
     - "The student is using a different fact family entirely"
   answer: 2
   explanation: "Turning a subtraction problem into a missing-addend question works because subtraction and addition are inverse operations — they undo each other. '13 − 8 = ?' asks how much you have left after removing 8 from 13. '8 + ? = 13' asks what you need to add to 8 to reach 13. These are two ways of describing the same relationship between the three numbers 8, 5, and 13. This is the key shortcut that makes subtraction facts accessible through addition knowledge."

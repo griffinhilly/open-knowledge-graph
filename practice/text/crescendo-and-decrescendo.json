@@ -1,0 +1,155 @@
+{
+ "title": "Growing louder and softer",
+ "intro": "Your child is learning crescendo (say kruh-SHEN-doh), sound that grows louder bit by bit, and decrescendo (day-kruh-SHEN-doh) or diminuendo, sound that grows softer bit by bit. Both are a way, not a place, so a crescendo can end soft.",
+ "errors": {
+  "up-for-down": {
+   "means": "The two words sound nearly alike, so your child may be mixing them.",
+   "next": "Open your hands for one, close them for the other, and hum along."
+  },
+  "gradual-taken-for-sudden": {
+   "means": "Your child may be looking only at the first and the last number.",
+   "next": "Say each number aloud and ask, \"Does it go step by step?\""
+  },
+  "sudden-taken-for-gradual": {
+   "means": "It did get louder or softer, so it may seem right to your child.",
+   "next": "Ask, \"Was there anything in between?\""
+  },
+  "loud-means-crescendo": {
+   "means": "Your child may take crescendo for loud. Many people use the word that way.",
+   "next": "Hum one long loud note and ask, \"Does it grow?\""
+  },
+  "soft-means-no-change": {
+   "means": "Your child may be waiting for something louder.",
+   "next": "Compare the first number with the last."
+  },
+  "loudness-is-pitch-or-speed": {
+   "means": "In much music pitch, speed and loudness rise together. Your child may take one for another.",
+   "next": "Sing higher and higher in a whisper-soft voice."
+  },
+  "soft-means-the-end": {
+   "means": "Many songs do fade at the end. Your child may think that fading is the end.",
+   "next": "Listen to a piece that fades and comes back."
+  },
+  "wrong-group": {
+   "means": "The groups may not be clear yet, or it may be a guess.",
+   "next": "Say the numbers with your voice: 1 is soft as a breath, 6 is strong."
+  }
+ },
+ "tasks": {
+  "bit-by-bit-or-at-once": {
+   "title": "Bit by bit or at once?",
+   "about": "This checks whether your child can tell a change bit by bit from a change all at once."
+  },
+  "is-that-a-crescendo": {
+   "title": "Is that a crescendo?",
+   "about": "This checks whether your child can keep loudness apart from speed, pitch and endings."
+  },
+  "eight-beats-up-and-down": {
+   "title": "Eight beats up and down",
+   "materials": "A paper with the numbers 1 to 8.",
+   "setup": "Agree how soft the softest and how strong the strongest will be. The strongest is no louder than talking to somebody across the room.",
+   "say": "Say, \"Now {sound}, eight even beats, {way}.\" A finger moves along the numbers. Then the listener says whether it went in even steps, and where it jumped. Do it again. Ask, \"Which part was hard?\" Often the first half comes too loud, so save some. Then swap. Keep the same speed all the time.",
+   "watch": [
+    {
+     "see": "Grows in even steps.",
+     "means": "Your child may plan where the strongest place comes.",
+     "next": "Try it over sixteen beats."
+    },
+    {
+     "see": "Is loud by three.",
+     "means": "That is usual: the growing starts too early.",
+     "next": "Stay whisper-soft until four."
+    },
+    {
+     "see": "Gets faster while getting louder.",
+     "means": "The two like to run together.",
+     "next": "Tap an even beat beside your child."
+    },
+    {
+     "see": "Does not want to be loud.",
+     "means": "That is fine.",
+     "next": "Go from very soft to soft. That is a crescendo too."
+    }
+   ],
+   "safety": "Sing, do not shout. Nothing loud close to an ear. Keep music at a volume you can talk over."
+  },
+  "hairpin-messages": {
+   "title": "Hairpin messages",
+   "materials": "Paper strips and a pencil.",
+   "setup": "Draw this for your child: {one}. Your child draws this or something else for you: {two}.",
+   "say": "Read it from left to right. Play it on the table with flat hands, or hum it. The other one listens with eyes shut and draws what they hear. Compare the drawings. Ask, \"What is the same? What got lost?\" Then make a line of four and play it as a piece.",
+   "watch": [
+    {
+     "see": "Makes a drawing that matches in shape.",
+     "means": "Sound and sign may belong together for both of you.",
+     "next": "Let a third person play your line."
+    },
+    {
+     "see": "Draws an opening one for getting softer.",
+     "means": "Your child may read it as the sound flying off.",
+     "next": "Put your hands along the sign: narrow is little sound."
+    },
+    {
+     "see": "Makes long and short come out the same.",
+     "means": "That is a detail for later.",
+     "next": "Put a finger under the sign and play as long as it moves."
+    },
+    {
+     "see": "Makes their own signs.",
+     "means": "Composers have done that too.",
+     "next": "Write down what they mean."
+    }
+   ],
+   "safety": "Sing, do not shout. Nothing loud close to an ear. Keep music at a volume you can talk over. Rub or tap, do not bang."
+  },
+  "the-hummer-walks-away": {
+   "title": "The hummer walks away",
+   "materials": "Room to walk.",
+   "setup": "The way: {where}.",
+   "say": "Say, \"Hum one note all the time, equally loud, and walk away from me and back.\" Bet first what each of you will hear. Do it, with the listener’s eyes shut. The listener shows with hands how much sound there is. Swap. Ask, \"Who made it softer?\" The hummer changed nothing: far away less of the sound reaches the ear. Then ask, \"Can you hum so that I hear it the same all the way?\" Yes, by growing louder as you go.",
+   "watch": [
+    {
+     "see": "Says, for me it stayed the same, for you it faded.",
+     "means": "Your child may see it from two sides.",
+     "next": "Think of a marching band or a train. Ask, \"What do people hear at the roadside?\""
+    },
+    {
+     "see": "Hums softer while walking away.",
+     "means": "The sign for far is strong.",
+     "next": "Let your child hold a hand on the chest to feel that the hum stays."
+    },
+    {
+     "see": "Hears no difference.",
+     "means": "The room may be too small, or it may echo.",
+     "next": "Try a longer way, or put a door between you."
+    }
+   ],
+   "safety": "Clear floor, with no stairs or street on the way. The one with eyes shut sits. Sing, do not shout. Nothing loud close to an ear. Keep music at a volume you can talk over."
+  }
+ },
+ "lines": {
+  "grow": "The numbers tell how loud, 1 very soft, 6 very loud. What happens? Tap one. Then tap the check mark.",
+  "grow.c": "It grows bit by bit, with no big jump. That is a crescendo, even if it ends soft.",
+  "grow.d": "It fades bit by bit, with no big jump. That is a decrescendo.",
+  "grow.s": "It jumps. There is nothing in between.",
+  "grow.n": "All notes are equally loud, so nothing grows or fades.",
+  "is.pp": "How loud is it at the end? Tap one. Then tap the check mark.",
+  "is.pp.why": "Crescendo means growing. How far it grows is another matter.",
+  "is.high": "Is that a crescendo? Tap one. Then tap the check mark.",
+  "is.high.why": "A crescendo is about loudness. High notes can be soft.",
+  "is.fast": "What is growing here? Tap one. Then tap the check mark.",
+  "is.fast.why": "The beats come quicker, and each one is as loud as before.",
+  "is.mid": "What was the fading? Tap one. Then tap the check mark.",
+  "is.mid.why": "Music can fade anywhere, not only at the end.",
+  "is.open": "What does it ask for? Tap one. Then tap the check mark.",
+  "is.open.why": "We read from left to right. The sign gets wider, and so does the sound.",
+  "is.shut": "What does it ask for? Tap one. Then tap the check mark.",
+  "is.shut.why": "We read from left to right. The sign gets narrower, and so does the sound.",
+  "is.bang": "Is that a crescendo? Tap one. Then tap the check mark.",
+  "is.bang.why": "A crescendo grows bit by bit. This is a surprise.",
+  "is.plan": "What should change? Tap one. Then tap the check mark.",
+  "is.plan.why": "Growing needs room, so the way up begins low.",
+  "is.dim": "What do they ask for? Tap one. Then tap the check mark.",
+  "is.dim.why": "The two words mean about the same: less and less sound."
+ }
+}

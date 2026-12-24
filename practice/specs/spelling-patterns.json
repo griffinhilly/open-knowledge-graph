@@ -1,0 +1,767 @@
+{
+ "topic": "spelling-patterns",
+ "understand": {
+  "pattern": "a spelling pattern is a group of letters that often goes with one sound: -at in cat and hat, ai in rain and train",
+  "good": "patterns are a good first try, not a law",
+  "place": "the same sound may be written in different ways inside a word and at its end: rain, play; coin, boy",
+  "vowel": "what comes after the vowel tells about it: hop, hope; hopping, hoping",
+  "odd": "in odd words mostly one part is odd: in said it is ai, and s and d are as usual",
+  "check": "try it two or three ways, look which one looks right, then look it up",
+  "numbers": "in a big study rules of sound alone spelled about half of the words right, and about a third more had just one mistake",
+  "accent": "people say vowels differently; two words that rhyme for you may not rhyme for somebody else"
+ },
+ "can": {
+  "place": {
+   "claim": "recognize",
+   "does": "chooses the letters that suit the place in the word"
+  },
+  "double": {
+   "claim": "recognize",
+   "does": "tells hopping from hoping"
+  },
+  "silent": {
+   "claim": "recognize",
+   "does": "knows words in which the silent e does not make the vowel say its name"
+  },
+  "sort": {
+   "claim": "explain",
+   "does": "finds a pattern in a pile of words and words that break it"
+  },
+  "tryit": {
+   "claim": "produce",
+   "does": "tries a spelling in several ways and checks it"
+  }
+ },
+ "errors": {
+  "right-sound-wrong-place": {
+   "looks": "picks letters that make the sound, but not in this place",
+   "suggests": "may know the sound pattern already",
+   "next": "look at five other words that end in this sound: how do they end?"
+  },
+  "sound-only": {
+   "looks": "picks a spelling you can sound out, though no English word looks so",
+   "suggests": "may spell by ear only, a good first step",
+   "next": "write both and ask: which one have you seen before?"
+  },
+  "doubts-the-pattern": {
+   "looks": "says no where the vowel does say its name",
+   "suggests": "may have learned that there are many exceptions",
+   "next": "say the name of the letter, then the word: a, cake"
+  },
+  "pattern-always-wins": {
+   "looks": "says yes to have, come or dance",
+   "suggests": "may trust the letters and not listen to the word",
+   "next": "say the word as you always do: do you hear the name of the letter?"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks the twin word",
+   "suggests": "may not look at the one or two consonants in the middle",
+   "next": "cover the ending: hop or hope?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks one that does not fit at all",
+   "suggests": "may be new, or a guess",
+   "next": "talk about what the word means, then look at it once more"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-one-is-in-the-book",
+   "can": "place",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "book",
+    "items": [
+     {
+      "id": "play",
+      "show": "We ___ in the yard.",
+      "a": "play",
+      "no": {
+       "plai": "right-sound-wrong-place",
+       "plaiy": "sound-only"
+      }
+     },
+     {
+      "id": "rain",
+      "show": "The ___ ran down the window.",
+      "a": "rain",
+      "no": {
+       "rayn": "right-sound-wrong-place",
+       "raen": "sound-only"
+      }
+     },
+     {
+      "id": "boy",
+      "show": "The ___ has a red kite.",
+      "a": "boy",
+      "no": {
+       "boi": "right-sound-wrong-place",
+       "boiy": "sound-only"
+      }
+     },
+     {
+      "id": "coin",
+      "show": "I found a ___ in my pocket.",
+      "a": "coin",
+      "no": {
+       "coyn": "right-sound-wrong-place",
+       "coyne": "sound-only"
+      }
+     },
+     {
+      "id": "duck",
+      "show": "The ___ swam away.",
+      "a": "duck",
+      "no": {
+       "duk": "sound-only",
+       "dukk": "sound-only"
+      }
+     },
+     {
+      "id": "milk",
+      "show": "The cat drank the ___.",
+      "a": "milk",
+      "no": {
+       "milck": "right-sound-wrong-place",
+       "milc": "sound-only"
+      }
+     },
+     {
+      "id": "bake",
+      "show": "We ___ bread on Sunday.",
+      "a": "bake",
+      "no": {
+       "backe": "right-sound-wrong-place",
+       "baik": "sound-only"
+      }
+     },
+     {
+      "id": "have",
+      "show": "I ___ two sisters.",
+      "a": "have",
+      "no": {
+       "hav": "right-sound-wrong-place",
+       "havv": "sound-only"
+      }
+     },
+     {
+      "id": "catch",
+      "show": "___ the ball!",
+      "a": "Catch",
+      "no": {
+       "Cach": "sound-only",
+       "Cattch": "sound-only"
+      }
+     },
+     {
+      "id": "bridge",
+      "show": "The ___ goes over the river.",
+      "a": "bridge",
+      "no": {
+       "brige": "right-sound-wrong-place",
+       "brij": "sound-only"
+      }
+     },
+     {
+      "id": "huge",
+      "show": "A ___ truck stood there. (It means very, very big.)",
+      "a": "huge",
+      "no": {
+       "hudge": "right-sound-wrong-place",
+       "huj": "sound-only"
+      }
+     },
+     {
+      "id": "glass",
+      "show": "The ___ is full of milk. (You drink from it.)",
+      "a": "glass",
+      "no": {
+       "glas": "sound-only",
+       "glasse": "sound-only"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "hopping-or-hoping",
+   "can": "double",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "twins",
+    "pairs": [
+     {
+      "q": "going up and down on one foot",
+      "a": "hopping",
+      "near": [
+       "hoping"
+      ]
+     },
+     {
+      "q": "wishing that it comes true",
+      "a": "hoping",
+      "near": [
+       "hopping"
+      ]
+     },
+     {
+      "q": "knocking softly on the window",
+      "a": "tapping",
+      "near": [
+       "taping"
+      ]
+     },
+     {
+      "q": "fixing a torn page with something sticky",
+      "a": "taping",
+      "near": [
+       "tapping"
+      ]
+     },
+     {
+      "q": "making the bucket full",
+      "a": "filling",
+      "near": [
+       "filing"
+      ]
+     },
+     {
+      "q": "making a rough nail smooth with a small tool",
+      "a": "filing",
+      "near": [
+       "filling"
+      ]
+     },
+     {
+      "q": "the big meal in the evening",
+      "a": "dinner",
+      "near": [
+       "diner"
+      ]
+     },
+     {
+      "q": "a small place where you can buy a meal",
+      "a": "diner",
+      "near": [
+       "dinner"
+      ]
+     },
+     {
+      "q": "decided it all ahead of time",
+      "a": "planned",
+      "near": [
+       "planed"
+      ]
+     },
+     {
+      "q": "made a board smooth with a sharp tool",
+      "a": "planed",
+      "near": [
+       "planned"
+      ]
+     },
+     {
+      "q": "took money from a bank by force",
+      "a": "robbed",
+      "near": [
+       "robed"
+      ]
+     },
+     {
+      "q": "dressed in a long loose gown",
+      "a": "robed",
+      "near": [
+       "robbed"
+      ]
+     },
+     {
+      "q": "cleaning the floor with water",
+      "a": "mopping",
+      "near": [
+       "moping"
+      ]
+     },
+     {
+      "q": "sitting about in a sad mood",
+      "a": "moping",
+      "near": [
+       "mopping"
+      ]
+     },
+     {
+      "q": "tasting like black coffee",
+      "a": "bitter",
+      "near": [
+       "biter"
+      ]
+     },
+     {
+      "q": "an animal that nips with its teeth",
+      "a": "biter",
+      "near": [
+       "bitter"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "does-the-vowel-say-its-name",
+   "can": "silent",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "name",
+    "groups": {
+     "y": "yes",
+     "n": "no"
+    },
+    "items": [
+     {
+      "t": "cake",
+      "g": "y",
+      "e": {
+       "n": "doubts-the-pattern"
+      }
+     },
+     {
+      "t": "bike",
+      "g": "y",
+      "e": {
+       "n": "doubts-the-pattern"
+      }
+     },
+     {
+      "t": "hope",
+      "g": "y",
+      "e": {
+       "n": "doubts-the-pattern"
+      }
+     },
+     {
+      "t": "name",
+      "g": "y",
+      "e": {
+       "n": "doubts-the-pattern"
+      }
+     },
+     {
+      "t": "five",
+      "g": "y",
+      "e": {
+       "n": "doubts-the-pattern"
+      }
+     },
+     {
+      "t": "nose",
+      "g": "y",
+      "e": {
+       "n": "doubts-the-pattern"
+      }
+     },
+     {
+      "t": "drive",
+      "g": "y",
+      "e": {
+       "n": "doubts-the-pattern"
+      }
+     },
+     {
+      "t": "wave",
+      "g": "y",
+      "e": {
+       "n": "doubts-the-pattern"
+      }
+     },
+     {
+      "t": "save",
+      "g": "y",
+      "e": {
+       "n": "doubts-the-pattern"
+      }
+     },
+     {
+      "t": "stone",
+      "g": "y",
+      "e": {
+       "n": "doubts-the-pattern"
+      }
+     },
+     {
+      "t": "time",
+      "g": "y",
+      "e": {
+       "n": "doubts-the-pattern"
+      }
+     },
+     {
+      "t": "bone",
+      "g": "y",
+      "e": {
+       "n": "doubts-the-pattern"
+      }
+     },
+     {
+      "t": "smoke",
+      "g": "y",
+      "e": {
+       "n": "doubts-the-pattern"
+      }
+     },
+     {
+      "t": "grape",
+      "g": "y",
+      "e": {
+       "n": "doubts-the-pattern"
+      }
+     },
+     {
+      "t": "have",
+      "g": "n",
+      "e": {
+       "y": "pattern-always-wins"
+      },
+      "w": "v"
+     },
+     {
+      "t": "give",
+      "g": "n",
+      "e": {
+       "y": "pattern-always-wins"
+      },
+      "w": "v"
+     },
+     {
+      "t": "love",
+      "g": "n",
+      "e": {
+       "y": "pattern-always-wins"
+      },
+      "w": "v"
+     },
+     {
+      "t": "glove",
+      "g": "n",
+      "e": {
+       "y": "pattern-always-wins"
+      },
+      "w": "v"
+     },
+     {
+      "t": "above",
+      "g": "n",
+      "e": {
+       "y": "pattern-always-wins"
+      },
+      "w": "v"
+     },
+     {
+      "t": "come",
+      "g": "n",
+      "e": {
+       "y": "pattern-always-wins"
+      },
+      "w": "o"
+     },
+     {
+      "t": "some",
+      "g": "n",
+      "e": {
+       "y": "pattern-always-wins"
+      },
+      "w": "o"
+     },
+     {
+      "t": "done",
+      "g": "n",
+      "e": {
+       "y": "pattern-always-wins"
+      },
+      "w": "o"
+     },
+     {
+      "t": "none",
+      "g": "n",
+      "e": {
+       "y": "pattern-always-wins"
+      },
+      "w": "o"
+     },
+     {
+      "t": "gone",
+      "g": "n",
+      "e": {
+       "y": "pattern-always-wins"
+      },
+      "w": "gone"
+     },
+     {
+      "t": "one",
+      "g": "n",
+      "e": {
+       "y": "pattern-always-wins"
+      },
+      "w": "one"
+     },
+     {
+      "t": "dance",
+      "g": "n",
+      "e": {
+       "y": "pattern-always-wins"
+      },
+      "w": "c"
+     },
+     {
+      "t": "fence",
+      "g": "n",
+      "e": {
+       "y": "pattern-always-wins"
+      },
+      "w": "c"
+     },
+     {
+      "t": "prince",
+      "g": "n",
+      "e": {
+       "y": "pattern-always-wins"
+      },
+      "w": "c"
+     }
+    ]
+   }
+  },
+  {
+   "id": "find-the-rule",
+   "can": "sort",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "words": "back, lake, duck, milk, neck, bike, desk, sock, park",
+      "rule": "ck comes right after one short vowel; after a long vowel or another consonant it is k or ke",
+      "odd": "yak and trek have a short vowel and a plain k"
+     },
+     {
+      "words": "rain, play, train, tray, tail, day, paint, stay, wait",
+      "rule": "ai stands inside, ay at the end",
+      "odd": "said has ai, but it does not sound like rain"
+     },
+     {
+      "words": "coin, toy, boil, boy, point, enjoy, noise, joy, join",
+      "rule": "oi stands inside, oy at the end",
+      "odd": "oyster and royal have oy inside"
+     },
+     {
+      "words": "match, beach, catch, coach, fetch, lunch, witch, teach, bench",
+      "rule": "tch comes right after one short vowel; after two vowels or another consonant it is ch",
+      "odd": "much, such, rich and which have a short vowel and no t"
+     }
+    ]
+   },
+   "materials": "nine slips of paper | pencil",
+   "setup": "write one word on each slip and mix them: {words}",
+   "ask": "child reads them all aloud | sorts them into piles that belong together, any way they like | then sorts by the letters at the end or in the middle | ask: when is it written one way, when the other? say it as a rule | one way to say it: {rule} | then: here are some that break it: {odd} | hunt in a book for two more that fit",
+   "watch": [
+    {
+     "see": "finds a rule in own words",
+     "means": "may be seeing the system in it",
+     "next": "let child test it on ten words in a book"
+    },
+    {
+     "see": "sorts by meaning or by first letter",
+     "means": "fair: you said any way",
+     "next": "ask for another way: look only at the last letters"
+    },
+    {
+     "see": "says two words do not sound alike, and you think they do",
+     "means": "accents differ, and nobody is wrong",
+     "next": "sort by the letters, not by the sound"
+    },
+    {
+     "see": "cannot find it",
+     "means": "nine at once is a lot",
+     "next": "take away three and look again"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "which-part-is-odd",
+   "can": "sort",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "word": "said",
+      "odd": "s and d are as usual; ai is the odd part"
+     },
+     {
+      "word": "friend",
+      "odd": "fr, e and nd are as usual; the i is the odd part"
+     },
+     {
+      "word": "two",
+      "odd": "t is as usual; the w is not heard"
+     },
+     {
+      "word": "island",
+      "odd": "land is as usual; the s is not heard"
+     },
+     {
+      "word": "people",
+      "odd": "p, p and le are as usual; the o is not heard"
+     }
+    ]
+   },
+   "materials": "paper | a pencil in two colors, or underline and circle",
+   "setup": "write the word large: {word}",
+   "ask": "say it together | child underlines the letters that do what they mostly do | circles the odd part | answer: {odd} | ask: how could you remember the odd part? | child makes own trick, a silly way to say it or a little drawing | then write it from memory and compare | last: find another word with a hard part",
+   "watch": [
+    {
+     "see": "only one spot is circled",
+     "means": "may see that even an odd word is mostly regular",
+     "next": "write the word three times today, in three places"
+    },
+    {
+     "see": "circles everything",
+     "means": "the word may feel like a pile of letters",
+     "next": "say it slowly and point: which sound is this?"
+    },
+    {
+     "see": "makes a funny trick",
+     "means": "many people remember by such things",
+     "next": "let child teach it to somebody"
+    },
+    {
+     "see": "says a letter is heard that you do not hear",
+     "means": "it may be so in another accent",
+     "next": "write down both ways of saying it"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "try-it-three-ways",
+   "can": "tryit",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "word": [
+      "train",
+      "goat",
+      "bright",
+      "chair",
+      "cheese",
+      "cloud",
+      "thirsty",
+      "blanket"
+     ]
+    }
+   },
+   "materials": "paper and pencil | a dictionary, or a grown-up with one on a phone",
+   "setup": "say the word, do not show it: {word}",
+   "ask": "child writes it in two or three ways that could be right | puts a dot beside the one that looks best | says why | then look it up | ask: which part did you have right at once? what other word has the same pattern? | then child gives you a word",
+   "watch": [
+    {
+     "see": "the ways differ in the hard spot only",
+     "means": "may know which part is sure",
+     "next": "use this trick when writing a story: go on, look it up later"
+    },
+    {
+     "see": "writes the same thing three times",
+     "means": "may be sure, or sees no other way",
+     "next": "ask: what else can make that sound?"
+    },
+    {
+     "see": "the wrong one gets the dot",
+     "means": "usual while learning",
+     "next": "compare letter by letter and keep the right one on a list"
+    },
+    {
+     "see": "is upset about mistakes",
+     "means": "spelling may feel like a test",
+     "next": "you try a hard word yourself, wrongly, and look it up"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "the rule about two vowels walking": "it fails for more than half of the words; vowel-teams-reading tests it",
+  "words that sound alike, such as sail and sale": "sound gives no clue; only the meaning does",
+  "words with the vowels in cot and caught, pin and pen, pool and pull": "they are the same for some speakers and different for others"
+ },
+ "sources": [
+  "https://www.readingrockets.org/topics/early-literacy-development/articles/how-spelling-supports-reading",
+  "https://literacyworldwide.org/blog/literacy-now/2014/04/16/limitations-of-broad-phonics-generalizations-when-two-vowels-go-walking-the-first-one-doesn-t-necessarily-do-the-talking",
+  "https://en.wikipedia.org/wiki/Silent_e",
+  "https://en.wikipedia.org/wiki/English-language_vowel_changes_before_historic_/l/"
+ ],
+ "lines": {
+  "twins": "which word fits?",
+  "twins.why": "two consonants after the vowel keep it short, as in hop and hopping; one consonant lets it say its name, as in hope and hoping",
+  "name": "does the vowel before the last consonant sound like its own name, as the a in cake?",
+  "name.y": "you hear the name of the letter; the e at the end is silent and gives the signal",
+  "name.v": "the vowel does not say its name; the e is there because English words hardly ever end in v",
+  "name.o": "the o does not say its name; this is one of a few very common words that break the pattern",
+  "name.gone": "gone looks like bone, but the o does not say its name",
+  "name.one": "one is odd: it even begins with the sound of w",
+  "name.c": "two consonants stand before the e; the e shows that c sounds like s",
+  "name.n": "the vowel does not say its name",
+  "book.play": "which spelling is right?",
+  "book.play.why": "at the end of a word this sound is mostly written ay; ai stands inside, as in rain",
+  "book.rain": "which spelling is right?",
+  "book.rain.why": "inside a word it is often ai; ay mostly stands at the end",
+  "book.boy": "which spelling is right?",
+  "book.boy.why": "at the end of a word this sound is mostly oy; oi stands inside, as in coin",
+  "book.coin": "which spelling is right?",
+  "book.coin.why": "inside a word it is mostly oi; oy mostly stands at the end",
+  "book.duck": "which spelling is right?",
+  "book.duck.why": "right after one short vowel, at the end of a one-beat word, it is mostly ck",
+  "book.milk": "which spelling is right?",
+  "book.milk.why": "after a consonant such as l there is a plain k",
+  "book.bake": "which spelling is right?",
+  "book.bake.why": "after a long vowel there is a plain k; here the e at the end shows the long vowel",
+  "book.have": "which spelling is right?",
+  "book.have.why": "English words hardly ever end in v, so an e stands behind it, though the vowel is short",
+  "book.catch": "which spelling is right?",
+  "book.catch.why": "right after a short vowel this sound is mostly tch; much, such, rich and which are well-known ones that go without the t",
+  "book.bridge": "which spelling is right?",
+  "book.bridge.why": "after a short vowel it is dge; English words hardly ever end in j",
+  "book.huge": "which spelling is right?",
+  "book.huge.why": "after a long vowel it is ge, with no d; English words hardly ever end in j",
+  "book.glass": "which spelling is right?",
+  "book.glass.why": "in many one-beat words s, f and l are doubled at the end after one vowel: glass, cliff, hill; bus and gas are not"
+ }
+}

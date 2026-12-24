@@ -54,7 +54,7 @@ Tell the same story on other days. In one study, three-year-olds learned more ne
 ```yaml
 - question: "What is repetition in a story?"
   type: multiple-choice
-  options: ["When a story has no words", "When certain words, phrases, or events happen over and over again", "When a story is about something sad", "When you do not listen"]
+  options: ["When a story has no words", "When something comes again and again", "When a story is about something sad", "When you do not listen"]
   answer: 1
   explanation: "Repetition is when the story says the same thing again and again. It creates a pattern you can remember!"
 
@@ -70,7 +70,7 @@ Tell the same story on other days. In one study, three-year-olds learned more ne
 
 - question: "What can you do when a story has a repeated phrase?"
   type: multiple-choice
-  options: ["You must sit silently and never speak", "You can join in and say the words with the reader", "You should cover your ears", "You must leave the room"]
+  options: ["You must sit silently and never speak", "You can join in and say the words", "You should cover your ears", "You must leave the room"]
   answer: 1
   explanation: "Joining in on repeated phrases is wonderful! It makes you feel part of the story and helps you learn."
 

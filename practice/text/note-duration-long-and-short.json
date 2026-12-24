@@ -1,0 +1,159 @@
+{
+ "title": "Long and short notes",
+ "intro": "Your child is learning that duration is how long a note lasts, counted in beats and not in seconds. A rest is a silence with a length.",
+ "errors": {
+  "counts-notes-not-beats": {
+   "means": "Each note looks like one, so your child may be counting notes instead of length.",
+   "next": "Tap the beats while you say: half, two; quarter, one; two eighths, one."
+  },
+  "half-is-one-beat": {
+   "means": "The word half sounds small, and your child may be going by that.",
+   "next": "Fold a strip of paper: half of a whole is two of the four parts."
+  },
+  "sound-gone-note-over": {
+   "means": "The ear says it is over, so your child may go on as soon as the sound stops.",
+   "next": "Go on counting in the silence."
+  },
+  "does-not-count-on": {
+   "means": "Your child may be counting the starts, not the time between.",
+   "next": "Hold a hum while you put up fingers one to four. Stop when a fifth would come."
+  },
+  "beats-are-seconds": {
+   "means": "Clock time is what we know. Your child may think two beats are always equally long.",
+   "next": "Sing it with quick taps, then with slow ones."
+  },
+  "length-is-loudness": {
+   "means": "In daily life big things are often both, so your child may take loud for long.",
+   "next": "Hum a long note as softly as you can."
+  },
+  "length-is-pitch": {
+   "means": "Big, low instruments seem slow, so your child may take low for long.",
+   "next": "Hum one long high note."
+  },
+  "rests-do-not-count": {
+   "means": "Nothing is heard, so a rest may seem to be nothing to your child.",
+   "next": "Nod for each beat, also in the rest."
+  },
+  "one-name-only": {
+   "means": "Your child may have learned one name and think the other must be wrong.",
+   "next": "Compare elevator and lift."
+  },
+  "bigger-number-longer": {
+   "means": "Eight is more than four, so your child may think an eighth is longer than a quarter.",
+   "next": "Fold one strip of paper into four and one just as long into eight. Ask, \"Which part is longer?\""
+  },
+  "mixed-up": {
+   "means": "Your child may hear it well and have the words the wrong way around.",
+   "next": "Hum long and say \"long\". Hum short and say \"short\"."
+  },
+  "picks-longer-always": {
+   "means": "Your child may not have heard the question to the end.",
+   "next": "Listen for the word shorter first."
+  },
+  "picks-shorter-always": {
+   "means": "Your child may not have heard the question to the end.",
+   "next": "Listen for the word longer first."
+  },
+  "follows-the-loudness": {
+   "means": "Your child may be mixing loud and long.",
+   "next": "Hum long and softly, then short and strong."
+  }
+ },
+ "tasks": {
+  "fill-four-beats": {
+   "title": "Fill four beats",
+   "about": "This checks whether your child can add up note lengths to four beats."
+  },
+  "long-is-only-long": {
+   "title": "Long is only long",
+   "about": "This checks whether your child can keep length apart from loudness, pitch and seconds."
+  },
+  "two-lengths-very-close": {
+   "title": "Two close lengths",
+   "about": "This plays two notes, one half as long again as the other, to practice hearing which is longer. A wrong answer may come from the words or a tired moment, and does not show what your child can hear. Keep the volume low, with no earbuds."
+  },
+  "hold-it-for-the-beats": {
+   "title": "Hold it for the beats",
+   "materials": "Paper and pencil.",
+   "setup": "Write the row: {row}. Each number is one note and tells how many beats it lasts.",
+   "say": "Tap a slow even beat with your foot. Your child sings each note on la for as many beats as the number says. A new la starts right when the old one ends. All beats together make eight. Do it again with clapping and ask, \"What is hard now?\" A clap cannot be held, so keep the hands together until the note is over. Swap. Then your child writes a row of eight beats for you.",
+   "watch": [
+    {
+     "see": "Starts each note on time.",
+     "means": "Your child may be counting on in their head.",
+     "next": "Do it with a faster beat and ask, \"Still the same numbers?\""
+    },
+    {
+     "see": "Cuts long notes short.",
+     "means": "Waiting is harder than starting.",
+     "next": "Move your hand slowly to the side while the note lasts."
+    },
+    {
+     "see": "Claps once for each beat.",
+     "means": "Your child may be clapping the beat, not the notes.",
+     "next": "Say, \"Only the start gets a clap.\""
+    },
+    {
+     "see": "Runs out of breath.",
+     "means": "That is fine.",
+     "next": "Use a faster beat, or hum."
+    }
+   ],
+   "safety": "Sing, do not shout. Nothing loud close to an ear. Keep music at a volume you can talk over."
+  },
+  "paper-strip-music": {
+   "title": "Paper strip music",
+   "materials": "Four strips of paper, equally long, and a pencil.",
+   "setup": "One strip stays whole: 4 beats. Fold one in two and tear it: half notes, 2 beats each. Fold two of them twice and tear: quarter notes, 1 beat each. Write whole, half, quarter on them.",
+   "say": "Your child lays a row just as long as the whole strip, with {take}, in any order. Then they play it: say long names slowly, or tap and hold, while you tap four beats. Change the order and ask, \"What is different now?\" Ask, \"How can you tell without playing that it fills four beats?\" Play two rows in a row as a piece.",
+   "watch": [
+    {
+     "see": "Uses the length of the strips to check.",
+     "means": "Your child may see time as length.",
+     "next": "Tear a quarter in two and ask, \"What are these called, and how long are they?\""
+    },
+    {
+     "see": "Says the rest is nothing.",
+     "means": "Silence has a length too.",
+     "next": "Play it with and without the gap."
+    },
+    {
+     "see": "Makes all notes come out equally long.",
+     "means": "Your child may be reading them as a list.",
+     "next": "Slide a finger along the strips while you tap."
+    },
+    {
+     "see": "Has uneven strips.",
+     "means": "Tearing is not exact.",
+     "next": "Measure against the whole strip, or draw lines with a ruler."
+    }
+   ],
+   "safety": "Paper is torn or folded. Nothing is cut."
+  }
+ },
+ "lines": {
+  "fill": "Fill four beats: eighth is half, quarter 1, half 2, whole 4. What is missing? Tap one. Then tap the check mark.",
+  "fill.q": "Three beats are there. One more makes four.",
+  "fill.h": "Two beats are there. Two more make four.",
+  "fill.f": "The beats add up to four.",
+  "fill.o": "The beats add up to more than four.",
+  "dur.drum": "When does the next stroke come? Tap one. Then tap the check mark.",
+  "dur.drum.why": "The note takes up its two beats, also when the sound dies early.",
+  "dur.fastslow": "What is the same both times? Tap one. Then tap the check mark.",
+  "dur.fastslow.why": "In the slow song the beats are farther apart. The note takes more time but is two beats.",
+  "dur.loud": "Which one lasts for more beats? Tap one. Then tap the check mark.",
+  "dur.loud.why": "Long is about time. Soft is about loudness.",
+  "dur.high": "Which one is longer? Tap one. Then tap the check mark.",
+  "dur.high.why": "High and low say nothing about how long a note lasts.",
+  "dur.count": "When does the note end? Tap one. Then tap the check mark.",
+  "dur.count.why": "Beats one, two, three and four all belong to it. It ends when the next would begin.",
+  "dur.two": "What is different? Tap one. Then tap the check mark.",
+  "dur.two.why": "Both take two beats. Two notes start twice, a held note starts once.",
+  "dur.rest": "How many beats is that? Tap one. Then tap the check mark.",
+  "dur.rest.why": "Silence takes its time too: one, one and two make four.",
+  "dur.name": "Who has the right name? Tap one. Then tap the check mark.",
+  "dur.name.why": "The sign is the same. The names differ from country to country.",
+  "dur.eighth": "How long is one eighth note? Tap one. Then tap the check mark.",
+  "dur.eighth.why": "An eighth is a part of a whole note, like a slice of a cake cut into eight."
+ }
+}

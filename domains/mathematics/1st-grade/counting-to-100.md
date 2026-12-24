@@ -59,7 +59,7 @@ If your child is stuck, go back five numbers, say the first few together, then s
   type: multiple-choice
   options:
     - "Yes — every number from 30 to 100 uses a completely new pattern"
-    - "No — she only needs 7 new tens names and the words one hundred; then the same ones pattern repeats"
+    - "No — she needs 7 new tens names and one hundred; the ones repeat"
     - "No — she already knows all 100 numbers just from counting to 29"
     - "Yes — counting to 100 requires learning a different set of rules for each decade"
   answer: 1

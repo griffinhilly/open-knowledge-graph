@@ -67,7 +67,7 @@ If your child says the number has changed, count it all once before and once aft
   type: multiple-choice
   options:
     - "Count up from 32 to 57 one number at a time"
-    - "Decompose: 32 = 30 + 2 and 25 = 20 + 5, then add tens together and ones together"
+    - "Split: 32 = 30 + 2 and 25 = 20 + 5"
     - "Guess an answer close to 50"
     - "Memorize that 32 + 25 = 57"
   answer: 1

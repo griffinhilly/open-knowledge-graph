@@ -64,7 +64,7 @@ Paper cards are not for a child who mouths things. Crayon bits and marker caps a
 - question: "A student writes '9' upside down, making it look like '6'. What does this confusion reveal about how numerals work?"
   type: multiple-choice
   options:
-    - "Orientation is part of a numeral's identity — flipping or rotating a symbol can change which numeral it is"
+    - "Which way up matters — turning a numeral can change which one it is"
     - "6 and 9 are interchangeable since they look the same when one is flipped"
     - "Numerals are pictures, so flipping them naturally shows a different quantity"
     - "Orientation doesn't matter for numerals as long as the shape is approximately right"

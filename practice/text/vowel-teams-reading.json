@@ -1,0 +1,152 @@
+{
+ "title": "Vowel teams",
+ "intro": "Your child is learning about vowel teams: two or more letters that stand together for one vowel sound, such as ai in rain and oa in boat. Y and w can be in a team too.",
+ "errors": {
+  "splits-a-team": {
+   "means": "Your child may be saying a sound for each letter.",
+   "next": "Say the word as you always do and clap it."
+  },
+  "two-vowels-must-be-a-team": {
+   "means": "Your child may have learned that two vowels always join.",
+   "next": "Try both and ask, \"Which one is a word you know?\""
+  },
+  "one-sound-for-a-team": {
+   "means": "Your child may have met one of the two sounds much more often.",
+   "next": "Say it both ways and ask, \"Which one is a word?\""
+  },
+  "does-not-use-the-meaning": {
+   "means": "Your child may be reading the word before the line is finished.",
+   "next": "Read to the end of the line, then say the word."
+  },
+  "wrong-sound-altogether": {
+   "means": "Your child may be guessing, or going by the letters at the ends.",
+   "next": "Say the word aloud, then each choice."
+  }
+ },
+ "tasks": {
+  "team-or-two-beats": {
+   "title": "Team or two beats?",
+   "about": "This checks whether your child can tell a team from two vowels that part."
+  },
+  "snow-or-cow": {
+   "title": "Snow or cow?",
+   "about": "This checks whether your child can sort words with ow by their sound."
+  },
+  "what-does-it-rhyme-with": {
+   "title": "What does it rhyme with?",
+   "about": "This checks whether your child can use the meaning to choose the sound."
+  },
+  "does-the-first-one-talk": {
+   "title": "Does the first one talk?",
+   "materials": "A printed page, which a grown-up may copy or let your child mark lightly. Paper in three columns and a pencil.",
+   "setup": "Say, \"Some people teach this: when two vowels go walking, the first one does the talking. It says its name. Is that so?\" Choose {place}.",
+   "say": "Each of you bets first: true for most words, for half, or for fewer? Your child hunts 20 words with two vowels side by side (a, e, i, o, u) and says each aloud. Column 1: the first one says its name, as in rain. Column 2: it does not, as in bread. Column 3: the vowels part, as in lion. Count. In a big study it was true for less than half. Ask, \"Would you still teach the saying? What would you teach instead?\"",
+   "watch": [
+    {
+     "see": "Counts and then changes their mind.",
+     "means": "Your child may be trusting the count more than the saying.",
+     "next": "Ask, \"Which team kept the promise most often?\""
+    },
+    {
+     "see": "Finds that it is true for most.",
+     "means": "That can happen on one page.",
+     "next": "Take a second page and add up."
+    },
+    {
+     "see": "Disagrees with you about a word.",
+     "means": "Accents differ.",
+     "next": "Put it aside, or count it twice, once for each of you."
+    },
+    {
+     "see": "Finds 20 words too many.",
+     "means": "It is a lot of reading.",
+     "next": "Take ten, or share the page."
+    }
+   ]
+  },
+  "change-the-team": {
+   "title": "Change the team",
+   "materials": "Slips of paper with ea, ee, ai, oa, oo, ou and io. Paper and pencil.",
+   "setup": "Write the frame large: {frame}",
+   "say": "Your child puts one slip after the other into the gap and reads it. Real word or not? Write down the real ones. Say what each one means, or use it in a line. Some that are real: {words}. Ask, \"Which team can you say in two ways here?\" Then your child makes a frame for you.",
+   "watch": [
+    {
+     "see": "Reads the made-up ones too.",
+     "means": "Your child may be reading the letters, not guessing.",
+     "next": "Let your child give a made-up word a meaning."
+    },
+    {
+     "see": "Says a real word is none.",
+     "means": "The word may be new.",
+     "next": "Look it up together."
+    },
+    {
+     "see": "Reads the letters one by one.",
+     "means": "The team is not yet one thing.",
+     "next": "Put a finger under both letters at once."
+    },
+    {
+     "see": "Finds one that is not listed.",
+     "means": "The list is not complete.",
+     "next": "Look it up and add it."
+    }
+   ]
+  },
+  "how-do-you-say-it": {
+   "title": "How do you say it?",
+   "materials": "Paper and pencil.",
+   "setup": "Write: {words}",
+   "say": "Each of you says the words. The same or not? Ask two or three more people you know, if you can, \"How do you say them?\" Write down what you hear. What you may find: {note}. Ask, \"Can you both spell them the same, though you say them differently?\" Nobody says it wrong.",
+   "watch": [
+    {
+     "see": "Is curious about the differences.",
+     "means": "Your child may see that spelling is shared and sound is not.",
+     "next": "Listen for one more word that somebody says in another way."
+    },
+    {
+     "see": "Laughs at a way of speaking.",
+     "means": "It sounds new.",
+     "next": "Say, \"For them it is yours that sounds new.\""
+    },
+    {
+     "see": "Hears all of you say it the same.",
+     "means": "That is fine. You may come from the same place.",
+     "next": "Ask somebody from farther away, or read the note."
+    },
+    {
+     "see": "Feels their own way is wrong.",
+     "means": "Your child may have been corrected before.",
+     "next": "Say, \"Your way is right too. Only the spelling is fixed.\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "team": "Say the word aloud. How many beats? Tap one. Then tap the check mark.",
+  "team.one": "The vowels work as a team: one beat, one vowel sound.",
+  "team.two": "The two vowels do not make a team here. Each one gets its own beat.",
+  "ow": "How does ow sound in this word? Tap one. Then tap the check mark.",
+  "ow.snow": "Here ow sounds as in snow.",
+  "ow.cow": "Here ow sounds as in cow.",
+  "rhyme.r1": "Which word does read rhyme with here? Tap one. Then tap the check mark.",
+  "rhyme.r1.why": "It was last night, so it is over. Here read sounds like the color red.",
+  "rhyme.r2": "Which word does read rhyme with here? Tap one. Then tap the check mark.",
+  "rhyme.r2.why": "It is about tomorrow. Here read sounds like the plant reed.",
+  "rhyme.l1": "Which word does lead rhyme with here? Tap one. Then tap the check mark.",
+  "rhyme.l1.why": "To lead means to go in front. It rhymes with need.",
+  "rhyme.l2": "Which word does lead rhyme with here? Tap one. Then tap the check mark.",
+  "rhyme.l2.why": "The metal lead rhymes with bed.",
+  "rhyme.b1": "Which word does bow rhyme with here? Tap one. Then tap the check mark.",
+  "rhyme.b1.why": "The bow that you tie rhymes with go.",
+  "rhyme.b2": "Which word does bow rhyme with here? Tap one. Then tap the check mark.",
+  "rhyme.b2.why": "To bend forward is to bow. It rhymes with now.",
+  "rhyme.w1": "Which word does sow rhyme with here? Tap one. Then tap the check mark.",
+  "rhyme.w1.why": "To put seeds into the ground is to sow. It rhymes with go.",
+  "rhyme.w2": "Which word does sow rhyme with here? Tap one. Then tap the check mark.",
+  "rhyme.w2.why": "A sow is a mother pig. It rhymes with now.",
+  "rhyme.wo1": "Which word does wound rhyme with here? Tap one. Then tap the check mark.",
+  "rhyme.wo1.why": "A wound is a hurt place. It rhymes with tuned.",
+  "rhyme.wo2": "Which word does wound rhyme with here? Tap one. Then tap the check mark.",
+  "rhyme.wo2.why": "Here wound means turned round and round. It rhymes with round."
+ }
+}

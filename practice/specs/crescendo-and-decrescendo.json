@@ -1,0 +1,590 @@
+{
+ "topic": "crescendo-and-decrescendo",
+ "understand": {
+  "cres": "crescendo (say kruh-SHEN-doh): the sound grows louder bit by bit",
+  "dec": "decrescendo (day-kruh-SHEN-doh) or diminuendo: it grows softer bit by bit",
+  "way": "both are a way, not a place: a crescendo can end soft",
+  "only": "only the loudness changes; speed and pitch can stay",
+  "sign": "the sign is a long hairpin: it opens for louder and closes for softer, read from left to right",
+  "where": "both can come anywhere in a piece",
+  "room": "a long crescendo has to start softly"
+ },
+ "can": {
+  "tell": {
+   "claim": "recognize",
+   "does": "tells bit by bit from all at once"
+  },
+  "know": {
+   "claim": "recognize",
+   "does": "keeps loudness apart from speed, pitch and endings"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "grows and fades evenly over eight beats"
+  },
+  "read": {
+   "claim": "transfer",
+   "does": "plays own drawn hairpins and reads those of others"
+  },
+  "walk": {
+   "claim": "explain",
+   "does": "finds out why a sound fades when its maker walks away"
+  }
+ },
+ "errors": {
+  "up-for-down": {
+   "looks": "mixes up growing and fading",
+   "suggests": "the two words sound nearly alike",
+   "next": "open your hands for one, close them for the other, and hum along"
+  },
+  "gradual-taken-for-sudden": {
+   "looks": "calls a slow change sudden",
+   "suggests": "may look only at the first and the last number",
+   "next": "say each number aloud: does it go step by step?"
+  },
+  "sudden-taken-for-gradual": {
+   "looks": "calls a jump a crescendo or decrescendo",
+   "suggests": "it did get louder or softer, so it seems right",
+   "next": "ask: was there anything in between?"
+  },
+  "loud-means-crescendo": {
+   "looks": "takes crescendo for loud",
+   "suggests": "many people use the word that way",
+   "next": "hum one long loud note: does it grow?"
+  },
+  "soft-means-no-change": {
+   "looks": "does not see a fading as a change",
+   "suggests": "may be waiting for something louder",
+   "next": "compare the first number with the last"
+  },
+  "loudness-is-pitch-or-speed": {
+   "looks": "takes higher or faster for louder",
+   "suggests": "in much music they rise together",
+   "next": "sing higher and higher in a whisper-soft voice"
+  },
+  "soft-means-the-end": {
+   "looks": "thinks fading is the end",
+   "suggests": "many songs do fade at the end",
+   "next": "listen to a piece that fades and comes back"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "the groups may not be clear yet, or it is a guess",
+   "next": "say the numbers with your voice: 1 is soft as a breath, 6 is strong"
+  }
+ },
+ "tasks": [
+  {
+   "id": "bit-by-bit-or-at-once",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "ask": "grow",
+    "groups": {
+     "c": "crescendo",
+     "d": "decrescendo",
+     "s": "a sudden change",
+     "n": "no change"
+    },
+    "items": [
+     {
+      "t": "1 2 3 4",
+      "g": "c",
+      "e": {
+       "d": "up-for-down",
+       "s": "gradual-taken-for-sudden",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "3 4 5 6",
+      "g": "c",
+      "e": {
+       "d": "up-for-down",
+       "s": "gradual-taken-for-sudden",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "1 1 2 3",
+      "g": "c",
+      "e": {
+       "d": "up-for-down",
+       "s": "gradual-taken-for-sudden",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "2 3 4 4",
+      "g": "c",
+      "e": {
+       "d": "up-for-down",
+       "s": "gradual-taken-for-sudden",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "1 2 2 3",
+      "g": "c",
+      "e": {
+       "d": "up-for-down",
+       "s": "gradual-taken-for-sudden",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "2 3 5 6",
+      "g": "c",
+      "e": {
+       "d": "up-for-down",
+       "s": "gradual-taken-for-sudden",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "4 3 2 1",
+      "g": "d",
+      "e": {
+       "c": "up-for-down",
+       "s": "gradual-taken-for-sudden",
+       "n": "soft-means-no-change"
+      }
+     },
+     {
+      "t": "6 5 4 3",
+      "g": "d",
+      "e": {
+       "c": "up-for-down",
+       "s": "gradual-taken-for-sudden",
+       "n": "soft-means-no-change"
+      }
+     },
+     {
+      "t": "3 2 1 1",
+      "g": "d",
+      "e": {
+       "c": "up-for-down",
+       "s": "gradual-taken-for-sudden",
+       "n": "soft-means-no-change"
+      }
+     },
+     {
+      "t": "6 5 5 4",
+      "g": "d",
+      "e": {
+       "c": "up-for-down",
+       "s": "gradual-taken-for-sudden",
+       "n": "soft-means-no-change"
+      }
+     },
+     {
+      "t": "5 4 3 2",
+      "g": "d",
+      "e": {
+       "c": "up-for-down",
+       "s": "gradual-taken-for-sudden",
+       "n": "soft-means-no-change"
+      }
+     },
+     {
+      "t": "5 4 4 3",
+      "g": "d",
+      "e": {
+       "c": "up-for-down",
+       "s": "gradual-taken-for-sudden",
+       "n": "soft-means-no-change"
+      }
+     },
+     {
+      "t": "1 1 6 6",
+      "g": "s",
+      "e": {
+       "c": "sudden-taken-for-gradual",
+       "d": "sudden-taken-for-gradual",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "2 2 2 6",
+      "g": "s",
+      "e": {
+       "c": "sudden-taken-for-gradual",
+       "d": "sudden-taken-for-gradual",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "6 6 1 1",
+      "g": "s",
+      "e": {
+       "c": "sudden-taken-for-gradual",
+       "d": "sudden-taken-for-gradual",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "5 1 1 1",
+      "g": "s",
+      "e": {
+       "c": "sudden-taken-for-gradual",
+       "d": "sudden-taken-for-gradual",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "1 6 6 6",
+      "g": "s",
+      "e": {
+       "c": "sudden-taken-for-gradual",
+       "d": "sudden-taken-for-gradual",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "6 6 6 2",
+      "g": "s",
+      "e": {
+       "c": "sudden-taken-for-gradual",
+       "d": "sudden-taken-for-gradual",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "6 6 6 6",
+      "g": "n",
+      "e": {
+       "c": "loud-means-crescendo",
+       "d": "wrong-group",
+       "s": "wrong-group"
+      }
+     },
+     {
+      "t": "1 1 1 1",
+      "g": "n",
+      "e": {
+       "c": "wrong-group",
+       "d": "wrong-group",
+       "s": "wrong-group"
+      }
+     },
+     {
+      "t": "5 5 5 5",
+      "g": "n",
+      "e": {
+       "c": "loud-means-crescendo",
+       "d": "wrong-group",
+       "s": "wrong-group"
+      }
+     },
+     {
+      "t": "2 2 2 2",
+      "g": "n",
+      "e": {
+       "c": "wrong-group",
+       "d": "wrong-group",
+       "s": "wrong-group"
+      }
+     },
+     {
+      "t": "3 3 3 3",
+      "g": "n",
+      "e": {
+       "c": "wrong-group",
+       "d": "wrong-group",
+       "s": "wrong-group"
+      }
+     },
+     {
+      "t": "4 4 4 4",
+      "g": "n",
+      "e": {
+       "c": "wrong-group",
+       "d": "wrong-group",
+       "s": "wrong-group"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "is-that-a-crescendo",
+   "can": "know",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "is",
+    "items": [
+     {
+      "id": "pp",
+      "show": "A crescendo goes from very soft to soft.",
+      "a": "still soft",
+      "no": {
+       "loud": "loud-means-crescendo",
+       "as loud as can be": "loud-means-crescendo"
+      }
+     },
+     {
+      "id": "high",
+      "show": "The notes climb higher and higher. Each one is just as soft as the one before.",
+      "a": "no, only the pitch rises",
+      "no": {
+       "yes, it goes up": "loudness-is-pitch-or-speed",
+       "yes, at the last note": "loudness-is-pitch-or-speed"
+      }
+     },
+     {
+      "id": "fast",
+      "show": "The drum beats come faster and faster, all equally loud.",
+      "a": "the speed, not the loudness",
+      "no": {
+       "the loudness, not the speed": "loudness-is-pitch-or-speed",
+       "both of them together": "loudness-is-pitch-or-speed"
+      }
+     },
+     {
+      "id": "mid",
+      "show": "In the middle of a piece the sound fades bit by bit. Then the trumpets come in.",
+      "a": "a decrescendo",
+      "no": {
+       "the end of the piece": "soft-means-the-end",
+       "a crescendo": "up-for-down"
+      }
+     },
+     {
+      "id": "open",
+      "show": "Under the notes is a long sign. It is narrow on the left and wide on the right.",
+      "a": "grow louder",
+      "no": {
+       "grow softer": "up-for-down",
+       "play faster": "loudness-is-pitch-or-speed"
+      }
+     },
+     {
+      "id": "shut",
+      "show": "Under the notes is a long sign. It is wide on the left and narrow on the right.",
+      "a": "grow softer",
+      "no": {
+       "grow louder": "up-for-down",
+       "stop playing": "soft-means-the-end"
+      }
+     },
+     {
+      "id": "bang",
+      "show": "It is very quiet. Then the whole orchestra plays one huge chord.",
+      "a": "no, it comes all at once",
+      "no": {
+       "yes, it is so loud": "loud-means-crescendo",
+       "yes, it was quiet before": "sudden-taken-for-gradual"
+      }
+     },
+     {
+      "id": "plan",
+      "show": "A player wants a long crescendo. The first note is already as loud as can be.",
+      "a": "start more softly",
+      "no": {
+       "play it faster": "loudness-is-pitch-or-speed",
+       "end more softly": "up-for-down"
+      }
+     },
+     {
+      "id": "dim",
+      "show": "One page says dim., short for diminuendo. Another says decresc., short for decrescendo.",
+      "a": "both: grow softer",
+      "no": {
+       "softer, then louder": "up-for-down",
+       "both: slow down": "loudness-is-pitch-or-speed"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "eight-beats-up-and-down",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "sound": [
+      "count from one to eight",
+      "tap the table",
+      "hum one note, with a breath when you need it",
+      "say: rain, rain, rain, rain, rain, rain, rain, rain"
+     ],
+     "way": [
+      "softest on one, strongest on eight",
+      "strongest on one, softest on eight",
+      "strongest in the middle, on four and five"
+     ]
+    }
+   },
+   "materials": "a paper with the numbers 1 to 8",
+   "setup": "agree how soft the softest and how strong the strongest will be; the strongest is no louder than talking to somebody across the room",
+   "ask": "child will {sound}, eight even beats: {way} | a finger moves along the numbers | then the listener says: did it go in even steps? where did it jump? | again | ask: which part was hard? | often the first half comes too loud: save some | then swap | same speed all the time",
+   "watch": [
+    {
+     "see": "grows in even steps",
+     "means": "may plan where the strongest place comes",
+     "next": "try it over sixteen beats"
+    },
+    {
+     "see": "is loud by three",
+     "means": "usual: the growing starts too early",
+     "next": "whisper-soft until four"
+    },
+    {
+     "see": "gets faster as it gets louder",
+     "means": "the two like to run together",
+     "next": "you tap an even beat beside it"
+    },
+    {
+     "see": "does not want to be loud",
+     "means": "fine",
+     "next": "go from very soft to soft: that is a crescendo too"
+    }
+   ],
+   "safety": "sing, do not shout; nothing loud close to an ear; music at a volume you can talk over"
+  },
+  {
+   "id": "hairpin-messages",
+   "can": "read",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "one": "one that opens, long",
+      "two": "one that closes, short"
+     },
+     {
+      "one": "one that opens, then one that closes",
+      "two": "one that closes, then one that opens"
+     },
+     {
+      "one": "one that opens, then a big dot for one strong note",
+      "two": "three short ones that open"
+     },
+     {
+      "one": "a long line with no hairpin: stay the same",
+      "two": "one that closes, and at the end a dot for one soft note"
+     }
+    ]
+   },
+   "materials": "paper strips and a pencil",
+   "setup": "you draw this for child: {one} | child draws this or something else for you: {two}",
+   "ask": "read it from left to right | play it on the table with flat hands, or hum it | the other one listens with eyes shut and draws what they hear | compare the drawings | ask: what is the same? what got lost? | then make a line of four and play it as a piece",
+   "watch": [
+    {
+     "see": "the two drawings match in shape",
+     "means": "sound and sign belong together for both of you",
+     "next": "let a third person play your line"
+    },
+    {
+     "see": "draws an opening one for getting softer",
+     "means": "may read it as the sound flying off",
+     "next": "put your hands along the sign: narrow is little sound"
+    },
+    {
+     "see": "long and short come out the same",
+     "means": "a detail for later",
+     "next": "put a finger under the sign and play as long as it moves"
+    },
+    {
+     "see": "makes own signs",
+     "means": "composers have done that too",
+     "next": "write down what they mean"
+    }
+   ],
+   "safety": "sing, do not shout; nothing loud close to an ear; music at a volume you can talk over | rub or tap, do not bang"
+  },
+  {
+   "id": "the-hummer-walks-away",
+   "can": "walk",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "where": [
+      "from one end of a room to the other",
+      "along a hallway and back",
+      "across a quiet yard"
+     ]
+    }
+   },
+   "materials": "room to walk",
+   "setup": "the way: {where}",
+   "ask": "say: you hum one note all the time, equally loud, and walk away from me and back | bet first: what will I hear? what will you hear? | do it, listener with eyes shut | listener shows with hands how much sound there is | swap | ask: who made it softer? | the hummer changed nothing; far away less of the sound reaches the ear | then: can you hum so that I hear it the same all the way? | yes, by growing louder as you go",
+   "watch": [
+    {
+     "see": "says: for me it stayed the same, for you it faded",
+     "means": "sees it from two sides",
+     "next": "think of a marching band or a train: what do people hear at the roadside?"
+    },
+    {
+     "see": "hums softer while walking away",
+     "means": "the sign for far is strong",
+     "next": "let child hold a hand on the chest to feel that the hum stays"
+    },
+    {
+     "see": "hears no difference",
+     "means": "the room may be too small or echo",
+     "next": "try a longer way, or put a door between you"
+    }
+   ],
+   "safety": "clear floor, no stairs or street on the way | the one with eyes shut sits | sing, do not shout; nothing loud close to an ear; music at a volume you can talk over"
+  }
+ ],
+ "left_out": {
+  "signs p, mf, f": "dynamics-piano-and-forte has them",
+  "hearing a crescendo from the page": "the page cannot let one tone grow, so listening is left to the cards",
+  "how it makes you feel": "no right answer"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Dynamics_(music)",
+  "https://www.nidcd.nih.gov/health/noise-induced-hearing-loss"
+ ],
+ "lines": {
+  "grow": "the numbers tell how loud the notes are, 1 very soft, 6 very loud: what happens?",
+  "grow.c": "it grows bit by bit, with no big jump; that is a crescendo, even if it ends soft",
+  "grow.d": "it fades bit by bit, with no big jump; that is a decrescendo",
+  "grow.s": "it jumps: there is nothing in between",
+  "grow.n": "all notes are equally loud, so nothing grows or fades",
+  "is.pp": "how loud is it at the end?",
+  "is.pp.why": "crescendo means growing; how far it grows is another matter",
+  "is.high": "is that a crescendo?",
+  "is.high.why": "a crescendo is about loudness; high notes can be soft",
+  "is.fast": "what is growing here?",
+  "is.fast.why": "the beats come quicker, and each one is as loud as before",
+  "is.mid": "what was the fading?",
+  "is.mid.why": "music can fade anywhere, not only at the end",
+  "is.open": "what does it ask for?",
+  "is.open.why": "we read from left to right; the sign gets wider, and so does the sound",
+  "is.shut": "what does it ask for?",
+  "is.shut.why": "we read from left to right; the sign gets narrower, and so does the sound",
+  "is.bang": "is that a crescendo?",
+  "is.bang.why": "a crescendo grows bit by bit; this is a surprise",
+  "is.plan": "what should change?",
+  "is.plan.why": "growing needs room; the way up begins low",
+  "is.dim": "what do they ask for?",
+  "is.dim.why": "the two words mean about the same: less and less sound"
+ }
+}

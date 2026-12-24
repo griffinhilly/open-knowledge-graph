@@ -45,7 +45,7 @@ If you are stuck, find who or what the sentence is about. Then ask what the sent
 ```yaml
 - question: "In the sentence 'She seems exhausted,' what kind of verb is 'seems'?"
   type: multiple-choice
-  options: ["An action verb, because it describes something she is doing", "A linking verb, because it connects the subject to a descriptive word", "An infinitive, because it cannot stand alone", "A helping verb, because it modifies another verb"]
+  options: ["An action verb, because it describes something she is doing", "A linking verb, because it joins the subject to a describing word", "An infinitive, because it cannot stand alone", "A helping verb, because it modifies another verb"]
   answer: 1
   explanation: "'Seems' is a linking verb — it connects the subject 'She' to the adjective 'exhausted' rather than expressing any physical or mental action. This is the core distinction between linking and action verbs."
 

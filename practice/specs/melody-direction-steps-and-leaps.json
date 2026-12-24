@@ -1,0 +1,592 @@
+{
+ "topic": "melody-direction-steps-and-leaps",
+ "understand": {
+  "three": "from one note to the next a tune can stay, step to the next-door note, or leap over one or more",
+  "dir": "each step or leap goes up or down",
+  "mix": "most tunes mix all three; many go mostly in steps and turn around after a big leap",
+  "skip": "some people call a small leap a skip",
+  "feel": "steps often sound smooth and leaps bold, but how a tune is played counts as much",
+  "sing": "big leaps are harder to sing than steps",
+  "loud": "higher is not louder"
+ },
+ "can": {
+  "count": {
+   "claim": "recognize",
+   "does": "finds the leaps in a row of notes"
+  },
+  "shape": {
+   "claim": "recognize",
+   "does": "matches words to the way of a tune"
+  },
+  "hear": {
+   "claim": "recognize",
+   "does": "hears which of two close notes is higher"
+  },
+  "show": {
+   "claim": "transfer",
+   "does": "shows by hand how a hummed tune moves"
+  },
+  "change": {
+   "claim": "produce",
+   "does": "changes steps into leaps and hears what happens"
+  }
+ },
+ "errors": {
+  "counts-repeats": {
+   "looks": "counts the same note again as a leap",
+   "suggests": "may count every new sound",
+   "next": "put a finger on the rung: did it move?"
+  },
+  "counts-steps": {
+   "looks": "gives the number of steps",
+   "suggests": "the two words are mixed up",
+   "next": "step: the next rung; leap: at least one rung is left out"
+  },
+  "wrong-count": {
+   "looks": "is off by one or more",
+   "suggests": "may have lost the place in the row",
+   "next": "touch each pair of numbers and say stay, step or leap"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks a tune that goes nearly the same way",
+   "suggests": "may have checked only one half of it",
+   "next": "draw the numbers as dots on a ladder"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks one that does not fit at all",
+   "suggests": "may be new, or a guess",
+   "next": "let a finger climb the numbers, then read the words again"
+  },
+  "mixed-up": {
+   "looks": "picks the opposite, again and again",
+   "suggests": "may hear the two notes well and have the words high and low the wrong way around",
+   "next": "hum a note, slide up and say higher"
+  },
+  "picks-higher-always": {
+   "looks": "picks the higher one, also when asked for the lower",
+   "suggests": "may not have heard the question to the end",
+   "next": "listen for the word lower first"
+  },
+  "picks-lower-always": {
+   "looks": "picks the lower one, also when asked for the higher",
+   "suggests": "may not have heard the question to the end",
+   "next": "listen for the word higher first"
+  }
+ },
+ "tasks": [
+  {
+   "id": "count-the-leaps",
+   "can": "count",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "ask": "leaps",
+    "groups": {
+     "l0": "no leap",
+     "l1": "1 leap",
+     "l2": "2 leaps",
+     "l3": "3 leaps"
+    },
+    "items": [
+     {
+      "t": "1 2 3 4 5",
+      "g": "l0",
+      "e": {
+       "l1": "wrong-count",
+       "l2": "wrong-count",
+       "l3": "wrong-count"
+      }
+     },
+     {
+      "t": "5 4 3 3 2",
+      "g": "l0",
+      "e": {
+       "l1": "counts-repeats",
+       "l2": "wrong-count",
+       "l3": "counts-steps"
+      }
+     },
+     {
+      "t": "1 1 2 2 3",
+      "g": "l0",
+      "e": {
+       "l1": "wrong-count",
+       "l2": "counts-repeats",
+       "l3": "wrong-count"
+      }
+     },
+     {
+      "t": "3 4 5 4 3",
+      "g": "l0",
+      "e": {
+       "l1": "wrong-count",
+       "l2": "wrong-count",
+       "l3": "wrong-count"
+      }
+     },
+     {
+      "t": "6 6 5 4 4",
+      "g": "l0",
+      "e": {
+       "l1": "wrong-count",
+       "l2": "counts-repeats",
+       "l3": "wrong-count"
+      }
+     },
+     {
+      "t": "2 3 2 1 1",
+      "g": "l0",
+      "e": {
+       "l1": "counts-repeats",
+       "l2": "wrong-count",
+       "l3": "counts-steps"
+      }
+     },
+     {
+      "t": "1 2 3 5 4",
+      "g": "l1",
+      "e": {
+       "l0": "wrong-count",
+       "l2": "wrong-count",
+       "l3": "counts-steps"
+      }
+     },
+     {
+      "t": "5 5 1 1 2",
+      "g": "l1",
+      "e": {
+       "l0": "wrong-count",
+       "l2": "counts-steps",
+       "l3": "counts-repeats"
+      }
+     },
+     {
+      "t": "3 3 3 6 5",
+      "g": "l1",
+      "e": {
+       "l0": "wrong-count",
+       "l2": "counts-steps",
+       "l3": "counts-repeats"
+      }
+     },
+     {
+      "t": "4 3 2 5 5",
+      "g": "l1",
+      "e": {
+       "l0": "wrong-count",
+       "l2": "counts-repeats",
+       "l3": "counts-steps"
+      }
+     },
+     {
+      "t": "1 5 4 3 2",
+      "g": "l1",
+      "e": {
+       "l0": "wrong-count",
+       "l2": "wrong-count",
+       "l3": "counts-steps"
+      }
+     },
+     {
+      "t": "6 5 5 2 2",
+      "g": "l1",
+      "e": {
+       "l0": "wrong-count",
+       "l2": "counts-steps",
+       "l3": "counts-repeats"
+      }
+     },
+     {
+      "t": "1 3 4 6 5",
+      "g": "l2",
+      "e": {
+       "l0": "wrong-count",
+       "l1": "wrong-count",
+       "l3": "wrong-count"
+      }
+     },
+     {
+      "t": "1 5 5 2 1",
+      "g": "l2",
+      "e": {
+       "l0": "wrong-count",
+       "l1": "counts-steps",
+       "l3": "counts-repeats"
+      }
+     },
+     {
+      "t": "3 1 2 5 5",
+      "g": "l2",
+      "e": {
+       "l0": "wrong-count",
+       "l1": "counts-steps",
+       "l3": "counts-repeats"
+      }
+     },
+     {
+      "t": "6 3 3 1 2",
+      "g": "l2",
+      "e": {
+       "l0": "wrong-count",
+       "l1": "counts-steps",
+       "l3": "counts-repeats"
+      }
+     },
+     {
+      "t": "2 5 6 4 4",
+      "g": "l2",
+      "e": {
+       "l0": "wrong-count",
+       "l1": "counts-steps",
+       "l3": "counts-repeats"
+      }
+     },
+     {
+      "t": "1 1 4 4 2",
+      "g": "l2",
+      "e": {
+       "l0": "counts-steps",
+       "l1": "wrong-count",
+       "l3": "wrong-count"
+      }
+     },
+     {
+      "t": "1 3 5 5 3",
+      "g": "l3",
+      "e": {
+       "l0": "counts-steps",
+       "l1": "wrong-count",
+       "l2": "wrong-count"
+      }
+     },
+     {
+      "t": "5 2 6 3 4",
+      "g": "l3",
+      "e": {
+       "l0": "wrong-count",
+       "l1": "counts-steps",
+       "l2": "wrong-count"
+      }
+     },
+     {
+      "t": "6 4 1 1 5",
+      "g": "l3",
+      "e": {
+       "l0": "counts-steps",
+       "l1": "wrong-count",
+       "l2": "wrong-count"
+      }
+     },
+     {
+      "t": "2 5 1 2 4",
+      "g": "l3",
+      "e": {
+       "l0": "wrong-count",
+       "l1": "counts-steps",
+       "l2": "wrong-count"
+      }
+     },
+     {
+      "t": "1 4 2 5 6",
+      "g": "l3",
+      "e": {
+       "l0": "wrong-count",
+       "l1": "counts-steps",
+       "l2": "wrong-count"
+      }
+     },
+     {
+      "t": "6 1 1 4 2",
+      "g": "l3",
+      "e": {
+       "l0": "counts-steps",
+       "l1": "wrong-count",
+       "l2": "wrong-count"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-tune-goes-so",
+   "can": "shape",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "items": 9,
+   "params": {
+    "ask": "shape",
+    "pairs": [
+     {
+      "q": "up by steps, all the way",
+      "a": "1 2 3 4 5",
+      "near": [
+       "6 5 4 3 2",
+       "3 4 5 4 3"
+      ]
+     },
+     {
+      "q": "down by steps, all the way",
+      "a": "6 5 4 3 2",
+      "near": [
+       "1 2 3 4 5",
+       "4 3 2 3 4"
+      ]
+     },
+     {
+      "q": "one leap up, then down by steps",
+      "a": "1 5 4 3 2",
+      "near": [
+       "5 1 2 3 4",
+       "4 3 2 1 5"
+      ]
+     },
+     {
+      "q": "one leap down, then up by steps",
+      "a": "5 1 2 3 4",
+      "near": [
+       "1 5 4 3 2",
+       "2 3 4 5 1"
+      ]
+     },
+     {
+      "q": "up by steps, then one leap down",
+      "a": "2 3 4 5 1",
+      "near": [
+       "4 3 2 1 5",
+       "5 1 2 3 4"
+      ]
+     },
+     {
+      "q": "down by steps, then one leap up",
+      "a": "4 3 2 1 5",
+      "near": [
+       "2 3 4 5 1",
+       "1 5 4 3 2"
+      ]
+     },
+     {
+      "q": "one note again and again, then a leap up",
+      "a": "2 2 2 2 6",
+      "near": [
+       "6 6 6 6 3",
+       "3 3 3 3 4"
+      ]
+     },
+     {
+      "q": "one note again and again, then a leap down",
+      "a": "6 6 6 6 3",
+      "near": [
+       "2 2 2 2 6",
+       "4 4 4 4 3"
+      ]
+     },
+     {
+      "q": "one note again and again, then a step up",
+      "a": "3 3 3 3 4",
+      "near": [
+       "2 2 2 2 6",
+       "4 4 4 4 3"
+      ]
+     },
+     {
+      "q": "one note again and again, then a step down",
+      "a": "4 4 4 4 3",
+      "near": [
+       "3 3 3 3 4",
+       "6 6 6 6 3"
+      ]
+     },
+     {
+      "q": "two steps up, then two steps down",
+      "a": "3 4 5 4 3",
+      "near": [
+       "4 3 2 3 4",
+       "1 2 3 4 5"
+      ]
+     },
+     {
+      "q": "two steps down, then two steps up",
+      "a": "4 3 2 3 4",
+      "near": [
+       "3 4 5 4 3",
+       "6 5 4 3 2"
+      ]
+     },
+     {
+      "q": "only leaps, up and down in turn",
+      "a": "1 4 2 5 3",
+      "near": [
+       "3 4 5 4 3",
+       "1 5 4 3 2"
+      ]
+     },
+     {
+      "q": "only one note, all the way",
+      "a": "5 5 5 5 5",
+      "near": [
+       "3 3 3 3 4",
+       "2 2 2 2 6"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-step-apart",
+   "can": "hear",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "soundPair",
+   "items": 8,
+   "params": {
+    "by": "pitch",
+    "semitones": 2
+   },
+   "note": "two single notes, only one step apart | hard for many people, grown-ups too | wrong answers may come from the words high and low, a small speaker or a tired moment | they do not show what your child can hear | keep the volume low, no earbuds"
+  },
+  {
+   "id": "hand-on-the-ladder",
+   "can": "show",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "tune": "1 2 3 2 1",
+      "way": "step up, step up, step down, step down"
+     },
+     {
+      "tune": "1 1 5 5",
+      "way": "stay, leap up, stay"
+     },
+     {
+      "tune": "3 2 1 5",
+      "way": "step down, step down, leap up"
+     },
+     {
+      "tune": "5 4 3 3 1",
+      "way": "step down, step down, stay, leap down"
+     },
+     {
+      "tune": "1 3 5 1",
+      "way": "leap up, leap up, leap down"
+     }
+    ]
+   },
+   "materials": "your voice, or an instrument with notes in a row",
+   "setup": "the numbers are rungs of a ladder: 1 is a low note, each number up is the next note | practice this out of hearing: {tune} | exact notes do not matter, near or far does",
+   "ask": "agree on signs: flat hand still = stay; hand moves a little = step; hand jumps = leap | hum the tune slowly, twice | child shows each move with one hand | then child draws dots, high and low | the way it went: {way} | hum it once more and point to the dots | then child hums or plays four notes for you",
+   "watch": [
+    {
+     "see": "shows the direction, not the size",
+     "means": "up and down come before near and far",
+     "next": "hum only two notes: near ones, then far ones"
+    },
+    {
+     "see": "moves with each sound, also when it stays",
+     "means": "may follow the rhythm",
+     "next": "hum one note four times and let the hand rest"
+    },
+    {
+     "see": "stretches higher for louder notes",
+     "means": "loud and high are mixed",
+     "next": "hum a high note very softly"
+    },
+    {
+     "see": "does it well",
+     "means": "may hear the shape of the tune",
+     "next": "try it with the first line of a song you know"
+    }
+   ],
+   "safety": "sing, do not shout; nothing loud close to an ear; music at a volume you can talk over"
+  },
+  {
+   "id": "swap-a-step-for-a-leap",
+   "can": "change",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "start": "1 2 3 4 5 4 3 2 1",
+      "name": "up and down the stairs"
+     },
+     {
+      "start": "3 3 4 4 3 3 2 1",
+      "name": "a tune that stays close"
+     },
+     {
+      "start": "1 1 5 5 6 6 5",
+      "name": "the first line of Twinkle, Twinkle, Little Star"
+     },
+     {
+      "start": "5 3 1 5 3 1",
+      "name": "a tune made of leaps"
+     }
+    ]
+   },
+   "materials": "paper and pencil | voice, or an instrument with notes in a row",
+   "setup": "the numbers are rungs of a ladder: 1 is a low note, each number up is the next note | write: {start} | this is {name}",
+   "ask": "find it together by humming or playing, slowly | child marks each move: stay, step or leap | then changes two moves: a step into a leap, or a leap into steps | bet first: how will it sound? easier or harder to sing? | try it | ask: which one do you like for a lullaby? for a trumpet call? | all choices are fine | write the new tune down",
+   "watch": [
+    {
+     "see": "finds that leaps are harder to sing",
+     "means": "most singers say so",
+     "next": "try the leap slowly: slide up, then without the slide"
+    },
+    {
+     "see": "changes only the end",
+     "means": "fine",
+     "next": "ask: what if the leap comes at the start?"
+    },
+    {
+     "see": "the numbers do not help",
+     "means": "a new way to write music",
+     "next": "draw dots, high and low, and forget the numbers"
+    },
+    {
+     "see": "cannot sing the leap",
+     "means": "nobody has to",
+     "next": "play it, or tap it on a drawn ladder"
+    }
+   ],
+   "safety": "sing, do not shout; nothing loud close to an ear; music at a volume you can talk over"
+  }
+ ],
+ "left_out": {
+  "which feeling a leap has": "taste and habit; a soft leap can be gentle",
+  "half steps and whole steps": "a later page",
+  "steps up or down with no rung left out": "melody-basics has it"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Melodic_motion (summary only)",
+  "https://en.wikipedia.org/wiki/Steps_and_skips (summary only)",
+  "https://en.wikipedia.org/wiki/Twinkle,_Twinkle,_Little_Star"
+ ],
+ "lines": {
+  "leaps": "each number is a rung on a ladder of notes: how many leaps are in the tune?",
+  "leaps.l0": "each move goes to the next rung or stays where it is",
+  "leaps.l1": "in just one place a rung is left out",
+  "leaps.l2": "in two places at least one rung is left out; the same note again is no leap",
+  "leaps.l3": "in three places at least one rung is left out",
+  "shape": "each number is a rung on a ladder of notes: which tune goes this way?",
+  "shape.why": "the next rung is a step, the same rung is a stay, and a leap leaves rungs out"
+ }
+}

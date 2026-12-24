@@ -50,7 +50,7 @@ If your child is stuck, tell the first page yourself and hand it over, or draw a
 ```yaml
 - question: "What is a wordless picture book?"
   type: multiple-choice
-  options: ["A book that is lost", "A book that tells a story in pictures, with no words in the story or only a few", "A book with blank pages", "A book that is boring"]
+  options: ["A book that is lost", "A story told in pictures", "A book with blank pages", "A book that is boring"]
   answer: 1
   explanation: "A wordless picture book has a title, and no words in the story, or only a few. The pictures tell it, and you find the words."
 
@@ -66,7 +66,7 @@ If your child is stuck, tell the first page yourself and hand it over, or draw a
 
 - question: "If two people read the same wordless book, will they tell exactly the same story?"
   type: multiple-choice
-  options: ["Yes, always the same", "No, different people notice different details, so they might tell it differently", "Only if they are friends", "Only if the pictures are colored"]
+  options: ["Yes, always the same", "No, people notice different things", "Only if they are friends", "Only if the pictures are colored"]
   answer: 1
   explanation: "Different people notice different things in the pictures, so each person might tell a slightly different version of the story. That is part of the fun!"
 

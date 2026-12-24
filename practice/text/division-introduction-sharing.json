@@ -1,0 +1,155 @@
+{
+ "title": "Sharing: the three numbers",
+ "intro": "Your child is learning that in a sharing story, all there is ÷ how many share = how many each one gets. Share × sharers = all there was, which finds an answer and checks it.",
+ "errors": {
+  "takes-away-instead": {
+   "means": "Your child may be reading the sign as minus.",
+   "next": "Draw 20 dots and share them among 4 circles. Ask, \"How many in one?\""
+  },
+  "one-group-off": {
+   "means": "Your child may lose track of the groups while counting on.",
+   "next": "Write the total so far after each group, then count the groups."
+  },
+  "repeats-a-number": {
+   "means": "Your child may be mixing up what is known and what is asked.",
+   "next": "Ask, \"What does each number in the line tell?\""
+  },
+  "uses-the-sign-it-sees": {
+   "means": "Your child may do the sign without asking what is missing.",
+   "next": "Read it as a story. Is the missing number all of them, the sharers or one share?"
+  },
+  "one-off": {
+   "means": "This may be a slip in counting.",
+   "next": "Work it out a second way and compare."
+  },
+  "mixes-up-sharers-and-share": {
+   "means": "Your child may be looking at the numbers and not at the story.",
+   "next": "Draw one circle for each sharer, then the things in it."
+  },
+  "mixes-up-all-and-part": {
+   "means": "Your child may not see that the first number is what is shared out.",
+   "next": "Ask, \"Which number was there before the sharing began?\""
+  }
+ },
+ "tasks": {
+  "which-number-is-missing": {
+   "title": "Which number is missing?",
+   "about": "This checks whether your child can find any of the three numbers in a division."
+  },
+  "what-does-it-tell": {
+   "title": "What does it tell?",
+   "about": "This checks whether your child can tell what each number stands for in a sharing story."
+  },
+  "what-if-there-were-more": {
+   "title": "What if there were more?",
+   "materials": "Paper and a pencil.",
+   "setup": "Write {n} ÷ {p} = {e}. Tell it as {n} stickers and {p} friends, with {e} for each.",
+   "say": "Before any working out, ask, \"Now there are {ch}. Will each friend get more, fewer or the same? Why?\" Then ask, \"How many?\" Check with a drawing. Answer: {e2} each, because {why}.",
+   "watch": [
+    {
+     "see": "Gives the reason first, then the number.",
+     "means": "Your child may see how the three numbers hang together.",
+     "next": "Ask, \"What could we change so that each friend gets just 1?\""
+    },
+    {
+     "see": "Works it out from the start each time.",
+     "means": "That is right. Your child does not use what is on the paper yet.",
+     "next": "Ask, \"What do we know from the first line?\""
+    },
+    {
+     "see": "Thinks that a larger number anywhere means a larger share.",
+     "means": "Your child may not tell apart the things and the friends.",
+     "next": "Draw both and ask, \"Who gets what?\""
+    },
+    {
+     "see": "Guesses.",
+     "means": "Your child may need to see it.",
+     "next": "Draw the friends as circles, share out the first line, then change it."
+    }
+   ]
+  },
+  "is-that-right": {
+   "title": "Is that right?",
+   "materials": "Paper and a pencil.",
+   "setup": "Write: {c}.",
+   "say": "\"Someone worked this out. Is it right? How can you check it without sharing it all out again?\" Then ask, \"If it is not right, what may have happened?\" Answer: {a}. What happened: {h}.",
+   "watch": [
+    {
+     "see": "Multiplies the share by the number of friends.",
+     "means": "Your child may be using × to check ÷.",
+     "next": "Ask, \"Write one for me to check, right or wrong.\""
+    },
+    {
+     "see": "Shares it all out by drawing.",
+     "means": "That is right, and slow.",
+     "next": "Ask, \"How many are in all the circles together? Do you need to draw them?\""
+    },
+    {
+     "see": "Says right or wrong, with no reason.",
+     "means": "With two answers, this may be a guess.",
+     "next": "Ask, \"How would you show it to someone who does not believe you?\""
+    },
+    {
+     "see": "Only looks whether everyone gets the same.",
+     "means": "That is half of the check.",
+     "next": "Ask, \"Are all of them given out? Were there enough?\""
+    }
+   ]
+  },
+  "few-rounds": {
+   "title": "Few rounds",
+   "materials": "{n} small things, such as dry beans or paper scraps, and {c} cups or plates.",
+   "setup": "Put the {n} things in a pile and the {c} cups in a row.",
+   "say": "\"Share them so that every cup has the same. Do not go round one by one. Take as few rounds as you can.\" Ask, \"How many will you put in each cup first? Why?\" Write down the rounds. Answer: {e} in each cup. For example, first 4 in each, then the rest one at a time.",
+   "watch": [
+    {
+     "see": "Gives a large first round, then sees what is left.",
+     "means": "Your child may be thinking about the whole amount.",
+     "next": "Ask, \"What was the most you could have given in the first round?\""
+    },
+    {
+     "see": "Gives too many at first, so the last cup gets fewer.",
+     "means": "That is normal. It shows that the first guess was too high.",
+     "next": "Ask, \"How could you put it right without starting again?\""
+    },
+    {
+     "see": "Goes one by one.",
+     "means": "That is safe and right.",
+     "next": "Say, \"Try 2 in each cup now. What changes?\""
+    },
+    {
+     "see": "Knows the share before starting.",
+     "means": "Your child may be using a multiplication fact.",
+     "next": "Ask, \"Which fact?\" Then check with the cups."
+    }
+   ],
+   "safety": "Small things such as buttons or dry beans are a choking risk for a child under 3 or one who mouths things. Count them out and back in."
+  }
+ },
+ "lines": {
+  "tells.plums-5": "What does the 5 tell? Tap one. Then tap the check mark.",
+  "tells.plums-5.why": "15 is how many plums there are, 3 is how many bowls share them, 5 is how many go to one bowl.",
+  "tells.crayons-4": "What does the 4 tell? Tap one. Then tap the check mark.",
+  "tells.crayons-4.why": "24 is how many crayons there are, 4 is how many boxes share them, 6 is how many go to one box.",
+  "tells.stickers-18": "What does the 18 tell? Tap one. Then tap the check mark.",
+  "tells.stickers-18.why": "18 is how many stickers there are, 3 is how many friends share them, 6 is how many go to one friend.",
+  "tells.rolls-5": "What does the 5 tell? Tap one. Then tap the check mark.",
+  "tells.rolls-5.why": "20 is how many rolls there are, 4 is how many bags share them, 5 is how many go to one bag.",
+  "tells.books-2": "What does the 2 tell? Tap one. Then tap the check mark.",
+  "tells.books-2.why": "14 is how many books there are, 2 is how many shelves share them, 7 is how many go to one shelf.",
+  "tells.eggs-12": "What does the 12 tell? Tap one. Then tap the check mark.",
+  "tells.eggs-12.why": "12 is how many eggs there are, 3 is how many nests share them, 4 is how many go to one nest.",
+  "tells.beads-6": "What does the 6 tell? Tap one. Then tap the check mark.",
+  "tells.beads-6.why": "30 is how many beads there are, 5 is how many strings share them, 6 is how many go to one string.",
+  "tells.flowers-3": "What does the 3 tell? Tap one. Then tap the check mark.",
+  "tells.flowers-3.why": "21 is how many flowers there are, 3 is how many vases share them, 7 is how many go to one vase.",
+  "tells.cards-16": "What does the 16 tell? Tap one. Then tap the check mark.",
+  "tells.cards-16.why": "16 is how many cards there are, 2 is how many players share them, 8 is how many go to one player.",
+  "tells.seeds-7": "What does the 7 tell? Tap one. Then tap the check mark.",
+  "tells.seeds-7.why": "35 is how many seeds there are, 5 is how many pots share them, 7 is how many go to one pot.",
+  "tells.nuts-5": "What does the 5 tell? Tap one. Then tap the check mark.",
+  "tells.nuts-5.why": "40 is how many nuts there are, 5 is how many cups share them, 8 is how many go to one cup.",
+  "tells.pens-28": "What does the 28 tell? Tap one. Then tap the check mark.",
+  "tells.pens-28.why": "28 is how many pens there are, 4 is how many jars share them, 7 is how many go to one jar."
+ }
+}

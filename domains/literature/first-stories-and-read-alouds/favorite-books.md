@@ -47,7 +47,7 @@ If you are tired of a book, say so kindly and offer to take turns choosing. If y
 ```yaml
 - question: "Which child is telling about a favorite book?"
   type: multiple-choice
-  options: ["This one is the longest", "I love this one, read it again!", "This one is on the floor", "This one has a blue cover"]
+  options: ["This one is the longest", "I love this one, read it again!", "This one is on the floor", "This one has a dark blue cover"]
   answer: 1
   explanation: "A favorite is a book you really like. Many people want to hear a favorite again."
 
@@ -63,7 +63,7 @@ If you are tired of a book, say so kindly and offer to take turns choosing. If y
 
 - question: "How do favorite books help you as a reader?"
   type: multiple-choice
-  options: ["They waste time", "They help you notice new things, remember more words, and love stories more", "They are boring", "They teach you to read slowly"]
+  options: ["They waste time", "They help you notice new things", "They are boring", "They teach you to read slowly"]
   answer: 1
   explanation: "Each time you hear a favorite book, you might notice something new or remember more. Favorites help you grow as a reader!"
 

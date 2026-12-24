@@ -72,7 +72,7 @@ You do the cutting and keep scissors out of reach. Paper bits are not for a chil
   type: multiple-choice
   options:
     - "Move all the triangles into one pile"
-    - "Ask the child what the rule is, then check each pile against it"
+    - "Ask what the child's rule is, then check both piles"
     - "Teach the child what a triangle is"
     - "Take the triangles away, because they cannot be sorted"
   answer: 1
