@@ -1,0 +1,477 @@
+{
+ "topic": "pourquoi-tales",
+ "understand": {
+  "what": "a pourquoi tale tells, with a made-up story, how something came to be as it is; pourquoi is French for why",
+  "shape": "before it was different | something happened | since then it is so",
+  "not": "it is no report: people can tell such a tale for fun or to say something about pride, greed or friendship; what is so in nature is found out by looking and testing",
+  "whose": "an old tale belongs to people who told it; say which people or place, who wrote it down, and when",
+  "whole": "from Africa is not enough: Africa has many hundreds of peoples and languages",
+  "closed": "some stories are holy to a people, or told only by some tellers or at some times; they are not for us to retell or copy",
+  "own": "a tale you make up is your own; say: I made this up; never call it an old tale of some people",
+  "sun": "from the south of what is now Nigeria, printed by Elphinstone Dayrell in 1910; the book does not say which people told it: Sun and Moon lived on the earth and invited Water; Water came with all the fish and rose and rose; Sun and Moon had to go up to the roof and then into the sky",
+  "bear": "from Norway, in the collection of Asbjørnsen and Moe, put into English by George Webbe Dasent: Fox told Bear to fish with his tail through a hole in the ice; it froze fast; he pulled, and it snapped off",
+  "bean": "from Germany, in the collection of the brothers Grimm: Straw, Coal and Bean flee from the kitchen; Straw lies over a brook as a bridge, Coal stops in the middle and burns through; Bean laughs until she bursts; a tailor sews her up with black thread"
+ },
+ "can": {
+  "kind": {
+   "claim": "recognize",
+   "does": "tells a pourquoi tale from a lesson tale and from a report"
+  },
+  "chain": {
+   "claim": "recognize",
+   "does": "puts the steps that lead to the change in order"
+  },
+  "tell": {
+   "claim": "explain",
+   "does": "finds before, what happened and since then, and says whose tale it is"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "makes up an own tale and says that it is made up"
+  },
+  "find": {
+   "claim": "transfer",
+   "does": "keeps what a tale says apart from what is known"
+  }
+ },
+ "errors": {
+  "animals-mean-pourquoi": {
+   "looks": "takes any animal story for a pourquoi tale",
+   "suggests": "many of them have animals",
+   "next": "ask: what is so since then?"
+  },
+  "why-means-pourquoi": {
+   "looks": "goes by the word why or how",
+   "suggests": "many titles begin like that",
+   "next": "ask: did somebody make it up, or look and measure?"
+  },
+  "takes-it-for-a-report": {
+   "looks": "takes a tale for a report",
+   "suggests": "it does explain something",
+   "next": "ask: could you have watched that?"
+  },
+  "misses-the-change": {
+   "looks": "does not see what the tale explains",
+   "suggests": "may look for a lesson first",
+   "next": "read the last words: what has been so ever since?"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "the groups may not be clear yet, or it is a guess",
+   "next": "ask: made up or looked at? and does something stay changed at the end?"
+  },
+  "starts-at-the-end": {
+   "looks": "puts it in the opposite order",
+   "suggests": "may have read the question the other way around",
+   "next": "which of the three would you see first if you were there?"
+  },
+  "swaps-two-steps": {
+   "looks": "has two of them in each other’s place",
+   "suggests": "may be unsure about these two",
+   "next": "ask: could this one happen if the other had not happened yet?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-kind-of-text",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "kind",
+    "groups": {
+     "p": "a pourquoi tale",
+     "l": "a tale with a lesson",
+     "f": "a report of what is known"
+    },
+    "items": [
+     {
+      "t": "Crab was so proud that he had to walk sideways ever after.",
+      "g": "p",
+      "e": {
+       "l": "misses-the-change",
+       "f": "takes-it-for-a-report"
+      }
+     },
+     {
+      "t": "Night lost her comb; that is why there are stars.",
+      "g": "p",
+      "e": {
+       "l": "misses-the-change",
+       "f": "takes-it-for-a-report"
+      }
+     },
+     {
+      "t": "Since that quarrel Cat and Dog have not been friends.",
+      "g": "p",
+      "e": {
+       "l": "misses-the-change",
+       "f": "takes-it-for-a-report"
+      }
+     },
+     {
+      "t": "Onion told a sad secret; to this day she makes us cry.",
+      "g": "p",
+      "e": {
+       "l": "misses-the-change",
+       "f": "takes-it-for-a-report"
+      }
+     },
+     {
+      "t": "How Wind lost his body, so that nobody can see him now.",
+      "g": "p",
+      "e": {
+       "l": "misses-the-change",
+       "f": "takes-it-for-a-report"
+      }
+     },
+     {
+      "t": "River ran away from home and has never stopped running.",
+      "g": "p",
+      "e": {
+       "l": "misses-the-change",
+       "f": "takes-it-for-a-report"
+      }
+     },
+     {
+      "t": "Snail would not leave the feast, so his house grew onto him.",
+      "g": "p",
+      "e": {
+       "l": "misses-the-change",
+       "f": "takes-it-for-a-report"
+      }
+     },
+     {
+      "t": "Fox shares his cheese and wins a friend for the winter.",
+      "g": "l",
+      "e": {
+       "p": "animals-mean-pourquoi"
+      }
+     },
+     {
+      "t": "Hen brags about her egg until she drops it.",
+      "g": "l",
+      "e": {
+       "p": "animals-mean-pourquoi"
+      }
+     },
+     {
+      "t": "Two goats quarrel over a pear, and a mouse eats it.",
+      "g": "l",
+      "e": {
+       "p": "animals-mean-pourquoi"
+      }
+     },
+     {
+      "t": "Why Donkey should have listened to the smallest one.",
+      "g": "l",
+      "e": {
+       "p": "why-means-pourquoi"
+      }
+     },
+     {
+      "t": "Wolf cries that he is ill so often that nobody comes.",
+      "g": "l",
+      "e": {
+       "p": "animals-mean-pourquoi"
+      }
+     },
+     {
+      "t": "Bear is in a hurry, takes the short way, and comes last.",
+      "g": "l",
+      "e": {
+       "p": "animals-mean-pourquoi"
+      }
+     },
+     {
+      "t": "How Goose learned not to believe every kind word.",
+      "g": "l",
+      "e": {
+       "p": "why-means-pourquoi"
+      }
+     },
+     {
+      "t": "Why crabs walk sideways: what their leg joints show.",
+      "g": "f",
+      "e": {
+       "p": "why-means-pourquoi"
+      }
+     },
+     {
+      "t": "How a snail’s shell grows with it, in ten photos.",
+      "g": "f",
+      "e": {
+       "p": "why-means-pourquoi"
+      }
+     },
+     {
+      "t": "We counted the stars that we could see from the roof.",
+      "g": "f"
+     },
+     {
+      "t": "Why onions make eyes water: a gas gets out when you cut them.",
+      "g": "f",
+      "e": {
+       "p": "why-means-pourquoi"
+      }
+     },
+     {
+      "t": "Where the river begins: a walk with a map.",
+      "g": "f"
+     },
+     {
+      "t": "How fast the wind blew on ten days in May.",
+      "g": "f",
+      "e": {
+       "p": "why-means-pourquoi"
+      }
+     },
+     {
+      "t": "Cats and dogs: how each one shows that it is afraid.",
+      "g": "f",
+      "e": {
+       "p": "animals-mean-pourquoi"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "how-it-came-to-be",
+   "can": "chain",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "stepOrder",
+   "items": 6,
+   "params": {
+    "lines": [
+     {
+      "id": "sun",
+      "steps": [
+       "Water says that his friend’s house is too small for him.",
+       "Sun builds a very large house.",
+       "Water comes in with all the fish.",
+       "Sun and Moon sit on the roof.",
+       "Sun and Moon go up into the sky."
+      ]
+     },
+     {
+      "id": "bear",
+      "steps": [
+       "Fox comes along with a string of fish.",
+       "Bear asks how to catch some.",
+       "Bear lets his tail down through the ice.",
+       "The tail freezes fast.",
+       "Bear pulls hard, and it snaps off."
+      ]
+     },
+     {
+      "id": "bean",
+      "steps": [
+       "Straw, Coal and Bean flee from the kitchen.",
+       "The three come to a brook.",
+       "Straw lies down as a bridge.",
+       "Coal stops halfway, and Straw burns through.",
+       "Bean laughs until she bursts.",
+       "A tailor sews Bean up with black thread."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "before-and-ever-since",
+   "can": "tell",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "tale": "Long ago Sun and Moon lived on the earth. Sun often visited his friend Water, but Water never came to him. “Your house is too small for me and my people,” said Water. So Sun built a very large one. Water flowed in, with the fish and all the water animals. “Is it still safe?” he asked. “Yes,” said Sun and Moon. The water rose to their knees, then to the top of a man’s head, then over the roof. They had to go up into the sky, and there they are still.",
+      "from": "from the south of what is now Nigeria; Elphinstone Dayrell printed it in Folk Stories from Southern Nigeria, 1910, and does not say which people told it",
+      "key": "before: on the earth; what happened: they invited Water; since then: in the sky"
+     },
+     {
+      "tale": "Bear met Fox, who had a string of stolen fish. “How did you catch them?” asked Bear. “It is easy,” said Fox. “Make a hole in the ice, put your tail in, and wait as long as you can. If it hurts a little, the fish are biting. Then pull hard.” Bear waited a long, long time. The tail froze fast. He pulled, and it snapped off. That is why Bear has a stump of a tail to this day.",
+      "from": "from Norway, collected by Asbjørnsen and Moe; George Webbe Dasent put it into English in Popular Tales from the Norse",
+      "key": "before: a long tail; what happened: he believed Fox; since then: a short one"
+     },
+     {
+      "tale": "Straw, Coal and Bean had got away from an old woman’s kitchen. They came to a brook. Straw lay down across it as a bridge. Coal ran out onto her, heard the water, was afraid, and stood still. Straw burned through, and both fell into the brook. Bean, on the bank, laughed so hard that she burst. A tailor came by and sewed her up with black thread. Since then beans have a black seam.",
+      "from": "from Germany, in the tales of the brothers Grimm",
+      "key": "before: no seam; what happened: she burst from laughing; since then: a black seam. Many beans have a mark, though not all of them a black one"
+     }
+    ]
+   },
+   "materials": "none; a map or a globe if you have one",
+   "setup": "say whose tale it is: {from} | read or tell it: {tale}",
+   "ask": "child finds three things: what was it like before? what happened? what has been so since then? | here: {key} | ask: what made it happen: a trick, pride, kindness, bad luck? | ask: did people think that it really was like that? we cannot know; some may have told it for fun | look for the place on a map | then child tells it to somebody else and says at the start where it is from",
+   "watch": [
+    {
+     "see": "finds before and since then",
+     "means": "may know how such a tale is built",
+     "next": "look for one more in the library, with the name of the people who told it"
+    },
+    {
+     "see": "tells it without saying where it is from",
+     "means": "happens easily",
+     "next": "say: let us thank the ones who told it first"
+    },
+    {
+     "see": "asks if it is true",
+     "means": "the best question",
+     "next": "go on to the card about what is known"
+    },
+    {
+     "see": "finds the end sad or cruel",
+     "means": "old tales can be hard",
+     "next": "ask: how would you let it end? that is then your version"
+    }
+   ],
+   "safety": "on the tale of the ice: nobody walks on ice unless a grown-up knows that it is safe"
+  },
+  {
+   "id": "i-made-this-up",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "what": [
+      "why socks go missing",
+      "why the stairs creak only at night",
+      "why pencils get shorter",
+      "why pigeons nod when they walk",
+      "why bread has a crust",
+      "why puddles come back"
+     ],
+     "wish": [
+      "somebody is too proud",
+      "somebody breaks a promise",
+      "somebody helps a stranger",
+      "two of them make a silly bet"
+     ]
+    }
+   },
+   "materials": "paper and pencil, or just talk",
+   "setup": "the thing to explain: {what} | what sets it off: {wish}",
+   "ask": "child tells how it was before: once, all ... | then what happened, one thing leading to the next | and the last sentence: since then ... | child gives it a title and writes below: I made this up, with name or sign | tell it to somebody | ask: which step could you leave out, and would it still work? | then: do you know the real reason? if not, how could we find out?",
+   "watch": [
+    {
+     "see": "each step leads to the next",
+     "means": "may feel how the end is earned",
+     "next": "child draws it in three pictures"
+    },
+    {
+     "see": "the end comes from nowhere: and then it was so",
+     "means": "has before and after, not yet the way between",
+     "next": "ask: what did they do that made it so?"
+    },
+    {
+     "see": "wants to call it an old tale of some people",
+     "means": "it sounds more real so",
+     "next": "say: it is yours; putting it into the mouth of others is not fair to them"
+    },
+    {
+     "see": "uses a tale they know",
+     "means": "retelling is fine",
+     "next": "say whose it is and change nothing in secret"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "the-tale-and-the-answer",
+   "can": "find",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "tale": "that Sun and Moon fled from the water into the sky",
+      "known": "the moon goes around the earth, and the earth goes around the sun; both are far away from us"
+     },
+     {
+      "tale": "that a tailor sewed up Bean with black thread",
+      "known": "the mark is the place where the seed was joined to its pod; the young bean got its food through it. In some kinds it is dark, in others light"
+     },
+     {
+      "tale": "that Bear lost his tail in the ice",
+      "known": "bears are born with short tails; why just bears have them so short, nobody can say for sure"
+     }
+    ]
+   },
+   "materials": "none; for the bean: one dry bean, held by you",
+   "setup": "say: an old tale tells {tale}",
+   "ask": "ask: how could somebody find out what is really so? what would they look at? | what is known: {known} | ask: what can the tale do that the answer cannot? and the other way around? | ask: could you like both? | child finds one more thing in nature and says: a tale would tell ..., and I would check by ...",
+   "watch": [
+    {
+     "see": "says what each one is for",
+     "means": "may keep tale and knowledge apart without looking down on either",
+     "next": "let child explain it to a younger one"
+    },
+    {
+     "see": "calls the tellers stupid",
+     "means": "may think that they had no better idea",
+     "next": "say: they knew nature well, and they also loved a good story; many people today write such tales for fun"
+    },
+    {
+     "see": "believes the tale",
+     "means": "it is well told",
+     "next": "ask: what could you look at to test it?"
+    },
+    {
+     "see": "asks why bears have short tails",
+     "means": "nobody is sure; good question",
+     "next": "write it on a list of open questions"
+    }
+   ],
+   "safety": "dry bean: choking risk for a child under 3 or one who mouths things; not into nose or ears, not for eating raw; put it away afterwards"
+  }
+ ],
+ "left_out": {
+  "tales of Native American nations, and other tales with rules on who tells them and when": "they are not ours to print or to change; look for books by writers from that nation, and ask a librarian",
+  "how the world began, in a religion": "holy to many people; not a pourquoi tale to play with",
+  "How the Leopard Got His Spots": "the old printed text has a slur for Black people; see the lesson audit",
+  "fables": "here they are only the other group"
+ },
+ "sources": [
+  "https://www.gutenberg.org/files/34655/34655-h/34655-h.htm",
+  "https://en.wikipedia.org/wiki/Why_the_Sun_and_the_Moon_Live_in_the_Sky",
+  "https://gutenberg.org/files/8933/8933-h/8933-h.htm",
+  "https://www.gutenberg.org/cache/epub/2591/pg2591-images.html",
+  "https://www.gutenberg.org/cache/epub/2781/pg2781-images.html",
+  "https://en.wikipedia.org/wiki/Hilum_(biology)",
+  "https://en.wikipedia.org/wiki/Bear",
+  "https://en.wikipedia.org/wiki/Why_Mosquitoes_Buzz_in_People%27s_Ears"
+ ],
+ "lines": {
+  "kind": "we made these up: which kind of text is it?",
+  "kind.p": "it is made up, and at the end something stays as it is now",
+  "kind.l": "it is made up and shows how to act; nothing in nature is explained",
+  "kind.f": "somebody looked, counted or measured",
+  "sun": "an old tale from the south of Nigeria tells why Sun and Moon live in the sky: what happens in which order?",
+  "sun.why": "the house had to be built before Water came in; the water had to rise before they went up to the roof, and from there into the sky",
+  "bear": "an old tale from Norway tells why Bear has a short tail: what happens in which order?",
+  "bear.why": "the wish for fish comes before the hole in the ice; the tail must be frozen in before it can snap off",
+  "bean": "an old tale from Germany tells why Bean has a black seam: what happens in which order?",
+  "bean.why": "they flee before they come to the brook; the bridge must break before Bean laughs; she bursts before she is sewn up"
+ }
+}

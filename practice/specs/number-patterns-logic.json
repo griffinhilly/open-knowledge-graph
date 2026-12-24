@@ -1,0 +1,660 @@
+{
+ "topic": "number-patterns-logic",
+ "understand": {
+  "rule": "a rule tells how to get from one number to the next; it needs a start too",
+  "test": "a rule must fit every step, not only the first one",
+  "two": "2 and 4 can go on as 6 or as 8; only a named rule or more numbers settle it",
+  "kinds": "adding the same gives equal gaps; doubling gives gaps that grow",
+  "jump": "far places can be reached without all the numbers before: the start and so many steps"
+ },
+ "can": {
+  "add-take-or-double": {
+   "claim": "recognize",
+   "does": "finds the kind of rule and a missing number"
+  },
+  "a-rule-with-two-moves": {
+   "claim": "produce",
+   "does": "follows a rule that does two things in order"
+  },
+  "does-it-land-there": {
+   "claim": "explain",
+   "does": "tells whether a number belongs to a row, without writing the row"
+  },
+  "guess-my-rule": {
+   "claim": "explain",
+   "does": "finds a rule by testing, also with rows that should fail"
+  },
+  "jump-ahead": {
+   "claim": "produce",
+   "does": "finds a far number from the start and the steps"
+  },
+  "which-one-wins": {
+   "claim": "transfer",
+   "does": "compares a row that adds with a row that doubles"
+  }
+ },
+ "errors": {
+  "counts-on-by-one": {
+   "looks": "adds one",
+   "suggests": "may not look at the size of the step",
+   "next": "write the step between each two numbers"
+  },
+  "goes-the-wrong-way": {
+   "looks": "moves the wrong way along the row",
+   "suggests": "may add where the row takes away, or the other way round",
+   "next": "ask: do the numbers grow or shrink here?"
+  },
+  "gives-the-step": {
+   "looks": "types the step, not the number",
+   "suggests": "may have stopped after the first half",
+   "next": "now take that step from the last number"
+  },
+  "adds-the-first-step-again": {
+   "looks": "adds the first step again, though the row doubles",
+   "suggests": "may look at the first two numbers only",
+   "next": "test your rule on all numbers of the row"
+  },
+  "swaps-the-two-moves": {
+   "looks": "does the second move first",
+   "suggests": "may think that the order does not matter",
+   "next": "do both ways with the number 3 and compare"
+  },
+  "leaves-out-the-second-move": {
+   "looks": "does only the first of the two moves",
+   "suggests": "may have lost the second half of the rule",
+   "next": "say both moves aloud at every step"
+  },
+  "one-step-too-far": {
+   "looks": "goes one step too far or stops one too early",
+   "suggests": "may count the start as a step",
+   "next": "number the places: the start is place 1"
+  },
+  "one-step-too-few": {
+   "looks": "gives the second number instead of the third",
+   "suggests": "may count the steps, not the places",
+   "next": "write the three places with a finger on each"
+  },
+  "forgets-the-start": {
+   "looks": "works as if the row began at 0",
+   "suggests": "may think of the times table only",
+   "next": "take the start away first, then divide by the step"
+  },
+  "says-yes-untested": {
+   "looks": "says yes to a number that is jumped over",
+   "suggests": "may guess from the size",
+   "next": "take the start away: is the rest a full count of steps?"
+  },
+  "miscounts-the-steps": {
+   "looks": "says no to a number that the row lands on",
+   "suggests": "may have slipped in counting the steps",
+   "next": "write the row up to that number"
+  }
+ },
+ "tasks": [
+  {
+   "id": "add-take-or-double",
+   "can": "add-take-or-double",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "numberRule",
+   "params": {
+    "kinds": [
+     "add",
+     "take",
+     "double"
+    ],
+    "step": [
+     4,
+     15
+    ],
+    "max": 200,
+    "missing": true
+   },
+   "items": 9
+  },
+  {
+   "id": "a-rule-with-two-moves",
+   "can": "a-rule-with-two-moves",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "two",
+    "items": [
+     {
+      "id": "u1",
+      "show": "The first number is 3. To get the next one, double it, then take away 1.",
+      "a": "9",
+      "no": {
+       "12": "leaves-out-the-second-move",
+       "17": "one-step-too-far"
+      }
+     },
+     {
+      "id": "u2",
+      "show": "The first number is 1. To get the next one, double it, then add 3.",
+      "a": "13",
+      "no": {
+       "4": "leaves-out-the-second-move",
+       "5": "one-step-too-few"
+      }
+     },
+     {
+      "id": "u3",
+      "show": "The first number is 2. To get the next one, multiply it by 3, then take away 2.",
+      "a": "10",
+      "no": {
+       "4": "one-step-too-few",
+       "18": "leaves-out-the-second-move"
+      }
+     },
+     {
+      "id": "u4",
+      "show": "The first number is 4. To get the next one, double it, then take away 3.",
+      "a": "7",
+      "no": {
+       "11": "one-step-too-far",
+       "16": "leaves-out-the-second-move"
+      }
+     },
+     {
+      "id": "u5",
+      "show": "The first number is 5. To get the next one, double it, then add 1.",
+      "a": "23",
+      "no": {
+       "11": "one-step-too-few",
+       "20": "leaves-out-the-second-move"
+      }
+     },
+     {
+      "id": "u6",
+      "show": "The first number is 2. To get the next one, double it, then add 4.",
+      "a": "20",
+      "no": {
+       "8": "leaves-out-the-second-move",
+       "32": "swaps-the-two-moves"
+      }
+     },
+     {
+      "id": "u7",
+      "show": "The first number is 1. To get the next one, multiply it by 3, then add 1.",
+      "a": "13",
+      "no": {
+       "21": "swaps-the-two-moves",
+       "40": "one-step-too-far"
+      }
+     },
+     {
+      "id": "u8",
+      "show": "The first number is 6. To get the next one, double it, then take away 4.",
+      "a": "12",
+      "no": {
+       "0": "swaps-the-two-moves",
+       "8": "one-step-too-few"
+      }
+     },
+     {
+      "id": "u9",
+      "show": "The first number is 3. To get the next one, multiply it by 3, then take away 4.",
+      "a": "11",
+      "no": {
+       "5": "one-step-too-few",
+       "27": "leaves-out-the-second-move"
+      }
+     },
+     {
+      "id": "u10",
+      "show": "The first number is 10. To get the next one, double it, then take away 5.",
+      "a": "25",
+      "no": {
+       "40": "leaves-out-the-second-move",
+       "45": "one-step-too-far"
+      }
+     },
+     {
+      "id": "u11",
+      "show": "The first number is 2. To get the next one, multiply it by 4, then take away 3.",
+      "a": "17",
+      "no": {
+       "5": "one-step-too-few",
+       "32": "leaves-out-the-second-move"
+      }
+     },
+     {
+      "id": "u12",
+      "show": "The first number is 4. To get the next one, multiply it by 3, then take away 5.",
+      "a": "16",
+      "no": {
+       "36": "leaves-out-the-second-move",
+       "43": "one-step-too-far"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "does-it-land-there",
+   "can": "does-it-land-there",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "land",
+    "groups": {
+     "yes": "yes",
+     "no": "no"
+    },
+    "items": [
+     {
+      "t": "Start at 3, add 5 each time. Is 48 in the row?",
+      "g": "yes",
+      "e": {
+       "no": "forgets-the-start"
+      },
+      "w": "w0"
+     },
+     {
+      "t": "Start at 2, add 4 each time. Is 30 in the row?",
+      "g": "yes",
+      "e": {
+       "no": "forgets-the-start"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Start at 1, add 6 each time. Is 43 in the row?",
+      "g": "yes",
+      "e": {
+       "no": "forgets-the-start"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Start at 4, add 7 each time. Is 39 in the row?",
+      "g": "yes",
+      "e": {
+       "no": "forgets-the-start"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Start at 5, add 3 each time. Is 41 in the row?",
+      "g": "yes",
+      "e": {
+       "no": "forgets-the-start"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Start at 7, add 10 each time. Is 97 in the row?",
+      "g": "yes",
+      "e": {
+       "no": "forgets-the-start"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Start at 6, add 3 each time. Is 30 in the row?",
+      "g": "yes",
+      "e": {
+       "no": "miscounts-the-steps"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Start at 10, add 5 each time. Is 45 in the row?",
+      "g": "yes",
+      "e": {
+       "no": "miscounts-the-steps"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Start at 8, add 4 each time. Is 36 in the row?",
+      "g": "yes",
+      "e": {
+       "no": "miscounts-the-steps"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Start at 5, add 6 each time. Is 47 in the row?",
+      "g": "yes",
+      "e": {
+       "no": "forgets-the-start"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Start at 3, add 5 each time. Is 45 in the row?",
+      "g": "no",
+      "e": {
+       "yes": "forgets-the-start"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Start at 2, add 4 each time. Is 32 in the row?",
+      "g": "no",
+      "e": {
+       "yes": "forgets-the-start"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Start at 1, add 6 each time. Is 42 in the row?",
+      "g": "no",
+      "e": {
+       "yes": "forgets-the-start"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Start at 4, add 7 each time. Is 42 in the row?",
+      "g": "no",
+      "e": {
+       "yes": "forgets-the-start"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Start at 5, add 3 each time. Is 45 in the row?",
+      "g": "no",
+      "e": {
+       "yes": "forgets-the-start"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Start at 7, add 10 each time. Is 70 in the row?",
+      "g": "no",
+      "e": {
+       "yes": "forgets-the-start"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Start at 6, add 3 each time. Is 31 in the row?",
+      "g": "no",
+      "e": {
+       "yes": "says-yes-untested"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Start at 10, add 5 each time. Is 48 in the row?",
+      "g": "no",
+      "e": {
+       "yes": "says-yes-untested"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Start at 8, add 4 each time. Is 34 in the row?",
+      "g": "no",
+      "e": {
+       "yes": "says-yes-untested"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Start at 5, add 6 each time. Is 48 in the row?",
+      "g": "no",
+      "e": {
+       "yes": "forgets-the-start"
+      },
+      "w": "w19"
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "guess-my-rule",
+   "can": "guess-my-rule",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "2, 4, 6",
+      "r": "each number is larger than the one before",
+      "n": "1, 7, 30 fits; 6, 4, 2 does not",
+      "g": "add 2"
+     },
+     {
+      "s": "5, 10, 15",
+      "r": "all three numbers end in 5 or 0",
+      "n": "40, 5, 5 fits; 5, 10, 12 does not",
+      "g": "add 5"
+     },
+     {
+      "s": "1, 3, 5",
+      "r": "all three numbers are odd",
+      "n": "9, 9, 1 fits; 1, 2, 3 does not",
+      "g": "add 2"
+     },
+     {
+      "s": "3, 6, 12",
+      "r": "the last number is the largest",
+      "n": "6, 3, 12 fits; 12, 6, 3 does not",
+      "g": "double"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "you know a secret rule for rows of three numbers: {r} | write one row that fits: {s}",
+   "ask": "say: I have a rule in mind, and this row fits. It may not be the first one you think of. Write other rows of three; I say fits or does not fit | your child tests as many as needed, then says the rule | most people first think of: {g} | the rule: {r} | for example: {n} | then your child makes up a rule for you",
+   "watch": [
+    {
+     "see": "tries a row that should not fit the guess",
+     "means": "a strong test: only a surprise teaches something new",
+     "next": "ask: what did you learn from that one?"
+    },
+    {
+     "see": "tries only rows that fit the guess, and is sure",
+     "means": "most people do this, grown-ups too",
+     "next": "say: try one that your rule forbids; what do I say?"
+    },
+    {
+     "see": "finds a rule that fits all rows so far but is not yours",
+     "means": "that is good thinking",
+     "next": "write one row on which the two rules disagree"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "jump-ahead",
+   "can": "jump-ahead",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": "4, 7, 10, 13",
+      "d": "add 3",
+      "p": "20th",
+      "a": "61: 19 steps of 3 are 57, and 4",
+      "w": "62, twice the 10th",
+      "t": "31"
+     },
+     {
+      "r": "5, 11, 17, 23",
+      "d": "add 6",
+      "p": "20th",
+      "a": "119: 19 steps of 6 are 114, and 5",
+      "w": "118, twice the 10th",
+      "t": "59"
+     },
+     {
+      "r": "100, 96, 92, 88",
+      "d": "take away 4",
+      "p": "20th",
+      "a": "24: 19 steps of 4 are 76, and 100 − 76",
+      "w": "128, twice the 10th",
+      "t": "64"
+     },
+     {
+      "r": "1, 9, 17, 25",
+      "d": "add 8",
+      "p": "20th",
+      "a": "153: 19 steps of 8 are 152, and 1",
+      "w": "146, twice the 10th",
+      "t": "73"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write: {r}, and so on; the rule: {d} each time",
+   "ask": "ask: which number is in the 10th place? | answer: {t} | ask: and in the {p} place? can you get there without writing them all? | answer: {a} | then: somebody says {w}. Why does that not work?",
+   "watch": [
+    {
+     "see": "counts the steps, one less than the places",
+     "means": "may see that the first place needs no step",
+     "next": "ask: and the 25th?"
+    },
+    {
+     "see": "doubles the 10th number",
+     "means": "a very usual shortcut; it counts the start twice",
+     "next": "test it on a small case: is the 4th twice the 2nd?"
+    },
+    {
+     "see": "writes all twenty",
+     "means": "sure and slow",
+     "next": "ask: how often did you take the step?"
+    },
+    {
+     "see": "takes 20 steps",
+     "means": "may count the start as a step",
+     "next": "ask: how many steps lead to the 2nd place?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "which-one-wins",
+   "can": "which-one-wins",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "starts at 10, adds 10 each day",
+      "b": "starts at 1, doubles each day",
+      "w": "on day 7: 70 and 64; on day 8: 80 and 128",
+      "k": "day 8"
+     },
+     {
+      "a": "starts at 100, adds 100 each day",
+      "b": "starts at 1, doubles each day",
+      "w": "on day 10: 1000 and 512; on day 11: 1100 and 1024; on day 12: 1200 and 2048",
+      "k": "day 12"
+     },
+     {
+      "a": "starts at 50, adds 20 each day",
+      "b": "starts at 3, doubles each day",
+      "w": "on day 6: 150 and 96; on day 7: 170 and 192",
+      "k": "day 7"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write two jars of points: jar A {a}; jar B {b}",
+   "ask": "ask: which jar would you like to have after five days? and after two weeks? guess first | your child writes both rows, day by day | ask: on which day does B pass A? | answer: {k}: {w} | ask: look at the gaps: what do they do in A, and in B?",
+   "watch": [
+    {
+     "see": "sees that the gaps in B grow",
+     "means": "may tell adding from doubling",
+     "next": "ask: will A ever catch up again?"
+    },
+    {
+     "see": "guesses A for ever, since it is far ahead",
+     "means": "most people do",
+     "next": "write four more days"
+    },
+    {
+     "see": "adds the same to B each day",
+     "means": "may read doubling as adding the first step",
+     "next": "ask: twice how much is it today?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "the wrong number in a row": "extending-patterns-logic",
+  "two rows side by side": "number-patterns-and-relationships"
+ },
+ "sources": [
+  "https://files.eric.ed.gov/fulltext/EJ768242.pdf"
+ ],
+ "lines": {
+  "two.u1": "Which number is in the third place?",
+  "two.u1.why": "3 × 2 − 1 = 5; 5 × 2 − 1 = 9",
+  "two.u2": "Which number is in the third place?",
+  "two.u2.why": "1 × 2 + 3 = 5; 5 × 2 + 3 = 13",
+  "two.u3": "Which number is in the third place?",
+  "two.u3.why": "2 × 3 − 2 = 4; 4 × 3 − 2 = 10",
+  "two.u4": "Which number is in the third place?",
+  "two.u4.why": "4 × 2 − 3 = 5; 5 × 2 − 3 = 7",
+  "two.u5": "Which number is in the third place?",
+  "two.u5.why": "5 × 2 + 1 = 11; 11 × 2 + 1 = 23",
+  "two.u6": "Which number is in the third place?",
+  "two.u6.why": "2 × 2 + 4 = 8; 8 × 2 + 4 = 20",
+  "two.u7": "Which number is in the third place?",
+  "two.u7.why": "1 × 3 + 1 = 4; 4 × 3 + 1 = 13",
+  "two.u8": "Which number is in the third place?",
+  "two.u8.why": "6 × 2 − 4 = 8; 8 × 2 − 4 = 12",
+  "two.u9": "Which number is in the third place?",
+  "two.u9.why": "3 × 3 − 4 = 5; 5 × 3 − 4 = 11",
+  "two.u10": "Which number is in the third place?",
+  "two.u10.why": "10 × 2 − 5 = 15; 15 × 2 − 5 = 25",
+  "two.u11": "Which number is in the third place?",
+  "two.u11.why": "2 × 4 − 3 = 5; 5 × 4 − 3 = 17",
+  "two.u12": "Which number is in the third place?",
+  "two.u12.why": "4 × 3 − 5 = 7; 7 × 3 − 5 = 16",
+  "land": "Does the row land on it?",
+  "land.yes": "from the start to the number it is a full count of steps",
+  "land.no": "the steps jump over it",
+  "land.w0": "48 − 3 = 45, and that is 9 steps of 5",
+  "land.w1": "30 − 2 = 28, and that is 7 steps of 4",
+  "land.w2": "43 − 1 = 42, and that is 7 steps of 6",
+  "land.w3": "39 − 4 = 35, and that is 5 steps of 7",
+  "land.w4": "41 − 5 = 36, and that is 12 steps of 3",
+  "land.w5": "97 − 7 = 90, and that is 9 steps of 10",
+  "land.w6": "30 − 6 = 24, and that is 8 steps of 3",
+  "land.w7": "45 − 10 = 35, and that is 7 steps of 5",
+  "land.w8": "36 − 8 = 28, and that is 7 steps of 4",
+  "land.w9": "47 − 5 = 42, and that is 7 steps of 6",
+  "land.w10": "the row reaches 43 and then 48, so it jumps over 45",
+  "land.w11": "the row reaches 30 and then 34, so it jumps over 32",
+  "land.w12": "the row reaches 37 and then 43, so it jumps over 42",
+  "land.w13": "the row reaches 39 and then 46, so it jumps over 42",
+  "land.w14": "the row reaches 44 and then 47, so it jumps over 45",
+  "land.w15": "the row reaches 67 and then 77, so it jumps over 70",
+  "land.w16": "the row reaches 30 and then 33, so it jumps over 31",
+  "land.w17": "the row reaches 45 and then 50, so it jumps over 48",
+  "land.w18": "the row reaches 32 and then 36, so it jumps over 34",
+  "land.w19": "the row reaches 47 and then 53, so it jumps over 48"
+ }
+}

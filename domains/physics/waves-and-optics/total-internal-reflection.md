@@ -27,7 +27,7 @@ status: validated
 When light travels from a denser medium (higher n) to a less dense medium, the refracted ray bends away from the normal. At the critical angle θ_c = arcsin(n₂/n₁), the refracted ray lies along the boundary. For angles greater than θ_c, no refracted ray exists and all light is reflected back — total internal reflection. This phenomenon is exploited in optical fibers, which guide light over long distances with minimal loss, and in reflective prisms.
 
 ## How It's Best Learned
-Shine a laser from inside a semicircular glass block at the flat face. Slowly rotate the block and observe the refracted ray bending away until it disappears at the critical angle. Calculate θ_c and compare to observation.
+With everything lying on paper, send a thin beam from a ray box, or from a flashlight with a slit card, through the curved side of a semicircular block at the middle of the flat face. Turn the block slowly until the refracted ray disappears: that is the critical angle. Use no laser: past the critical angle the whole beam swings out to the side and can hit an eye. Calculate θ_c and compare to observation.
 
 ## Common Misconceptions
 - TIR only occurs going from high-n to low-n, not the reverse.

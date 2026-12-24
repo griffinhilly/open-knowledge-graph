@@ -22,25 +22,37 @@ status: validated
 Fractions and decimals are two notations for the same idea. Any fraction with a denominator of 10 or 100 converts directly to a decimal: 7/10 = 0.7 and 23/100 = 0.23. Other fractions can be converted by finding an equivalent fraction with a denominator of 10 or 100 (1/4 = 25/100 = 0.25) or by dividing the numerator by the denominator. Conversely, 0.6 = 6/10 = 3/5. Understanding this equivalence lets students move flexibly between representations, choosing whichever is more convenient for a given problem. Common benchmarks (1/2 = 0.5, 1/4 = 0.25, 3/4 = 0.75, 1/5 = 0.2) should become automatic.
 
 ## How It's Best Learned
-Use 10x10 grids: shading 25 of 100 squares shows both 25/100 and 0.25 simultaneously. Practice converting fractions with denominators of 2, 4, 5, 10, 20, 25, and 100. Place both fractions and decimals on the same number line to reinforce that they name the same points.
+You need squared paper and a colored pencil.
+
+1. Draw a square of 10 by 10 small squares. The whole square is 1.
+2. One row is a tenth, 0.1. One small square is a hundredth, 0.01.
+3. Color 1/4. Share 100 squares by 4. That is 25 squares, so 1/4 is 0.25.
+4. Color 2/5 on a new square. A fifth is 20 squares, so color 40. That is 0.40, or 0.4.
+5. Try 1/3. Each third gets 33 squares, and one square is left over. So 1/3 is a little more than 0.33.
+6. Which is more, 2/5 or 0.35? Compare the squares: 40 and 35.
+7. Turn it round. 0.6 is 6 rows, or 6/10, and that is 3/5.
+
+If you get stuck, ask how many small squares of the 100 it is.
 
 ## Common Misconceptions
-- Writing 1/3 as 0.3 (confusing 1/3 with 3/10).
-- Thinking fractions and decimals are fundamentally different kinds of numbers rather than different representations.
-- Not recognizing that some fractions (like 1/3) produce repeating decimals, which is addressed more fully in later grades.
+- You may push the digits together and write 0.14 for 1/4. Color a fourth of 100 squares and count 25.
+- You may put the bottom number after the point and write 0.5 for 1/5. But 0.5 is one half, and 1/5 is 0.2.
+- You may say 1/3 is 0.3. But 0.3 is 3/10, and three times 3/10 is only 9/10.
+- You may write 0.3 for 3/100. Hundredths stand in the second place, so it is 0.03.
+- You may think that fractions and decimals cannot be compared. Write both with hundredths.
 
 ## Questions
 
 ```yaml
-- question: "A student claims that 1/3 = 0.3 because 'there's a 3 in both.' What is wrong with this reasoning?"
+- question: "Somebody says that 1/3 is 0.3, because both have a 3. What is right?"
   type: multiple-choice
   options:
-    - "Nothing — 1/3 and 0.3 are the same number and represent the same point on the number line"
-    - "0.3 means 3/10, not 1/3 — the numbers look similar but represent very different quantities"
-    - "1/3 should be written as 0.03, not 0.3"
-    - "The student should divide 1 ÷ 3 to get the decimal, which equals 3.0"
+    - "They are right. The same digit means the same number."
+    - "0.3 is 3/10, and that is a little less than 1/3."
+    - "They are nearly right. It should be 0.03, not 0.3."
+    - "1/3 is more than 1, so it should be 3.0."
   answer: 1
-  explanation: "0.3 means 3 tenths, or 3/10 — not 1 third. 3/10 = 0.3 exactly, while 1/3 ≈ 0.333... (a repeating decimal that never ends). The confusion comes from surface similarity: both involve the digit 3. The actual conversion from fraction to decimal goes through the powers-of-ten structure. 1/3 cannot be written as a clean decimal because 3 does not divide evenly into 10 or 100."
+  explanation: "0.3 is 3 tenths. Three times 3/10 is 9/10, but three thirds make 1. So 1/3 is a little more than 0.3. Its decimal goes on without end: 0.333 and so on."
 
 - question: "To convert 3/4 to a decimal, a student finds that 4 × 25 = 100 and multiplies both numerator and denominator by 25, getting 75/100. What decimal does 75/100 equal?"
   type: multiple-choice
@@ -70,10 +82,16 @@ Use 10x10 grids: shading 25 of 100 squares shows both 25/100 and 0.25 simultaneo
 
 ## Explainer
 
-You already know how to work with fractions, and you've been introduced to decimals like 0.7 and 0.25. The big idea here is that these are not two different kinds of numbers — they are two different **notations** for the same quantities. Just as "a dozen" and "12" name the same amount, ½ and 0.5 name the same point on the number line. Switching fluently between the two representations is a skill you'll use constantly.
+1/2 and 0.5 are two names for one number, just as a dozen and 12 are. The first place after the point counts tenths. The second place counts hundredths. So 7/10 is 0.7, 47/100 is 0.47, and 3/100 is 0.03. In 0.03 the tenths are empty, so a 0 stands there.
 
-The bridge between the notations is our decimal system, which is built on **powers of 10**. The first decimal place is tenths, the second is hundredths. So any fraction with denominator 10 converts directly: 7/10 = 0.7, 3/10 = 0.3. Any fraction with denominator 100 also converts directly: 47/100 = 0.47, 8/100 = 0.08. You can read the decimal aloud as the fraction: 0.47 says "47 hundredths," which writes as 47/100. The decimal notation is just a shorthand for fractions with powers-of-ten denominators.
+What if the bottom number is something else? Change it into 10 or 100. 1/5 is 2/10, so it is 0.2. 1/4 is 25/100, so it is 0.25. 1/20 is 5/100, so it is 0.05. And 3/4 is 75/100, so it is 0.75.
 
-Fractions with other denominators require a conversion step — and this is where your knowledge of **equivalent fractions** comes in. To convert ¼ to a decimal, ask: what can I multiply 4 by to get 10 or 100? Since 4 × 25 = 100, multiply both numerator and denominator by 25: 1/4 = 25/100 = 0.25. To convert ⅕, note 5 × 2 = 10, so 1/5 = 2/10 = 0.2. The strategy is always to find a multiplier that turns the denominator into 10 or 100, then read off the decimal. Not every fraction has a nice denominator — 1/3 cannot be written as a fraction with denominator 10 or 100 exactly, which is why it produces a repeating decimal (0.333...) rather than a clean one.
+Some fractions do not fit. Share 100 by 3, and each part gets 33 with one left over. So 1/3 is a little more than 0.33. 1/8 is 12 and a half hundredths. With thousandths it does fit: 1/8 is 0.125.
 
-The benchmark conversions — ½ = 0.5, ¼ = 0.25, ¾ = 0.75, ⅕ = 0.2, 1/10 = 0.1 — appear so often in everyday contexts (prices, measurements, percentages) that they're worth making automatic. When a store advertises 25% off, that's ¼ off. When a recipe calls for ¾ cup, you can also measure 0.75 cups. The ability to move fluently between fractions and decimals is not just a school skill — it's the numerical literacy that underlies how quantities are communicated in the real world.
+To compare a fraction with a decimal, turn both into hundredths. Which is more, 2/5 or 0.35? 2/5 is 40 hundredths and 0.35 is 35 hundredths, so 2/5 is more. Be careful with the digits, because they do not just move over. 1/5 is not 0.5, and 1/4 is not 0.14. If you are not sure, say the decimal aloud. 0.14 is 14 hundredths, and a fourth is 25.
+
+A few pairs are good to know by heart:
+
+1/2 = 0.5, 1/4 = 0.25, 3/4 = 0.75, 1/5 = 0.2, 1/10 = 0.1
+
+You will meet them outside school too. A kitchen scale may show 0.75 pound when the recipe says 3/4 pound. That is the same amount.

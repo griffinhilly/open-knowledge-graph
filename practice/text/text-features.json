@@ -1,0 +1,163 @@
+{
+ "title": "The parts of a book that help you find things",
+ "intro": "Your child is learning what a table of contents, an index, a glossary, headings and captions are for.",
+ "errors": {
+  "reads-the-wrong-line": {
+   "means": "The eye slips easily from one line to the next.",
+   "next": "Lay a ruler or a finger under the line."
+  },
+  "takes-only-the-first-page": {
+   "means": "Your child may think that there is one page for each word.",
+   "next": "Read on to the end of the line."
+  },
+  "looks-under-the-wrong-word": {
+   "means": "Your child may be matching the first word that sounds right.",
+   "next": "Ask, \"Under which bigger word could it stand?\""
+  },
+  "reads-the-dash-as-and": {
+   "means": "The dash may be new to your child.",
+   "next": "Count from the first to the last number."
+  },
+  "mixes-contents-and-index": {
+   "means": "Both lists have words and page numbers, so your child may mix them up.",
+   "next": "Ask, \"Is it in the order of the pages, or from A to Z?\""
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may have read only a part of it.",
+   "next": "Ask, \"Do you want a page, a meaning or the name of a part?\""
+  },
+  "does-not-know-it-yet": {
+   "means": "This may be new to your child, or a guess.",
+   "next": "Open a book of facts and find this part."
+  }
+ },
+ "tasks": {
+  "which-part-helps": {
+   "title": "Which part helps?",
+   "about": "This checks whether your child can choose the part of a book that answers a question."
+  },
+  "find-the-page": {
+   "title": "Find the page",
+   "about": "This checks whether your child can read a table of contents, an index and a glossary."
+  },
+  "one-picture-two-captions": {
+   "title": "One picture, two captions",
+   "materials": "Paper and a pencil. Later a photo of your own or one from an old magazine.",
+   "setup": "Your child draws this quickly, or you do: {pic}.",
+   "say": "Put this below it: \"{c1}\" Ask, \"What do you see now? What do you think has happened?\" Change it for \"{c2}\" Ask, \"The picture is the same, so what is different? Which part could you see, and which did you only read?\" Your child writes two captions for a photo, a true one and one that would fool people. Ask, \"How could a reader check?\"",
+   "watch": [
+    {
+     "see": "Says that the words change what one sees.",
+     "means": "Your child may see the power of a caption.",
+     "next": "Cover the captions in a book, guess, then read them."
+    },
+    {
+     "see": "Describes only what is in the picture.",
+     "means": "Your child is looking exactly.",
+     "next": "Ask, \"What would you like to know that it does not show?\""
+    },
+    {
+     "see": "Trusts the caption completely.",
+     "means": "Mostly one can.",
+     "next": "Ask, \"Who wrote it? How would they know?\""
+    },
+    {
+     "see": "Writes a very funny one.",
+     "means": "Enjoy it.",
+     "next": "Ask for the true one, too."
+    }
+   ]
+  },
+  "help-the-reader": {
+   "title": "Help the reader",
+   "materials": "Paper, a pencil and one colored pencil.",
+   "setup": "Copy this, or write it in large letters: {text}",
+   "say": "Say, \"No reader can find anything in here. Help them.\" Your child parts it, gives each part a heading, chooses one or two words for bold and explains them at the bottom, and draws a picture with labels or a caption. Ask a question and try to find the place at once. Helps that would fit: {helps} Ask, \"Which helped most? Which could go?\"",
+   "watch": [
+    {
+     "see": "Writes headings that lead you to the right part.",
+     "means": "Your child may see what helps are for.",
+     "next": "Your child does it with a text of their own."
+    },
+    {
+     "see": "Makes nearly every word bold.",
+     "means": "Everything seems to matter.",
+     "next": "Ask, \"Where should the eye go first?\""
+    },
+    {
+     "see": "Writes funny headings that do not tell what comes.",
+     "means": "That is good for a story.",
+     "next": "Ask, \"Would I find that part under this heading?\""
+    },
+    {
+     "see": "Only decorates.",
+     "means": "It looks nice.",
+     "next": "Ask a question and see where you have to look."
+    }
+   ],
+   "values": {
+    "three headings, such as Find a Place, Put It Up, Night and Morning; labels for peg, rope, groundsheet; bold for dew, and what it means": "three headings, such as Find a Place, Put It Up, and Night and Morning; labels for peg, rope and groundsheet; bold for dew, with what it means.",
+    "headings, such as The Dough, In the Oven, Is It Done?; bold for yeast, and what it does; a drawing in steps": "headings, such as The Dough, In the Oven and Is It Done; bold for yeast, with what it does; a drawing in steps.",
+    "a map with labels: walls, lighthouse, boats, ferry; a heading; low tide in the glossary": "a map with labels for walls, lighthouse, boats and ferry; a heading; low tide in the glossary."
+   }
+  },
+  "two-ways-in": {
+   "title": "Two ways in",
+   "materials": "A book of facts with an index, or a cookbook, school book or catalog. Paper and a pencil.",
+   "setup": "Your child writes down a question about {want}.",
+   "say": "First way: the table of contents. Ask, \"Which chapter?\" and find the place. Second way: the index. Ask, \"Which word would it stand under?\" and try two words if the first is not there. Compare: \"Did both lead to the same page? Which was better for this question?\" Write the answer and the page. Ask, \"What does the book not tell?\" Check the year it was printed.",
+   "watch": [
+    {
+     "see": "Tries a second word when the first is not listed.",
+     "means": "Your child may know how an index thinks.",
+     "next": "Your child asks you a question to look up."
+    },
+    {
+     "see": "Turns all the pages one by one.",
+     "means": "It works, and one sees much.",
+     "next": "Ask, \"What if the book had 600 pages?\""
+    },
+    {
+     "see": "Finds the page and stops.",
+     "means": "Your child has found the place, not yet the answer.",
+     "next": "Read that part aloud together."
+    },
+    {
+     "see": "The book has no index.",
+     "means": "Many have none.",
+     "next": "Say, \"Then contents and headings must do.\" Or your child makes an index for ten pages."
+    }
+   ],
+   "values": {
+    "something you want to know about an animal": "an animal",
+    "something about a sport or a game": "a sport or a game",
+    "how something is made": "how something is made",
+    "a place you would like to go to": "a place your child would like to go to"
+   }
+  }
+ },
+ "lines": {
+  "part": "Which part of a book helps best here? Tap one. Then tap the check mark.",
+  "part.why": "Each part has its own job. Ask first what you want: a page, a meaning, a name, a place or a time.",
+  "page.c1": "Where do you begin to read about how an egg hatches? Tap one. Then tap the check mark.",
+  "page.c1.why": "The chapter Eggs begins on page 10.",
+  "page.c2": "Where would you look first for how far geese fly? Tap one. Then tap the check mark.",
+  "page.c2.why": "Flying far is a long trip. The word geese need not stand in the contents.",
+  "page.c3": "How long is the chapter Nests? Tap one. Then tap the check mark.",
+  "page.c3.why": "It goes from page 4 to page 9, since Eggs begins on page 10. That makes 6 pages.",
+  "page.i1": "On which pages do owls come up? Tap one. Then tap the check mark.",
+  "page.i1.why": "14–16 means from 14 to 16, with 15 in it.",
+  "page.i2": "On which pages do otters come up? Tap one. Then tap the check mark.",
+  "page.i2.why": "A comma stands between two single pages. A dash would mean from 7 to 12.",
+  "page.i3": "Where do you read about a brook? Tap one. Then tap the check mark.",
+  "page.i3.why": "\"See stream\" sends you on to another word. There you find page 18.",
+  "page.i4": "Where do you read about wild cats? Tap one. Then tap the check mark.",
+  "page.i4.why": "The word cats stands twice. The second word tells which ones.",
+  "page.w1": "Which list is it? Tap one. Then tap the check mark.",
+  "page.w1.why": "The words go from A to Z, and the page numbers jump. In a table of contents the pages go up.",
+  "page.w2": "Which list is it? Tap one. Then tap the check mark.",
+  "page.w2.why": "The page numbers go up, and the words are not from A to Z.",
+  "page.w3": "Which list is it? Tap one. Then tap the check mark.",
+  "page.w3.why": "It tells what words mean and gives no pages."
+ }
+}

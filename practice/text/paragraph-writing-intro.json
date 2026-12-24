@@ -1,0 +1,159 @@
+{
+ "title": "Writing a paragraph",
+ "intro": "Your child is learning that a paragraph is a group of sentences about one main idea. A new idea gets a new paragraph.",
+ "errors": {
+  "drops-a-detail": {
+   "means": "Your child may be looking for the least interesting sentence.",
+   "next": "Say the first sentence, then this one. Ask, \"Does it show that the first is so?\""
+  },
+  "too-narrow": {
+   "means": "Your child may be taking the first fact for the main idea.",
+   "next": "Ask, \"Do the other sentences fit under it, too?\""
+  },
+  "too-wide": {
+   "means": "The word is right, so the sentence may seem to fit.",
+   "next": "Ask, \"What does it promise? Is that what comes next?\""
+  }
+ },
+ "tasks": {
+  "which-one-does-not-belong": {
+   "title": "Which one does not belong?",
+   "about": "This checks whether your child can find the sentence that does not help the main idea."
+  },
+  "which-sentence-comes-first": {
+   "title": "Which sentence comes first?",
+   "about": "This checks whether your child can choose a first sentence that fits all the others."
+  },
+  "two-paragraphs-got-mixed": {
+   "title": "Two paragraphs got mixed",
+   "materials": "Six strips of paper and a pencil.",
+   "setup": "Write one sentence on each strip and mix them. Each / shows where a strip ends: {mixed}",
+   "say": "Your child reads all six and makes two paragraphs. Ask, \"Which strip says the main idea of each one? What does each other strip do for it?\" Your child then finds a good order. One way to part them: {key}. Ask, \"How would a reader see where the second one starts?\" Your child writes one more strip for each.",
+   "watch": [
+    {
+     "see": "Asks of each strip which main idea it helps.",
+     "means": "Your child may see what holds a paragraph together.",
+     "next": "Mix two paragraphs that your child wrote."
+    },
+    {
+     "see": "Goes by a word that two strips share.",
+     "means": "The word is easy to see, the idea is not.",
+     "next": "Say each main idea aloud, then hold the strip beside it."
+    },
+    {
+     "see": "Makes three piles.",
+     "means": "Your child may have found another idea, and can be right.",
+     "next": "Ask what the third one is about."
+    },
+    {
+     "see": "Puts the main idea last.",
+     "means": "Writers do that, too.",
+     "next": "Read it both ways aloud and ask, \"Which do you like better?\""
+    }
+   ]
+  },
+  "tell-it-then-write-it": {
+   "title": "Tell it, then write it",
+   "materials": "Paper and a pencil, or a keyboard.",
+   "setup": "Choose together what to write about: {about}.",
+   "say": "Listen while your child tells you about it. Ask, \"What is the one thing you want me to know?\" That sentence is the main idea. Ask, \"What shows that it is so?\" for two or three things. If stuck, ask, \"{stuck}\" Your child writes the main idea, then the details, and reads it aloud. Ask of each sentence, \"Does it help the main idea?\" A new last sentence is optional. Ask, \"What will you change?\"",
+   "watch": [
+    {
+     "see": "Gives details that show the main idea is so.",
+     "means": "Your child may be writing with a plan.",
+     "next": "Write a second paragraph about the next idea."
+    },
+    {
+     "see": "Writes everything that comes to mind.",
+     "means": "This is usual when something is told for the first time.",
+     "next": "Your child underlines the main idea and crosses out what does not help."
+    },
+    {
+     "see": "Ends by saying the first sentence again.",
+     "means": "Your child may have learned that an end is a must.",
+     "next": "Leave it out, read aloud and ask, \"Is anything missing?\""
+    },
+    {
+     "see": "Talks a lot and writes little.",
+     "means": "The writing itself may be the hard part.",
+     "next": "You write down what your child says, and your child puts it in order."
+    }
+   ],
+   "values": {
+    "why is that so?": "Why is that so?",
+    "can you give an example?": "Can you give an example?",
+    "and what comes of that?": "And what comes of that?"
+   }
+  },
+  "same-facts-other-idea": {
+   "title": "Same facts, other idea",
+   "materials": "Paper and pencils.",
+   "setup": "Read these facts together: {facts}",
+   "say": "You take the first main idea: \"{one}\" Your child takes the second: \"{two}\" Each of you picks only the facts that help and writes a short paragraph. Read both aloud. Ask, \"Did we lie? What did each of us leave out? Could one fact serve both? How can a reader notice what was left out?\"",
+   "watch": [
+    {
+     "see": "Picks other facts than you did.",
+     "means": "Your child may see that the main idea chooses the details.",
+     "next": "Swap main ideas."
+    },
+    {
+     "see": "Uses all the facts.",
+     "means": "Your child does not want to lose any.",
+     "next": "Ask of each one, \"Does it help my sentence?\""
+    },
+    {
+     "see": "Makes up new facts.",
+     "means": "That is good for a story, not for this one.",
+     "next": "Say, \"Only what stands on the sheet.\""
+    },
+    {
+     "see": "Says that both are right.",
+     "means": "That is a good thought.",
+     "next": "Ask, \"What would a fair paragraph say?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "stray.shed": "Which sentence does not help the first one? Tap one. Then tap the check mark.",
+  "stray.shed.why": "The color does not show that the shed is busy. The bikes and the shelves do.",
+  "stray.rabbit": "Which sentence does not help the first one? Tap one. Then tap the check mark.",
+  "stray.rabbit.why": "Old tales say nothing about how Mia takes care of her rabbit.",
+  "stray.bridge": "Which sentence does not help the first one? Tap one. Then tap the check mark.",
+  "stray.bridge.why": "Where the cousin lives does not make a bridge safe or unsafe.",
+  "stray.soup": "Which sentence does not help the first one? Tap one. Then tap the check mark.",
+  "stray.soup.why": "Pots are named, but who sells them does not make soup an easy supper.",
+  "stray.picnic": "Which sentence does not help the first one? Tap one. Then tap the check mark.",
+  "stray.picnic.why": "Last year has nothing to do with this spoiled picnic. The rain and the wind do.",
+  "stray.bakery": "Which sentence does not help the first one? Tap one. Then tap the check mark.",
+  "stray.bakery.why": "Three and five o'clock show how early it is. The door does not.",
+  "stray.library": "Which sentence does not help the first one? Tap one. Then tap the check mark.",
+  "stray.library.why": "The street tells where the library is. It does not tell how it helps.",
+  "stray.loses": "Which sentence does not help the first one? Tap one. Then tap the check mark.",
+  "stray.loses.why": "His age is about him, but not about losing things.",
+  "stray.bus": "Which sentence does not help the first one? Tap one. Then tap the check mark.",
+  "stray.bus.why": "Red or blue, the bus would help people just as much.",
+  "stray.beans": "Which sentence does not help the first one? Tap one. Then tap the check mark.",
+  "stray.beans.why": "Eating beans is another idea. The other sentences tell how to plant one.",
+  "lead.swing": "The first sentence is missing. Which one fits all the others? Tap one. Then tap the check mark.",
+  "lead.swing.why": "A rusty slide, a missing seat and a gate that does not shut all need repair.",
+  "lead.music": "The first sentence is missing. Which one fits all the others? Tap one. Then tap the check mark.",
+  "lead.music.why": "She makes music in the kitchen, on the bus and in the rain. She does it everywhere.",
+  "lead.camp": "The first sentence is missing. Which one fits all the others? Tap one. Then tap the check mark.",
+  "lead.camp.why": "The tent, the milk and the rain are each a thing that went wrong.",
+  "lead.omar": "The first sentence is missing. Which one fits all the others? Tap one. Then tap the check mark.",
+  "lead.omar.why": "Reading, carrying and watering are three ways to help at school.",
+  "lead.tree": "The first sentence is missing. Which one fits all the others? Tap one. Then tap the check mark.",
+  "lead.tree.why": "Spring, summer and fall each bring something good from the tree.",
+  "lead.dogs": "The first sentence is missing. Which one fits all the others? Tap one. Then tap the check mark.",
+  "lead.dogs.why": "Guarding sheep, finding people and leading people are three jobs.",
+  "lead.way": "The first sentence is missing. Which one fits all the others? Tap one. Then tap the check mark.",
+  "lead.way.why": "The map, the bus and the asking all show how hard it was to get there.",
+  "lead.box": "The first sentence is missing. Which one fits all the others? Tap one. Then tap the check mark.",
+  "lead.box.why": "A reading room, a hiding place and a rocket show that a box can be many things.",
+  "lead.cat": "The first sentence is missing. Which one fits all the others? Tap one. Then tap the check mark.",
+  "lead.cat.why": "Waking you, knocking over your cup and sleeping on homework are kinds of trouble.",
+  "lead.stall": "The first sentence is missing. Which one fits all the others? Tap one. Then tap the check mark.",
+  "lead.stall.why": "Bread, cheese and eggs were gone one after the other, all by noon."
+ }
+}

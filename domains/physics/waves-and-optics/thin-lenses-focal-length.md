@@ -25,7 +25,7 @@ status: validated
 A thin lens is a transparent optical element that refracts light at two surfaces. A converging lens (positive f) bends rays toward the focal point; a diverging lens (negative f) bends rays away. Focal length f is the distance from the lens where parallel rays converge (or appear to diverge). Lens power P = 1/f (in diopters) quantifies the strength of focusing.
 
 ## How It's Best Learned
-Use a magnifying glass to focus the image of a distant window onto a sheet of paper, and measure the lens-to-paper distance; that is roughly f. Convert it to power: 25 cm gives 1/0.25 m = 4 diopters. Then draw parallel rays through a converging and a diverging lens side by side, extending the diverging rays backward to find the virtual focus.
+Use a magnifying glass to focus the image of a window across the room, one with no sun in it, onto a sheet of paper. Never use the sun: paper can catch fire, and light on paper that bright harms eyes. Never look at the sun through the lens. Put the lens away out of sunlight: it can start a fire. Measure the distance from lens to paper; that is roughly f. Convert it to power: 25 cm gives 1/0.25 m = 4 diopters. Then draw parallel rays through a converging and a diverging lens side by side, extending the diverging rays backward to find the virtual focus.
 
 ## Common Misconceptions
 - Every image forms at the focal point. (Rays arriving parallel to the axis meet at the focal point; an object at a finite distance forms its image at a different distance, given by the thin lens equation.)

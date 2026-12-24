@@ -18,35 +18,55 @@ status: draft
 # Text Features: Table of Contents, Glossary, and More
 
 ## Core Idea
-Nonfiction books have special features that help you find and understand information. A table of contents at the front lists the chapters so you can jump to the topic you need. A glossary at the back defines important words. Other features include headings, captions under photographs, bold words, and indexes. Learning to use these features makes you a faster, smarter reader of informational texts.
+Many books of facts have special features that help you find and understand information. Some stories have them, too. A table of contents at the front lists the chapters so you can jump to the topic you need. A glossary at the back defines important words. Other features include headings, captions under photographs, bold words, and indexes. These features help you find what you want.
 
 ## How It's Best Learned
-Open a nonfiction book and go on a scavenger hunt for text features: find the table of contents, a heading, a bold word, a caption, and a glossary. Practice using the table of contents to find a specific topic. Look up a bold word in the glossary. Talk about how each feature helps you as a reader.
+1. Take a book of facts and write down one question.
+2. Open the table of contents at the front. It lists chapters in the order of the pages. Which one could help?
+3. Open the index at the back, if there is one. It lists words from A to Z with all their pages, and 14–16 means from page 14 to page 16.
+4. If your word is not there, think of another. An index may also send you on: "brook, see stream."
+5. On the page, read the headings first.
+6. Look at pictures and captions. What does the caption say that you cannot see?
+7. Look up a strange word in the glossary.
+8. Write down the answer and the page.
+
+If you are stuck, ask yourself what you want: a page, a meaning or the name of a part. If there is no index, use the contents and headings.
 
 ## Common Misconceptions
-- Thinking text features are only for adults or older students; even beginning readers benefit from knowing how to use a table of contents and glossary.
-- Believing you should skip over bold words and captions; these are signals from the author that the information is important.
-- Assuming all books have the same text features; fiction books rarely have glossaries or indexes, while nonfiction books usually do.
+- You may think contents and index are the same. One goes by pages, the other from A to Z.
+- You may think the bold words are all you need. They mark special words, and the sense is in the sentences.
+- You may think a picture explains itself. Read the caption.
+- You may think each book of facts has all of these. Many have only some.
+- You may think stories never have any. Some have a list of chapters, a map or a glossary.
+- You may think that if it is in a chart, it is right. Look who made it and when.
 
 ## Questions
 
 ```yaml
-- question: "What are **text features**?"
+- question: "You want to find every page on which the word otter comes up. Where do you look?"
   type: multiple-choice
-  options: ["The author's name", "Special parts of a book like headings, pictures, bold words, and diagrams that help you understand", "The number of pages", "The book's cover color"]
+  options:
+    - "in the glossary"
+    - "in the index"
+    - "in the table of contents"
+    - "in a caption"
   answer: 1
-  explanation: "Text features are visual and formatting elements that help organize and clarify information."
+  explanation: "The index lists words from A to Z with all their pages. The contents list only chapters, and the glossary tells what words mean."
 
 - question: "Pictures and diagrams are not really important—only the words matter."
   type: true-false
   answer: false
   explanation: "False. Pictures, diagrams, maps, and other visual features help you understand and remember better."
 
-- question: "Which of these is a text feature?"
+- question: "An index says: owl 5, 14–16. On which pages can you read about owls?"
   type: multiple-choice
-  options: ["A character's emotion", "A heading that tells you what section is coming", "A character's favorite color", "The author's middle name"]
-  answer: 1
-  explanation: "Headings are text features that organize and guide your reading."
+  options:
+    - "only on page 5"
+    - "on pages 5, 14 and 16"
+    - "on pages 5, 14, 15 and 16"
+    - "on page 5 and on every page from there up to page 16"
+  answer: 2
+  explanation: "The comma parts the places. 14–16 means from page 14 to page 16, so 15 is one of them."
 
 - question: "Text features are only found in nonfiction books."
   type: true-false
@@ -66,6 +86,6 @@ Open a nonfiction book and go on a scavenger hunt for text features: find the ta
 
 Text features are especially important in **nonfiction and information books**. A book about dinosaurs uses headings like "Carnivores" and "Herbivores" to organize information. Pictures of different dinosaurs help you see what they look like. Diagrams show how big they were compared to humans. Captions under pictures explain what you are seeing. All of these features work together to help you **learn and understand**.
 
-But text features are also in **fiction books**. Chapter titles like "The Mystery Deepens" or "The Secret Revealed" tell you what to expect. Illustrations show you what characters look like. Decorative fonts might show a character's thoughts or feelings. Bold text might indicate when someone is shouting. These features add to the **mood and excitement** of reading.
+Stories can have such helps, too: chapter titles, a map of the made-up land or a list of the people. A chapter title may make you curious and still tell little. Some books of facts have hardly any of these helps.
 
-When you approach a new book, look at the text features first. **Skim the headings** to see what topics are covered. **Look at pictures** to get a sense of what the book is about. **Read chapter titles** to understand the structure. These features give you a preview and help you know what to expect. Using text features is a **reading strategy** that makes you more efficient and engaged. Strong readers notice and use text features to guide their reading and deepen their understanding.
+Before you read a book of facts, look at the contents, some headings and the pictures. What is in it? Then choose by what you want. For a chapter, use the **contents**. For a word, use the **index**. For a meaning, use the **glossary**. For a part of a thing, use a drawing with labels. For a place, use a map. For what came first, use a timeline, and for numbers to compare, use a chart. Look also at the year in which the book was printed, on the page with the publisher's name. Some facts change.

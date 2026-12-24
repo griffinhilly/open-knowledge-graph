@@ -1,0 +1,157 @@
+{
+ "title": "Why characters do things",
+ "intro": "Your child is learning to work out why somebody in a story does something: what they want, fear, feel or believe.",
+ "errors": {
+  "goes-by-what-is-usual": {
+   "means": "Your child may be reading with own knowledge and not with the text, which is common around seven.",
+   "next": "Ask, \"Which words tell why this one did it?\""
+  },
+  "says-what-not-why": {
+   "means": "Your child may be taking the act for the answer.",
+   "next": "Ask, \"And what did they want by it?\""
+  },
+  "believes-the-words": {
+   "means": "Your child may not have looked at what the person does.",
+   "next": "Ask, \"Do the words and the deeds fit together?\""
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may have read only a part of it.",
+   "next": "Both could be behind such an act. Ask, \"Which word in the clue decides?\""
+  },
+  "does-not-know-it-yet": {
+   "means": "This may be new to your child, or a guess.",
+   "next": "Ask, \"What will be different if it works?\""
+  }
+ },
+ "tasks": {
+  "why-did-they-do-it": {
+   "title": "Why did they do it?",
+   "about": "This checks whether your child can find in a short text why somebody does something."
+  },
+  "what-do-they-want": {
+   "title": "What do they want?",
+   "about": "This checks whether your child can name what somebody wants from what they do."
+  },
+  "one-act-three-reasons": {
+   "title": "One act, three reasons",
+   "materials": "No materials. Paper if your child likes to write.",
+   "setup": "Say what somebody does: \"{act}\"",
+   "say": "Your child finds three different reasons, as different as can be. If stuck, ask, \"What might they want or fear? What do they know that others do not?\" Some ways: {ways}. Your child chooses one and says two sentences that let a reader notice it without saying it. You guess the reason. Ask, \"Do you like this person more or less now?\"",
+   "watch": [
+    {
+     "see": "Finds reasons that change how you see the person.",
+     "means": "Your child may see that an act alone tells little.",
+     "next": "Do it with somebody from a book."
+    },
+    {
+     "see": "Gives one reason three times in other words.",
+     "means": "The first idea is strong.",
+     "next": "Ask, \"And if they were brave, not scared?\""
+    },
+    {
+     "see": "Says it is because the person is good, or bad.",
+     "means": "That is a name for the person, not a reason.",
+     "next": "Ask, \"What do they want just then?\""
+    },
+    {
+     "see": "Starts to talk about somebody real.",
+     "means": "Your child may be thinking of a true event.",
+     "next": "Listen, and do not guess at real people's reasons for practice."
+    }
+   ]
+  },
+  "pulled-both-ways": {
+   "title": "Pulled both ways",
+   "materials": "No materials.",
+   "setup": "Read this: {scene}",
+   "say": "You are one voice inside: \"{a}\" Your child is the other: \"{b}\" Each says why, and what it feels like, three times by turns. Ask, \"What do they do?\" Your child tells how it goes on and what it costs. Ask, \"Did one wish win, or was there a third way? Was it what they wanted most, or what they thought was right?\"",
+   "watch": [
+    {
+     "see": "Gives both wishes a good reason.",
+     "means": "Your child may see why it is hard.",
+     "next": "Look for such a place in a book."
+    },
+    {
+     "see": "Makes one voice silly.",
+     "means": "Your child has decided already.",
+     "next": "Swap voices."
+    },
+    {
+     "see": "Finds a third way.",
+     "means": "That is strong.",
+     "next": "Ask, \"What does it cost?\""
+    },
+    {
+     "see": "Says what is right and leaves it there.",
+     "means": "Your child knows the rule.",
+     "next": "Ask, \"And why is it hard all the same?\""
+    }
+   ],
+   "values": {
+    "give it back at once": "Give it back at once.",
+    "keep the money for the drum": "Keep the money for the drum.",
+    "go out into the world": "Go out into the world.",
+    "stay with her": "Stay with your mother.",
+    "sail home as he promised": "Sail home as you promised.",
+    "look for the one who calls": "Look for the one who calls.",
+    "tell what he knows": "Tell what you know.",
+    "not betray his friend": "Do not betray your friend."
+   }
+  },
+  "ask-them-yourself": {
+   "title": "Ask them yourself",
+   "materials": "A chair.",
+   "setup": "Choose {who} from {from}.",
+   "say": "Your child sits on the chair and is this person. Ask, \"What did you want? What were you afraid of? Why did you not tell anybody? Would you do it again?\" Your child answers as \"I.\" After an answer you may ask, \"Where does the story show that?\" Off the chair, your child says which answers stand in the story and which are made up. Swap.",
+   "watch": [
+    {
+     "see": "Answers with something from the story.",
+     "means": "Your child may be building on what the text shows.",
+     "next": "Ask the same questions of the opposite person."
+    },
+    {
+     "see": "Makes most of it up.",
+     "means": "That is good playing.",
+     "next": "Ask, \"Which one could we check?\""
+    },
+    {
+     "see": "Says, \"I am evil, that is why.\"",
+     "means": "People in cartoons talk like that.",
+     "next": "Ask, \"What did you hope to get?\""
+    },
+    {
+     "see": "Does not want to play a role.",
+     "means": "Some do not like it.",
+     "next": "Your child writes a letter from this person, or you sit on the chair."
+    }
+   ],
+   "values": {
+    "a book you are reading": "a book your child is reading"
+   }
+  }
+ },
+ "lines": {
+  "why.light": "Why does Amir leave the light on? Tap one. Then tap the check mark.",
+  "why.light.why": "The text says that Amir is not afraid, and it tells about his grandmother's eyes.",
+  "why.race": "Why did Lena stop? Tap one. Then tap the check mark.",
+  "why.race.why": "She stops when she hears her brother cry.",
+  "why.coat": "Why does Jo say that? Tap one. Then tap the check mark.",
+  "why.coat.why": "Blue lips show that Jo is cold. Pushing the coat over shows what Jo wants.",
+  "why.chess": "Why does Uncle Ed play badly? Tap one. Then tap the check mark.",
+  "why.chess.why": "He is good, and she has never won. That explains the bad moves.",
+  "why.party": "Why did Ravi stay away from the party? Tap one. Then tap the check mark.",
+  "why.party.why": "The shoes were clean, so they were not the reason. The missing gift was.",
+  "why.queen": "Why was the queen kind to the thief? Tap one. Then tap the check mark.",
+  "why.queen.why": "The text tells of her own hunger, and nothing about needing a cook.",
+  "why.quiet": "Why did Mia put her hand down? Tap one. Then tap the check mark.",
+  "why.quiet.why": "Mia knew the answer, and she looked at Tom first.",
+  "why.wall": "Why does the wall go on growing? Tap one. Then tap the check mark.",
+  "why.wall.why": "They have forgotten the quarrel. Each one waits for the other to say sorry.",
+  "why.book": "What else brings the sailor to the library? Tap one. Then tap the check mark.",
+  "why.book.why": "Somebody who only wants to get warm does not read about ships three times.",
+  "why.tooth": "Why did Bea hide the note? Tap one. Then tap the check mark.",
+  "why.tooth.why": "The text says that she is not in trouble and that she does not dare to sing.",
+  "want": "What is behind it? Tap one. Then tap the check mark.",
+  "want.why": "Ask what would be different for them if it worked. This is what they want."
+ }
+}

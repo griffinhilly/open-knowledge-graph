@@ -1,0 +1,177 @@
+{
+ "title": "Writing complete sentences",
+ "intro": "Your child is learning that a complete sentence tells who or what and what they do or are, and that it can stand alone.",
+ "errors": {
+  "piece-looks-complete": {
+   "means": "A capital, a period and a verb may make it look done to your child.",
+   "next": "Say it to somebody and stop. Ask, \"Do they wait for more?\""
+  },
+  "short-means-not-complete": {
+   "means": "Your child may go by length, or miss the hidden \"you.\"",
+   "next": "Ask, \"Could you say just that and be understood?\""
+  },
+  "long-means-too-much": {
+   "means": "Your child may be stopping at the comma.",
+   "next": "Ask, \"Could each part stand alone, just as it is?\""
+  },
+  "misses-the-seam": {
+   "means": "Your child may be reading on without a stop.",
+   "next": "Read it aloud and ask, \"Where does the first thought end?\""
+  },
+  "adds-but-does-not-complete": {
+   "means": "Your child may think that more words complete it.",
+   "next": "Ask, \"And? What about it?\""
+  },
+  "spoils-another-part": {
+   "means": "Your child may be guessing.",
+   "next": "Read it aloud and ask, \"Does it make sense?\""
+  },
+  "wrong-group": {
+   "means": "The groups may not be clear to your child yet, or it was a guess.",
+   "next": "Say it aloud and stop. Ask, \"Is it done, does it wait, or are there two?\""
+  }
+ },
+ "tasks": {
+  "done-waiting-or-two": {
+   "title": "Done, waiting or two?",
+   "about": "This checks whether your child can tell a complete sentence from a piece and from two that ran together."
+  },
+  "which-one-completes-it": {
+   "title": "Which one completes it?",
+   "about": "This checks whether your child can choose the change that makes a piece complete."
+  },
+  "and-what-about-it": {
+   "title": "And what about it?",
+   "materials": "Paper and a pencil.",
+   "setup": "Say this to your child, stop, and look as if you wait: \"{piece}\"",
+   "say": "Ask, \"Are you done? What do you want to ask me?\" A good question here: \"{q}\" Your child writes two different complete sentences from it. Two ways: {ways} Read each aloud, stop and ask, \"Does anybody still wait?\" Then your child says a piece to you, and you ask.",
+   "watch": [
+    {
+     "see": "Asks for what is missing, then puts it in.",
+     "means": "Your child may hear when a sentence is not done.",
+     "next": "Your child looks for a waiting piece in their own writing."
+    },
+    {
+     "see": "Adds words and it is still a piece.",
+     "means": "Longer may feel more complete to your child.",
+     "next": "Say it aloud, stop and ask, \"Do I still wait?\""
+    },
+    {
+     "see": "Takes the first word away, such as \"when.\"",
+     "means": "This is clever, and right.",
+     "next": "Ask, \"Does it still say the same?\""
+    },
+    {
+     "see": "Makes something silly.",
+     "means": "That is fine if it is complete.",
+     "next": "Write it down."
+    }
+   ],
+   "values": {
+    "what about it?": "What about it?",
+    "what happens then?": "What happens then?",
+    "who did?": "Who did?",
+    "what came of it?": "What came of it?"
+   }
+  },
+  "let-it-grow": {
+   "title": "Let it grow",
+   "materials": "Paper and a pencil, or strips of paper.",
+   "setup": "Write in the middle of the page: \"{start}\"",
+   "say": "Take turns. Each turn answers one question and adds it to the sentence. Begin with \"{more}\" Write the whole new sentence each time, read it aloud and ask, \"Is it still one complete sentence?\" Go on until it is too full, then cut it into two complete ones. Ask, \"Which size did you like best? What would you leave out?\"",
+   "watch": [
+    {
+     "see": "Adds new words, and it stays one sentence.",
+     "means": "Your child may be keeping the center in mind.",
+     "next": "Move one part to the front and ask, \"How does it sound?\""
+    },
+    {
+     "see": "Joins more and more sentences with \"and.\"",
+     "means": "This is a chain.",
+     "next": "Ask, \"Where could a period go?\""
+    },
+    {
+     "see": "Loses the start.",
+     "means": "This is a lot to hold at once.",
+     "next": "Underline who it is and what they do in color."
+    },
+    {
+     "see": "Writes little and says much.",
+     "means": "The writing itself may be the hard part.",
+     "next": "You write, and your child decides where it goes."
+    }
+   ],
+   "values": {
+    "when?": "When?",
+    "where?": "Where?",
+    "what kind of?": "What kind of?",
+    "why?": "Why?"
+   }
+  },
+  "pieces-on-purpose": {
+   "title": "Pieces on purpose",
+   "materials": "No materials, or a page of a story, an ad or a package.",
+   "setup": "Show or say this: \"{piece}\" It stands {where}.",
+   "say": "Ask, \"Is it a complete sentence? Does it work there? Why?\" One view: {view} Your child makes a complete one out of it. Ask, \"Which is better in that place?\" Then hunt in the house for three more pieces that work. Ask, \"Who reads this, and what do they know already?\"",
+   "watch": [
+    {
+     "see": "Says that it depends on the place and the reader.",
+     "means": "Your child may see that rules have a purpose.",
+     "next": "Your child writes one thing twice, for a friend and for a stranger."
+    },
+    {
+     "see": "Calls every piece a mistake.",
+     "means": "Your child may have learned it that way for school.",
+     "next": "Ask, \"Would you write a whole sentence on that sign?\""
+    },
+    {
+     "see": "Thinks that pieces are fine everywhere.",
+     "means": "They are common around us.",
+     "next": "Read one to somebody who does not know what it is about."
+    },
+    {
+     "see": "Finds a good one in a book.",
+     "means": "That takes a reader's eye.",
+     "next": "Ask, \"What would be lost if it were complete?\""
+    }
+   ],
+   "values": {
+    "as an answer to: Why were you not here?": "as an answer to \"Why were you not here?\"",
+    "good there: short, and you see the bench; in a letter you would write: The paint on the bench is wet.": "It is good there, since it is short and you see the bench. In a letter you would write, \"The paint on the bench is wet.\"",
+    "good there: it makes you hold your breath; a writer chose it": "It is good there. It makes you hold your breath, and a writer chose it.",
+    "good in talk: the question holds the other half; in a note to school you would write: I was not there because I was ill.": "It is good in talk, since the question holds the other half. In a note to school you would write, \"I was not there because I was ill.\"",
+    "good there: they know who writes; a stranger would ask who": "It is good there, since they know who writes. A stranger would ask who."
+   }
+  }
+ },
+ "lines": {
+  "kind": "What is it? Tap one. Then tap the check mark.",
+  "kind.w": "It tells who or what, and what they do or are. It can stand alone.",
+  "kind.cmd": "An order is complete. Everybody knows that \"you\" is meant.",
+  "kind.dep": "The first part leans on the second one. Together they are complete.",
+  "kind.p": "Something is missing: who does it, or what they do or are.",
+  "kind.lean": "A word such as because, when, if or after makes you wait for the rest.",
+  "kind.which": "It only says which one is meant. What about it?",
+  "kind.r": "Each half could stand alone. Put a period between them, or a comma and a joining word.",
+  "mend.rain": "This is only a piece. Which one is a complete sentence? Tap one. Then tap the check mark.",
+  "mend.rain.why": "Now we know what came of the rain.",
+  "mend.bell": "This is only a piece. Which one is a complete sentence? Tap one. Then tap the check mark.",
+  "mend.bell.why": "Taking \"when\" away completes it too, since nothing is left to wait for.",
+  "mend.dog": "This is only a piece. Which one is a complete sentence? Tap one. Then tap the check mark.",
+  "mend.dog.why": "Now it says something about that dog.",
+  "mend.park": "This is only a piece. Which one is a complete sentence? Tap one. Then tap the check mark.",
+  "mend.park.why": "Now we know who is running, and \"is\" belongs to \"running.\"",
+  "mend.two": "This is only a piece. Which one is a complete sentence? Tap one. Then tap the check mark.",
+  "mend.two.why": "Now we know what they did.",
+  "mend.box": "This is only a piece. Which one is a complete sentence? Tap one. Then tap the check mark.",
+  "mend.box.why": "\"It is\" makes it whole. The long choice still tells only where.",
+  "mend.glove": "This is only a piece. Which one is a complete sentence? Tap one. Then tap the check mark.",
+  "mend.glove.why": "Now we know what to do.",
+  "mend.night": "This is only a piece. Which one is a complete sentence? Tap one. Then tap the check mark.",
+  "mend.night.why": "\"Was\" tells what the night was like.",
+  "mend.baby": "This is only a piece. Which one is a complete sentence? Tap one. Then tap the check mark.",
+  "mend.baby.why": "Without \"after,\" nobody waits for more.",
+  "mend.ate": "This is only a piece. Which one is a complete sentence? Tap one. Then tap the check mark.",
+  "mend.ate.why": "A question can be complete, too."
+ }
+}

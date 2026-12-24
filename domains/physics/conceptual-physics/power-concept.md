@@ -23,7 +23,7 @@ status: validated
 Power is the rate at which work is done or energy is transferred. The formula is P = W/t, where P is power (in watts), W is work (in joules), and t is time (in seconds). One watt equals one joule per second. Two machines can do the same amount of work, but the one that does it faster has more power. Power tells you how quickly energy is being used or delivered.
 
 ## How It's Best Learned
-Time two people carrying the same load up a flight of stairs and compare their power output. Calculate the power of household appliances from their wattage ratings. Discuss why a sports car and an economy car can both climb the same hill, but the sports car does it faster — it has more power.
+Time two people as they walk up the same flight of stairs one after the other, with no load, no race and a hand on the rail. Compare their power output: weight times height, divided by time. Anybody with a heart or lung problem works from ready numbers. If you feel dizzy or your chest hurts, stop and tell a grown-up at once. Calculate the power of household appliances from their wattage ratings. Discuss why a sports car and an economy car can both climb the same hill, but the sports car does it faster — it has more power.
 
 ## Common Misconceptions
 - More power always means more total work. (Power is about how fast work is done. A low-power motor running for a long time can do the same total work as a high-power motor running briefly.)
@@ -52,7 +52,7 @@ Time two people carrying the same load up a flight of stairs and compare their p
 ```
 
 ## Explainer
-Imagine two basketball players each need to carry a 50 kg bag of equipment up a flight of stairs. Player A sprints up in 10 seconds. Player B walks up in 30 seconds. They both do the same amount of work (same weight, same height), but Player A did it three times faster. In physics, we say Player A has three times the **power** of Player B.
+Imagine two electric hoists that each lift a 50 kg bag of equipment to the next floor. Hoist A does it in 10 seconds. Hoist B needs 30 seconds. They both do the same amount of work (same weight, same height), but Hoist A did it three times faster. In physics, we say Hoist A has three times the **power** of Hoist B.
 
 **Power** is the rate of doing work, defined by the formula **P = W/t** (work divided by time). Its unit is the **watt** (W), named after James Watt, the engineer who improved the steam engine. One watt equals one joule of work done per second. A 100-watt light bulb converts 100 joules of electrical energy into light and heat every second. A human climbing stairs might produce about 200-400 watts of mechanical power.
 

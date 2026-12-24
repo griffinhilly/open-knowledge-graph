@@ -1,0 +1,704 @@
+{
+ "topic": "multi-digit-multiplication",
+ "understand": {
+  "split": "both numbers can be cut into tens and ones",
+  "four": "every part of one number meets every part of the other: two by two digits give four pieces",
+  "place": "the 2 in 24 is worth 20, so its row is ten times as much",
+  "rows": "the short written way joins the four pieces into two rows",
+  "check": "a rough answer first shows a lost zero at once"
+ },
+ "can": {
+  "which-piece-is-missing": {
+   "claim": "recognize",
+   "does": "sees all four pieces of a product"
+  },
+  "can-that-be-right": {
+   "claim": "explain",
+   "does": "tests a result by a rough answer"
+  },
+  "two-digits-by-two-digits": {
+   "claim": "produce",
+   "does": "multiplies two numbers of two digits"
+  },
+  "cut-the-rectangle": {
+   "claim": "explain",
+   "does": "draws the pieces and finds each in the written work"
+  },
+  "what-did-they-lose": {
+   "claim": "explain",
+   "does": "finds what went wrong in worked work"
+  },
+  "too-many-to-count": {
+   "claim": "transfer",
+   "does": "finds a large number with one multiplication"
+  }
+ },
+ "errors": {
+  "takes-the-whole-number": {
+   "looks": "uses the whole number instead of one part",
+   "suggests": "may not see that the number was cut",
+   "next": "point at the side of the piece: how long is just this part?"
+  },
+  "forgets-the-place": {
+   "looks": "takes the 2 of 24 for 2, not for 20",
+   "suggests": "may read each digit as ones",
+   "next": "ask: what is this digit worth here?"
+  },
+  "adds-instead": {
+   "looks": "adds the two numbers",
+   "suggests": "may be a slip in reading the sign",
+   "next": "say it aloud: so many rows of so many"
+  },
+  "takes-it-as-good": {
+   "looks": "accepts a result of the wrong size",
+   "suggests": "may not check the size",
+   "next": "round both numbers and multiply in your head"
+  },
+  "wrong-direction": {
+   "looks": "mixes up too small and too large",
+   "suggests": "may be a slip",
+   "next": "say your rough answer first, then compare"
+  },
+  "does-not-trust-it": {
+   "looks": "calls a result of the right size wrong",
+   "suggests": "may have rounded too far",
+   "next": "round one number up and the other down"
+  },
+  "multiplies-one-part-only": {
+   "looks": "multiplies one part and leaves another out",
+   "suggests": "may lose a piece of the rectangle",
+   "next": "draw the rectangle, cut it into tens and ones, name all four pieces"
+  },
+  "one-group-off": {
+   "looks": "is one group too many or too few",
+   "suggests": "may be a slip in a fact",
+   "next": "work out the same product in another order"
+  },
+  "already-there": {
+   "looks": "picks one that is there already",
+   "suggests": "may not have checked the list",
+   "next": "cross out what you have"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-piece-is-missing",
+   "can": "which-piece-is-missing",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "askAbout",
+   "params": {
+    "ask": "piece",
+    "items": [
+     {
+      "id": "p36x24",
+      "show": "36 × 24 is cut into four pieces: tens and ones on both sides. Three of them are 30 × 20, 30 × 4, 6 × 4.",
+      "a": "6 × 20",
+      "no": {
+       "6 × 2": "forgets-the-place",
+       "6 × 24": "takes-the-whole-number"
+      }
+     },
+     {
+      "id": "p47x32",
+      "show": "47 × 32 is cut into four pieces: tens and ones on both sides. Three of them are 40 × 2, 7 × 30, 7 × 2.",
+      "a": "40 × 30",
+      "no": {
+       "4 × 3": "forgets-the-place",
+       "7 × 30": "already-there"
+      }
+     },
+     {
+      "id": "p28x53",
+      "show": "28 × 53 is cut into four pieces: tens and ones on both sides. Three of them are 20 × 50, 20 × 3, 8 × 50.",
+      "a": "8 × 3",
+      "no": {
+       "20 × 3": "already-there",
+       "8 × 53": "takes-the-whole-number"
+      }
+     },
+     {
+      "id": "p64x27",
+      "show": "64 × 27 is cut into four pieces: tens and ones on both sides. Three of them are 60 × 20, 4 × 20, 4 × 7.",
+      "a": "60 × 7",
+      "no": {
+       "6 × 7": "forgets-the-place",
+       "64 × 7": "takes-the-whole-number"
+      }
+     },
+     {
+      "id": "p35x42",
+      "show": "35 × 42 is cut into four pieces: tens and ones on both sides. Three of them are 30 × 40, 30 × 2, 5 × 2.",
+      "a": "5 × 40",
+      "no": {
+       "5 × 4": "forgets-the-place",
+       "5 × 42": "takes-the-whole-number"
+      }
+     },
+     {
+      "id": "p73x26",
+      "show": "73 × 26 is cut into four pieces: tens and ones on both sides. Three of them are 70 × 20, 3 × 20, 3 × 6.",
+      "a": "70 × 6",
+      "no": {
+       "7 × 6": "forgets-the-place",
+       "3 × 20": "already-there"
+      }
+     },
+     {
+      "id": "p58x34",
+      "show": "58 × 34 is cut into four pieces: tens and ones on both sides. Three of them are 50 × 4, 8 × 30, 8 × 4.",
+      "a": "50 × 30",
+      "no": {
+       "5 × 3": "forgets-the-place",
+       "8 × 30": "already-there"
+      }
+     },
+     {
+      "id": "p49x62",
+      "show": "49 × 62 is cut into four pieces: tens and ones on both sides. Three of them are 40 × 60, 40 × 2, 9 × 60.",
+      "a": "9 × 2",
+      "no": {
+       "40 × 2": "already-there",
+       "9 × 62": "takes-the-whole-number"
+      }
+     },
+     {
+      "id": "p86x23",
+      "show": "86 × 23 is cut into four pieces: tens and ones on both sides. Three of them are 80 × 20, 80 × 3, 6 × 3.",
+      "a": "6 × 20",
+      "no": {
+       "6 × 2": "forgets-the-place",
+       "6 × 23": "takes-the-whole-number"
+      }
+     },
+     {
+      "id": "p25x74",
+      "show": "25 × 74 is cut into four pieces: tens and ones on both sides. Three of them are 20 × 70, 5 × 70, 5 × 4.",
+      "a": "20 × 4",
+      "no": {
+       "25 × 4": "takes-the-whole-number",
+       "5 × 70": "already-there"
+      }
+     },
+     {
+      "id": "p67x45",
+      "show": "67 × 45 is cut into four pieces: tens and ones on both sides. Three of them are 60 × 40, 60 × 5, 7 × 40.",
+      "a": "7 × 5",
+      "no": {
+       "7 × 40": "already-there",
+       "7 × 45": "takes-the-whole-number"
+      }
+     },
+     {
+      "id": "p94x38",
+      "show": "94 × 38 is cut into four pieces: tens and ones on both sides. Three of them are 90 × 8, 4 × 30, 4 × 8.",
+      "a": "90 × 30",
+      "no": {
+       "9 × 3": "forgets-the-place",
+       "4 × 30": "already-there"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "can-that-be-right",
+   "can": "can-that-be-right",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "size",
+    "groups": {
+     "ok": "the size is right",
+     "lo": "far too small",
+     "hi": "far too large"
+    },
+    "items": [
+     {
+      "t": "39 × 21 = 819",
+      "g": "ok",
+      "e": {
+       "lo": "does-not-trust-it",
+       "hi": "does-not-trust-it"
+      },
+      "w": "w0"
+     },
+     {
+      "t": "52 × 31 = 1612",
+      "g": "ok",
+      "e": {
+       "lo": "does-not-trust-it",
+       "hi": "does-not-trust-it"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "18 × 42 = 756",
+      "g": "ok",
+      "e": {
+       "lo": "does-not-trust-it",
+       "hi": "does-not-trust-it"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "27 × 33 = 891",
+      "g": "ok",
+      "e": {
+       "lo": "does-not-trust-it",
+       "hi": "does-not-trust-it"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "61 × 19 = 1159",
+      "g": "ok",
+      "e": {
+       "lo": "does-not-trust-it",
+       "hi": "does-not-trust-it"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "45 × 22 = 990",
+      "g": "ok",
+      "e": {
+       "lo": "does-not-trust-it",
+       "hi": "does-not-trust-it"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "74 × 12 = 888",
+      "g": "ok",
+      "e": {
+       "lo": "does-not-trust-it",
+       "hi": "does-not-trust-it"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "83 × 25 = 2075",
+      "g": "ok",
+      "e": {
+       "lo": "does-not-trust-it",
+       "hi": "does-not-trust-it"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "48 × 21 = 144",
+      "g": "lo",
+      "e": {
+       "ok": "takes-it-as-good",
+       "hi": "wrong-direction"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "32 × 29 = 352",
+      "g": "lo",
+      "e": {
+       "ok": "takes-it-as-good",
+       "hi": "wrong-direction"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "57 × 41 = 285",
+      "g": "lo",
+      "e": {
+       "ok": "takes-it-as-good",
+       "hi": "wrong-direction"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "23 × 38 = 253",
+      "g": "lo",
+      "e": {
+       "ok": "takes-it-as-good",
+       "hi": "wrong-direction"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "66 × 15 = 396",
+      "g": "lo",
+      "e": {
+       "ok": "takes-it-as-good",
+       "hi": "wrong-direction"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "71 × 32 = 355",
+      "g": "lo",
+      "e": {
+       "ok": "takes-it-as-good",
+       "hi": "wrong-direction"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "84 × 23 = 420",
+      "g": "lo",
+      "e": {
+       "ok": "takes-it-as-good",
+       "hi": "wrong-direction"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "92 × 51 = 552",
+      "g": "lo",
+      "e": {
+       "ok": "takes-it-as-good",
+       "hi": "wrong-direction"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "19 × 31 = 5890",
+      "g": "hi",
+      "e": {
+       "ok": "takes-it-as-good",
+       "lo": "wrong-direction"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "26 × 12 = 3120",
+      "g": "hi",
+      "e": {
+       "ok": "takes-it-as-good",
+       "lo": "wrong-direction"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "14 × 22 = 3080",
+      "g": "hi",
+      "e": {
+       "ok": "takes-it-as-good",
+       "lo": "wrong-direction"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "31 × 28 = 8680",
+      "g": "hi",
+      "e": {
+       "ok": "takes-it-as-good",
+       "lo": "wrong-direction"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "43 × 11 = 4730",
+      "g": "hi",
+      "e": {
+       "ok": "takes-it-as-good",
+       "lo": "wrong-direction"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "21 × 17 = 3570",
+      "g": "hi",
+      "e": {
+       "ok": "takes-it-as-good",
+       "lo": "wrong-direction"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "12 × 34 = 4080",
+      "g": "hi",
+      "e": {
+       "ok": "takes-it-as-good",
+       "lo": "wrong-direction"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "29 × 24 = 6960",
+      "g": "hi",
+      "e": {
+       "ok": "takes-it-as-good",
+       "lo": "wrong-direction"
+      },
+      "w": "w23"
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "two-digits-by-two-digits",
+   "can": "two-digits-by-two-digits",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "calc",
+   "params": {
+    "op": "×",
+    "a": [
+     13,
+     39
+    ],
+    "b": [
+     12,
+     29
+    ],
+    "max": 1200
+   },
+   "items": 6
+  },
+  {
+   "id": "cut-the-rectangle",
+   "can": "cut-the-rectangle",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "23",
+      "b": "14",
+      "p": "200, 80, 30 and 12",
+      "r": "92 and 230",
+      "t": "322"
+     },
+     {
+      "a": "36",
+      "b": "24",
+      "p": "600, 120, 120 and 24",
+      "r": "144 and 720",
+      "t": "864"
+     },
+     {
+      "a": "42",
+      "b": "35",
+      "p": "1200, 200, 60 and 10",
+      "r": "210 and 1260",
+      "t": "1470"
+     },
+     {
+      "a": "57",
+      "b": "13",
+      "p": "500, 150, 70 and 21",
+      "r": "171 and 570",
+      "t": "741"
+     }
+    ]
+   },
+   "materials": "paper and pencil | colored pencils",
+   "setup": "your child draws a rectangle, writes {a} along the top and {b} down the side",
+   "ask": "say: cut it both ways into tens and ones and write into each piece how much it holds | answer: {p}, together {t} | then your child works it out the short way, in two rows | answer: {r} | ask: which pieces of the drawing hide in each row? color them",
+   "watch": [
+    {
+     "see": "finds two pieces in each row",
+     "means": "may see why the short way works",
+     "next": "ask: why does the second row end in 0?"
+    },
+    {
+     "see": "writes only two pieces",
+     "means": "may multiply tens by tens and ones by ones, and stop",
+     "next": "point at an empty piece: who counts these?"
+    },
+    {
+     "see": "the second row is ten times too small",
+     "means": "may read the tens digit as ones",
+     "next": "point at that strip: how tall is it?"
+    },
+    {
+     "see": "draws it far out of scale",
+     "means": "a sketch is enough",
+     "next": "go on; the numbers count"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "what-did-they-lose",
+   "can": "what-did-they-lose",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "34 × 26 = 204 + 68 = 272",
+      "a": "not right: the 2 in 26 is 20, so the second row is 680; 204 + 680 = 884"
+     },
+     {
+      "w": "45 × 32 = 1200 + 10 = 1210",
+      "a": "not right: only 40 × 30 and 5 × 2; also 40 × 2 = 80 and 5 × 30 = 150, so 1440"
+     },
+     {
+      "w": "27 × 18 = 270 + 216 = 486",
+      "a": "right: 10 times 27 and 8 times 27; the order of the rows does not matter"
+     },
+     {
+      "w": "19 × 23 = 20 × 23 − 23 = 437",
+      "a": "right, and clever: 20 times 23 is 460, one 23 too many"
+     },
+     {
+      "w": "38 × 14 = 122 + 380 = 502",
+      "a": "not right: 4 × 38 is 152, a carried 3 was lost; 152 + 380 = 532"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write: {w}",
+   "ask": "say: somebody worked this out | ask before any work: is the size about right? | then: is it right? if not, what was lost? | answer: {a}",
+   "watch": [
+    {
+     "see": "starts with a rough answer",
+     "means": "has a check that costs little",
+     "next": "ask your child to hide a slip for you"
+    },
+    {
+     "see": "works it out anew and compares",
+     "means": "sure, but it does not show the slip",
+     "next": "ask: where do the two ways part?"
+    },
+    {
+     "see": "calls an unusual right way wrong",
+     "means": "may know one way only",
+     "next": "draw the rectangle for it"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "too-many-to-count",
+   "can": "too-many-to-count",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "letters on one page of a book",
+      "o": "the letters in one full line",
+      "m": "the lines on the page",
+      "e": "lines differ, so it is a good guess, not an exact number"
+     },
+     {
+      "t": "small squares on a sheet of squared paper",
+      "o": "the squares in one row",
+      "m": "the rows",
+      "e": "here it is exact if the rows are full"
+     },
+     {
+      "t": "words on one page of a book",
+      "o": "the words in one full line",
+      "m": "the lines on the page",
+      "e": "lines differ, so it is a good guess, not an exact number"
+     }
+    ]
+   },
+   "materials": "a book or a sheet of squared paper | paper and pencil",
+   "setup": "choose the page together",
+   "ask": "ask: how many {t} are there? guess first | then: what do you have to count to find out? | one way: {o}, times {m} | your child counts these two and multiplies | ask: is that exact? | answer: {e}",
+   "watch": [
+    {
+     "see": "picks a line that is typical",
+     "means": "thinks about how good the number is",
+     "next": "ask: what if we took the shortest line?"
+    },
+    {
+     "see": "starts to count them all",
+     "means": "may not see the rows yet",
+     "next": "cover all but one line"
+    },
+    {
+     "see": "the result is ten times off the rough guess",
+     "means": "a place was lost, or the guess was wild",
+     "next": "round both numbers and try in the head"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "one digit times two digits": "distributive-property-intro",
+  "tens times tens": "multiples-of-ten"
+ },
+ "sources": [
+  "https://tasks.illustrativemathematics.org/content-standards/tasks/1812",
+  "https://tasks.illustrativemathematics.org/content-standards/tasks/1988"
+ ],
+ "lines": {
+  "piece.p36x24": "Which piece is missing?",
+  "piece.p36x24.why": "36 is 30 + 6 and 24 is 20 + 4; every part meets every part, so 6 × 20 = 120 belongs to it",
+  "piece.p47x32": "Which piece is missing?",
+  "piece.p47x32.why": "47 is 40 + 7 and 32 is 30 + 2; every part meets every part, so 40 × 30 = 1200 belongs to it",
+  "piece.p28x53": "Which piece is missing?",
+  "piece.p28x53.why": "28 is 20 + 8 and 53 is 50 + 3; every part meets every part, so 8 × 3 = 24 belongs to it",
+  "piece.p64x27": "Which piece is missing?",
+  "piece.p64x27.why": "64 is 60 + 4 and 27 is 20 + 7; every part meets every part, so 60 × 7 = 420 belongs to it",
+  "piece.p35x42": "Which piece is missing?",
+  "piece.p35x42.why": "35 is 30 + 5 and 42 is 40 + 2; every part meets every part, so 5 × 40 = 200 belongs to it",
+  "piece.p73x26": "Which piece is missing?",
+  "piece.p73x26.why": "73 is 70 + 3 and 26 is 20 + 6; every part meets every part, so 70 × 6 = 420 belongs to it",
+  "piece.p58x34": "Which piece is missing?",
+  "piece.p58x34.why": "58 is 50 + 8 and 34 is 30 + 4; every part meets every part, so 50 × 30 = 1500 belongs to it",
+  "piece.p49x62": "Which piece is missing?",
+  "piece.p49x62.why": "49 is 40 + 9 and 62 is 60 + 2; every part meets every part, so 9 × 2 = 18 belongs to it",
+  "piece.p86x23": "Which piece is missing?",
+  "piece.p86x23.why": "86 is 80 + 6 and 23 is 20 + 3; every part meets every part, so 6 × 20 = 120 belongs to it",
+  "piece.p25x74": "Which piece is missing?",
+  "piece.p25x74.why": "25 is 20 + 5 and 74 is 70 + 4; every part meets every part, so 20 × 4 = 80 belongs to it",
+  "piece.p67x45": "Which piece is missing?",
+  "piece.p67x45.why": "67 is 60 + 7 and 45 is 40 + 5; every part meets every part, so 7 × 5 = 35 belongs to it",
+  "piece.p94x38": "Which piece is missing?",
+  "piece.p94x38.why": "94 is 90 + 4 and 38 is 30 + 8; every part meets every part, so 90 × 30 = 2700 belongs to it",
+  "size": "Do not work it out. Can this be right?",
+  "size.ok": "the rough answer is close to it",
+  "size.lo": "the rough answer is much larger",
+  "size.hi": "the rough answer is much smaller",
+  "size.w0": "about 40 × 20 = 800; that fits",
+  "size.w1": "about 50 × 30 = 1500; that fits",
+  "size.w2": "about 20 × 40 = 800; that fits",
+  "size.w3": "about 30 × 30 = 900; that fits",
+  "size.w4": "about 60 × 20 = 1200; that fits",
+  "size.w5": "about 50 × 20 = 1000; that fits",
+  "size.w6": "about 70 × 10 = 700; that fits",
+  "size.w7": "about 80 × 30 = 2400; that fits",
+  "size.w8": "about 50 × 20 = 1000; 144 is far less; the 2 in 21 was taken for 2, not for 20",
+  "size.w9": "about 30 × 30 = 900; 352 is far less; the 2 in 29 was taken for 2, not for 20",
+  "size.w10": "about 60 × 40 = 2400; 285 is far less; the 4 in 41 was taken for 4, not for 40",
+  "size.w11": "about 20 × 40 = 800; 253 is far less; the 3 in 38 was taken for 3, not for 30",
+  "size.w12": "about 70 × 20 = 1400; 396 is far less; the 1 in 15 was taken for 1, not for 10",
+  "size.w13": "about 70 × 30 = 2100; 355 is far less; the 3 in 32 was taken for 3, not for 30",
+  "size.w14": "about 80 × 20 = 1600; 420 is far less; the 2 in 23 was taken for 2, not for 20",
+  "size.w15": "about 90 × 50 = 4500; 552 is far less; the 5 in 51 was taken for 5, not for 50",
+  "size.w16": "about 20 × 30 = 600; 5890 is about ten times too much",
+  "size.w17": "about 30 × 10 = 300; 3120 is about ten times too much",
+  "size.w18": "about 10 × 20 = 200; 3080 is about ten times too much",
+  "size.w19": "about 30 × 30 = 900; 8680 is about ten times too much",
+  "size.w20": "about 40 × 10 = 400; 4730 is about ten times too much",
+  "size.w21": "about 20 × 20 = 400; 3570 is about ten times too much",
+  "size.w22": "about 10 × 30 = 300; 4080 is about ten times too much",
+  "size.w23": "about 30 × 20 = 600; 6960 is about ten times too much"
+ }
+}

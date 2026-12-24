@@ -24,7 +24,7 @@ status: validated
 An object moving in a circle is constantly changing direction, which means it is always accelerating — even if its speed stays the same. This acceleration always points toward the center of the circle and is called centripetal acceleration. A centripetal force (like gravity, tension, or friction) must continuously pull the object inward; otherwise, the object would fly off in a straight line due to its inertia.
 
 ## How It's Best Learned
-Swing a ball on a string in a circle and feel the tension pulling inward. Let go and watch the ball fly off in a straight line (tangent to the circle). Discuss how a car turning a corner uses friction as the centripetal force, and what happens on ice when friction is not available.
+Roll a marble or small ball around the inside of a paper plate that has a piece of the rim cut out: at the gap it goes straight on, along the tangent. To feel the inward pull, swing a soft foam ball on a short string slowly near the floor, with nobody within the length of the string plus two big steps, and do not let it go. Never use a hard or heavy ball, and never swing it overhead. A marble is a choking risk for a child under 3: count it back. Discuss how a car turning a corner uses friction as the centripetal force, and what happens on ice when friction is not available.
 
 ## Common Misconceptions
 - There is an outward "centrifugal force" pushing you away from the center. (What you feel is your body's inertia trying to continue in a straight line. The only real force is centripetal, directed inward.)
@@ -53,7 +53,7 @@ Swing a ball on a string in a circle and feel the tension pulling inward. Let go
 ```
 
 ## Explainer
-Picture a basketball on a string. You spin it around your head in a smooth circle. It feels like the ball is trying to pull away from you, but what is really happening is more interesting. The ball's inertia makes it "want" to travel in a straight line. Your hand, through the string, is constantly pulling it inward, bending its straight-line path into a circle. That inward pull is the **centripetal force**.
+Picture a soft foam ball on a short string. You swing it slowly near the floor in a smooth circle. It feels like the ball is trying to pull away from you, but what is really happening is more interesting. The ball's inertia makes it "want" to travel in a straight line. Your hand, through the string, is constantly pulling it inward, bending its straight-line path into a circle. That inward pull is the **centripetal force**.
 
 The word "centripetal" means "center-seeking." **Centripetal acceleration** always points toward the center of the circle, perpendicular to the object's velocity at any moment. Even if the object's speed never changes, its direction changes continuously, and any change in direction counts as acceleration. This is one of the most important insights about circular motion: constant speed does not mean zero acceleration.
 

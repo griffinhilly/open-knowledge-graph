@@ -1,0 +1,626 @@
+{
+ "topic": "relating-fractions-and-decimals",
+ "understand": {
+  "one": "a fraction and a decimal can be two names for one number",
+  "places": "the first place after the point counts tenths, the second hundredths",
+  "way": "make the bottom number 10 or 100, then write it as a decimal: 1/4 is 25/100",
+  "digits": "the digits of a fraction do not move over: 1/4 is not 0.14 and 1/5 is not 0.5",
+  "third": "thirds do not fit into 10 or 100 equal parts: 1/3 is a little more than 0.33"
+ },
+ "can": {
+  "write-it-with-a-point": {
+   "claim": "recognize",
+   "does": "finds the decimal for a fraction"
+  },
+  "which-is-more": {
+   "claim": "recognize",
+   "does": "compares a fraction with a decimal"
+  },
+  "color-the-hundred": {
+   "claim": "explain",
+   "does": "shows on a square of 100 why a fraction has a short decimal or not"
+  },
+  "the-scale-says": {
+   "claim": "transfer",
+   "does": "uses both ways of writing for one amount"
+  }
+ },
+ "errors": {
+  "bottom-after-the-point": {
+   "looks": "puts the bottom number behind the point: 1/5 as 0.5",
+   "suggests": "may think that 0.5 means a fifth",
+   "next": "say it aloud: 0.5 is 5 tenths; how much is that?"
+  },
+  "one-place-off": {
+   "looks": "is ten or a hundred times too large or too small",
+   "suggests": "may mix up tenths and hundredths",
+   "next": "say the number aloud with its place: tenths, hundredths"
+  },
+  "digits-into-a-decimal": {
+   "looks": "writes the numbers of the fraction behind the point: 1/4 as 0.14",
+   "suggests": "may take the point for a kind of bar",
+   "next": "say it aloud: 0.14 is 14 hundredths; is that a fourth?"
+  },
+  "compares-the-wrong-way": {
+   "looks": "takes the smaller one for the larger",
+   "suggests": "may look at one digit only",
+   "next": "write both with the same number of places"
+  },
+  "misses-equal-ones": {
+   "looks": "calls two equal numbers different",
+   "suggests": "may go by the look of the numbers",
+   "next": "write both with hundredths"
+  },
+  "longer-is-larger": {
+   "looks": "takes the decimal with more digits for the larger one",
+   "suggests": "may read the part after the point as a whole number",
+   "next": "write both with the same number of places: 0.35 and 0.40"
+  },
+  "calls-near-ones-equal": {
+   "looks": "calls two different numbers equal",
+   "suggests": "may go by a digit that both share, or take close for equal",
+   "next": "write both with hundredths"
+  },
+  "shorter-is-larger": {
+   "looks": "takes the decimal with fewer digits for the larger one",
+   "suggests": "may think that tenths always beat hundredths",
+   "next": "compare the tenths first, then the hundredths"
+  }
+ },
+ "tasks": [
+  {
+   "id": "write-it-with-a-point",
+   "can": "write-it-with-a-point",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "askAbout",
+   "params": {
+    "ask": "point",
+    "items": [
+     {
+      "id": "f1",
+      "show": "1/2",
+      "a": "0.5",
+      "no": {
+       "0.12": "digits-into-a-decimal",
+       "0.2": "bottom-after-the-point"
+      }
+     },
+     {
+      "id": "f2",
+      "show": "1/4",
+      "a": "0.25",
+      "no": {
+       "0.14": "digits-into-a-decimal",
+       "0.4": "bottom-after-the-point"
+      }
+     },
+     {
+      "id": "f3",
+      "show": "3/4",
+      "a": "0.75",
+      "no": {
+       "0.34": "digits-into-a-decimal",
+       "7.5": "one-place-off"
+      }
+     },
+     {
+      "id": "f4",
+      "show": "1/5",
+      "a": "0.2",
+      "no": {
+       "0.15": "digits-into-a-decimal",
+       "0.5": "bottom-after-the-point"
+      }
+     },
+     {
+      "id": "f5",
+      "show": "2/5",
+      "a": "0.4",
+      "no": {
+       "0.25": "digits-into-a-decimal",
+       "0.5": "bottom-after-the-point"
+      }
+     },
+     {
+      "id": "f6",
+      "show": "3/5",
+      "a": "0.6",
+      "no": {
+       "0.35": "digits-into-a-decimal",
+       "0.06": "one-place-off"
+      }
+     },
+     {
+      "id": "f7",
+      "show": "4/5",
+      "a": "0.8",
+      "no": {
+       "0.45": "digits-into-a-decimal",
+       "0.08": "one-place-off"
+      }
+     },
+     {
+      "id": "f8",
+      "show": "7/10",
+      "a": "0.7",
+      "no": {
+       "0.07": "one-place-off",
+       "0.10": "bottom-after-the-point"
+      }
+     },
+     {
+      "id": "f9",
+      "show": "3/100",
+      "a": "0.03",
+      "no": {
+       "0.3": "one-place-off",
+       "0.100": "bottom-after-the-point"
+      }
+     },
+     {
+      "id": "f10",
+      "show": "47/100",
+      "a": "0.47",
+      "no": {
+       "4.7": "one-place-off",
+       "0.047": "one-place-off"
+      }
+     },
+     {
+      "id": "f11",
+      "show": "1/20",
+      "a": "0.05",
+      "no": {
+       "0.20": "bottom-after-the-point",
+       "0.5": "one-place-off"
+      }
+     },
+     {
+      "id": "f12",
+      "show": "1/25",
+      "a": "0.04",
+      "no": {
+       "0.25": "bottom-after-the-point",
+       "0.4": "one-place-off"
+      }
+     },
+     {
+      "id": "f13",
+      "show": "9/10",
+      "a": "0.9",
+      "no": {
+       "0.09": "one-place-off",
+       "0.10": "bottom-after-the-point"
+      }
+     },
+     {
+      "id": "f14",
+      "show": "30/100",
+      "a": "0.3",
+      "no": {
+       "0.03": "one-place-off",
+       "3.0": "one-place-off"
+      }
+     },
+     {
+      "id": "f15",
+      "show": "12/10",
+      "a": "1.2",
+      "no": {
+       "0.12": "one-place-off",
+       "0.10": "bottom-after-the-point"
+      }
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "which-is-more",
+   "can": "which-is-more",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "pair",
+    "groups": {
+     "f": "the fraction is more",
+     "d": "the decimal is more",
+     "s": "they are the same"
+    },
+    "items": [
+     {
+      "t": "1/3 or 0.3",
+      "g": "f",
+      "e": {
+       "s": "calls-near-ones-equal",
+       "d": "compares-the-wrong-way"
+      },
+      "w": "w0"
+     },
+     {
+      "t": "1/2 or 0.15",
+      "g": "f",
+      "e": {
+       "d": "longer-is-larger",
+       "s": "calls-near-ones-equal"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "3/4 or 0.7",
+      "g": "f",
+      "e": {
+       "d": "compares-the-wrong-way",
+       "s": "calls-near-ones-equal"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "1/5 or 0.15",
+      "g": "f",
+      "e": {
+       "s": "calls-near-ones-equal",
+       "d": "longer-is-larger"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "4/10 or 0.35",
+      "g": "f",
+      "e": {
+       "d": "longer-is-larger",
+       "s": "calls-near-ones-equal"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "1/4 or 0.2",
+      "g": "f",
+      "e": {
+       "d": "compares-the-wrong-way",
+       "s": "calls-near-ones-equal"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "1/10 or 0.09",
+      "g": "f",
+      "e": {
+       "d": "longer-is-larger",
+       "s": "calls-near-ones-equal"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "1/5 or 0.5",
+      "g": "d",
+      "e": {
+       "s": "calls-near-ones-equal",
+       "f": "compares-the-wrong-way"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "1/4 or 0.4",
+      "g": "d",
+      "e": {
+       "s": "calls-near-ones-equal",
+       "f": "compares-the-wrong-way"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "3/100 or 0.3",
+      "g": "d",
+      "e": {
+       "s": "calls-near-ones-equal",
+       "f": "compares-the-wrong-way"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "1/2 or 0.6",
+      "g": "d",
+      "e": {
+       "f": "compares-the-wrong-way",
+       "s": "calls-near-ones-equal"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "2/5 or 0.45",
+      "g": "d",
+      "e": {
+       "f": "shorter-is-larger",
+       "s": "calls-near-ones-equal"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "3/4 or 0.8",
+      "g": "d",
+      "e": {
+       "f": "compares-the-wrong-way",
+       "s": "calls-near-ones-equal"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "1/8 or 0.8",
+      "g": "d",
+      "e": {
+       "s": "calls-near-ones-equal",
+       "f": "compares-the-wrong-way"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "3/10 or 0.3",
+      "g": "s",
+      "e": {
+       "f": "misses-equal-ones",
+       "d": "misses-equal-ones"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "1/4 or 0.25",
+      "g": "s",
+      "e": {
+       "f": "misses-equal-ones",
+       "d": "misses-equal-ones"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "6/10 or 0.60",
+      "g": "s",
+      "e": {
+       "f": "misses-equal-ones",
+       "d": "misses-equal-ones"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "4/100 or 0.04",
+      "g": "s",
+      "e": {
+       "f": "misses-equal-ones",
+       "d": "misses-equal-ones"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "2/5 or 0.4",
+      "g": "s",
+      "e": {
+       "f": "misses-equal-ones",
+       "d": "misses-equal-ones"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "50/100 or 0.5",
+      "g": "s",
+      "e": {
+       "f": "misses-equal-ones",
+       "d": "misses-equal-ones"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "3/4 or 0.75",
+      "g": "s",
+      "e": {
+       "f": "misses-equal-ones",
+       "d": "misses-equal-ones"
+      },
+      "w": "w20"
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "color-the-hundred",
+   "can": "color-the-hundred",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "f": "1/4",
+      "a": "25 squares, 0.25",
+      "w": "yes: 100 ÷ 4 = 25"
+     },
+     {
+      "f": "3/5",
+      "a": "60 squares, 0.60 or 0.6",
+      "w": "yes: a fifth is 20 squares"
+     },
+     {
+      "f": "1/3",
+      "a": "33 squares and a third of one, a bit more than 0.33",
+      "w": "no: 3 × 33 is 99, one square is left to share, and this goes on for ever"
+     },
+     {
+      "f": "7/20",
+      "a": "35 squares, 0.35",
+      "w": "yes: a twentieth is 5 squares"
+     },
+     {
+      "f": "1/8",
+      "a": "12 squares and a half, 0.125",
+      "w": "not into full squares: 12 1/2; with thousandths it works out"
+     }
+    ]
+   },
+   "materials": "squared paper with a square of 10 by 10 drawn on it | a colored pencil",
+   "setup": "agree: the whole square is 1; one row is a tenth, one small square a hundredth",
+   "ask": "say: color {f} of it, any way you like | ask: how many small squares is that? how do you write it as a decimal? | answer: {a} | ask: does {f} fit into 100 squares with nothing left over? how can one know before? | answer: {w}",
+   "watch": [
+    {
+     "see": "finds the number by sharing 100",
+     "means": "may see why the bottom number decides",
+     "next": "ask: which other bottom numbers will fit?"
+    },
+    {
+     "see": "colors as many squares as the digits say, such as 14 for 1/4",
+     "means": "may move the digits over",
+     "next": "ask: is that {f} of the square?"
+    },
+    {
+     "see": "rounds the leftover away",
+     "means": "close, but not equal",
+     "next": "ask: what about the square that is left?"
+    },
+    {
+     "see": "writes 0.6 where you have 0.60",
+     "means": "both are right",
+     "next": "ask: show me 6 rows and 60 squares"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "the-scale-says",
+   "can": "the-scale-says",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": "3/4 pound of apples",
+      "s": "0.75",
+      "a": "just right: 3/4 is 0.75"
+     },
+     {
+      "r": "1/2 pound of rice",
+      "s": "0.45",
+      "a": "a little too little: 1/2 is 0.50"
+     },
+     {
+      "r": "1/3 pound of nuts",
+      "s": "0.3",
+      "a": "a little too little: 1/3 is about 0.33; for cooking it is near enough"
+     },
+     {
+      "r": "1 1/4 pounds of potatoes",
+      "s": "1.4",
+      "a": "too much: 1 1/4 is 1.25"
+     },
+     {
+      "r": "1/5 pound of raisins",
+      "s": "0.5",
+      "a": "far too much: 1/5 is 0.2; 0.5 is one half"
+     },
+     {
+      "r": "2/5 pound of cheese",
+      "s": "0.40",
+      "a": "just right: 2/5 is 4/10"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write: the recipe says {r}; the scale shows {s}",
+   "ask": "ask: is that enough, too much, or just right? | your child explains it with a drawing or with hundredths | answer: {a} | then your child makes one up for you",
+   "watch": [
+    {
+     "see": "changes one form into the other and compares",
+     "means": "may see them as one number",
+     "next": "ask: which form was easier here?"
+    },
+    {
+     "see": "says it cannot be compared",
+     "means": "may take them for two kinds of number",
+     "next": "put both on a line from 0 to 2"
+    },
+    {
+     "see": "goes by the digits, such as 1/5 and 0.5",
+     "means": "may think the bottom number stands behind the point",
+     "next": "ask: how much is 0.5? is 1/5 more or less than that?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "dividing to find the decimal": "fractions-as-division",
+  "thousandths": "decimal-place-value"
+ },
+ "sources": [
+  "https://merga.net.au/wp-content/uploads/DOCS/common/Uploaded%20files/Annual%20Conference%20Proceedings/2002%20Annual%20Conference%20Proceedings/RP_Steinle_Stacey_2002.pdf",
+  "https://extranet.education.unimelb.edu.au/SME/TNMY/Decimals/Decimals/tests/miscon.htm (summary only)"
+ ],
+ "lines": {
+  "point.f1": "Which decimal is the same number?",
+  "point.f1.why": "1/2 is 5/10",
+  "point.f2": "Which decimal is the same number?",
+  "point.f2.why": "1/4 is 25/100",
+  "point.f3": "Which decimal is the same number?",
+  "point.f3.why": "3/4 is 75/100",
+  "point.f4": "Which decimal is the same number?",
+  "point.f4.why": "1/5 is 2/10",
+  "point.f5": "Which decimal is the same number?",
+  "point.f5.why": "2/5 is 4/10",
+  "point.f6": "Which decimal is the same number?",
+  "point.f6.why": "3/5 is 6/10",
+  "point.f7": "Which decimal is the same number?",
+  "point.f7.why": "4/5 is 8/10",
+  "point.f8": "Which decimal is the same number?",
+  "point.f8.why": "7/10 is 7 tenths, the first place after the point",
+  "point.f9": "Which decimal is the same number?",
+  "point.f9.why": "3 hundredths: the second place after the point; the tenths are empty",
+  "point.f10": "Which decimal is the same number?",
+  "point.f10.why": "47 hundredths: 4 tenths and 7 hundredths",
+  "point.f11": "Which decimal is the same number?",
+  "point.f11.why": "1/20 is 5/100",
+  "point.f12": "Which decimal is the same number?",
+  "point.f12.why": "1/25 is 4/100",
+  "point.f13": "Which decimal is the same number?",
+  "point.f13.why": "9/10 is 9 tenths",
+  "point.f14": "Which decimal is the same number?",
+  "point.f14.why": "30 hundredths are 3 tenths",
+  "point.f15": "Which decimal is the same number?",
+  "point.f15.why": "10 tenths make 1, and 2 tenths are left",
+  "pair": "Which of the two is more?",
+  "pair.f": "written with hundredths, the fraction has more of them",
+  "pair.d": "written with hundredths, the decimal has more of them",
+  "pair.s": "both are the same number of hundredths",
+  "pair.w0": "0.3 is 3/10; 1/3 is a little more, for 3 times 3/10 is only 9/10",
+  "pair.w1": "1/2 is 0.50",
+  "pair.w2": "3/4 is 0.75, and 0.7 is 0.70",
+  "pair.w3": "1/5 is 0.20",
+  "pair.w4": "4/10 is 0.40, more than 0.35",
+  "pair.w5": "1/4 is 0.25, and 0.2 is 0.20",
+  "pair.w6": "1/10 is 0.10",
+  "pair.w7": "0.5 is one half; 1/5 is only 0.2",
+  "pair.w8": "1/4 is 0.25; 0.4 is 0.40",
+  "pair.w9": "3/100 is 0.03; 0.3 is ten times as much",
+  "pair.w10": "1/2 is 0.5",
+  "pair.w11": "2/5 is 0.40",
+  "pair.w12": "3/4 is 0.75; 0.8 is 0.80",
+  "pair.w13": "1/8 is less than 1/4; 0.8 is close to 1",
+  "pair.w14": "both are 3 tenths",
+  "pair.w15": "1/4 is 25/100",
+  "pair.w16": "6 tenths are 60 hundredths",
+  "pair.w17": "both are 4 hundredths",
+  "pair.w18": "2/5 is 4/10",
+  "pair.w19": "50 hundredths are 5 tenths",
+  "pair.w20": "3/4 is 75/100"
+ }
+}

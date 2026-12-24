@@ -1,0 +1,232 @@
+{
+ "title": "Multiplying mixed numbers",
+ "intro": "Your child is learning that 2 1/3 means 2 and 1/3 more, so each part has to be multiplied. Two mixed numbers give four pieces, as in a rectangle.",
+ "errors": {
+  "wrong-size": {
+   "means": "Your child may have looked at one number only.",
+   "next": "Multiply the whole numbers first, then both numbers rounded up."
+  },
+  "takes-the-whole-number": {
+   "means": "Your child may not see that the side was cut.",
+   "next": "Point at the side of the piece. Ask, \"How long is just this part?\""
+  },
+  "already-there": {
+   "means": "Your child may not have checked the list.",
+   "next": "Cross out what you have."
+  },
+  "adds-the-numbers": {
+   "means": "Your child may not look at the sign.",
+   "next": "Read the line aloud: \"so many times so much.\""
+  },
+  "multiplies-parts-separately": {
+   "means": "Your child may do it as in adding.",
+   "next": "Draw the rectangle. Ask, \"Which pieces have not been counted?\""
+  },
+  "rounds-both": {
+   "means": "Your child may take the rough answer for the exact one.",
+   "next": "Say that the rough answer is for checking. Now work it out."
+  },
+  "loses-the-top": {
+   "means": "Your child may forget to add the top number.",
+   "next": "Ask, \"How many halves are in 1? And one more?\""
+  }
+ },
+ "tasks": {
+  "about-how-large": {
+   "title": "About how large?",
+   "about": "This checks whether your child can find the size before working."
+  },
+  "find-the-missing-piece": {
+   "title": "Find the missing piece",
+   "about": "This checks whether your child sees all four pieces of the product."
+  },
+  "what-does-it-make": {
+   "title": "What does it make?",
+   "about": "This checks whether your child can multiply two mixed numbers."
+  },
+  "count-the-squares": {
+   "title": "Count the squares",
+   "materials": "Squared paper, or paper with lines 1 inch apart both ways. A ruler and two colored pencils.",
+   "setup": "Agree that one square of the paper is 1, or four squares if they are small. Your child draws a rectangle of {a} by {b} on the lines, starting in a corner.",
+   "say": "Say, \"Color the whole squares in one color and the broken ones in the other.\" Ask, \"How many whole ones? How many halves? Is there a fourth?\" Answer: {p}. Ask, \"How much is that together?\" Answer: {t}. Then ask, \"Which pieces would be lost if you only multiplied whole by whole and part by part?\"",
+   "watch": [
+    {
+     "see": "Joins two halves to make a whole.",
+     "means": "Your child may see where each piece comes from.",
+     "next": "Write a line for each piece."
+    },
+    {
+     "see": "Counts broken squares as whole.",
+     "means": "Your child may be counting and not measuring.",
+     "next": "Fold a square of paper in half and lay it on."
+    },
+    {
+     "see": "Misses the small corner.",
+     "means": "It is easy to overlook.",
+     "next": "Ask, \"How large is the piece in the corner, half of a half?\""
+    }
+   ]
+  },
+  "one-and-a-half-times": {
+   "title": "One and a half times",
+   "materials": "Paper and a pencil.",
+   "setup": "Write, \"The recipe takes {i}. We want to make it {n} times as large.\"",
+   "say": "Ask, \"About how much will we need?\" Then your child works it out in any way. Answer: {a}. One way in the head: {h}. Ask, \"Does it fit your guess?\"",
+   "watch": [
+    {
+     "see": "Splits the number of times into full times and half of it.",
+     "means": "That is a good way in the head.",
+     "next": "Ask, \"Which line did that save you?\""
+    },
+    {
+     "see": "Multiplies the wholes only, then the parts only.",
+     "means": "This is the usual slip. The answer comes out too small.",
+     "next": "Ask, \"What is one time the whole amount? Is your answer larger than that by enough?\""
+    },
+    {
+     "see": "Ends with a fraction such as 27/8.",
+     "means": "That is right, but hard to measure.",
+     "next": "Ask, \"How many full cups is that?\""
+    }
+   ],
+   "safety": "Do this on paper only. Raw flour is not for tasting."
+  },
+  "who-slipped-where": {
+   "title": "Who slipped where?",
+   "materials": "Paper and a pencil.",
+   "setup": "Write: {w}.",
+   "say": "First ask, \"Can the size be right? Between which whole numbers must it lie?\" Then ask, \"Is it right? If not, what was lost?\" Answer: {a}.",
+   "watch": [
+    {
+     "see": "Tests the size first.",
+     "means": "That finds large slips at once.",
+     "next": "Ask, \"Which slip would this test not find?\""
+    },
+    {
+     "see": "Works it out anew.",
+     "means": "That is sure, but the slip stays hidden.",
+     "next": "Ask, \"At which step do the two ways part?\""
+    },
+    {
+     "see": "Calls a right one wrong because the way is new.",
+     "means": "Your child may know only one way.",
+     "next": "Draw the rectangle for it."
+    }
+   ],
+   "values": {
+    "not right: only 2 × 1 and 1/3 × 1/2; also 2 × 1/2 = 1 and 1/3 × 1 = 1/3, so 3 1/2": "not right. Only 2 × 1 and 1/3 × 1/2; also 2 × 1/2 = 1 and 1/3 × 1 = 1/3, so 3 1/2",
+    "right: twice 3 and twice 1/4": "right. Twice 3 and twice 1/4",
+    "right: and 2 2/5 with a fourth of it, 3/5, makes 3": "right. And 2 2/5 with a fourth of it, 3/5, makes 3",
+    "not right: 1 3/4 is 7/4, the 3 was lost; 35/8 is 4 3/8": "not right. 1 3/4 is 7/4, the 3 was lost; 35/8 is 4 3/8",
+    "not wrong: 21/6 is the same number as 3 1/2; only the size is harder to see": "not wrong. 21/6 is the same number as 3 1/2; only the size is harder to see"
+   }
+  }
+ },
+ "words": {
+  "A rectangle is 2 1/2 by 3 1/4. It is cut into wholes and rest on both sides. Three of the four pieces are 1/2 × 3, 2 × 3, 1/2 × 1/4.": "A rectangle is 2½ by 3¼. Each side is cut into its whole part and the rest. Three of the four pieces are ½ × 3, 2 × 3, ½ × ¼.",
+  "2 × 1/4": "2 × ¼",
+  "1/2 × 3": "½ × 3",
+  "2 1/2 × 1/4": "2½ × ¼",
+  "A rectangle is 4 1/3 by 2 1/2. It is cut into wholes and rest on both sides. Three of the four pieces are 4 × 1/2, 4 × 2, 1/3 × 1/2.": "A rectangle is 4⅓ by 2½. Each side is cut into its whole part and the rest. Three of the four pieces are 4 × ½, 4 × 2, ⅓ × ½.",
+  "1/3 × 2": "⅓ × 2",
+  "1/3 × 1/2": "⅓ × ½",
+  "1/3 + 2": "⅓ + 2",
+  "A rectangle is 3 1/2 by 5 1/3. It is cut into wholes and rest on both sides. Three of the four pieces are 3 × 1/3, 1/2 × 5, 1/2 × 1/3.": "A rectangle is 3½ by 5⅓. Each side is cut into its whole part and the rest. Three of the four pieces are 3 × ⅓, ½ × 5, ½ × ⅓.",
+  "1/2 × 5": "½ × 5",
+  "A rectangle is 5 1/4 by 2 1/3. It is cut into wholes and rest on both sides. Three of the four pieces are 1/4 × 2, 5 × 2, 1/4 × 1/3.": "A rectangle is 5¼ by 2⅓. Each side is cut into its whole part and the rest. Three of the four pieces are ¼ × 2, 5 × 2, ¼ × ⅓.",
+  "5 × 1/3": "5 × ⅓",
+  "1/4 × 2": "¼ × 2",
+  "5 + 1/3": "5 + ⅓",
+  "A rectangle is 2 2/3 by 4 1/2. It is cut into wholes and rest on both sides. Three of the four pieces are 2 × 1/2, 2 × 4, 2/3 × 1/2.": "A rectangle is 2⅔ by 4½. Each side is cut into its whole part and the rest. Three of the four pieces are 2 × ½, 2 × 4, ⅔ × ½.",
+  "2/3 × 4": "⅔ × 4",
+  "2/3 × 1/2": "⅔ × ½",
+  "2/3 × 4 1/2": "⅔ × 4½",
+  "A rectangle is 6 1/2 by 3 1/5. It is cut into wholes and rest on both sides. Three of the four pieces are 6 × 1/5, 1/2 × 3, 6 × 3.": "A rectangle is 6½ by 3⅕. Each side is cut into its whole part and the rest. Three of the four pieces are 6 × ⅕, ½ × 3, 6 × 3.",
+  "1/2 × 1/5": "½ × ⅕",
+  "1/2 + 1/5": "½ + ⅕",
+  "A rectangle is 3 3/4 by 2 1/3. It is cut into wholes and rest on both sides. Three of the four pieces are 3 × 1/3, 3/4 × 2, 3/4 × 1/3.": "A rectangle is 3¾ by 2⅓. Each side is cut into its whole part and the rest. Three of the four pieces are 3 × ⅓, ¾ × 2, ¾ × ⅓.",
+  "3/4 × 1/3": "¾ × ⅓",
+  "A rectangle is 4 1/2 by 5 1/4. It is cut into wholes and rest on both sides. Three of the four pieces are 1/2 × 5, 4 × 5, 1/2 × 1/4.": "A rectangle is 4½ by 5¼. Each side is cut into its whole part and the rest. Three of the four pieces are ½ × 5, 4 × 5, ½ × ¼.",
+  "4 × 1/4": "4 × ¼",
+  "4 + 1/4": "4 + ¼",
+  "A rectangle is 2 1/5 by 6 1/2. It is cut into wholes and rest on both sides. Three of the four pieces are 2 × 1/2, 2 × 6, 1/5 × 1/2.": "A rectangle is 2⅕ by 6½. Each side is cut into its whole part and the rest. Three of the four pieces are 2 × ½, 2 × 6, ⅕ × ½.",
+  "1/5 × 6": "⅕ × 6",
+  "2 × 1/2": "2 × ½",
+  "1/5 × 6 1/2": "⅕ × 6½",
+  "A rectangle is 7 1/2 by 2 3/4. It is cut into wholes and rest on both sides. Three of the four pieces are 7 × 3/4, 1/2 × 2, 7 × 2.": "A rectangle is 7½ by 2¾. Each side is cut into its whole part and the rest. Three of the four pieces are 7 × ¾, ½ × 2, 7 × 2.",
+  "1/2 × 3/4": "½ × ¾",
+  "7 × 3/4": "7 × ¾",
+  "1/2 + 3/4": "½ + ¾"
+ },
+ "lines": {
+  "size": "Do not work it out in full. How large is it? Tap one. Then tap the check mark.",
+  "size.a": "Multiply the whole numbers, then both numbers rounded up. The result lies in between.",
+  "size.b": "Multiply the whole numbers, then both numbers rounded up. The result lies in between.",
+  "size.c": "Multiply the whole numbers, then both numbers rounded up. The result lies in between.",
+  "size.w0": "It is more than 1 × 2 = 2 and less than 2 × 3 = 6. In full it is 3 3/8.",
+  "size.w1": "It is more than 2 × 1 = 2 and less than 3 × 2 = 6. In full it is 3 1/2.",
+  "size.w2": "One time 3 1/2 is 3 1/2. A fourth of it more is less than 1. In full it is 4 3/8.",
+  "size.w3": "It is more than 2 × 1 = 2 and less than 3 × 2 = 6. In full it is 4 3/8.",
+  "size.w4": "One time 4 1/4 is 4 1/4. A third of it more is less than 1 1/2. In full it is 5 2/3.",
+  "size.w5": "One time 5 is 5. An eighth of 5 more is less than 1. In full it is 5 5/8.",
+  "size.w6": "It is more than 3 × 2 = 6 and less than 4 × 3 = 12. In full it is 8 3/4.",
+  "size.w7": "Two times 2 1/2 is 5. Three fourths of 2 1/2 more is over 1. In full it is 6 7/8.",
+  "size.w8": "Four times 1 3/4 is 7. A third of 1 3/4 more is less than 1. In full it is 7 7/12.",
+  "size.w9": "One time 5 1/2 is 5 1/2. Half of it more is over 2 and less than 3. In full it is 8 1/4.",
+  "size.w10": "It is more than 3 × 3 = 9 and less than 4 × 3 = 12. In full it is 9 3/4.",
+  "size.w11": "Two times 4 1/4 is 8 1/2. Half of 4 1/4 more is less than 3. In full it is 10 5/8.",
+  "size.w12": "It is more than 4 × 3 = 12 and less than 5 × 4 = 20. In full it is 14 5/8.",
+  "size.w13": "Five times 2 1/2 is 12 1/2. A fourth of 2 1/2 more is less than 1. In full it is 13 1/8.",
+  "size.w14": "It is more than 3 × 5 = 15 and less than 4 × 5 = 20. In full it is 17 1/2.",
+  "size.w15": "It is more than 6 × 2 = 12 and less than 7 × 3 = 21. In full it is 15 5/6.",
+  "size.w16": "It is more than 4 × 4 = 16 and less than 5 × 5 = 25. In full it is 19 1/8.",
+  "size.w17": "It is more than 2 × 8 = 16 and less than 3 × 8 = 24. In full it is 17.",
+  "piece.c1": "Which piece is missing? Tap one. Then tap the check mark.",
+  "piece.c1.why": "2 and ½ each meet 3 and ¼. The piece 2 × ¼ has not been counted yet.",
+  "piece.c2": "Which piece is missing? Tap one. Then tap the check mark.",
+  "piece.c2.why": "4 and ⅓ each meet 2 and ½. The piece ⅓ × 2 has not been counted yet.",
+  "piece.c3": "Which piece is missing? Tap one. Then tap the check mark.",
+  "piece.c3.why": "3 and ½ each meet 5 and ⅓. The piece 3 × 5 has not been counted yet.",
+  "piece.c4": "Which piece is missing? Tap one. Then tap the check mark.",
+  "piece.c4.why": "5 and ¼ each meet 2 and ⅓. The piece 5 × ⅓ has not been counted yet.",
+  "piece.c5": "Which piece is missing? Tap one. Then tap the check mark.",
+  "piece.c5.why": "2 and ⅔ each meet 4 and ½. The piece ⅔ × 4 has not been counted yet.",
+  "piece.c6": "Which piece is missing? Tap one. Then tap the check mark.",
+  "piece.c6.why": "6 and ½ each meet 3 and ⅕. The piece ½ × ⅕ has not been counted yet.",
+  "piece.c7": "Which piece is missing? Tap one. Then tap the check mark.",
+  "piece.c7.why": "3 and ¾ each meet 2 and ⅓. The piece 3 × 2 has not been counted yet.",
+  "piece.c8": "Which piece is missing? Tap one. Then tap the check mark.",
+  "piece.c8.why": "4 and ½ each meet 5 and ¼. The piece 4 × ¼ has not been counted yet.",
+  "piece.c9": "Which piece is missing? Tap one. Then tap the check mark.",
+  "piece.c9.why": "2 and ⅕ each meet 6 and ½. The piece ⅕ × 6 has not been counted yet.",
+  "piece.c10": "Which piece is missing? Tap one. Then tap the check mark.",
+  "piece.c10.why": "7 and ½ each meet 2 and ¾. The piece ½ × ¾ has not been counted yet.",
+  "prod.x1": "What is it? Tap one. Then tap the check mark.",
+  "prod.x1.why": "2 1/3 is 7/3 and 1 1/2 is 3/2. 7 × 3 = 21 and 3 × 2 = 6. 21/6 is 3 1/2.",
+  "prod.x2": "What is it? Tap one. Then tap the check mark.",
+  "prod.x2.why": "1 1/2 is 3/2. 3 × 3 = 9 and 2 × 2 = 4. 9/4 is 2 1/4.",
+  "prod.x3": "What is it? Tap one. Then tap the check mark.",
+  "prod.x3.why": "2 1/2 is 5/2 and 3 1/2 is 7/2. 5 × 7 = 35 and 2 × 2 = 4. 35/4 is 8 3/4.",
+  "prod.x4": "What is it? Tap one. Then tap the check mark.",
+  "prod.x4.why": "3 1/4 is 13/4. 2 × 13 = 26 parts, and 26/4 is 6 1/2.",
+  "prod.x5": "What is it? Tap one. Then tap the check mark.",
+  "prod.x5.why": "2 1/4 is 9/4 and 1 1/2 is 3/2. 9 × 3 = 27 and 4 × 2 = 8. 27/8 is 3 3/8.",
+  "prod.x6": "What is it? Tap one. Then tap the check mark.",
+  "prod.x6.why": "2 1/4 is 9/4 and 1 1/3 is 4/3. 9 × 4 = 36 and 4 × 3 = 12. 36/12 is 3.",
+  "prod.x7": "What is it? Tap one. Then tap the check mark.",
+  "prod.x7.why": "1 3/4 is 7/4. 2 × 7 = 14 parts, and 14/4 is 3 1/2.",
+  "prod.x8": "What is it? Tap one. Then tap the check mark.",
+  "prod.x8.why": "3 1/3 is 10/3 and 1 1/2 is 3/2. 10 × 3 = 30 and 3 × 2 = 6. 30/6 is 5.",
+  "prod.x9": "What is it? Tap one. Then tap the check mark.",
+  "prod.x9.why": "2 1/3 is 7/3 and 1 1/4 is 5/4. 7 × 5 = 35 and 3 × 4 = 12. 35/12 is 2 11/12.",
+  "prod.x10": "What is it? Tap one. Then tap the check mark.",
+  "prod.x10.why": "1 1/5 is 6/5 and 1 1/2 is 3/2. 6 × 3 = 18 and 5 × 2 = 10. 18/10 is 1 4/5.",
+  "prod.x11": "What is it? Tap one. Then tap the check mark.",
+  "prod.x11.why": "4 1/2 is 9/2 and 1 1/3 is 4/3. 9 × 4 = 36 and 2 × 3 = 6. 36/6 is 6.",
+  "prod.x12": "What is it? Tap one. Then tap the check mark.",
+  "prod.x12.why": "1 1/4 is 5/4 and 1 3/5 is 8/5. 5 × 8 = 40 and 4 × 5 = 20. 40/20 is 2.",
+  "size.w18": "It is more than 2 × 1 = 2 and less than 3 × 2 = 6. In full it is 3 3/10.",
+  "size.w19": "It is more than 3 × 2 = 6 and less than 4 × 3 = 12. In full it is 7 1/2.",
+  "size.w20": "It is more than 4 × 3 = 12 and less than 5 × 4 = 20. In full it is 16 1/2."
+ }
+}

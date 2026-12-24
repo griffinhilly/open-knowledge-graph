@@ -28,35 +28,49 @@ status: validated
 A line graph displays data points connected by line segments, showing how a quantity changes over time or another continuous variable. The horizontal axis typically represents time (days, months, years) and the vertical axis represents the measured quantity (temperature, population, sales). Line graphs reveal trends (increasing, decreasing, stable), rates of change (steep vs. gradual slopes), and patterns (seasonal cycles). They are the primary tool for visualizing change, and reading them requires understanding both individual data points and the overall shape of the line.
 
 ## How It's Best Learned
-Have students collect data over time (daily temperature, plant growth, steps walked) and create their own line graphs. Practice reading pre-made graphs: "Between which two months did the temperature increase the most?" "What trend do you see?" Discuss why line graphs are appropriate for continuous data but not for categorical data (where bar graphs are better). Compare two line graphs on the same axes.
+You need squared paper, a ruler, a pencil and something that changes. The shadow of a tall box outside will do, such as a cereal box. Look at the shadow, never at the sun. Put nothing of clear glass or clear plastic in the sun, also no bottle of water: it can gather the light and start a fire.
+
+1. Measure the shadow every hour, five times. Write the time and the length in a small table.
+2. Draw a line along the bottom for the time. Leave equal spaces for equal times.
+3. Draw a line up the side for the length. Number it in equal steps.
+4. Put a dot for each measurement: go along to the time, then up to the length.
+5. Join the dots from left to right with the ruler.
+6. Find where the line is steepest. There it changed fastest.
+7. Put a finger between two dots. Nobody measured here, so the line is only a guess.
+8. Draw the same dots again with other numbers at the side. See how steep it looks now.
+
+If you are stuck, put one finger on the time and one on the number at the side. Let them meet at the dot.
 
 ## Common Misconceptions
-- Confusing line graphs with line plots (entirely different representations).
-- Not attending to the scale on the y-axis (misreading values when the scale does not start at zero or uses increments other than 1).
-- Thinking that the line segments represent data between the plotted points (they show a trend, but the actual values between points are unknown unless interpolation is justified).
+- You may take high for fast. High means a large amount, and steep means a quick change.
+- You may not look at the numbers at the side. Read them first, because they may not start at 0.
+- You may read an amount between two dots as if it had been measured. Only the dots are measured.
+- You may mix it up with a line plot. That one has crosses above a number line and shows how often something comes up.
+- You may join dots for favorite colors. There is nothing between red and blue, so use bars.
+- You may see the line as a picture of a hill. Ask how much there is at each time.
 
 ## Questions
 
 ```yaml
-- question: "A line graph shows a city's monthly rainfall. Between June and July the line rises steeply; between January and February it barely moves. What can you correctly conclude?"
+- question: "A line graph shows how high a river is on the first day of each month. From June to July the line rises steeply; from January to February it hardly moves. What can you tell?"
   type: multiple-choice
   options:
-    - "June and July had more total rainfall combined than January and February combined"
-    - "Rainfall increased much more rapidly from June to July than from January to February"
-    - "The exact daily rainfall for every day within each month can be read from the line"
-    - "A bar graph would display the same information more clearly"
+    - "The river was higher in June than in January, since the line is steep there."
+    - "The river rose faster from June to July than from January to February."
+    - "You can read how high the river was on every single day of June."
+    - "It rained every day in June and not at all in January."
   answer: 1
-  explanation: "Slope represents rate of change, not total amount. A steeper slope means the quantity increased more quickly during that interval — not necessarily that the total was larger. Option A confuses steepness of change with magnitude of total. Option C is the classic misconception: line segments show trend, but values between plotted points are unknown unless you have reason to interpolate."
+  explanation: "Steep means that the amount changed fast. It does not say that the amount was high. Between the dots nobody measured, and the graph does not show the reason for a change."
 
-- question: "A student reads a line graph where the y-axis starts at 50 instead of 0. The line rises from 55 to 60 over one month. The student says 'the value almost doubled — look how far the line went up!' What error is the student making?"
+- question: "The numbers at the side of a graph go from 50 to 60. In one month the line rises from 55 to 60. Somebody says: It almost doubled! What is right?"
   type: multiple-choice
   options:
-    - "None — a rise from 55 to 60 is proportionally close to doubling"
-    - "The student is misled by the compressed scale: the value increased by only 5 units, nowhere near doubling"
-    - "The student should switch to a bar graph, since line graphs are inherently misleading"
-    - "The error is minor — the student correctly read the scale but chose the wrong comparison word"
+    - "They are right, because the line goes from the middle right up to the top."
+    - "It rose by only 5, and the numbers at the side do not start at 0."
+    - "A line graph always shows changes larger than they are, so use bars."
+    - "It rose by 60, because the line ends at 60."
   answer: 1
-  explanation: "When the y-axis does not start at zero, the visual height of a change is magnified relative to the actual data change. 55 to 60 is a 5-unit increase — about 9% growth, far from doubling. The most important scale-reading habit is always checking the y-axis before interpreting how large a visual change appears. This is one of the most common ways line graphs mislead readers who skip inspecting the scale."
+  explanation: "From 55 to 60 is 5 more, and double would be 110. The side shows only 50 to 60, so a small change looks large. Read the numbers at the side first."
 
 - question: "A steep slope between two consecutive plotted points on a line graph means the quantity changed rapidly during that interval."
   type: true-false
@@ -66,7 +80,7 @@ Have students collect data over time (daily temperature, plant growth, steps wal
 - question: "The line segment connecting two plotted data points on a line graph tells you the exact value of the quantity at any moment between those two points."
   type: true-false
   answer: false
-  explanation: "Line segments show a visual trend — they make direction and rate of change easier to see. But actual values between measured data points are unknown unless you have additional data or a valid reason to interpolate. If a graph shows one temperature reading per day, the line between Monday and Tuesday does not tell you the temperature at noon. The connecting line is a perceptual tool for spotting patterns, not a source of new data."
+  explanation: "Line segments show a visual trend — they make direction and rate of change easier to see. But actual values between measured data points are unknown unless you have additional data or a valid reason to interpolate. If the temperature is measured once a day at noon, the line between Monday and Tuesday does not tell you how warm it was at midnight. The connecting line is a perceptual tool for spotting patterns, not a source of new data."
 
 - question: "Why are line graphs appropriate for displaying daily temperature over a month, but not for displaying the number of students who chose each favorite color? What property of the data determines which graph type is appropriate?"
   type: short-answer
@@ -76,10 +90,14 @@ Have students collect data over time (daily temperature, plant growth, steps wal
 
 ## Explainer
 
-A line graph is a bar graph in motion. Instead of comparing separate categories (like types of fruit), a line graph tracks how a single quantity changes across an ordered sequence — usually time. Each data point is plotted as a dot at a specific (x, y) location, and then the dots are connected with line segments to make the trend visible. You already know how to plot ordered pairs on a coordinate grid, so the mechanics of building a line graph are familiar. The new skill is reading what the shape of the line is telling you.
+A line graph shows how one thing changes over time. Along the bottom is the time, and up the side is the amount. Each dot is one measurement. The joined dots show the change. If the line goes up, there is more. If it goes down, there is less. If it is level, the amount stays the same.
 
-The two most important things to read from a line graph are **individual values** and **trends**. Reading an individual value means looking at a specific point on the line and finding its coordinates: at Month 4, the temperature was 65°F. Reading a trend means looking at a stretch of the line and describing its direction: temperatures rose steadily from January to July, then fell again. A line segment that slopes upward means the quantity is increasing over that interval; a segment that slopes downward means it's decreasing; a flat segment means no change. Steep slopes mean fast change; gradual slopes mean slow change. The line's shape is a visual summary of rate of change.
+Steep means a fast change. High means a large amount. These are two different things. Say you measure the temperature at noon, in degrees: Monday 10, Tuesday 12, Wednesday 19, Thursday 21, Friday 22. The steps are 2, 7, 2 and 1. It changed fastest from Tuesday to Wednesday, though Friday is the highest.
 
-Line graphs are specifically suited for **continuous data** — data where the quantity being measured can, in principle, take any value between two measurements (temperature, plant height, rainfall totals). This is different from bar graphs, which are best for categorical data (types of fruit, favorite colors) that have no meaningful "between." The line segments connecting data points in a line graph suggest that values between measurements exist, even if you didn't record them — that's why they're meaningful for temperature but not for "number of students who chose pizza."
+A line can tell a story. A bathtub fills, stands and empties. Its line goes up, stays level and comes down.
 
-When two data sets are plotted on the same axes using two different lines, you can compare their trends directly. Is city A's population growing faster than city B's? Which line is steeper? At what point did the lines cross — meaning the two quantities were equal? These comparison questions are the most powerful use of line graphs. They ask you to synthesize information across time and across categories simultaneously, turning raw data into insight about how things change and relate.
+A graph shows only what was measured. Yours shows the temperature at noon each day. It does not show how warm it was at midnight or how warm it will be next Saturday. It does not show why the temperature changed.
+
+Look at the numbers at the side first. A rise from 55 to 60 looks huge if the side goes only from 50 to 60. The same rise looks small if the side goes from 0 to 100.
+
+Use a line for something that changes over time and could be measured in between, such as height or temperature. For favorite colors use bars, because there is nothing between two colors.

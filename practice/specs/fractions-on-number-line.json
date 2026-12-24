@@ -1,0 +1,594 @@
+{
+ "topic": "fractions-on-number-line",
+ "understand": {
+  "place": "a fraction is a number with its own place on the line",
+  "steps": "the bottom number tells into how many equal steps the way from 0 to 1 is cut",
+  "marks": "fourths need 4 steps, but only 3 marks between 0 and 1",
+  "on": "the line goes on past 1 in the same steps: 5/4 is one step after 4/4",
+  "names": "one point can have several names: 1/2 and 2/4, 4/4 and 1"
+ },
+ "can": {
+  "read-the-dot": {
+   "claim": "produce",
+   "does": "names the point where a dot stands"
+  },
+  "marks-or-steps": {
+   "claim": "explain",
+   "does": "finds the bottom number from the marks"
+  },
+  "before-or-after-a-whole": {
+   "claim": "produce",
+   "does": "names points near 1, 2 and 3"
+  },
+  "put-it-on-the-line": {
+   "claim": "produce",
+   "does": "cuts a line into equal steps and places a fraction"
+  },
+  "mend-this-line": {
+   "claim": "explain",
+   "does": "finds what is wrong with a number line"
+  },
+  "stand-where-it-belongs": {
+   "claim": "transfer",
+   "does": "finds the place of a fraction on a long line"
+  }
+ },
+ "errors": {
+  "counts-the-marks": {
+   "looks": "counts the marks and not the steps",
+   "suggests": "may take each mark for one part",
+   "next": "hop from 0 with a finger and count the hops to 1"
+  },
+  "counts-from-the-wrong-end": {
+   "looks": "counts back from the far end",
+   "suggests": "may start at the nearer end",
+   "next": "ask: where does the line begin?"
+  },
+  "gives-the-count-only": {
+   "looks": "types a whole number",
+   "suggests": "may count the steps and forget their size",
+   "next": "ask: how many steps make 1?"
+  },
+  "counts-zero-and-one-too": {
+   "looks": "counts the marks at 0 and at 1 as well",
+   "suggests": "may count every mark in sight",
+   "next": "put a finger on 0 and say zero; now hop"
+  },
+  "starts-counting-at-nought": {
+   "looks": "is one step short",
+   "suggests": "may have called the first mark 0",
+   "next": "put a finger on 0 and take the steps aloud: one, two"
+  },
+  "goes-the-wrong-way": {
+   "looks": "goes to the other side of the whole number",
+   "suggests": "may mix up before and after",
+   "next": "show with a finger: which way is less?"
+  },
+  "starts-again-at-the-whole": {
+   "looks": "starts from 0 again after a whole number",
+   "suggests": "may forget the steps before it",
+   "next": "ask: how many steps is it from 0?"
+  },
+  "one-off": {
+   "looks": "is a whole 1 too far",
+   "suggests": "may have counted one whole too many",
+   "next": "say the whole numbers as fractions: 1 is 4/4, 2 is 8/4"
+  },
+  "takes-the-whole-line-as-one": {
+   "looks": "uses all the steps on the line as the bottom number",
+   "suggests": "may take the whole line for 1",
+   "next": "ask: how many steps lead from 0 to 1?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "read-the-dot",
+   "can": "read-the-dot",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "fracLine",
+   "params": {
+    "parts": [
+     5,
+     12
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "marks-or-steps",
+   "can": "marks-or-steps",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "marks",
+    "items": [
+     {
+      "id": "m3j2",
+      "show": "A line goes from 0 to 1. There are 3 marks between them, all the same distance apart. A dot is on mark 2, counted from 0.",
+      "a": "2/4",
+      "no": {
+       "2/3": "counts-the-marks",
+       "3/5": "counts-zero-and-one-too"
+      }
+     },
+     {
+      "id": "m4j3",
+      "show": "A line goes from 0 to 1. There are 4 marks between them, all the same distance apart. A dot is on mark 3, counted from 0.",
+      "a": "3/5",
+      "no": {
+       "3/6": "counts-zero-and-one-too",
+       "2/5": "counts-from-the-wrong-end"
+      }
+     },
+     {
+      "id": "m4j1",
+      "show": "A line goes from 0 to 1. There are 4 marks between them, all the same distance apart. A dot is on mark 1, counted from 0.",
+      "a": "1/5",
+      "no": {
+       "1/6": "counts-zero-and-one-too",
+       "1/4": "counts-the-marks"
+      }
+     },
+     {
+      "id": "m5j2",
+      "show": "A line goes from 0 to 1. There are 5 marks between them, all the same distance apart. A dot is on mark 2, counted from 0.",
+      "a": "2/6",
+      "no": {
+       "2/5": "counts-the-marks",
+       "4/6": "counts-from-the-wrong-end"
+      }
+     },
+     {
+      "id": "m5j4",
+      "show": "A line goes from 0 to 1. There are 5 marks between them, all the same distance apart. A dot is on mark 4, counted from 0.",
+      "a": "4/6",
+      "no": {
+       "4/7": "counts-zero-and-one-too",
+       "2/6": "counts-from-the-wrong-end"
+      }
+     },
+     {
+      "id": "m6j3",
+      "show": "A line goes from 0 to 1. There are 6 marks between them, all the same distance apart. A dot is on mark 3, counted from 0.",
+      "a": "3/7",
+      "no": {
+       "3/8": "counts-zero-and-one-too",
+       "3/6": "counts-the-marks"
+      }
+     },
+     {
+      "id": "m6j5",
+      "show": "A line goes from 0 to 1. There are 6 marks between them, all the same distance apart. A dot is on mark 5, counted from 0.",
+      "a": "5/7",
+      "no": {
+       "5/6": "counts-the-marks",
+       "6/8": "counts-zero-and-one-too"
+      }
+     },
+     {
+      "id": "m7j3",
+      "show": "A line goes from 0 to 1. There are 7 marks between them, all the same distance apart. A dot is on mark 3, counted from 0.",
+      "a": "3/8",
+      "no": {
+       "3/9": "counts-zero-and-one-too",
+       "2/8": "starts-counting-at-nought"
+      }
+     },
+     {
+      "id": "m2j1",
+      "show": "A line goes from 0 to 1. There are 2 marks between them, all the same distance apart. A dot is on mark 1, counted from 0.",
+      "a": "1/3",
+      "no": {
+       "1/4": "counts-zero-and-one-too",
+       "1/2": "counts-the-marks"
+      }
+     },
+     {
+      "id": "m7j6",
+      "show": "A line goes from 0 to 1. There are 7 marks between them, all the same distance apart. A dot is on mark 6, counted from 0.",
+      "a": "6/8",
+      "no": {
+       "6/7": "counts-the-marks",
+       "7/9": "counts-zero-and-one-too"
+      }
+     },
+     {
+      "id": "m3j1",
+      "show": "A line goes from 0 to 1. There are 3 marks between them, all the same distance apart. A dot is on mark 1, counted from 0.",
+      "a": "1/4",
+      "no": {
+       "1/5": "counts-zero-and-one-too",
+       "1/3": "counts-the-marks"
+      }
+     },
+     {
+      "id": "m5j3",
+      "show": "A line goes from 0 to 1. There are 5 marks between them, all the same distance apart. A dot is on mark 3, counted from 0.",
+      "a": "3/6",
+      "no": {
+       "3/7": "counts-zero-and-one-too",
+       "2/6": "starts-counting-at-nought"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "before-or-after-a-whole",
+   "can": "before-or-after-a-whole",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "whole",
+    "items": [
+     {
+      "id": "d4w1sp1",
+      "show": "On a line, 4 equal steps lead from 0 to 1, and it goes on in the same steps. A dot is one step after 1.",
+      "a": "5/4",
+      "no": {
+       "9/4": "one-off",
+       "5/3": "counts-the-marks"
+      }
+     },
+     {
+      "id": "d3w1sp2",
+      "show": "On a line, 3 equal steps lead from 0 to 1, and it goes on in the same steps. A dot is two steps after 1.",
+      "a": "5/3",
+      "no": {
+       "1/3": "goes-the-wrong-way",
+       "2/3": "starts-again-at-the-whole"
+      }
+     },
+     {
+      "id": "d5w2sm1",
+      "show": "On a line, 5 equal steps lead from 0 to 1, and it goes on in the same steps. A dot is one step before 2.",
+      "a": "9/5",
+      "no": {
+       "1/5": "starts-again-at-the-whole",
+       "11/5": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "d2w2sp1",
+      "show": "On a line, 2 equal steps lead from 0 to 1, and it goes on in the same steps. A dot is one step after 2.",
+      "a": "5/2",
+      "no": {
+       "7/2": "one-off",
+       "5/1": "counts-the-marks"
+      }
+     },
+     {
+      "id": "d6w1sm1",
+      "show": "On a line, 6 equal steps lead from 0 to 1, and it goes on in the same steps. A dot is one step before 1.",
+      "a": "5/6",
+      "no": {
+       "1/6": "starts-again-at-the-whole",
+       "5/12": "takes-the-whole-line-as-one"
+      }
+     },
+     {
+      "id": "d4w2sm1",
+      "show": "On a line, 4 equal steps lead from 0 to 1, and it goes on in the same steps. A dot is one step before 2.",
+      "a": "7/4",
+      "no": {
+       "1/4": "starts-again-at-the-whole",
+       "9/4": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "d8w1sp3",
+      "show": "On a line, 8 equal steps lead from 0 to 1, and it goes on in the same steps. A dot is three steps after 1.",
+      "a": "11/8",
+      "no": {
+       "19/8": "one-off",
+       "11/7": "counts-the-marks"
+      }
+     },
+     {
+      "id": "d3w2sp1",
+      "show": "On a line, 3 equal steps lead from 0 to 1, and it goes on in the same steps. A dot is one step after 2.",
+      "a": "7/3",
+      "no": {
+       "5/3": "goes-the-wrong-way",
+       "1/3": "starts-again-at-the-whole"
+      }
+     },
+     {
+      "id": "d5w1sp2",
+      "show": "On a line, 5 equal steps lead from 0 to 1, and it goes on in the same steps. A dot is two steps after 1.",
+      "a": "7/5",
+      "no": {
+       "3/5": "goes-the-wrong-way",
+       "12/5": "one-off"
+      }
+     },
+     {
+      "id": "d4w1sm1",
+      "show": "On a line, 4 equal steps lead from 0 to 1, and it goes on in the same steps. A dot is one step before 1.",
+      "a": "3/4",
+      "no": {
+       "5/4": "goes-the-wrong-way",
+       "7/4": "one-off"
+      }
+     },
+     {
+      "id": "d6w1sp5",
+      "show": "On a line, 6 equal steps lead from 0 to 1, and it goes on in the same steps. A dot is five steps after 1.",
+      "a": "11/6",
+      "no": {
+       "1/6": "goes-the-wrong-way",
+       "5/6": "starts-again-at-the-whole"
+      }
+     },
+     {
+      "id": "d3w3sm1",
+      "show": "On a line, 3 equal steps lead from 0 to 1, and it goes on in the same steps. A dot is one step before 3.",
+      "a": "8/3",
+      "no": {
+       "1/3": "starts-again-at-the-whole",
+       "10/3": "goes-the-wrong-way"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "put-it-on-the-line",
+   "can": "put-it-on-the-line",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "f": "2/3",
+      "d": "3",
+      "m": "2",
+      "c": "4 centimeters",
+      "p": "8"
+     },
+     {
+      "f": "3/4",
+      "d": "4",
+      "m": "3",
+      "c": "3 centimeters",
+      "p": "9"
+     },
+     {
+      "f": "5/6",
+      "d": "6",
+      "m": "5",
+      "c": "2 centimeters",
+      "p": "10"
+     },
+     {
+      "f": "7/12",
+      "d": "12",
+      "m": "11",
+      "c": "1 centimeter",
+      "p": "7"
+     },
+     {
+      "f": "4/6",
+      "d": "6",
+      "m": "5",
+      "c": "2 centimeters",
+      "p": "8"
+     }
+    ]
+   },
+   "materials": "paper, pencil, a ruler with centimeters",
+   "setup": "your child draws a line exactly 12 centimeters long and writes 0 at one end, 1 at the other",
+   "ask": "say: put {f} on this line | ask before drawing: how many marks do you need between 0 and 1? | answer: {m} marks for {d} equal steps | each step is {c}, so {f} lies {p} centimeters from 0 | then: what other name does this point have, or what lies one step after 1?",
+   "watch": [
+    {
+     "see": "makes {d} equal steps and counts from 0",
+     "means": "may see that steps count, not marks",
+     "next": "ask: where would one step after 1 be? how is it called?"
+    },
+    {
+     "see": "draws {d} marks between 0 and 1",
+     "means": "may count marks instead of steps",
+     "next": "let your child count the steps now: one too many"
+    },
+    {
+     "see": "the steps are not equal",
+     "means": "may know the count but not that the size matters",
+     "next": "measure two of the steps"
+    },
+    {
+     "see": "colors a part of the line and stops",
+     "means": "may see the fraction as a piece, not as a place",
+     "next": "ask: at which point does the piece end? write {f} there"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "mend-this-line",
+   "can": "mend-this-line",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "0, then four marks, then 1; the third mark is called 3/4",
+      "a": "four marks make five steps, so the third mark is 3/5; for fourths take away one mark and space them out",
+      "q": "how many steps are there from 0 to 1?"
+     },
+     {
+      "x": "0, then marks for 1/4, 2/4 and 3/4 close together, then a long gap to 1",
+      "a": "the names are in order, but the steps are not equal; each must be a fourth of the way",
+      "q": "are all the steps equally long?"
+     },
+     {
+      "x": "0, three marks, 1, three marks, 2, all equally spaced; the mark in the middle between 0 and 2 is called 1/2",
+      "a": "the middle of this line is 1; 1/2 lies halfway from 0 to 1",
+      "q": "where is 1 on this line?"
+     },
+     {
+      "x": "0, one mark called 1/3, one called 1/2, then 1, all equally spaced",
+      "a": "two marks make thirds: the second is 2/3; 1/2 would lie between them",
+      "q": "how many steps are there from 0 to 1?"
+     },
+     {
+      "x": "0, three marks 1/4, 2/4, 3/4, then 1, then a mark one step on, called 1/4",
+      "a": "all is right up to 1; the last mark is 5/4, or 1 1/4",
+      "q": "how many steps from 0 is the last mark?"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "draw this line: {x}",
+   "ask": "say: somebody drew this. Something is wrong with it | ask: what is it? how would you mend it? | answer: {a}",
+   "watch": [
+    {
+     "see": "counts the steps from 0 to 1 first",
+     "means": "may have a sure way to test any line",
+     "next": "ask your child to draw a faulty line for you"
+    },
+    {
+     "see": "says it looks fine",
+     "means": "may read the names and not check the places",
+     "next": "ask: {q}"
+    },
+    {
+     "see": "finds the slip and mends it another way than given",
+     "means": "right if the steps are equal and the names fit",
+     "next": "ask: how can we check it?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "stand-where-it-belongs",
+   "can": "stand-where-it-belongs",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "f": "3/4",
+      "w": "halfway between 1/2 and 1"
+     },
+     {
+      "f": "5/4",
+      "w": "a little after 1, a fourth of the way to 2"
+     },
+     {
+      "f": "1/3",
+      "w": "before 1/2, and a bit past 1/4"
+     },
+     {
+      "f": "3/2",
+      "w": "halfway between 1 and 2"
+     },
+     {
+      "f": "5/3",
+      "w": "well after 3/2, a third short of 2"
+     }
+    ]
+   },
+   "materials": "three sheets of paper with 0, 1 and 2 on them | a clear stretch of floor",
+   "setup": "lay 0, 1 and 2 on the floor in a straight line, four small steps from one to the next",
+   "ask": "say: stand on {f} | ask: how did you find it? what is left of you, what is right? | answer: {w} | then your child sends you to a fraction and says when you are there",
+   "watch": [
+    {
+     "see": "walks to 1 first, or to the middle, and goes on from there",
+     "means": "may use what is known as a mark",
+     "next": "ask: which fraction would be just beside you?"
+    },
+    {
+     "see": "stays between 0 and 1 for a fraction that is more",
+     "means": "may think that all fractions are less than 1",
+     "next": "ask: how many of these parts make 1? how many have we got?"
+    },
+    {
+     "see": "cannot say why it is there",
+     "means": "may go by feeling",
+     "next": "pace the way from 0 to 1 in equal steps together"
+    }
+   ],
+   "safety": "lay the sheets where nobody walks over them, and step beside them, not on them: paper slides on a smooth floor"
+  }
+ ],
+ "left_out": {
+  "changing 7/4 to 1 3/4": "mixed-numbers-and-improper-fractions",
+  "which of two is larger": "comparing-fractions"
+ },
+ "sources": [
+  "https://crdg.hawaii.edu/developing-teacher-expertise-mathematics/modules/facilitator-resources/facilitator-fractions-resources/Session4/resources/s04_p6_mathnotes_numberline-student-thinking.pdf"
+ ],
+ "lines": {
+  "marks.m3j2": "Which fraction is the dot on?",
+  "marks.m3j2.why": "3 marks cut the line from 0 to 1 into 4 equal steps; the dot is 2 of these steps from 0",
+  "marks.m4j3": "Which fraction is the dot on?",
+  "marks.m4j3.why": "4 marks cut the line from 0 to 1 into 5 equal steps; the dot is 3 of these steps from 0",
+  "marks.m4j1": "Which fraction is the dot on?",
+  "marks.m4j1.why": "4 marks cut the line from 0 to 1 into 5 equal steps; the dot is 1 of these steps from 0",
+  "marks.m5j2": "Which fraction is the dot on?",
+  "marks.m5j2.why": "5 marks cut the line from 0 to 1 into 6 equal steps; the dot is 2 of these steps from 0",
+  "marks.m5j4": "Which fraction is the dot on?",
+  "marks.m5j4.why": "5 marks cut the line from 0 to 1 into 6 equal steps; the dot is 4 of these steps from 0",
+  "marks.m6j3": "Which fraction is the dot on?",
+  "marks.m6j3.why": "6 marks cut the line from 0 to 1 into 7 equal steps; the dot is 3 of these steps from 0",
+  "marks.m6j5": "Which fraction is the dot on?",
+  "marks.m6j5.why": "6 marks cut the line from 0 to 1 into 7 equal steps; the dot is 5 of these steps from 0",
+  "marks.m7j3": "Which fraction is the dot on?",
+  "marks.m7j3.why": "7 marks cut the line from 0 to 1 into 8 equal steps; the dot is 3 of these steps from 0",
+  "marks.m2j1": "Which fraction is the dot on?",
+  "marks.m2j1.why": "2 marks cut the line from 0 to 1 into 3 equal steps; the dot is 1 of these steps from 0",
+  "marks.m7j6": "Which fraction is the dot on?",
+  "marks.m7j6.why": "7 marks cut the line from 0 to 1 into 8 equal steps; the dot is 6 of these steps from 0",
+  "marks.m3j1": "Which fraction is the dot on?",
+  "marks.m3j1.why": "3 marks cut the line from 0 to 1 into 4 equal steps; the dot is 1 of these steps from 0",
+  "marks.m5j3": "Which fraction is the dot on?",
+  "marks.m5j3.why": "5 marks cut the line from 0 to 1 into 6 equal steps; the dot is 3 of these steps from 0",
+  "whole.d4w1sp1": "Which fraction is the dot on?",
+  "whole.d4w1sp1.why": "1 is 4/4; one step more is 5/4",
+  "whole.d3w1sp2": "Which fraction is the dot on?",
+  "whole.d3w1sp2.why": "1 is 3/3; two steps more is 5/3",
+  "whole.d5w2sm1": "Which fraction is the dot on?",
+  "whole.d5w2sm1.why": "2 is 10/5; one step less is 9/5",
+  "whole.d2w2sp1": "Which fraction is the dot on?",
+  "whole.d2w2sp1.why": "2 is 4/2; one step more is 5/2",
+  "whole.d6w1sm1": "Which fraction is the dot on?",
+  "whole.d6w1sm1.why": "1 is 6/6; one step less is 5/6",
+  "whole.d4w2sm1": "Which fraction is the dot on?",
+  "whole.d4w2sm1.why": "2 is 8/4; one step less is 7/4",
+  "whole.d8w1sp3": "Which fraction is the dot on?",
+  "whole.d8w1sp3.why": "1 is 8/8; three steps more is 11/8",
+  "whole.d3w2sp1": "Which fraction is the dot on?",
+  "whole.d3w2sp1.why": "2 is 6/3; one step more is 7/3",
+  "whole.d5w1sp2": "Which fraction is the dot on?",
+  "whole.d5w1sp2.why": "1 is 5/5; two steps more is 7/5",
+  "whole.d4w1sm1": "Which fraction is the dot on?",
+  "whole.d4w1sm1.why": "1 is 4/4; one step less is 3/4",
+  "whole.d6w1sp5": "Which fraction is the dot on?",
+  "whole.d6w1sp5.why": "1 is 6/6; five steps more is 11/6",
+  "whole.d3w3sm1": "Which fraction is the dot on?",
+  "whole.d3w3sm1.why": "3 is 9/3; one step less is 8/3"
+ }
+}

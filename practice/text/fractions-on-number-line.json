@@ -1,0 +1,192 @@
+{
+ "title": "Fractions on a number line",
+ "intro": "Your child is learning that a fraction is a number with its own place on the line. The bottom number tells into how many equal steps the way from 0 to 1 is cut, and the line goes on past 1 in the same steps.",
+ "errors": {
+  "counts-the-marks": {
+   "means": "Your child may take each mark for one part.",
+   "next": "Hop from 0 with a finger and count the hops to 1."
+  },
+  "counts-from-the-wrong-end": {
+   "means": "Your child may start at the nearer end.",
+   "next": "Ask, \"Where does the line begin?\""
+  },
+  "gives-the-count-only": {
+   "means": "Your child may count the steps and forget their size.",
+   "next": "Ask, \"How many steps make 1?\""
+  },
+  "counts-zero-and-one-too": {
+   "means": "Your child may count every mark in sight.",
+   "next": "Put a finger on 0 and say \"zero\". Now hop."
+  },
+  "starts-counting-at-nought": {
+   "means": "Your child may have called the first mark 0.",
+   "next": "Put a finger on 0 and take the steps aloud: \"One, two.\""
+  },
+  "goes-the-wrong-way": {
+   "means": "Your child may mix up before and after.",
+   "next": "Say, \"Show me with a finger. Which way is less?\""
+  },
+  "starts-again-at-the-whole": {
+   "means": "Your child may forget the steps before the whole number.",
+   "next": "Ask, \"How many steps is it from 0?\""
+  },
+  "one-off": {
+   "means": "Your child may have counted one whole too many.",
+   "next": "Say the whole numbers as fractions: 1 is 4/4, 2 is 8/4."
+  },
+  "takes-the-whole-line-as-one": {
+   "means": "Your child may take the whole line for 1.",
+   "next": "Ask, \"How many steps lead from 0 to 1?\""
+  }
+ },
+ "tasks": {
+  "read-the-dot": {
+   "title": "Read the dot",
+   "about": "This checks whether your child can name the point where a dot stands."
+  },
+  "marks-or-steps": {
+   "title": "Marks or steps?",
+   "about": "This checks whether your child can find the bottom number from the marks."
+  },
+  "before-or-after-a-whole": {
+   "title": "Before or after a whole",
+   "about": "This checks whether your child can name points near 1, 2 and 3."
+  },
+  "put-it-on-the-line": {
+   "title": "Put it on the line",
+   "materials": "Paper, a pencil and a ruler with centimeters.",
+   "setup": "Your child draws a line exactly 12 centimeters long and writes 0 at one end and 1 at the other.",
+   "say": "Say, \"Put {f} on this line.\" Before your child draws, ask, \"How many marks do you need between 0 and 1?\" Answer: {m} marks for {d} equal steps. Each step is {c}, so {f} lies {p} centimeters from 0. Then ask, \"What other name does this point have?\" or \"What lies one step after 1?\"",
+   "watch": [
+    {
+     "see": "Makes {d} equal steps and counts from 0.",
+     "means": "Your child may see that steps count, not marks.",
+     "next": "Ask, \"Where would one step after 1 be? What is it called?\""
+    },
+    {
+     "see": "Draws {d} marks between 0 and 1.",
+     "means": "Your child may be counting marks instead of steps.",
+     "next": "Let your child count the steps now. There is one too many."
+    },
+    {
+     "see": "Makes steps that are not equal.",
+     "means": "Your child may know the count but not that the size matters.",
+     "next": "Measure two of the steps."
+    },
+    {
+     "see": "Colors a part of the line and stops.",
+     "means": "Your child may see the fraction as a piece, not as a place.",
+     "next": "Ask, \"At which point does the piece end?\" Write {f} there."
+    }
+   ]
+  },
+  "mend-this-line": {
+   "title": "Mend this line",
+   "materials": "Paper and a pencil.",
+   "setup": "Draw this line: {x}.",
+   "say": "Say, \"Somebody drew this. Something is wrong with it.\" Ask, \"What is it? How would you mend it?\" Answer: {a}.",
+   "watch": [
+    {
+     "see": "Counts the steps from 0 to 1 first.",
+     "means": "Your child may have a sure way to test any line.",
+     "next": "Ask your child to draw a faulty line for you."
+    },
+    {
+     "see": "Says it looks fine.",
+     "means": "Your child may read the names and not check the places.",
+     "next": "Ask, \"{q}\""
+    },
+    {
+     "see": "Finds the slip and mends it another way than given here.",
+     "means": "That is right if the steps are equal and the names fit.",
+     "next": "Ask, \"How can we check it?\""
+    }
+   ],
+   "values": {
+    "0, three marks, 1, three marks, 2, all equally spaced; the mark in the middle between 0 and 2 is called 1/2": "0, then seven marks, then 2, all equally spaced; the mark in the middle is called 1/2",
+    "two marks make thirds: the second is 2/3; 1/2 would lie between them": "two marks make thirds. The second is 2/3; 1/2 would lie between them",
+    "how many steps are there from 0 to 1?": "How many steps are there from 0 to 1?",
+    "are all the steps equally long?": "Are all the steps equally long?",
+    "where is 1 on this line?": "Where is 1 on this line?",
+    "how many steps from 0 is the last mark?": "How many steps from 0 is the last mark?"
+   }
+  },
+  "stand-where-it-belongs": {
+   "title": "Stand where it belongs",
+   "materials": "Three sheets of paper with 0, 1 and 2 on them, and a clear stretch of floor.",
+   "setup": "Lay 0, 1 and 2 on the floor in a straight line, four small steps from one to the next.",
+   "say": "Say, \"Stand where {f} belongs.\" Ask, \"How did you find it? What is on your left, and what is on your right?\" Answer: {w}. Then your child sends you to a fraction and says when you are there.",
+   "watch": [
+    {
+     "see": "Walks to 1 first, or to the middle, and goes on from there.",
+     "means": "Your child may be using a known place as a mark.",
+     "next": "Ask, \"Which fraction would be just beside you?\""
+    },
+    {
+     "see": "Stays between 0 and 1 for a fraction that is more.",
+     "means": "Your child may think that all fractions are less than 1.",
+     "next": "Ask, \"How many of these parts make 1? How many have we got?\""
+    },
+    {
+     "see": "Cannot say why it is there.",
+     "means": "Your child may go by feeling.",
+     "next": "Pace the way from 0 to 1 in equal steps together."
+    }
+   ],
+   "safety": "Lay the sheets where nobody walks over them. Step beside them, not on them, because paper slides on a smooth floor.",
+   "values": {
+    "well after 3/2, a third short of 2": "after 3/2, a third short of 2"
+   }
+  }
+ },
+ "lines": {
+  "marks.m3j2": "Which fraction is the dot on? Tap one. Then tap the check mark.",
+  "marks.m3j2.why": "The 3 marks cut the way from 0 to 1 into 4 equal steps. The dot is 2 steps from 0.",
+  "marks.m4j3": "Which fraction is the dot on? Tap one. Then tap the check mark.",
+  "marks.m4j3.why": "The 4 marks cut the way from 0 to 1 into 5 equal steps. The dot is 3 steps from 0.",
+  "marks.m4j1": "Which fraction is the dot on? Tap one. Then tap the check mark.",
+  "marks.m4j1.why": "The 4 marks cut the way from 0 to 1 into 5 equal steps. The dot is 1 step from 0.",
+  "marks.m5j2": "Which fraction is the dot on? Tap one. Then tap the check mark.",
+  "marks.m5j2.why": "The 5 marks cut the way from 0 to 1 into 6 equal steps. The dot is 2 steps from 0.",
+  "marks.m5j4": "Which fraction is the dot on? Tap one. Then tap the check mark.",
+  "marks.m5j4.why": "The 5 marks cut the way from 0 to 1 into 6 equal steps. The dot is 4 steps from 0.",
+  "marks.m6j3": "Which fraction is the dot on? Tap one. Then tap the check mark.",
+  "marks.m6j3.why": "The 6 marks cut the way from 0 to 1 into 7 equal steps. The dot is 3 steps from 0.",
+  "marks.m6j5": "Which fraction is the dot on? Tap one. Then tap the check mark.",
+  "marks.m6j5.why": "The 6 marks cut the way from 0 to 1 into 7 equal steps. The dot is 5 steps from 0.",
+  "marks.m7j3": "Which fraction is the dot on? Tap one. Then tap the check mark.",
+  "marks.m7j3.why": "The 7 marks cut the way from 0 to 1 into 8 equal steps. The dot is 3 steps from 0.",
+  "marks.m2j1": "Which fraction is the dot on? Tap one. Then tap the check mark.",
+  "marks.m2j1.why": "The 2 marks cut the way from 0 to 1 into 3 equal steps. The dot is 1 step from 0.",
+  "marks.m7j6": "Which fraction is the dot on? Tap one. Then tap the check mark.",
+  "marks.m7j6.why": "The 7 marks cut the way from 0 to 1 into 8 equal steps. The dot is 6 steps from 0.",
+  "marks.m3j1": "Which fraction is the dot on? Tap one. Then tap the check mark.",
+  "marks.m3j1.why": "The 3 marks cut the way from 0 to 1 into 4 equal steps. The dot is 1 step from 0.",
+  "marks.m5j3": "Which fraction is the dot on? Tap one. Then tap the check mark.",
+  "marks.m5j3.why": "The 5 marks cut the way from 0 to 1 into 6 equal steps. The dot is 3 steps from 0.",
+  "whole.d4w1sp1": "Which fraction is the dot on? Tap one. Then tap the check mark.",
+  "whole.d4w1sp1.why": "1 is 4/4. One step more is 5/4.",
+  "whole.d3w1sp2": "Which fraction is the dot on? Tap one. Then tap the check mark.",
+  "whole.d3w1sp2.why": "1 is 3/3. Two steps more is 5/3.",
+  "whole.d5w2sm1": "Which fraction is the dot on? Tap one. Then tap the check mark.",
+  "whole.d5w2sm1.why": "2 is 10/5. One step less is 9/5.",
+  "whole.d2w2sp1": "Which fraction is the dot on? Tap one. Then tap the check mark.",
+  "whole.d2w2sp1.why": "2 is 4/2. One step more is 5/2.",
+  "whole.d6w1sm1": "Which fraction is the dot on? Tap one. Then tap the check mark.",
+  "whole.d6w1sm1.why": "1 is 6/6. One step less is 5/6.",
+  "whole.d4w2sm1": "Which fraction is the dot on? Tap one. Then tap the check mark.",
+  "whole.d4w2sm1.why": "2 is 8/4. One step less is 7/4.",
+  "whole.d8w1sp3": "Which fraction is the dot on? Tap one. Then tap the check mark.",
+  "whole.d8w1sp3.why": "1 is 8/8. Three steps more is 11/8.",
+  "whole.d3w2sp1": "Which fraction is the dot on? Tap one. Then tap the check mark.",
+  "whole.d3w2sp1.why": "2 is 6/3. One step more is 7/3.",
+  "whole.d5w1sp2": "Which fraction is the dot on? Tap one. Then tap the check mark.",
+  "whole.d5w1sp2.why": "1 is 5/5. Two steps more is 7/5.",
+  "whole.d4w1sm1": "Which fraction is the dot on? Tap one. Then tap the check mark.",
+  "whole.d4w1sm1.why": "1 is 4/4. One step less is 3/4.",
+  "whole.d6w1sp5": "Which fraction is the dot on? Tap one. Then tap the check mark.",
+  "whole.d6w1sp5.why": "1 is 6/6. Five steps more is 11/6.",
+  "whole.d3w3sm1": "Which fraction is the dot on? Tap one. Then tap the check mark.",
+  "whole.d3w3sm1.why": "3 is 9/3. One step less is 8/3."
+ }
+}

@@ -1,0 +1,527 @@
+{
+ "topic": "reading-independently",
+ "understand": {
+  "own": "to read on your own is to choose, to go at your own pace and to help yourself when you are stuck",
+  "help": "asking is part of it; on your own does not mean without help",
+  "pace": "how fast or how long somebody reads says nothing about how good a reader they are; nobody is timed",
+  "kinds": "comics, facts, easy books, the same book again: all of it counts; listening to a book counts as meeting a story, too",
+  "hard": "if you have to stop at nearly every line, the book may be better for later or for two people",
+  "words": "a strange word: read on if you can follow; work it out or ask if you cannot",
+  "habit": "a fixed time and place make it easier to begin",
+  "stop": "you may stop a book; some people give it a few pages first"
+ },
+ "can": {
+  "help": {
+   "claim": "recognize",
+   "does": "finds a help that fits the trouble"
+  },
+  "myth": {
+   "claim": "recognize",
+   "does": "knows what is so and what people only say about reading alone"
+  },
+  "plan": {
+   "claim": "produce",
+   "does": "makes own plan for time, place and book"
+  },
+  "word": {
+   "claim": "explain",
+   "does": "decides what to do with a strange word, and why"
+  },
+  "share": {
+   "claim": "transfer",
+   "does": "reads alone and then shares it"
+  }
+ },
+ "errors": {
+  "gives-up-at-once": {
+   "looks": "gives up although a small help would do",
+   "suggests": "may have had enough of trying",
+   "next": "ask: what is the smallest thing that could help?"
+  },
+  "pushes-on-blindly": {
+   "looks": "goes on although it no longer makes sense",
+   "suggests": "may think that a good reader never stops",
+   "next": "ask: could you tell me what just happened?"
+  },
+  "reading-is-a-race": {
+   "looks": "goes by speed, pages or how hard a book is",
+   "suggests": "numbers are easy to compare",
+   "next": "ask: what was it about? did you like it?"
+  },
+  "alone-means-no-help": {
+   "looks": "thinks that asking is not allowed",
+   "suggests": "may take the word alone very seriously",
+   "next": "say who you ask when you are stuck"
+  },
+  "only-books-count": {
+   "looks": "thinks that comics, easy books or a second reading do not count",
+   "suggests": "may have heard it from others",
+   "next": "ask: did you read? did you think about it?"
+  },
+  "doubts-a-true-one": {
+   "looks": "says that a true sentence is not so",
+   "suggests": "may have heard the opposite",
+   "next": "ask: do you know somebody who does it so?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-would-help-now",
+   "can": "help",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "askAbout",
+   "items": 8,
+   "params": {
+    "ask": "help",
+    "items": [
+     {
+      "id": "noise",
+      "show": "Kai likes his book. But the radio is on, and he reads the same line three times.",
+      "a": "go to a quieter spot",
+      "no": {
+       "take a harder book": "reading-is-a-race",
+       "stop reading this good book for ever": "gives-up-at-once"
+      }
+     },
+     {
+      "id": "word",
+      "show": "Lin does not know the word “barge”. The next lines say that it floats and carries coal, and she can follow.",
+      "a": "read on; it is clear enough",
+      "no": {
+       "close the book, since it is too hard": "gives-up-at-once",
+       "read as fast as she can": "reading-is-a-race"
+      }
+     },
+     {
+      "id": "every",
+      "show": "In each line of the page there are three or four words that Omar cannot read. He is tired and cross.",
+      "a": "read it with somebody, or keep it for later",
+      "no": {
+       "go on alone to the very end": "pushes-on-blindly",
+       "tell nobody about it": "alone-means-no-help"
+      }
+     },
+     {
+      "id": "lost",
+      "show": "Mia has read two pages and thought about her birthday. She does not know who Ralph is.",
+      "a": "go back two pages",
+      "no": {
+       "read on; it may not matter": "pushes-on-blindly",
+       "give the book away": "gives-up-at-once"
+      }
+     },
+     {
+      "id": "bored",
+      "show": "Ben has read four chapters. He does not care what happens next, and he sighs each time he opens the book.",
+      "a": "try another book",
+      "no": {
+       "finish it, since he began it": "pushes-on-blindly",
+       "read the rest at top speed": "reading-is-a-race"
+      }
+     },
+     {
+      "id": "begin",
+      "show": "Every evening Ana wants to read, and every evening she forgets it.",
+      "a": "put the book on her pillow",
+      "no": {
+       "read twice as many pages": "reading-is-a-race",
+       "stop wanting to read": "gives-up-at-once"
+      }
+     },
+     {
+      "id": "eyes",
+      "show": "Raj likes the story, but his eyes are tired.",
+      "a": "stop, and listen to the next chapter",
+      "no": {
+       "read on until the end": "pushes-on-blindly",
+       "read faster, to be done sooner": "reading-is-a-race"
+      }
+     },
+     {
+      "id": "key",
+      "show": "One word comes up on every page: “heir”. Without it Tess cannot tell why they all quarrel.",
+      "a": "ask somebody, or look it up",
+      "no": {
+       "jump over it each time": "pushes-on-blindly",
+       "keep it secret that she does not know it": "alone-means-no-help"
+      }
+     },
+     {
+      "id": "slow",
+      "show": "Jo’s friend has read five books this month. Jo is still happily in the first one.",
+      "a": "enjoy it and go on",
+      "no": {
+       "skip to the last page": "reading-is-a-race",
+       "take thinner books from now on": "reading-is-a-race"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "so-or-only-said",
+   "can": "myth",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "myth",
+    "groups": {
+     "y": "that is so",
+     "n": "people say it, but it is not so"
+    },
+    "items": [
+     {
+      "t": "Asking somebody about a word is fine.",
+      "g": "y",
+      "e": {
+       "n": "alone-means-no-help"
+      }
+     },
+     {
+      "t": "You may read the same book again.",
+      "g": "y",
+      "e": {
+       "n": "only-books-count"
+      }
+     },
+     {
+      "t": "A comic can be your book.",
+      "g": "y",
+      "e": {
+       "n": "only-books-count"
+      }
+     },
+     {
+      "t": "Reading a page twice can help.",
+      "g": "y",
+      "e": {
+       "n": "doubts-a-true-one"
+      }
+     },
+     {
+      "t": "A reader can stop in the middle of a chapter.",
+      "g": "y",
+      "e": {
+       "n": "doubts-a-true-one"
+      }
+     },
+     {
+      "t": "Some people read slowly and understand a lot.",
+      "g": "y",
+      "e": {
+       "n": "reading-is-a-race"
+      }
+     },
+     {
+      "t": "You can read alone and talk about it later.",
+      "g": "y",
+      "e": {
+       "n": "doubts-a-true-one"
+      }
+     },
+     {
+      "t": "Easy books can be a pleasure.",
+      "g": "y",
+      "e": {
+       "n": "only-books-count"
+      }
+     },
+     {
+      "t": "You may read two books by turns.",
+      "g": "y",
+      "e": {
+       "n": "doubts-a-true-one"
+      }
+     },
+     {
+      "t": "Good readers get lost at times, too.",
+      "g": "y",
+      "e": {
+       "n": "doubts-a-true-one"
+      }
+     },
+     {
+      "t": "Whoever reads fastest reads best.",
+      "g": "n",
+      "e": {
+       "y": "reading-is-a-race"
+      },
+      "w": "speed"
+     },
+     {
+      "t": "The one with the most pages wins.",
+      "g": "n",
+      "e": {
+       "y": "reading-is-a-race"
+      },
+      "w": "speed"
+     },
+     {
+      "t": "Hard books show that you are clever.",
+      "g": "n",
+      "e": {
+       "y": "reading-is-a-race"
+      },
+      "w": "hard"
+     },
+     {
+      "t": "Asking for help is cheating.",
+      "g": "n",
+      "e": {
+       "y": "alone-means-no-help"
+      },
+      "w": "help"
+     },
+     {
+      "t": "You may ask for help only once.",
+      "g": "n",
+      "e": {
+       "y": "alone-means-no-help"
+      },
+      "w": "help"
+     },
+     {
+      "t": "Going back a page means that you are weak.",
+      "g": "n",
+      "e": {
+       "y": "alone-means-no-help"
+      },
+      "w": "help"
+     },
+     {
+      "t": "Books with pictures are only for small ones.",
+      "g": "n",
+      "e": {
+       "y": "only-books-count"
+      },
+      "w": "kind"
+     },
+     {
+      "t": "Reading about facts does not count.",
+      "g": "n",
+      "e": {
+       "y": "only-books-count"
+      },
+      "w": "kind"
+     },
+     {
+      "t": "You may not stop before the last page.",
+      "g": "n",
+      "e": {
+       "y": "pushes-on-blindly"
+      },
+      "w": "finish"
+     },
+     {
+      "t": "Reading in bed does not count.",
+      "g": "n",
+      "e": {
+       "y": "only-books-count"
+      },
+      "w": "place"
+     }
+    ]
+   }
+  },
+  {
+   "id": "my-time-my-place",
+   "can": "plan",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "after": [
+      "after supper",
+      "after getting up on a day off",
+      "while supper is cooking",
+      "before the light goes out"
+     ],
+     "where": [
+      "under the table with a cushion",
+      "on the stairs",
+      "beside somebody who also reads",
+      "in bed with a good light"
+     ]
+    }
+   },
+   "materials": "something to read that child chose | paper and pencil",
+   "setup": "make a plan together for one week; one idea: {after}, {where}",
+   "ask": "child decides: when? where? what shall I read? who may I ask? | how do I know that it is enough for today: at the end of a chapter, when I am tired, when supper is ready | write or draw the plan | at the end of the week ask: what worked? what got in the way? | change one thing | nobody counts minutes or pages, and a day without reading is no failure",
+   "watch": [
+    {
+     "see": "changes the plan to fit",
+     "means": "may be finding out what helps",
+     "next": "keep it for another week"
+    },
+    {
+     "see": "forgets it",
+     "means": "usual with new habits",
+     "next": "tie it to something that happens each day"
+    },
+    {
+     "see": "wants to beat somebody",
+     "means": "numbers are fun for some",
+     "next": "say: tell me one thing from the story; that is what I want to hear"
+    },
+    {
+     "see": "does not want to read alone",
+     "means": "reading together is good reading",
+     "next": "take turns, or read side by side"
+    }
+   ],
+   "safety": "stairs: sit where nobody has to step over you"
+  },
+  {
+   "id": "skip-work-out-or-ask",
+   "can": "word",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "text": "The captain wore a purple sash. She shouted, and the men ran to the ropes.",
+      "word": "sash",
+      "view": "read on: it is something she wears, and the story goes on without it"
+     },
+     {
+      "text": "The well was brackish, so they could not drink. They had to sail on, thirsty.",
+      "word": "brackish",
+      "view": "work it out: the water is not good to drink; it means a little salty"
+     },
+     {
+      "text": "Old Mr. Finn was a miser. Everything that happened that winter came from that.",
+      "word": "miser",
+      "view": "ask or look it up: all depends on it; a miser hates to spend money"
+     },
+     {
+      "text": "She put three shallots, two carrots and some salt into the pot.",
+      "word": "shallots",
+      "view": "read on: something for soup. A shallot is a kind of small onion; you could look it up later"
+     }
+    ]
+   },
+   "materials": "a dictionary, or a person to ask",
+   "setup": "read: {text} | the word that may be new: {word}",
+   "ask": "ask: can you follow without it? | can you work it out from the rest? | or do you need to ask? | child decides and says why | one view: {view} | then child reads a page of an own book and does the same with up to three words | ask: which way did you use most?",
+   "watch": [
+    {
+     "see": "decides by how much the story needs the word",
+     "means": "may be able to help themselves",
+     "next": "let child read on alone and tell you later"
+    },
+    {
+     "see": "looks up everything",
+     "means": "careful; the story may get lost",
+     "next": "ask: which one do you really need?"
+    },
+    {
+     "see": "jumps over everything",
+     "means": "may lose the thread",
+     "next": "ask after half a page: what is going on?"
+    },
+    {
+     "see": "knows all the words",
+     "means": "good",
+     "next": "child finds one that you do not know"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "alone-and-then-together",
+   "can": "share",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "what": [
+      "a sentence you liked",
+      "a place where you laughed or were scared",
+      "a question you would ask the writer",
+      "something you do not agree with"
+     ]
+    }
+   },
+   "materials": "something to read for each of you | two slips of paper",
+   "setup": "each of you reads something of your own, side by side, for as long as both like",
+   "ask": "while reading, each puts a slip at: {what} | then show it to the other: read it aloud, or tell it | the other asks one question | no right answers, no test | ask: did anything change when you told it? | next time child chooses what to look for",
+   "watch": [
+    {
+     "see": "shows a place and says something about it",
+     "means": "reading alone and talking go together",
+     "next": "do it with somebody far away, by phone, with a grown-up"
+    },
+    {
+     "see": "has put in no slip",
+     "means": "was in the middle of the story",
+     "next": "say: that can be the best sign; tell me where you are"
+    },
+    {
+     "see": "reads one page while you read five",
+     "means": "no matter",
+     "next": "do not say it; ask what is on the page"
+    },
+    {
+     "see": "would rather listen",
+     "means": "fine",
+     "next": "you read aloud, child puts in the slip"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "minutes, pages and logs": "counting turns reading into a race; a slow reader is never compared",
+  "counting hard words on five fingers": "a rough habit of teachers, not a measured rule",
+  "choosing by the cover": "choosing-books covers it"
+ },
+ "sources": [
+  "https://www.readingrockets.org/blogs/shanahan-on-literacy/love-reading-independent-reading-school",
+  "https://www.edweek.org/teaching-learning/opinion-dont-crush-reading-motivation/2015/10"
+ ],
+ "lines": {
+  "help.noise": "what would help best with this trouble?",
+  "help.noise.why": "the trouble is the noise, not the book",
+  "help.word": "what would help best with this trouble?",
+  "help.word.why": "the lines tell enough: some kind of boat for loads; she can look it up later",
+  "help.every": "what would help best with this trouble?",
+  "help.every.why": "so many hard words at once hide the story; together it can still be fun",
+  "help.lost": "what would help best with this trouble?",
+  "help.lost.why": "her eyes read and her mind was away; it happens to everybody",
+  "help.bored": "what would help best with this trouble?",
+  "help.bored.why": "he gave it a fair try; he may stop and take another",
+  "help.begin": "what would help best with this trouble?",
+  "help.begin.why": "when she goes to bed, the book is in her way: a good reminder",
+  "help.eyes": "what would help best with this trouble?",
+  "help.eyes.why": "tired eyes need a rest, and the story can go on by ear; if it happens often, tell a grown-up",
+  "help.key": "what would help best with this trouble?",
+  "help.key.why": "this word holds the story together: an heir gets something when somebody dies",
+  "help.slow": "what would help best with this trouble?",
+  "help.slow.why": "there is no trouble here: people read at different speeds",
+  "myth": "about reading on your own: is it so?",
+  "myth.y": "reading on your own means that you decide; there are many good ways to do it",
+  "myth.speed": "speed and pages do not show what somebody understood or enjoyed",
+  "myth.help": "good readers ask, look things up and go back",
+  "myth.kind": "you read, and you think about it: it counts",
+  "myth.finish": "you may stop; a book is not a duty",
+  "myth.place": "any place where you feel well will do",
+  "myth.hard": "a hard book does not show how clever somebody is; an easy one can give much to think about"
+ }
+}

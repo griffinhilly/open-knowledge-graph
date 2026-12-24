@@ -23,7 +23,7 @@ status: validated
 Chemical reactions can happen quickly (an explosion) or slowly (iron rusting over years). The speed of a reaction is called the reaction rate, and several factors affect it. Increasing temperature speeds up reactions because particles move faster and collide more forcefully. Higher concentration (more particles in the same space) means more frequent collisions. Smaller particle size increases the surface area exposed to other reactants. All of these factors work by increasing the number or energy of collisions between reacting particles.
 
 ## How It's Best Learned
-Compare the same reaction under different conditions. For example, dissolve an effervescent tablet in cold water versus hot water and time how long each takes. Then try crushing the tablet into powder versus using a whole tablet. These simple experiments make each factor observable and measurable.
+Compare the same reaction under different conditions. For example, drop one effervescent tablet in cold water and one in warm tap water, not hot, in open plastic cups, and time both. A grown-up opens the packet: the tablet is a medicine unless it is a denture or vitamin tablet. Nobody drinks the water. Never use a closed bottle, tube or film can: gas bursts it. Then a grown-up crushes a tablet inside its closed packet, and you compare the powder with a whole tablet in two more open cups of cold water. Nobody tastes or blows the powder, and everyone washes hands. These simple experiments make each factor observable and measurable.
 
 ## Common Misconceptions
 - Increasing temperature does not add new chemicals — it makes existing particles move faster and collide with more energy.
@@ -45,10 +45,10 @@ Compare the same reaction under different conditions. For example, dissolve an e
   answer: false
   explanation: "Grinding into a powder speeds up the reaction, not slows it down. A fine powder has much more surface area exposed to the other reactant compared to a single large chunk. Since chemical reactions occur at the surface of solids, more surface area means more collisions and a faster reaction."
 
-- question: "Explain why a campfire burns faster when you blow on it."
+- question: "Explain why a campfire burns faster when the wind blows on it."
   type: short-answer
-  answer: "Blowing increases the supply of oxygen (a reactant) reaching the fire, which increases the concentration of oxygen at the surface of the burning material and speeds up the combustion reaction."
-  explanation: "Combustion requires fuel and oxygen. Blowing air on a campfire delivers fresh oxygen to the burning surface more quickly, increasing the rate of collisions between oxygen molecules and the fuel. This is essentially an increase in the local concentration of one reactant, which speeds up the reaction rate."
+  answer: "Wind increases the supply of oxygen (a reactant) reaching the fire, which increases the concentration of oxygen at the surface of the burning material and speeds up the combustion reaction."
+  explanation: "Combustion requires fuel and oxygen. Wind on a campfire delivers fresh oxygen to the burning surface more quickly, increasing the rate of collisions between oxygen molecules and the fuel. This is essentially an increase in the local concentration of one reactant, which speeds up the reaction rate."
 ```
 
 ## Explainer
@@ -58,8 +58,8 @@ For a chemical reaction to occur, the reacting particles (atoms, molecules, or i
 
 **Temperature** is the most powerful factor. When you heat a substance, its particles gain energy and move faster. Faster-moving particles collide more often and with greater force. Both effects increase the reaction rate. This is why food cooks faster at higher temperatures, why cold-blooded animals are sluggish in winter (their body chemistry slows down), and why you refrigerate food — the lower temperature slows the chemical reactions that cause spoilage. As a rough rule of thumb, many reactions roughly double in speed for every 10°C increase in temperature.
 
-**Concentration** also matters. Concentration measures how many particles are packed into a given volume. If you increase the concentration of a reactant, there are more particles in the same space, which means collisions happen more frequently. Think of it like a crowded dance floor versus an empty one — people bump into each other much more often in a crowd. This is why blowing on a fire makes it burn faster (you are increasing the concentration of oxygen at the burning surface) and why concentrated acids react more vigorously than dilute ones.
+**Concentration** also matters. Concentration measures how many particles are packed into a given volume. If you increase the concentration of a reactant, there are more particles in the same space, which means collisions happen more frequently. Think of it like a crowded dance floor versus an empty one — people bump into each other much more often in a crowd. This is why wind makes a fire burn faster (it increases the concentration of oxygen at the burning surface) and why concentrated acids react more vigorously than dilute ones.
 
 **Surface area** plays a major role when one of the reactants is a solid. Chemical reactions happen at the surface where the solid meets the other reactant — particles deep inside the solid are not exposed. Grinding a solid into a fine powder dramatically increases the total surface area, giving much more contact between reactants. This is why sugar dissolves faster when powdered, why sawdust is more flammable than a log, and why grain elevator dust can cause explosions — the enormous surface area of fine particles makes reactions extremely fast.
 
-Understanding these factors gives you practical control over reactions. Want food to last longer? Refrigerate it (lower temperature). Want a fire to burn hotter? Increase airflow (more oxygen concentration). Want a reaction to go faster in the lab? Grind your solid reactant into powder (more surface area). These are not just chemistry rules — they are principles you already use in daily life, now explained at the particle level.
+Understanding these factors gives you practical control over reactions. Want food to last longer? Refrigerate it (lower temperature). Why does a blacksmith's fire burn hotter with a bellows? More airflow (more oxygen concentration). Why do chemists often buy a solid as a powder? It reacts faster (more surface area). Never grind a chemical yourself: some catch fire or explode. These are not just chemistry rules — they are principles you already use in daily life, now explained at the particle level.

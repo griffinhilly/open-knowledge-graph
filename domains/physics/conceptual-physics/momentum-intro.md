@@ -24,7 +24,7 @@ status: validated
 Momentum is the product of an object's mass and velocity: p = mv. It describes how hard it is to stop a moving object. A heavy object moving slowly can have the same momentum as a light object moving fast. Momentum is a vector quantity — it has both magnitude and direction — and it is measured in kilogram-meters per second (kg·m/s).
 
 ## How It's Best Learned
-Compare catching a slow-moving bowling ball vs. a fast-moving tennis ball. Discuss which would be harder to stop and why. Roll balls of different masses at different speeds and observe which ones are hardest to stop by hand. Connect to real examples like why a loaded freight train takes so long to stop.
+Think it through on paper first: compare a slow bowling ball with a fast tennis ball, and work out mass times speed for both. Then roll a tennis ball and a soccer ball slowly along the floor into an empty cardboard box and measure how far each one pushes the box. Nobody stops or catches a bowling ball or other heavy ball with hands or feet. Connect to real examples like why a loaded freight train takes so long to stop.
 
 ## Common Misconceptions
 - Heavier objects always have more momentum. (A bullet has much less mass than a parked car, but the fast-moving bullet has far more momentum than the stationary car, which has zero momentum.)

@@ -23,7 +23,7 @@ status: validated
 In a series circuit, all components are connected in a single loop so that current has only one path to follow. The same current flows through every component. The total resistance equals the sum of all individual resistances (R_total = R₁ + R₂ + R₃ + ...). The voltage from the battery is divided among the components, with larger resistors getting a larger share of the voltage.
 
 ## How It's Best Learned
-Connect two light bulbs in series with a battery and observe that they are dimmer than a single bulb. Remove one bulb and watch both go out (the circuit breaks). Use a multimeter to verify that current is the same everywhere and that the voltages across individual components add up to the battery voltage.
+Use only a new plain zinc-carbon AA or AAA battery, 1.5 volts, in a holder, never a button, lithium, rechargeable, 9 volt or car battery, and never an outlet. A grown-up is beside you, builds the circuit and puts the battery in last. The bulb is always in the loop; never put a wire, foil or paper clip from one battery end to the other: it gets hot enough to burn. If a wire or the battery gets warm, let go and step back. With two small bulbs in holders in one loop, observe that they are dimmer than one. The grown-up unscrews one bulb, and both go out (the circuit breaks). Take the currents and voltages from a free online circuit simulator or a table: current is the same everywhere, and the voltages across individual components add up to the battery voltage. A meter set to current and put across the battery is a short circuit.
 
 ## Common Misconceptions
 - Current is used up by the first component, leaving less for the second. (Current is the same through every component in a series circuit. It is voltage that gets divided.)

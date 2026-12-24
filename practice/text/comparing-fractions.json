@@ -1,0 +1,153 @@
+{
+ "title": "Comparing fractions",
+ "intro": "Your child is learning to tell which fraction is larger and to give a reason that always works. One half and 1 are good marks to compare with, as long as both fractions are parts of the same whole.",
+ "errors": {
+  "counts-the-missing-parts": {
+   "means": "Your child may forget that the parts are of different sizes.",
+   "next": "Ask, \"How large is one missing part here, and how large is it there?\""
+  },
+  "looks-at-one-number": {
+   "means": "Your child may be comparing whole numbers and not fractions.",
+   "next": "Ask of each one, \"Is it more or less than one half?\""
+  },
+  "starts-at-the-end": {
+   "means": "Your child may have started with the largest.",
+   "next": "Ask, \"Which one comes first, the smallest or the largest?\""
+  },
+  "swaps-two-steps": {
+   "means": "Your child may have compared only one pair.",
+   "next": "Compare them two at a time."
+  },
+  "trusts-a-bad-reason": {
+   "means": "Your child may be looking at the answer only.",
+   "next": "Try the same reason on 1/8 and 1/4. Ask, \"Does it still work?\""
+  },
+  "thinks-the-answer-is-wrong": {
+   "means": "Your child may be judging by the reason, or by single numbers.",
+   "next": "Draw both fractions, one bar under the other."
+  },
+  "takes-wrong-for-right": {
+   "means": "Your child may go by the size of the numbers.",
+   "next": "Compare each fraction with one half, or draw them."
+  },
+  "doubts-a-good-reason": {
+   "means": "Your child may not see why this reason always holds.",
+   "next": "Try the same reason on two other fractions. Ask, \"Does it ever go wrong?\""
+  }
+ },
+ "tasks": {
+  "more-than-a-half": {
+   "title": "Which one is more?",
+   "about": "This checks whether your child can compare two fractions by way of one half."
+  },
+  "smallest-first": {
+   "title": "Smallest first",
+   "about": "This checks whether your child can put three fractions in order."
+  },
+  "is-the-reason-any-good": {
+   "title": "Is the reason any good?",
+   "about": "This checks whether your child judges the reason and not only the answer."
+  },
+  "one-in-between": {
+   "title": "One in between",
+   "materials": "Paper and a pencil.",
+   "setup": "Write {a} and {b} on the paper, far apart.",
+   "say": "Ask, \"Can you find a fraction that lies between these two? How can you be sure that it does?\" Some that work: {x}. A way to find one: {h}. Then ask, \"Is there another one between yours and {b}?\"",
+   "watch": [
+    {
+     "see": "Finds one and shows why.",
+     "means": "Your child may have a sure way to compare.",
+     "next": "Ask, \"How many are there?\" There is no end to them."
+    },
+    {
+     "see": "Says there is none.",
+     "means": "Your child may think that nothing fits between two numbers that look like neighbors.",
+     "next": "Cut the parts of both into smaller ones. A way to do it: {h}."
+    },
+    {
+     "see": "Adds top to top and bottom to bottom.",
+     "means": "This always lands between the two, though it is not how fractions are added.",
+     "next": "Say that it works here, then ask for a check by another way."
+    },
+    {
+     "see": "Guesses one that lies outside.",
+     "means": "Your child may be comparing the numbers one by one.",
+     "next": "Mark a line from 0 to 1 and put all three on it."
+    }
+   ],
+   "values": {
+    "in twenty-fourths: 8/24 and 12/24, so 9/24, 10/24 and 11/24 lie between": "in twenty-fourths they are 8/24 and 12/24, so 9/24, 10/24 and 11/24 lie between",
+    "in eighths: 4/8 and 6/8, so 5/8 lies between": "in eighths they are 4/8 and 6/8, so 5/8 lies between",
+    "in tenths: 6/10 and 8/10, so 7/10 lies between": "in tenths they are 6/10 and 8/10, so 7/10 lies between",
+    "in fortieths: 8/40 and 10/40, so 9/40 lies between": "in fortieths they are 8/40 and 10/40, so 9/40 lies between",
+    "in twelfths: 10/12 and 12/12, so 11/12 lies between": "in twelfths they are 10/12 and 12/12, so 11/12 lies between"
+   }
+  },
+  "hang-them-in-order": {
+   "title": "Hang them in order",
+   "materials": "Five slips of paper and a pencil.",
+   "setup": "Write one size on each slip: {s}. Lay the slips down mixed up.",
+   "say": "Say, \"These are the sizes of {w}. Put them in order, smallest first.\" Ask, \"Which two were hard? How did you decide?\" Answer: {o}. To check, count them all in one kind of part, in {k}. Then ask, \"Where does {c} go?\" Answer: {r}.",
+   "watch": [
+    {
+     "see": "Uses one half as a mark first.",
+     "means": "That is a quick and sound way.",
+     "next": "Ask, \"Which ones did that not settle?\""
+    },
+    {
+     "see": "Orders them by the bottom number.",
+     "means": "Your child may think that a larger bottom number always means a larger size, or always a smaller one.",
+     "next": "Take two of them and draw them as bars of one length."
+    },
+    {
+     "see": "Changes all of them into one kind of part.",
+     "means": "That way is sure and slow.",
+     "next": "Ask, \"Which could you have placed without that?\""
+    },
+    {
+     "see": "Swaps two that are close.",
+     "means": "These two really are close.",
+     "next": "Write just these two with the same bottom number."
+    }
+   ],
+   "safety": "Use the slips only. The real tools and cups stay where they are."
+  }
+ },
+ "lines": {
+  "cf-a": "Put them in order. Start with the smallest. Tap them in order. Then tap the check mark.",
+  "cf-b": "Put them in order. Start with the smallest. Tap them in order. Then tap the check mark.",
+  "cf-c": "Put them in order. Start with the smallest. Tap them in order. Then tap the check mark.",
+  "cf-d": "Put them in order. Start with the smallest. Tap them in order. Then tap the check mark.",
+  "cf-e": "Put them in order. Start with the smallest. Tap them in order. Then tap the check mark.",
+  "cf-a.why": "3/20 is less than 5/20, and 5/20 is 1/4. 5/12 is just under a half. 4/5 is well over it.",
+  "cf-b.why": "2/15 is less than 3/15, and 3/15 is 1/5. 3/8 is under a half. 2/3 and 7/8 are over it, and 7/8 is closer to 1.",
+  "cf-c.why": "1/9 is the smallest. 3/10 is 9/30 and 1/3 is 10/30. 5/8 is less than 6/8, which is 3/4. 5/6 is only 1/6 short of 1.",
+  "cf-d.why": "2/9 is less than 2/8, and 2/8 is 1/4. 5/12 is under a half. 3/5 is 24/40 and 5/8 is 25/40. 3/4 is 6/8.",
+  "cf-e.why": "1/12 is tiny. 2/7 is less than 2/5. 5/9 is just over a half. 3/4 is 1/4 short of 1, and 6/7 is only 1/7 short.",
+  "reason": "Somebody says this. What do you think of it? Tap one. Then tap the check mark.",
+  "reason.good": "The fractions are compared rightly, and the reason always works.",
+  "reason.luck": "The answer is right by luck. The reason goes wrong with other fractions.",
+  "reason.wrong": "The fractions are compared the wrong way.",
+  "reason.w0": "Both count eighths, so more eighths is more.",
+  "reason.w1": "There are two parts each time, and a fifth is smaller than a third.",
+  "reason.w2": "5 of 9 is more than half of the parts.",
+  "reason.w3": "3/7 is under one half and 5/8 is over it.",
+  "reason.w4": "7/8 is 1/8 short of 1, and 5/6 is 1/6 short. 1/8 is the smaller gap.",
+  "reason.w5": "In twelfths the parts are the same size, so you can count them.",
+  "reason.w6": "Two tenths make one fifth, so 4 tenths are 2 fifths.",
+  "reason.w7": "5/6 is more. But the same reason would make 1/6 more than 1/2.",
+  "reason.w8": "7/8 is more. But the same reason would make 7/20 more than 3/4.",
+  "reason.w9": "3/4 is more. But the same reason would make 1/4 more than 1/3.",
+  "reason.w10": "2/3 is more. But the same reason would make 1/3 more than 5/6.",
+  "reason.w11": "4/5 is more. But the same reason would make 1/5 more than 6/7.",
+  "reason.w12": "5/8 is more. But the same reason would make 2/9 more than 1/4.",
+  "reason.w13": "9/10 is more. But the same reason would make 9/30 more than 2/3.",
+  "reason.w14": "Eighths are smaller than fourths, so 1/8 is less.",
+  "reason.w15": "The missing parts are not the same size. 1/6 is smaller than 1/4, so 5/6 is more.",
+  "reason.w16": "Half of 12 is 6, so 5/12 is less than a half.",
+  "reason.w17": "2/3 is 6/9, and that is more than 5/9.",
+  "reason.w18": "One large part is still less than four smaller ones. 1/3 is 5/15, and 4/5 is 12/15.",
+  "reason.w19": "2/7 is under one half and 5/8 is over it.",
+  "reason.w20": "7/10 is over one half and 3/8 is under it."
+ }
+}

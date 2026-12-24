@@ -1,0 +1,461 @@
+{
+ "topic": "character-feelings-and-motivation",
+ "understand": {
+  "why": "motivation is why somebody does something: what they want, fear, feel or believe",
+  "same": "the same act can have different reasons: one hides a letter to surprise somebody, another out of shame",
+  "show": "writers often do not say it; you find it in what somebody does, says and thinks",
+  "words": "what people say and what they do may not match; then look twice",
+  "two": "somebody can want two things at once that do not go together; this makes a story exciting",
+  "change": "a reason can change in the middle of a story",
+  "not": "to understand why is not to say that it was right",
+  "real": "with real people you cannot look inside; you can guess kindly, and ask"
+ },
+ "can": {
+  "why": {
+   "claim": "recognize",
+   "does": "finds the reason that the text points to"
+  },
+  "want": {
+   "claim": "recognize",
+   "does": "links an act to what somebody wants"
+  },
+  "three": {
+   "claim": "produce",
+   "does": "finds different reasons for one act"
+  },
+  "pull": {
+   "claim": "explain",
+   "does": "says what pulls somebody in two directions"
+  },
+  "talk": {
+   "claim": "transfer",
+   "does": "answers as a character, with reasons from the text"
+  }
+ },
+ "errors": {
+  "goes-by-what-is-usual": {
+   "looks": "gives the reason most people would have",
+   "suggests": "may read with own knowledge and not with the text; common around seven",
+   "next": "ask: which words tell why this one did it?"
+  },
+  "says-what-not-why": {
+   "looks": "says what they do and not why",
+   "suggests": "may take the act for the answer",
+   "next": "ask: and what did they want by it?"
+  },
+  "believes-the-words": {
+   "looks": "takes what somebody says for the reason",
+   "suggests": "may not have looked at what they do",
+   "next": "ask: do the words and the deeds fit together?"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks a near one",
+   "suggests": "may have read only a part of it",
+   "next": "both could be behind such an act: which word in the clue decides?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks one that does not fit at all",
+   "suggests": "may be new, or a guess",
+   "next": "ask: what will be different if it works?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "why-did-they-do-it",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 8,
+   "params": {
+    "ask": "why",
+    "items": [
+     {
+      "id": "light",
+      "show": "Every night Amir leaves the hall light on. He is not afraid of the dark. But his grandmother gets up at night, and she sees badly.",
+      "a": "so that his grandmother is safe",
+      "no": {
+       "because the dark scares him": "goes-by-what-is-usual",
+       "he leaves the hall light on": "says-what-not-why"
+      }
+     },
+     {
+      "id": "race",
+      "show": "Lena was far ahead. Then she heard her brother cry behind her. She stopped and turned around.",
+      "a": "to help her brother",
+      "no": {
+       "she was out of breath": "goes-by-what-is-usual",
+       "she stopped and turned around in the race": "says-what-not-why"
+      }
+     },
+     {
+      "id": "coat",
+      "show": "“I am not cold at all,” said Jo, with blue lips. There was only one coat, and Jo pushed it over to Kim.",
+      "a": "Kim should have the coat",
+      "no": {
+       "Jo is not cold": "believes-the-words",
+       "Jo pushes the coat over to Kim": "says-what-not-why"
+      }
+     },
+     {
+      "id": "chess",
+      "show": "Uncle Ed is a very good player. Today he makes one bad move after another. His little niece has never won before.",
+      "a": "he wants her to win",
+      "no": {
+       "he has forgotten how to play": "goes-by-what-is-usual",
+       "he moves badly": "says-what-not-why"
+      }
+     },
+     {
+      "id": "party",
+      "show": "Ravi said that he had to stay home and clean his shoes. The shoes were clean. He had no money for a gift, and he told nobody.",
+      "a": "he was ashamed to come without a gift",
+      "no": {
+       "he had to clean his shoes": "believes-the-words",
+       "he does not like parties at all": "goes-by-what-is-usual"
+      }
+     },
+     {
+      "id": "queen",
+      "show": "The queen gave the thief a job in her kitchen. As a girl she had been hungry, too.",
+      "a": "she remembers being hungry",
+      "no": {
+       "she needs a good cook": "goes-by-what-is-usual",
+       "she gave him a job": "says-what-not-why"
+      }
+     },
+     {
+      "id": "quiet",
+      "show": "Mia knew the answer. She looked at Tom, who had his hand up for the first time this year. She put her own hand down.",
+      "a": "to give Tom his chance",
+      "no": {
+       "she did not know it": "goes-by-what-is-usual",
+       "she put her hand down quickly": "says-what-not-why"
+      }
+     },
+     {
+      "id": "wall",
+      "show": "The two farmers built the wall higher each year. Neither could remember why they had quarreled. “He has to say sorry first,” each of them said.",
+      "a": "neither wants to give in",
+      "no": {
+       "to keep the sheep apart": "goes-by-what-is-usual",
+       "they build the wall higher": "says-what-not-why"
+      }
+     },
+     {
+      "id": "book",
+      "show": "“I only came in to get warm,” said the old sailor, and he read the same page about ships three times.",
+      "a": "he misses the sea",
+      "no": {
+       "to get warm": "believes-the-words",
+       "he reads a page about ships three times over": "says-what-not-why"
+      }
+     },
+     {
+      "id": "tooth",
+      "show": "Bea hid the note from school under her plate. She was not in trouble. She had been chosen to sing alone, and she did not dare.",
+      "a": "she is afraid to sing alone",
+      "no": {
+       "she has done something bad": "goes-by-what-is-usual",
+       "she hid it under her plate": "says-what-not-why"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-do-they-want",
+   "can": "want",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "matchUp",
+   "items": 9,
+   "params": {
+    "ask": "want",
+    "pairs": [
+     {
+      "q": "She keeps the cake out of sight until the guest of honor is there.",
+      "a": "to surprise somebody",
+      "near": [
+       "to hide a feeling",
+       "to make up for something"
+      ]
+     },
+     {
+      "q": "He stands between the barking dog and his little sister.",
+      "a": "to protect somebody",
+      "near": [
+       "to make a friend",
+       "to prove something"
+      ]
+     },
+     {
+      "q": "She has seen enough people today. She shuts her door and puts up a sign: Not now.",
+      "a": "to be alone",
+      "near": [
+       "to hide a feeling",
+       "to protect somebody"
+      ]
+     },
+     {
+      "q": "He sings louder each time the others look away.",
+      "a": "to be noticed",
+      "near": [
+       "to prove something",
+       "to make a friend"
+      ]
+     },
+     {
+      "q": "She broke the cup, and now she is mending it.",
+      "a": "to make up for something",
+      "near": [
+       "to find something out",
+       "to surprise somebody"
+      ]
+     },
+     {
+      "q": "He laughs loudly, so that nobody sees that he is close to tears.",
+      "a": "to hide a feeling",
+      "near": [
+       "to be noticed",
+       "to be alone"
+      ]
+     },
+     {
+      "q": "She takes the old clock apart and looks at each wheel.",
+      "a": "to find something out",
+      "near": [
+       "to make up for something",
+       "to own something"
+      ]
+     },
+     {
+      "q": "He moves over on the bench and pats the seat for the new boy.",
+      "a": "to make a friend",
+      "near": [
+       "to be noticed",
+       "to protect somebody"
+      ]
+     },
+     {
+      "q": "“I did climb it,” he says. Nobody believes him, so he climbs it again.",
+      "a": "to prove something",
+      "near": [
+       "to be noticed",
+       "to find something out"
+      ]
+     },
+     {
+      "q": "She saves every coin for the red bike in the window.",
+      "a": "to own something",
+      "near": [
+       "to surprise somebody",
+       "to prove something"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-act-three-reasons",
+   "can": "three",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "act": "A boy gives away his best marble.",
+      "ways": "he is fond of the one who gets it / he wants to be let into the game / he has done something and feels bad"
+     },
+     {
+      "act": "A woman crosses the street when she sees her neighbor.",
+      "ways": "she owes him money / she has a cold and does not want to give it to him / she is hiding his birthday present"
+     },
+     {
+      "act": "A knight does not draw his sword.",
+      "ways": "he is afraid / he has promised never to fight again / he knows who is behind the mask"
+     },
+     {
+      "act": "A girl says no to the leading part in the play.",
+      "ways": "she wants to paint the set / she is afraid of forgetting the words / her friend wanted it so much"
+     }
+    ]
+   },
+   "materials": "none; paper if child likes to write",
+   "setup": "say what somebody does: {act}",
+   "ask": "child finds three different reasons, as different as can be | if stuck: what might they want? what might they fear? what do they know that others do not? | some ways: {ways} | child chooses one and says two sentences that let a reader notice it, without saying it | you guess the reason | ask: do you like this one more or less now that you know why?",
+   "watch": [
+    {
+     "see": "finds reasons that change how you see the person",
+     "means": "may see that an act alone tells little",
+     "next": "do it with somebody from a book"
+    },
+    {
+     "see": "gives one reason three times in other words",
+     "means": "the first idea is strong",
+     "next": "ask: and if they were brave, not scared?"
+    },
+    {
+     "see": "says: because he is good, or bad",
+     "means": "a name for the person, not a reason",
+     "next": "ask: what does he want just then?"
+    },
+    {
+     "see": "starts to talk about somebody real",
+     "means": "may be thinking of a true event",
+     "next": "listen; do not guess at real people’s reasons for practice"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "pulled-both-ways",
+   "can": "pull",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "scene": "Noor finds a wallet. The owner’s name is in it. In the shop window stands the drum she has wanted for a year.",
+      "a": "give it back at once",
+      "b": "keep the money for the drum"
+     },
+     {
+      "scene": "The fox cub wants to see the world. His mother is ill, and he is the only one who can bring her food.",
+      "a": "go out into the world",
+      "b": "stay with her"
+     },
+     {
+      "scene": "Captain Roe has promised to be home by winter. On the last island he hears somebody calling from the fog.",
+      "a": "sail home as he promised",
+      "b": "look for the one who calls"
+     },
+     {
+      "scene": "Pim knows who broke the window. It was his best friend. The teacher blames the new boy.",
+      "a": "tell what he knows",
+      "b": "not betray his friend"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "read: {scene}",
+   "ask": "you are one voice inside: {a} | child is the other: {b} | each says why, and what it feels like, three times by turns | then ask: what do they do? | child tells how it goes on, and what it costs | ask: did one of the two wishes win, or did they find a third way? | ask: was it what they wanted most, or what they thought was right?",
+   "watch": [
+    {
+     "see": "gives both wishes a good reason",
+     "means": "may see why it is hard",
+     "next": "look for such a place in a book"
+    },
+    {
+     "see": "makes one voice silly",
+     "means": "has decided already",
+     "next": "swap voices"
+    },
+    {
+     "see": "finds a third way",
+     "means": "strong",
+     "next": "ask: what does it cost?"
+    },
+    {
+     "see": "says what is right and leaves it there",
+     "means": "knows the rule",
+     "next": "ask: and why is it hard all the same?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "ask-them-yourself",
+   "can": "talk",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "from": [
+      "a book you are reading",
+      "an old tale you both know",
+      "a film or a show you both know"
+     ],
+     "who": [
+      "the one who made the trouble",
+      "the one who helped",
+      "somebody who says very little"
+     ]
+    }
+   },
+   "materials": "a chair",
+   "setup": "choose somebody from {from}: {who}",
+   "ask": "child sits on the chair and is this person | you ask: what did you want? what were you afraid of? why did you not tell anybody? would you do it again? | child answers as I | after each answer you may ask: where does the story show that? | child steps off the chair and says: which answers stand in the story, and which did I make up? | swap",
+   "watch": [
+    {
+     "see": "answers with something from the story",
+     "means": "may build on what the text shows",
+     "next": "ask the same questions of the opposite person"
+    },
+    {
+     "see": "makes most of it up",
+     "means": "good playing",
+     "next": "ask: which one could we check?"
+    },
+    {
+     "see": "says: I am evil, that is why",
+     "means": "people in cartoons talk like that",
+     "next": "ask: what did you hope to get?"
+    },
+    {
+     "see": "does not want to play a role",
+     "means": "some do not like it",
+     "next": "child writes a letter from this person, or you sit on the chair"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "what a character feels, by itself": "feelings-in-stories covers it",
+  "who was right": "a good talk, but another question",
+  "why somebody in child’s own life did something": "guessing at real people can hurt; ask them"
+ },
+ "sources": [
+  "https://frontiersin.org/articles/10.3389/fpsyg.2014.00168/full"
+ ],
+ "lines": {
+  "why.light": "why does Amir leave the light on?",
+  "why.light.why": "the text says that he is not afraid and tells about his grandmother’s eyes",
+  "why.race": "why did Lena stop?",
+  "why.race.why": "she stops when she hears him cry",
+  "why.coat": "why does Jo say that?",
+  "why.coat.why": "blue lips show that Jo is cold; pushing the coat over shows what Jo wants",
+  "why.chess": "why does Uncle Ed play badly?",
+  "why.chess.why": "he is good, and she has never won: that explains the bad moves",
+  "why.party": "why did Ravi stay away from the party?",
+  "why.party.why": "the shoes were clean, so this was not the reason; the missing gift was",
+  "why.queen": "why was the queen kind to the thief?",
+  "why.queen.why": "the second sentence tells of her own hunger, and there is nothing about needing a cook",
+  "why.quiet": "why did Mia put her hand down?",
+  "why.quiet.why": "she knew it; she looked at Tom first",
+  "why.wall": "why does the wall go on growing?",
+  "why.wall.why": "they have forgotten the quarrel; each waits for the other to say sorry",
+  "why.book": "what else brings the sailor to the library?",
+  "why.book.why": "somebody who only wants to get warm does not read about ships three times",
+  "why.tooth": "why did Bea hide the note?",
+  "why.tooth.why": "the text says that she is not in trouble and that she does not dare to sing",
+  "want": "what is behind it?",
+  "want.why": "ask what would be different for them if it worked: this is what they want"
+ }
+}

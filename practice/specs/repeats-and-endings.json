@@ -1,0 +1,486 @@
+{
+ "topic": "repeats-and-endings",
+ "understand": {
+  "end": "the repeat sign :‖ says: go back and play this part once more; the second time go on",
+  "start": "you go back to the sign ‖: ; if there is none, to the beginning",
+  "look": "on paper it is a thin and a thick line with two dots; the dots stand on the side of the part that is repeated",
+  "endings": "endings: the first time you play the bars under 1., the second time you skip them and play those under 2.",
+  "twice": "a repeat means twice in all, unless the page says otherwise",
+  "path": "the signs save paper; they are a way to write the path, and the path can also be written out",
+  "vary": "players may play it a bit differently the second time, for example softer; often they do not"
+ },
+ "can": {
+  "follow": {
+   "claim": "recognize",
+   "does": "reads the path from the signs"
+  },
+  "short": {
+   "claim": "recognize",
+   "does": "finds the short way to write a path"
+  },
+  "walk": {
+   "claim": "produce",
+   "does": "walks or points along the path"
+  },
+  "write": {
+   "claim": "produce",
+   "does": "writes something long in a short way"
+  },
+  "ends": {
+   "claim": "explain",
+   "does": "says what the two endings are good for"
+  }
+ },
+ "errors": {
+  "plays-it-once": {
+   "looks": "goes past the sign",
+   "suggests": "may not have noticed the dots",
+   "next": "stop at each :‖ and ask: have I been back yet?"
+  },
+  "goes-back-too-far": {
+   "looks": "goes back to the very beginning although a start sign is there",
+   "suggests": "without that sign it would be right",
+   "next": "look back until the dots face you: ‖:"
+  },
+  "plays-both-endings": {
+   "looks": "plays ending 1 and ending 2 one after the other",
+   "suggests": "they stand side by side",
+   "next": "the second time cover ending 1 with your finger"
+  },
+  "plays-the-same-ending-twice": {
+   "looks": "plays ending 1 both times",
+   "suggests": "may have forgotten the 2.",
+   "next": "ask: which time is it?"
+  },
+  "repeats-too-little": {
+   "looks": "repeats only the last bar",
+   "suggests": "may think that the sign belongs to the bar beside it",
+   "next": "look for where the part begins"
+  },
+  "repeats-the-wrong-part": {
+   "looks": "repeats a part that is not between the signs",
+   "suggests": "may be unsure where the signs stand",
+   "next": "write down what lies between ‖: and :‖"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-way-does-it-go",
+   "can": "follow",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "askAbout",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "path",
+    "items": [
+     {
+      "id": "p1",
+      "show": "‖: A B :‖ C",
+      "a": "A B A B C",
+      "no": {
+       "A B C": "plays-it-once",
+       "A B B C": "repeats-too-little"
+      }
+     },
+     {
+      "id": "p2",
+      "show": "A ‖: B :‖ C",
+      "a": "A B B C",
+      "no": {
+       "A B A B C": "goes-back-too-far",
+       "A B C": "plays-it-once"
+      }
+     },
+     {
+      "id": "p3",
+      "show": "A B :‖ C",
+      "a": "A B A B C",
+      "no": {
+       "A B B C": "repeats-too-little",
+       "A B C": "plays-it-once"
+      }
+     },
+     {
+      "id": "p4",
+      "show": "‖: A :‖ ‖: B :‖",
+      "a": "A A B B",
+      "no": {
+       "A A B A B": "goes-back-too-far",
+       "A B": "plays-it-once"
+      }
+     },
+     {
+      "id": "p5",
+      "show": "A ‖: B C :‖ D",
+      "a": "A B C B C D",
+      "no": {
+       "A B C A B C D": "goes-back-too-far",
+       "A B C C D": "repeats-too-little"
+      }
+     },
+     {
+      "id": "e1",
+      "show": "‖: A 1. B :‖ 2. C",
+      "a": "A B A C",
+      "no": {
+       "A B A B C": "plays-both-endings",
+       "A B A B": "plays-the-same-ending-twice"
+      }
+     },
+     {
+      "id": "e2",
+      "show": "‖: A B 1. C :‖ 2. D",
+      "a": "A B C A B D",
+      "no": {
+       "A B C A B C D": "plays-both-endings",
+       "A B C A B C": "plays-the-same-ending-twice"
+      }
+     },
+     {
+      "id": "e3",
+      "show": "‖: A 1. B :‖ 2. C D",
+      "a": "A B A C D",
+      "no": {
+       "A B A B C D": "plays-both-endings",
+       "A B A B D": "plays-the-same-ending-twice"
+      }
+     },
+     {
+      "id": "e4",
+      "show": "A ‖: B 1. C :‖ 2. D",
+      "a": "A B C B D",
+      "no": {
+       "A B C A B D": "goes-back-too-far",
+       "A B C B C D": "plays-both-endings"
+      }
+     },
+     {
+      "id": "p6",
+      "show": "A B C :‖",
+      "a": "A B C A B C",
+      "no": {
+       "A B C": "plays-it-once",
+       "A B C C": "repeats-too-little"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-short-way-to-write-it",
+   "can": "short",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "short",
+    "items": [
+     {
+      "id": "w1",
+      "show": "A A B",
+      "a": "‖: A :‖ B",
+      "no": {
+       "‖: A B :‖": "repeats-the-wrong-part",
+       "A ‖: B :‖": "repeats-the-wrong-part"
+      }
+     },
+     {
+      "id": "w2",
+      "show": "A B A B",
+      "a": "‖: A B :‖",
+      "no": {
+       "A ‖: B :‖": "repeats-the-wrong-part",
+       "‖: A :‖ ‖: B :‖": "repeats-the-wrong-part"
+      }
+     },
+     {
+      "id": "w3",
+      "show": "A B B",
+      "a": "A ‖: B :‖",
+      "no": {
+       "A B :‖": "goes-back-too-far",
+       "‖: A :‖ B": "repeats-the-wrong-part"
+      }
+     },
+     {
+      "id": "w4",
+      "show": "A A B B",
+      "a": "‖: A :‖ ‖: B :‖",
+      "no": {
+       "‖: A B :‖": "repeats-the-wrong-part",
+       "A ‖: B :‖": "plays-it-once"
+      }
+     },
+     {
+      "id": "w5",
+      "show": "A B A C",
+      "a": "‖: A 1. B :‖ 2. C",
+      "no": {
+       "‖: A B :‖ C": "plays-both-endings",
+       "‖: A :‖ B C": "repeats-the-wrong-part"
+      }
+     },
+     {
+      "id": "w6",
+      "show": "A B C A B D",
+      "a": "‖: A B 1. C :‖ 2. D",
+      "no": {
+       "‖: A B C :‖ D": "plays-both-endings",
+       "‖: A B :‖ C D": "repeats-the-wrong-part"
+      }
+     },
+     {
+      "id": "w7",
+      "show": "A B C B C",
+      "a": "A ‖: B C :‖",
+      "no": {
+       "A B C :‖": "goes-back-too-far",
+       "A B ‖: C :‖": "repeats-too-little"
+      }
+     },
+     {
+      "id": "w8",
+      "show": "A B B C",
+      "a": "A ‖: B :‖ C",
+      "no": {
+       "A B :‖ C": "goes-back-too-far",
+       "A ‖: B C :‖": "repeats-the-wrong-part"
+      }
+     },
+     {
+      "id": "w9",
+      "show": "A B C D",
+      "a": "A B C D",
+      "no": {
+       "‖: A B :‖ C D": "repeats-the-wrong-part",
+       "A B ‖: C D :‖": "repeats-the-wrong-part"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "walk-the-page",
+   "can": "walk",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "row": "‖: clap, nod :‖ turn",
+      "path": "clap, nod, clap, nod, turn"
+     },
+     {
+      "row": "clap ‖: nod, tap :‖ turn",
+      "path": "clap, nod, tap, nod, tap, turn"
+     },
+     {
+      "row": "‖: Clap, Nod, 1. Tap :‖ 2. Turn",
+      "path": "clap, nod, tap, clap, nod, turn"
+     },
+     {
+      "row": "clap, tap :‖ nod",
+      "path": "clap, tap, clap, tap, nod"
+     }
+    ]
+   },
+   "materials": "one sheet of paper for each move and one for each sign | tape, or a table",
+   "setup": "write each on a sheet of its own and lay them in a row; the commas stay away: {row} | sheets on the floor: tape them down, or lay them out on a table and point",
+   "ask": "child bets: how many moves will it be? | child walks beside the row, or points, and does what is there; you watch | was a sign missed? do not say it; ask: what did this one want? | the path: {path} | then child moves one sign or adds one, and you walk | ask: what has changed by moving it? | on real music the letters are bars and the signs are printed as a thin and a thick line with two dots",
+   "watch": [
+    {
+     "see": "goes back to the right place and then on",
+     "means": "may read the signs as orders",
+     "next": "write one with two repeats"
+    },
+    {
+     "see": "goes round and round",
+     "means": "back means back each time",
+     "next": "say: once back, then on; lay a coin on the sign after the first time"
+    },
+    {
+     "see": "does both endings in a row",
+     "means": "they lie side by side",
+     "next": "turn over ending 1 after the first time"
+    },
+    {
+     "see": "goes back to the very start each time",
+     "means": "overlooks the start sign",
+     "next": "ask: where do the dots face you?"
+    }
+   ],
+   "safety": "step beside the sheets, not on them; clear floor, shoes or bare feet, not socks; step softly"
+  },
+  {
+   "id": "make-it-short",
+   "can": "write",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "long": "tea, bread, tea, bread, jam",
+      "short": "‖: tea, bread :‖ jam"
+     },
+     {
+      "long": "up, down, side, up, down, stop",
+      "short": "‖: Up, Down, 1. Side :‖ 2. Stop"
+     },
+     {
+      "long": "ding, dong, dong, ding",
+      "short": "ding ‖: dong :‖ ding"
+     },
+     {
+      "long": "hop, hop, clap, clap, bow",
+      "short": "‖: hop :‖ ‖: clap :‖ bow"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "say it aloud in an even beat and write it out in full: {long}",
+   "ask": "child finds what comes twice | writes it with as few words as possible, using ‖: and :‖ , and 1. and 2. if needed | you say it from the short version only; is it still the same? | one way: {short} | ask: how many words did we save? | then child makes a long one for you | ask: when is it not worth it?",
+   "watch": [
+    {
+     "see": "the short one gives back the long one",
+     "means": "may use the signs both ways",
+     "next": "one with two endings"
+    },
+    {
+     "see": "shortens so far that something is lost",
+     "means": "eager to save",
+     "next": "say it from the page and compare word by word"
+    },
+    {
+     "see": "finds another short way",
+     "means": "there can be more than one",
+     "next": "check it: does it give the same?"
+    },
+    {
+     "see": "writes twice beside it, not signs",
+     "means": "clear, too; some pages do so",
+     "next": "ask: could you show it with dots?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "two-endings-for-one-tune",
+   "can": "ends",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "start": "The cat went out to see the moon,",
+      "e1": "and who came too?",
+      "e2": "and she was home by noon."
+     },
+     {
+      "start": "We rowed and rowed across the bay,",
+      "e1": "is that the shore?",
+      "e2": "and slept there till the day."
+     },
+     {
+      "start": "The soup was hot, the soup was red,",
+      "e1": "who has a spoon?",
+      "e2": "and so we all had bread."
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "we made it up; write it with signs: ‖: {start} 1. {e1} :‖ 2. {e2}",
+   "ask": "say or sing it after the signs, on any tune | ask: how does it feel after ending 1? and after ending 2? | read it with the endings swapped | ask: which one wants to go on, and which one can stop? | child writes a new ending 1 or 2 | ask: why does a composer not simply write the same end twice? | look at a page of real music if you have one: is there a 1. and a 2. under a bracket?",
+   "watch": [
+    {
+     "see": "says that 1 leaves it open and 2 closes",
+     "means": "may hear why there are two",
+     "next": "hum two endings with no words"
+    },
+    {
+     "see": "likes them swapped",
+     "means": "also possible",
+     "next": "ask: would the listeners know that it is over?"
+    },
+    {
+     "see": "says both, one after the other",
+     "means": "they stand side by side",
+     "next": "cover 1 the second time"
+    },
+    {
+     "see": "finds no real music at home",
+     "means": "many homes have none",
+     "next": "a hymn book, a school book or the library may have some"
+    }
+   ],
+   "safety": "sing, do not shout; nothing loud close to an ear; music at a volume you can talk over"
+  }
+ ],
+ "left_out": {
+  "D.C., D.S. and coda": "later signs",
+  "fast sight-reading": "no race",
+  "form in letters": "repeating-and-contrasting-sections covers it"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Repeat_sign"
+ ],
+ "lines": {
+  "path.p1": "each letter is a bar; ‖: starts a repeat and :‖ ends it: what is played?",
+  "path.p1.why": "A and B stand between the signs; they come twice, and then C",
+  "path.p2": "each letter is a bar; ‖: starts a repeat and :‖ ends it: what is played?",
+  "path.p2.why": "the start sign stands after A, so only B comes twice",
+  "path.p3": "each letter is a bar; ‖: starts a repeat and :‖ ends it: what is played?",
+  "path.p3.why": "there is no start sign, so you go back to the beginning",
+  "path.p4": "each letter is a bar; ‖: starts a repeat and :‖ ends it: what is played?",
+  "path.p4.why": "two repeats: first A twice, then B twice",
+  "path.p5": "each letter is a bar; ‖: starts a repeat and :‖ ends it: what is played?",
+  "path.p5.why": "back to the start sign before B, not to A",
+  "path.e1": "each letter is a bar; ‖: starts a repeat and :‖ ends it: what is played?",
+  "path.e1.why": "first time A and ending 1, second time A and ending 2; B is skipped the second time",
+  "path.e2": "each letter is a bar; ‖: starts a repeat and :‖ ends it: what is played?",
+  "path.e2.why": "the second time you jump over C to D",
+  "path.e3": "each letter is a bar; ‖: starts a repeat and :‖ ends it: what is played?",
+  "path.e3.why": "after ending 2 the piece goes on",
+  "path.e4": "each letter is a bar; ‖: starts a repeat and :‖ ends it: what is played?",
+  "path.e4.why": "back only to B; then ending 2",
+  "path.p6": "each letter is a bar; ‖: starts a repeat and :‖ ends it: what is played?",
+  "path.p6.why": "the sign stands at the end and there is no start sign: all of it once more",
+  "short.w1": "this is what you hear, bar by bar: which short way writes it?",
+  "short.w1.why": "only A comes twice",
+  "short.w2": "this is what you hear, bar by bar: which short way writes it?",
+  "short.w2.why": "A and B come as a pair, two times",
+  "short.w3": "this is what you hear, bar by bar: which short way writes it?",
+  "short.w3.why": "without the start sign one would go back to A",
+  "short.w4": "this is what you hear, bar by bar: which short way writes it?",
+  "short.w4.why": "each of them has a repeat of its own",
+  "short.w5": "this is what you hear, bar by bar: which short way writes it?",
+  "short.w5.why": "the start is the same, only the endings differ",
+  "short.w6": "this is what you hear, bar by bar: which short way writes it?",
+  "short.w6.why": "A B comes twice, first with C, then with D",
+  "short.w7": "this is what you hear, bar by bar: which short way writes it?",
+  "short.w7.why": "A comes only once, so the start sign stands after it",
+  "short.w8": "this is what you hear, bar by bar: which short way writes it?",
+  "short.w8.why": "B alone stands between the signs",
+  "short.w9": "this is what you hear, bar by bar: which short way writes it?",
+  "short.w9.why": "nothing comes twice, so there is nothing to shorten"
+ }
+}

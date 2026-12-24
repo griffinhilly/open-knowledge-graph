@@ -1,0 +1,219 @@
+{
+ "title": "Dividing with fractions",
+ "intro": "Your child is learning what dividing with fractions asks: how many quarters fit into 3, or how much each gets when 3 people share a half. Dividing by less than 1 gives more than you had.",
+ "errors": {
+  "misses-a-hidden-one": {
+   "means": "Your child may be looking at the digits only.",
+   "next": "Ask, \"How much is 4/4 of a pizza?\""
+  },
+  "thinks-division-shrinks": {
+   "means": "Your child may carry over what is true for 2, 3 and 4.",
+   "next": "Ask, \"Is the second number more than 1, less than 1, or just 1?\""
+  },
+  "wrong-group": {
+   "means": "Your child may be guessing, or worked too fast.",
+   "next": "Say the reason for each group aloud, then try this one again."
+  },
+  "thinks-times-grows": {
+   "means": "Your child may carry over what is true for 2, 3 and 4.",
+   "next": "Ask, \"Is the second number more than 1, less than 1, or just 1?\""
+  },
+  "multiplies-instead": {
+   "means": "Your child may forget what the division asks.",
+   "next": "Ask, \"How many of these fit into it?\""
+  },
+  "one-group-off": {
+   "means": "Your child may have counted the first one twice.",
+   "next": "Draw it and count again."
+  },
+  "flips-the-wrong-one": {
+   "means": "Your child may remember a trick without its reason.",
+   "next": "Ask, \"About how large must the answer be?\""
+  },
+  "adds-instead": {
+   "means": "Your child may not look at the sign.",
+   "next": "Read the line aloud."
+  },
+  "turns-the-division-round": {
+   "means": "Your child may think that the order does not matter.",
+   "next": "Ask, \"What is being shared or cut up?\""
+  },
+  "follows-the-word": {
+   "means": "Your child may go by one word or by the numbers, and not by what happens.",
+   "next": "Act the story out. Ask, \"What happens, and what is asked?\""
+  }
+ },
+ "tasks": {
+  "more-or-less-than-before": {
+   "title": "More or less than before?",
+   "about": "This checks whether your child can tell before working whether the result grows."
+  },
+  "how-much-is-it": {
+   "title": "How much is it?",
+   "about": "This checks whether your child can divide with fractions."
+  },
+  "which-line-fits-the-story": {
+   "title": "Which line fits the story?",
+   "about": "This checks whether your child can find what is cut up and what it is cut into."
+  },
+  "how-many-scoops": {
+   "title": "How many scoops?",
+   "materials": "Plastic measuring cups, water in a plastic jug, a plastic bowl, a tray and a cloth. If you have no 2/3 cup, fill 1/3 cup twice.",
+   "setup": "Put the bowl on the tray and pour {a} of water into it.",
+   "say": "Say, \"We take it out with this {c} measure.\" First ask, \"How many times will it fit? How would you write that?\" Answer: {w}. Your child scoops or pours and counts. Answer: {r}.",
+   "watch": [
+    {
+     "see": "Bets by asking how many make one cup.",
+     "means": "Your child may see that dividing counts how many fit.",
+     "next": "Ask, \"And if we had twice as much water?\""
+    },
+    {
+     "see": "Bets less than there was, because it is dividing.",
+     "means": "Your child may think that dividing always makes less.",
+     "next": "Ask, \"How many quarter cups fill one cup?\""
+    },
+    {
+     "see": "Does not know what to call the last part.",
+     "means": "The rest is a part of a scoop, not of a cup.",
+     "next": "Ask, \"How much of the measure is full now?\""
+    },
+    {
+     "see": "Gets a count that is a little off.",
+     "means": "Water sticks and spills.",
+     "next": "Pour full cups back in to see if it fits."
+    }
+   ],
+   "safety": "Stay beside your child. Use plastic, not glass. Use lukewarm water, never hot. Wipe up spills at once, because a wet floor is slippery. Empty the bowl at once when you are done. Keep small children away from the water.",
+   "values": {
+    "1 1/2: one full, then half of one": "1 1/2, which is one full measure and then half of one"
+   }
+  },
+  "share-a-part": {
+   "title": "Share a part",
+   "materials": "A sheet of paper and a pencil.",
+   "setup": "Your child folds the sheet into equal parts, or draws them, and shades {f} of it.",
+   "say": "Say, \"{n} people share the shaded part fairly. Show each part.\" Ask, \"How much of the whole sheet does each get?\" Answer: {r}, since {k}. Then say, \"Write it as a division.\" Answer: {f} ÷ {n} = {r}.",
+   "watch": [
+    {
+     "see": "Goes on cutting the unshaded parts too.",
+     "means": "Your child may see that the name depends on the whole sheet.",
+     "next": "Ask, \"What if one more person comes?\""
+    },
+    {
+     "see": "Names the part of the shaded piece, such as 1/3 for 1/2 ÷ 3.",
+     "means": "That is right for the shaded piece, but the whole is the sheet.",
+     "next": "Ask, \"How many of these would fill the whole sheet?\""
+    },
+    {
+     "see": "Cuts unequal parts.",
+     "means": "The drawing is hard.",
+     "next": "Fold instead of drawing."
+    }
+   ]
+  },
+  "is-that-so": {
+   "title": "Is that so?",
+   "materials": "Paper and a pencil.",
+   "setup": "Write down the claim: {s}.",
+   "say": "Say, \"Somebody says this. Is that so? How can you show it?\" Answer: {a}.",
+   "watch": [
+    {
+     "see": "Draws it, or asks how many fit.",
+     "means": "Your child has a way to test the rule.",
+     "next": "Ask your child to make up a false claim for you."
+    },
+    {
+     "see": "Uses the rule and cannot say why.",
+     "means": "The rule is right. The reason is still open.",
+     "next": "Go back to 3 ÷ 1/4 and draw three sheets."
+    },
+    {
+     "see": "Agrees with a wrong one.",
+     "means": "These are the usual slips.",
+     "next": "Ask, \"About how large must it be?\""
+    }
+   ],
+   "values": {
+    "not so: half of 5 is 5 ÷ 2; 5 ÷ 1/2 asks how many halves fit into 5: 10": "not so. Half of 5 is 5 ÷ 2; 5 ÷ 1/2 asks how many halves fit into 5: 10",
+    "not so: turn over the one you divide by, not the first: 2/3 × 4/3 = 8/9": "not so. Turn over the one you divide by, not the first: 2/3 × 4/3 = 8/9",
+    "right: each 1 holds 3 thirds, so 6 hold 18": "right. Each 1 holds 3 thirds, so 6 hold 18",
+    "not so: 2 fifths fit into 4 fifths just 2 times": "not so. 2 fifths fit into 4 fifths just 2 times"
+   }
+  }
+ },
+ "lines": {
+  "grow": "Do not work it out. How does the result compare with the first number? Tap one. Then tap the check mark.",
+  "grow.m": "You divide by less than 1, or multiply by more than 1.",
+  "grow.s": "You divide or multiply by 1.",
+  "grow.l": "You divide by more than 1, or multiply by less than 1.",
+  "grow.w0": "16 halves fit into 8.",
+  "grow.w1": "15 thirds fit into 5.",
+  "grow.w2": "2 quarters fit into a half, and 2 is more than 1/2.",
+  "grow.w3": "3/4 is less than 1, so it fits into 6 more than 6 times.",
+  "grow.w4": "3/2 is more than 1.",
+  "grow.w5": "4 sixths fit into 2/3, and 4 is more than 2/3.",
+  "grow.w6": "Three halves are more than one half.",
+  "grow.w7": "Half of 8 is 4.",
+  "grow.w8": "A half is shared by 4.",
+  "grow.w9": "3/2 is more than 1, so it fits into 6 fewer than 6 times.",
+  "grow.w10": "9 is shared by 2.",
+  "grow.w11": "2/3 is less than 1.",
+  "grow.w12": "A third is shared by 2.",
+  "grow.w13": "5/4 is more than 1, so it fits into 10 fewer than 10 times.",
+  "grow.w14": "1 fits into 7 seven times.",
+  "grow.w15": "4/4 is 1.",
+  "grow.w16": "3/3 is 1.",
+  "grow.w17": "2/2 is 1.",
+  "grow.w18": "It is one time 6.",
+  "grow.w19": "Dividing by 1 changes nothing.",
+  "grow.w20": "8/8 is 1.",
+  "div.d1": "What is it? Tap one. Then tap the check mark.",
+  "div.d1.why": "4 times 1/4 makes 1, so 12 of them fit into 3.",
+  "div.d2": "What is it? Tap one. Then tap the check mark.",
+  "div.d2.why": "2 times 1/2 makes 1, so 8 of them fit into 4.",
+  "div.d3": "What is it? Tap one. Then tap the check mark.",
+  "div.d3.why": "3 times 1/3 makes 1, so 15 of them fit into 5.",
+  "div.d4": "What is it? Tap one. Then tap the check mark.",
+  "div.d4.why": "Cut 1/2 into 3 equal parts. Each one is 1/6 of the whole.",
+  "div.d5": "What is it? Tap one. Then tap the check mark.",
+  "div.d5.why": "Cut 1/3 into 4 equal parts. Each one is 1/12 of the whole.",
+  "div.d6": "What is it? Tap one. Then tap the check mark.",
+  "div.d6.why": "Cut 1/4 into 2 equal parts. Each one is 1/8 of the whole.",
+  "div.d7": "What is it? Tap one. Then tap the check mark.",
+  "div.d7.why": "6 times 1/6 makes 1, so 4 of them fit into 2/3.",
+  "div.d8": "What is it? Tap one. Then tap the check mark.",
+  "div.d8.why": "8 times 1/8 makes 1, so 6 of them fit into 3/4.",
+  "div.d9": "What is it? Tap one. Then tap the check mark.",
+  "div.d9.why": "In the same kind of parts it is 6 eighths ÷ 3 eighths. 6 ÷ 3 = 2.",
+  "div.d10": "What is it? Tap one. Then tap the check mark.",
+  "div.d10.why": "In the same kind of parts it is 2 fourths ÷ 3 fourths. 2 ÷ 3 = 2/3.",
+  "div.d11": "What is it? Tap one. Then tap the check mark.",
+  "div.d11.why": "Cut 1/5 into 2 equal parts. Each one is 1/10 of the whole.",
+  "div.d12": "What is it? Tap one. Then tap the check mark.",
+  "div.d12.why": "In the same kind of parts it is 18 thirds ÷ 2 thirds. 18 ÷ 2 = 9.",
+  "div.d13": "What is it? Tap one. Then tap the check mark.",
+  "div.d13.why": "2 times 1/2 makes 1, so 10 of them fit into 5.",
+  "div.d14": "What is it? Tap one. Then tap the check mark.",
+  "div.d14.why": "In the same kind of parts it is 8 fourths ÷ 3 fourths. 8 ÷ 3 = 2 2/3.",
+  "story.t1": "Which line fits the story? Tap one. Then tap the check mark.",
+  "story.t1.why": "The story asks how many quarters fit into 3.",
+  "story.t2": "Which line fits the story? Tap one. Then tap the check mark.",
+  "story.t2.why": "The half is cut into 3 equal parts.",
+  "story.t3": "Which line fits the story? Tap one. Then tap the check mark.",
+  "story.t3.why": "The story asks how many pieces of 2/3 fit into 4.",
+  "story.t4": "Which line fits the story? Tap one. Then tap the check mark.",
+  "story.t4.why": "The story asks for a fourth of 3 cups.",
+  "story.t5": "Which line fits the story? Tap one. Then tap the check mark.",
+  "story.t5.why": "The third is cut into 4 equal parts.",
+  "story.t6": "Which line fits the story? Tap one. Then tap the check mark.",
+  "story.t6.why": "The story asks how many fifths fit into 2.",
+  "story.t7": "Which line fits the story? Tap one. Then tap the check mark.",
+  "story.t7.why": "You need two thirds four times.",
+  "story.t8": "Which line fits the story? Tap one. Then tap the check mark.",
+  "story.t8.why": "The story asks how many sixteenths fit into 3/4.",
+  "story.t9": "Which line fits the story? Tap one. Then tap the check mark.",
+  "story.t9.why": "Three halves are put together.",
+  "story.t10": "Which line fits the story? Tap one. Then tap the check mark.",
+  "story.t10.why": "The story asks how many turns of 3/4 fit into 6."
+ }
+}

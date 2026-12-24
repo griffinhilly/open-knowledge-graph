@@ -29,7 +29,17 @@ status: draft
 A genre is a category of stories that share common features. Mystery stories have puzzles to solve, adventure stories have exciting journeys, fantasy stories have imaginary worlds, and realistic fiction has real-life situations. Knowing about genres helps you find books you will enjoy and gives you a vocabulary for talking about what kind of stories you like. Most readers discover they are drawn to certain genres more than others.
 
 ## How It's Best Learned
-Sort a collection of books by genre and explain your reasoning for each. Create a genre chart showing the key features of each genre you have learned about. Think about which genres you have enjoyed most and why. Try reading a book from a genre you have not explored before.
+1. Take a story, a film or a game you know.
+2. Ask if a riddle drives it. Then it is a mystery.
+3. Does somebody go into danger or the unknown? Then it is an adventure.
+4. Is there something that cannot happen in our world? Then it is fantasy.
+5. Is it made up, and could it all happen? Then it is realistic fiction.
+6. Often you say yes twice. It is a mix, so name both.
+7. Do not go by one thing, since a castle can stand in each of them.
+8. Do it with five stories and compare with somebody. You need not agree.
+9. Then tell one start in two ways: "The new neighbor moved in at night."
+
+If you are stuck, ask what you want to find out when you turn the page. Try the first pages of a kind that you do not know yet.
 
 ## Common Misconceptions
 - Thinking a book can only belong to one genre; many books blend genres, like a mystery set in a fantasy world.
@@ -39,22 +49,30 @@ Sort a collection of books by genre and explain your reasoning for each. Create 
 ## Questions
 
 ```yaml
-- question: "What is a **genre**?"
+- question: "What does the genre of a story tell you?"
   type: multiple-choice
-  options: ["The name of the author", "A type or category of story with shared features and styles", "How many pages a book has", "The book's price"]
+  options:
+    - "How long it is."
+    - "What kind of story to expect."
+    - "Whether the story is good enough for you to read."
+    - "Who wrote it."
   answer: 1
-  explanation: "A genre is a category of stories that share common elements, like mystery stories or fantasy stories."
+  explanation: "Mystery, fantasy and so on are names for kinds of stories. Good and less good books are found in each."
 
 - question: "All books in the same genre are exactly the same."
   type: true-false
   answer: false
   explanation: "False. Books in the same genre share some features but can be very different in plot, characters, and how the author tells the story."
 
-- question: "Why is it helpful to know what genre a book is?"
+- question: "In a land with three moons somebody has stolen the third. A girl looks for clues. What is it?"
   type: multiple-choice
-  options: ["It does not matter", "It tells you what to expect—mystery books have puzzles, fantasy has magic, helping you choose what you want to read", "All genres are the same", "Genre only matters to librarians"]
-  answer: 1
-  explanation: "Knowing the genre helps you understand what kind of story to expect and choose books that match your mood."
+  options:
+    - "only a mystery"
+    - "only a fantasy"
+    - "a mystery and a fantasy"
+    - "realistic fiction with a girl who loves the night sky"
+  answer: 2
+  explanation: "The missing moon is a riddle, and a land with three moons is not our world. Many stories mix kinds."
 
 - question: "A book can only belong to one genre."
   type: true-false
@@ -72,8 +90,8 @@ Sort a collection of books by genre and explain your reasoning for each. Create 
 
 A **genre** is a **type or category of story** that shares common features, styles, and themes. Fantasy stories have magic and impossible worlds. Mystery stories have puzzles to solve. Adventure stories have journeys and challenges. Realistic fiction has characters dealing with real-life problems. Knowing genres helps you **find books you like** and understand what to expect when you read.
 
-Each genre has its own **conventions**—things that are typical and expected. In a mystery, you expect clues, a puzzle, and a solution. In a fairy tale, you might expect magic, a hero, and a happy ending. In horror, you expect suspense and fear. Learning these conventions helps you appreciate how authors work within and sometimes break them. An author might write a mystery without a clear solution, which surprises readers who expect a tidy ending.
+Each kind of story makes a promise. A **mystery** has a riddle and clues. An **adventure** leads into danger or the unknown. In a **fantasy** the impossible happens. In **realistic fiction** all could be so. Ask what drives the story, not which things are in it. A ship in a safe harbor makes no adventure. Writers like to play with the promise: a mystery that stays open, or a dragon that is afraid.
 
-**Knowing genres also helps you choose books that match your mood.** Some days you want adventure and excitement. Other days you want a funny, lighthearted story. Some days you want something emotional and deep. By understanding genres, you can say: "I want a mystery" or "I want fantasy" and find books that will give you what you want. Librarians and bookstores organize books by genre partly to help readers do this.
+The names help you to ask for something: "I would like a mystery, but not a scary one." Some libraries have a shelf or a sticker for each kind. Many put stories in the order of the author's last name, so ask. What you feel like can change from day to day.
 
-As you read more, you will start to **recognize genre features and patterns**. You will notice that many adventure stories follow a similar structure, or that fantasy worlds have certain rules. You will develop favorite genres. You might even discover that you like stories that blend genres—a fantasy mystery or a realistic fiction comedy. Understanding and exploring genres is part of becoming a sophisticated reader who knows what you like and can talk about books with others.
+Many books are two kinds at once, such as a mystery in a land with magic. People do not always agree, and that is fine. Say your reasons. You may have a favorite kind, or none. Try the first pages of one you do not know.

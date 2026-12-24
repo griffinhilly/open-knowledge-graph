@@ -1,0 +1,170 @@
+{
+ "title": "Naming shapes with four sides",
+ "intro": "Your child is learning that a name such as rectangle or rhombus stands for a list of rules. Every shape that keeps all the rules has the name, so a square is also a rectangle.",
+ "errors": {
+  "stops-too-early": {
+   "means": "Your child may stop at the first name that fits.",
+   "next": "Ask, \"Is there a name that says even more?\""
+  },
+  "adds-what-is-not-said": {
+   "means": "Your child may think of the usual picture.",
+   "next": "Ask, \"Which clue tells you that?\" If none does, it is not sure."
+  },
+  "name-does-not-fit": {
+   "means": "Your child may mix up two names.",
+   "next": "Say what the name needs, one point after the other."
+  },
+  "misses-what-follows": {
+   "means": "Your child may wait to be told about every corner.",
+   "next": "Try to draw it with a corner that is not square."
+  },
+  "sure-too-soon": {
+   "means": "Your child may think of the usual rectangle.",
+   "next": "Try to draw one that fits the clue and is no rectangle."
+  },
+  "square-is-no-rectangle": {
+   "means": "Your child may think that the two names shut each other out.",
+   "next": "Ask, \"What does a rectangle need? Does a square have it?\""
+  }
+ },
+ "tasks": {
+  "what-can-you-be-sure-of": {
+   "title": "What can you be sure of?",
+   "about": "This checks whether your child finds the closest sure name from a few clues."
+  },
+  "surely-a-rectangle": {
+   "title": "Surely a rectangle?",
+   "about": "This checks whether your child can tell if a clue is enough."
+  },
+  "push-the-frame": {
+   "title": "Push the frame",
+   "materials": "Stiff cardboard cut into strips: {p}. You also need sticky tape and a sheet of paper, for its corner.",
+   "setup": "Lay the strips end to end as a closed frame on the table. Tape each corner loosely, so that it still moves.",
+   "say": "Say, \"Make its corners square. What is it now?\" Answer: {s}. Then say, \"Push one corner slowly to the side. What is it called now?\" Answer: {l}. Ask, \"What has stayed the same?\" Answer: {k}. Ask, \"What has changed?\" Answer: {c}.",
+   "watch": [
+    {
+     "see": "Says that the first shape has the other name too.",
+     "means": "Your child may see that the names nest: {s} is a parallelogram as well.",
+     "next": "Ask, \"Was it one all the time?\""
+    },
+    {
+     "see": "Says that the sides got shorter.",
+     "means": "The frame gets lower, but its sides stay as long as they were.",
+     "next": "Measure one strip before and after."
+    },
+    {
+     "see": "Names it by its look, such as a diamond.",
+     "means": "That is an everyday word, fine at home.",
+     "next": "Ask, \"What rules does it keep? Which name goes with them?\""
+    },
+    {
+     "see": "Finds that the frame bends out of shape.",
+     "means": "The tape is too stiff or too loose.",
+     "next": "Hold two corners flat on the table while your child pushes."
+    }
+   ],
+   "safety": "Cutting stiff cardboard is a job for you."
+  },
+  "which-one-am-i-thinking-of": {
+   "title": "Which shape is it?",
+   "materials": "Paper and a pencil.",
+   "setup": "Think of {s}, and do not say it.",
+   "say": "Say, \"I am thinking of a shape with four straight sides. Ask me questions that I can answer with yes or no. Use no names of shapes in your questions.\" Your child draws it when it is clear. The facts: {n}. Good questions: {q} Then swap.",
+   "values": {
+    "are all sides equal? are the angles right?": "Are all sides equal? Are the angles right?",
+    "are the angles right? are all sides equal?": "Are the angles right? Are all sides equal?",
+    "are opposite sides parallel? are all sides equal? are the angles right?": "Are opposite sides parallel? Are all sides equal? Are the angles right?",
+    "are any sides parallel?": "Are any sides parallel?"
+   },
+   "watch": [
+    {
+     "see": "Asks about sides and angles in turn.",
+     "means": "Your child may know which rules make the names.",
+     "next": "Ask, \"Could you have done it with one question less?\""
+    },
+    {
+     "see": "Asks if it is large, or if it stands on its corner.",
+     "means": "These change no name.",
+     "next": "Answer it, then ask, \"Did that rule out any shape?\""
+    },
+    {
+     "see": "Draws a square for a rectangle after a yes to right angles only.",
+     "means": "It fits what was said so far.",
+     "next": "Ask, \"What other shape fits? What must you still ask?\""
+    }
+   ]
+  },
+  "two-books-two-rules": {
+   "title": "Two books, two rules",
+   "materials": "Paper, a pencil and a ruler.",
+   "setup": "Write, \"Book A: a trapezoid has exactly one pair of parallel sides. Book B: a trapezoid has at least one pair.\" Your child draws {s}.",
+   "say": "Say, \"Both books are used in schools, and neither is wrong.\" Ask, \"Is your drawing a trapezoid by book A? By book B?\" Answer: {a}. Then ask, \"Which rule does your class use? Where could we look it up?\"",
+   "watch": [
+    {
+     "see": "Counts the parallel pairs, then reads the rule.",
+     "means": "Your child may see that a name rests on a rule people have chosen.",
+     "next": "Ask, \"Which shapes do the two books argue about?\" Answer: all parallelograms."
+    },
+    {
+     "see": "Wants to know which book is right.",
+     "means": "That is a fair question, and both are in use.",
+     "next": "Say, \"Use the one of your class, and say which one you use.\""
+    },
+    {
+     "see": "Thinks a trapezoid must look even on both sides.",
+     "means": "Pictures often show it that way.",
+     "next": "Draw one with a very slanted side and count the pairs."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "sure.q1": "What is the closest name you can be sure of? Tap one. Then tap the check mark.",
+  "sure.q1.why": "Four equal sides make a rhombus. The corners may lean, so a square is not sure.",
+  "sure.q2": "What is the closest name you can be sure of? Tap one. Then tap the check mark.",
+  "sure.q2.why": "Four right angles make a rectangle. Equal sides are not sure.",
+  "sure.q3": "What is the closest name you can be sure of? Tap one. Then tap the check mark.",
+  "sure.q3.why": "Two parallel pairs make a parallelogram. Right angles or equal sides are not sure.",
+  "sure.q4": "What is the closest name you can be sure of? Tap one. Then tap the check mark.",
+  "sure.q4.why": "Equal sides and right angles together make a square.",
+  "sure.q5": "What is the closest name you can be sure of? Tap one. Then tap the check mark.",
+  "sure.q5.why": "Four sides make a quadrilateral. Nothing is said about parallel sides.",
+  "sure.q6": "What is the closest name you can be sure of? Tap one. Then tap the check mark.",
+  "sure.q6.why": "In a parallelogram, one right angle makes all four right.",
+  "sure.q7": "What is the closest name you can be sure of? Tap one. Then tap the check mark.",
+  "sure.q7.why": "Opposite sides of a rectangle are equal, so now all four are.",
+  "sure.q8": "What is the closest name you can be sure of? Tap one. Then tap the check mark.",
+  "sure.q8.why": "Opposite sides are equal, so it is a parallelogram. It may lean.",
+  "sure.q9": "What is the closest name you can be sure of? Tap one. Then tap the check mark.",
+  "sure.q9.why": "A rhombus is a parallelogram, so one right angle makes all four right.",
+  "sure.q10": "What is the closest name you can be sure of? Tap one. Then tap the check mark.",
+  "sure.q10.why": "A parallelogram with one right angle has four. The sides are not all equal.",
+  "sure.q11": "What is the closest name you can be sure of? Tap one. Then tap the check mark.",
+  "sure.q11.why": "The other two corners may be anything that fits, so no closer name is sure.",
+  "sure.q12": "What is the closest name you can be sure of? Tap one. Then tap the check mark.",
+  "sure.q12.why": "Equal sides make a rhombus. With a corner of 50 degrees it is no square.",
+  "rect": "It has four straight sides. Is it surely a rectangle? Tap one. Then tap the check mark.",
+  "rect.yes": "The clue leaves only rectangles.",
+  "rect.no": "Another shape fits the clue as well.",
+  "rect.w0": "That is just what a rectangle needs.",
+  "rect.w1": "The four angles make 360 degrees, so the fourth is 90 too.",
+  "rect.w2": "360 shared by four is 90 each.",
+  "rect.w3": "A square has four right angles.",
+  "rect.w4": "Turning does not change the angles.",
+  "rect.w5": "In a parallelogram, one right angle makes all four right.",
+  "rect.w6": "That makes all four right. It is a square, and so a rectangle.",
+  "rect.w7": "Equal opposite sides make a parallelogram. One right angle then makes four.",
+  "rect.w8": "The four right angles are enough. Equal sides do no harm.",
+  "rect.w9": "The corner of a sheet is a right angle.",
+  "rect.w10": "A leaning parallelogram fits as well.",
+  "rect.w11": "A leaning parallelogram fits as well.",
+  "rect.w12": "The other two may be 60 and 120 degrees.",
+  "rect.w13": "The other three may all be different.",
+  "rect.w14": "A leaning rhombus fits as well.",
+  "rect.w15": "Most rhombuses lean.",
+  "rect.w16": "Most parallelograms lean.",
+  "rect.w17": "The corners may lean.",
+  "rect.w18": "Angles of 60, 120, 60 and 120 degrees fit as well.",
+  "rect.w19": "The short sides may slant."
+ }
+}

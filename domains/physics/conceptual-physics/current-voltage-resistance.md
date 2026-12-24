@@ -25,7 +25,7 @@ status: validated
 Current is the flow of electric charge through a circuit, measured in amperes (A). Voltage is the electrical "pressure" that pushes charge through the circuit, measured in volts (V). Resistance is how much a material opposes the flow of charge, measured in ohms (Ω). These three quantities are the foundation of all circuit analysis — voltage drives current, and resistance limits it.
 
 ## How It's Best Learned
-Use a water analogy: voltage is like water pressure, current is like the flow rate, and resistance is like a narrow pipe. Build a simple circuit with a battery, bulb, and wires, then swap in batteries of different voltages and bulbs of different resistances to see how brightness changes.
+Use a water analogy: voltage is like water pressure, current is like the flow rate, and resistance is like a narrow pipe. A grown-up is beside you, builds a simple circuit with wires, a bulb and only a new plain zinc-carbon AA or AAA battery (1.5 volts) in a holder, and puts the battery in last. Never use button, lithium, rechargeable, 9 volt or car batteries, and never an outlet. The bulb is always in the loop: never run a wire, foil or paper clip from one battery end to the other, because it gets hot enough to burn. If a wire or battery gets warm, let go and step back. Change only the bulb, trying two small bulbs of different kinds one after the other, with the battery out in between, and see how brightness changes. Look at the effect of a higher voltage in an online circuit simulator: a bigger battery makes wires and bulbs hot.
 
 ## Common Misconceptions
 - Current is "used up" as it flows through a circuit. (Current is the same everywhere in a simple series loop. It is energy that gets used, not current.)

@@ -24,7 +24,18 @@ status: draft
 A book recommendation is when you suggest a book to someone else based on what you think they would enjoy. Good recommendations include the title, a brief description without giving away the ending, and why you think the person would like it. Giving and receiving recommendations builds a reading community where everyone helps each other discover great books.
 
 ## How It's Best Learned
-Write a short book recommendation for a friend -- include the title, author, genre, and one or two sentences about why you liked it without spoiling the plot. Ask a friend, librarian, or family member for a recommendation and try their suggestion. Start a class or family book recommendation board where everyone can share their picks.
+1. Choose a person.
+2. Ask, "Do you want something real or something made up? What did you like lately, and why? What do you not want?"
+3. Think of a book, a comic or a recording that fits what they said.
+4. Tell how it begins, in one or two sentences, such as "A girl finds a warm door in a cold attic."
+5. Say why you thought of them: "You like riddles."
+6. Say honestly what may bother them: "It starts slowly."
+7. Stop before the surprise.
+8. Later, ask how it was. If they did not like it, ask what did not fit.
+
+If you are stuck, a librarian can help. Tell the librarian what the person liked last.
+
+Try a tip that somebody gives you, too. You may stop reading it.
 
 ## Common Misconceptions
 - Thinking everyone will love the same books you love; different people have different tastes, and a good recommender considers what the other person enjoys.
@@ -34,41 +45,49 @@ Write a short book recommendation for a friend -- include the title, author, gen
 ## Questions
 
 ```yaml
-- question: "What is the best way to get a book recommendation?"
+- question: "You ask a librarian for a book. What helps the librarian most?"
   type: multiple-choice
-  options: ["Take any book off the shelf randomly", "Ask a librarian or friend what books they love", "Always pick the thickest book", "Only read books that are very popular"]
+  options:
+    - "How old you are."
+    - "What you liked and did not like lately."
+    - "Which book has the nicest cover on the shelf over there."
+    - "Nothing; librarians know."
   answer: 1
-  explanation: "Recommendations from people who know your reading tastes help you find books you will enjoy."
+  explanation: "What you liked, and what you did not, shows what may fit you. Two people of the same age can want quite different books."
 
 - question: "A book recommendation from a friend is only good if that friend likes the exact same books you do."
   type: true-false
   answer: false
   explanation: "False. Friends can recommend books even if they don't like all the same things. A good recommendation considers what you might enjoy."
 
-- question: "When recommending a book to someone, what should you tell them?"
+- question: "You recommend a story to a friend. Which sentence is the best one to say?"
   type: multiple-choice
-  options: ["Just the title", "Why you loved it and who you think would enjoy it", "Everything that happens in the book", "Only if it won an award"]
-  answer: 1
-  explanation: "A good recommendation explains why the book is special and who might love it—without spoiling the ending."
+  options:
+    - "It is the best book in the whole wide world."
+    - "In the end the baker is the ghost."
+    - "Somebody bakes at night, but who?"
+    - "I read it."
+  answer: 2
+  explanation: "It tells how the story begins and leaves a question open. Calling it the best book in the world could be said of any book, and saying that the baker is the ghost gives the surprise away."
 
 - question: "Librarians are one good source for book recommendations."
   type: true-false
   answer: true
   explanation: "True. Librarians know many books and can suggest ones that match your interests."
 
-- question: "Recommend a book to a friend and explain why they should read it."
+- question: "Recommend a story to somebody you know. What do you say?"
   type: short-answer
-  answer: "Good answer includes: book title, author, what it is about, and why the friend would love it based on their interests."
-  explanation: "Strong recommendations are personal and thoughtful, not just 'this book is good.'"
+  answer: "I would tell how it begins, why I thought of you, and what may bother you. Example: Two brothers share one invisible coat. You like tricks, so I thought of you. It starts slowly."
+  explanation: "A good answer thinks of the other person and does not tell the end."
 
 ```
 
 ## Explainer
 
-**Recommendations** are gifts we give each other—a chance to say, "I found something wonderful that I think you would love!" When a friend recommends a book, they are saying they trust your taste and think you will enjoy what they enjoyed. This is how readers help readers find their next great story.
+**Recommendations** are gifts we give each other—a chance to say, "I found something wonderful that I think you would love!" When a friend recommends a book, they have thought of you and of what you like. This is how readers help readers find their next great story.
 
-Good recommendations come from people who know you and your reading tastes. A librarian is trained to match readers with books they will love. A friend who knows you like funny stories, or adventurous stories, or stories about animals can suggest books that fit. Teachers see what kinds of books make your eyes light up and can recommend similar ones. Even online reviews from other readers can help, though personal recommendations are often better because someone actually cares about whether you will enjoy it.
+Tips can come from many people: a friend who likes other things, somebody in your family, a teacher or a librarian. Librarians do this every day. They ask what you liked and what you did not. Nobody gets it right each time, so you may stop reading and say so. With a grown-up, you can also look at lists of books from a library.
 
-When you recommend a book to someone, think about what makes it special and who would love it. Don't spoil the ending! Instead, say things like: "This book is about a girl who discovers a hidden world in her grandmother's attic—you would love it because you love mysteries," or "The main character is so brave and funny; I thought of you when I read it." **Great recommendations are personal and honest**. You are not trying to convince someone to read exactly what you read; you are trying to help them find something that speaks to them.
+When you recommend a book, think first of the person. What do they like, and what not? Say how the story begins and stop before the surprise. For example: "Every night one more sheep is missing. You like riddles, so I thought of you." Be honest: say that it starts slowly, or that a dog dies. **You do not have to talk anybody into it.**
 
 Start building your own list of people and places that give you good recommendations. Keep track of books friends suggested that you loved, and remember to recommend books back to them. Join a book club or a reading group where you can hear what others are reading. The more you talk about books with others, the better you become at both finding books you love and helping others find theirs.

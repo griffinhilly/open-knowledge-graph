@@ -26,7 +26,7 @@ status: validated
 Convection is heat transfer by the bulk movement of a fluid (liquid or gas). In natural convection, temperature-driven density differences cause fluid to circulate — warm fluid rises and cool fluid sinks. In forced convection, a pump or fan drives the flow, enhancing transfer rates. The convective heat transfer rate is approximately P = hAΔT, where h is the convection coefficient depending on fluid properties and flow conditions.
 
 ## How It's Best Learned
-Make a convection cell visible: heat one edge of a shallow pan of water, add a few drops of food coloring near the hot spot, and sketch the loop of rising and sinking fluid. Next, compare Q̇ = hAΔT for the same surface in still air and in a breeze, holding A and ΔT fixed, so the whole change in heat loss comes from h.
+Make a convection cell visible: fill a clear plastic box with cool water, set a closed bag of warm tap water at one edge, add a few drops of food coloring next to it, and sketch the loop of rising and sinking fluid. Use no burner: a shallow pan heated at one edge boils over and tips. Next, compare Q̇ = hAΔT for the same surface in still air and in a breeze, holding A and ΔT fixed, so the whole change in heat loss comes from h.
 
 ## Common Misconceptions
 - Convection can carry heat through a solid or across a vacuum. (It needs a fluid that can flow. Solids pass heat by conduction, and across a vacuum heat travels only by radiation.)

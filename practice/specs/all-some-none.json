@@ -1,0 +1,751 @@
+{
+ "topic": "all-some-none",
+ "understand": {
+  "all": "all: every single one; one that does not fit breaks it",
+  "none": "none: not a single one; one that fits breaks it",
+  "some": "some: at least one, in logic; it may even be all",
+  "check": "one find settles it one way; for the other way you must look at every one",
+  "turn": "all roses are flowers does not say that all flowers are roses"
+ },
+ "can": {
+  "true-of-this-row": {
+   "claim": "recognize",
+   "does": "tells whether an all, some or no sentence is true of a row"
+  },
+  "what-can-one-find-do": {
+   "claim": "explain",
+   "does": "knows what one single find settles"
+  },
+  "does-it-follow": {
+   "claim": "explain",
+   "does": "says yes, no or not known from two sentences"
+  },
+  "build-it-so-that-it-is-true": {
+   "claim": "produce",
+   "does": "lays things so that three sentences are true at once"
+  },
+  "how-many-must-you-look-at": {
+   "claim": "transfer",
+   "does": "tests a claim about things at home"
+  }
+ },
+ "errors": {
+  "overlooks-one": {
+   "looks": "misses the one that matters",
+   "suggests": "may have looked too fast",
+   "next": "touch each one in turn"
+  },
+  "one-is-enough-for-all": {
+   "looks": "calls all true though one is different",
+   "suggests": "may look at most of them",
+   "next": "look for one that does not fit"
+  },
+  "some-means-not-all": {
+   "looks": "calls some false when it is all",
+   "suggests": "uses the word as in daily talk, where it often means not all",
+   "next": "in logic some means at least one: is there one?"
+  },
+  "mixes-up-show-and-break": {
+   "looks": "mixes up what shows a sentence true and what breaks it",
+   "suggests": "may not look at the first word",
+   "next": "ask: you find one that fits; is it settled now? and one that does not?"
+  },
+  "less-than-was-said": {
+   "looks": "cannot tell, though it follows",
+   "suggests": "may not join the two sentences",
+   "next": "draw a circle inside a circle, and put the thing in"
+  },
+  "more-than-was-said": {
+   "looks": "is sure, though nothing was said about it",
+   "suggests": "may fill the gap with a guess",
+   "next": "ask: which sentence tells you that?"
+  },
+  "turns-it-round": {
+   "looks": "reads all A are B as all B are A",
+   "suggests": "may think that it works both ways",
+   "next": "ask: could something else be B too?"
+  },
+  "answers-the-other-way": {
+   "looks": "says yes where no follows, or no where yes follows",
+   "suggests": "may have read past a word such as all, some or no",
+   "next": "read it again, slowly, and draw it"
+  }
+ },
+ "tasks": [
+  {
+   "id": "true-of-this-row",
+   "can": "true-of-this-row",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "row",
+    "groups": {
+     "true": "true",
+     "false": "false"
+    },
+    "items": [
+     {
+      "t": "red red red red. Some are red.",
+      "g": "true",
+      "e": {
+       "false": "some-means-not-all"
+      },
+      "w": "w0"
+     },
+     {
+      "t": "2, 4, 6, 8. Some are even.",
+      "g": "true",
+      "e": {
+       "false": "some-means-not-all"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "cow cow cow cow. All are cows.",
+      "g": "true",
+      "e": {
+       "false": "overlooks-one"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "5, 8, 11, 14. None is over 20.",
+      "g": "true",
+      "e": {
+       "false": "overlooks-one"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "3, 5, 8, 7. Some are even.",
+      "g": "true",
+      "e": {
+       "false": "overlooks-one"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "5, 15, 25, 35. All end in 5.",
+      "g": "true",
+      "e": {
+       "false": "overlooks-one"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "big big big big. None is small.",
+      "g": "true",
+      "e": {
+       "false": "overlooks-one"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "7, 9, 11, 13. None is even.",
+      "g": "true",
+      "e": {
+       "false": "overlooks-one"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "dog cat dog cow. Some are dogs.",
+      "g": "true",
+      "e": {
+       "false": "overlooks-one"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "6, 12, 18, 24. All are even.",
+      "g": "true",
+      "e": {
+       "false": "overlooks-one"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "red red blue red. All are red.",
+      "g": "false",
+      "e": {
+       "true": "one-is-enough-for-all"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "4, 8, 9, 12, 16. All are even.",
+      "g": "false",
+      "e": {
+       "true": "one-is-enough-for-all"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "10, 20, 30, 45, 50. All end in 0.",
+      "g": "false",
+      "e": {
+       "true": "one-is-enough-for-all"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "cow cow pig cow cow. All are cows.",
+      "g": "false",
+      "e": {
+       "true": "one-is-enough-for-all"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "3, 5, 7, 8, 9. None is even.",
+      "g": "false",
+      "e": {
+       "true": "overlooks-one"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "blue green blue blue. None is green.",
+      "g": "false",
+      "e": {
+       "true": "overlooks-one"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "cat cat dog cat. None is a dog.",
+      "g": "false",
+      "e": {
+       "true": "overlooks-one"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "1, 3, 5, 7. Some are even.",
+      "g": "false",
+      "e": {
+       "true": "overlooks-one"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "red blue red blue. Some are green.",
+      "g": "false",
+      "e": {
+       "true": "overlooks-one"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "big big big. Some are small.",
+      "g": "false",
+      "e": {
+       "true": "overlooks-one"
+      },
+      "w": "w19"
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "what-can-one-find-do",
+   "can": "what-can-one-find-do",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "one",
+    "groups": {
+     "show": "show that it is true",
+     "brk": "show that it is false"
+    },
+    "items": [
+     {
+      "t": "Some of these keys fit the door.",
+      "g": "show",
+      "e": {
+       "brk": "mixes-up-show-and-break"
+      },
+      "w": "w0"
+     },
+     {
+      "t": "There is a red sock in the drawer.",
+      "g": "show",
+      "e": {
+       "brk": "mixes-up-show-and-break"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "At least one egg is broken.",
+      "g": "show",
+      "e": {
+       "brk": "mixes-up-show-and-break"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Somebody in this house can whistle.",
+      "g": "show",
+      "e": {
+       "brk": "mixes-up-show-and-break"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "One of these books has a map in it.",
+      "g": "show",
+      "e": {
+       "brk": "mixes-up-show-and-break"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Not all the pens write.",
+      "g": "show",
+      "e": {
+       "brk": "mixes-up-show-and-break"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Some birds cannot fly.",
+      "g": "show",
+      "e": {
+       "brk": "mixes-up-show-and-break"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "A page of this book has no picture.",
+      "g": "show",
+      "e": {
+       "brk": "mixes-up-show-and-break"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Some numbers are larger than 1000.",
+      "g": "show",
+      "e": {
+       "brk": "mixes-up-show-and-break"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "In this box there is a green one.",
+      "g": "show",
+      "e": {
+       "brk": "mixes-up-show-and-break"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "All these keys fit the door.",
+      "g": "brk",
+      "e": {
+       "show": "mixes-up-show-and-break"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "No sock in the drawer is red.",
+      "g": "brk",
+      "e": {
+       "show": "mixes-up-show-and-break"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "None of the eggs is broken.",
+      "g": "brk",
+      "e": {
+       "show": "mixes-up-show-and-break"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Everybody in this house can whistle.",
+      "g": "brk",
+      "e": {
+       "show": "mixes-up-show-and-break"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Each of these books has a map in it.",
+      "g": "brk",
+      "e": {
+       "show": "mixes-up-show-and-break"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "All the pens write.",
+      "g": "brk",
+      "e": {
+       "show": "mixes-up-show-and-break"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Every bird can fly.",
+      "g": "brk",
+      "e": {
+       "show": "mixes-up-show-and-break"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Every page of this book has a picture.",
+      "g": "brk",
+      "e": {
+       "show": "mixes-up-show-and-break"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "No number is larger than 1000.",
+      "g": "brk",
+      "e": {
+       "show": "mixes-up-show-and-break"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Nothing in this box is green.",
+      "g": "brk",
+      "e": {
+       "show": "mixes-up-show-and-break"
+      },
+      "w": "w19"
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "does-it-follow",
+   "can": "does-it-follow",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "follow",
+    "items": [
+     {
+      "id": "f1",
+      "show": "All the big boxes are blue. This box is big. Is it blue?",
+      "a": "Yes",
+      "no": {
+       "We cannot tell": "less-than-was-said",
+       "No": "answers-the-other-way"
+      }
+     },
+     {
+      "id": "f2",
+      "show": "All the big boxes are blue. This box is blue. Is it big?",
+      "a": "We cannot tell",
+      "no": {
+       "Yes": "turns-it-round",
+       "No": "more-than-was-said"
+      }
+     },
+     {
+      "id": "f3",
+      "show": "No cup on the shelf is broken. This cup is broken. Is it from the shelf?",
+      "a": "No",
+      "no": {
+       "We cannot tell": "less-than-was-said",
+       "Yes": "answers-the-other-way"
+      }
+     },
+     {
+      "id": "f4",
+      "show": "Some of the apples are green. This is one of the apples. Is it green?",
+      "a": "We cannot tell",
+      "no": {
+       "Yes": "more-than-was-said",
+       "No": "more-than-was-said"
+      }
+     },
+     {
+      "id": "f5",
+      "show": "All the cards in the box have a star. This card has no star. Is it from the box?",
+      "a": "No",
+      "no": {
+       "We cannot tell": "less-than-was-said",
+       "Yes": "answers-the-other-way"
+      }
+     },
+     {
+      "id": "f6",
+      "show": "All the notebooks here are new. Mia took one from here. Is it new?",
+      "a": "Yes",
+      "no": {
+       "We cannot tell": "less-than-was-said",
+       "No": "answers-the-other-way"
+      }
+     },
+     {
+      "id": "f7",
+      "show": "None of the pens is red. Ben takes one of the pens. Is it red?",
+      "a": "No",
+      "no": {
+       "We cannot tell": "less-than-was-said",
+       "Yes": "answers-the-other-way"
+      }
+     },
+     {
+      "id": "f8",
+      "show": "All cats are animals. Tam is an animal. Is Tam a cat?",
+      "a": "We cannot tell",
+      "no": {
+       "Yes": "turns-it-round",
+       "No": "more-than-was-said"
+      }
+     },
+     {
+      "id": "f9",
+      "show": "All squares have four sides. This shape is a square. Does it have four sides?",
+      "a": "Yes",
+      "no": {
+       "We cannot tell": "less-than-was-said",
+       "No": "answers-the-other-way"
+      }
+     },
+     {
+      "id": "f10",
+      "show": "Some of the keys are old. Is at least one key old?",
+      "a": "Yes",
+      "no": {
+       "We cannot tell": "some-means-not-all",
+       "No": "answers-the-other-way"
+      }
+     },
+     {
+      "id": "f11",
+      "show": "Not a single light is on. The lamp in the hall is one of the lights. Is it on?",
+      "a": "No",
+      "no": {
+       "We cannot tell": "less-than-was-said",
+       "Yes": "answers-the-other-way"
+      }
+     },
+     {
+      "id": "f12",
+      "show": "Some of the bags are full. Is at least one bag empty?",
+      "a": "We cannot tell",
+      "no": {
+       "Yes": "more-than-was-said",
+       "No": "more-than-was-said"
+      }
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "build-it-so-that-it-is-true",
+   "can": "build-it-so-that-it-is-true",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "eight spoons and forks",
+      "s": "All of them point to the door. Some are forks. None lies on top of another.",
+      "a": "any row that points to the door, with at least one fork"
+     },
+     {
+      "m": "ten slips of paper and a pencil",
+      "s": "Every slip has a number. Some numbers are over 20. No number is even.",
+      "a": "odd numbers on all, at least one of them over 20"
+     },
+     {
+      "m": "eight socks",
+      "s": "All of them lie flat. None touches another. Some are turned inside out.",
+      "a": "all flat and apart, at least one inside out; all inside out is fine too"
+     },
+     {
+      "m": "eight books",
+      "s": "All of them are closed. Some lie with the back cover up. No book is under another.",
+      "a": "closed, side by side, at least one with its back cover up"
+     }
+    ]
+   },
+   "materials": "{m}",
+   "setup": "say or write: {s}",
+   "ask": "say: lay them so that all three sentences are true | one way: {a} | then: change just one thing so that exactly one sentence becomes false. Which one? | ask: could the some sentence be true of every one of them?",
+   "watch": [
+    {
+     "see": "checks each sentence at the end",
+     "means": "may keep several claims in mind",
+     "next": "your child makes three sentences for you"
+    },
+    {
+     "see": "makes some mean two or three, never one or all",
+     "means": "the word is used that way in daily talk",
+     "next": "say: in logic it means at least one; would one do?"
+    },
+    {
+     "see": "breaks two sentences with one change",
+     "means": "it can happen",
+     "next": "ask: which other change breaks just one?"
+    }
+   ],
+   "safety": "spoons and blunt forks only; slips of paper away from a child under 3 or one who puts things in the mouth"
+  },
+  {
+   "id": "how-many-must-you-look-at",
+   "can": "how-many-must-you-look-at",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "All the books on this shelf have page numbers.",
+      "o": "one book without page numbers",
+      "w": "every book on the shelf"
+     },
+     {
+      "c": "None of the cans in this cupboard is past its date.",
+      "o": "one can that is past its date",
+      "w": "every can"
+     },
+     {
+      "c": "Some lamp in this home has more than one light bulb.",
+      "o": "one lamp with two bulbs, and it is shown true",
+      "w": "every lamp, to show that there is none"
+     },
+     {
+      "c": "Every chair here has four legs.",
+      "o": "one chair with more or fewer than four legs; a stool is no chair",
+      "w": "every chair"
+     },
+     {
+      "c": "Some page of this book has more than three pictures.",
+      "o": "one such page, and it is shown true",
+      "w": "every page, to show that there is none"
+     }
+    ]
+   },
+   "materials": "the things in your home that the sentence speaks of",
+   "setup": "say: {c}",
+   "ask": "ask before looking: what single find would settle it at once? | answer: {o} | ask: and if we do not find that, how many must we look at? | answer: {w} | then go and look | ask: is the sentence true?",
+   "watch": [
+    {
+     "see": "stops as soon as the one find is there",
+     "means": "may see that one is enough",
+     "next": "ask: which claim here could never be settled by one find that fits?"
+    },
+    {
+     "see": "is sure after a few",
+     "means": "a few that fit do not prove all",
+     "next": "ask: could the next one be different?"
+    },
+    {
+     "see": "goes on looking after the find",
+     "means": "careful, but not needed",
+     "next": "ask: can anything still change the answer?"
+    }
+   ],
+   "safety": "look at lamps, do not touch the bulbs: they can be hot | you reach for high shelves, nobody climbs on furniture"
+  }
+ ],
+ "left_out": {
+  "not all; none": "negation-logic-intro",
+  "circles for groups": "venn-diagrams-logic"
+ },
+ "sources": [
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC4995931 (summary only)"
+ ],
+ "lines": {
+  "row": "Look at the row. Is the sentence true? Some means at least one.",
+  "row.true": "the row fits the sentence",
+  "row.false": "the row does not fit the sentence",
+  "row.w0": "at least one is red; that all are red does no harm",
+  "row.w1": "at least one is even; here all are",
+  "row.w2": "each of the four is a cow",
+  "row.w3": "the largest is 14",
+  "row.w4": "8 is even, and one is enough",
+  "row.w5": "each of the four ends in 5",
+  "row.w6": "no small one is there",
+  "row.w7": "all four are odd",
+  "row.w8": "there are two dogs, more than enough",
+  "row.w9": "each of the four is even",
+  "row.w10": "the blue one breaks it",
+  "row.w11": "9 breaks it",
+  "row.w12": "45 breaks it",
+  "row.w13": "the pig breaks it",
+  "row.w14": "8 breaks it",
+  "row.w15": "the green one breaks it",
+  "row.w16": "the dog breaks it",
+  "row.w17": "not a single one is even",
+  "row.w18": "there is no green one",
+  "row.w19": "there is no small one",
+  "one": "You find just one that you were looking for. What can that do?",
+  "one.show": "it claims at least one; one that fits is enough",
+  "one.brk": "it claims something about every one; one exception is enough",
+  "one.w0": "one key that fits is enough",
+  "one.w1": "one red sock is enough",
+  "one.w2": "one broken egg is enough",
+  "one.w3": "one person who whistles is enough",
+  "one.w4": "one book with a map is enough",
+  "one.w5": "one pen that does not write is enough",
+  "one.w6": "one kind that cannot fly, such as the penguin, is enough",
+  "one.w7": "one page without a picture is enough",
+  "one.w8": "1001 is enough",
+  "one.w9": "one green one is enough",
+  "one.w10": "one key that does not fit is enough",
+  "one.w11": "one red sock is enough",
+  "one.w12": "one broken egg is enough",
+  "one.w13": "one person who cannot is enough",
+  "one.w14": "one book without a map is enough",
+  "one.w15": "one pen that does not write is enough",
+  "one.w16": "the penguin is enough",
+  "one.w17": "one page without a picture is enough",
+  "one.w18": "1001 is enough",
+  "one.w19": "one green thing is enough",
+  "follow.f1": "What follows?",
+  "follow.f1.why": "all big ones are blue, and this is one of them",
+  "follow.f2": "What follows?",
+  "follow.f2.why": "small boxes may be blue too; nothing is said about them",
+  "follow.f3": "What follows?",
+  "follow.f3.why": "if it were from the shelf, a broken one would be there",
+  "follow.f4": "What follows?",
+  "follow.f4.why": "some says at least one, not which one",
+  "follow.f5": "What follows?",
+  "follow.f5.why": "a card from the box would have a star",
+  "follow.f6": "What follows?",
+  "follow.f6.why": "every one here is new, so hers is",
+  "follow.f7": "What follows?",
+  "follow.f7.why": "there is no red one to take",
+  "follow.f8": "What follows?",
+  "follow.f8.why": "dogs and birds are animals too",
+  "follow.f9": "What follows?",
+  "follow.f9.why": "every square has them",
+  "follow.f10": "What follows?",
+  "follow.f10.why": "that is just what some means in logic",
+  "follow.f11": "What follows?",
+  "follow.f11.why": "none is on, so this one is off",
+  "follow.f12": "What follows?",
+  "follow.f12.why": "in logic, some does not rule out all"
+ }
+}

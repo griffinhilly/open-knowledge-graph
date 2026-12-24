@@ -1,0 +1,796 @@
+{
+ "topic": "evaluating-expressions-with-grouping",
+ "understand": {
+  "say": "a pair of ( ), [ ] or { } says: first find out what is inside",
+  "inner": "pairs inside pairs: start with the innermost, write the line again, go on outward",
+  "shapes": "the three shapes mean the same here; different shapes help to see which ones belong together",
+  "match": "every opening sign has its closing sign, and pairs never cross",
+  "need": "a pair changes the value only when it changes what comes first"
+ },
+ "can": {
+  "which-part-goes-first": {
+   "claim": "recognize",
+   "does": "finds the innermost pair"
+  },
+  "work-it-from-the-inside": {
+   "claim": "produce",
+   "does": "finds the value of a line with pairs inside pairs"
+  },
+  "is-the-pair-needed": {
+   "claim": "explain",
+   "does": "tells whether a pair changes the value"
+  },
+  "from-words-to-a-line": {
+   "claim": "transfer",
+   "does": "finds the line that says what the words say"
+  },
+  "one-line-many-values": {
+   "claim": "produce",
+   "does": "finds what a pair in another place does"
+  },
+  "mend-the-pairs": {
+   "claim": "explain",
+   "does": "finds a pair that is open, crossed or closed by the wrong sign"
+  }
+ },
+ "errors": {
+  "starts-outside": {
+   "looks": "starts with a part that is not in the innermost pair",
+   "suggests": "may start outside the innermost pair",
+   "next": "look for the pair with nothing left to open inside"
+  },
+  "goes-from-the-left": {
+   "looks": "works from the left",
+   "suggests": "may read the line like a sentence",
+   "next": "ring the pair that has no other pair inside"
+  },
+  "one-off": {
+   "looks": "is off by a little",
+   "suggests": "may be a slip in one step",
+   "next": "write a new line after each step"
+  },
+  "drops-a-pair": {
+   "looks": "works as if one pair were not there",
+   "suggests": "may lose a pair when there are several",
+   "next": "color both ends of each pair alike"
+  },
+  "does-not-see-the-change": {
+   "looks": "says that nothing changes, though it does",
+   "suggests": "may think that such pairs are only decoration",
+   "next": "work it out both ways on paper"
+  },
+  "thinks-every-pair-matters": {
+   "looks": "says that it changes, though it does not",
+   "suggests": "may think that each pair must do something",
+   "next": "work it out without the pair: what comes first now?"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks one that is close to it",
+   "suggests": "may have seen only a part of it",
+   "next": "put the two side by side: what is different?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-part-goes-first",
+   "can": "which-part-goes-first",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "askAbout",
+   "params": {
+    "ask": "first",
+    "items": [
+     {
+      "id": "f1",
+      "show": "{2 × [3 + (8 − 5)]}",
+      "a": "8 − 5",
+      "no": {
+       "2 × 3": "goes-from-the-left",
+       "3 + 8": "starts-outside"
+      }
+     },
+     {
+      "id": "f2",
+      "show": "[(4 + 2) × 3] − 5",
+      "a": "4 + 2",
+      "no": {
+       "2 × 3": "starts-outside",
+       "3 − 5": "starts-outside"
+      }
+     },
+     {
+      "id": "f3",
+      "show": "20 − [2 × (3 + 4)]",
+      "a": "3 + 4",
+      "no": {
+       "20 − 2": "goes-from-the-left",
+       "2 × 3": "starts-outside"
+      }
+     },
+     {
+      "id": "f4",
+      "show": "{[10 − (2 + 3)] × 4} + 1",
+      "a": "2 + 3",
+      "no": {
+       "10 − 2": "goes-from-the-left",
+       "4 + 1": "starts-outside"
+      }
+     },
+     {
+      "id": "f5",
+      "show": "5 × [(19 − 16) + 2]",
+      "a": "19 − 16",
+      "no": {
+       "5 × 19": "goes-from-the-left",
+       "16 + 2": "starts-outside"
+      }
+     },
+     {
+      "id": "f6",
+      "show": "{[(7 − 3) × 2] + 6} ÷ 2",
+      "a": "7 − 3",
+      "no": {
+       "6 ÷ 2": "starts-outside",
+       "3 × 2": "starts-outside"
+      }
+     },
+     {
+      "id": "f7",
+      "show": "[8 + 2 × (16 − 11)] ÷ 3",
+      "a": "16 − 11",
+      "no": {
+       "8 + 2": "goes-from-the-left",
+       "2 × 16": "starts-outside"
+      }
+     },
+     {
+      "id": "f8",
+      "show": "{4 × [12 ÷ (1 + 2)]} − 9",
+      "a": "1 + 2",
+      "no": {
+       "4 × 12": "goes-from-the-left",
+       "12 ÷ 1": "starts-outside"
+      }
+     },
+     {
+      "id": "f9",
+      "show": "[(16 + 9) ÷ 5] × 7",
+      "a": "16 + 9",
+      "no": {
+       "5 × 7": "starts-outside",
+       "9 ÷ 5": "starts-outside"
+      }
+     },
+     {
+      "id": "f10",
+      "show": "30 ÷ {2 × [8 − (4 + 1)]}",
+      "a": "4 + 1",
+      "no": {
+       "30 ÷ 2": "goes-from-the-left",
+       "8 − 4": "starts-outside"
+      }
+     },
+     {
+      "id": "f11",
+      "show": "{[(2 + 6) ÷ 4] + 3} × 2",
+      "a": "2 + 6",
+      "no": {
+       "3 × 2": "starts-outside",
+       "4 + 3": "starts-outside"
+      }
+     },
+     {
+      "id": "f12",
+      "show": "3 + [18 − (5 × 2)]",
+      "a": "5 × 2",
+      "no": {
+       "3 + 18": "goes-from-the-left",
+       "18 − 5": "starts-outside"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "work-it-from-the-inside",
+   "can": "work-it-from-the-inside",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "value",
+    "items": [
+     {
+      "id": "v1",
+      "show": "20 − [2 × (3 + 4)]",
+      "a": "6",
+      "no": {
+       "10": "drops-a-pair",
+       "18": "drops-a-pair"
+      }
+     },
+     {
+      "id": "v2",
+      "show": "3 × [2 + (8 − 6)]",
+      "a": "12",
+      "no": {
+       "8": "drops-a-pair",
+       "11": "one-off"
+      }
+     },
+     {
+      "id": "v3",
+      "show": "[(4 + 2) × 3] − 5",
+      "a": "13",
+      "no": {
+       "5": "drops-a-pair",
+       "14": "one-off"
+      }
+     },
+     {
+      "id": "v4",
+      "show": "2 × [9 − (1 + 3)]",
+      "a": "10",
+      "no": {
+       "14": "drops-a-pair",
+       "22": "drops-a-pair"
+      }
+     },
+     {
+      "id": "v5",
+      "show": "{2 × [3 + (4 − 1)]} + 5",
+      "a": "17",
+      "no": {
+       "14": "drops-a-pair",
+       "16": "one-off"
+      }
+     },
+     {
+      "id": "v6",
+      "show": "[10 − (6 − 2)] × 3",
+      "a": "18",
+      "no": {
+       "6": "drops-a-pair",
+       "19": "one-off"
+      }
+     },
+     {
+      "id": "v7",
+      "show": "5 × [(9 − 6) + 2]",
+      "a": "25",
+      "no": {
+       "26": "one-off",
+       "41": "drops-a-pair"
+      }
+     },
+     {
+      "id": "v8",
+      "show": "24 ÷ [2 × (1 + 3)]",
+      "a": "3",
+      "no": {
+       "2": "one-off",
+       "48": "drops-a-pair"
+      }
+     },
+     {
+      "id": "v9",
+      "show": "[8 + 2 × (6 − 1)] ÷ 3",
+      "a": "6",
+      "no": {
+       "7": "one-off",
+       "8": "one-off"
+      }
+     },
+     {
+      "id": "v10",
+      "show": "30 − {2 × [8 − (4 + 1)]}",
+      "a": "24",
+      "no": {
+       "19": "drops-a-pair",
+       "20": "drops-a-pair"
+      }
+     },
+     {
+      "id": "v11",
+      "show": "4 × [12 ÷ (1 + 2)]",
+      "a": "16",
+      "no": {
+       "15": "one-off",
+       "56": "drops-a-pair"
+      }
+     },
+     {
+      "id": "v12",
+      "show": "[(6 + 9) ÷ 5] × 7",
+      "a": "21",
+      "no": {
+       "22": "one-off",
+       "23": "one-off"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "is-the-pair-needed",
+   "can": "is-the-pair-needed",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "need",
+    "groups": {
+     "new": "it changes",
+     "same": "it stays the same"
+    },
+    "items": [
+     {
+      "t": "(2 + 3) × 4",
+      "g": "new",
+      "e": {
+       "same": "does-not-see-the-change"
+      },
+      "w": "w0"
+     },
+     {
+      "t": "10 − (4 + 2)",
+      "g": "new",
+      "e": {
+       "same": "does-not-see-the-change"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "10 − (6 − 1)",
+      "g": "new",
+      "e": {
+       "same": "does-not-see-the-change"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "3 × (5 + 1)",
+      "g": "new",
+      "e": {
+       "same": "does-not-see-the-change"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "12 ÷ (2 × 3)",
+      "g": "new",
+      "e": {
+       "same": "does-not-see-the-change"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "(9 − 3) ÷ 3",
+      "g": "new",
+      "e": {
+       "same": "does-not-see-the-change"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "20 − (5 + 2)",
+      "g": "new",
+      "e": {
+       "same": "does-not-see-the-change"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "2 × (7 − 3)",
+      "g": "new",
+      "e": {
+       "same": "does-not-see-the-change"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "16 ÷ (8 ÷ 2)",
+      "g": "new",
+      "e": {
+       "same": "does-not-see-the-change"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "(6 + 6) ÷ 2",
+      "g": "new",
+      "e": {
+       "same": "does-not-see-the-change"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "(2 × 3) + 4",
+      "g": "same",
+      "e": {
+       "new": "thinks-every-pair-matters"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "2 + (3 × 4)",
+      "g": "same",
+      "e": {
+       "new": "thinks-every-pair-matters"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "(10 − 4) + 2",
+      "g": "same",
+      "e": {
+       "new": "thinks-every-pair-matters"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "10 + (6 − 1)",
+      "g": "same",
+      "e": {
+       "new": "thinks-every-pair-matters"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "3 × (5 × 2)",
+      "g": "same",
+      "e": {
+       "new": "thinks-every-pair-matters"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "(12 ÷ 2) × 3",
+      "g": "same",
+      "e": {
+       "new": "thinks-every-pair-matters"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "(9 + 3) + 5",
+      "g": "same",
+      "e": {
+       "new": "thinks-every-pair-matters"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "20 − (4 × 2)",
+      "g": "same",
+      "e": {
+       "new": "thinks-every-pair-matters"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "8 + (6 ÷ 2)",
+      "g": "same",
+      "e": {
+       "new": "thinks-every-pair-matters"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "(7 − 3) − 2",
+      "g": "same",
+      "e": {
+       "new": "thinks-every-pair-matters"
+      },
+      "w": "w19"
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "from-words-to-a-line",
+   "can": "from-words-to-a-line",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "matchUp",
+   "params": {
+    "ask": "words",
+    "pairs": [
+     {
+      "q": "Add 3 and 4, then double it.",
+      "a": "2 × (3 + 4)",
+      "near": [
+       "2 × 3 + 4",
+       "2 × 4 + 3"
+      ]
+     },
+     {
+      "q": "Double 3, then add 4.",
+      "a": "2 × 3 + 4",
+      "near": [
+       "2 × (3 + 4)",
+       "2 × 4 + 3"
+      ]
+     },
+     {
+      "q": "Double 4, then add 3.",
+      "a": "2 × 4 + 3",
+      "near": [
+       "2 × (3 + 4)",
+       "2 × 3 + 4"
+      ]
+     },
+     {
+      "q": "Take 5 from 20, then halve it.",
+      "a": "(20 − 5) ÷ 2",
+      "near": [
+       "20 − 5 ÷ 2",
+       "20 ÷ 2 − 5"
+      ]
+     },
+     {
+      "q": "Take half of 5 away from 20.",
+      "a": "20 − 5 ÷ 2",
+      "near": [
+       "(20 − 5) ÷ 2",
+       "20 ÷ 2 − 5"
+      ]
+     },
+     {
+      "q": "Halve 20, then take 5 away.",
+      "a": "20 ÷ 2 − 5",
+      "near": [
+       "(20 − 5) ÷ 2",
+       "20 − 5 ÷ 2"
+      ]
+     },
+     {
+      "q": "Take the sum of 6 and 2 away from 15.",
+      "a": "15 − (6 + 2)",
+      "near": [
+       "15 − 6 + 2",
+       "(15 + 2) − 6 × 2"
+      ]
+     },
+     {
+      "q": "Take 6 away from 15, then add 2.",
+      "a": "15 − 6 + 2",
+      "near": [
+       "15 − (6 + 2)",
+       "(15 + 2) − 6 × 2"
+      ]
+     },
+     {
+      "q": "Add 2 to 15, then take away twice 6.",
+      "a": "(15 + 2) − 6 × 2",
+      "near": [
+       "15 − (6 + 2)",
+       "15 − 6 + 2"
+      ]
+     },
+     {
+      "q": "Add 1 to 4, make that 3 times as much, then take 2 away.",
+      "a": "3 × (4 + 1) − 2",
+      "near": [
+       "3 × [(4 + 1) − 2]",
+       "3 × 4 + 1 − 2"
+      ]
+     },
+     {
+      "q": "Add 1 to 4, take 2 away, then make all that 3 times as much.",
+      "a": "3 × [(4 + 1) − 2]",
+      "near": [
+       "3 × (4 + 1) − 2",
+       "3 × 4 + 1 − 2"
+      ]
+     },
+     {
+      "q": "Make 4 three times as much, add 1, then take 2 away.",
+      "a": "3 × 4 + 1 − 2",
+      "near": [
+       "3 × (4 + 1) − 2",
+       "3 × [(4 + 1) − 2]"
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "one-line-many-values",
+   "can": "one-line-many-values",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "2 + 3 × 4 − 1",
+      "n": "13",
+      "o": "19 from (2 + 3) × 4 − 1; 11 from 2 + 3 × (4 − 1)",
+      "t": "two pairs: (2 + 3) × (4 − 1) = 15"
+     },
+     {
+      "l": "20 − 6 − 3 × 2",
+      "n": "8",
+      "o": "22 from (20 − 6 − 3) × 2; 20 from 20 − (6 − 3 × 2); 14 from 20 − (6 − 3) × 2",
+      "t": "pairs inside pairs: (20 − (6 − 3)) × 2 = 34"
+     },
+     {
+      "l": "12 ÷ 2 + 4 × 1",
+      "n": "10",
+      "o": "2 from 12 ÷ (2 + 4) × 1, or from 12 ÷ (2 + 4 × 1)",
+      "t": "most places change nothing here, since times 1 does nothing"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write {l} on several lines, one under the other",
+   "ask": "ask: what is it as it stands? | answer: {n} | say: now put in one pair of parentheses, in as many different places as you like, and work each one out | ask: which values did you find? which pairs changed nothing? why? | some: {o} | then: {t}",
+   "watch": [
+    {
+     "see": "tries places in some order",
+     "means": "a way to be sure that none is missing",
+     "next": "ask: how do you know that you have them all?"
+    },
+    {
+     "see": "puts a pair round one number",
+     "means": "allowed, and it changes nothing",
+     "next": "ask: does it do any work there?"
+    },
+    {
+     "see": "works from the left whatever the pair says",
+     "means": "may see the pair and not use it",
+     "next": "cover all but the pair with your hands"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "mend-the-pairs",
+   "can": "mend-the-pairs",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "{4 × [2 + (9 − 3]}",
+      "a": "the round one is not closed: {4 × [2 + (9 − 3)]} = 32"
+     },
+     {
+      "l": "[5 + (3 × 2]) − 1",
+      "a": "the pairs cross: [5 + (3 × 2)] − 1 = 10"
+     },
+     {
+      "l": "2 × [(7 + 1) ÷ 4",
+      "a": "the square one is not closed: 2 × [(7 + 1) ÷ 4] = 4"
+     },
+     {
+      "l": "{[(6 − 2) × 3} + 1]",
+      "a": "the pairs cross: {[(6 − 2) × 3] + 1} = 13"
+     }
+    ]
+   },
+   "materials": "paper | three colored pencils",
+   "setup": "copy this line just as it is: {l}",
+   "ask": "say: something is wrong with the signs that hold it together | your child colors each opening sign and its partner in the same color | ask: what is wrong? mend it, then work it out | answer: {a}",
+   "watch": [
+    {
+     "see": "starts with the innermost pair",
+     "means": "a sure way: the partner comes next",
+     "next": "let your child write a broken line for you"
+    },
+    {
+     "see": "mends it in another way that also works",
+     "means": "right if every sign has its partner and none cross",
+     "next": "work out both: is the value the same?"
+    },
+    {
+     "see": "thinks that the shapes mean different work",
+     "means": "here all three mean the same",
+     "next": "rewrite the line with round signs only"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "which sign comes first without pairs; powers": "order-of-operations"
+ },
+ "sources": [
+  "https://par.nsf.gov/servlets/purl/10443583"
+ ],
+ "lines": {
+  "first.f1": "Which part do you work out first?",
+  "first.f1.why": "8 − 5 stands in the innermost pair: nothing is left to open inside it",
+  "first.f2": "Which part do you work out first?",
+  "first.f2.why": "4 + 2 stands in the innermost pair: nothing is left to open inside it",
+  "first.f3": "Which part do you work out first?",
+  "first.f3.why": "3 + 4 stands in the innermost pair: nothing is left to open inside it",
+  "first.f4": "Which part do you work out first?",
+  "first.f4.why": "2 + 3 stands in the innermost pair: nothing is left to open inside it",
+  "first.f5": "Which part do you work out first?",
+  "first.f5.why": "19 − 16 stands in the innermost pair: nothing is left to open inside it",
+  "first.f6": "Which part do you work out first?",
+  "first.f6.why": "7 − 3 stands in the innermost pair: nothing is left to open inside it",
+  "first.f7": "Which part do you work out first?",
+  "first.f7.why": "16 − 11 stands in the innermost pair: nothing is left to open inside it",
+  "first.f8": "Which part do you work out first?",
+  "first.f8.why": "1 + 2 stands in the innermost pair: nothing is left to open inside it",
+  "first.f9": "Which part do you work out first?",
+  "first.f9.why": "16 + 9 stands in the innermost pair: nothing is left to open inside it",
+  "first.f10": "Which part do you work out first?",
+  "first.f10.why": "4 + 1 stands in the innermost pair: nothing is left to open inside it",
+  "first.f11": "Which part do you work out first?",
+  "first.f11.why": "2 + 6 stands in the innermost pair: nothing is left to open inside it",
+  "first.f12": "Which part do you work out first?",
+  "first.f12.why": "5 × 2 stands in the innermost pair: nothing is left to open inside it",
+  "value.v1": "What is it?",
+  "value.v1.why": "3 + 4 comes first: 7; put that in its place, then 20 − [2 × 7] = 6",
+  "value.v2": "What is it?",
+  "value.v2.why": "8 − 6 comes first: 2; put that in its place, then 3 × [2 + 2] = 12",
+  "value.v3": "What is it?",
+  "value.v3.why": "4 + 2 comes first: 6; put that in its place, then [6 × 3] − 5 = 13",
+  "value.v4": "What is it?",
+  "value.v4.why": "1 + 3 comes first: 4; put that in its place, then 2 × [9 − 4] = 10",
+  "value.v5": "What is it?",
+  "value.v5.why": "4 − 1 comes first: 3; put that in its place, then {2 × [3 + 3]} + 5 = 17",
+  "value.v6": "What is it?",
+  "value.v6.why": "6 − 2 comes first: 4; put that in its place, then [10 − 4] × 3 = 18",
+  "value.v7": "What is it?",
+  "value.v7.why": "9 − 6 comes first: 3; put that in its place, then 5 × [3 + 2] = 25",
+  "value.v8": "What is it?",
+  "value.v8.why": "1 + 3 comes first: 4; put that in its place, then 24 ÷ [2 × 4] = 3",
+  "value.v9": "What is it?",
+  "value.v9.why": "6 − 1 comes first: 5; put that in its place, then [8 + 2 × 5] ÷ 3 = 6",
+  "value.v10": "What is it?",
+  "value.v10.why": "4 + 1 comes first: 5; put that in its place, then 30 − {2 × [8 − 5]} = 24",
+  "value.v11": "What is it?",
+  "value.v11.why": "1 + 2 comes first: 3; put that in its place, then 4 × [12 ÷ 3] = 16",
+  "value.v12": "What is it?",
+  "value.v12.why": "6 + 9 comes first: 15; put that in its place, then [15 ÷ 5] × 7 = 21",
+  "need": "Take the parentheses away. What happens to the value?",
+  "need.new": "without the pair, another part comes first",
+  "need.same": "the same part would come first anyway, or the order makes no difference",
+  "need.w0": "with the pair 20, without it 14",
+  "need.w1": "with the pair 4, without it 8",
+  "need.w2": "with the pair 5, without it 3",
+  "need.w3": "with the pair 18, without it 16",
+  "need.w4": "with the pair 2, without it 18",
+  "need.w5": "with the pair 2, without it 8",
+  "need.w6": "with the pair 13, without it 17",
+  "need.w7": "with the pair 8, without it 11",
+  "need.w8": "with the pair 4, without it 1",
+  "need.w9": "with the pair 6, without it 9",
+  "need.w10": "with the pair 10, without it 10",
+  "need.w11": "with the pair 14, without it 14",
+  "need.w12": "with the pair 8, without it 8",
+  "need.w13": "with the pair 15, without it 15",
+  "need.w14": "with the pair 30, without it 30",
+  "need.w15": "with the pair 18, without it 18",
+  "need.w16": "with the pair 17, without it 17",
+  "need.w17": "with the pair 12, without it 12",
+  "need.w18": "with the pair 11, without it 11",
+  "need.w19": "with the pair 2, without it 2",
+  "words": "Which line says the same?",
+  "words.why": "ask which part has to be done first; if the usual order would do another part first, it needs a pair"
+ }
+}

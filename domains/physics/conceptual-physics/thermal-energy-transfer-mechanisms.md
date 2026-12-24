@@ -27,7 +27,7 @@ status: validated
 Thermal energy moves from hotter regions to cooler regions through three mechanisms. Conduction transfers heat through direct contact between particles — like a metal spoon getting hot in soup. Convection transfers heat through the movement of fluids (liquids or gases) — like warm air rising from a heater. Radiation transfers heat through electromagnetic waves — like the warmth you feel from the Sun. All three can occur simultaneously.
 
 ## How It's Best Learned
-Hold a metal rod with one end in hot water and feel the other end warm up (conduction). Watch food coloring spread in heated water to visualize convection currents. Feel warmth from a light bulb without touching it (radiation). Compare how different materials conduct heat at different rates.
+Stand a metal spoon in a mug of warm tap water, not hot, and after a minute feel the handle (conduction). Put a drop of food coloring in a clear plastic cup of warm tap water and another in one of cold water, and compare; nothing is heated (convection). Hold your hand about a foot from a lamp that is on, or stand in a patch of sunlight with your back to the sun; never touch the bulb (radiation). Compare how different materials conduct heat at different rates.
 
 ## Common Misconceptions
 - Heat only travels by one method at a time. (In most real situations, two or three methods operate simultaneously. A campfire heats you by radiation and heats the air by convection.)

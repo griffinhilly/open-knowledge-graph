@@ -1,0 +1,744 @@
+{
+ "topic": "classifying-multiple-attributes",
+ "understand": {
+  "many": "one thing has many features at once: color, size, shape",
+  "every": "to fit a rule with three features a thing must pass all three",
+  "times": "the choices multiply: 3 shapes and 2 sizes give 6 kinds",
+  "table": "a table shows every kind, and an empty box shows a missing one",
+  "use": "use the features that help with your question; more is not always better"
+ },
+ "can": {
+  "how-many-features-are-off": {
+   "claim": "recognize",
+   "does": "checks a thing against three features"
+  },
+  "how-many-kinds": {
+   "claim": "produce",
+   "does": "counts the kinds that several features make"
+  },
+  "which-kind-is-missing": {
+   "claim": "explain",
+   "does": "finds the kind that is not there"
+  },
+  "make-the-whole-set": {
+   "claim": "produce",
+   "does": "draws one card of each kind and proves that none is missing"
+  },
+  "change-just-one-thing": {
+   "claim": "explain",
+   "does": "lays a row in which neighbors differ in just one feature"
+  },
+  "as-few-words-as-you-can": {
+   "claim": "transfer",
+   "does": "picks out one thing with just enough features"
+  }
+ },
+ "errors": {
+  "overlooks-a-feature": {
+   "looks": "does not see that one feature is off",
+   "suggests": "may check two and forget the third",
+   "next": "touch each word of the rule and check it"
+  },
+  "counts-a-fitting-one-as-off": {
+   "looks": "calls a feature wrong that fits",
+   "suggests": "may mix up two words",
+   "next": "read the rule once more, word by word"
+  },
+  "counts-too-many": {
+   "looks": "gets more kinds than there are",
+   "suggests": "may have counted some twice",
+   "next": "write them in a table"
+  },
+  "adds-the-options": {
+   "looks": "adds the choices instead of multiplying",
+   "suggests": "may count the words, not the pairs",
+   "next": "write each kind once, in rows and columns"
+  },
+  "leaves-one-attribute-out": {
+   "looks": "forgets one of the features",
+   "suggests": "may stop after two",
+   "next": "name the features first, then count"
+  },
+  "already-there": {
+   "looks": "picks one that is there already",
+   "suggests": "may not have checked the list",
+   "next": "cross out what you have"
+  },
+  "brings-in-a-new-word": {
+   "looks": "picks a kind with a word that none of them has",
+   "suggests": "may think that any kind not on the table is missing",
+   "next": "read the first sentence again: which words are allowed?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "how-many-features-are-off",
+   "can": "how-many-features-are-off",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "off",
+    "groups": {
+     "all": "it fits",
+     "one": "one feature is off",
+     "more": "two or three are off"
+    },
+    "items": [
+     {
+      "t": "Rule: red, large, round. This one: red, large, round.",
+      "g": "all",
+      "e": {
+       "one": "counts-a-fitting-one-as-off",
+       "more": "counts-a-fitting-one-as-off"
+      },
+      "w": "w0"
+     },
+     {
+      "t": "Rule: blue, small, square. This one: blue, small, square.",
+      "g": "all",
+      "e": {
+       "one": "counts-a-fitting-one-as-off",
+       "more": "counts-a-fitting-one-as-off"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Rule: not red, large, round. This one: blue, large, round.",
+      "g": "all",
+      "e": {
+       "one": "counts-a-fitting-one-as-off",
+       "more": "counts-a-fitting-one-as-off"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Rule: green, not small, square. This one: green, large, square.",
+      "g": "all",
+      "e": {
+       "one": "counts-a-fitting-one-as-off",
+       "more": "counts-a-fitting-one-as-off"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Rule: blue, small, not round. This one: blue, small, square.",
+      "g": "all",
+      "e": {
+       "one": "counts-a-fitting-one-as-off",
+       "more": "counts-a-fitting-one-as-off"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Rule: not blue, small, round. This one: green, small, round.",
+      "g": "all",
+      "e": {
+       "one": "counts-a-fitting-one-as-off",
+       "more": "counts-a-fitting-one-as-off"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Rule: red or blue, large, square. This one: red, large, square.",
+      "g": "all",
+      "e": {
+       "one": "counts-a-fitting-one-as-off",
+       "more": "counts-a-fitting-one-as-off"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Rule: red, large, round. This one: red, small, round.",
+      "g": "one",
+      "e": {
+       "all": "overlooks-a-feature",
+       "more": "counts-a-fitting-one-as-off"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Rule: blue, small, square. This one: green, small, square.",
+      "g": "one",
+      "e": {
+       "all": "overlooks-a-feature",
+       "more": "counts-a-fitting-one-as-off"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Rule: not red, large, round. This one: red, large, round.",
+      "g": "one",
+      "e": {
+       "all": "overlooks-a-feature",
+       "more": "counts-a-fitting-one-as-off"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Rule: green, not small, square. This one: green, large, round.",
+      "g": "one",
+      "e": {
+       "all": "overlooks-a-feature",
+       "more": "counts-a-fitting-one-as-off"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Rule: blue, small, not round. This one: blue, small, round.",
+      "g": "one",
+      "e": {
+       "all": "overlooks-a-feature",
+       "more": "counts-a-fitting-one-as-off"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Rule: red, not large, square. This one: red, large, square.",
+      "g": "one",
+      "e": {
+       "all": "overlooks-a-feature",
+       "more": "counts-a-fitting-one-as-off"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Rule: red or blue, large, square. This one: green, large, square.",
+      "g": "one",
+      "e": {
+       "all": "overlooks-a-feature",
+       "more": "counts-a-fitting-one-as-off"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Rule: red, large, round. This one: blue, small, round.",
+      "g": "more",
+      "e": {
+       "all": "overlooks-a-feature",
+       "one": "overlooks-a-feature"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Rule: blue, small, square. This one: blue, large, round.",
+      "g": "more",
+      "e": {
+       "all": "overlooks-a-feature",
+       "one": "overlooks-a-feature"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Rule: not red, large, round. This one: red, large, square.",
+      "g": "more",
+      "e": {
+       "all": "overlooks-a-feature",
+       "one": "overlooks-a-feature"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Rule: green, not small, square. This one: green, small, round.",
+      "g": "more",
+      "e": {
+       "all": "overlooks-a-feature",
+       "one": "overlooks-a-feature"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Rule: blue, small, not round. This one: red, large, square.",
+      "g": "more",
+      "e": {
+       "all": "overlooks-a-feature",
+       "one": "overlooks-a-feature"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Rule: not blue, small, round. This one: blue, large, round.",
+      "g": "more",
+      "e": {
+       "all": "overlooks-a-feature",
+       "one": "overlooks-a-feature"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Rule: red or blue, large, square. This one: green, small, square.",
+      "g": "more",
+      "e": {
+       "all": "overlooks-a-feature",
+       "one": "overlooks-a-feature"
+      },
+      "w": "w20"
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "how-many-kinds",
+   "can": "how-many-kinds",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "kinds",
+    "items": [
+     {
+      "id": "n1",
+      "show": "3 shapes and 2 sizes",
+      "a": "6",
+      "no": {
+       "3": "leaves-one-attribute-out",
+       "5": "adds-the-options"
+      }
+     },
+     {
+      "id": "n2",
+      "show": "4 colors and 3 shapes",
+      "a": "12",
+      "no": {
+       "7": "adds-the-options",
+       "16": "counts-too-many"
+      }
+     },
+     {
+      "id": "n3",
+      "show": "2 colors, 2 shapes and 2 sizes",
+      "a": "8",
+      "no": {
+       "4": "leaves-one-attribute-out",
+       "6": "adds-the-options"
+      }
+     },
+     {
+      "id": "n4",
+      "show": "3 colors, 2 sizes, with or without a hole",
+      "a": "12",
+      "no": {
+       "7": "adds-the-options",
+       "18": "counts-too-many"
+      }
+     },
+     {
+      "id": "n5",
+      "show": "5 colors and 2 sizes",
+      "a": "10",
+      "no": {
+       "20": "counts-too-many",
+       "25": "counts-too-many"
+      }
+     },
+     {
+      "id": "n6",
+      "show": "3 shapes, striped or plain",
+      "a": "6",
+      "no": {
+       "9": "counts-too-many",
+       "12": "counts-too-many"
+      }
+     },
+     {
+      "id": "n7",
+      "show": "2 sizes, 3 colors and 3 shapes",
+      "a": "18",
+      "no": {
+       "8": "adds-the-options",
+       "27": "counts-too-many"
+      }
+     },
+     {
+      "id": "n8",
+      "show": "4 shapes and 4 colors",
+      "a": "16",
+      "no": {
+       "4": "leaves-one-attribute-out",
+       "8": "adds-the-options"
+      }
+     },
+     {
+      "id": "n9",
+      "show": "long or short, wood or plastic",
+      "a": "4",
+      "no": {
+       "2": "leaves-one-attribute-out",
+       "8": "counts-too-many"
+      }
+     },
+     {
+      "id": "n10",
+      "show": "3 sizes and 3 colors, but only squares",
+      "a": "9",
+      "no": {
+       "12": "counts-too-many",
+       "27": "counts-too-many"
+      }
+     },
+     {
+      "id": "n11",
+      "show": "6 colors, with or without a lid",
+      "a": "12",
+      "no": {
+       "8": "adds-the-options",
+       "36": "counts-too-many"
+      }
+     },
+     {
+      "id": "n12",
+      "show": "2 colors, 3 sizes, 2 shapes",
+      "a": "12",
+      "no": {
+       "6": "leaves-one-attribute-out",
+       "7": "adds-the-options"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "which-kind-is-missing",
+   "can": "which-kind-is-missing",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "gap",
+    "items": [
+     {
+      "id": "k1",
+      "show": "Each one is red or blue, and round or square. Three are on the table: one is red and square, one is blue and round, one is red and round.",
+      "a": "blue and square",
+      "no": {
+       "green and square": "brings-in-a-new-word",
+       "red and square": "already-there"
+      }
+     },
+     {
+      "id": "k2",
+      "show": "Each one is large or small, and striped or plain. Three are on the table: one is small and plain, one is large and striped, one is small and striped.",
+      "a": "large and plain",
+      "no": {
+       "large and dotted": "brings-in-a-new-word",
+       "small and striped": "already-there"
+      }
+     },
+     {
+      "id": "k3",
+      "show": "Each one is long or short, and wooden or plastic. Three are on the table: one is long and wooden, one is long and plastic, one is short and wooden.",
+      "a": "short and plastic",
+      "no": {
+       "short and metal": "brings-in-a-new-word",
+       "long and wooden": "already-there"
+      }
+     },
+     {
+      "id": "k4",
+      "show": "Each one is green or yellow, and round or three-sided. Three are on the table: one is green and three-sided, one is yellow and round, one is green and round.",
+      "a": "yellow and three-sided",
+      "no": {
+       "yellow and square": "brings-in-a-new-word",
+       "green and three-sided": "already-there"
+      }
+     },
+     {
+      "id": "k5",
+      "show": "Each one is empty or full, and tall or flat. Three are on the table: one is full and flat, one is empty and tall, one is full and tall.",
+      "a": "empty and flat",
+      "no": {
+       "empty and wide": "brings-in-a-new-word",
+       "full and tall": "already-there"
+      }
+     },
+     {
+      "id": "k6",
+      "show": "Each one is old or new, and heavy or light. Three are on the table: one is old and heavy, one is old and light, one is new and heavy.",
+      "a": "new and light",
+      "no": {
+       "new and round": "brings-in-a-new-word",
+       "old and heavy": "already-there"
+      }
+     },
+     {
+      "id": "k7",
+      "show": "Each one is open or closed, and black or white. Three are on the table: one is open and white, one is closed and black, one is open and black.",
+      "a": "closed and white",
+      "no": {
+       "closed and red": "brings-in-a-new-word",
+       "open and white": "already-there"
+      }
+     },
+     {
+      "id": "k8",
+      "show": "Each one is thick or thin, and smooth or rough. Three are on the table: one is thin and rough, one is thick and smooth, one is thick and rough.",
+      "a": "thin and smooth",
+      "no": {
+       "thin and shiny": "brings-in-a-new-word",
+       "thick and smooth": "already-there"
+      }
+     },
+     {
+      "id": "k9",
+      "show": "Each one is warm or cold, and sweet or sour. Three are on the table: one is warm and sweet, one is cold and sweet, one is cold and sour.",
+      "a": "warm and sour",
+      "no": {
+       "warm and salty": "brings-in-a-new-word",
+       "cold and sour": "already-there"
+      }
+     },
+     {
+      "id": "k10",
+      "show": "Each one is soft or hard, and square or round. Three are on the table: one is soft and round, one is hard and square, one is soft and square.",
+      "a": "hard and round",
+      "no": {
+       "hard and three-sided": "brings-in-a-new-word",
+       "soft and round": "already-there"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "make-the-whole-set",
+   "can": "make-the-whole-set",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "f": "round or square, large or small, red or blue",
+      "n": "8",
+      "w": "2 × 2 × 2",
+      "x": "16, if there are also striped and plain ones"
+     },
+     {
+      "f": "round, square or three-sided, red or blue, large or small",
+      "n": "12",
+      "w": "3 × 2 × 2",
+      "x": "18, if there is a third color"
+     },
+     {
+      "f": "one, two or three dots, in red, blue or green",
+      "n": "9",
+      "w": "3 × 3",
+      "x": "18, if the dots can be full or empty"
+     }
+    ]
+   },
+   "materials": "paper cut into cards | colored pencils",
+   "setup": "say the choices: {f}",
+   "ask": "say: draw one card of each kind, no kind twice | ask before: how many will that be? | answer: {n}, for {w} | when your child has finished: how can you be sure that none is missing? lay them so that anybody can see it | then: how many would it be with one more choice? | answer: {x} | keep the cards",
+   "watch": [
+    {
+     "see": "lays them in rows and columns",
+     "means": "a table is a proof",
+     "next": "take one away in secret: which is gone?"
+    },
+    {
+     "see": "adds the choices",
+     "means": "may count words, not kinds",
+     "next": "ask: how many are red? and how many blue?"
+    },
+    {
+     "see": "draws one twice",
+     "means": "easy without an order",
+     "next": "sort them by one feature, then by the next"
+    }
+   ],
+   "safety": "cut-up cards and pencil caps: away from a child under 3 or one who puts things in the mouth"
+  },
+  {
+   "id": "change-just-one-thing",
+   "can": "change-just-one-thing",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": "each card differs from the one before in exactly one feature",
+      "q": "can you use up all eight? can the last one also be a neighbor of the first?",
+      "a": "yes, both can be done, for example by changing size, color, size, shape, size, color, size"
+     },
+     {
+      "r": "each card differs from the one before in exactly two features",
+      "q": "how far do you get?",
+      "a": "four cards at most; two changes at a time never reach the other four"
+     },
+     {
+      "r": "each card differs from the one before in all three features",
+      "q": "how far do you get?",
+      "a": "two cards; the third would have to be the first one again"
+     }
+    ]
+   },
+   "materials": "eight cards, one of each kind: round or square, large or small, red or blue",
+   "setup": "lay the eight cards open on the table",
+   "ask": "say: make a row in which {r} | ask: {q} | give time, starting again is fine | answer: {a} | ask: how did you check two neighbors?",
+   "watch": [
+    {
+     "see": "names what changes at each step",
+     "means": "may keep all three features in mind",
+     "next": "swap: you lay the row with one slip in it"
+    },
+    {
+     "see": "forgets the size",
+     "means": "the smallest difference to the eye is lost first",
+     "next": "say all three words of each card aloud"
+    },
+    {
+     "see": "gets stuck near the end",
+     "means": "it needs some planning",
+     "next": "take back two cards and try another way"
+    }
+   ],
+   "safety": "cut-up cards: away from a child under 3 or one who puts things in the mouth"
+  },
+  {
+   "id": "as-few-words-as-you-can",
+   "can": "as-few-words-as-you-can",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "ten things from the kitchen, none of them sharp",
+      "e": "the small metal one with a hole"
+     },
+     {
+      "p": "ten books",
+      "e": "the thin one with a blue back"
+     },
+     {
+      "p": "ten pieces of clothing",
+      "e": "the short one with buttons"
+     },
+     {
+      "p": "ten toys",
+      "e": "the soft one with four legs"
+     }
+    ]
+   },
+   "materials": "{p}",
+   "setup": "lay them out so that both of you can see all",
+   "ask": "say: I think of one of them. I give you features, and you say when just one fits, such as {e} | then your child describes one for you, with as few features as possible, no names | ask: which feature threw out the most? which one threw out nothing?",
+   "watch": [
+    {
+     "see": "picks a feature that few others have",
+     "means": "may see that a rare feature tells more",
+     "next": "ask: what if we add ten more things?"
+    },
+    {
+     "see": "stops while two still fit",
+     "means": "may look only at the one in mind",
+     "next": "pick up the other one that fits: do you mean this?"
+    },
+    {
+     "see": "gives many features",
+     "means": "right, but not all are needed",
+     "next": "ask: which could you leave out?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "yes or no boxes": "carroll-diagrams",
+  "clear rules": "sorting-by-attributes-logic"
+ },
+ "sources": [
+  "https://www.oise.utoronto.ca/robertson/lesson-plans/make-venn-diagram"
+ ],
+ "lines": {
+  "off": "How well does it fit the rule?",
+  "off.all": "all three features are as the rule says",
+  "off.one": "just one feature is not as the rule says",
+  "off.more": "more than one feature is not as the rule says",
+  "off.w0": "color, size and shape all fit",
+  "off.w1": "color, size and shape all fit",
+  "off.w2": "color, size and shape all fit",
+  "off.w3": "color, size and shape all fit",
+  "off.w4": "color, size and shape all fit",
+  "off.w5": "color, size and shape all fit",
+  "off.w6": "color, size and shape all fit",
+  "off.w7": "off: it is small, but the rule says large",
+  "off.w8": "off: it is green, but the rule says blue",
+  "off.w9": "off: it is red, but the rule says not red",
+  "off.w10": "off: it is round, but the rule says square",
+  "off.w11": "off: it is round, but the rule says not round",
+  "off.w12": "off: it is large, but the rule says not large",
+  "off.w13": "off: it is green, but the rule says red or blue",
+  "off.w14": "off: it is blue and small, but the rule says red and large",
+  "off.w15": "off: it is large and round, but the rule says small and square",
+  "off.w16": "off: it is red, but the rule says not red; it is square, but the rule says round",
+  "off.w17": "off: it is small, but the rule says not small; it is round, but the rule says square",
+  "off.w18": "off: it is red and large, but the rule says blue and small",
+  "off.w19": "off: it is blue, but the rule says not blue; it is large, but the rule says small",
+  "off.w20": "off: it is green, but the rule says red or blue; it is small, but the rule says large",
+  "kinds.n1": "How many different kinds can there be?",
+  "kinds.n1.why": "each choice goes with each of the others: 3 × 2 = 6",
+  "kinds.n2": "How many different kinds can there be?",
+  "kinds.n2.why": "each choice goes with each of the others: 4 × 3 = 12",
+  "kinds.n3": "How many different kinds can there be?",
+  "kinds.n3.why": "each choice goes with each of the others: 2 × 2 × 2 = 8",
+  "kinds.n4": "How many different kinds can there be?",
+  "kinds.n4.why": "each choice goes with each of the others: 3 × 2 × 2 = 12",
+  "kinds.n5": "How many different kinds can there be?",
+  "kinds.n5.why": "each choice goes with each of the others: 5 × 2 = 10",
+  "kinds.n6": "How many different kinds can there be?",
+  "kinds.n6.why": "each choice goes with each of the others: 3 × 2 = 6",
+  "kinds.n7": "How many different kinds can there be?",
+  "kinds.n7.why": "each choice goes with each of the others: 2 × 3 × 3 = 18",
+  "kinds.n8": "How many different kinds can there be?",
+  "kinds.n8.why": "each choice goes with each of the others: 4 × 4 = 16",
+  "kinds.n9": "How many different kinds can there be?",
+  "kinds.n9.why": "each choice goes with each of the others: 2 × 2 = 4",
+  "kinds.n10": "How many different kinds can there be?",
+  "kinds.n10.why": "each choice goes with each of the others: 3 × 3 × 1; only one shape does not split anything",
+  "kinds.n11": "How many different kinds can there be?",
+  "kinds.n11.why": "each choice goes with each of the others: 6 × 2 = 12",
+  "kinds.n12": "How many different kinds can there be?",
+  "kinds.n12.why": "each choice goes with each of the others: 2 × 3 × 2 = 12",
+  "gap.k1": "All four kinds should be there. Which one is missing?",
+  "gap.k1.why": "red or blue, round or square: that makes four kinds, and blue and square has not been named",
+  "gap.k2": "All four kinds should be there. Which one is missing?",
+  "gap.k2.why": "large or small, striped or plain: that makes four kinds, and large and plain has not been named",
+  "gap.k3": "All four kinds should be there. Which one is missing?",
+  "gap.k3.why": "long or short, wooden or plastic: that makes four kinds, and short and plastic has not been named",
+  "gap.k4": "All four kinds should be there. Which one is missing?",
+  "gap.k4.why": "green or yellow, round or three-sided: that makes four kinds, and yellow and three-sided has not been named",
+  "gap.k5": "All four kinds should be there. Which one is missing?",
+  "gap.k5.why": "empty or full, tall or flat: that makes four kinds, and empty and flat has not been named",
+  "gap.k6": "All four kinds should be there. Which one is missing?",
+  "gap.k6.why": "old or new, heavy or light: that makes four kinds, and new and light has not been named",
+  "gap.k7": "All four kinds should be there. Which one is missing?",
+  "gap.k7.why": "open or closed, black or white: that makes four kinds, and closed and white has not been named",
+  "gap.k8": "All four kinds should be there. Which one is missing?",
+  "gap.k8.why": "thick or thin, smooth or rough: that makes four kinds, and thin and smooth has not been named",
+  "gap.k9": "All four kinds should be there. Which one is missing?",
+  "gap.k9.why": "warm or cold, sweet or sour: that makes four kinds, and warm and sour has not been named",
+  "gap.k10": "All four kinds should be there. Which one is missing?",
+  "gap.k10.why": "soft or hard, square or round: that makes four kinds, and hard and round has not been named"
+ }
+}

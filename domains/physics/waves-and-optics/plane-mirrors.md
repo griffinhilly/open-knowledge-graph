@@ -25,7 +25,7 @@ status: validated
 A plane (flat) mirror forms a virtual, upright, laterally reversed image that appears to be located as far behind the mirror as the object is in front of it. The image is virtual because the reflected rays diverge — they only appear to originate from behind the mirror and cannot be projected onto a screen. Ray diagrams are constructed by applying the law of reflection to at least two rays from each object point.
 
 ## How It's Best Learned
-Draw ray diagrams for an object at various positions in front of a flat mirror. Verify that image distance equals object distance using a candle and a piece of glass as a two-way mirror.
+Draw ray diagrams for an object at various positions in front of a flat mirror. Verify that image distance equals object distance using two equal toy figures, or two equal battery tea lights, with no flame. (Tea lights often hold a button battery, which can kill when swallowed: the lid stays screwed shut, and small children stay away.) As a half mirror, use a clear plastic sheet with smooth edges, or a framed picture glass, held upright by a grown-up or by clay. Put one figure or light in front and one behind, move the back one until it sits in the image, and measure both distances: they are equal.
 
 ## Common Misconceptions
 - Plane mirrors do not flip left-right; they flip front-back (swap object and image depth). The left-right reversal perception is a cognitive effect.

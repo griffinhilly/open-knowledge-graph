@@ -1,0 +1,159 @@
+{
+  "title": "Reading on your own",
+  "intro": "Your child is learning to choose what to read, go at their own pace and get help when stuck.",
+  "errors": {
+    "gives-up-at-once": {
+      "means": "Your child may have had enough of trying.",
+      "next": "Ask, \"What is the smallest thing that could help?\""
+    },
+    "pushes-on-blindly": {
+      "means": "Your child may think that a good reader never stops.",
+      "next": "Ask, \"Could you tell me what just happened?\""
+    },
+    "reading-is-a-race": {
+      "means": "Your child may go by speed, pages or how hard a book is, since numbers are easy to compare.",
+      "next": "Ask, \"What was it about? Did you like it?\""
+    },
+    "alone-means-no-help": {
+      "means": "Your child may take the word alone very seriously.",
+      "next": "Say who you ask when you are stuck."
+    },
+    "only-books-count": {
+      "means": "Your child may have heard from others that some reading does not count.",
+      "next": "Ask, \"Did you read? Did you think about it?\""
+    },
+    "doubts-a-true-one": {
+      "means": "Your child may have heard the opposite.",
+      "next": "Ask, \"Do you know somebody who does it so?\""
+    }
+  },
+  "tasks": {
+    "what-would-help-now": {
+      "title": "What would help now?",
+      "about": "This checks whether your child can choose a way out when reading gets stuck."
+    },
+    "so-or-only-said": {
+      "title": "So, or only said?",
+      "about": "This checks whether your child knows which sayings about reading are so."
+    },
+    "my-time-my-place": {
+      "title": "My time, my place",
+      "materials": "Something to read that your child chose. Paper and a pencil.",
+      "setup": "Make a plan together for one week. One idea: {after}, {where}.",
+      "say": "Your child decides when, where, what to read and who to ask. Ask, \"How will you know it is enough for today?\" It may be the end of a chapter, feeling tired or supper being ready. Your child writes or draws the plan. After a week ask, \"What worked? What got in the way?\" Change one thing. Nobody counts minutes or pages, and a day without reading is no failure.",
+      "watch": [
+        {
+          "see": "Changes the plan to fit.",
+          "means": "Your child may be finding out what helps.",
+          "next": "Keep it for another week."
+        },
+        {
+          "see": "Forgets it.",
+          "means": "This is usual with new habits.",
+          "next": "Tie it to something that happens each day."
+        },
+        {
+          "see": "Wants to beat somebody.",
+          "means": "Numbers are fun for some.",
+          "next": "Say, \"Tell me one thing from the story. That is what I want to hear.\""
+        },
+        {
+          "see": "Does not want to read alone.",
+          "means": "Reading together is good reading.",
+          "next": "Take turns, or read side by side."
+        }
+      ],
+      "safety": "On the stairs, sit where nobody has to step over you."
+    },
+    "skip-work-out-or-ask": {
+      "title": "Skip, work out or ask?",
+      "materials": "A dictionary, or a person to ask.",
+      "setup": "Read this: {text} The word that may be new is \"{word}.\"",
+      "say": "Ask, \"Can you follow without it? Can you work it out from the rest, or do you need to ask?\" Your child decides and says why. One view: {view} Then your child reads a page of their own book and does the same with up to three words. Ask, \"Which way did you use most?\"",
+      "watch": [
+        {
+          "see": "Decides by how much the story needs the word.",
+          "means": "Your child may be able to help themselves.",
+          "next": "Let your child read on alone and tell you later."
+        },
+        {
+          "see": "Looks up everything.",
+          "means": "Your child is careful, and the story may get lost.",
+          "next": "Ask, \"Which one do you need to know?\""
+        },
+        {
+          "see": "Jumps over everything.",
+          "means": "Your child may lose the thread.",
+          "next": "After half a page ask, \"What is going on?\""
+        },
+        {
+          "see": "Knows all the words.",
+          "means": "That is good.",
+          "next": "Your child finds one that you do not know."
+        }
+      ],
+      "values": {
+        "read on: it is something she wears, and the story goes on without it": "Read on. It is something she wears, and the story goes on without it.",
+        "work it out: the water is not good to drink; it means a little salty": "Work it out. The water is not good to drink. The word means a little salty.",
+        "ask or look it up: all depends on it; a miser hates to spend money": "Ask or look it up, since all depends on it. A miser hates to spend money.",
+        "read on: something for soup. A shallot is a kind of small onion; you could look it up later": "Read on. It is something for soup. A shallot is a kind of small onion, and you could look it up later."
+      }
+    },
+    "alone-and-then-together": {
+      "title": "Alone and then together",
+      "materials": "Something to read for each of you, and two slips of paper.",
+      "setup": "Each of you reads something of your own, side by side, for as long as both like.",
+      "say": "While reading, each puts a slip at {what}. Then show it to the other: read it aloud, or tell it. The other asks one question. There are no right answers and no test. Ask, \"Did anything change when you told it?\" Next time your child chooses what to look for.",
+      "watch": [
+        {
+          "see": "Shows a place and says something about it.",
+          "means": "Reading alone and talking go together.",
+          "next": "Do it by phone with somebody far away, with a grown-up."
+        },
+        {
+          "see": "Has put in no slip.",
+          "means": "Your child was in the middle of the story.",
+          "next": "Say, \"That can be the best sign. Tell me where you are.\""
+        },
+        {
+          "see": "Reads one page while you read five.",
+          "means": "That is no matter.",
+          "next": "Do not say it. Ask what is on the page."
+        },
+        {
+          "see": "Would rather listen.",
+          "means": "That is fine.",
+          "next": "You read aloud, and your child puts in the slip."
+        }
+      ]
+    }
+  },
+  "lines": {
+    "help.noise": "What would help best with this trouble? Tap one. Then tap the check mark.",
+    "help.noise.why": "The trouble is the noise, not the book.",
+    "help.word": "What would help best with this trouble? Tap one. Then tap the check mark.",
+    "help.word.why": "The lines tell enough: it is some kind of boat for loads. Lin can look it up later.",
+    "help.every": "What would help best with this trouble? Tap one. Then tap the check mark.",
+    "help.every.why": "So many hard words at once hide the story. Read together, it can still be fun.",
+    "help.lost": "What would help best with this trouble? Tap one. Then tap the check mark.",
+    "help.lost.why": "Mia's eyes read while her mind was away. It happens to everybody.",
+    "help.bored": "What would help best with this trouble? Tap one. Then tap the check mark.",
+    "help.bored.why": "Ben gave it a fair try. He may stop and take another.",
+    "help.begin": "What would help best with this trouble? Tap one. Then tap the check mark.",
+    "help.begin.why": "When Ana goes to bed, the book is in her way. It is a good reminder.",
+    "help.eyes": "What would help best with this trouble? Tap one. Then tap the check mark.",
+    "help.eyes.why": "Tired eyes need a rest, and the story can go on by ear. If it happens often, tell a grown-up.",
+    "help.key": "What would help best with this trouble? Tap one. Then tap the check mark.",
+    "help.key.why": "This word holds the story together. An heir gets something when somebody dies.",
+    "help.slow": "What would help best with this trouble? Tap one. Then tap the check mark.",
+    "help.slow.why": "There is no trouble here. People read at different speeds.",
+    "myth": "About reading on your own: is it so? Tap one. Then tap the check mark.",
+    "myth.y": "Reading on your own means that you decide. There are many good ways to do it.",
+    "myth.speed": "Speed and pages do not show what somebody understood or enjoyed.",
+    "myth.help": "Good readers ask, look things up and go back.",
+    "myth.kind": "You read, and you think about it. It counts.",
+    "myth.finish": "You may stop. A book is not a duty.",
+    "myth.place": "Any place where you feel well will do.",
+    "myth.hard": "A hard book does not show how clever somebody is. An easy one can give much to think about."
+  }
+}

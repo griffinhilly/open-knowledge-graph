@@ -26,7 +26,7 @@ status: validated
 Inertia is the tendency of an object to resist any change in its motion. An object at rest wants to stay at rest, and an object moving wants to keep moving at the same speed and direction. Mass is the measure of how much inertia an object has — the more mass, the harder it is to start, stop, or change the object's motion.
 
 ## How It's Best Learned
-Push objects of different masses (like an empty cart vs. a loaded cart) and feel how much harder it is to get heavier objects moving. Compare how hard it is to stop a rolling bowling ball vs. a tennis ball at the same speed.
+Push objects of different masses (like an empty cart vs. a loaded cart) and feel how much harder it is to get heavier objects moving. Roll a tennis ball and a soccer ball at the same slow speed into an empty cardboard box and see which pushes it farther. A bowling ball is only talked about; nobody stops one with hands or feet.
 
 ## Common Misconceptions
 - Inertia is a force. (Inertia is not a force — it is a property of matter. It describes resistance to change, not a push or pull.)
@@ -55,12 +55,12 @@ Push objects of different masses (like an empty cart vs. a loaded cart) and feel
 ```
 
 ## Explainer
-Imagine you are standing on a skateboard. If someone gives you a gentle push, you start rolling. Now imagine you are holding a huge bag of sand while standing on that same skateboard. The same gentle push barely gets you moving. The difference is **inertia** — your resistance to being set in motion increased because your total **mass** went up.
+Imagine an empty cart. If someone gives it a gentle push, it starts rolling. Now imagine a huge bag of sand in that same cart. The same gentle push barely gets it moving. The difference is **inertia** — the cart's resistance to being set in motion increased because its total **mass** went up.
 
 **Inertia** is not a force. It is a property that every object with mass possesses. It simply means that objects "want" to keep doing what they are already doing. A parked car wants to stay parked. A moving train wants to keep moving. To change either situation, you need to apply a force — and the more mass involved, the more force you need.
 
-Think about a bowling ball and a soccer ball sitting side by side on a smooth floor. If you kick each one with the same force, the soccer ball flies across the room while the bowling ball barely budges. The bowling ball has much more mass and therefore much more inertia. It takes a much greater force to give it the same change in speed.
+Think about a bowling ball and a soccer ball sitting side by side on a smooth floor. If each one gets the same push, the soccer ball rolls across the room while the bowling ball barely budges. The bowling ball has much more mass and therefore much more inertia. It takes a much greater force to give it the same change in speed.
 
 This relationship between mass and inertia is one of the most important ideas in physics. It tells us that mass is not just about how heavy something feels — it is fundamentally about how much an object resists being accelerated, slowed down, or turned. Astronauts in space still experience inertia even though they feel weightless. A massive satellite is just as hard to push and get moving in orbit as it would be on Earth, because its mass — and therefore its inertia — has not changed.
 
-Understanding inertia helps explain everyday experiences, from why you lurch forward when a car brakes suddenly (your body's inertia keeps you moving forward even though the car has stopped) to why a tablecloth trick works (pulling a cloth quickly leaves the dishes behind because their inertia resists the brief sideways pull).
+Understanding inertia helps explain everyday experiences, from why you lurch forward when a car brakes suddenly (your body's inertia keeps you moving forward even though the car has stopped) to why a coin on a card stays behind when the card is flicked away (the coin's inertia resists the brief sideways pull).

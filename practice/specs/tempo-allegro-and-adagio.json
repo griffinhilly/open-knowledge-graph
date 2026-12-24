@@ -1,0 +1,470 @@
+{
+ "topic": "tempo-allegro-and-adagio",
+ "understand": {
+  "words": "adagio slow | andante at a walking pace | moderato medium | allegro fast and lively | presto very fast",
+  "change": "accelerando: faster bit by bit | ritardando: slower bit by bit | a tempo: back to the speed from before",
+  "rough": "the words give a rough speed; a metronome number such as 120 is exact; two players may take the same allegro differently",
+  "not": "they say nothing about loud or soft; that has other words: forte, piano",
+  "mood": "allegro is an everyday word in Italian and means cheerful; in music it came to mean fast; a piece marked allegro can still sound angry or sad",
+  "why": "many of these words are Italian because music by Italians was printed and played in many countries when they came into use; some composers write German, French or English words"
+ },
+ "can": {
+  "word": {
+   "claim": "recognize",
+   "does": "knows the most used words"
+  },
+  "order": {
+   "claim": "recognize",
+   "does": "puts them in order from slow to fast"
+  },
+  "tell": {
+   "claim": "recognize",
+   "does": "knows what a word says and what it leaves open"
+  },
+  "show": {
+   "claim": "produce",
+   "does": "sings or moves in the tempo of a word"
+  },
+  "choose": {
+   "claim": "transfer",
+   "does": "chooses a word for something and gives a reason"
+  }
+ },
+ "errors": {
+  "tempo-is-loudness": {
+   "looks": "takes fast for loud or slow for soft",
+   "suggests": "they often come together",
+   "next": "whisper something very fast: is it loud?"
+  },
+  "the-word-is-exact": {
+   "looks": "takes the word for an exact speed",
+   "suggests": "may think of a number",
+   "next": "let two people walk: do they walk at the same speed?"
+  },
+  "the-word-is-a-mood": {
+   "looks": "takes the word for happy or sad",
+   "suggests": "the Italian word does mean cheerful",
+   "next": "ask: can something fast be scary?"
+  },
+  "turns-the-order-around": {
+   "looks": "takes slow for fast",
+   "suggests": "may mix the two words up",
+   "next": "think: adagio, take your time; allegro, get going"
+  },
+  "takes-a-change-for-a-speed": {
+   "looks": "takes a word for a change as a speed",
+   "suggests": "both stand above the notes",
+   "next": "ask: does it stay so, or does it get so?"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks a near one",
+   "suggests": "may have read only a part of it",
+   "next": "hum a tune at the speed you think of, then at the other one"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks one that does not fit at all",
+   "suggests": "may be new, or a guess",
+   "next": "ask: is it a speed, or a change of speed?"
+  },
+  "starts-at-the-end": {
+   "looks": "puts it in the opposite order",
+   "suggests": "may have read the question the other way around",
+   "next": "read again: from slow to fast, or from fast to slow?"
+  },
+  "swaps-two-steps": {
+   "looks": "has two of them in each other’s place",
+   "suggests": "may be unsure about these two",
+   "next": "walk to it: which one is quicker?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "word-and-speed",
+   "can": "word",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "matchUp",
+   "items": 9,
+   "params": {
+    "ask": "word",
+    "flip": true,
+    "pairs": [
+     {
+      "q": "adagio",
+      "a": "slow, with time for each note",
+      "near": [
+       "at a walking pace",
+       "slower bit by bit"
+      ]
+     },
+     {
+      "q": "andante",
+      "a": "at a walking pace",
+      "near": [
+       "slow, with time for each note",
+       "fast and lively"
+      ]
+     },
+     {
+      "q": "moderato",
+      "a": "neither fast nor slow",
+      "near": [
+       "at a walking pace",
+       "back to the old speed"
+      ]
+     },
+     {
+      "q": "allegro",
+      "a": "fast and lively",
+      "near": [
+       "as fast as can be",
+       "faster bit by bit"
+      ]
+     },
+     {
+      "q": "prestissimo",
+      "a": "as fast as can be",
+      "near": [
+       "fast and lively",
+       "faster bit by bit"
+      ]
+     },
+     {
+      "q": "accelerando",
+      "a": "faster bit by bit",
+      "near": [
+       "fast and lively",
+       "slower bit by bit"
+      ]
+     },
+     {
+      "q": "ritardando",
+      "a": "slower bit by bit",
+      "near": [
+       "slow, with time for each note",
+       "faster bit by bit"
+      ]
+     },
+     {
+      "q": "a tempo",
+      "a": "back to the old speed",
+      "near": [
+       "neither fast nor slow",
+       "slower bit by bit"
+      ]
+     },
+     {
+      "q": "ma non troppo",
+      "a": "but not too much",
+      "near": [
+       "neither fast nor slow",
+       "back to the old speed"
+      ]
+     },
+     {
+      "q": "tempo di marcia",
+      "a": "as fast as a march",
+      "near": [
+       "as fast as can be",
+       "back to the old speed"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "put-the-words-in-order",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "stepOrder",
+   "items": 6,
+   "params": {
+    "lines": [
+     {
+      "id": "up",
+      "steps": [
+       "adagio",
+       "andante",
+       "moderato",
+       "allegro",
+       "presto"
+      ]
+     },
+     {
+      "id": "down",
+      "steps": [
+       "presto",
+       "allegro",
+       "moderato",
+       "andante",
+       "adagio"
+      ]
+     },
+     {
+      "id": "move",
+      "steps": [
+       "a snail on a wall",
+       "two friends on a walk",
+       "a dog that trots to the park",
+       "a mouse with a cat behind it"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-the-word-tell",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 8,
+   "params": {
+    "ask": "tell",
+    "items": [
+     {
+      "id": "t1",
+      "show": "Two pianists play the same piece. It is marked allegro. One takes 126 beats in a minute, the other 144.",
+      "a": "both can be allegro",
+      "no": {
+       "only 144 is allegro": "the-word-is-exact",
+       "only 126 is allegro": "the-word-is-exact"
+      }
+     },
+     {
+      "id": "t2",
+      "show": "Above the notes it says: Allegro. Below them it says p, for piano.",
+      "a": "fast and soft",
+      "no": {
+       "fast and loud": "tempo-is-loudness",
+       "slow and soft": "turns-the-order-around"
+      }
+     },
+     {
+      "id": "t3",
+      "show": "A film shows a scary chase. The music is marked allegro.",
+      "a": "yes; allegro means fast",
+      "no": {
+       "no; allegro must sound happy": "the-word-is-a-mood",
+       "no; allegro must be loud and happy": "tempo-is-loudness"
+      }
+     },
+     {
+      "id": "t4",
+      "show": "The piece is marked andante. Near the end it says rit. for ritardando.",
+      "a": "it gets slower",
+      "no": {
+       "it gets softer": "tempo-is-loudness",
+       "it goes at the speed called rit.": "takes-a-change-for-a-speed"
+      }
+     },
+     {
+      "id": "t5",
+      "show": "Ana conducts an adagio. The drummer beats as fast as in a race.",
+      "a": "wait longer between beats",
+      "no": {
+       "hit the drum much more softly": "tempo-is-loudness",
+       "play each beat even sooner": "turns-the-order-around"
+      }
+     },
+     {
+      "id": "t6",
+      "show": "First it says accelerando. Four bars later it says a tempo.",
+      "a": "back to the speed from before",
+      "no": {
+       "on at the new, fast speed": "takes-a-change-for-a-speed",
+       "as loud as before": "tempo-is-loudness"
+      }
+     },
+     {
+      "id": "t7",
+      "show": "One page says: adagio. Another says: 60 beats in a minute.",
+      "a": "the one with the number",
+      "no": {
+       "the one with the word": "the-word-is-exact",
+       "both are just as exact": "the-word-is-exact"
+      }
+     },
+     {
+      "id": "t8",
+      "show": "Ben hums the same tune three times: adagio, moderato, presto.",
+      "a": "how long the tune takes",
+      "no": {
+       "how high the tune is": "the-word-is-a-mood",
+       "how loud the tune is": "tempo-is-loudness"
+      }
+     },
+     {
+      "id": "t9",
+      "show": "A composer from Germany writes “Langsam” above her piece. That is German for slow.",
+      "a": "yes; any language will do",
+      "no": {
+       "no; it has to be the word adagio": "the-word-is-exact",
+       "no; Langsam means soft": "tempo-is-loudness"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "draw-a-word-and-hum",
+   "can": "show",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "w": [
+      "adagio",
+      "andante",
+      "allegro",
+      "presto",
+      "moderato"
+     ],
+     "tune": [
+      "one that both of you know",
+      "Row, Row, Row Your Boat",
+      "a rhyme that you say, not sing"
+     ]
+    }
+   },
+   "materials": "five slips of paper with: adagio, andante, moderato, allegro, presto",
+   "setup": "the tune: {tune}",
+   "ask": "one draws a slip in secret; for a start take {w} | hums the tune in that tempo | the other says which word it was | near ones are hard to tell apart: say why you thought so | swap | then tap the beat for one word, stop, talk about something else, and tap it again: is it the same speed? | ask: which word makes this tune sound strange? why?",
+   "watch": [
+    {
+     "see": "chooses clearly different speeds",
+     "means": "may have an order in mind",
+     "next": "play only with neighbors: andante and moderato"
+    },
+    {
+     "see": "gets louder when it should be faster",
+     "means": "they come together easily",
+     "next": "do presto in a whisper"
+    },
+    {
+     "see": "guesses the neighbor word",
+     "means": "there is no sharp line",
+     "next": "say: both could be right; who was thinking of what?"
+    },
+    {
+     "see": "mixes up adagio and allegro",
+     "means": "both begin with a",
+     "next": "make a move for each word"
+    }
+   ],
+   "safety": "sing, do not shout; nothing loud close to an ear; music at a volume you can talk over"
+  },
+  {
+   "id": "tempo-words-for-the-day",
+   "can": "choose",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "one": "getting up",
+      "two": "the way to school, five minutes late",
+      "three": "supper",
+      "idea": "adagio; allegro; andante"
+     },
+     {
+      "one": "a cat that has seen a bird",
+      "two": "the same cat, one second later",
+      "three": "the cat asleep",
+      "idea": "adagio; presto; very, very slow"
+     },
+     {
+      "one": "filling a bathtub",
+      "two": "a train that leaves the station",
+      "three": "a train that comes in",
+      "idea": "moderato; accelerando; ritardando"
+     },
+     {
+      "one": "brushing your teeth",
+      "two": "looking for a lost shoe",
+      "three": "when the shoe is found",
+      "idea": "moderato; accelerando; a tempo"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "three scenes: {one} | {two} | {three}",
+   "ask": "child gives each a tempo word and says why | one idea; other words can be just as right: {idea} | show it with your fingers walking over the table | then child writes tempo words for an own day, from morning to night, and you walk it with your fingers | ask: where does the speed change bit by bit, and where all at once? | in a program or on a recording look for such words",
+   "watch": [
+    {
+     "see": "uses a word for a change where something changes",
+     "means": "may know speed from change of speed",
+     "next": "child makes scenes for you to name"
+    },
+    {
+     "see": "uses only allegro and adagio",
+     "means": "a good start",
+     "next": "ask: is it that fast from the first second?"
+    },
+    {
+     "see": "gives another word than ours",
+     "means": "fine with a reason",
+     "next": "let the fingers decide"
+    },
+    {
+     "see": "says allegro because it is fun",
+     "means": "the Italian word does mean cheerful",
+     "next": "ask: is it fast, too?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "largo, lento, allegretto, vivace in the order": "they overlap with others, or their place has changed over time",
+  "which feeling belongs to which tempo": "no right answer",
+  "exact numbers for words": "books give different ones",
+  "walking races to the words": "nobody is timed"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Tempo"
+ ],
+ "lines": {
+  "word": "what does this tempo word mean?",
+  "word.flip": "which tempo word says this?",
+  "word.why": "most tempo words are Italian; some name a speed, others a change of speed",
+  "up": "put them in order, from slow to fast",
+  "up.why": "adagio slow, andante at a walking pace, moderato medium, allegro fast, presto very fast",
+  "down": "now from fast to slow",
+  "down.why": "presto very fast, allegro fast, moderato medium, andante at a walking pace, adagio slow",
+  "move": "which move fits which word? put the moves in order: adagio, andante, allegro, presto",
+  "move.why": "adagio is slow, andante walks, allegro is quick and lively, presto is very fast",
+  "tell.t1": "who plays an allegro?",
+  "tell.t1.why": "the word gives a rough speed; each player chooses within it",
+  "tell.t2": "how do you play it?",
+  "tell.t2.why": "allegro tells the speed, p tells the loudness; piano means soft",
+  "tell.t3": "can that be right?",
+  "tell.t3.why": "in Italian the word means cheerful, but in music it stands for a fast tempo",
+  "tell.t4": "what happens near the end?",
+  "tell.t4.why": "ritardando is a change: slower bit by bit",
+  "tell.t5": "what should she tell the drummer?",
+  "tell.t5.why": "adagio is slow, so more time passes between the beats; it may still be strong",
+  "tell.t6": "how does it go on after a tempo?",
+  "tell.t6.why": "a tempo ends the change: back to the old speed",
+  "tell.t7": "which page tells the speed more exactly?",
+  "tell.t7.why": "adagio leaves room; 60 beats in a minute can be measured with a clock",
+  "tell.t8": "what must be different each time?",
+  "tell.t8.why": "the faster the tempo, the sooner it is over; high and loud can stay as they are",
+  "tell.t9": "may she do that?",
+  "tell.t9.why": "Italian words are used most, but composers also write in other languages"
+ }
+}

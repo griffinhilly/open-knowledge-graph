@@ -1,0 +1,608 @@
+{
+ "topic": "punctuation-basics",
+ "understand": {
+  "job": "marks show a reader how the words belong together",
+  "end": "a period ends a telling sentence, a question mark a question; an exclamation point shows strong feeling or a call",
+  "line": "a sentence ends where the thought ends, not where the line ends",
+  "list": "in a list commas keep the things apart: apple juice is one thing, apple, juice are two",
+  "last": "the comma before the last and is a choice: some books and countries use it, others do not",
+  "voice": "reading aloud helps you to hear marks, but the voice does not always tell: Where is my hat? often goes down at the end; and not each breath is a comma",
+  "few": "one exclamation point is stronger than ten"
+ },
+ "can": {
+  "mean": {
+   "claim": "recognize",
+   "does": "knows what the end mark tells the reader"
+  },
+  "count": {
+   "claim": "recognize",
+   "does": "uses commas to see how many things are in a list"
+  },
+  "ends": {
+   "claim": "recognize",
+   "does": "finds ends of sentences that are not ends of lines"
+  },
+  "voice": {
+   "claim": "produce",
+   "does": "reads one sentence so that a listener can hear the mark"
+  },
+  "restore": {
+   "claim": "explain",
+   "does": "puts marks into a text and says why"
+  },
+  "save": {
+   "claim": "transfer",
+   "does": "decides where one strong mark is worth it"
+  }
+ },
+ "errors": {
+  "counts-each-word": {
+   "looks": "counts words that belong together as two things",
+   "suggests": "may count words and not commas",
+   "next": "say what stands between two commas as one breath: apple juice"
+  },
+  "runs-two-together": {
+   "looks": "takes two things for one",
+   "suggests": "may have read past a comma",
+   "next": "touch each comma and stop there"
+  },
+  "counts-the-lines": {
+   "looks": "counts lines, not sentences",
+   "suggests": "may think that each line ends with a period",
+   "next": "look only for . ? and !"
+  },
+  "counts-the-commas-too": {
+   "looks": "counts a comma as an end",
+   "suggests": "may see any mark as a stop",
+   "next": "read on after the comma: does the thought go on?"
+  },
+  "misses-an-end": {
+   "looks": "misses one end",
+   "suggests": "may not look inside a line",
+   "next": "touch each . ? ! with a finger"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks a near one",
+   "suggests": "may have read only a part of it",
+   "next": "the words are the same: look only at the very last mark"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks one that does not fit at all",
+   "suggests": "may be new, or a guess",
+   "next": "read the words first: which sentence has the same ones?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "same-words-other-mark",
+   "can": "mean",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "matchUp",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "mark",
+    "pairs": [
+     {
+      "q": "Somebody asks if the dog ran away.",
+      "a": "The dog ran away?",
+      "near": [
+       "The dog ran away.",
+       "The dog ran away!"
+      ]
+     },
+     {
+      "q": "Somebody says calmly that the dog ran away.",
+      "a": "The dog ran away.",
+      "near": [
+       "The dog ran away?",
+       "The dog ran away!"
+      ]
+     },
+     {
+      "q": "Somebody cries out that the dog ran away.",
+      "a": "The dog ran away!",
+      "near": [
+       "The dog ran away.",
+       "The dog ran away?"
+      ]
+     },
+     {
+      "q": "Somebody asks if it is snowing.",
+      "a": "It is snowing?",
+      "near": [
+       "It is snowing.",
+       "It is snowing!"
+      ]
+     },
+     {
+      "q": "Somebody says calmly that it is snowing.",
+      "a": "It is snowing.",
+      "near": [
+       "It is snowing?",
+       "It is snowing!"
+      ]
+     },
+     {
+      "q": "Somebody cries out that it is snowing.",
+      "a": "It is snowing!",
+      "near": [
+       "It is snowing.",
+       "It is snowing?"
+      ]
+     },
+     {
+      "q": "Somebody asks if you found the key.",
+      "a": "You found the key?",
+      "near": [
+       "You found the key.",
+       "You found the key!"
+      ]
+     },
+     {
+      "q": "Somebody says calmly that you found the key.",
+      "a": "You found the key.",
+      "near": [
+       "You found the key?",
+       "You found the key!"
+      ]
+     },
+     {
+      "q": "Somebody cries out that you found the key.",
+      "a": "You found the key!",
+      "near": [
+       "You found the key.",
+       "You found the key?"
+      ]
+     },
+     {
+      "q": "Somebody asks if the last bus has gone.",
+      "a": "The last bus has gone?",
+      "near": [
+       "The last bus has gone.",
+       "The last bus has gone!"
+      ]
+     },
+     {
+      "q": "Somebody says calmly that the last bus has gone.",
+      "a": "The last bus has gone.",
+      "near": [
+       "The last bus has gone?",
+       "The last bus has gone!"
+      ]
+     },
+     {
+      "q": "Somebody cries out that the last bus has gone.",
+      "a": "The last bus has gone!",
+      "near": [
+       "The last bus has gone.",
+       "The last bus has gone?"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "how-many-in-the-list",
+   "can": "count",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "list",
+    "items": [
+     {
+      "id": "plates2",
+      "show": "We need paper plates, balloons and cake.",
+      "a": "three",
+      "no": {
+       "four": "counts-each-word",
+       "five": "counts-each-word"
+      }
+     },
+     {
+      "id": "plates1",
+      "show": "We need paper, plates, balloons and cake.",
+      "a": "four",
+      "no": {
+       "three": "runs-two-together",
+       "two": "runs-two-together"
+      }
+     },
+     {
+      "id": "juice1",
+      "show": "On the tray are orange juice, milk and tea.",
+      "a": "three",
+      "no": {
+       "four": "counts-each-word",
+       "five": "counts-each-word"
+      }
+     },
+     {
+      "id": "juice2",
+      "show": "On the tray are oranges, juice, milk and tea.",
+      "a": "four",
+      "no": {
+       "three": "runs-two-together",
+       "five": "counts-each-word"
+      }
+     },
+     {
+      "id": "mary1",
+      "show": "My friends Ann, Mary, Lou and Kim came.",
+      "a": "four",
+      "no": {
+       "three": "runs-two-together",
+       "five": "counts-each-word"
+      }
+     },
+     {
+      "id": "mary2",
+      "show": "My friends Ann, Mary Lou and Kim came.",
+      "a": "three",
+      "no": {
+       "four": "counts-each-word",
+       "five": "counts-each-word"
+      }
+     },
+     {
+      "id": "boots",
+      "show": "By the door stand rain boots and a snow shovel.",
+      "a": "two",
+      "no": {
+       "three": "counts-each-word",
+       "four": "counts-each-word"
+      }
+     },
+     {
+      "id": "oxford",
+      "show": "The shop sells hats, gloves, and scarves.",
+      "a": "three",
+      "no": {
+       "four": "counts-each-word",
+       "two": "runs-two-together"
+      }
+     },
+     {
+      "id": "cook",
+      "show": "The cook wants lemons, ice, salt, sugar and a big bowl.",
+      "a": "five",
+      "no": {
+       "four": "runs-two-together",
+       "six": "counts-each-word"
+      }
+     },
+     {
+      "id": "play",
+      "show": "We swam, ate, slept and sang.",
+      "a": "four",
+      "no": {
+       "three": "runs-two-together",
+       "two": "runs-two-together"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "line-or-sentence",
+   "can": "ends",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "ends",
+    "items": [
+     {
+      "id": "goat",
+      "show": "The old goat / ate my hat. / I ran.",
+      "a": "two",
+      "no": {
+       "three": "counts-the-lines",
+       "one": "misses-an-end"
+      }
+     },
+     {
+      "id": "boat",
+      "show": "We went out / in a boat, / and it leaked.",
+      "a": "one",
+      "no": {
+       "three": "counts-the-lines",
+       "two": "counts-the-commas-too"
+      }
+     },
+     {
+      "id": "door",
+      "show": "Who is there? It is me, Ben. / Come in!",
+      "a": "three",
+      "no": {
+       "two": "counts-the-lines",
+       "four": "counts-the-commas-too"
+      }
+     },
+     {
+      "id": "rain",
+      "show": "It rained. It / poured. We / were wet, / but we sang.",
+      "a": "three",
+      "no": {
+       "four": "counts-the-lines",
+       "two": "misses-an-end"
+      }
+     },
+     {
+      "id": "cat",
+      "show": "The cat sleeps, eats, / plays and sleeps.",
+      "a": "one",
+      "no": {
+       "two": "counts-the-lines",
+       "three": "counts-the-commas-too"
+      }
+     },
+     {
+      "id": "soup",
+      "show": "Is it hot? No. / Then eat, / please.",
+      "a": "three",
+      "no": {
+       "four": "counts-the-commas-too",
+       "two": "misses-an-end"
+      }
+     },
+     {
+      "id": "snow",
+      "show": "In the night / it snowed. In the morning, / the street / was white.",
+      "a": "two",
+      "no": {
+       "four": "counts-the-lines",
+       "three": "counts-the-commas-too"
+      }
+     },
+     {
+      "id": "lost",
+      "show": "Help! / Where is / my shoe? It was / here.",
+      "a": "three",
+      "no": {
+       "two": "misses-an-end",
+       "four": "counts-the-lines"
+      }
+     },
+     {
+      "id": "long",
+      "show": "My aunt, who lives by / the sea, sends us shells.",
+      "a": "one",
+      "no": {
+       "two": "counts-the-lines",
+       "three": "counts-the-commas-too"
+      }
+     },
+     {
+      "id": "bell",
+      "show": "The bell rang. We ran. / We were late.",
+      "a": "three",
+      "no": {
+       "two": "counts-the-lines",
+       "one": "misses-an-end"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "hear-the-mark",
+   "can": "voice",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "line": [
+      "You ate it all",
+      "He is coming here",
+      "This is your room",
+      "They won"
+     ],
+     "other": [
+      "Where is my hat?",
+      "What time is it?",
+      "Who said that?"
+     ]
+    }
+   },
+   "materials": "three slips of paper: . ? !",
+   "setup": "the words: {line}",
+   "ask": "child draws a slip in secret and says the words so that you can hear the mark | you hold up the mark you heard | swap | then say this question as you would at home: {other} | listen: did the voice go up or down at the end? | many people go down there, and it is still a question | ask: so what tells a reader for certain that it is a question? the mark",
+   "watch": [
+    {
+     "see": "you hear the right mark",
+     "means": "the voice carries it",
+     "next": "child writes three short sentences for you to read"
+    },
+    {
+     "see": "makes the ! only louder",
+     "means": "fear, joy and anger can all have this mark",
+     "next": "ask: why is somebody calling that out?"
+    },
+    {
+     "see": "says it the same way each time",
+     "means": "may be shy, or not hear it yet",
+     "next": "you do three ways and child guesses"
+    },
+    {
+     "see": "says it in another way than you would",
+     "means": "people and places differ",
+     "next": "ask: could a listener still tell?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "put-the-marks-back",
+   "can": "restore",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "bare": "where is the cat she was here this morning I looked under the bed in the box and on the roof",
+      "one": "Where is the cat? She was here this morning. I looked under the bed, in the box and on the roof."
+     },
+     {
+      "bare": "the pan is hot do not touch it we need forks cups and a bowl can you bring them",
+      "one": "The pan is hot. Do not touch it! We need forks, cups and a bowl. Can you bring them?"
+     },
+     {
+      "bare": "my tooth came out I put it in a cup and now the cup is gone did you drink from it",
+      "one": "My tooth came out! I put it in a cup, and now the cup is gone. Did you drink from it?"
+     }
+    ]
+   },
+   "materials": "paper and two pencils",
+   "setup": "write it down with no marks: {bare}",
+   "ask": "child reads it aloud and hears where one thought stops | puts in periods, question marks and at most one exclamation point | then the commas in the list | capitals after each end | ask at each mark: what does it do for the reader? | one way to do it: {one} | ask: where would another mark also be right? | then child writes four lines with no marks for you",
+   "watch": [
+    {
+     "see": "reads aloud and marks where a thought ends",
+     "means": "may use sense, not looks",
+     "next": "do it with something child wrote last week"
+    },
+    {
+     "see": "puts a period at the end of each line",
+     "means": "the end of the line looks like a stop",
+     "next": "read over the end of the line without stopping"
+    },
+    {
+     "see": "puts a comma where a period belongs",
+     "means": "a very common slip, also among grown-ups",
+     "next": "ask: could each part stand alone? then it needs more than a comma"
+    },
+    {
+     "see": "chooses ! where a period is printed",
+     "means": "can be right",
+     "next": "ask: how does it change the voice?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "only-one-exclamation-point",
+   "can": "save",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "text": "The boat rocked. Water came in. Then we heard a voice. It was Dad. We were saved."
+     },
+     {
+      "text": "I opened the box. It was dark inside. Something moved. It was a kitten. It looked at me."
+     },
+     {
+      "text": "The score was two to two. Lena got the ball. She ran. She kicked. It went in."
+     },
+     {
+      "text": "I set the table. I lit the lamp. I hid behind the couch. The door opened. Surprise."
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write it down as it is: {text}",
+   "ask": "say: you have only one exclamation point to spend | child reads it aloud and chooses the place | reads it again with the new mark | you choose another place and read yours | ask: how does the story change? | then put ! after every sentence and read that aloud | ask: what happened to the strong place? | child looks for an exclamation point in a book, a sign or a comic: what is it for?",
+   "watch": [
+    {
+     "see": "chooses one place and says why",
+     "means": "may feel that a mark works by being rare",
+     "next": "child checks an own story for marks that can go"
+    },
+    {
+     "see": "wants to spend five",
+     "means": "it is an exciting story",
+     "next": "read both versions aloud and compare"
+    },
+    {
+     "see": "chooses another place than you",
+     "means": "both can be good",
+     "next": "ask: what does the reader feel there?"
+    },
+    {
+     "see": "chooses none",
+     "means": "a calm voice can be exciting, too",
+     "next": "read it so, slowly"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "a comma wherever you breathe": "it leads to wrong commas; lists and sense decide",
+  "a comma before the last and": "a choice; both are shown",
+  "quotation marks and apostrophes": "another topic",
+  "the first capital": "simple-sentence-writing covers it"
+ },
+ "sources": [
+  "https://owl.purdue.edu/owl/general_writing/punctuation/commas/index.html"
+ ],
+ "lines": {
+  "mark": "which one is written for this?",
+  "mark.why": "a period tells it, a question mark asks it, an exclamation point calls it out with strong feeling",
+  "list.plates2": "how many different things do we need?",
+  "list.plates2.why": "paper plates are one thing: no comma stands between the words",
+  "list.plates1": "how many different things do we need?",
+  "list.plates1.why": "a comma parts paper from plates, so they are two things",
+  "list.juice1": "how many different things are on the tray?",
+  "list.juice1.why": "orange juice is one drink",
+  "list.juice2": "how many different things are on the tray?",
+  "list.juice2.why": "a comma parts the oranges from the juice",
+  "list.mary1": "how many friends came?",
+  "list.mary1.why": "each comma parts one name from the next",
+  "list.mary2": "how many friends came?",
+  "list.mary2.why": "no comma stands between Mary and Lou: this is one person with two names",
+  "list.boots": "how many kinds of things stand by the door?",
+  "list.boots.why": "a list of two needs no comma: the word and does the work",
+  "list.oxford": "how many kinds of things does the shop sell?",
+  "list.oxford.why": "the comma before and may stand there or not; it stays a list of three",
+  "list.cook": "how many things does the cook want?",
+  "list.cook.why": "four are parted by commas, and the bowl comes after and; big only tells about the bowl",
+  "list.play": "how many things did we do?",
+  "list.play.why": "a list can be made of things you do, too",
+  "ends.goat": "the sign / shows where a line on the page ends: how many sentences are there?",
+  "ends.goat.why": "the first sentence goes on over the end of the line; there are two periods",
+  "ends.boat": "the sign / shows where a line on the page ends: how many sentences are there?",
+  "ends.boat.why": "only one period; the comma does not end it",
+  "ends.door": "the sign / shows where a line on the page ends: how many sentences are there?",
+  "ends.door.why": "a question mark, a period and an exclamation point each end one; two of them stand on the first line",
+  "ends.rain": "the sign / shows where a line on the page ends: how many sentences are there?",
+  "ends.rain.why": "three periods; It / poured is cut by the line, not by a mark",
+  "ends.cat": "the sign / shows where a line on the page ends: how many sentences are there?",
+  "ends.cat.why": "one period at the very end; the commas only part the list",
+  "ends.soup": "the sign / shows where a line on the page ends: how many sentences are there?",
+  "ends.soup.why": "No. is a very short answer with a mark of its own",
+  "ends.snow": "the sign / shows where a line on the page ends: how many sentences are there?",
+  "ends.snow.why": "four lines, but only two periods",
+  "ends.lost": "the sign / shows where a line on the page ends: how many sentences are there?",
+  "ends.lost.why": "one exclamation point, one question mark, one period",
+  "ends.long": "the sign / shows where a line on the page ends: how many sentences are there?",
+  "ends.long.why": "the two commas hold a piece in the middle; the thought goes on to the period",
+  "ends.bell": "the sign / shows where a line on the page ends: how many sentences are there?",
+  "ends.bell.why": "the first line holds two whole sentences"
+ }
+}

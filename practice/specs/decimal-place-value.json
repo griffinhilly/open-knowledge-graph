@@ -1,0 +1,831 @@
+{
+ "topic": "decimal-place-value",
+ "understand": {
+  "ten": "each place is worth ten times the place to its right, also across the point",
+  "names": "right of the ones: tenths, hundredths, thousandths; there is no place called oneths",
+  "trade": "1 is 10 tenths, 1 tenth is 10 hundredths",
+  "compare": "compare place by place from the left; more digits do not make a number larger: 0.4 is more than 0.35",
+  "zero": "a zero at the end changes nothing: 0.3 and 0.30; a zero right after the point does: 0.03"
+ },
+ "can": {
+  "what-is-this-digit-worth": {
+   "claim": "recognize",
+   "does": "names the place of a digit"
+  },
+  "longer-is-not-larger": {
+   "claim": "recognize",
+   "does": "compares decimals of different length"
+  },
+  "how-many-of-these-make-it": {
+   "claim": "produce",
+   "does": "trades one place for another"
+  },
+  "lay-the-number": {
+   "claim": "produce",
+   "does": "lays a decimal with paper squares and strips"
+  },
+  "where-can-a-zero-go": {
+   "claim": "explain",
+   "does": "finds which zeros change a number"
+  },
+  "say-it-with-its-places": {
+   "claim": "transfer",
+   "does": "says a decimal so that it can be written without a slip"
+  }
+ },
+ "errors": {
+  "neighbour-place": {
+   "looks": "takes the place next to it",
+   "suggests": "may be one place off",
+   "next": "write the names of the places above the digits: tens, ones, tenths, hundredths"
+  },
+  "mixes-places-left-and-right": {
+   "looks": "mixes up hundreds and hundredths, or tens and tenths",
+   "suggests": "may count the places the same on both sides",
+   "next": "say the number aloud and stress the end: hundredTHS"
+  },
+  "longer-is-larger": {
+   "looks": "takes the decimal with more digits for the larger one",
+   "suggests": "may read the part after the point as a whole number",
+   "next": "write both with the same number of places: 0.35 and 0.40"
+  },
+  "calls-near-ones-equal": {
+   "looks": "calls two different numbers equal",
+   "suggests": "may go by a digit that both share, or take close for equal",
+   "next": "write both with the same number of places"
+  },
+  "misses-equal-ones": {
+   "looks": "calls two equal numbers different",
+   "suggests": "may go by the look of the numbers",
+   "next": "write both with the same number of places"
+  },
+  "shorter-is-larger": {
+   "looks": "takes the decimal with fewer digits for the larger one",
+   "suggests": "may think that tenths always beat hundredths",
+   "next": "compare place by place from the left: tenths, hundredths, thousandths"
+  },
+  "compares-the-wrong-way": {
+   "looks": "takes the smaller one for the larger",
+   "suggests": "may look at one digit only",
+   "next": "write both with the same number of places"
+  },
+  "one-place-off": {
+   "looks": "is ten or a hundred times too many or too few",
+   "suggests": "may trade too many places, or too few",
+   "next": "ask: how many of these make 1?"
+  },
+  "says-the-digit": {
+   "looks": "gives one digit, or just the digits without the zero",
+   "suggests": "may forget the size of the part",
+   "next": "take one digit at a time: how many of the small parts is it worth?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-is-this-digit-worth",
+   "can": "what-is-this-digit-worth",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "askAbout",
+   "params": {
+    "ask": "worth",
+    "items": [
+     {
+      "id": "v1",
+      "show": "4.739",
+      "a": "3 hundredths",
+      "no": {
+       "3 tenths": "neighbour-place",
+       "3 tens": "mixes-places-left-and-right"
+      }
+     },
+     {
+      "id": "v2",
+      "show": "4.739",
+      "a": "7 tenths",
+      "no": {
+       "7 hundredths": "neighbour-place",
+       "7 tens": "mixes-places-left-and-right"
+      }
+     },
+     {
+      "id": "v3",
+      "show": "4.739",
+      "a": "9 thousandths",
+      "no": {
+       "9 hundredths": "neighbour-place",
+       "9 thousands": "mixes-places-left-and-right"
+      }
+     },
+     {
+      "id": "v4",
+      "show": "52.08",
+      "a": "8 hundredths",
+      "no": {
+       "8 tenths": "neighbour-place",
+       "8 hundreds": "mixes-places-left-and-right"
+      }
+     },
+     {
+      "id": "v5",
+      "show": "52.08",
+      "a": "5 tens",
+      "no": {
+       "5 tenths": "mixes-places-left-and-right",
+       "5 ones": "neighbour-place"
+      }
+     },
+     {
+      "id": "v6",
+      "show": "306.4",
+      "a": "4 tenths",
+      "no": {
+       "4 ones": "neighbour-place",
+       "4 hundredths": "neighbour-place"
+      }
+     },
+     {
+      "id": "v7",
+      "show": "306.4",
+      "a": "3 hundreds",
+      "no": {
+       "3 hundredths": "mixes-places-left-and-right",
+       "3 tens": "neighbour-place"
+      }
+     },
+     {
+      "id": "v8",
+      "show": "0.625",
+      "a": "2 hundredths",
+      "no": {
+       "2 tenths": "neighbour-place",
+       "2 hundreds": "mixes-places-left-and-right"
+      }
+     },
+     {
+      "id": "v9",
+      "show": "0.625",
+      "a": "5 thousandths",
+      "no": {
+       "5 hundredths": "neighbour-place",
+       "5 thousands": "mixes-places-left-and-right"
+      }
+     },
+     {
+      "id": "v10",
+      "show": "18.27",
+      "a": "1 ten",
+      "no": {
+       "1 tenth": "mixes-places-left-and-right",
+       "1 hundred": "neighbour-place"
+      }
+     },
+     {
+      "id": "v11",
+      "show": "18.27",
+      "a": "2 tenths",
+      "no": {
+       "2 tens": "mixes-places-left-and-right",
+       "2 hundredths": "neighbour-place"
+      }
+     },
+     {
+      "id": "v12",
+      "show": "7.103",
+      "a": "3 thousandths",
+      "no": {
+       "3 hundredths": "neighbour-place",
+       "3 thousands": "mixes-places-left-and-right"
+      }
+     },
+     {
+      "id": "v13",
+      "show": "940.05",
+      "a": "9 hundreds",
+      "no": {
+       "9 hundredths": "mixes-places-left-and-right",
+       "9 thousands": "neighbour-place"
+      }
+     },
+     {
+      "id": "v14",
+      "show": "940.05",
+      "a": "4 tens",
+      "no": {
+       "4 tenths": "mixes-places-left-and-right",
+       "4 ones": "neighbour-place"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "longer-is-not-larger",
+   "can": "longer-is-not-larger",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "len",
+    "groups": {
+     "a": "the first",
+     "b": "the second",
+     "s": "neither, they are equal"
+    },
+    "items": [
+     {
+      "t": "0.4 and 0.35",
+      "g": "a",
+      "e": {
+       "b": "longer-is-larger",
+       "s": "calls-near-ones-equal"
+      },
+      "w": "w0"
+     },
+     {
+      "t": "0.8 and 0.75",
+      "g": "a",
+      "e": {
+       "b": "longer-is-larger",
+       "s": "calls-near-ones-equal"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "0.5 and 0.425",
+      "g": "a",
+      "e": {
+       "b": "longer-is-larger",
+       "s": "calls-near-ones-equal"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "0.63 and 0.6",
+      "g": "a",
+      "e": {
+       "b": "shorter-is-larger",
+       "s": "calls-near-ones-equal"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "0.30 and 0.09",
+      "g": "a",
+      "e": {
+       "b": "compares-the-wrong-way",
+       "s": "calls-near-ones-equal"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "1.2 and 1.12",
+      "g": "a",
+      "e": {
+       "b": "longer-is-larger",
+       "s": "calls-near-ones-equal"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "0.452 and 0.45",
+      "g": "a",
+      "e": {
+       "b": "shorter-is-larger",
+       "s": "calls-near-ones-equal"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "0.35 and 0.4",
+      "g": "b",
+      "e": {
+       "a": "longer-is-larger",
+       "s": "calls-near-ones-equal"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "0.125 and 0.3",
+      "g": "b",
+      "e": {
+       "a": "longer-is-larger",
+       "s": "calls-near-ones-equal"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "0.6 and 0.65",
+      "g": "b",
+      "e": {
+       "a": "shorter-is-larger",
+       "s": "calls-near-ones-equal"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "3.27 and 3.5",
+      "g": "b",
+      "e": {
+       "a": "longer-is-larger",
+       "s": "calls-near-ones-equal"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "0.05 and 0.4",
+      "g": "b",
+      "e": {
+       "a": "longer-is-larger",
+       "s": "calls-near-ones-equal"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "2.8 and 2.801",
+      "g": "b",
+      "e": {
+       "a": "shorter-is-larger",
+       "s": "calls-near-ones-equal"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "0.09 and 0.1",
+      "g": "b",
+      "e": {
+       "a": "longer-is-larger",
+       "s": "calls-near-ones-equal"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "0.3 and 0.30",
+      "g": "s",
+      "e": {
+       "a": "misses-equal-ones",
+       "b": "misses-equal-ones"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "0.50 and 0.5",
+      "g": "s",
+      "e": {
+       "a": "misses-equal-ones",
+       "b": "misses-equal-ones"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "1.2 and 1.200",
+      "g": "s",
+      "e": {
+       "a": "misses-equal-ones",
+       "b": "misses-equal-ones"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "2 and 2.0",
+      "g": "s",
+      "e": {
+       "a": "misses-equal-ones",
+       "b": "misses-equal-ones"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "0.07 and 0.070",
+      "g": "s",
+      "e": {
+       "a": "misses-equal-ones",
+       "b": "misses-equal-ones"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "3.10 and 3.1",
+      "g": "s",
+      "e": {
+       "a": "misses-equal-ones",
+       "b": "misses-equal-ones"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "0.400 and 0.4",
+      "g": "s",
+      "e": {
+       "a": "misses-equal-ones",
+       "b": "misses-equal-ones"
+      },
+      "w": "w20"
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "how-many-of-these-make-it",
+   "can": "how-many-of-these-make-it",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "trade",
+    "items": [
+     {
+      "id": "h1",
+      "show": "0.4",
+      "a": "40",
+      "no": {
+       "4": "says-the-digit",
+       "400": "one-place-off"
+      }
+     },
+     {
+      "id": "h2",
+      "show": "0.35",
+      "a": "35",
+      "no": {
+       "3": "says-the-digit",
+       "5": "says-the-digit"
+      }
+     },
+     {
+      "id": "h3",
+      "show": "0.7",
+      "a": "70",
+      "no": {
+       "7": "says-the-digit",
+       "700": "one-place-off"
+      }
+     },
+     {
+      "id": "h4",
+      "show": "1.2",
+      "a": "12",
+      "no": {
+       "2": "says-the-digit",
+       "120": "one-place-off"
+      }
+     },
+     {
+      "id": "h5",
+      "show": "0.06",
+      "a": "6",
+      "no": {
+       "60": "one-place-off",
+       "600": "one-place-off"
+      }
+     },
+     {
+      "id": "h6",
+      "show": "2",
+      "a": "20",
+      "no": {
+       "2": "says-the-digit",
+       "200": "one-place-off"
+      }
+     },
+     {
+      "id": "h7",
+      "show": "0.80",
+      "a": "8",
+      "no": {
+       "80": "one-place-off",
+       "800": "one-place-off"
+      }
+     },
+     {
+      "id": "h8",
+      "show": "1.05",
+      "a": "105",
+      "no": {
+       "5": "says-the-digit",
+       "15": "says-the-digit"
+      }
+     },
+     {
+      "id": "h9",
+      "show": "0.3",
+      "a": "300",
+      "no": {
+       "3": "says-the-digit",
+       "30": "one-place-off"
+      }
+     },
+     {
+      "id": "h10",
+      "show": "0.04",
+      "a": "40",
+      "no": {
+       "4": "says-the-digit",
+       "400": "one-place-off"
+      }
+     },
+     {
+      "id": "h11",
+      "show": "0.50",
+      "a": "5",
+      "no": {
+       "50": "one-place-off",
+       "500": "one-place-off"
+      }
+     },
+     {
+      "id": "h12",
+      "show": "3.4",
+      "a": "34",
+      "no": {
+       "4": "says-the-digit",
+       "340": "one-place-off"
+      }
+     },
+     {
+      "id": "h13",
+      "show": "0.009",
+      "a": "9",
+      "no": {
+       "90": "one-place-off",
+       "900": "one-place-off"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "lay-the-number",
+   "can": "lay-the-number",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "1.34",
+      "p": "1 square, 3 strips, 4 small squares",
+      "t": "134"
+     },
+     {
+      "n": "0.30",
+      "p": "3 strips and no small squares",
+      "t": "30"
+     },
+     {
+      "n": "0.08",
+      "p": "8 small squares and no strips",
+      "t": "8"
+     },
+     {
+      "n": "1.05",
+      "p": "1 square, no strips, 5 small squares",
+      "t": "105"
+     },
+     {
+      "n": "0.62",
+      "p": "6 strips and 2 small squares",
+      "t": "62"
+     }
+    ]
+   },
+   "materials": "squared paper | scissors | cut two large squares of 10 by 10, ten strips of 1 by 10, and ten small squares",
+   "setup": "agree: the large square is 1",
+   "ask": "ask: then what is a strip worth? and a small square? | answer: a tenth, a hundredth | say: lay {n} | answer: {p} | then: change everything into small squares in your head: how many? | answer: {t}",
+   "watch": [
+    {
+     "see": "lays it and knows why",
+     "means": "may see that ten of one place make one of the next",
+     "next": "ask: now let the strip be 1. What is the large square, and the small one? 10 and one tenth"
+    },
+    {
+     "see": "swaps strips and small squares",
+     "means": "may count the places from the wrong side",
+     "next": "ask: which is larger, a tenth or a hundredth?"
+    },
+    {
+     "see": "lays small squares for every digit after the point",
+     "means": "may read the part after the point as a whole number",
+     "next": "ask: how many small squares lie in one strip?"
+    }
+   ],
+   "safety": "blunt scissors, used sitting down | keep the small squares from a child under 3 or one who puts things in the mouth"
+  },
+  {
+   "id": "where-can-a-zero-go",
+   "can": "where-can-a-zero-go",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "2.5",
+      "s": "2.50, or 02.5, which nobody writes",
+      "c": "20.5 is larger, 2.05 is smaller"
+     },
+     {
+      "n": "0.4",
+      "s": "0.40, or 00.4, which nobody writes",
+      "c": "0.04 is ten times smaller"
+     },
+     {
+      "n": "1.36",
+      "s": "1.360, or 01.36, which nobody writes",
+      "c": "10.36 is larger, 1.036 and 1.306 are smaller"
+     },
+     {
+      "n": "30.7",
+      "s": "30.70, or 030.7, which nobody writes",
+      "c": "300.7 is larger, 30.07 is smaller"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write {n}",
+   "ask": "say: you may put one more zero anywhere in it. Try all the places | ask: which numbers are new, and which is only {n} again? why? | the same number: {s} | another number: {c}",
+   "watch": [
+    {
+     "see": "says that a zero matters when it pushes a digit to another place",
+     "means": "the heart of it",
+     "next": "ask: and what if we put it at the end of 25?"
+    },
+    {
+     "see": "says that 0 is nothing, so it never matters",
+     "means": "may think of adding 0",
+     "next": "lay or draw both numbers"
+    },
+    {
+     "see": "says that a zero at the end makes it ten times larger",
+     "means": "true for 25, not for 2.5",
+     "next": "ask: which place does the 5 stand in before, and after?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "say-it-with-its-places",
+   "can": "say-it-with-its-places",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "4.07",
+      "b": "four and seven hundredths",
+      "c": "4.7"
+     },
+     {
+      "a": "0.30",
+      "b": "thirty hundredths, or three tenths",
+      "c": "0.03"
+     },
+     {
+      "a": "12.045",
+      "b": "twelve and forty-five thousandths",
+      "c": "12.45"
+     },
+     {
+      "a": "6.5",
+      "b": "six and five tenths",
+      "c": "6.05"
+     },
+     {
+      "a": "200.08",
+      "b": "two hundred and eight hundredths",
+      "c": "2.08, which is 208 hundredths"
+     }
+    ]
+   },
+   "materials": "two slips of paper | two pencils",
+   "setup": "sit back to back | write {a} on a slip for your child",
+   "ask": "say: tell me this number, but without the word point | you write just what you hear | compare | one way to say it: {b} | easily mixed up with: {c} | then you tell one and your child writes",
+   "watch": [
+    {
+     "see": "names the last place",
+     "means": "that is how it is said in full",
+     "next": "ask: how would you say it digit by digit, as on the phone?"
+    },
+    {
+     "see": "says hundred for hundredths",
+     "means": "one small sound makes a large difference",
+     "next": "write what you heard, and compare"
+    },
+    {
+     "see": "cannot do it without point",
+     "means": "saying point is fine in daily life",
+     "next": "write ones, tenths, hundredths above the digits first"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "fractions as decimals": "relating-fractions-and-decimals",
+  "whole numbers": "place-value-whole-numbers"
+ },
+ "sources": [
+  "https://merga.net.au/wp-content/uploads/DOCS/common/Uploaded%20files/Annual%20Conference%20Proceedings/2002%20Annual%20Conference%20Proceedings/RP_Steinle_Stacey_2002.pdf",
+  "https://extranet.education.unimelb.edu.au/SME/TNMY/Decimals/Decimals/tests/miscon.htm (summary only)"
+ ],
+ "lines": {
+  "worth.v1": "How much is the 3 in this number worth?",
+  "worth.v1.why": "4.739 is 4 ones, 7 tenths, 3 hundredths, 9 thousandths",
+  "worth.v2": "How much is the 7 in this number worth?",
+  "worth.v2.why": "4.739 is 4 ones, 7 tenths, 3 hundredths, 9 thousandths",
+  "worth.v3": "How much is the 9 in this number worth?",
+  "worth.v3.why": "4.739 is 4 ones, 7 tenths, 3 hundredths, 9 thousandths",
+  "worth.v4": "How much is the 8 in this number worth?",
+  "worth.v4.why": "52.08 is 5 tens, 2 ones, 8 hundredths",
+  "worth.v5": "How much is the 5 in this number worth?",
+  "worth.v5.why": "52.08 is 5 tens, 2 ones, 8 hundredths",
+  "worth.v6": "How much is the 4 in this number worth?",
+  "worth.v6.why": "306.4 is 3 hundreds, 6 ones, 4 tenths",
+  "worth.v7": "How much is the 3 in this number worth?",
+  "worth.v7.why": "306.4 is 3 hundreds, 6 ones, 4 tenths",
+  "worth.v8": "How much is the 2 in this number worth?",
+  "worth.v8.why": "0.625 is 6 tenths, 2 hundredths, 5 thousandths",
+  "worth.v9": "How much is the 5 in this number worth?",
+  "worth.v9.why": "0.625 is 6 tenths, 2 hundredths, 5 thousandths",
+  "worth.v10": "How much is the 1 in this number worth?",
+  "worth.v10.why": "18.27 is 1 tens, 8 ones, 2 tenths, 7 hundredths",
+  "worth.v11": "How much is the 2 in this number worth?",
+  "worth.v11.why": "18.27 is 1 tens, 8 ones, 2 tenths, 7 hundredths",
+  "worth.v12": "How much is the 3 in this number worth?",
+  "worth.v12.why": "7.103 is 7 ones, 1 tenths, 3 thousandths",
+  "worth.v13": "How much is the 9 in this number worth?",
+  "worth.v13.why": "940.05 is 9 hundreds, 4 tens, 5 hundredths",
+  "worth.v14": "How much is the 4 in this number worth?",
+  "worth.v14.why": "940.05 is 9 hundreds, 4 tens, 5 hundredths",
+  "len": "Which number is larger?",
+  "len.a": "compare place by place from the left; the first has more in the first place that differs",
+  "len.b": "compare place by place from the left; the second has more in the first place that differs",
+  "len.s": "a zero at the end adds nothing",
+  "len.w0": "4 tenths against 3 tenths; or 0.40 against 0.35",
+  "len.w1": "8 tenths against 7 tenths",
+  "len.w2": "5 tenths against 4 tenths",
+  "len.w3": "the same tenths; 3 hundredths against none",
+  "len.w4": "3 tenths against no tenths",
+  "len.w5": "the same ones; 2 tenths against 1 tenth",
+  "len.w6": "the same up to the hundredths; then 2 thousandths against none",
+  "len.w7": "3 tenths against 4 tenths",
+  "len.w8": "1 tenth against 3 tenths",
+  "len.w9": "the same tenths; no hundredths against 5",
+  "len.w10": "the same ones; 2 tenths against 5 tenths",
+  "len.w11": "no tenths against 4 tenths",
+  "len.w12": "the same up to the hundredths; then 1 thousandth more",
+  "len.w13": "no tenths against 1 tenth",
+  "len.w14": "3 tenths are 30 hundredths",
+  "len.w15": "5 tenths and no hundredths",
+  "len.w16": "the zeros at the end stand for empty places",
+  "len.w17": "2 ones and no tenths",
+  "len.w18": "7 hundredths and no thousandths",
+  "len.w19": "1 tenth is 10 hundredths",
+  "len.w20": "4 tenths and nothing else",
+  "trade.h1": "How many hundredths make this number?",
+  "trade.h1.why": "1 tenth is 10 hundredths, so 4 tenths are 40",
+  "trade.h2": "How many hundredths make this number?",
+  "trade.h2.why": "3 tenths are 30 hundredths, and 5 more",
+  "trade.h3": "How many hundredths make this number?",
+  "trade.h3.why": "7 tenths are 70 hundredths",
+  "trade.h4": "How many tenths make this number?",
+  "trade.h4.why": "1 is 10 tenths, and 2 more",
+  "trade.h5": "How many hundredths make this number?",
+  "trade.h5.why": "no tenths, 6 hundredths",
+  "trade.h6": "How many tenths make this number?",
+  "trade.h6.why": "each 1 is 10 tenths",
+  "trade.h7": "How many tenths make this number?",
+  "trade.h7.why": "0.80 is 0.8: 8 tenths",
+  "trade.h8": "How many hundredths make this number?",
+  "trade.h8.why": "1 is 100 hundredths, and 5 more",
+  "trade.h9": "How many thousandths make this number?",
+  "trade.h9.why": "1 tenth is 100 thousandths",
+  "trade.h10": "How many thousandths make this number?",
+  "trade.h10.why": "1 hundredth is 10 thousandths",
+  "trade.h11": "How many tenths make this number?",
+  "trade.h11.why": "0.50 is 0.5: 5 tenths",
+  "trade.h12": "How many tenths make this number?",
+  "trade.h12.why": "3 is 30 tenths, and 4 more",
+  "trade.h13": "How many thousandths make this number?",
+  "trade.h13.why": "the third place counts thousandths"
+ }
+}

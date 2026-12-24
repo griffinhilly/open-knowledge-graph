@@ -1,0 +1,167 @@
+{
+  "title": "Clapping rhythms",
+  "intro": "Your child is learning to clap rhythms from signs: ta is one clap on a beat, ti-ti is two quick ones, and shh is a silence.",
+  "errors": {
+    "counts-ti-ti-once": {
+      "means": "Your child may be counting boxes and not claps.",
+      "next": "Say it slowly and clap: ti, ti."
+    },
+    "claps-the-silence": {
+      "means": "The shh box looks like the others, so your child may clap it.",
+      "next": "Open your hands on shh, so that they cannot clap."
+    },
+    "loses-count": {
+      "means": "Your child may have lost the place.",
+      "next": "Point to each box while you count."
+    },
+    "names-the-neighbor": {
+      "means": "Your child may have started to count too late.",
+      "next": "Put one finger on each box."
+    },
+    "misses-the-change": {
+      "means": "The claps can sound alike when one goes fast.",
+      "next": "Go box by box and ask, \"How many claps here?\""
+    },
+    "sees-one-that-is-not-there": {
+      "means": "Your child may expect a mistake each time.",
+      "next": "Say the box, then what was clapped, one by one."
+    }
+  },
+  "tasks": {
+    "how-many-claps": {
+      "title": "How many claps?",
+      "about": "This checks whether your child can count the claps in a written rhythm."
+    },
+    "where-is-it-different": {
+      "title": "Where is it different?",
+      "about": "This checks whether your child can compare what was clapped with what is written."
+    },
+    "a-chart-for-you": {
+      "title": "A chart for you",
+      "materials": "Paper and a pencil.",
+      "setup": "Your child draws {boxes} and writes ta, ti-ti or shh into each. There must be {rule}.",
+      "say": "First tap an even, slow beat together. Clap what your child wrote. Your child follows with a finger and says if it was right. Swap: you write, your child claps. Then clap four boxes with no paper, and your child writes them down. Ask, \"Was it the writing or the clapping that went wrong? What makes a chart hard?\"",
+      "watch": [
+        {
+          "see": "Notices two claps in one beat and writes ti-ti.",
+          "means": "Your child may be linking sound and sign.",
+          "next": "Try four boxes with two silences."
+        },
+        {
+          "see": "Makes ti-ti as slow as two ta.",
+          "means": "The box gets twice as long.",
+          "next": "One of you taps the beat on the table, evenly, while the other says it."
+        },
+        {
+          "see": "Jumps over shh.",
+          "means": "A silence is easy to hurry.",
+          "next": "Open your hands on shh."
+        },
+        {
+          "see": "Would rather tap than clap.",
+          "means": "Any clear sound or move will do.",
+          "next": "Use knees, fingertips or a nod."
+        }
+      ],
+      "safety": "Tap and clap softly, not close to an ear."
+    },
+    "two-charts-at-once": {
+      "title": "Two charts at once",
+      "materials": "Paper and a pencil.",
+      "setup": "Write your chart, \"{mine},\" and your child's, \"{yours}.\"",
+      "say": "Ask, \"On which beats will we both clap?\" Each practices alone on a slow tap. Then go together, round and round, one clapping and the other tapping the table. Check: {both}. Swap charts and ask, \"What helps you to stay with your own?\" Your child then writes a second chart that fits well with the first, and says why.",
+      "watch": [
+        {
+          "see": "Stays with their own chart.",
+          "means": "Your child may feel the beat under both.",
+          "next": "Go a little slower or a little faster."
+        },
+        {
+          "see": "Slides into the other one.",
+          "means": "This is very common.",
+          "next": "Sit back to back, or say your own words softly."
+        },
+        {
+          "see": "Gets lost and stops.",
+          "means": "This happens to everybody.",
+          "next": "Do not go back. Wait and come in again on one."
+        },
+        {
+          "see": "Finds that the guess was wrong.",
+          "means": "Reading two rows at once is hard.",
+          "next": "Write the charts one below the other, box under box."
+        }
+      ],
+      "safety": "Tap and clap softly, not close to an ear."
+    },
+    "how-long-is-nothing": {
+      "title": "How long is nothing?",
+      "materials": "No materials.",
+      "setup": "The chart is \"{chart}.\"",
+      "say": "Clap it round and round, four times. Say, \"On each shh, {fill}, just for one beat.\" Then one of you claps with eyes shut and the other watches if the silence keeps its length. Leave the silence out and close up the gap. Ask, \"What has happened to the rhythm?\" Your child tells somebody who is not there what shh is good for, if you cannot hear it.",
+      "watch": [
+        {
+          "see": "Says that without the silence the pattern gets shorter or changes.",
+          "means": "Your child may see that nothing is also counted.",
+          "next": "Write a chart with more silence than claps."
+        },
+        {
+          "see": "Hurries through it.",
+          "means": "Nothing to do feels long.",
+          "next": "Make the move on shh bigger."
+        },
+        {
+          "see": "Fills it with a clap.",
+          "means": "Hands go on by themselves.",
+          "next": "Put your hands on your knees for shh."
+        },
+        {
+          "see": "Thinks that shh means clapping softly.",
+          "means": "The word says so.",
+          "next": "Say, \"No clap at all. The beat goes on.\""
+        }
+      ],
+      "safety": "Tap and clap softly, not close to an ear."
+    }
+  },
+  "lines": {
+    "claps.c1": "Ta is one clap, ti-ti is two quick ones, shh is none. How many claps are there? Tap one. Then tap the check mark.",
+    "claps.c1.why": "Ta is one clap, ti-ti is two, and shh has none: 1 + 1 + 2 + 1 = 5.",
+    "claps.c2": "Ta is one clap, ti-ti is two quick ones, shh is none. How many claps are there? Tap one. Then tap the check mark.",
+    "claps.c2.why": "Ta is one clap, ti-ti is two, and shh has none: 1 + 0 + 1 + 1 = 3.",
+    "claps.c3": "Ta is one clap, ti-ti is two quick ones, shh is none. How many claps are there? Tap one. Then tap the check mark.",
+    "claps.c3.why": "Ta is one clap, ti-ti is two, and shh has none: 2 + 1 + 0 + 1 = 4.",
+    "claps.c4": "Ta is one clap, ti-ti is two quick ones, shh is none. How many claps are there? Tap one. Then tap the check mark.",
+    "claps.c4.why": "Ta is one clap, ti-ti is two, and shh has none: 2 + 2 + 1 + 1 = 6.",
+    "claps.c5": "Ta is one clap, ti-ti is two quick ones, shh is none. How many claps are there? Tap one. Then tap the check mark.",
+    "claps.c5.why": "Ta is one clap, ti-ti is two, and shh has none: 0 + 1 + 0 + 1 = 2.",
+    "claps.c6": "Ta is one clap, ti-ti is two quick ones, shh is none. How many claps are there? Tap one. Then tap the check mark.",
+    "claps.c6.why": "Ta is one clap, ti-ti is two, and shh has none: 2 + 0 + 2 + 1 = 5.",
+    "claps.c7": "Ta is one clap, ti-ti is two quick ones, shh is none. How many claps are there? Tap one. Then tap the check mark.",
+    "claps.c7.why": "Ta is one clap, ti-ti is two, and shh has none: 2 + 2 + 2 + 1 = 7.",
+    "claps.c8": "Ta is one clap, ti-ti is two quick ones, shh is none. How many claps are there? Tap one. Then tap the check mark.",
+    "claps.c8.why": "Ta is one clap, ti-ti is two, and shh has none: 1 + 0 + 1 + 0 = 2.",
+    "claps.c9": "Ta is one clap, ti-ti is two quick ones, shh is none. How many claps are there? Tap one. Then tap the check mark.",
+    "claps.c9.why": "Ta is one clap, ti-ti is two, and shh has none: 2 + 2 + 2 + 0 = 6.",
+    "claps.c10": "Ta is one clap, ti-ti is two quick ones, shh is none. How many claps are there? Tap one. Then tap the check mark.",
+    "claps.c10.why": "Ta is one clap, ti-ti is two, and shh has none: 1 + 2 + 2 + 2 + 1 = 8.",
+    "differ.d1": "Somebody clapped the chart. On which beat was it not as written? Tap one. Then tap the check mark.",
+    "differ.d1.why": "Ti-ti asks for two claps, and there was one.",
+    "differ.d2": "Somebody clapped the chart. On which beat was it not as written? Tap one. Then tap the check mark.",
+    "differ.d2.why": "On shh the hands stay still. This is just as written.",
+    "differ.d3": "Somebody clapped the chart. On which beat was it not as written? Tap one. Then tap the check mark.",
+    "differ.d3.why": "Shh asks for no clap.",
+    "differ.d4": "Somebody clapped the chart. On which beat was it not as written? Tap one. Then tap the check mark.",
+    "differ.d4.why": "The second ti-ti lost a clap.",
+    "differ.d5": "Somebody clapped the chart. On which beat was it not as written? Tap one. Then tap the check mark.",
+    "differ.d5.why": "Ta asks for one clap, and there were two.",
+    "differ.d6": "Somebody clapped the chart. On which beat was it not as written? Tap one. Then tap the check mark.",
+    "differ.d6.why": "Each box was clapped as it is written.",
+    "differ.d7": "Somebody clapped the chart. On which beat was it not as written? Tap one. Then tap the check mark.",
+    "differ.d7.why": "The last beat is a silence.",
+    "differ.d8": "Somebody clapped the chart. On which beat was it not as written? Tap one. Then tap the check mark.",
+    "differ.d8.why": "A chart may begin with a silence. The ta after it got two claps.",
+    "differ.d9": "Somebody clapped the chart. On which beat was it not as written? Tap one. Then tap the check mark.",
+    "differ.d9.why": "The quick claps went on for one beat too long."
+  }
+}

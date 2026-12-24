@@ -24,7 +24,7 @@ status: validated
 A compound microscope uses an objective lens (high magnification, small focal length) and eyepiece (acts as magnifying glass) with total magnification M = Mo × Me. A refracting telescope uses an objective lens (long focal length, creates real image) and eyepiece (magnifies this image) with angular magnification M = -fo/fe. Reflecting telescopes replace the objective with a curved mirror to avoid chromatic aberrations.
 
 ## How It's Best Learned
-Build a telescope on a meter stick from an objective with f = 50 cm and an eyepiece with f = 5 cm, placed 55 cm apart. A distant sign should look about 10 times larger and upside down. Then work a microscope with a 40× objective and a 10× eyepiece, and explain from the intermediate image why the total is 400× and not 50×.
+Build a telescope on a meter stick from an objective with f = 50 cm and an eyepiece with f = 5 cm, placed 55 cm apart. A distant sign should look about 10 times larger and upside down. Choose a sign with the sun behind you. Never point the telescope at or near the sun: it burns the eye for good in a moment, without pain. Keep the lenses away from sunlight afterward: they can start a fire. Then work a microscope with a 40× objective and a 10× eyepiece, and explain from the intermediate image why the total is 400× and not 50×.
 
 ## Common Misconceptions
 - A longer eyepiece gives a telescope more magnification. (Magnification is fo/fe, so a longer eyepiece focal length lowers it.)

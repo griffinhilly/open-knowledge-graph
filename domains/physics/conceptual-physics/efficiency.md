@@ -25,7 +25,7 @@ status: validated
 Efficiency measures how much of the input energy gets converted into useful output energy. It is calculated as efficiency = (useful energy output / total energy input) × 100%. No real machine is 100% efficient because some energy is always lost as heat due to friction, air resistance, or other factors. A machine with higher efficiency wastes less energy.
 
 ## How It's Best Learned
-Compare an incandescent light bulb (about 5% efficient — most energy becomes heat) with an LED bulb (about 40% efficient). Calculate the efficiency of a ramp vs. lifting something straight up. Feel the heat from a running motor to understand where "wasted" energy goes.
+Compare an incandescent light bulb (about 5% efficient — most energy becomes heat) with an LED bulb (about 40% efficient). Calculate the efficiency of a ramp vs. lifting something straight up. Never touch a lit bulb: it can burn. Feel the warm air that leaves a laptop, to see where "wasted" energy goes. Never touch a running motor: it catches fingers, sleeves and hair, and its case can burn.
 
 ## Common Misconceptions
 - Energy is "lost" or destroyed in inefficient machines. (Energy is never destroyed — it is converted to less useful forms like heat. Total energy is always conserved.)

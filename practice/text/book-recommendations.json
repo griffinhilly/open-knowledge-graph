@@ -1,0 +1,166 @@
+{
+ "title": "Recommending a book",
+ "intro": "Your child is learning to recommend a book by thinking first about the other person.",
+ "errors": {
+  "half-fits": {
+   "means": "Your child may have stopped at the first thing the person said.",
+   "next": "Read it again and ask, \"What else do they want, or not want?\""
+  },
+  "own-or-famous": {
+   "means": "It is natural to want to share a favorite.",
+   "next": "Ask, \"Which words tell us that this person would like it?\""
+  },
+  "goes-by-who-they-are": {
+   "means": "Your child may be going by age, or by boy or girl, as many people do.",
+   "next": "Ask, \"What did the person say?\""
+  },
+  "gives-it-away": {
+   "means": "The end is what people most want to talk about.",
+   "next": "Ask, \"Would you still want to find out?\""
+  },
+  "says-nothing-about-it": {
+   "means": "Your child may feel how warm the praise sounds.",
+   "next": "Ask, \"What do I know about the book now?\""
+  },
+  "takes-a-start-for-a-spoiler": {
+   "means": "Your child may be very careful.",
+   "next": "Ask, \"Is it from the beginning, and is there still a question?\""
+  },
+  "wrong-group": {
+   "means": "The groups may not be clear to your child yet, or it was a guess.",
+   "next": "Ask, \"What do I know about the book now, and is a question still open?\""
+  }
+ },
+ "tasks": {
+  "which-book-for-whom": {
+   "title": "Which book for whom?",
+   "about": "This checks whether your child can choose a book that fits what a person said."
+  },
+  "curious-too-much-or-nothing": {
+   "title": "Curious, too much or nothing?",
+   "about": "This checks whether your child can tell a line that makes you curious from one that gives away the end or says nothing."
+  },
+  "three-questions-first": {
+   "title": "Three questions first",
+   "materials": "Paper and a pencil. Books, comics or stories that your child knows.",
+   "setup": "Your child is the librarian today. The visitor is {who}.",
+   "say": "Your child asks, \"Do you want real or made up? What did you like lately, a book or a film, and what about it? What do you not want?\" Answer in short sentences. Your child recommends one that fits: how it starts, why it fits and what may bother the visitor, with no ending. Say which part made you want to try it, or not. Ask, \"Which question helped most?\"",
+   "watch": [
+    {
+     "see": "Uses what the visitor said.",
+     "means": "Your child may see that it is about the other person.",
+     "next": "Try it with somebody who likes other things."
+    },
+    {
+     "see": "Recommends their own favorite, whatever the visitor says.",
+     "means": "Your child loves it and wants to share.",
+     "next": "Say, \"Tell me which of my words it fits.\""
+    },
+    {
+     "see": "Knows no book that fits.",
+     "means": "This happens to librarians, too.",
+     "next": "Ask a librarian together, or pick a film, a song or a story told at home."
+    },
+    {
+     "see": "Gives the end away.",
+     "means": "This is hard not to do.",
+     "next": "Ask, \"Where could you have stopped?\""
+    }
+   ]
+  },
+  "note-in-the-book": {
+   "title": "A note in the book",
+   "materials": "A slip of paper as long as a finger, and a pencil.",
+   "setup": "Your child chooses {from}.",
+   "say": "Your child writes a note for the next reader: how it begins, for whom it could be (\"If you like ...\"), and one honest warning, such as slow at first, sad in the middle or tiny print. A first name or a sign is optional. The note goes into your own book, or to somebody. A library book gets no note without asking the librarian. Later ask, \"Did anybody try it?\"",
+   "watch": [
+    {
+     "see": "Writes who could like it.",
+     "means": "Your child is thinking of a reader.",
+     "next": "Start a box with such notes at home."
+    },
+    {
+     "see": "Writes only that it is good.",
+     "means": "This is a beginning.",
+     "next": "Ask, \"What happens on the first pages?\""
+    },
+    {
+     "see": "Does not like to write.",
+     "means": "Talking counts, too.",
+     "next": "Your child says it, and you write it down."
+    },
+    {
+     "see": "Has not read anything lately.",
+     "means": "That is no matter.",
+     "next": "Take a story from the family or a film."
+    }
+   ],
+   "values": {
+    "a book you have finished": "a book read to the end",
+    "a book you stopped reading, and that somebody else may like": "a book not read to the end that somebody else may like",
+    "a comic or a book of facts": "a comic or a book of facts",
+    "a story you listened to": "a story heard and not read"
+   }
+  },
+  "it-was-not-for-me": {
+   "title": "It was not for me",
+   "materials": "No materials.",
+   "setup": "Play a friend who brings the book back and says, \"{says}\"",
+   "say": "Ask, \"What could you ask me now? What would you give me next, and why?\" One way to think: {think} Then your child tells of a book, film or game that was not for them. Ask, \"What did not fit? Is it bad, then? Who might love it?\"",
+   "watch": [
+    {
+     "see": "Asks what did not fit.",
+     "means": "Your child may see that a miss helps.",
+     "next": "Keep a list of what the person liked and did not like."
+    },
+    {
+     "see": "Is hurt, or says that the friend is wrong.",
+     "means": "Your child wanted to give something good.",
+     "next": "Tell of a present of yours that did not fit."
+    },
+    {
+     "see": "Wants to give the same again.",
+     "means": "Your child hopes for a second try.",
+     "next": "Ask, \"What would be different this time?\""
+    },
+    {
+     "see": "Says that the book is bad.",
+     "means": "That is one person's taste.",
+     "next": "Ask, \"Who could like just that?\""
+    }
+   ],
+   "values": {
+    "it may be the names, not the pirates: try one with two people in it": "The trouble may be the names rather than the pirates. Try one with two people in it.",
+    "funny is right; look for one with more going on": "Funny is right, so look for one with more going on.",
+    "something calmer; and say sorry; next time warn them": "Offer something calmer, say sorry, and next time warn them.",
+    "ask what kept them reading; it may be the place or a true thing in it": "Ask what kept them reading. It may be the place, or a true thing in it."
+   }
+  }
+ },
+ "lines": {
+  "whom.ola": "Which book would you offer first? Tap one. Then tap the check mark.",
+  "whom.ola.why": "A thin book of funny poems is short and funny. It fits both things Ola said.",
+  "whom.pete": "Which book would you offer first? Tap one. Then tap the check mark.",
+  "whom.pete.why": "A book on how clocks are made tells how things work, and it is not made up.",
+  "whom.ida": "Which book would you offer first? Tap one. Then tap the check mark.",
+  "whom.ida.why": "Ida asks for something quite different from horses.",
+  "whom.tom": "Which book would you offer first? Tap one. Then tap the check mark.",
+  "whom.tom.why": "Tom told us when he wants to read it. Ghosts can wait until earlier in the day.",
+  "whom.grandpa": "Which book would you offer first? Tap one. Then tap the check mark.",
+  "whom.grandpa.why": "Grandpa can listen to it, and it is about the sea.",
+  "whom.mei": "Which book would you offer first? Tap one. Then tap the check mark.",
+  "whom.mei.why": "Photos and short lines help while a language is new. The book is about what Mei likes.",
+  "whom.sam": "Which book would you offer first? Tap one. Then tap the check mark.",
+  "whom.sam.why": "What somebody did not like helps as much as what they liked.",
+  "whom.lee": "Which book would you offer first? Tap one. Then tap the check mark.",
+  "whom.lee.why": "With a recording, Lee can look out of the window.",
+  "whom.ana": "Which book would you offer first? Tap one. Then tap the check mark.",
+  "whom.ana.why": "It has to be fun for two people at once.",
+  "whom.max": "Which book would you offer first? Tap one. Then tap the check mark.",
+  "whom.max.why": "Max said dragons. People of any age may love them.",
+  "line": "Somebody recommends a story and says this. What does the line do? Tap one. Then tap the check mark.",
+  "line.c": "You learn who or where, and a question stays open.",
+  "line.g": "Now you know how it comes out, and the surprise is gone.",
+  "line.n": "It is praise, and it could be said about any book."
+ }
+}

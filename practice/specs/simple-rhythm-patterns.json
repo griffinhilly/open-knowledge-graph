@@ -1,0 +1,482 @@
+{
+ "topic": "simple-rhythm-patterns",
+ "understand": {
+  "unit": "a pattern has a piece that comes again and again; find the shortest one that does it all",
+  "next": "when you know the piece, you know what comes next, however long it goes on",
+  "rest": "a silence can be a part of the piece",
+  "few": "two different sounds and a silence are enough for many patterns",
+  "choose": "choose what to repeat: a pattern is made on purpose, though you may find it by chance",
+  "any": "you can move a pattern to a drum, a table or a voice; it stays the same pattern, though it sounds different",
+  "not": "not all music repeats a pattern, and two songs can share the same one"
+ },
+ "can": {
+  "piece": {
+   "claim": "recognize",
+   "does": "finds the shortest piece that repeats"
+  },
+  "gap": {
+   "claim": "recognize",
+   "does": "fills a gap in a pattern"
+  },
+  "orders": {
+   "claim": "produce",
+   "does": "makes different patterns out of the same few sounds"
+  },
+  "keep": {
+   "claim": "produce",
+   "does": "keeps a pattern going while something else changes"
+  },
+  "job": {
+   "claim": "transfer",
+   "does": "finds a pattern that fits a use and says why"
+  }
+ },
+ "errors": {
+  "cuts-too-early": {
+   "looks": "takes too short a piece",
+   "suggests": "the start came again, so it looked done",
+   "next": "put your piece side by side many times: is it the same as the row?"
+  },
+  "takes-two-rounds": {
+   "looks": "takes two rounds for one",
+   "suggests": "it fits, but there is a shorter one",
+   "next": "fold it in half: are both halves the same?"
+  },
+  "starts-in-the-middle": {
+   "looks": "has the right length, but not from the start",
+   "suggests": "may have caught it on the way",
+   "next": "begin at the very first sound"
+  },
+  "puts-in-the-other-sound": {
+   "looks": "puts in the other sound",
+   "suggests": "may go by what stands beside the gap",
+   "next": "find the piece first, then see where the gap lies in it"
+  },
+  "forgets-the-silence": {
+   "looks": "puts a sound where the silence belongs",
+   "suggests": "silence is easy to overlook",
+   "next": "say shh aloud each time"
+  },
+  "puts-in-a-silence": {
+   "looks": "puts a silence where a sound belongs",
+   "suggests": "the gap looks like one",
+   "next": "look at the same place in the round before"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-piece-repeats",
+   "can": "piece",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "askAbout",
+   "items": 8,
+   "params": {
+    "ask": "piece",
+    "items": [
+     {
+      "id": "a",
+      "show": "long short short long short short long short short",
+      "a": "long short short",
+      "no": {
+       "long short": "cuts-too-early",
+       "short short long": "starts-in-the-middle"
+      }
+     },
+     {
+      "id": "b",
+      "show": "long short long short long short long short",
+      "a": "long short",
+      "no": {
+       "long short long short": "takes-two-rounds",
+       "short long": "starts-in-the-middle"
+      }
+     },
+     {
+      "id": "c",
+      "show": "long long short long long short long long short",
+      "a": "long long short",
+      "no": {
+       "long long": "cuts-too-early",
+       "long short long": "starts-in-the-middle"
+      }
+     },
+     {
+      "id": "d",
+      "show": "short short shh short short shh short short shh",
+      "a": "short short shh",
+      "no": {
+       "short short": "cuts-too-early",
+       "short short shh short short shh": "takes-two-rounds"
+      }
+     },
+     {
+      "id": "e",
+      "show": "long shh long shh long shh long shh",
+      "a": "long shh",
+      "no": {
+       "long": "cuts-too-early",
+       "long shh long shh": "takes-two-rounds"
+      }
+     },
+     {
+      "id": "f",
+      "show": "short short long short short long short short long",
+      "a": "short short long",
+      "no": {
+       "short short long short short long": "takes-two-rounds",
+       "short long short": "starts-in-the-middle"
+      }
+     },
+     {
+      "id": "g",
+      "show": "long short long long long short long long",
+      "a": "long short long long",
+      "no": {
+       "long short": "cuts-too-early",
+       "long short long": "cuts-too-early"
+      }
+     },
+     {
+      "id": "h",
+      "show": "long short short shh long short short shh",
+      "a": "long short short shh",
+      "no": {
+       "long short short": "cuts-too-early",
+       "short short shh long": "starts-in-the-middle"
+      }
+     },
+     {
+      "id": "i",
+      "show": "short long short long short long short",
+      "a": "short long",
+      "no": {
+       "short long short long": "takes-two-rounds",
+       "long short": "starts-in-the-middle"
+      }
+     },
+     {
+      "id": "j",
+      "show": "short short short long short short short long short short",
+      "a": "short short short long",
+      "no": {
+       "short short short": "cuts-too-early",
+       "short short": "cuts-too-early"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-is-in-the-gap",
+   "can": "gap",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "gap",
+    "items": [
+     {
+      "id": "g1",
+      "show": "long short short long short ___ long short short",
+      "a": "short",
+      "no": {
+       "long": "puts-in-the-other-sound",
+       "shh": "puts-in-a-silence"
+      }
+     },
+     {
+      "id": "g2",
+      "show": "short short long short short ___ short short long",
+      "a": "long",
+      "no": {
+       "short": "puts-in-the-other-sound",
+       "shh": "puts-in-a-silence"
+      }
+     },
+     {
+      "id": "g3",
+      "show": "long short shh long short ___ long short shh",
+      "a": "shh",
+      "no": {
+       "short": "forgets-the-silence",
+       "long": "forgets-the-silence"
+      }
+     },
+     {
+      "id": "g4",
+      "show": "long shh long ___ long shh long shh",
+      "a": "shh",
+      "no": {
+       "long": "forgets-the-silence",
+       "short": "forgets-the-silence"
+      }
+     },
+     {
+      "id": "g5",
+      "show": "long long short long ___ short long long short",
+      "a": "long",
+      "no": {
+       "short": "puts-in-the-other-sound",
+       "shh": "puts-in-a-silence"
+      }
+     },
+     {
+      "id": "g6",
+      "show": "short long short long short ___ short long",
+      "a": "long",
+      "no": {
+       "short": "puts-in-the-other-sound",
+       "shh": "puts-in-a-silence"
+      }
+     },
+     {
+      "id": "g7",
+      "show": "short short shh short ___ shh short short shh",
+      "a": "short",
+      "no": {
+       "long": "puts-in-the-other-sound",
+       "shh": "puts-in-a-silence"
+      }
+     },
+     {
+      "id": "g8",
+      "show": "shh short short ___ short short shh short short",
+      "a": "shh",
+      "no": {
+       "short": "forgets-the-silence",
+       "long": "forgets-the-silence"
+      }
+     },
+     {
+      "id": "g9",
+      "show": "long long shh long long shh long ___ shh",
+      "a": "long",
+      "no": {
+       "short": "puts-in-the-other-sound",
+       "shh": "puts-in-a-silence"
+      }
+     },
+     {
+      "id": "g10",
+      "show": "long short short short long ___ short short",
+      "a": "short",
+      "no": {
+       "long": "puts-in-the-other-sound",
+       "shh": "puts-in-a-silence"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-slips-many-patterns",
+   "can": "orders",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "slips": "long, short, shh",
+      "count": "six: long short shh; long shh short; short long shh; short shh long; shh long short; shh short long"
+     },
+     {
+      "slips": "long, short, short",
+      "count": "three: long short short; short long short; short short long"
+     },
+     {
+      "slips": "long, long, shh",
+      "count": "three: long long shh; long shh long; shh long long"
+     }
+    ]
+   },
+   "materials": "three slips of paper | pencil",
+   "setup": "write one on each slip: {slips} | say long as a long hum over two taps, short over one tap, shh one tap of silence",
+   "ask": "bet: how many different orders are there? | child lays them in a row, and you both say it three times without a stop | write it down, change the order, again | all orders: {count} | now listen while it goes round: do two of them sound alike when you do not know where they start? | they do: round and round you only hear a circle | ask: how could you show where it begins? | choose one to keep and say why",
+   "watch": [
+    {
+     "see": "finds a way not to miss any",
+     "means": "may go through them in order",
+     "next": "try it with four slips"
+    },
+    {
+     "see": "says the same one again",
+     "means": "easy to lose track",
+     "next": "lay the written ones in a row"
+    },
+    {
+     "see": "makes all sounds the same length",
+     "means": "the lengths are not clear yet",
+     "next": "one keeps tapping, the other hums"
+    },
+    {
+     "see": "chooses one and cannot say why",
+     "means": "fine",
+     "next": "ask: what could you do to it: march, rock, sneak?"
+    }
+   ],
+   "safety": "tap and clap softly, not close to an ear"
+  },
+  {
+   "id": "keep-it-while-i-change",
+   "can": "keep",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "pat": [
+      "long short short",
+      "short short long",
+      "long shh",
+      "short short shh"
+     ],
+     "other": [
+      "walks around you",
+      "taps an even beat, one tap for each short one",
+      "counts aloud from one to twenty",
+      "does a different pattern, very softly"
+     ]
+    }
+   },
+   "materials": "none",
+   "setup": "child keeps this going on the knees, with hums or with claps: {pat}",
+   "ask": "child does it alone, four rounds | then goes on while the other person {other} | swap | then child moves the pattern to something else without stopping: from knees to table, from table to voice | ask: is it still the same pattern? what changed, what did not? | ask: where in the round did you get lost?",
+   "watch": [
+    {
+     "see": "keeps it, or finds the way back",
+     "means": "may have the piece as one thing in mind",
+     "next": "change to another pattern at a nod"
+    },
+    {
+     "see": "gets faster",
+     "means": "very common",
+     "next": "walk in place to it"
+    },
+    {
+     "see": "falls into the other person’s rhythm",
+     "means": "we like to go together",
+     "next": "look away, or say the words softly"
+    },
+    {
+     "see": "stops when it goes wrong",
+     "means": "wants it right",
+     "next": "say: go on; the next round comes at once"
+    }
+   ],
+   "safety": "tap and clap softly, not close to an ear; clear floor, shoes or bare feet, not socks; step softly"
+  },
+  {
+   "id": "a-pattern-for-a-job",
+   "can": "job",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "job": [
+      "for walking side by side up a hill",
+      "for rocking a pillow to sleep",
+      "for a knock that only your family knows",
+      "for a robot that is running out of power",
+      "for stirring a pot together"
+     ],
+     "limit": [
+      "at most four sounds",
+      "one silence, no more",
+      "only two kinds of sound"
+     ]
+    }
+   },
+   "materials": "none; paper to write it down",
+   "setup": "child makes a pattern {job}; the rule: {limit}",
+   "ask": "make two that could do it | try both: do the job, or pretend, and keep the pattern going | ask: which one helps more? why? | change one single sound and try again | write it with long, short and shh, so that somebody else can do it | ask: what happens if you make it twice as long?",
+   "watch": [
+    {
+     "see": "changes it after trying",
+     "means": "may listen for the use",
+     "next": "try it with somebody who was not there"
+    },
+    {
+     "see": "makes something new each time and nothing repeats",
+     "means": "enjoys inventing",
+     "next": "ask: which bit do you want to hear again?"
+    },
+    {
+     "see": "makes it very long",
+     "means": "much is hard to keep",
+     "next": "ask: which half could go?"
+    },
+    {
+     "see": "finds one that is funny and useless",
+     "means": "enjoy it",
+     "next": "ask: what would it be good for?"
+    }
+   ],
+   "safety": "tap and clap softly, not close to an ear"
+  }
+ ],
+ "left_out": {
+  "random and never repeating": "some music is made by chance; no right answer",
+  "ta and ti-ti charts": "clapping-rhythms covers them",
+  "how many beats are in a bar": "meter topics"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Rhythm"
+ ],
+ "lines": {
+  "piece.a": "shh is a silence: which is the shortest piece that repeats from the start?",
+  "piece.a.why": "long short short comes again and again; nothing is left over",
+  "piece.b": "shh is a silence: which is the shortest piece that repeats from the start?",
+  "piece.b.why": "long short comes again and again; nothing is left over",
+  "piece.c": "shh is a silence: which is the shortest piece that repeats from the start?",
+  "piece.c.why": "long long short comes again and again; nothing is left over",
+  "piece.d": "shh is a silence: which is the shortest piece that repeats from the start?",
+  "piece.d.why": "short short shh comes again and again; nothing is left over",
+  "piece.e": "shh is a silence: which is the shortest piece that repeats from the start?",
+  "piece.e.why": "long shh comes again and again; nothing is left over",
+  "piece.f": "shh is a silence: which is the shortest piece that repeats from the start?",
+  "piece.f.why": "short short long comes again and again; nothing is left over",
+  "piece.g": "shh is a silence: which is the shortest piece that repeats from the start?",
+  "piece.g.why": "long short long long comes again and again; nothing is left over",
+  "piece.h": "shh is a silence: which is the shortest piece that repeats from the start?",
+  "piece.h.why": "long short short shh comes again and again; nothing is left over",
+  "piece.i": "shh is a silence: which is the shortest piece that repeats from the start?",
+  "piece.i.why": "short long comes again and again; at the end the next round has just begun",
+  "piece.j": "shh is a silence: which is the shortest piece that repeats from the start?",
+  "piece.j.why": "short short short long comes again and again; at the end the next round has just begun",
+  "gap.g1": "shh is a silence, and the line is a gap: what belongs there?",
+  "gap.g1.why": "the piece is long short short; its third sound is short",
+  "gap.g2": "shh is a silence, and the line is a gap: what belongs there?",
+  "gap.g2.why": "the piece is short short long; it ends with long",
+  "gap.g3": "shh is a silence, and the line is a gap: what belongs there?",
+  "gap.g3.why": "the piece is long short shh; the third place is silent",
+  "gap.g4": "shh is a silence, and the line is a gap: what belongs there?",
+  "gap.g4.why": "the piece is long shh; after each long there is a silence",
+  "gap.g5": "shh is a silence, and the line is a gap: what belongs there?",
+  "gap.g5.why": "the piece is long long short; the second sound is long",
+  "gap.g6": "shh is a silence, and the line is a gap: what belongs there?",
+  "gap.g6.why": "the piece is short long",
+  "gap.g7": "shh is a silence, and the line is a gap: what belongs there?",
+  "gap.g7.why": "the piece is short short shh; the second sound is short",
+  "gap.g8": "shh is a silence, and the line is a gap: what belongs there?",
+  "gap.g8.why": "the piece is shh short short; it begins with a silence",
+  "gap.g9": "shh is a silence, and the line is a gap: what belongs there?",
+  "gap.g9.why": "the piece is long long shh",
+  "gap.g10": "shh is a silence, and the line is a gap: what belongs there?",
+  "gap.g10.why": "the piece is long short short short; after the long one comes a short one"
+ }
+}

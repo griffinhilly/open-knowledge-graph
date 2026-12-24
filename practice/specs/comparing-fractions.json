@@ -1,0 +1,548 @@
+{
+ "topic": "comparing-fractions",
+ "understand": {
+  "same": "same parts: the one with more parts is larger",
+  "bottom": "same number of parts: the one with larger parts is larger; eighths are smaller than fourths",
+  "half": "one half and 1 are good marks to compare with",
+  "gap": "one part short of 1 is not always the same distance: 1/6 is a larger gap than 1/8",
+  "whole": "fractions can be compared only when they are parts of the same whole, or are numbers on one line"
+ },
+ "can": {
+  "more-than-a-half": {
+   "claim": "recognize",
+   "does": "compares two fractions by way of one half"
+  },
+  "smallest-first": {
+   "claim": "produce",
+   "does": "puts three fractions in order"
+  },
+  "is-the-reason-any-good": {
+   "claim": "explain",
+   "does": "judges the reason and not only the answer"
+  },
+  "one-in-between": {
+   "claim": "produce",
+   "does": "finds a fraction that lies between two others"
+  },
+  "hang-them-in-order": {
+   "claim": "transfer",
+   "does": "orders the sizes on real tools and cups"
+  }
+ },
+ "errors": {
+  "counts-the-missing-parts": {
+   "looks": "goes by how many parts are missing",
+   "suggests": "may forget that the parts are of different sizes",
+   "next": "ask: how large is one missing part here, and there?"
+  },
+  "looks-at-one-number": {
+   "looks": "takes the fraction with the larger top number for the larger one",
+   "suggests": "may compare whole numbers, not fractions",
+   "next": "ask of each: is it more or less than one half?"
+  },
+  "starts-at-the-end": {
+   "looks": "puts the row in the right order, but turned round",
+   "suggests": "may have started with the largest",
+   "next": "ask: which one comes first, the smallest or the largest?"
+  },
+  "swaps-two-steps": {
+   "looks": "two or three of them have changed places",
+   "suggests": "may have compared only one pair",
+   "next": "compare them two at a time"
+  },
+  "trusts-a-bad-reason": {
+   "looks": "calls it right for a good reason, though the reason fails",
+   "suggests": "may look at the answer only",
+   "next": "try the same reason on 1/8 and 1/4: does it still work?"
+  },
+  "thinks-the-answer-is-wrong": {
+   "looks": "calls it wrong, though the fractions are compared rightly",
+   "suggests": "may judge by the reason, or by single numbers",
+   "next": "draw both fractions, one bar under the other"
+  },
+  "takes-wrong-for-right": {
+   "looks": "agrees with a wrong comparison",
+   "suggests": "may go by the size of the numbers",
+   "next": "compare each fraction with one half, or draw them"
+  },
+  "doubts-a-good-reason": {
+   "looks": "says that a good reason fails",
+   "suggests": "may not see why the reason always holds",
+   "next": "try the same reason on two other fractions: does it ever go wrong?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "more-than-a-half",
+   "can": "more-than-a-half",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "fracMore",
+   "params": {
+    "kinds": [
+     "half"
+    ],
+    "max": 12
+   },
+   "items": 10
+  },
+  {
+   "id": "smallest-first",
+   "can": "smallest-first",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "cf-a",
+      "steps": [
+       "3/20",
+       "1/4",
+       "5/12",
+       "1/2",
+       "4/5"
+      ]
+     },
+     {
+      "id": "cf-b",
+      "steps": [
+       "2/15",
+       "1/5",
+       "3/8",
+       "1/2",
+       "2/3",
+       "7/8"
+      ]
+     },
+     {
+      "id": "cf-c",
+      "steps": [
+       "1/9",
+       "3/10",
+       "1/3",
+       "5/8",
+       "3/4",
+       "5/6"
+      ]
+     },
+     {
+      "id": "cf-d",
+      "steps": [
+       "2/9",
+       "1/4",
+       "5/12",
+       "3/5",
+       "5/8",
+       "3/4"
+      ]
+     },
+     {
+      "id": "cf-e",
+      "steps": [
+       "1/12",
+       "2/7",
+       "2/5",
+       "5/9",
+       "3/4",
+       "6/7"
+      ]
+     }
+    ]
+   },
+   "items": 6
+  },
+  {
+   "id": "is-the-reason-any-good",
+   "can": "is-the-reason-any-good",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "reason",
+    "groups": {
+     "good": "right, for a good reason",
+     "luck": "right, but the reason fails",
+     "wrong": "not right"
+    },
+    "items": [
+     {
+      "t": "3/8 is less than 5/8: same parts, fewer of them.",
+      "g": "good",
+      "e": {
+       "luck": "doubts-a-good-reason",
+       "wrong": "thinks-the-answer-is-wrong"
+      },
+      "w": "w0"
+     },
+     {
+      "t": "2/5 is less than 2/3: fifths are the smaller parts.",
+      "g": "good",
+      "e": {
+       "luck": "doubts-a-good-reason",
+       "wrong": "thinks-the-answer-is-wrong"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "5/9 is more than 1/2: half of 9 is 4 1/2.",
+      "g": "good",
+      "e": {
+       "luck": "doubts-a-good-reason",
+       "wrong": "thinks-the-answer-is-wrong"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "3/7 is less than 5/8: only one passes a half.",
+      "g": "good",
+      "e": {
+       "luck": "doubts-a-good-reason",
+       "wrong": "thinks-the-answer-is-wrong"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "7/8 is more than 5/6: its gap to 1 is smaller.",
+      "g": "good",
+      "e": {
+       "luck": "doubts-a-good-reason",
+       "wrong": "thinks-the-answer-is-wrong"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "3/4 is more than 2/3: 9/12 against 8/12.",
+      "g": "good",
+      "e": {
+       "luck": "doubts-a-good-reason",
+       "wrong": "thinks-the-answer-is-wrong"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "4/10 equals 2/5: join the tenths in pairs.",
+      "g": "good",
+      "e": {
+       "luck": "doubts-a-good-reason",
+       "wrong": "thinks-the-answer-is-wrong"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "5/6 is more than 1/2: 6 is more than 2.",
+      "g": "luck",
+      "e": {
+       "good": "trusts-a-bad-reason",
+       "wrong": "thinks-the-answer-is-wrong"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "7/8 is more than 3/4: 7 is more than 3.",
+      "g": "luck",
+      "e": {
+       "good": "trusts-a-bad-reason",
+       "wrong": "thinks-the-answer-is-wrong"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "3/4 is more than 1/3: 4 is more than 3.",
+      "g": "luck",
+      "e": {
+       "good": "trusts-a-bad-reason",
+       "wrong": "thinks-the-answer-is-wrong"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "2/3 is more than 1/6: the small bottom number wins.",
+      "g": "luck",
+      "e": {
+       "good": "trusts-a-bad-reason",
+       "wrong": "thinks-the-answer-is-wrong"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "4/5 is more than 3/7: the small bottom number wins.",
+      "g": "luck",
+      "e": {
+       "good": "trusts-a-bad-reason",
+       "wrong": "thinks-the-answer-is-wrong"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "5/8 is more than 1/4: both its numbers are larger.",
+      "g": "luck",
+      "e": {
+       "good": "trusts-a-bad-reason",
+       "wrong": "thinks-the-answer-is-wrong"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "9/10 is more than 2/3: 9 is more than 2.",
+      "g": "luck",
+      "e": {
+       "good": "trusts-a-bad-reason",
+       "wrong": "thinks-the-answer-is-wrong"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "1/8 is more than 1/4: 8 is more than 4.",
+      "g": "wrong",
+      "e": {
+       "good": "takes-wrong-for-right",
+       "luck": "takes-wrong-for-right"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "3/4 equals 5/6: each lacks one part.",
+      "g": "wrong",
+      "e": {
+       "good": "takes-wrong-for-right",
+       "luck": "takes-wrong-for-right"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "5/12 is more than 1/2: 5 is more than 1.",
+      "g": "wrong",
+      "e": {
+       "good": "takes-wrong-for-right",
+       "luck": "takes-wrong-for-right"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "2/3 is less than 5/9: both its numbers are smaller.",
+      "g": "wrong",
+      "e": {
+       "good": "takes-wrong-for-right",
+       "luck": "takes-wrong-for-right"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "1/3 is more than 4/5: thirds are the larger parts.",
+      "g": "wrong",
+      "e": {
+       "good": "takes-wrong-for-right",
+       "luck": "takes-wrong-for-right"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "2/7 is more than 5/8: the small bottom number wins.",
+      "g": "wrong",
+      "e": {
+       "good": "takes-wrong-for-right",
+       "luck": "takes-wrong-for-right"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "7/10 is less than 3/8: tenths are the smaller parts.",
+      "g": "wrong",
+      "e": {
+       "good": "takes-wrong-for-right",
+       "luck": "takes-wrong-for-right"
+      },
+      "w": "w20"
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "one-in-between",
+   "can": "one-in-between",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "1/3",
+      "b": "1/2",
+      "x": "2/5, 3/8, 4/9 or 5/12",
+      "h": "in twenty-fourths: 8/24 and 12/24, so 9/24, 10/24 and 11/24 lie between"
+     },
+     {
+      "a": "1/2",
+      "b": "3/4",
+      "x": "5/8, 2/3, 3/5 or 7/12",
+      "h": "in eighths: 4/8 and 6/8, so 5/8 lies between"
+     },
+     {
+      "a": "3/5",
+      "b": "4/5",
+      "x": "7/10, 2/3 or 3/4",
+      "h": "in tenths: 6/10 and 8/10, so 7/10 lies between"
+     },
+     {
+      "a": "1/5",
+      "b": "1/4",
+      "x": "9/40 or 2/9",
+      "h": "in fortieths: 8/40 and 10/40, so 9/40 lies between"
+     },
+     {
+      "a": "5/6",
+      "b": "1",
+      "x": "7/8, 9/10 or 11/12",
+      "h": "in twelfths: 10/12 and 12/12, so 11/12 lies between"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write {a} and {b}, far apart",
+   "ask": "say: can you find a fraction that lies between these two? | ask: how can you be sure that it does? | some that work: {x} | one way: {h} | then: is there another one between yours and {b}?",
+   "watch": [
+    {
+     "see": "finds one and shows why",
+     "means": "may have a sure way to compare",
+     "next": "ask: how many are there? there is no end to them"
+    },
+    {
+     "see": "says there is none",
+     "means": "may think that nothing fits between two numbers that look like neighbors",
+     "next": "cut the parts of both into smaller ones: {h}"
+    },
+    {
+     "see": "adds top to top and bottom to bottom",
+     "means": "this always lands between the two, though it is not how fractions are added",
+     "next": "praise it, then ask for a check by another way"
+    },
+    {
+     "see": "guesses one that lies outside",
+     "means": "may compare the numbers one by one",
+     "next": "mark a line from 0 to 1 and put all three on it"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "hang-them-in-order",
+   "can": "hang-them-in-order",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "drill bits in a box, in inches",
+      "s": "3/8, 1/4, 5/16, 1/2 and 7/16",
+      "o": "1/4, 5/16, 3/8, 7/16, 1/2",
+      "k": "sixteenths: 4, 5, 6, 7, 8",
+      "c": "9/32",
+      "r": "between 1/4 and 5/16"
+     },
+     {
+      "w": "measuring cups",
+      "s": "1/3, 1/2, 1/4, 2/3 and 3/4",
+      "o": "1/4, 1/3, 1/2, 2/3, 3/4",
+      "k": "twelfths: 3, 4, 6, 8, 9",
+      "c": "1/8",
+      "r": "before 1/4"
+     },
+     {
+      "w": "pieces of ribbon, in yards",
+      "s": "5/6, 1/2, 2/3, 5/12 and 3/4",
+      "o": "5/12, 1/2, 2/3, 3/4, 5/6",
+      "k": "twelfths: 5, 6, 8, 9, 10",
+      "c": "7/8",
+      "r": "after 5/6"
+     }
+    ]
+   },
+   "materials": "five slips of paper and a pencil",
+   "setup": "write on the slips: {s}",
+   "ask": "say: these are the sizes of {w}. They lie mixed up. Put them in order, smallest first | ask: which two were hard? how did you decide? | answer: {o} | in one kind of part: {k} | then: where does {c} go? | answer: {r}",
+   "watch": [
+    {
+     "see": "uses one half as a mark first",
+     "means": "a quick and sound way",
+     "next": "ask: which ones did that not settle?"
+    },
+    {
+     "see": "orders them by the bottom number",
+     "means": "may think that a larger bottom means a larger size, or always a smaller one",
+     "next": "take two of them and draw them as bars of one length"
+    },
+    {
+     "see": "changes all into one kind of part",
+     "means": "sure and slow",
+     "next": "ask: which could you have placed without that?"
+    },
+    {
+     "see": "swaps two that are close",
+     "means": "these really are close",
+     "next": "write just these two with the same bottom number"
+    }
+   ],
+   "safety": "slips only; the real tools and cups stay where they are"
+  }
+ ],
+ "left_out": {
+  "one part each, such as 1/3 and 1/5": "unit-fractions",
+  "the same amount in other parts": "equivalent-fractions"
+ },
+ "sources": [
+  "https://files.eric.ed.gov/fulltext/EJ1139514.pdf",
+  "https://crdg.hawaii.edu/developing-teacher-expertise-mathematics/modules/facilitator-resources/facilitator-fractions-resources/Session4/resources/s04_p6_mathnotes_numberline-student-thinking.pdf"
+ ],
+ "lines": {
+  "cf-a": "Put them in order. Start with the smallest.",
+  "cf-a.why": "in twentieths and sixtieths: 3/20 is 0.15; 1/4 is 5/20; 5/12 is just under a half; 4/5 is well over it",
+  "cf-b": "Put them in order. Start with the smallest.",
+  "cf-b.why": "2/15 is less than 3/15, which is 1/5; 3/8 is under a half; 2/3 and 7/8 are over it, and 7/8 is closer to 1",
+  "cf-c": "Put them in order. Start with the smallest.",
+  "cf-c.why": "1/9 is less than 1/3; 3/10 is less than 1/3, for 9/30 is less than 10/30; 5/8 is less than 6/8, which is 3/4; 5/6 lacks only 1/6",
+  "cf-d": "Put them in order. Start with the smallest.",
+  "cf-d.why": "2/9 is less than 2/8, which is 1/4; 5/12 is under a half; 3/5 is 24/40 and 5/8 is 25/40; 3/4 is 6/8",
+  "cf-e": "Put them in order. Start with the smallest.",
+  "cf-e.why": "1/12 is tiny; 2/7 is less than 2/5; 5/9 is just over a half; 3/4 lacks 1/4, 6/7 lacks only 1/7",
+  "reason": "Somebody says this. What do you think of it?",
+  "reason.good": "the fractions are compared rightly, and the reason always works",
+  "reason.luck": "the answer is right by luck; the reason goes wrong with other fractions",
+  "reason.wrong": "the fractions are compared the wrong way",
+  "reason.w0": "both count eighths, so more eighths is more",
+  "reason.w1": "two parts each, and a fifth is smaller than a third",
+  "reason.w2": "5 of 9 is more than half of the parts",
+  "reason.w3": "3/7 is under one half and 5/8 is over it",
+  "reason.w4": "7/8 lacks 1/8, 5/6 lacks 1/6, and 1/8 is the smaller gap",
+  "reason.w5": "in twelfths both have the same parts, so count them",
+  "reason.w6": "two tenths make one fifth, so 4 tenths are 2 fifths",
+  "reason.w7": "5/6 is more, but the same reason would make 1/6 more than 1/2",
+  "reason.w8": "7/8 is more, but the same reason would make 7/20 more than 3/4",
+  "reason.w9": "3/4 is more, but the same reason would make 1/4 more than 1/3",
+  "reason.w10": "2/3 is more, but the same reason would make 1/3 more than 5/6",
+  "reason.w11": "4/5 is more, but the same reason would make 1/5 more than 6/7",
+  "reason.w12": "5/8 is more, but the same reason would make 2/9 more than 1/4",
+  "reason.w13": "9/10 is more, but the same reason would make 9/30 more than 2/3",
+  "reason.w14": "eighths are smaller than fourths, so 1/8 is less",
+  "reason.w15": "the missing parts are not the same size: 1/6 is smaller, so 5/6 is more",
+  "reason.w16": "half of 12 is 6, so 5/12 is less than a half",
+  "reason.w17": "2/3 is 6/9, and that is more than 5/9",
+  "reason.w18": "one larger part is still less than four smaller ones: 5/15 against 12/15",
+  "reason.w19": "2/7 is under one half and 5/8 is over it",
+  "reason.w20": "7/10 is over one half and 3/8 is under it"
+ }
+}

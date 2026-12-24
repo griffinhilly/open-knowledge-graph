@@ -1,0 +1,147 @@
+{
+ "title": "Pourquoi tales",
+ "intro": "Your child is learning about tales that use a made-up story to tell how something came to be. Pourquoi is French for why.",
+ "errors": {
+  "animals-mean-pourquoi": {
+   "means": "Your child may be taking any animal story for a pourquoi tale, as many of them have animals.",
+   "next": "Ask, \"What is so since then?\""
+  },
+  "why-means-pourquoi": {
+   "means": "Your child may be going by the word why or how, as many titles begin like that.",
+   "next": "Ask, \"Did somebody make it up, or look and measure?\""
+  },
+  "takes-it-for-a-report": {
+   "means": "Your child may take the tale for a report, since it does explain something.",
+   "next": "Ask, \"Could you have watched that?\""
+  },
+  "misses-the-change": {
+   "means": "Your child may be looking for a lesson first.",
+   "next": "Read the last words and ask, \"What has been so ever since?\""
+  },
+  "wrong-group": {
+   "means": "The groups may not be clear to your child yet, or it was a guess.",
+   "next": "Ask, \"Made up or looked at? Does something stay changed at the end?\""
+  },
+  "starts-at-the-end": {
+   "means": "Your child may have read the question the other way around.",
+   "next": "Ask, \"Which of the three would you see first if you were there?\""
+  },
+  "swaps-two-steps": {
+   "means": "Your child may be unsure about these two steps.",
+   "next": "Ask, \"Could this one happen if the other had not happened yet?\""
+  }
+ },
+ "tasks": {
+  "which-kind-of-text": {
+   "title": "Which kind of text?",
+   "about": "This checks whether your child can tell a pourquoi tale from a tale with a lesson and from a report."
+  },
+  "how-it-came-to-be": {
+   "title": "How it came to be",
+   "about": "This checks whether your child can put the steps of an old tale in order."
+  },
+  "before-and-ever-since": {
+   "title": "Before and ever since",
+   "materials": "No materials. A map or a globe if you have one.",
+   "setup": "Say whose tale it is: {from}. Read or tell it: {tale}",
+   "say": "Your child finds three things. Ask, \"What was it like before? What happened? What has been so since then?\" Here: {key}. Ask, \"What made it happen: a trick, pride, kindness, bad luck?\" Ask, \"Did people think it really was like that?\" We cannot know, and some may have told it for fun. Find the place on a map. Your child tells it to somebody else and starts with where it is from.",
+   "watch": [
+    {
+     "see": "Finds what was before and what has been since then.",
+     "means": "Your child may know how such a tale is built.",
+     "next": "Look for one more in the library, with the name of the people who told it."
+    },
+    {
+     "see": "Tells it without saying where it is from.",
+     "means": "This happens easily.",
+     "next": "Say, \"Let us thank the ones who told it first.\""
+    },
+    {
+     "see": "Asks if it is true.",
+     "means": "That is the best question.",
+     "next": "Go on to the card about what is known."
+    },
+    {
+     "see": "Finds the end sad or cruel.",
+     "means": "Old tales can be hard.",
+     "next": "Ask, \"How would you let it end?\" That is then your child's version."
+    }
+   ],
+   "safety": "Nobody walks on ice unless a grown-up knows that it is safe."
+  },
+  "i-made-this-up": {
+   "title": "I made this up",
+   "materials": "Paper and a pencil, or just talk.",
+   "setup": "The thing to explain is {what}. What sets it off: {wish}.",
+   "say": "Your child tells how it was before (\"Once, all ...\"), then what happened, one thing leading to the next, and last \"Since then ...\" Your child gives it a title, writes \"I made this up\" below with a name or sign, and tells it to somebody. Ask, \"Which step could you leave out? Do you know the real reason? If not, how could we find out?\"",
+   "watch": [
+    {
+     "see": "Makes each step lead to the next.",
+     "means": "Your child may feel how the end is earned.",
+     "next": "Your child draws it in three pictures."
+    },
+    {
+     "see": "Ends from nowhere with \"and then it was so.\"",
+     "means": "Your child has before and after, not yet the way between.",
+     "next": "Ask, \"What did they do that made it so?\""
+    },
+    {
+     "see": "Wants to call it an old tale of some people.",
+     "means": "It sounds more real that way.",
+     "next": "Say, \"It is yours. Putting it into the mouth of others is not fair to them.\""
+    },
+    {
+     "see": "Uses a tale they know.",
+     "means": "Retelling is fine.",
+     "next": "Say whose it is, and change nothing in secret."
+    }
+   ]
+  },
+  "the-tale-and-the-answer": {
+   "title": "The tale and the answer",
+   "materials": "No materials. For the bean, one dry bean that you hold.",
+   "setup": "Say, \"An old tale tells {tale}.\"",
+   "say": "Ask, \"How could somebody find out what is really so? What would they look at?\" What is known: {known}. Ask, \"What can the tale do that the answer cannot, and the other way around? Could you like both?\" Your child finds one more thing in nature and says, \"A tale would tell ..., and I would check by ...\"",
+   "watch": [
+    {
+     "see": "Says what each one is for.",
+     "means": "Your child may keep tale and knowledge apart without looking down on either.",
+     "next": "Let your child explain it to a younger one."
+    },
+    {
+     "see": "Calls the tellers stupid.",
+     "means": "Your child may think that they had no better idea.",
+     "next": "Say, \"They knew nature well, and they also loved a good story. Many people today write such tales for fun.\""
+    },
+    {
+     "see": "Believes the tale.",
+     "means": "It is well told.",
+     "next": "Ask, \"What could you look at to test it?\""
+    },
+    {
+     "see": "Asks why bears have short tails.",
+     "means": "Nobody is sure, so it is a good question.",
+     "next": "Write it on a list of open questions."
+    }
+   ],
+   "safety": "The dry bean is a choking risk for a child under 3 or one who mouths things. It does not go into noses or ears, and it is not for eating raw. Put it away afterwards.",
+   "values": {
+    "the moon goes around the earth, and the earth goes around the sun; both are far away from us": "the moon goes around the earth, and the earth goes around the sun. Both are far away from us",
+    "the mark is the place where the seed was joined to its pod; the young bean got its food through it. In some kinds it is dark, in others light": "the mark is the place where the seed was joined to its pod. The young bean got its food through it. In some kinds it is dark, in others light",
+    "bears are born with short tails; why just bears have them so short, nobody can say for sure": "bears are born with short tails. Why just bears have them so short, nobody can say for sure"
+   }
+  }
+ },
+ "lines": {
+  "kind": "We made these up. Which kind of text is it? Tap one. Then tap the check mark.",
+  "kind.p": "It is made up, and at the end something stays as it is now.",
+  "kind.l": "It is made up and shows how to act. Nothing in nature is explained.",
+  "kind.f": "Somebody looked, counted or measured.",
+  "sun": "An old tale from the south of Nigeria tells why Sun and Moon live in the sky. What happens in which order? Tap them in order. Then tap the check mark.",
+  "sun.why": "The house had to be built before Water came in. The water had to rise before they went to the roof and into the sky.",
+  "bear": "An old tale from Norway tells why Bear has a short tail. What happens in which order? Tap them in order. Then tap the check mark.",
+  "bear.why": "The wish for fish comes before the hole in the ice. The tail must freeze in before it can snap off.",
+  "bean": "An old tale from Germany tells why Bean has a black seam. What happens in which order? Tap them in order. Then tap the check mark.",
+  "bean.why": "They flee before they come to the brook. The bridge must break before Bean laughs, and she bursts before she is sewn up."
+ }
+}

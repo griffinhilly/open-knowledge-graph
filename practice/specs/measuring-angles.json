@@ -1,0 +1,644 @@
+{
+ "topic": "measuring-angles",
+ "understand": {
+  "turn": "an angle measures how far one side is turned from the other; a full turn is 360 degrees, a square corner 90",
+  "length": "longer sides do not make a larger angle",
+  "center": "the corner of the angle goes on the center mark, one side on the line of the two zeros",
+  "scale": "there are two scales, one from each side; use the one that starts with 0 on your side",
+  "check": "say first: smaller or larger than a square corner; then the reading cannot fool you"
+ },
+ "can": {
+  "which-of-the-two-numbers": {
+   "claim": "recognize",
+   "does": "picks the right scale"
+  },
+  "how-many-degrees": {
+   "claim": "transfer",
+   "does": "knows some angles by heart and builds others from them"
+  },
+  "from-side-to-side": {
+   "claim": "explain",
+   "does": "finds an angle that does not start at 0"
+  },
+  "draw-it-to-order": {
+   "claim": "produce",
+   "does": "draws an angle of a given size"
+  },
+  "how-wide-does-it-open": {
+   "claim": "transfer",
+   "does": "guesses, then measures an angle of a real thing"
+  }
+ },
+ "errors": {
+  "counts-back-from-the-ten": {
+   "looks": "counts the small marks the wrong way",
+   "suggests": "may not see which way the numbers grow",
+   "next": "ask: which ten comes next on your scale?"
+  },
+  "reads-the-other-scale": {
+   "looks": "reads the number of the other scale",
+   "suggests": "may not look where that scale starts",
+   "next": "ask first: smaller or larger than a square corner?"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks one that is close to it",
+   "suggests": "may have seen only a part of it",
+   "next": "put the two side by side: what is different?"
+  },
+  "reads-only-the-end": {
+   "looks": "takes the number at one of the sides",
+   "suggests": "may give the number at one side only",
+   "next": "ask: how far is it from the one side to the other?"
+  },
+  "ten-off": {
+   "looks": "is off by ten",
+   "suggests": "may be a slip",
+   "next": "go from ten to ten with a finger"
+  },
+  "adds-instead": {
+   "looks": "adds the two numbers",
+   "suggests": "may take any two numbers and join them",
+   "next": "show the two sides with your hands: which part lies between them?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-of-the-two-numbers",
+   "can": "which-of-the-two-numbers",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "askAbout",
+   "params": {
+    "ask": "scale",
+    "items": [
+     {
+      "id": "r64",
+      "show": "The angle is smaller than a square corner. Its second side crosses the protractor where one scale says 64 and the other says 116.",
+      "a": "64°",
+      "no": {
+       "116°": "reads-the-other-scale",
+       "66°": "counts-back-from-the-ten"
+      }
+     },
+     {
+      "id": "r116",
+      "show": "The angle is larger than a square corner. Its second side crosses the protractor where one scale says 64 and the other says 116.",
+      "a": "116°",
+      "no": {
+       "64°": "reads-the-other-scale",
+       "114°": "counts-back-from-the-ten"
+      }
+     },
+     {
+      "id": "r38",
+      "show": "The angle is smaller than a square corner. Its second side crosses the protractor where one scale says 38 and the other says 142.",
+      "a": "38°",
+      "no": {
+       "142°": "reads-the-other-scale",
+       "32°": "counts-back-from-the-ten"
+      }
+     },
+     {
+      "id": "r142",
+      "show": "The angle is larger than a square corner. Its second side crosses the protractor where one scale says 38 and the other says 142.",
+      "a": "142°",
+      "no": {
+       "38°": "reads-the-other-scale",
+       "148°": "counts-back-from-the-ten"
+      }
+     },
+     {
+      "id": "r27",
+      "show": "The angle is smaller than a square corner. Its second side crosses the protractor where one scale says 27 and the other says 153.",
+      "a": "27°",
+      "no": {
+       "153°": "reads-the-other-scale",
+       "23°": "counts-back-from-the-ten"
+      }
+     },
+     {
+      "id": "r153",
+      "show": "The angle is larger than a square corner. Its second side crosses the protractor where one scale says 27 and the other says 153.",
+      "a": "153°",
+      "no": {
+       "27°": "reads-the-other-scale",
+       "157°": "counts-back-from-the-ten"
+      }
+     },
+     {
+      "id": "r72",
+      "show": "The angle is smaller than a square corner. Its second side crosses the protractor where one scale says 72 and the other says 108.",
+      "a": "72°",
+      "no": {
+       "108°": "reads-the-other-scale",
+       "78°": "counts-back-from-the-ten"
+      }
+     },
+     {
+      "id": "r108",
+      "show": "The angle is larger than a square corner. Its second side crosses the protractor where one scale says 72 and the other says 108.",
+      "a": "108°",
+      "no": {
+       "72°": "reads-the-other-scale",
+       "102°": "counts-back-from-the-ten"
+      }
+     },
+     {
+      "id": "r51",
+      "show": "The angle is smaller than a square corner. Its second side crosses the protractor where one scale says 51 and the other says 129.",
+      "a": "51°",
+      "no": {
+       "129°": "reads-the-other-scale",
+       "59°": "counts-back-from-the-ten"
+      }
+     },
+     {
+      "id": "r129",
+      "show": "The angle is larger than a square corner. Its second side crosses the protractor where one scale says 51 and the other says 129.",
+      "a": "129°",
+      "no": {
+       "51°": "reads-the-other-scale",
+       "121°": "counts-back-from-the-ten"
+      }
+     },
+     {
+      "id": "r83",
+      "show": "The angle is smaller than a square corner. Its second side crosses the protractor where one scale says 83 and the other says 97.",
+      "a": "83°",
+      "no": {
+       "97°": "reads-the-other-scale",
+       "87°": "counts-back-from-the-ten"
+      }
+     },
+     {
+      "id": "r97",
+      "show": "The angle is larger than a square corner. Its second side crosses the protractor where one scale says 83 and the other says 97.",
+      "a": "97°",
+      "no": {
+       "83°": "reads-the-other-scale",
+       "93°": "counts-back-from-the-ten"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "how-many-degrees",
+   "can": "how-many-degrees",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "params": {
+    "ask": "deg",
+    "pairs": [
+     {
+      "q": "a square corner",
+      "a": "90°",
+      "near": [
+       "180°",
+       "120°"
+      ],
+      "w": "w0"
+     },
+     {
+      "q": "half of a square corner",
+      "a": "45°",
+      "near": [
+       "90°",
+       "60°"
+      ],
+      "w": "w1"
+     },
+     {
+      "q": "a straight line",
+      "a": "180°",
+      "near": [
+       "90°",
+       "360°"
+      ],
+      "w": "w2"
+     },
+     {
+      "q": "a full turn",
+      "a": "360°",
+      "near": [
+       "180°",
+       "270°"
+      ],
+      "w": "w3"
+     },
+     {
+      "q": "three quarters of a full turn",
+      "a": "270°",
+      "near": [
+       "180°",
+       "90°"
+      ],
+      "w": "w4"
+     },
+     {
+      "q": "a third of a square corner",
+      "a": "30°",
+      "near": [
+       "45°",
+       "60°"
+      ],
+      "w": "w5"
+     },
+     {
+      "q": "two thirds of a square corner",
+      "a": "60°",
+      "near": [
+       "30°",
+       "45°"
+      ],
+      "w": "w6"
+     },
+     {
+      "q": "a square corner and a half",
+      "a": "135°",
+      "near": [
+       "120°",
+       "150°"
+      ],
+      "w": "w7"
+     },
+     {
+      "q": "a third of a full turn",
+      "a": "120°",
+      "near": [
+       "90°",
+       "150°"
+      ],
+      "w": "w8"
+     },
+     {
+      "q": "the hands of a clock at 1:00",
+      "a": "30°",
+      "near": [
+       "60°",
+       "45°"
+      ],
+      "w": "w9"
+     },
+     {
+      "q": "the hands of a clock at 2:00",
+      "a": "60°",
+      "near": [
+       "30°",
+       "90°"
+      ],
+      "w": "w10"
+     },
+     {
+      "q": "the hands of a clock at 4:00",
+      "a": "120°",
+      "near": [
+       "135°",
+       "150°"
+      ],
+      "w": "w11"
+     },
+     {
+      "q": "the hands of a clock at 5:00",
+      "a": "150°",
+      "near": [
+       "120°",
+       "135°"
+      ],
+      "w": "w12"
+     },
+     {
+      "q": "a square corner and two thirds of one",
+      "a": "150°",
+      "near": [
+       "135°",
+       "120°"
+      ],
+      "w": "w13"
+     },
+     {
+      "q": "a sixth of a full turn",
+      "a": "60°",
+      "near": [
+       "45°",
+       "30°"
+      ],
+      "w": "w14"
+     },
+     {
+      "q": "an eighth of a full turn",
+      "a": "45°",
+      "near": [
+       "30°",
+       "60°"
+      ],
+      "w": "w15"
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "from-side-to-side",
+   "can": "from-side-to-side",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "between",
+    "items": [
+     {
+      "id": "b20a75",
+      "show": "The corner is on the center of the protractor. On one and the same scale, one side is at 20 and the other is at 75.",
+      "a": "55°",
+      "no": {
+       "75°": "reads-only-the-end",
+       "95°": "adds-instead"
+      }
+     },
+     {
+      "id": "b30a110",
+      "show": "The corner is on the center of the protractor. On one and the same scale, one side is at 30 and the other is at 110.",
+      "a": "80°",
+      "no": {
+       "70°": "ten-off",
+       "110°": "reads-only-the-end"
+      }
+     },
+     {
+      "id": "b15a60",
+      "show": "The corner is on the center of the protractor. On one and the same scale, one side is at 15 and the other is at 60.",
+      "a": "45°",
+      "no": {
+       "35°": "ten-off",
+       "15°": "reads-only-the-end"
+      }
+     },
+     {
+      "id": "b40a130",
+      "show": "The corner is on the center of the protractor. On one and the same scale, one side is at 40 and the other is at 130.",
+      "a": "90°",
+      "no": {
+       "80°": "ten-off",
+       "40°": "reads-only-the-end"
+      }
+     },
+     {
+      "id": "b25a65",
+      "show": "The corner is on the center of the protractor. On one and the same scale, one side is at 25 and the other is at 65.",
+      "a": "40°",
+      "no": {
+       "30°": "ten-off",
+       "65°": "reads-only-the-end"
+      }
+     },
+     {
+      "id": "b10a100",
+      "show": "The corner is on the center of the protractor. On one and the same scale, one side is at 10 and the other is at 100.",
+      "a": "90°",
+      "no": {
+       "80°": "ten-off",
+       "10°": "reads-only-the-end"
+      }
+     },
+     {
+      "id": "b50a120",
+      "show": "The corner is on the center of the protractor. On one and the same scale, one side is at 50 and the other is at 120.",
+      "a": "70°",
+      "no": {
+       "60°": "ten-off",
+       "50°": "reads-only-the-end"
+      }
+     },
+     {
+      "id": "b35a155",
+      "show": "The corner is on the center of the protractor. On one and the same scale, one side is at 35 and the other is at 155.",
+      "a": "120°",
+      "no": {
+       "110°": "ten-off",
+       "155°": "reads-only-the-end"
+      }
+     },
+     {
+      "id": "b60a90",
+      "show": "The corner is on the center of the protractor. On one and the same scale, one side is at 60 and the other is at 90.",
+      "a": "30°",
+      "no": {
+       "20°": "ten-off",
+       "60°": "reads-only-the-end"
+      }
+     },
+     {
+      "id": "b45a170",
+      "show": "The corner is on the center of the protractor. On one and the same scale, one side is at 45 and the other is at 170.",
+      "a": "125°",
+      "no": {
+       "170°": "reads-only-the-end",
+       "215°": "adds-instead"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "draw-it-to-order",
+   "can": "draw-it-to-order",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "35",
+      "g": "smaller than a square corner, less than half of one",
+      "o": "145"
+     },
+     {
+      "n": "110",
+      "g": "a little larger than a square corner",
+      "o": "70"
+     },
+     {
+      "n": "75",
+      "g": "a little smaller than a square corner",
+      "o": "105"
+     },
+     {
+      "n": "150",
+      "g": "almost a straight line",
+      "o": "30"
+     },
+     {
+      "n": "90",
+      "g": "a square corner",
+      "o": "90 too; at 90 the two scales meet"
+     }
+    ]
+   },
+   "materials": "a protractor, plastic or printed on paper | a ruler | paper and pencil",
+   "setup": "your child draws one straight side and marks the corner point at one end",
+   "ask": "say: draw an angle of {n} degrees | ask before: about how will it look? | answer: {g} | then: center mark on the corner, zero line on the side, a small dot at {n}, join it to the corner | then make both sides twice as long: how many degrees now? | answer: still {n}; the other scale shows {o} at the same place",
+   "watch": [
+    {
+     "see": "says first how it will look",
+     "means": "has a check against the wrong scale",
+     "next": "ask for one that opens to the other side"
+    },
+    {
+     "see": "draws the angle for the other scale",
+     "means": "the usual slip: two numbers stand at each mark",
+     "next": "ask: is this smaller or larger than a square corner?"
+    },
+    {
+     "see": "puts the end of the ruler edge on the corner, not the center mark",
+     "means": "on many protractors the zero line lies above the edge",
+     "next": "look for the small cross or hole together"
+    },
+    {
+     "see": "thinks that longer sides give more degrees",
+     "means": "may see an angle as the space between the ends",
+     "next": "measure it again with the longer sides"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "how-wide-does-it-open",
+   "can": "how-wide-does-it-open",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "a book that stands on the paper, half open",
+      "h": "draw along the bottom of both covers",
+      "b": "open the book wider and draw it once more"
+     },
+     {
+      "t": "the tip of a folded paper plane",
+      "h": "lay it flat and draw along both edges of the tip",
+      "b": "fold a second plane with a sharper tip"
+     },
+     {
+      "t": "one slice of a round paper plate folded into six equal slices",
+      "h": "draw along both folds; six equal slices are 60 degrees each",
+      "b": "fold a plate into eight and guess again"
+     },
+     {
+      "t": "your hand with thumb and first finger spread",
+      "h": "lay the hand down and draw along both",
+      "b": "spread them less and guess again"
+     }
+    ]
+   },
+   "materials": "a protractor, plastic or printed on paper | a ruler | paper and pencil | {t}",
+   "setup": "use {t}: {h} | make the lines longer with the ruler so that they reach the numbers",
+   "ask": "ask first: smaller or larger than a square corner? how many degrees do you guess? | then your child measures | ask: how far off was the guess? | then: {b}",
+   "watch": [
+    {
+     "see": "the guess comes within 15 degrees",
+     "means": "has a good eye for angles",
+     "next": "guess the next one without a square corner to compare"
+    },
+    {
+     "see": "the reading does not fit the first answer",
+     "means": "the other scale, most likely",
+     "next": "let your child find that out: can that be?"
+    },
+    {
+     "see": "the lines do not meet at a point",
+     "means": "real things are not perfect",
+     "next": "draw them on until they meet; the corner is there"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "the names acute, right, obtuse": "classifying-angles",
+  "angles of a triangle together": "classifying-triangles"
+ },
+ "sources": [
+  "https://www.open.edu/openlearn/mod/oucontent/view.php?id=83403&section=3.1"
+ ],
+ "lines": {
+  "scale.r64": "How large is the angle?",
+  "scale.r64.why": "it is smaller than 90°, so 64 is the number; 116 belongs to an angle that opens to the other side",
+  "scale.r116": "How large is the angle?",
+  "scale.r116.why": "it is larger than 90°, so 116 is the number; 64 belongs to an angle that opens to the other side",
+  "scale.r38": "How large is the angle?",
+  "scale.r38.why": "it is smaller than 90°, so 38 is the number; 142 belongs to an angle that opens to the other side",
+  "scale.r142": "How large is the angle?",
+  "scale.r142.why": "it is larger than 90°, so 142 is the number; 38 belongs to an angle that opens to the other side",
+  "scale.r27": "How large is the angle?",
+  "scale.r27.why": "it is smaller than 90°, so 27 is the number; 153 belongs to an angle that opens to the other side",
+  "scale.r153": "How large is the angle?",
+  "scale.r153.why": "it is larger than 90°, so 153 is the number; 27 belongs to an angle that opens to the other side",
+  "scale.r72": "How large is the angle?",
+  "scale.r72.why": "it is smaller than 90°, so 72 is the number; 108 belongs to an angle that opens to the other side",
+  "scale.r108": "How large is the angle?",
+  "scale.r108.why": "it is larger than 90°, so 108 is the number; 72 belongs to an angle that opens to the other side",
+  "scale.r51": "How large is the angle?",
+  "scale.r51.why": "it is smaller than 90°, so 51 is the number; 129 belongs to an angle that opens to the other side",
+  "scale.r129": "How large is the angle?",
+  "scale.r129.why": "it is larger than 90°, so 129 is the number; 51 belongs to an angle that opens to the other side",
+  "scale.r83": "How large is the angle?",
+  "scale.r83.why": "it is smaller than 90°, so 83 is the number; 97 belongs to an angle that opens to the other side",
+  "scale.r97": "How large is the angle?",
+  "scale.r97.why": "it is larger than 90°, so 97 is the number; 83 belongs to an angle that opens to the other side",
+  "deg": "How many degrees is that?",
+  "deg.why": "a full turn is 360 degrees; share it, or start from 90 for a square corner",
+  "deg.w0": "four square corners fill a full turn: 360 ÷ 4 = 90",
+  "deg.w1": "90 ÷ 2 = 45",
+  "deg.w2": "two square corners side by side: 90 + 90",
+  "deg.w3": "four square corners: 4 × 90",
+  "deg.w4": "3 × 90",
+  "deg.w5": "90 ÷ 3 = 30",
+  "deg.w6": "90 ÷ 3 = 30, and 2 × 30 = 60",
+  "deg.w7": "90 + 45",
+  "deg.w8": "360 ÷ 3 = 120",
+  "deg.w9": "12 hours share 360 degrees: one hour is 30",
+  "deg.w10": "two hours, 30 degrees each",
+  "deg.w11": "four hours, 30 degrees each",
+  "deg.w12": "five hours, 30 degrees each",
+  "deg.w13": "90 + 60",
+  "deg.w14": "360 ÷ 6 = 60",
+  "deg.w15": "360 ÷ 8 = 45",
+  "between.b20a75": "How large is the angle between the two sides?",
+  "between.b20a75.why": "the angle is the turn from 20 to 75: 75 − 20 = 55",
+  "between.b30a110": "How large is the angle between the two sides?",
+  "between.b30a110.why": "the angle is the turn from 30 to 110: 110 − 30 = 80",
+  "between.b15a60": "How large is the angle between the two sides?",
+  "between.b15a60.why": "the angle is the turn from 15 to 60: 60 − 15 = 45",
+  "between.b40a130": "How large is the angle between the two sides?",
+  "between.b40a130.why": "the angle is the turn from 40 to 130: 130 − 40 = 90",
+  "between.b25a65": "How large is the angle between the two sides?",
+  "between.b25a65.why": "the angle is the turn from 25 to 65: 65 − 25 = 40",
+  "between.b10a100": "How large is the angle between the two sides?",
+  "between.b10a100.why": "the angle is the turn from 10 to 100: 100 − 10 = 90",
+  "between.b50a120": "How large is the angle between the two sides?",
+  "between.b50a120.why": "the angle is the turn from 50 to 120: 120 − 50 = 70",
+  "between.b35a155": "How large is the angle between the two sides?",
+  "between.b35a155.why": "the angle is the turn from 35 to 155: 155 − 35 = 120",
+  "between.b60a90": "How large is the angle between the two sides?",
+  "between.b60a90.why": "the angle is the turn from 60 to 90: 90 − 60 = 30",
+  "between.b45a170": "How large is the angle between the two sides?",
+  "between.b45a170.why": "the angle is the turn from 45 to 170: 170 − 45 = 125"
+ }
+}

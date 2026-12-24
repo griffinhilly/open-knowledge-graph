@@ -1,0 +1,194 @@
+{
+ "title": "Sorting by several features",
+ "intro": "Your child is learning that one thing has many features at once, such as color, size and shape. To fit a rule with three features, a thing must pass all three.",
+ "errors": {
+  "overlooks-a-feature": {
+   "means": "Your child may check two features and forget the third.",
+   "next": "Touch each word of the rule and check it."
+  },
+  "counts-a-fitting-one-as-off": {
+   "means": "Your child may have mixed up two words.",
+   "next": "Read the rule once more, word by word."
+  },
+  "counts-too-many": {
+   "means": "Your child may have counted some kinds twice.",
+   "next": "Write the kinds in a table."
+  },
+  "adds-the-options": {
+   "means": "Your child may be counting the words and not the pairs.",
+   "next": "Write each kind once, in rows and columns."
+  },
+  "leaves-one-attribute-out": {
+   "means": "Your child may stop after two features.",
+   "next": "Name the features first, then count."
+  },
+  "already-there": {
+   "means": "Your child may not have checked the list.",
+   "next": "Cross out the kinds you already have."
+  },
+  "brings-in-a-new-word": {
+   "means": "Your child may think that any kind not on the table is missing.",
+   "next": "Read the first sentence again and ask, \"Which words are allowed?\""
+  }
+ },
+ "tasks": {
+  "how-many-features-are-off": {
+   "title": "How many features are off?",
+   "about": "This checks whether your child can test a thing against all three words of a rule."
+  },
+  "how-many-kinds": {
+   "title": "How many kinds?",
+   "about": "This checks whether your child can count how many kinds the choices make."
+  },
+  "which-kind-is-missing": {
+   "title": "Which kind is missing?",
+   "about": "This checks whether your child can find the one kind of four that is not there."
+  },
+  "make-the-whole-set": {
+   "title": "Make the whole set",
+   "materials": "Paper cut into cards and colored pencils.",
+   "setup": "Say the choices: {f}.",
+   "say": "Say, \"Draw one card of each kind, no kind twice.\" Ask first, \"How many will that be?\" Answer: {n}, from {w}. At the end ask, \"How can you be sure that none is missing? Lay them so that anybody can see it.\" Then ask, \"How many with one more choice?\" Answer: {x}. Keep the cards.",
+   "watch": [
+    {
+     "see": "Lays them in rows and columns.",
+     "means": "A table is a proof.",
+     "next": "Take one away in secret and ask, \"Which is gone?\""
+    },
+    {
+     "see": "Adds the choices.",
+     "means": "Your child may be counting words, not kinds.",
+     "next": "Ask, \"How many are red? And how many are blue?\""
+    },
+    {
+     "see": "Draws one twice.",
+     "means": "This happens easily without an order.",
+     "next": "Sort them by one feature, then by the next."
+    }
+   ],
+   "safety": "Keep cut-up cards and pencil caps away from a child under 3 or one who mouths things."
+  },
+  "change-just-one-thing": {
+   "title": "Change one thing at a time",
+   "materials": "Eight cards, one of each kind: round or square, large or small, red or blue.",
+   "setup": "Lay the eight cards open on the table.",
+   "say": "Say, \"Make a row in which {r}.\" Ask, \"{q}\" Give time. Starting again is fine. Answer: {a}. Ask, \"How did you check two neighbors?\"",
+   "watch": [
+    {
+     "see": "Names what changes at each step.",
+     "means": "Your child may keep all three features in mind.",
+     "next": "Swap roles: you lay the row with one slip in it."
+    },
+    {
+     "see": "Forgets the size.",
+     "means": "The smallest difference to the eye is lost first.",
+     "next": "Say all three words of each card aloud."
+    },
+    {
+     "see": "Gets stuck near the end.",
+     "means": "This part needs some planning.",
+     "next": "Take back two cards and try another way."
+    }
+   ],
+   "safety": "Keep cut-up cards away from a child under 3 or one who mouths things.",
+   "values": {
+    "can you use up all eight? can the last one also be a neighbor of the first?": "Can you use up all eight? Can the last one also be a neighbor of the first?",
+    "how far do you get?": "How far do you get?"
+   }
+  },
+  "as-few-words-as-you-can": {
+   "title": "As few words as you can",
+   "materials": "You need {p}.",
+   "setup": "Lay them out so that both of you can see all.",
+   "say": "Say, \"I think of one of them. I give you features, and you say when just one fits, such as {e}.\" Then your child describes one for you with as few features as possible and no names. Ask, \"Which feature threw out the most? Which one threw out nothing?\"",
+   "watch": [
+    {
+     "see": "Picks a feature that few others have.",
+     "means": "Your child may see that a rare feature tells more.",
+     "next": "Ask, \"What if we add ten more things?\""
+    },
+    {
+     "see": "Stops while two still fit.",
+     "means": "Your child may look only at the one in mind.",
+     "next": "Pick up the other one that fits and ask, \"Do you mean this?\""
+    },
+    {
+     "see": "Gives many features.",
+     "means": "This is right, but not all of them are needed.",
+     "next": "Ask, \"Which could you leave out?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "off": "How well does it fit the rule? Tap one. Then tap the check mark.",
+  "off.all": "All three features are as the rule says.",
+  "off.one": "Just one feature is not as the rule says.",
+  "off.more": "More than one feature is not as the rule says.",
+  "off.w0": "The color, the size and the shape all fit the rule.",
+  "off.w1": "The color, the size and the shape all fit the rule.",
+  "off.w2": "The color, the size and the shape all fit the rule.",
+  "off.w3": "The color, the size and the shape all fit the rule.",
+  "off.w4": "The color, the size and the shape all fit the rule.",
+  "off.w5": "The color, the size and the shape all fit the rule.",
+  "off.w6": "The color, the size and the shape all fit the rule.",
+  "off.w7": "It is small, but the rule says large.",
+  "off.w8": "It is green, but the rule says blue.",
+  "off.w9": "It is red, but the rule says not red.",
+  "off.w10": "It is round, but the rule says square.",
+  "off.w11": "It is round, but the rule says not round.",
+  "off.w12": "It is large, but the rule says not large.",
+  "off.w13": "It is green, but the rule says red or blue.",
+  "off.w14": "It is blue, but the rule says red. It is small, but the rule says large.",
+  "off.w15": "It is large, but the rule says small. It is round, but the rule says square.",
+  "off.w16": "It is red, but the rule says not red. It is square, but the rule says round.",
+  "off.w17": "It is small, but the rule says not small. It is round, but the rule says square.",
+  "off.w18": "It is red, but the rule says blue. It is large, but the rule says small.",
+  "off.w19": "It is blue, but the rule says not blue. It is large, but the rule says small.",
+  "off.w20": "It is green, but the rule says red or blue. It is small, but the rule says large.",
+  "kinds.n1": "How many different kinds can there be? Tap one. Then tap the check mark.",
+  "kinds.n1.why": "Each choice goes with each of the others: 3 × 2 = 6.",
+  "kinds.n2": "How many different kinds can there be? Tap one. Then tap the check mark.",
+  "kinds.n2.why": "Each choice goes with each of the others: 4 × 3 = 12.",
+  "kinds.n3": "How many different kinds can there be? Tap one. Then tap the check mark.",
+  "kinds.n3.why": "Each choice goes with each of the others: 2 × 2 × 2 = 8.",
+  "kinds.n4": "How many different kinds can there be? Tap one. Then tap the check mark.",
+  "kinds.n4.why": "Each choice goes with each of the others: 3 × 2 × 2 = 12.",
+  "kinds.n5": "How many different kinds can there be? Tap one. Then tap the check mark.",
+  "kinds.n5.why": "Each choice goes with each of the others: 5 × 2 = 10.",
+  "kinds.n6": "How many different kinds can there be? Tap one. Then tap the check mark.",
+  "kinds.n6.why": "Each choice goes with each of the others: 3 × 2 = 6.",
+  "kinds.n7": "How many different kinds can there be? Tap one. Then tap the check mark.",
+  "kinds.n7.why": "Each choice goes with each of the others: 2 × 3 × 3 = 18.",
+  "kinds.n8": "How many different kinds can there be? Tap one. Then tap the check mark.",
+  "kinds.n8.why": "Each choice goes with each of the others: 4 × 4 = 16.",
+  "kinds.n9": "How many different kinds can there be? Tap one. Then tap the check mark.",
+  "kinds.n9.why": "Each choice goes with each of the others: 2 × 2 = 4.",
+  "kinds.n10": "How many different kinds can there be? Tap one. Then tap the check mark.",
+  "kinds.n10.why": "Each choice goes with each of the others: 3 × 3 × 1 = 9. There is only one shape, so it does not split anything.",
+  "kinds.n11": "How many different kinds can there be? Tap one. Then tap the check mark.",
+  "kinds.n11.why": "Each choice goes with each of the others: 6 × 2 = 12.",
+  "kinds.n12": "How many different kinds can there be? Tap one. Then tap the check mark.",
+  "kinds.n12.why": "Each choice goes with each of the others: 2 × 3 × 2 = 12.",
+  "gap.k1": "All four kinds should be there. Which one is missing? Tap one. Then tap the check mark.",
+  "gap.k1.why": "With red or blue, and round or square, there are 4 kinds. Nobody has named blue and square.",
+  "gap.k2": "All four kinds should be there. Which one is missing? Tap one. Then tap the check mark.",
+  "gap.k2.why": "With large or small, and striped or plain, there are 4 kinds. Nobody has named large and plain.",
+  "gap.k3": "All four kinds should be there. Which one is missing? Tap one. Then tap the check mark.",
+  "gap.k3.why": "With long or short, and wooden or plastic, there are 4 kinds. Nobody has named short and plastic.",
+  "gap.k4": "All four kinds should be there. Which one is missing? Tap one. Then tap the check mark.",
+  "gap.k4.why": "With green or yellow, and round or three-sided, there are 4 kinds. Nobody has named yellow and three-sided.",
+  "gap.k5": "All four kinds should be there. Which one is missing? Tap one. Then tap the check mark.",
+  "gap.k5.why": "With empty or full, and tall or flat, there are 4 kinds. Nobody has named empty and flat.",
+  "gap.k6": "All four kinds should be there. Which one is missing? Tap one. Then tap the check mark.",
+  "gap.k6.why": "With old or new, and heavy or light, there are 4 kinds. Nobody has named new and light.",
+  "gap.k7": "All four kinds should be there. Which one is missing? Tap one. Then tap the check mark.",
+  "gap.k7.why": "With open or closed, and black or white, there are 4 kinds. Nobody has named closed and white.",
+  "gap.k8": "All four kinds should be there. Which one is missing? Tap one. Then tap the check mark.",
+  "gap.k8.why": "With thick or thin, and smooth or rough, there are 4 kinds. Nobody has named thin and smooth.",
+  "gap.k9": "All four kinds should be there. Which one is missing? Tap one. Then tap the check mark.",
+  "gap.k9.why": "With warm or cold, and sweet or sour, there are 4 kinds. Nobody has named warm and sour.",
+  "gap.k10": "All four kinds should be there. Which one is missing? Tap one. Then tap the check mark.",
+  "gap.k10.why": "With soft or hard, and square or round, there are 4 kinds. Nobody has named hard and round."
+ }
+}

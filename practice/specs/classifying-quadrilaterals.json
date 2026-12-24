@@ -1,0 +1,593 @@
+{
+ "topic": "classifying-quadrilaterals",
+ "understand": {
+  "rules": "a name stands for a list of rules; every shape that keeps them all has the name",
+  "nest": "a square keeps the rules of the rectangle, the rhombus and the parallelogram",
+  "more": "more rules, fewer shapes",
+  "turn": "turning or stretching a drawing does not change the name as long as the rules hold",
+  "trap": "schools differ on the trapezoid: exactly one pair of parallel sides, or at least one pair; ask which one your class uses"
+ },
+ "can": {
+  "what-can-you-be-sure-of": {
+   "claim": "explain",
+   "does": "draws the closest sure name from a few clues"
+  },
+  "surely-a-rectangle": {
+   "claim": "recognize",
+   "does": "tells whether a clue is enough"
+  },
+  "push-the-frame": {
+   "claim": "explain",
+   "does": "tells what changes and what stays when a frame leans over"
+  },
+  "which-one-am-i-thinking-of": {
+   "claim": "produce",
+   "does": "asks questions that rule out shapes"
+  },
+  "two-books-two-rules": {
+   "claim": "explain",
+   "does": "sorts by each of two rules for the trapezoid"
+  }
+ },
+ "errors": {
+  "stops-too-early": {
+   "looks": "picks a name that is true, but not the closest one",
+   "suggests": "may stop at the first name that fits",
+   "next": "ask: is there a name that says even more?"
+  },
+  "adds-what-is-not-said": {
+   "looks": "picks a name that needs more than what is said",
+   "suggests": "may think of the usual picture",
+   "next": "ask: which clue tells you that? if none does, it is not sure"
+  },
+  "name-does-not-fit": {
+   "looks": "picks a name that the clues rule out",
+   "suggests": "may mix up two names",
+   "next": "say what the name needs, one point after the other"
+  },
+  "misses-what-follows": {
+   "looks": "is not sure, though the clue is enough",
+   "suggests": "may wait to be told about every corner",
+   "next": "try to draw it with a corner that is not square"
+  },
+  "sure-too-soon": {
+   "looks": "is sure, though another shape fits as well",
+   "suggests": "may think of the usual rectangle",
+   "next": "try to draw one that fits the clue and is no rectangle"
+  },
+  "square-is-no-rectangle": {
+   "looks": "says that a square is not surely a rectangle",
+   "suggests": "may think that the two names shut each other out",
+   "next": "ask: what does a rectangle need? does a square have it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-can-you-be-sure-of",
+   "can": "what-can-you-be-sure-of",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "sure",
+    "items": [
+     {
+      "id": "q1",
+      "show": "All four sides are the same length. Nothing is said about the corners.",
+      "a": "a rhombus",
+      "no": {
+       "a square": "adds-what-is-not-said",
+       "a quadrilateral, no more": "stops-too-early"
+      }
+     },
+     {
+      "id": "q2",
+      "show": "All four corners are right angles. Nothing is said about the sides.",
+      "a": "a rectangle",
+      "no": {
+       "a square": "adds-what-is-not-said",
+       "a parallelogram": "stops-too-early"
+      }
+     },
+     {
+      "id": "q3",
+      "show": "Both pairs of opposite sides are parallel. Nothing else is said.",
+      "a": "a parallelogram",
+      "no": {
+       "a rectangle": "adds-what-is-not-said",
+       "a quadrilateral, no more": "stops-too-early"
+      }
+     },
+     {
+      "id": "q4",
+      "show": "All sides are 4 inches long and all corners are right angles.",
+      "a": "a square",
+      "no": {
+       "a rhombus": "stops-too-early",
+       "a rectangle": "stops-too-early"
+      }
+     },
+     {
+      "id": "q5",
+      "show": "It has four straight sides. Nothing else is said.",
+      "a": "a quadrilateral, no more",
+      "no": {
+       "a parallelogram": "adds-what-is-not-said",
+       "a rectangle": "adds-what-is-not-said"
+      }
+     },
+     {
+      "id": "q6",
+      "show": "It is a parallelogram, and one of its corners is a right angle.",
+      "a": "a rectangle",
+      "no": {
+       "a square": "adds-what-is-not-said",
+       "a parallelogram": "stops-too-early"
+      }
+     },
+     {
+      "id": "q7",
+      "show": "It is a rectangle, and two sides that meet are the same length.",
+      "a": "a square",
+      "no": {
+       "a rectangle": "stops-too-early",
+       "a rhombus": "stops-too-early"
+      }
+     },
+     {
+      "id": "q8",
+      "show": "The sides are 5, 3, 5 and 3 inches in this order. Nothing is said about the corners.",
+      "a": "a parallelogram",
+      "no": {
+       "a rectangle": "adds-what-is-not-said",
+       "a quadrilateral, no more": "stops-too-early"
+      }
+     },
+     {
+      "id": "q9",
+      "show": "It is a rhombus, and one corner is a right angle.",
+      "a": "a square",
+      "no": {
+       "a rhombus": "stops-too-early",
+       "a rectangle": "stops-too-early"
+      }
+     },
+     {
+      "id": "q10",
+      "show": "The sides are 7, 2, 7 and 2 inches in this order, and one corner is a right angle.",
+      "a": "a rectangle",
+      "no": {
+       "a square": "name-does-not-fit",
+       "a parallelogram": "stops-too-early"
+      }
+     },
+     {
+      "id": "q11",
+      "show": "Two of its corners are right angles. Nothing else is said.",
+      "a": "a quadrilateral, no more",
+      "no": {
+       "a rectangle": "adds-what-is-not-said",
+       "a square": "adds-what-is-not-said"
+      }
+     },
+     {
+      "id": "q12",
+      "show": "The sides are 6, 6, 6 and 6 inches. One corner is 50 degrees.",
+      "a": "a rhombus",
+      "no": {
+       "a square": "name-does-not-fit",
+       "a parallelogram": "stops-too-early"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "surely-a-rectangle",
+   "can": "surely-a-rectangle",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "rect",
+    "groups": {
+     "yes": "yes, surely",
+     "no": "not sure"
+    },
+    "items": [
+     {
+      "t": "All four angles are right angles.",
+      "g": "yes",
+      "e": {
+       "no": "misses-what-follows"
+      },
+      "w": "w0"
+     },
+     {
+      "t": "Three of its angles are right angles.",
+      "g": "yes",
+      "e": {
+       "no": "misses-what-follows"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "All four angles are equal.",
+      "g": "yes",
+      "e": {
+       "no": "misses-what-follows"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "It is a square.",
+      "g": "yes",
+      "e": {
+       "no": "square-is-no-rectangle"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "It is a square standing on one corner.",
+      "g": "yes",
+      "e": {
+       "no": "square-is-no-rectangle"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "It is a parallelogram with one right angle.",
+      "g": "yes",
+      "e": {
+       "no": "misses-what-follows"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "It is a rhombus with one right angle.",
+      "g": "yes",
+      "e": {
+       "no": "square-is-no-rectangle"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Its sides are 4, 9, 4, 9; one angle is right.",
+      "g": "yes",
+      "e": {
+       "no": "misses-what-follows"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Four equal sides, four right angles.",
+      "g": "yes",
+      "e": {
+       "no": "square-is-no-rectangle"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Each angle is as large as a sheet corner.",
+      "g": "yes",
+      "e": {
+       "no": "misses-what-follows"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Both pairs of opposite sides are parallel.",
+      "g": "no",
+      "e": {
+       "yes": "sure-too-soon"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Opposite sides are equal.",
+      "g": "no",
+      "e": {
+       "yes": "sure-too-soon"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Two of its angles are right angles.",
+      "g": "no",
+      "e": {
+       "yes": "sure-too-soon"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "One of its angles is a right angle.",
+      "g": "no",
+      "e": {
+       "yes": "sure-too-soon"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "All four sides are equal.",
+      "g": "no",
+      "e": {
+       "yes": "sure-too-soon"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "It is a rhombus.",
+      "g": "no",
+      "e": {
+       "yes": "sure-too-soon"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "It is a parallelogram.",
+      "g": "no",
+      "e": {
+       "yes": "sure-too-soon"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Its sides are 4, 9, 4 and 9.",
+      "g": "no",
+      "e": {
+       "yes": "sure-too-soon"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Its opposite angles are equal.",
+      "g": "no",
+      "e": {
+       "yes": "sure-too-soon"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "It is long and has parallel long sides.",
+      "g": "no",
+      "e": {
+       "yes": "sure-too-soon"
+      },
+      "w": "w19"
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "push-the-frame",
+   "can": "push-the-frame",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "two long strips and two short ones, long and short in turn",
+      "s": "a rectangle",
+      "l": "a parallelogram that is no rectangle",
+      "k": "the sides, and that opposite sides are parallel",
+      "c": "the angles, and how much room is inside"
+     },
+     {
+      "p": "four strips of the same length",
+      "s": "a square",
+      "l": "a rhombus that is no square",
+      "k": "four equal sides, and that opposite sides are parallel",
+      "c": "the angles, and how much room is inside"
+     }
+    ]
+   },
+   "materials": "stiff cardboard cut into strips: {p} | sticky tape | a sheet of paper, for its corner",
+   "setup": "lay the strips end to end as a closed frame on the table and tape each corner loosely, so that it still moves",
+   "ask": "say: make its corners square. What is it now? | answer: {s} | then: push one corner slowly to the side. What is it called now? | answer: {l} | ask: what has stayed the same? | answer: {k} | ask: what has changed? | answer: {c}",
+   "watch": [
+    {
+     "see": "says that the first shape has the other name too",
+     "means": "may see that the names nest: {s} is a parallelogram as well",
+     "next": "ask: was it one all the time?"
+    },
+    {
+     "see": "says that the sides got shorter",
+     "means": "the frame gets lower, not its sides",
+     "next": "measure one strip before and after"
+    },
+    {
+     "see": "names it by its look, such as a diamond",
+     "means": "an everyday word, fine at home",
+     "next": "ask: what rules does it keep? which name goes with them?"
+    },
+    {
+     "see": "the frame bends out of shape",
+     "means": "the tape is too stiff or too loose",
+     "next": "hold two corners flat on the table while your child pushes"
+    }
+   ],
+   "safety": "cutting stiff cardboard is a job for you"
+  },
+  {
+   "id": "which-one-am-i-thinking-of",
+   "can": "which-one-am-i-thinking-of",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "a rhombus that leans",
+      "q": "are all sides equal? are the angles right?",
+      "n": "no right angles, all sides equal"
+     },
+     {
+      "s": "a rectangle that is no square",
+      "q": "are the angles right? are all sides equal?",
+      "n": "right angles, sides not all equal"
+     },
+     {
+      "s": "a square",
+      "q": "are the angles right? are all sides equal?",
+      "n": "right angles, all sides equal"
+     },
+     {
+      "s": "a parallelogram that leans and has two long sides",
+      "q": "are opposite sides parallel? are all sides equal? are the angles right?",
+      "n": "opposite sides parallel, not all equal, no right angles"
+     },
+     {
+      "s": "a shape with four sides and no parallel sides at all",
+      "q": "are any sides parallel?",
+      "n": "no parallel sides"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "think of {s}, and do not say it",
+   "ask": "say: I am thinking of a shape with four straight sides. Ask me questions that I can answer with yes or no. No names of shapes in your questions | your child draws it when it is clear | the facts: {n} | good questions: {q} | then swap",
+   "watch": [
+    {
+     "see": "asks about sides and angles in turn",
+     "means": "may know which rules make the names",
+     "next": "ask: could you have done it with one question less?"
+    },
+    {
+     "see": "asks if it is large, or if it stands on its corner",
+     "means": "these change no name",
+     "next": "answer it, then ask: did that rule out any shape?"
+    },
+    {
+     "see": "draws a square for a rectangle after a yes to right angles only",
+     "means": "it fits what was said so far",
+     "next": "ask: what other shape fits? what must you still ask?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "two-books-two-rules",
+   "can": "two-books-two-rules",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "a parallelogram that leans",
+      "a": "two pairs: not by book A, yes by book B"
+     },
+     {
+      "s": "a shape with one pair of parallel sides and two slanted sides of different length",
+      "a": "one pair: yes by both; the slanted sides need not be equal"
+     },
+     {
+      "s": "a rectangle",
+      "a": "two pairs: not by book A, yes by book B"
+     },
+     {
+      "s": "a shape with four sides, no two of them parallel",
+      "a": "no pair: not by either book"
+     },
+     {
+      "s": "a shape with one parallel pair and two right angles",
+      "a": "one pair: yes by both; right angles are allowed"
+     }
+    ]
+   },
+   "materials": "paper and pencil | a ruler",
+   "setup": "write: book A: a trapezoid has exactly one pair of parallel sides | book B: a trapezoid has at least one pair | your child draws {s}",
+   "ask": "say: both books are used in schools, and neither is wrong | ask: is your drawing a trapezoid by book A? by book B? | answer: {a} | then: which rule does your class use? where could we look it up?",
+   "watch": [
+    {
+     "see": "counts the parallel pairs, then reads the rule",
+     "means": "may see that a name rests on a rule people have chosen",
+     "next": "ask: which shapes do the two books argue about? all parallelograms"
+    },
+    {
+     "see": "wants to know which book is right",
+     "means": "a fair question; both are in use",
+     "next": "say: use the one of your class, and say which one you use"
+    },
+    {
+     "see": "thinks a trapezoid must look even on both sides",
+     "means": "pictures often show it that way",
+     "next": "draw one with a very slanted side and count the pairs"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "always, sometimes, never; the family tree": "classifying-2d-shapes"
+ },
+ "sources": [
+  "https://investigations.terc.edu/qa-definition-of-a-trapezoid/",
+  "https://www.cut-the-knot.org/Curriculum/Geometry/Quadrilaterals.shtml"
+ ],
+ "lines": {
+  "sure.q1": "What is the closest name you can be sure of?",
+  "sure.q1.why": "four equal sides make a rhombus; the corners may lean, so a square is not sure",
+  "sure.q2": "What is the closest name you can be sure of?",
+  "sure.q2.why": "four right angles make a rectangle; equal sides are not sure",
+  "sure.q3": "What is the closest name you can be sure of?",
+  "sure.q3.why": "two parallel pairs make a parallelogram; right angles or equal sides are not sure",
+  "sure.q4": "What is the closest name you can be sure of?",
+  "sure.q4.why": "equal sides and right angles together make a square",
+  "sure.q5": "What is the closest name you can be sure of?",
+  "sure.q5.why": "four sides make a quadrilateral; nothing is said about parallel sides",
+  "sure.q6": "What is the closest name you can be sure of?",
+  "sure.q6.why": "in a parallelogram one right angle makes all four right",
+  "sure.q7": "What is the closest name you can be sure of?",
+  "sure.q7.why": "opposite sides of a rectangle are equal, so now all four are",
+  "sure.q8": "What is the closest name you can be sure of?",
+  "sure.q8.why": "opposite sides are equal, so it is a parallelogram; it may lean",
+  "sure.q9": "What is the closest name you can be sure of?",
+  "sure.q9.why": "a rhombus is a parallelogram; one right angle makes all four right",
+  "sure.q10": "What is the closest name you can be sure of?",
+  "sure.q10.why": "a parallelogram with one right angle has four; the sides are not all equal",
+  "sure.q11": "What is the closest name you can be sure of?",
+  "sure.q11.why": "the other two corners may be anything that fits, so no closer name is sure",
+  "sure.q12": "What is the closest name you can be sure of?",
+  "sure.q12.why": "equal sides make a rhombus; with a corner of 50 degrees it is no square",
+  "rect": "It has four straight sides. Is it surely a rectangle?",
+  "rect.yes": "the clue leaves only rectangles",
+  "rect.no": "another shape fits the clue as well",
+  "rect.w0": "that is just what a rectangle needs",
+  "rect.w1": "the four angles make 360 degrees, so the fourth is 90 too",
+  "rect.w2": "360 shared by four is 90 each",
+  "rect.w3": "a square has four right angles",
+  "rect.w4": "turning does not change the angles",
+  "rect.w5": "in a parallelogram one right angle makes all four right",
+  "rect.w6": "that makes all four right: a square, and so a rectangle",
+  "rect.w7": "equal opposite sides make a parallelogram; one right angle makes four",
+  "rect.w8": "the four right angles are enough; equal sides do no harm",
+  "rect.w9": "the corner of a sheet is a right angle",
+  "rect.w10": "a leaning parallelogram fits as well",
+  "rect.w11": "a leaning parallelogram fits as well",
+  "rect.w12": "the other two may be 60 and 120",
+  "rect.w13": "the other three may all be different",
+  "rect.w14": "a leaning rhombus fits as well",
+  "rect.w15": "most rhombuses lean",
+  "rect.w16": "most parallelograms lean",
+  "rect.w17": "the corners may lean",
+  "rect.w18": "60, 120, 60, 120 fits as well",
+  "rect.w19": "the short sides may slant"
+ }
+}

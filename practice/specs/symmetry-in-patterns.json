@@ -1,0 +1,859 @@
+{
+ "topic": "symmetry-in-patterns",
+ "understand": {
+  "move": "a pattern is symmetric when a move leaves it looking just the same",
+  "three": "three such moves: flip over a line, turn, slide",
+  "slide": "a row such as red, blue, red, blue fits onto itself when it slides, if it goes on without end",
+  "mirror": "next to the mirror line stands the same thing on both sides; the order runs outward",
+  "half": "a part and the move are enough to know all the rest"
+ },
+ "can": {
+  "from-the-other-end": {
+   "claim": "recognize",
+   "does": "tells whether a row reads the same from both ends"
+  },
+  "behind-the-mirror": {
+   "claim": "produce",
+   "does": "finds the other half of a mirrored row"
+  },
+  "fold-it-or-turn-it": {
+   "claim": "explain",
+   "does": "tells a fold from a half turn"
+  },
+  "make-a-border": {
+   "claim": "produce",
+   "does": "makes a border with one shape and one move"
+  },
+  "a-part-tells-the-rest": {
+   "claim": "explain",
+   "does": "finishes a design from a part and a rule"
+  },
+  "find-the-move": {
+   "claim": "transfer",
+   "does": "finds the moves in patterns around the house"
+  }
+ },
+ "errors": {
+  "misses-the-same-order": {
+   "looks": "says the order changes, though it does not",
+   "suggests": "may expect a repeating row",
+   "next": "read it aloud from the other end"
+  },
+  "hears-it-as-the-same": {
+   "looks": "says the order is the same, though it is not",
+   "suggests": "may go by a general look, or see that the row repeats",
+   "next": "compare place by place, from both ends inward"
+  },
+  "mixes-the-order": {
+   "looks": "the places do not match",
+   "suggests": "may have lost the order",
+   "next": "go outward from the mirror, one step on each side"
+  },
+  "copies-instead-of-mirroring": {
+   "looks": "repeats the row instead of turning it round",
+   "suggests": "may slide it over",
+   "next": "ask: which one stands closest to the mirror?"
+  },
+  "takes-a-turn-for-a-fold": {
+   "looks": "calls a half turn a fold, or a fold a half turn",
+   "suggests": "may feel that it is even in some way",
+   "next": "cut the letter out; fold it, then turn it"
+  },
+  "sees-one-that-is-not-there": {
+   "looks": "sees a match where there is none",
+   "suggests": "may go by a general look",
+   "next": "trace the letter and try it"
+  },
+  "misses-one-of-the-two": {
+   "looks": "finds one way and misses the other",
+   "suggests": "may stop after the first",
+   "next": "try both: fold it, then turn it half round"
+  }
+ },
+ "tasks": [
+  {
+   "id": "from-the-other-end",
+   "can": "from-the-other-end",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "ends",
+    "groups": {
+     "same": "the same order",
+     "other": "another order"
+    },
+    "items": [
+     {
+      "t": "red blue blue red",
+      "g": "same",
+      "e": {
+       "other": "misses-the-same-order"
+      },
+      "w": "w0"
+     },
+     {
+      "t": "red blue red",
+      "g": "same",
+      "e": {
+       "other": "misses-the-same-order"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "star moon sun moon star",
+      "g": "same",
+      "e": {
+       "other": "misses-the-same-order"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "1 2 3 3 2 1",
+      "g": "same",
+      "e": {
+       "other": "misses-the-same-order"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "big big small big big",
+      "g": "same",
+      "e": {
+       "other": "misses-the-same-order"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "circle square circle square circle",
+      "g": "same",
+      "e": {
+       "other": "misses-the-same-order"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "blue blue red red blue blue",
+      "g": "same",
+      "e": {
+       "other": "misses-the-same-order"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "4 7 7 4",
+      "g": "same",
+      "e": {
+       "other": "misses-the-same-order"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "tap clap clap tap",
+      "g": "same",
+      "e": {
+       "other": "misses-the-same-order"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "sun star star star sun",
+      "g": "same",
+      "e": {
+       "other": "misses-the-same-order"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "red blue red blue",
+      "g": "other",
+      "e": {
+       "same": "hears-it-as-the-same"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "red blue green red blue green",
+      "g": "other",
+      "e": {
+       "same": "hears-it-as-the-same"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "star moon sun star",
+      "g": "other",
+      "e": {
+       "same": "hears-it-as-the-same"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "1 2 3 1 2 3",
+      "g": "other",
+      "e": {
+       "same": "hears-it-as-the-same"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "big small big big",
+      "g": "other",
+      "e": {
+       "same": "hears-it-as-the-same"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "circle square square circle square",
+      "g": "other",
+      "e": {
+       "same": "hears-it-as-the-same"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "blue red red blue red blue",
+      "g": "other",
+      "e": {
+       "same": "hears-it-as-the-same"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "4 7 4 7",
+      "g": "other",
+      "e": {
+       "same": "hears-it-as-the-same"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "tap clap tap tap",
+      "g": "other",
+      "e": {
+       "same": "hears-it-as-the-same"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "sun star moon moon sun",
+      "g": "other",
+      "e": {
+       "same": "hears-it-as-the-same"
+      },
+      "w": "w19"
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "behind-the-mirror",
+   "can": "behind-the-mirror",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "mirror",
+    "items": [
+     {
+      "id": "m1",
+      "show": "A mirror line stands upright. On its left, from left to right: red, blue, green. The last one is next to the mirror.",
+      "a": "green, blue, red",
+      "no": {
+       "red, blue, green": "copies-instead-of-mirroring",
+       "blue, green, red": "mixes-the-order"
+      }
+     },
+     {
+      "id": "m2",
+      "show": "A mirror line stands upright. On its right, from left to right: star, moon, sun. The first one is next to the mirror.",
+      "a": "sun, moon, star",
+      "no": {
+       "star, moon, sun": "copies-instead-of-mirroring",
+       "moon, sun, star": "mixes-the-order"
+      }
+     },
+     {
+      "id": "m3",
+      "show": "A mirror line stands upright. On its left, from left to right: 1, 4, 6. The last one is next to the mirror.",
+      "a": "6, 4, 1",
+      "no": {
+       "1, 4, 6": "copies-instead-of-mirroring",
+       "4, 6, 1": "mixes-the-order"
+      }
+     },
+     {
+      "id": "m4",
+      "show": "A mirror line stands upright. On its right, from left to right: big, big, small. The first one is next to the mirror.",
+      "a": "small, big, big",
+      "no": {
+       "big, big, small": "copies-instead-of-mirroring",
+       "big, small, big": "mixes-the-order"
+      }
+     },
+     {
+      "id": "m5",
+      "show": "A mirror line stands upright. On its left, from left to right: circle, square, star. The last one is next to the mirror.",
+      "a": "star, square, circle",
+      "no": {
+       "circle, square, star": "copies-instead-of-mirroring",
+       "square, star, circle": "mixes-the-order"
+      }
+     },
+     {
+      "id": "m6",
+      "show": "A mirror line stands upright. On its right, from left to right: blue, red, red. The first one is next to the mirror.",
+      "a": "red, red, blue",
+      "no": {
+       "blue, red, red": "copies-instead-of-mirroring",
+       "red, blue, red": "mixes-the-order"
+      }
+     },
+     {
+      "id": "m7",
+      "show": "A mirror line stands upright. On its left, from left to right: leaf, leaf, shell. The last one is next to the mirror.",
+      "a": "shell, leaf, leaf",
+      "no": {
+       "leaf, leaf, shell": "copies-instead-of-mirroring",
+       "leaf, shell, leaf": "mixes-the-order"
+      }
+     },
+     {
+      "id": "m8",
+      "show": "A mirror line stands upright. On its right, from left to right: 2, 5, 5. The first one is next to the mirror.",
+      "a": "5, 5, 2",
+      "no": {
+       "2, 5, 5": "copies-instead-of-mirroring",
+       "5, 2, 5": "mixes-the-order"
+      }
+     },
+     {
+      "id": "m9",
+      "show": "A mirror line stands upright. On its left, from left to right: cup, spoon, fork. The last one is next to the mirror.",
+      "a": "fork, spoon, cup",
+      "no": {
+       "cup, spoon, fork": "copies-instead-of-mirroring",
+       "spoon, fork, cup": "mixes-the-order"
+      }
+     },
+     {
+      "id": "m10",
+      "show": "A mirror line stands upright. On its right, from left to right: moon, sun, sun. The first one is next to the mirror.",
+      "a": "sun, sun, moon",
+      "no": {
+       "moon, sun, sun": "copies-instead-of-mirroring",
+       "sun, moon, sun": "mixes-the-order"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "fold-it-or-turn-it",
+   "can": "fold-it-or-turn-it",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "letter",
+    "groups": {
+     "f": "a fold, but no half turn",
+     "t": "a half turn, but no fold",
+     "b": "both of them",
+     "n": "neither of them"
+    },
+    "items": [
+     {
+      "t": "A",
+      "g": "f",
+      "e": {
+       "b": "sees-one-that-is-not-there",
+       "t": "takes-a-turn-for-a-fold",
+       "n": "misses-one-of-the-two"
+      },
+      "w": "w0"
+     },
+     {
+      "t": "T",
+      "g": "f",
+      "e": {
+       "b": "sees-one-that-is-not-there",
+       "t": "takes-a-turn-for-a-fold",
+       "n": "misses-one-of-the-two"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "E",
+      "g": "f",
+      "e": {
+       "b": "sees-one-that-is-not-there",
+       "t": "takes-a-turn-for-a-fold",
+       "n": "misses-one-of-the-two"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "C",
+      "g": "f",
+      "e": {
+       "b": "sees-one-that-is-not-there",
+       "t": "takes-a-turn-for-a-fold",
+       "n": "misses-one-of-the-two"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "MOM",
+      "g": "f",
+      "e": {
+       "b": "sees-one-that-is-not-there",
+       "t": "takes-a-turn-for-a-fold",
+       "n": "misses-one-of-the-two"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "BOX",
+      "g": "f",
+      "e": {
+       "b": "sees-one-that-is-not-there",
+       "t": "takes-a-turn-for-a-fold",
+       "n": "misses-one-of-the-two"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "S",
+      "g": "t",
+      "e": {
+       "f": "takes-a-turn-for-a-fold",
+       "b": "sees-one-that-is-not-there",
+       "n": "misses-one-of-the-two"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "N",
+      "g": "t",
+      "e": {
+       "f": "takes-a-turn-for-a-fold",
+       "b": "sees-one-that-is-not-there",
+       "n": "misses-one-of-the-two"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Z",
+      "g": "t",
+      "e": {
+       "f": "takes-a-turn-for-a-fold",
+       "b": "sees-one-that-is-not-there",
+       "n": "misses-one-of-the-two"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "SOS",
+      "g": "t",
+      "e": {
+       "f": "takes-a-turn-for-a-fold",
+       "b": "sees-one-that-is-not-there",
+       "n": "misses-one-of-the-two"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "NOON",
+      "g": "t",
+      "e": {
+       "f": "takes-a-turn-for-a-fold",
+       "b": "sees-one-that-is-not-there",
+       "n": "misses-one-of-the-two"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "SIS",
+      "g": "t",
+      "e": {
+       "f": "takes-a-turn-for-a-fold",
+       "b": "sees-one-that-is-not-there",
+       "n": "misses-one-of-the-two"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "H",
+      "g": "b",
+      "e": {
+       "f": "misses-one-of-the-two",
+       "t": "misses-one-of-the-two",
+       "n": "misses-one-of-the-two"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "I",
+      "g": "b",
+      "e": {
+       "f": "misses-one-of-the-two",
+       "t": "misses-one-of-the-two",
+       "n": "misses-one-of-the-two"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "O",
+      "g": "b",
+      "e": {
+       "f": "misses-one-of-the-two",
+       "t": "misses-one-of-the-two",
+       "n": "misses-one-of-the-two"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "X",
+      "g": "b",
+      "e": {
+       "f": "misses-one-of-the-two",
+       "t": "misses-one-of-the-two",
+       "n": "misses-one-of-the-two"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "OXO",
+      "g": "b",
+      "e": {
+       "f": "misses-one-of-the-two",
+       "t": "misses-one-of-the-two",
+       "n": "misses-one-of-the-two"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "HOH",
+      "g": "b",
+      "e": {
+       "f": "misses-one-of-the-two",
+       "t": "misses-one-of-the-two",
+       "n": "misses-one-of-the-two"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "F",
+      "g": "n",
+      "e": {
+       "f": "sees-one-that-is-not-there",
+       "t": "sees-one-that-is-not-there",
+       "b": "sees-one-that-is-not-there"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "G",
+      "g": "n",
+      "e": {
+       "f": "sees-one-that-is-not-there",
+       "t": "sees-one-that-is-not-there",
+       "b": "sees-one-that-is-not-there"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "J",
+      "g": "n",
+      "e": {
+       "f": "sees-one-that-is-not-there",
+       "t": "sees-one-that-is-not-there",
+       "b": "sees-one-that-is-not-there"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "L",
+      "g": "n",
+      "e": {
+       "f": "sees-one-that-is-not-there",
+       "t": "sees-one-that-is-not-there",
+       "b": "sees-one-that-is-not-there"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "P",
+      "g": "n",
+      "e": {
+       "f": "sees-one-that-is-not-there",
+       "t": "sees-one-that-is-not-there",
+       "b": "sees-one-that-is-not-there"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "R",
+      "g": "n",
+      "e": {
+       "f": "sees-one-that-is-not-there",
+       "t": "sees-one-that-is-not-there",
+       "b": "sees-one-that-is-not-there"
+      },
+      "w": "w23"
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "make-a-border",
+   "can": "make-a-border",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "slide it one step to the right, never turn it",
+      "q": "where must you slide it so that it fits?",
+      "a": "one step, or two, or three; no mirror line is needed"
+     },
+     {
+      "m": "flip it over an upright line each time",
+      "q": "where are the mirror lines?",
+      "a": "between every two neighbors"
+     },
+     {
+      "m": "give it half a turn each time, in the same row",
+      "q": "which point can you hold with a pencil tip while you turn?",
+      "a": "the point midway between two neighbors"
+     },
+     {
+      "m": "flip it over the line that runs along the row, and slide it on",
+      "q": "what does it remind you of?",
+      "a": "footprints: left, right, left, right"
+     }
+    ]
+   },
+   "materials": "stiff paper, scissors | a long strip of paper | a pencil",
+   "setup": "your child cuts out one crooked shape, such as a flag or a boot, that looks different when it is flipped | mark one side with a dot",
+   "ask": "say: draw round it again and again along the strip. The rule for each next one: {m} | then: {q} | answer: {a} | you guess the rule of a border that your child makes in secret",
+   "watch": [
+    {
+     "see": "keeps the rule to the end of the strip",
+     "means": "may see that one move makes the whole border",
+     "next": "ask: how much of it must I see to go on with it?"
+    },
+    {
+     "see": "flips where the rule says turn",
+     "means": "the dot tells: after a flip it lies underneath",
+     "next": "do the move slowly with the paper shape"
+    },
+    {
+     "see": "the steps are not equal",
+     "means": "the hand slips",
+     "next": "mark equal steps on the edge first"
+    }
+   ],
+   "safety": "blunt scissors, used sitting down"
+  },
+  {
+   "id": "a-part-tells-the-rest",
+   "can": "a-part-tells-the-rest",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": "both lines through the middle are mirror lines",
+      "k": "each square you color makes four, one in each part"
+     },
+     {
+      "r": "it looks the same after each quarter turn about the middle",
+      "k": "each square you color makes four, like a pinwheel"
+     },
+     {
+      "r": "the upright middle line is a mirror line, and nothing else is asked",
+      "k": "each square you color makes two; you must be told the lower part too"
+     }
+    ]
+   },
+   "materials": "squared paper with a square of 8 by 8 drawn on it, both middle lines marked | colored pencils",
+   "setup": "your child colors five squares in the upper left part, not in an even pattern",
+   "ask": "say: the rule is: {r}. Finish the design, and color nothing that the rule does not ask for | ask: how do you know where each one goes? | answer: {k} | check by folding, or by turning the sheet | ask: how few squares did I have to know?",
+   "watch": [
+    {
+     "see": "counts the distance from the line or the middle",
+     "means": "may have a sure way for each square",
+     "next": "your child gives you a part and a rule"
+    },
+    {
+     "see": "slides the part over instead of flipping it",
+     "means": "may copy the look, not the move",
+     "next": "fold on the line and hold it against a bright window by day"
+    },
+    {
+     "see": "mirrors where the rule says turn",
+     "means": "these look alike at first",
+     "next": "turn the sheet a quarter: does it look the same?"
+    }
+   ],
+   "safety": "use a window you can reach from the floor; do not look toward the sun"
+  },
+  {
+   "id": "find-the-move",
+   "can": "find-the-move",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "tiles or a brick wall",
+      "h": "slides; often flips too"
+     },
+     {
+      "w": "a cloth, a scarf or a rug",
+      "h": "slides, if the pattern repeats"
+     },
+     {
+      "w": "wrapping paper or wallpaper",
+      "h": "slides; look for the smallest step"
+     },
+     {
+      "w": "the border of a plate or a page",
+      "h": "around a plate the slide becomes a turn"
+     },
+     {
+      "w": "a leaf, or a flower that lies on the ground",
+      "h": "nearly a flip or a turn: living things are never exact"
+     }
+    ]
+   },
+   "materials": "thin paper that shows what is under it | a pencil",
+   "setup": "look for {w}",
+   "ask": "say: trace a piece of it | then move your thin paper until it fits again somewhere else | ask: did you slide it, turn it or flip it? is there another move that works? | what to expect: {h}",
+   "watch": [
+    {
+     "see": "finds the smallest slide that fits",
+     "means": "may see what the repeating piece is",
+     "next": "draw a line around one such piece"
+    },
+    {
+     "see": "finds two moves in one pattern",
+     "means": "most patterns have several",
+     "next": "ask: which one works on the whole thing, which only on a part?"
+    },
+    {
+     "see": "says it looks nice, so it is symmetric",
+     "means": "may take the word for pretty",
+     "next": "ask: which move leaves it the same? show me"
+    }
+   ],
+   "safety": "only plants you know are safe, nothing in the mouth; wash hands after | trace on a rug, a cloth or a wall you can reach from the floor"
+  }
+ ],
+ "left_out": {
+  "fold lines of single shapes": "line-symmetry-3rd",
+  "turned or flipped figures": "rotations-and-reflections-3rd"
+ },
+ "sources": [
+  "https://merga.net.au/wp-content/uploads/DOCS/common/Uploaded%20files/Annual%20Conference%20Proceedings/2019%20Annual%20Conference%20Proceedings/RP_Seah_Horne.pdf",
+  "https://nrich.maths.org/4913/note?nomenu=1"
+ ],
+ "lines": {
+  "ends": "Read the row from the other end. Is the order the same?",
+  "ends.same": "first and last match, then the next two, up to the middle",
+  "ends.other": "at least one pair does not match",
+  "ends.w0": "from the other end: red, blue, blue, red; that is the same",
+  "ends.w1": "from the other end: red, blue, red; that is the same",
+  "ends.w2": "from the other end: star, moon, sun, moon, star; that is the same",
+  "ends.w3": "from the other end: 1, 2, 3, 3, 2, 1; that is the same",
+  "ends.w4": "from the other end: big, big, small, big, big; that is the same",
+  "ends.w5": "from the other end: circle, square, circle, square, circle; that is the same",
+  "ends.w6": "from the other end: blue, blue, red, red, blue, blue; that is the same",
+  "ends.w7": "from the other end: 4, 7, 7, 4; that is the same",
+  "ends.w8": "from the other end: tap, clap, clap, tap; that is the same",
+  "ends.w9": "from the other end: sun, star, star, star, sun; that is the same",
+  "ends.w10": "from the other end: blue, red, blue, red; place 1 is different",
+  "ends.w11": "from the other end: green, blue, red, green, blue, red; place 1 is different",
+  "ends.w12": "from the other end: star, sun, moon, star; place 2 is different",
+  "ends.w13": "from the other end: 3, 2, 1, 3, 2, 1; place 1 is different",
+  "ends.w14": "from the other end: big, big, small, big; place 2 is different",
+  "ends.w15": "from the other end: square, circle, square, square, circle; place 1 is different",
+  "ends.w16": "from the other end: blue, red, blue, red, red, blue; place 3 is different",
+  "ends.w17": "from the other end: 7, 4, 7, 4; place 1 is different",
+  "ends.w18": "from the other end: tap, tap, clap, tap; place 2 is different",
+  "ends.w19": "from the other end: sun, moon, moon, star, sun; place 2 is different",
+  "mirror.m1": "What stands on the right, going away from the mirror?",
+  "mirror.m1.why": "next to the mirror stands green on both sides; then blue; red is farthest away",
+  "mirror.m2": "What stands on the left, read from left to right?",
+  "mirror.m2.why": "next to the mirror stands star on both sides; then moon; sun is farthest away",
+  "mirror.m3": "What stands on the right, going away from the mirror?",
+  "mirror.m3.why": "next to the mirror stands 6 on both sides; then 4; 1 is farthest away",
+  "mirror.m4": "What stands on the left, read from left to right?",
+  "mirror.m4.why": "next to the mirror stands big on both sides; then big; small is farthest away",
+  "mirror.m5": "What stands on the right, going away from the mirror?",
+  "mirror.m5.why": "next to the mirror stands star on both sides; then square; circle is farthest away",
+  "mirror.m6": "What stands on the left, read from left to right?",
+  "mirror.m6.why": "next to the mirror stands blue on both sides; then red; red is farthest away",
+  "mirror.m7": "What stands on the right, going away from the mirror?",
+  "mirror.m7.why": "next to the mirror stands shell on both sides; then leaf; leaf is farthest away",
+  "mirror.m8": "What stands on the left, read from left to right?",
+  "mirror.m8.why": "next to the mirror stands 2 on both sides; then 5; 5 is farthest away",
+  "mirror.m9": "What stands on the right, going away from the mirror?",
+  "mirror.m9.why": "next to the mirror stands fork on both sides; then spoon; cup is farthest away",
+  "mirror.m10": "What stands on the left, read from left to right?",
+  "mirror.m10.why": "next to the mirror stands moon on both sides; then sun; sun is farthest away",
+  "letter": "think of plain capital letters, drawn straight and evenly; what leaves this looking the same?",
+  "letter.f": "a fold makes the halves meet; a half turn does not leave it as it was",
+  "letter.t": "a half turn leaves it as it was; no fold makes the halves meet",
+  "letter.b": "both a fold and a half turn work",
+  "letter.n": "no fold and no half turn works",
+  "letter.w0": "fold A on a line that runs upright: the halves meet; turned half round it stands wrong",
+  "letter.w1": "fold T on a line that runs upright: the halves meet; turned half round it stands wrong",
+  "letter.w2": "fold E on a line that runs across: the halves meet; turned half round it stands wrong",
+  "letter.w3": "fold C on a line that runs across: the halves meet; turned half round it stands wrong",
+  "letter.w4": "fold MOM on a line that runs upright: the halves meet; turned half round it stands wrong",
+  "letter.w5": "fold BOX on a line that runs across: the halves meet; turned half round it stands wrong",
+  "letter.w6": "turned half round, S looks the same; no fold makes its halves meet",
+  "letter.w7": "turned half round, N looks the same; no fold makes its halves meet",
+  "letter.w8": "turned half round, Z looks the same; no fold makes its halves meet",
+  "letter.w9": "turned half round, SOS looks the same; no fold makes its halves meet",
+  "letter.w10": "turned half round, NOON looks the same; no fold makes its halves meet",
+  "letter.w11": "turned half round, SIS looks the same; no fold makes its halves meet",
+  "letter.w12": "H can be folded upright and across, and a half turn leaves it as it was",
+  "letter.w13": "I can be folded upright and across, and a half turn leaves it as it was",
+  "letter.w14": "O can be folded upright and across, and a half turn leaves it as it was",
+  "letter.w15": "X can be folded upright and across, and a half turn leaves it as it was",
+  "letter.w16": "OXO can be folded upright and across, and a half turn leaves it as it was",
+  "letter.w17": "HOH can be folded upright and across, and a half turn leaves it as it was",
+  "letter.w18": "no fold and no half turn leaves F as it was",
+  "letter.w19": "no fold and no half turn leaves G as it was",
+  "letter.w20": "no fold and no half turn leaves J as it was",
+  "letter.w21": "no fold and no half turn leaves L as it was",
+  "letter.w22": "no fold and no half turn leaves P as it was",
+  "letter.w23": "no fold and no half turn leaves R as it was"
+ }
+}

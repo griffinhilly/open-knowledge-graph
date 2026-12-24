@@ -1,0 +1,703 @@
+{
+ "topic": "line-graphs",
+ "understand": {
+  "dots": "each dot is one measurement: the time below, the amount at the side",
+  "slope": "steep means a fast change; high means a large amount; these are two things",
+  "between": "the line between two dots joins them, nobody measured there",
+  "scale": "the numbers at the side decide how steep it looks",
+  "use": "for something that changes over time, not for kinds of things"
+ },
+ "can": {
+  "steepest-stretch": {
+   "claim": "recognize",
+   "does": "finds the fastest change"
+  },
+  "which-line-tells-the-story": {
+   "claim": "recognize",
+   "does": "joins a story and the shape of its line"
+  },
+  "read-it-or-guess": {
+   "claim": "explain",
+   "does": "knows what the graph tells and what it does not"
+  },
+  "watch-it-change": {
+   "claim": "produce",
+   "does": "measures over time and draws the graph"
+  },
+  "same-numbers-two-pictures": {
+   "claim": "explain",
+   "does": "sees what the numbers at the side do to a graph"
+  },
+  "a-graph-with-no-numbers": {
+   "claim": "transfer",
+   "does": "tells and draws a story as a line"
+  }
+ },
+ "errors": {
+  "takes-the-other-direction": {
+   "looks": "picks a fall instead of a rise, or a rise instead of a fall",
+   "suggests": "may look only at how steep it is",
+   "next": "follow the line with a finger from left to right"
+  },
+  "goes-by-the-height": {
+   "looks": "picks the stretch where the line is high",
+   "suggests": "may mix up high and steep",
+   "next": "ask: how much does it change from this dot to the next?"
+  },
+  "smaller-step": {
+   "looks": "picks a step that is not the largest",
+   "suggests": "may have looked at one pair only",
+   "next": "write the change between each two dots"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks one that is close to it",
+   "suggests": "may have seen only a part of it",
+   "next": "put the two side by side: what is different?"
+  },
+  "does-not-trust-a-dot": {
+   "looks": "says one can only guess, though there is a dot",
+   "suggests": "may be unsure where to look",
+   "next": "find the time at the bottom, go up to the dot, then across"
+  },
+  "reads-more-than-there-is": {
+   "looks": "says that the graph tells it, though nobody measured it",
+   "suggests": "may take the line for more measurements",
+   "next": "ask: at which dot do you read that?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "steepest-stretch",
+   "can": "steepest-stretch",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "askAbout",
+   "params": {
+    "ask": "steep",
+    "items": [
+     {
+      "id": "g1",
+      "show": "Dots, joined by lines: Mon 10, Tue 12, Wed 19, Thu 21, Fri 22.",
+      "a": "Tue to Wed",
+      "no": {
+       "Thu to Fri": "goes-by-the-height",
+       "Mon to Tue": "smaller-step"
+      }
+     },
+     {
+      "id": "g2",
+      "show": "Dots, joined by lines: Mon 30, Tue 31, Wed 25, Thu 26, Fri 33.",
+      "a": "Thu to Fri",
+      "no": {
+       "Tue to Wed": "takes-the-other-direction",
+       "Mon to Tue": "smaller-step"
+      }
+     },
+     {
+      "id": "g3",
+      "show": "Dots, joined by lines: Mon 5, Tue 14, Wed 16, Thu 20, Fri 21.",
+      "a": "Mon to Tue",
+      "no": {
+       "Thu to Fri": "goes-by-the-height",
+       "Tue to Wed": "smaller-step"
+      }
+     },
+     {
+      "id": "g4",
+      "show": "Dots, joined by lines: Mon 40, Tue 42, Wed 45, Thu 46, Fri 55.",
+      "a": "Thu to Fri",
+      "no": {
+       "Wed to Thu": "smaller-step",
+       "Mon to Tue": "smaller-step"
+      }
+     },
+     {
+      "id": "g5",
+      "show": "Dots, joined by lines: Mon 18, Tue 12, Wed 13, Thu 20, Fri 24.",
+      "a": "Wed to Thu",
+      "no": {
+       "Thu to Fri": "goes-by-the-height",
+       "Mon to Tue": "takes-the-other-direction"
+      }
+     },
+     {
+      "id": "g6",
+      "show": "Dots, joined by lines: Mon 60, Tue 50, Wed 58, Thu 61, Fri 63.",
+      "a": "Tue to Wed",
+      "no": {
+       "Thu to Fri": "goes-by-the-height",
+       "Mon to Tue": "takes-the-other-direction"
+      }
+     },
+     {
+      "id": "g7",
+      "show": "Dots, joined by lines: Mon 22, Tue 20, Wed 19, Thu 11, Fri 10.",
+      "a": "Wed to Thu",
+      "no": {
+       "Mon to Tue": "goes-by-the-height",
+       "Tue to Wed": "smaller-step"
+      }
+     },
+     {
+      "id": "g8",
+      "show": "Dots, joined by lines: Mon 33, Tue 35, Wed 26, Thu 24, Fri 23.",
+      "a": "Tue to Wed",
+      "no": {
+       "Mon to Tue": "goes-by-the-height",
+       "Thu to Fri": "smaller-step"
+      }
+     },
+     {
+      "id": "g9",
+      "show": "Dots, joined by lines: Mon 50, Tue 41, Wed 40, Thu 37, Fri 36.",
+      "a": "Mon to Tue",
+      "no": {
+       "Tue to Wed": "smaller-step",
+       "Wed to Thu": "smaller-step"
+      }
+     },
+     {
+      "id": "g10",
+      "show": "Dots, joined by lines: Mon 28, Tue 30, Wed 29, Thu 27, Fri 19.",
+      "a": "Thu to Fri",
+      "no": {
+       "Mon to Tue": "goes-by-the-height",
+       "Tue to Wed": "smaller-step"
+      }
+     },
+     {
+      "id": "g11",
+      "show": "Dots, joined by lines: Mon 15, Tue 20, Wed 18, Thu 9, Fri 7.",
+      "a": "Wed to Thu",
+      "no": {
+       "Mon to Tue": "takes-the-other-direction",
+       "Tue to Wed": "smaller-step"
+      }
+     },
+     {
+      "id": "g12",
+      "show": "Dots, joined by lines: Mon 44, Tue 36, Wed 40, Thu 39, Fri 34.",
+      "a": "Mon to Tue",
+      "no": {
+       "Tue to Wed": "takes-the-other-direction",
+       "Wed to Thu": "smaller-step"
+      }
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "which-line-tells-the-story",
+   "can": "which-line-tells-the-story",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "params": {
+    "ask": "tale",
+    "pairs": [
+     {
+      "q": "A bathtub fills, waits, then empties.",
+      "a": "up, level, down",
+      "near": [
+       "up, then down",
+       "level, then down"
+      ]
+     },
+     {
+      "q": "A ball is thrown up and comes down: its height.",
+      "a": "up, then down",
+      "near": [
+       "up, level, down",
+       "down, then up"
+      ]
+     },
+     {
+      "q": "A phone is used, then charged: its battery.",
+      "a": "down, then up",
+      "near": [
+       "up, then down",
+       "down, level, up"
+      ]
+     },
+     {
+      "q": "A pot heats fast, then keeps boiling: its heat.",
+      "a": "steeply up, then level",
+      "near": [
+       "slowly up, then steeply up",
+       "up, level, down"
+      ]
+     },
+     {
+      "q": "A full jar stands, then somebody eats from it.",
+      "a": "level, then down",
+      "near": [
+       "steeply down, then level",
+       "up, level, down"
+      ]
+     },
+     {
+      "q": "A tank loses water fast, then the hole is plugged.",
+      "a": "steeply down, then level",
+      "near": [
+       "level, then down",
+       "slowly up, then level"
+      ]
+     },
+     {
+      "q": "Somebody walks slowly, then runs: the way covered.",
+      "a": "slowly up, then steeply up",
+      "near": [
+       "steeply up, then slowly up",
+       "steeply up, then level"
+      ]
+     },
+     {
+      "q": "You run, then walk slowly: the way you have covered.",
+      "a": "steeply up, then slowly up",
+      "near": [
+       "slowly up, then steeply up",
+       "up, then down"
+      ]
+     },
+     {
+      "q": "A road leads down to a flat valley, then up: how high you are.",
+      "a": "down, level, up",
+      "near": [
+       "up, level, down",
+       "up, then down"
+      ]
+     },
+     {
+      "q": "A jar is empty, then coins go in day by day.",
+      "a": "level, then up",
+      "near": [
+       "level, then down",
+       "steeply up, then level"
+      ]
+     },
+     {
+      "q": "A plant grows a little, then stops growing.",
+      "a": "slowly up, then level",
+      "near": [
+       "steeply down, then level",
+       "level, then up"
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "read-it-or-guess",
+   "can": "read-it-or-guess",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "know",
+    "groups": {
+     "yes": "yes, it is there",
+     "no": "no, only a guess"
+    },
+    "items": [
+     {
+      "t": "how warm it was on Tuesday at noon",
+      "g": "yes",
+      "e": {
+       "no": "does-not-trust-a-dot"
+      },
+      "w": "w0"
+     },
+     {
+      "t": "whether Friday noon was warmer than Monday noon",
+      "g": "yes",
+      "e": {
+       "no": "does-not-trust-a-dot"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "which noon was the coldest of the five",
+      "g": "yes",
+      "e": {
+       "no": "does-not-trust-a-dot"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "how much warmer Thursday noon was than Wednesday noon",
+      "g": "yes",
+      "e": {
+       "no": "does-not-trust-a-dot"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "between which two noons it changed most",
+      "g": "yes",
+      "e": {
+       "no": "does-not-trust-a-dot"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "on how many days it was measured",
+      "g": "yes",
+      "e": {
+       "no": "does-not-trust-a-dot"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "whether two noons were equally warm",
+      "g": "yes",
+      "e": {
+       "no": "does-not-trust-a-dot"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "how many noons were warmer than Monday noon",
+      "g": "yes",
+      "e": {
+       "no": "does-not-trust-a-dot"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "how warm it was on Tuesday at midnight",
+      "g": "no",
+      "e": {
+       "yes": "reads-more-than-there-is"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "how warm it will be on Saturday at noon",
+      "g": "no",
+      "e": {
+       "yes": "reads-more-than-there-is"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "the coldest moment between Monday noon and Friday noon",
+      "g": "no",
+      "e": {
+       "yes": "reads-more-than-there-is"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "whether it rained on Wednesday at noon",
+      "g": "no",
+      "e": {
+       "yes": "reads-more-than-there-is"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "why one noon was colder than the noon before",
+      "g": "no",
+      "e": {
+       "yes": "reads-more-than-there-is"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "how warm it was on Monday at 6 in the evening",
+      "g": "no",
+      "e": {
+       "yes": "reads-more-than-there-is"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "whether the next town was as warm on Monday at noon",
+      "g": "no",
+      "e": {
+       "yes": "reads-more-than-there-is"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "how warm it was at noon on Sunday, the day before",
+      "g": "no",
+      "e": {
+       "yes": "reads-more-than-there-is"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "which noon was the warmest of the five",
+      "g": "yes",
+      "e": {
+       "no": "does-not-trust-a-dot"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "whether Wednesday noon was colder than Tuesday noon",
+      "g": "yes",
+      "e": {
+       "no": "does-not-trust-a-dot"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "whether the sky was clear on Friday at noon",
+      "g": "no",
+      "e": {
+       "yes": "reads-more-than-there-is"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "how warm it was on Thursday at noon in the kitchen",
+      "g": "no",
+      "e": {
+       "yes": "reads-more-than-there-is"
+      },
+      "w": "w19"
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "watch-it-change",
+   "can": "watch-it-change",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "the shadow of a tall box that stands in a sunny place outside or on a table by the window",
+      "m": "the length of the shadow, every hour, five times",
+      "q": "when did it change fastest?",
+      "x": "the box must not move; look at the shadow, never at the sun"
+     },
+     {
+      "w": "the air outside",
+      "m": "the heat on a thermometer in the shade, every hour, five times",
+      "q": "where is the line steepest?",
+      "x": "use a thermometer without silver liquid"
+     },
+     {
+      "w": "a bean plant in a pot",
+      "m": "its height, every second day, five times",
+      "q": "did it grow the same each time?",
+      "x": "measure from the soil; wash hands after touching soil"
+     },
+     {
+      "w": "a plastic cup of water left on a shelf, out of the sun",
+      "m": "the height of the water, every second day, five times",
+      "q": "why does the line go down?",
+      "x": "put a mark on the outside and write the day beside it"
+     }
+    ]
+   },
+   "materials": "squared paper | a ruler | a pencil | {w}",
+   "setup": "agree when to measure: {m} | write each number at once in a small table | note: {x}",
+   "ask": "say: draw a line for the time at the bottom, with equal steps, and one for the amount at the side | your child sets a dot for each measurement and joins them | ask: {q} | then: what may have happened between two dots? do we know?",
+   "watch": [
+    {
+     "see": "leaves equal spaces for equal times",
+     "means": "may see that the bottom line is a scale too",
+     "next": "ask: what if we had missed one time? leave its place empty"
+    },
+    {
+     "see": "numbers the side with just the measured numbers",
+     "means": "then steep and flat mean nothing any more",
+     "next": "count up in equal steps at the side"
+    },
+    {
+     "see": "hardly anything changed",
+     "means": "that is a result as well",
+     "next": "ask: how would the line look? then measure for longer"
+    },
+    {
+     "see": "draws bars",
+     "means": "also shows it; the line shows the change better",
+     "next": "ask: where can you see at once how fast it went?"
+    }
+   ],
+   "safety": "never look at the sun, also not through a window or glass | a thermometer without mercury only; a silver liquid inside means mercury: children never use one | wash hands after touching soil | nothing of clear glass or clear plastic in the sun, also no bottle of water: it can gather the light and start a fire"
+  },
+  {
+   "id": "same-numbers-two-pictures",
+   "can": "same-numbers-two-pictures",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "d": "Mon 52, Tue 54, Wed 53, Thu 57, Fri 58",
+      "a": "from 0 to 100",
+      "b": "from 50 to 60",
+      "c": "6 in all, a bit more than a tenth of 52"
+     },
+     {
+      "d": "week 1: 81, week 2: 80, week 3: 83, week 4: 86, week 5: 88",
+      "a": "from 0 to 100",
+      "b": "from 80 to 90",
+      "c": "7 in all, less than a tenth of 81"
+     },
+     {
+      "d": "May 45, June 43, July 42, August 41, September 38",
+      "a": "from 0 to 50",
+      "b": "from 35 to 45",
+      "c": "7 less in all, about a sixth of 45"
+     }
+    ]
+   },
+   "materials": "squared paper | pencil and ruler",
+   "setup": "write: {d} | draw two empty frames of the same size, 10 squares high",
+   "ask": "say: draw the same numbers twice. Number the first frame {a}, the second one {b} | ask: which looks as if a lot happened? | how much did it really change? | answer: {c} | then: who might like to show the second one? what do you look at first from now on?",
+   "watch": [
+    {
+     "see": "reads the side numbers before saying anything",
+     "means": "has the habit that protects from being fooled",
+     "next": "look for a graph in a newspaper and read its side line first"
+    },
+    {
+     "see": "says that the second one shows a larger change",
+     "means": "may go by the picture",
+     "next": "let your child read two dots on each and take away"
+    },
+    {
+     "see": "calls the second one a lie",
+     "means": "it is right, but easy to misread",
+     "next": "ask: when is such a close look useful?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "a-graph-with-no-numbers",
+   "can": "a-graph-with-no-numbers",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "how full the bathtub is, from turning on the water to pulling the plug",
+      "h": "up, a small jump when somebody gets in, down when they get out, then down to nothing"
+     },
+     {
+      "t": "how far you are from home, on a trip to the library and back",
+      "h": "up, level while you are there, down to the bottom line again"
+     },
+     {
+      "t": "how hungry somebody is, from morning to night",
+      "h": "it falls at each meal and climbs in between"
+     },
+     {
+      "t": "how loud it is at home, on an evening",
+      "h": "no right one: ask what happens at each bend"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "draw a line across for the time and one up for the amount, no numbers",
+   "ask": "say: draw a line for this: {t} | your child draws, then tells what happens at each bend | one way: {h} | then you draw a line, and your child makes up the story",
+   "watch": [
+    {
+     "see": "a level part where nothing changes",
+     "means": "may see that time goes on also when nothing happens",
+     "next": "ask: what would a steeper line here mean?"
+    },
+    {
+     "see": "draws a map or a picture of the thing",
+     "means": "may take the graph for a picture",
+     "next": "ask: put a finger on the start: how much is it now? and a bit later?"
+    },
+    {
+     "see": "lets the line run back to the left",
+     "means": "time does not go back",
+     "next": "move a finger evenly from left to right while the story is told"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "line, bars or crosses: which fits?": "line-plots",
+  "pairs of numbers on a grid": "plotting-ordered-pairs"
+ },
+ "sources": [
+  "https://alibali.psych.wisc.edu/wp-content/uploads/sites/371/2018/02/HattikudurPratherAsquithAlibaliKnuthNathan2012.pdf",
+  "https://stars.library.ucf.edu/scopus2015/5894",
+  "https://www.foxweather.com/learn/can-leaving-a-water-bottle-in-your-car-start-a-fire"
+ ],
+ "lines": {
+  "steep.g1": "Where does the line go up most steeply?",
+  "steep.g1.why": "the steps are +2, +7, +2, +1; the largest rise is 7",
+  "steep.g2": "Where does the line go up most steeply?",
+  "steep.g2.why": "the steps are +1, −6, +1, +7; the largest rise is 7",
+  "steep.g3": "Where does the line go up most steeply?",
+  "steep.g3.why": "the steps are +9, +2, +4, +1; the largest rise is 9",
+  "steep.g4": "Where does the line go up most steeply?",
+  "steep.g4.why": "the steps are +2, +3, +1, +9; the largest rise is 9",
+  "steep.g5": "Where does the line go up most steeply?",
+  "steep.g5.why": "the steps are −6, +1, +7, +4; the largest rise is 7",
+  "steep.g6": "Where does the line go up most steeply?",
+  "steep.g6.why": "the steps are −10, +8, +3, +2; the largest rise is 8",
+  "steep.g7": "Where does the line go down most steeply?",
+  "steep.g7.why": "the steps are −2, −1, −8, −1; the largest fall is 8",
+  "steep.g8": "Where does the line go down most steeply?",
+  "steep.g8.why": "the steps are +2, −9, −2, −1; the largest fall is 9",
+  "steep.g9": "Where does the line go down most steeply?",
+  "steep.g9.why": "the steps are −9, −1, −3, −1; the largest fall is 9",
+  "steep.g10": "Where does the line go down most steeply?",
+  "steep.g10.why": "the steps are +2, −1, −2, −8; the largest fall is 8",
+  "steep.g11": "Where does the line go down most steeply?",
+  "steep.g11.why": "the steps are +5, −2, −9, −2; the largest fall is 9",
+  "steep.g12": "Where does the line go down most steeply?",
+  "steep.g12.why": "the steps are −8, +4, −1, −5; the largest fall is 8",
+  "tale": "What does the line look like, from left to right?",
+  "tale.why": "go through the story bit by bit: does the amount grow, shrink or stay, fast or slowly?",
+  "know": "The heat outside was measured each day at noon, Monday to Friday. The dots are joined. Can you read this off?",
+  "know.yes": "it needs only the dots",
+  "know.no": "nobody measured that",
+  "know.w0": "there is a dot for Tuesday noon",
+  "know.w1": "compare two dots",
+  "know.w2": "look for the lowest dot",
+  "know.w3": "read two dots and take away",
+  "know.w4": "compare the steps from dot to dot",
+  "know.w5": "count the dots",
+  "know.w6": "look for two dots at one height",
+  "know.w7": "count the dots above the first one",
+  "know.w8": "the line passes there, but nobody measured at midnight",
+  "know.w9": "the graph ends on Friday",
+  "know.w10": "it may have been at night, when nobody measured",
+  "know.w11": "the graph shows heat, not rain",
+  "know.w12": "a graph shows that it changed, not why",
+  "know.w13": "between the noons nobody measured",
+  "know.w14": "it was measured in one place only",
+  "know.w15": "the graph starts on Monday",
+  "know.w16": "look for the highest dot",
+  "know.w17": "compare the dots of these two days",
+  "know.w18": "the graph shows how warm it was; it does not show the sky",
+  "know.w19": "it was measured outside only"
+ }
+}

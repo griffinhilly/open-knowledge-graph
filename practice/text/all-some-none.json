@@ -1,0 +1,172 @@
+{
+ "title": "All, some and none",
+ "intro": "Your child is learning what \"all\", \"some\" and \"none\" say. In logic, \"some\" means at least one, and it may even be all.",
+ "errors": {
+  "overlooks-one": {
+   "means": "Your child may have looked too fast.",
+   "next": "Touch each one in turn."
+  },
+  "one-is-enough-for-all": {
+   "means": "Your child may look at most of them and stop.",
+   "next": "Look together for one that does not fit."
+  },
+  "some-means-not-all": {
+   "means": "Your child may use \"some\" as in daily talk, where it often means not all.",
+   "next": "Say that in logic \"some\" means at least one. Ask, \"Is there one?\""
+  },
+  "mixes-up-show-and-break": {
+   "means": "Your child may not be looking at the first word of the sentence.",
+   "next": "Ask, \"You find one that fits. Is it settled now? And one that does not?\""
+  },
+  "less-than-was-said": {
+   "means": "Your child may not be joining the two sentences.",
+   "next": "Draw a circle inside a circle, and put the thing in."
+  },
+  "more-than-was-said": {
+   "means": "Your child may be filling the gap with a guess.",
+   "next": "Ask, \"Which sentence tells you that?\""
+  },
+  "answers-the-other-way": {
+   "means": "Your child may have read past a word such as \"all\", \"some\" or \"no\".",
+   "next": "Read it again, slowly, and draw it."
+  },
+  "turns-it-round": {
+   "means": "Your child may think that \"all A are B\" also works the other way round.",
+   "next": "Ask, \"Could something else be B too?\""
+  }
+ },
+ "tasks": {
+  "true-of-this-row": {
+   "title": "True of this row?",
+   "about": "This checks whether your child can judge sentences with all, some and none."
+  },
+  "what-can-one-find-do": {
+   "title": "What can one find do?",
+   "about": "This checks whether your child knows when one find shows a sentence true and when it shows it false."
+  },
+  "does-it-follow": {
+   "title": "Does it follow?",
+   "about": "This checks what your child can tell from two sentences, and when they cannot tell."
+  },
+  "build-it-so-that-it-is-true": {
+   "title": "Make all three true",
+   "materials": "You need {m}.",
+   "setup": "Say or write: {s}",
+   "say": "Say, \"Lay them so that all three sentences are true.\" One way: {a}. Then ask, \"Change just one thing so that exactly one sentence becomes false. Which one?\" Ask, \"Could the some sentence be true of every one of them?\"",
+   "watch": [
+    {
+     "see": "Checks each sentence at the end.",
+     "means": "Your child may keep several claims in mind.",
+     "next": "Ask your child to make three sentences for you."
+    },
+    {
+     "see": "Makes \"some\" mean two or three, never one or all.",
+     "means": "The word is used that way in daily talk.",
+     "next": "Say, \"In logic it means at least one. Would one do?\""
+    },
+    {
+     "see": "Breaks two sentences with one change.",
+     "means": "This can happen.",
+     "next": "Ask, \"Which other change breaks just one?\""
+    }
+   ],
+   "safety": "Use spoons and blunt forks only. Keep slips of paper away from a child under 3 or one who mouths things."
+  },
+  "how-many-must-you-look-at": {
+   "title": "How many must you look at?",
+   "materials": "The things in your home that the sentence speaks of.",
+   "setup": "Say: {c}",
+   "say": "Before looking, ask, \"What single find would settle it at once?\" Answer: {o}. Ask, \"If we do not find that, how many must we look at?\" Answer: {w}. Then go and look, and ask, \"Is the sentence true?\"",
+   "watch": [
+    {
+     "see": "Stops as soon as the one find is there.",
+     "means": "Your child may see that one is enough.",
+     "next": "Ask, \"Which claim here could never be settled by one find that fits?\""
+    },
+    {
+     "see": "Is sure after a few.",
+     "means": "A few that fit do not prove all.",
+     "next": "Ask, \"Could the next one be different?\""
+    },
+    {
+     "see": "Goes on looking after the find.",
+     "means": "This is careful, but not needed.",
+     "next": "Ask, \"Can anything still change the answer?\""
+    }
+   ],
+   "safety": "Look at lamps and do not touch the bulbs, which can be hot. You reach for high shelves. Nobody climbs on furniture."
+  }
+ },
+ "lines": {
+  "row": "Look at the row. Is the sentence true? Some means at least one. Tap one. Then tap the check mark.",
+  "row.true": "The row fits the sentence, so it is true.",
+  "row.false": "The row does not fit the sentence, so it is false.",
+  "row.w0": "At least one is red. That all of them are red does no harm.",
+  "row.w1": "At least one is even. Here all of them are.",
+  "row.w2": "Each of the four is a cow.",
+  "row.w3": "The largest number is 14, so none is over 20.",
+  "row.w4": "8 is even, and one is enough for some.",
+  "row.w5": "Each of the four ends in 5.",
+  "row.w6": "There is no small one in the row.",
+  "row.w7": "All four numbers are odd.",
+  "row.w8": "There are two dogs, which is more than enough for some.",
+  "row.w9": "Each of the four is even.",
+  "row.w10": "The blue one breaks it.",
+  "row.w11": "9 is not even, so it breaks the sentence.",
+  "row.w12": "45 does not end in 0, so it breaks the sentence.",
+  "row.w13": "The pig breaks it.",
+  "row.w14": "8 is even, so it breaks the sentence.",
+  "row.w15": "The green one breaks it.",
+  "row.w16": "The dog breaks it.",
+  "row.w17": "Not a single one is even.",
+  "row.w18": "There is no green one.",
+  "row.w19": "There is no small one.",
+  "one": "You find just one that you were looking for. What can that do? Tap one. Then tap the check mark.",
+  "one.show": "The sentence claims at least one, so one that fits is enough.",
+  "one.brk": "The sentence claims something about every one, so one exception is enough.",
+  "one.w0": "One key that fits is enough.",
+  "one.w1": "One red sock is enough.",
+  "one.w2": "One broken egg is enough.",
+  "one.w3": "One person who can whistle is enough.",
+  "one.w4": "One book with a map is enough.",
+  "one.w5": "One pen that does not write is enough.",
+  "one.w6": "One kind of bird that cannot fly, such as the penguin, is enough.",
+  "one.w7": "One page without a picture is enough.",
+  "one.w8": "1001 is larger than 1000, and one such number is enough.",
+  "one.w9": "One green one is enough.",
+  "one.w10": "One key that does not fit is enough.",
+  "one.w11": "One red sock is enough.",
+  "one.w12": "One broken egg is enough.",
+  "one.w13": "One person who cannot whistle is enough.",
+  "one.w14": "One book without a map is enough.",
+  "one.w15": "One pen that does not write is enough.",
+  "one.w16": "The penguin cannot fly, and it is enough.",
+  "one.w17": "One page without a picture is enough.",
+  "one.w18": "1001 is larger than 1000, and it is enough.",
+  "one.w19": "One green thing is enough.",
+  "follow.f1": "What follows? Tap one. Then tap the check mark.",
+  "follow.f1.why": "All the big boxes are blue, and this is one of them.",
+  "follow.f2": "What follows? Tap one. Then tap the check mark.",
+  "follow.f2.why": "Small boxes may be blue too. Nothing is said about them.",
+  "follow.f3": "What follows? Tap one. Then tap the check mark.",
+  "follow.f3.why": "No cup from the shelf is broken, so a broken cup is not from there.",
+  "follow.f4": "What follows? Tap one. Then tap the check mark.",
+  "follow.f4.why": "Some means at least one. It does not say which one.",
+  "follow.f5": "What follows? Tap one. Then tap the check mark.",
+  "follow.f5.why": "Every card from the box has a star, so a card without one is not from there.",
+  "follow.f6": "What follows? Tap one. Then tap the check mark.",
+  "follow.f6.why": "Every notebook here is new, so the one Mia took is new.",
+  "follow.f7": "What follows? Tap one. Then tap the check mark.",
+  "follow.f7.why": "There is no red pen to take.",
+  "follow.f8": "What follows? Tap one. Then tap the check mark.",
+  "follow.f8.why": "Dogs and birds are animals too.",
+  "follow.f9": "What follows? Tap one. Then tap the check mark.",
+  "follow.f9.why": "Every square has four sides.",
+  "follow.f10": "What follows? Tap one. Then tap the check mark.",
+  "follow.f10.why": "Some means at least one in logic.",
+  "follow.f11": "What follows? Tap one. Then tap the check mark.",
+  "follow.f11.why": "Not a single light is on, so this one is off.",
+  "follow.f12": "What follows? Tap one. Then tap the check mark.",
+  "follow.f12.why": "In logic, some does not rule out all."
+ }
+}

@@ -1,0 +1,144 @@
+{
+ "title": "Parts that come back and parts that are new",
+ "intro": "Your child is learning to hear which parts of a piece come back and which are new, and to write the plan in letters.",
+ "errors": {
+  "new-letter-each-time": {
+   "means": "Your child may be counting parts.",
+   "next": "Ask, \"Have we heard this one before?\""
+  },
+  "misses-what-is-new": {
+   "means": "Your child may have heard only that the music goes on.",
+   "next": "Say the first one again, then this one."
+  },
+  "takes-changed-for-new": {
+   "means": "The change was easy to hear, so your child may call it new.",
+   "next": "Ask, \"Could you still sing along?\""
+  },
+  "takes-changed-for-same": {
+   "means": "Your child heard the tune and knew it, and may have missed the small change.",
+   "next": "Ask, \"Was anything different at all?\""
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may have read only a part of it.",
+   "next": "Say each part aloud and point to its letter."
+  },
+  "does-not-know-it-yet": {
+   "means": "This may be new to your child, or a guess.",
+   "next": "The first part is always A. The next one that is different is B."
+  },
+  "wrong-group": {
+   "means": "The groups may not be clear to your child yet, or it was a guess.",
+   "next": "Ask, \"Do I know this tune already? Is all of it just as before?\""
+  }
+ },
+ "tasks": {
+  "write-it-in-letters": {
+   "title": "Write it in letters",
+   "about": "This checks whether your child can write the plan of a few parts in letters."
+  },
+  "same-changed-or-new": {
+   "title": "Same, changed or new?",
+   "about": "This checks whether your child can tell a part that comes back from a changed one and a new one."
+  },
+  "away-and-home-again": {
+   "title": "Away and home again",
+   "materials": "No materials. Two slips of paper with A and B.",
+   "setup": "Part A is {a}.",
+   "say": "Your child makes a part B that differs from it in this way: {how}. Play A B A with no stop between. Ask, \"What stayed the same, and what changed?\" Play A B and stop. Ask, \"How does that feel? What is missing, or is it better?\" Let A come back a little changed, A′. Your child decides which ending to keep.",
+   "watch": [
+    {
+     "see": "Hears that A is back.",
+     "means": "Your child may feel the way home.",
+     "next": "Add a part C."
+    },
+    {
+     "see": "Makes B very much like A.",
+     "means": "Your child may like it calm.",
+     "next": "Ask, \"Could somebody next door notice the change?\""
+    },
+    {
+     "see": "Forgets A on the way.",
+     "means": "That is much to keep in mind.",
+     "next": "Draw A as a picture."
+    },
+    {
+     "see": "Wants to stay with A.",
+     "means": "That is fine, and there is music like that.",
+     "next": "Ask, \"What could change in it bit by bit?\""
+    }
+   ],
+   "safety": "Tap and clap softly, not close to an ear. Clear the floor. Wear shoes or go barefoot, not in socks. Step softly."
+  },
+  "how-different-is-enough": {
+   "title": "How different is enough?",
+   "materials": "Paper and a pencil.",
+   "setup": "Part A is {a}.",
+   "say": "Play A, and after it one of these, one after the other: {steps}. After each, your child decides: the same, a little changed (A′) or new (B)? Write the letters down. Ask, \"Where was it hard to decide? What made you say B?\" Say what you would have written. You need not agree. Ask, \"What would a dancer say, who only feels the beat?\"",
+   "watch": [
+    {
+     "see": "Gives a reason, such as the tune, the beat or the sound.",
+     "means": "Your child may know what they are listening for.",
+     "next": "Your child makes four steps for you."
+    },
+    {
+     "see": "Calls each change B.",
+     "means": "Your child hears every difference.",
+     "next": "Ask, \"Do you still know the tune?\""
+    },
+    {
+     "see": "Calls all of them A.",
+     "means": "Your child hears what stays.",
+     "next": "Ask, \"Would you notice if they were swapped?\""
+    },
+    {
+     "see": "Decides otherwise than you.",
+     "means": "Musicians also differ.",
+     "next": "Write both plans down."
+    }
+   ],
+   "safety": "Tap and clap softly, not close to an ear.",
+   "values": {
+    "the same line softer / the same line with short notes / the same rhythm on one single note / a line from another song": "the same line softer; the same line with short notes; the same rhythm on one single note; a line from another song",
+    "eight taps, softer / eight taps with two left out / eight taps on your knees / a long hum": "eight taps, softer; eight taps with two left out; eight taps on your knees; a long hum",
+    "said higher / said as a question / only its rhythm, tapped / another rhyme": "the rhyme said higher; said as a question; only its rhythm, tapped; another rhyme"
+   }
+  },
+  "a-rondo-for-the-family": {
+   "title": "A rondo for the family",
+   "materials": "No materials.",
+   "setup": "Everybody learns part A, which is {home}.",
+   "say": "All do A. One person alone does something new, {solo}, for as long as A. All do A again, then the next person. So it goes A B A C A. Two people are enough if you take turns with the solos. Write the plan in letters. Ask, \"What does A do for the others? What would happen without it?\" This form is called a rondo.",
+   "watch": [
+    {
+     "see": "Comes back to A in time.",
+     "means": "Your child may hear when a part is over.",
+     "next": "Each solo must differ in another way."
+    },
+    {
+     "see": "Makes solos that all sound alike.",
+     "means": "It is hard to think of something new so quickly.",
+     "next": "Plan them before: one soft, one long, one on the knees."
+    },
+    {
+     "see": "Somebody does not want to do a solo.",
+     "means": "That is fine.",
+     "next": "They start A each time."
+    },
+    {
+     "see": "Laughs and loses the beat.",
+     "means": "That is part of it.",
+     "next": "Start again with A."
+    }
+   ],
+   "safety": "Tap and clap softly, not close to an ear. Clear the floor. Wear shoes or go barefoot, not in socks. Step softly. Take no glass or knives from the kitchen."
+  }
+ },
+ "lines": {
+  "plan": "A new part gets a new letter. A part that comes back gets its old one. Which plan is it? Tap one. Then tap the check mark.",
+  "plan.why": "Go from left to right. A part heard before gets its old letter, and a new part gets the next one.",
+  "back": "The first part is over. What comes now? Tap one. Then tap the check mark.",
+  "back.s": "Tune, words and way of playing are as before.",
+  "back.c": "You still know the tune, and something small is different.",
+  "back.n": "It is not the tune from before."
+ }
+}

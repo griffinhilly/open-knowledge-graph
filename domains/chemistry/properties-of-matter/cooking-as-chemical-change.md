@@ -20,7 +20,7 @@ status: validated
 Cooking is one of the most common chemical changes you experience. When you heat food, the ingredients transform into new substances with different colors, textures, smells, and tastes. A raw egg is runny and clear; a cooked egg is firm and white. Bread dough becomes fluffy toast. Raw batter becomes a spongy cake. These changes cannot be reversed — you cannot uncook an egg or unbake bread. The heat provides energy that causes the ingredients to react and form new substances.
 
 ## How It's Best Learned
-Compare raw and cooked versions of the same food side by side: a raw egg vs. a fried egg, raw dough vs. baked bread, unpopped vs. popped popcorn. Have students list the properties that changed (color, texture, smell, flexibility) and discuss why these are chemical changes, not just physical changes like melting.
+Compare raw and cooked versions of the same food side by side, in photos, or have a grown-up bring them: a raw egg in a closed clear plastic jar vs. a cooked egg on a plate, raw dough in a closed clear bag vs. baked bread, unpopped vs. popped popcorn. A grown-up does all the cooking. Children do not touch or taste raw egg, dough or batter: they can carry germs. Hard and popped popcorn is not eaten by children under 4, because of choking. Wash hands, and ask about egg and wheat allergy. Have students list the properties that changed (color, texture, smell, flexibility) and discuss why these are chemical changes, not just physical changes like melting.
 
 ## Common Misconceptions
 - Thinking cooking is just melting food or heating it up (physical change) rather than creating new substances (chemical change).
@@ -31,12 +31,12 @@ Compare raw and cooked versions of the same food side by side: a raw egg vs. a f
 ## Questions
 
 ```yaml
-- question: "You crack a raw egg into a hot pan. The clear, runny egg white becomes solid and white. What kind of change is this?"
+- question: "A grown-up cracks a raw egg into a hot pan. The clear, runny egg white becomes solid and white. What kind of change is this?"
   type: multiple-choice
   options:
     - "Physical change — the egg just melted into a different shape"
     - "Reversible change — if you cool the egg, it will become runny again"
-    - "Chemical change — heat caused the egg proteins to form new bonds, creating a new substance with different properties"
+    - "Chemical change — heat made a new substance out of the egg white"
     - "No change — the egg was always white"
   answer: 2
   explanation: "Cooking an egg is a chemical change. The heat breaks apart the protein structures in the egg and causes them to reform in a completely new arrangement. The result — a firm, white, opaque solid — has entirely different properties from the raw egg. You cannot reverse this by cooling the egg."
@@ -56,9 +56,9 @@ Compare raw and cooked versions of the same food side by side: a raw egg vs. a f
 
 Your kitchen is a chemistry lab. Every time someone cooks a meal, chemical changes are happening — and you can spot them using the signs you already learned. Color changes, new smells, texture changes, and irreversibility are all clues that cooking creates new substances, not just warmer versions of the old ones.
 
-Think about **toast**. You put a soft, pale slice of bread in the toaster. Out comes a firm, brown, crispy piece of toast with a completely different smell. What happened? The heat triggered chemical reactions between the sugars and proteins in the bread, creating hundreds of new compounds that give toast its brown color and distinctive flavor. This reaction has a name — the **Maillard reaction** — and it is responsible for the brown, tasty crust on bread, the sear on a steak, and the golden color of French fries.
+Think about **toast**. A grown-up puts a soft, pale slice of bread in the toaster. Out comes a firm, brown, crispy piece of toast with a completely different smell. What happened? The heat triggered chemical reactions between the sugars and proteins in the bread, creating hundreds of new compounds that give toast its brown color and distinctive flavor. This reaction has a name — the **Maillard reaction** — and it is responsible for the brown, tasty crust on bread, the sear on a steak, and the golden color of French fries.
 
-**Eggs** are another dramatic example. A raw egg white is clear, slimy, and liquid. Heat it in a pan and it transforms into a firm, white, opaque solid. This happens because the long, tangled protein molecules in the egg unwind and bond together in a completely new structure. The result is a substance with entirely different properties. Cool it down and it stays solid — the change cannot be reversed. That is the hallmark of a chemical change.
+**Eggs** are another dramatic example. A raw egg white is clear, slimy, and liquid. Heated in a pan, it transforms into a firm, white, opaque solid. This happens because the long, tangled protein molecules in the egg unwind and bond together in a completely new structure. The result is a substance with entirely different properties. Cool it down and it stays solid — the change cannot be reversed. That is the hallmark of a chemical change.
 
 **Baking** is full of chemistry too. When you bake a cake, the baking powder produces carbon dioxide gas (those are the bubbles that make the cake fluffy), the egg proteins solidify to give the cake structure, and the sugars react to create browning and flavor. Raw cake batter and a finished cake are completely different substances — you could never turn a slice of cake back into a bowl of batter.
 

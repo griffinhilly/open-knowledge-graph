@@ -23,7 +23,7 @@ status: validated
 A thermal insulator is a material that slows down the transfer of heat. Materials like wool, foam, fiberglass, and trapped air are excellent insulators. They keep warm things warm and cool things cool by reducing how much heat moves in or out. That is why a thermos keeps your soup hot, a winter coat keeps your body warm, and a cooler keeps your drinks cold — they all use insulating materials.
 
 ## How It's Best Learned
-Wrap identical cups of hot water in different materials (foil, cloth, newspaper, bubble wrap, nothing) and measure the temperature every few minutes. The cup that stays warmest has the best insulator. Discuss how winter clothing, house insulation, and coolers all use the same principle.
+A grown-up fills identical plastic cups with warm tap water, not hot, and puts a lid on each. (Or use ice cubes in the cups and see which lasts longest.) Children wrap the cups in foil, cloth, newspaper, bubble wrap or nothing, and read the thermometer (not a mercury one) every few minutes. The cup that stays warmest has the best insulator. Discuss how winter clothing, house insulation, and coolers all use the same principle.
 
 ## Common Misconceptions
 - Insulators add heat. (Insulators do not create heat; they just slow down its escape. A winter coat keeps you warm by trapping the heat your body already makes.)

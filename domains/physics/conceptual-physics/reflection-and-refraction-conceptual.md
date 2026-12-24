@@ -26,7 +26,7 @@ status: validated
 When a wave hits a boundary between two materials, two things can happen: reflection (the wave bounces back) and refraction (the wave passes through but changes direction). The law of reflection says the angle of incidence equals the angle of reflection. Refraction occurs because waves change speed when entering a new medium — the change in speed causes the wave to bend. Both phenomena apply to light, sound, and water waves.
 
 ## How It's Best Learned
-Shine a flashlight at a mirror at various angles and trace the incoming and reflected beams. Place a pencil in a glass of water and observe how it appears bent at the surface. Use a laser pointer and a semicircular glass block to measure reflection and refraction angles directly.
+Shine a flashlight at a mirror at various angles, never into anybody's eyes, and trace the incoming and reflected beams. Place a pencil in a glass of water and observe how it appears bent at the surface. Use a flashlight with a slit card, lying on paper, and a semicircular clear plastic block to trace and measure both angles. Use no laser, also no laser pointer or laser toy: the beam can harm an eye for good, also when it bounces off something shiny.
 
 ## Common Misconceptions
 - Light always travels in perfectly straight lines. (Light bends when it passes from one medium to another, like from air to water. It travels in straight lines only within a single uniform medium.)

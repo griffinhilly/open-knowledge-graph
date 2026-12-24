@@ -24,7 +24,7 @@ status: validated
 Optical fibers guide light over long distances through total internal reflection at the core-cladding interface. A step-index fiber has a sharp index discontinuity; a graded-index fiber has continuously varying refractive index. Single-mode fibers support only one propagation mode and maintain coherence over long distances, while multimode fibers support many modes and are used for shorter distances. Fiber optics form the backbone of modern telecommunications.
 
 ## How It's Best Learned
-Work out which rays a fiber accepts. With core n = 1.48 and cladding n = 1.46, the critical angle is arcsin(1.46/1.48) ≈ 80.6°, so guided rays stay within about 9.4° of the axis. Snell's law at the end face then gives an acceptance half-angle in air of about 14°, matching √(1.48² − 1.46²) ≈ 0.24. A laser aimed down a water stream shows the same trapping.
+Work out which rays a fiber accepts. With core n = 1.48 and cladding n = 1.46, the critical angle is arcsin(1.46/1.48) ≈ 80.6°, so guided rays stay within about 9.4° of the axis. Snell's law at the end face then gives an acceptance half-angle in air of about 14°, matching √(1.48² − 1.46²) ≈ 0.24. A video of light trapped in a stream of water shows the same trapping. Do not build it with a laser: light breaks out of the moving water in every direction, and the floor gets wet.
 
 ## Common Misconceptions
 - The cladding is a protective coating. (Its lower refractive index is what makes total internal reflection happen; the outer plastic jacket does the protecting.)

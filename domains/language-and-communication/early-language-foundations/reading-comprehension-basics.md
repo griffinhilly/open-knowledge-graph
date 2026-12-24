@@ -27,59 +27,73 @@ status: validated
 Reading comprehension is the ability to understand, interpret, and draw meaning from written text. At its most basic level, it involves identifying the main idea of a passage, recalling key details, making simple predictions, and connecting what is read to prior knowledge. Comprehension is the ultimate goal of reading -- decoding and fluency are means to this end. It requires both the ability to read the words and the background knowledge and vocabulary to make sense of them.
 
 ## How It's Best Learned
-Teach active reading strategies: visualizing (making mental pictures), questioning (asking "I wonder why..."), summarizing (retelling the main points), and connecting ("This reminds me of..."). Use graphic organizers to map story elements (character, setting, problem, solution). Start with short, engaging texts and gradually increase length and complexity. Think-alouds -- where the teacher models their own comprehension process -- make invisible thinking visible.
+1. Choose one page about something real.
+2. Before you read, ask yourself what you know about it already. Tell somebody.
+3. Read the page.
+4. Cover it. Say in one word what it is about. This is the topic.
+5. Say in one sentence what it tells about the topic. This is the main idea.
+6. Look again and find two details that show it.
+
+For example: "Old newspapers become egg boxes. Old boxes become new ones." The topic is paper. The main idea is that old paper can become new things.
+
+If the page says something you did not expect, put a finger on the words and check. Take your time. Speed does not show how well you understand.
+
+If you are stuck, read one sentence, say it in your own words, then go to the next. If you are still stuck, talk with somebody about the subject or look at pictures of it. Then read again.
 
 ## Common Misconceptions
-- That comprehension is an all-or-nothing skill -- it exists on a spectrum, and a child may comprehend literal details without grasping inferences or themes.
-- That rereading is a sign of weakness -- rereading for understanding is a sophisticated comprehension strategy that skilled readers use deliberately.
+- You may think, "I read all the words, so I understood." You find out by saying it in your own words.
+- You may think the main idea is always the first sentence. Sometimes it is. The main idea is what all the sentences show together.
+- You may think "dogs" is a main idea. Dogs is the topic, so ask what is said about them.
+- You may think that reading again makes you a weak reader. Good readers do it often.
+- You may think you either understand a text or you do not. You can understand a part of it, so find the place where it gets hard.
 
 ## Questions
 
 ```yaml
-- question: "A student reads a passage about the water cycle aloud perfectly, with no errors or hesitations. When asked 'What is the main message the author wants you to understand?' she cannot answer. What does this reveal?"
+- question: "Lea reads a page about water aloud with no mistake. Then she cannot say what it was about. What does that show?"
   type: multiple-choice
   options:
-    - "She needs more phonics practice to improve her decoding"
-    - "She has strong decoding but may lack the background knowledge or vocabulary needed for comprehension"
-    - "Reading fluency and reading comprehension are the same skill, so this situation is impossible"
-    - "She is not trying hard enough"
+    - "She has to practice the letters again."
+    - "She read it, but did not understand it yet."
+    - "She did not try."
+    - "It cannot happen, since she read each single word right."
   answer: 1
-  explanation: "According to the Simple View of Reading, comprehension = decoding × language comprehension. This student has demonstrated strong decoding. The comprehension gap points to the second factor — language comprehension, including vocabulary and background knowledge — as the likely limitation. Option C reflects the most common misconception: fluency and comprehension are distinct skills, and a student can have one without the other."
+  explanation: "You can say words right and still not know what the text tells. Talking about the subject, learning the new words and reading it again can help."
 
-- question: "A passage begins: 'Have you ever wondered why dogs are called man's best friend?' The main idea of this passage is most likely..."
+- question: "A text says: Dogs guard sheep. Dogs find people in the snow. Dogs lead people who cannot see. What is its main idea?"
   type: multiple-choice
   options:
-    - "Dogs — because that is the topic the passage is about"
-    - "The opening question itself — because main ideas always appear in the first sentence"
-    - "The author's most important claim about dogs, developed across the whole passage"
-    - "Whatever the longest paragraph is about — since length signals importance"
+    - "Dogs."
+    - "Dogs guard sheep."
+    - "Dogs can do many jobs."
+    - "Dogs are nicer than all other animals, and everybody should have one."
   answer: 2
-  explanation: "The topic (what a passage is about) is not the same as the main idea (the most important claim the author makes about that topic). The opening question is an attention-getter, not a summary. The main idea emerges from the whole passage. Option A confuses topic with main idea; option B reflects the misconception that main ideas always appear first."
+  explanation: "Dogs is the topic. Guarding sheep is one detail. Many jobs is what all three sentences show together. The text does not say that dogs are nicer than other animals."
 
-- question: "A student who reads actively — predicting, asking questions, and connecting to prior knowledge — is more likely to comprehend a text deeply than one who reads passively."
+- question: "It can help to talk about a subject before you read about it."
   type: true-false
   answer: true
-  explanation: "Comprehension is active construction of a mental model, not passive reception. Strategies like predicting, questioning, and connecting prompt the model-building process that skilled readers do automatically. Passive reading means the mind is not integrating new information with existing knowledge, limiting how much meaning is actually constructed."
+  explanation: "When you know something about it, the words find a place in your mind. In a study, students who knew baseball understood a text about a game better than those who did not."
 
 - question: "A student who fully comprehends a text is one who can recall nearly every detail they read."
   type: true-false
   answer: false
   explanation: "Comprehension is about constructing coherent understanding of the main ideas and their relationships — not perfect recall of every detail. A skilled reader might not remember specific details but understands the overall argument and structure. Comprehension includes inference, main-idea identification, and making connections — tasks very different from rote recall."
 
-- question: "Why is it possible for a student to decode every word in a passage correctly and still not understand it?"
+- question: "How can somebody read every word right and still not understand the text?"
   type: short-answer
-  answer: "Because decoding (translating print to sound) and language comprehension (understanding what the words mean) are separate abilities. A student can accurately read aloud words they don't understand — for example, reading a passage about an unfamiliar topic correctly but without the background knowledge or vocabulary to grasp its meaning. Both skills are necessary for comprehension."
-  explanation: "This is the central insight of the Simple View of Reading. Treating comprehension as automatically following from fluency leads teachers and students to overlook vocabulary and knowledge gaps. A student reading about the Ottoman Empire fluently but comprehending almost nothing is a perfect example: the decoding engine is running, but the meaning-building engine has nothing to grip."
+  answer: "They may not know what some words mean, or know little about the subject. They can say the words, but no picture comes with them."
+  explanation: "A good answer keeps saying the words apart from knowing what they mean."
 ```
 
 ## Explainer
 
-You already know from reading fluency that decoding — translating printed letters into sounds and words — is a necessary foundation for reading. But fluent decoding is not the same as understanding. Reading comprehension is the goal that decoding serves. Think of it this way: a child who can read every word in a passage about the water cycle aloud without errors has decoded successfully. Whether they understand what they read is a separate question entirely. Comprehension is where reading becomes *thinking*.
+Reading has two parts. You turn letters into words, and you understand what the words tell you. You can do the first without the second. Read this: "The blick fell into the sarn." You can read it aloud and even say where the blick fell, but nobody knows what a blick is.
 
-The most useful model for understanding this is the **Simple View of Reading**: comprehension = decoding × language comprehension. Both factors are necessary, and a weakness in either limits the product. A child who decodes poorly cannot comprehend even texts whose content is within their intellectual grasp. A child who decodes fluently but lacks background knowledge or vocabulary will decode the words accurately and still not understand what they mean. This is why a student can read a passage about the Ottoman Empire fluently and still comprehend almost nothing — the words are decoded, but the concepts behind them are opaque. Reading comprehension instruction must therefore build both fluency *and* the background knowledge and vocabulary that make decoded text meaningful.
+The **topic** is what a text is about, in a word or two. The **main idea** is what the text says about it, all in all. **Details** show it. Read this: "Stone walls need no paint. They do not rot. Some stand for hundreds of years." The topic is stone walls. The main idea is that they last a long time. The paint is a detail. The main idea may stand in the first sentence, later or nowhere. If it is nowhere, you say it yourself.
 
-**Identifying the main idea** is the foundational comprehension skill — but it is harder than it appears. A main idea is not simply the topic (what the passage is about) or the first sentence (which may be an attention-getter rather than a summary). The main idea is the most important claim the author is making about the topic. Teaching children to distinguish topic from main idea, and main idea from supporting details, builds the hierarchical text structure awareness that underlies all higher-level comprehension. A graphic organizer that places the main idea in a box at the top, with supporting details in branches below, is not just a cute visual — it is training children to see texts as structured arguments rather than lists of sentences.
+What you know helps. Take these lines: "On a windy day it may turn against you. Shake it before you go in." With the title "The Umbrella," they make sense. So talk about a subject before you read about it.
 
-**Making predictions** while reading is both a comprehension strategy and evidence that comprehension is happening. When a reader predicts what will happen next — based on what they know about the genre, the characters, or the pattern of events so far — they are actively constructing a mental model of the text and monitoring whether new information fits it. A prediction that turns out to be wrong is not a failure; it is a signal that something unexpected happened, which is precisely the moment when comprehension deepens. Teaching children to stop before turning the page and ask "What do I think will happen next? Why?" trains this prediction habit explicitly. It also makes rereading natural: when a prediction fails, the motivated reader goes back to find where their model went wrong.
+What you know can also fool you. If a text says that lunch is at ten, it is at ten there, though yours may be at noon.
 
-The deepest insight in early comprehension instruction is that **comprehension is active construction**, not passive reception. Skilled readers do not simply receive a text's meaning — they build a mental model, filling in information the text implies but doesn't state, connecting new information to prior knowledge, adjusting the model when new evidence contradicts earlier inferences. This mental model-building is invisible, which is why think-alouds (where the teacher narrates their own comprehension process while reading) are so powerful: they make the invisible process visible, giving students a model to imitate. The strategies — visualizing, questioning, connecting, summarizing — are not tricks. They are prompts to engage the model-building process that skilled readers do automatically.
+To check yourself, cover the page and say it in your own words. If you cannot, read it again. Good readers do that all the time. Slow readers can understand very well.

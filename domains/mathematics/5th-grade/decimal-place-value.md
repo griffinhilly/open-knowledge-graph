@@ -27,12 +27,25 @@ status: validated
 Decimal place value extends the base-ten system rightward past the ones place: tenths (1/10), hundredths (1/100), thousandths (1/1,000). Each place is one-tenth the value of the place to its left, maintaining the same times-ten/divided-by-ten pattern that governs whole numbers. In 4.739, the 7 represents 7 tenths (0.7), the 3 represents 3 hundredths (0.03), and the 9 represents 9 thousandths (0.009). Mastering decimal place value is essential for all decimal operations, as every algorithm (adding, multiplying, etc.) depends on aligning or tracking place values correctly.
 
 ## How It's Best Learned
-Use place-value charts that extend both left and right of the decimal point to show symmetry around the ones place. Base-ten blocks can be repurposed: let the large cube be 1, the flat be 0.1, the rod be 0.01, the small cube be 0.001. Practice decomposing decimals in expanded form (4.739 = 4 + 0.7 + 0.03 + 0.009). Read decimals using place-value language ("four and seven hundred thirty-nine thousandths").
+You need squared paper and blunt scissors. Sit down to cut. The small pieces are a choking risk for a child under 3 or one who mouths things, so keep them away.
+
+1. Cut a square of 10 by 10, ten strips of 1 by 10 and ten small squares.
+2. The large square is 1. A strip is a tenth, 0.1. A small square is a hundredth, 0.01.
+3. Lay 1.34 with 1 square, 3 strips and 4 small squares.
+4. Lay 0.4 and 0.35 side by side. 4 strips are more than 3 strips and 5 small squares.
+5. Lay 0.3. In your head, change each strip into ten small squares. That makes 30 hundredths, so 0.3 and 0.30 are equal.
+6. Lay 0.03 with 3 small squares and no strip. A zero right after the point matters.
+7. Compare 3.27 and 3.5 place by place. The ones are equal, then it is 2 tenths against 5 tenths.
+8. Say 4.07 without the word point: four and seven hundredths.
+
+If you are stuck, write the names of the places above the digits: ones, tenths, hundredths, thousandths.
 
 ## Common Misconceptions
-- Thinking there is a "oneths" place (by analogy with tens/tenths, hundreds/hundredths).
-- Treating digits after the decimal point as a separate whole number (reading 3.27 as "three point twenty-seven" and thinking 3.27 > 3.5 because 27 > 5).
-- Not understanding that 0.30 and 0.3 are equal.
+- You may think that the longer number is larger, so 0.35 is more than 0.4. Write 0.40 and compare.
+- You may think that the shorter number is larger, so 0.6 is more than 0.65, since tenths are larger than hundredths. The tenths are equal here, and 0.65 has 5 hundredths more.
+- You may think that 0.30 is ten times 0.3. Remember that 3 tenths are 30 hundredths.
+- You may look for a place called oneths. The first place after the point is the tenths. The middle is the ones place, not the point.
+- You may mix up hundreds and hundredths. Listen for the end of the word.
 
 ## Questions
 
@@ -56,10 +69,14 @@ Use place-value charts that extend both left and right of the decimal point to s
 
 ## Explainer
 
-You already know that in whole numbers, each position to the left is worth ten times more. Decimal place value simply continues that pattern in the other direction: each position to the right of the decimal point is worth ten times less than the one before it. The ones place is worth 1. One step right gives you tenths (1/10). One more step gives hundredths (1/100). Then thousandths (1/1,000). The pattern is perfectly symmetric — multiply by 10 going left, divide by 10 going right.
+In a number, each place is worth ten times the place to its right. This goes on after the decimal point. 1 is the same as 10 tenths. 1 tenth is 10 hundredths, and 1 hundredth is 10 thousandths.
 
-A useful way to see this: a place-value chart with the decimal point in the middle shows thousands | hundreds | tens | ones | **·** | tenths | hundredths | thousandths. Every column is linked to its neighbors by the same ×10 / ÷10 relationship. The decimal point itself is just a marker showing where whole-number positions end and fractional positions begin — there is no "oneths" place because the ones place is already on the left side of the dot.
+The point only shows where the ones are. The places right of it are **tenths**, **hundredths** and **thousandths**. The names match around the ones place: tens and tenths, hundreds and hundredths. There are no oneths. Look at 4.739. It has 4 ones, 7 tenths, 3 hundredths and 9 thousandths.
 
-When reading a decimal like 4.739, decompose it position by position: 4 ones + 7 tenths + 3 hundredths + 9 thousandths, or 4 + 0.7 + 0.03 + 0.009 = 4.739. This expanded form is your most powerful tool for comparing and operating on decimals. When two decimals have the same whole-number part, compare their tenths digits. If those tie, compare hundredths. You never treat the part after the decimal point as a separate whole number — 0.27 is not "twenty-seven," it is 2 tenths and 7 hundredths.
+You can trade one place for another. 0.4 is 4 tenths, or 40 hundredths. 1.2 is 12 tenths. 1.05 is 105 hundredths.
 
-Trailing zeros after the last significant decimal digit are equal in value to not writing them: 0.3 = 0.30 = 0.300. All three represent 3 tenths. This is different from trailing zeros in whole numbers (30 ≠ 3), which is a common source of confusion. In decimals, the decimal point anchors the positions, so adding zeros to the right doesn't shift anything. However, leading zeros like in 0.030 do matter — the zero in the tenths place means the 3 is in the hundredths position, making 0.030 = 3/100, not 3/10.
+To compare two numbers, start at the left and stop at the first place that differs. Take 0.4 and 0.35. It is 4 tenths against 3 tenths, so 0.4 is more, though 35 looks larger than 4. Now take 0.6 and 0.65. The tenths are equal. Then 0.65 has 5 hundredths more, so 0.65 is more. The number of digits does not tell you which one is larger.
+
+What does a zero do? A zero at the end changes nothing, so 0.3, 0.30 and 0.300 are all equal. A zero that pushes a digit to another place does change the number. In 0.3 the 3 counts tenths. In 0.03 it counts hundredths.
+
+You may say 4.07 as four and seven hundredths. Then everybody can hear which place the 7 stands in. Saying four point zero seven is fine too.

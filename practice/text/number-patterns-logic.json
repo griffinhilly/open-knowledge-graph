@@ -1,0 +1,187 @@
+{
+ "title": "Rules for number patterns",
+ "intro": "Your child is learning that a rule tells how to get from one number to the next, and that it needs a start. A rule must fit every step.",
+ "errors": {
+  "counts-on-by-one": {
+   "means": "Your child may not be looking at the size of the step.",
+   "next": "Write the step between each two numbers."
+  },
+  "goes-the-wrong-way": {
+   "means": "Your child may add where the row takes away, or the other way round.",
+   "next": "Ask, \"Do the numbers grow or shrink here?\""
+  },
+  "miscounts-the-steps": {
+   "means": "Your child may have slipped in counting the steps.",
+   "next": "Write the row up to that number."
+  },
+  "gives-the-step": {
+   "means": "Your child may have stopped halfway.",
+   "next": "Now take that step from the last number."
+  },
+  "adds-the-first-step-again": {
+   "means": "Your child may look at the first two numbers only.",
+   "next": "Test the rule on all the numbers of the row."
+  },
+  "swaps-the-two-moves": {
+   "means": "Your child may think that the order of the moves does not matter.",
+   "next": "Do both ways with the number 3 and compare."
+  },
+  "leaves-out-the-second-move": {
+   "means": "Your child may have lost the second half of the rule.",
+   "next": "Say both moves aloud at every step."
+  },
+  "one-step-too-far": {
+   "means": "Your child may count the start as a step.",
+   "next": "Number the places. The start is place 1."
+  },
+  "one-step-too-few": {
+   "means": "Your child may be counting the steps and not the places.",
+   "next": "Write the three places and put a finger on each."
+  },
+  "forgets-the-start": {
+   "means": "Your child may think of the times table only.",
+   "next": "Take the start away first, then divide by the step."
+  },
+  "says-yes-untested": {
+   "means": "Your child may be guessing from the size of the number.",
+   "next": "Take the start away. Is the rest a full count of steps?"
+  }
+ },
+ "tasks": {
+  "add-take-or-double": {
+   "title": "Find the missing number",
+   "about": "This checks whether your child can find a number in a row that adds, takes away or doubles."
+  },
+  "a-rule-with-two-moves": {
+   "title": "A rule with two moves",
+   "about": "This checks whether your child can follow a rule with two moves in the right order."
+  },
+  "does-it-land-there": {
+   "title": "Is it in the row?",
+   "about": "This checks whether your child can tell if a far number is in a row."
+  },
+  "guess-my-rule": {
+   "title": "Guess my rule",
+   "materials": "Paper and pencil.",
+   "setup": "You know a secret rule for rows of three numbers: {r}. Write one row that fits: {s}.",
+   "say": "Say, \"I have a rule in mind, and this row fits. It may not be the first one you think of. Write other rows of three, and I will say fits or does not fit.\" Your child tests as many as needed, then says the rule. Most people first think of: {g}. The rule: {r}. For example: {n}. Then your child makes up a rule for you.",
+   "watch": [
+    {
+     "see": "Tries a row that should not fit the guess.",
+     "means": "This is a strong test, since only a surprise teaches something new.",
+     "next": "Ask, \"What did you learn from that one?\""
+    },
+    {
+     "see": "Tries only rows that fit the guess, and is sure.",
+     "means": "Most people do this, grown-ups too.",
+     "next": "Say, \"Try one that your rule forbids. What do I say?\""
+    },
+    {
+     "see": "Finds a rule that fits all rows so far but is not yours.",
+     "means": "That is good thinking.",
+     "next": "Write one row on which the two rules disagree."
+    }
+   ]
+  },
+  "jump-ahead": {
+   "title": "Jump ahead",
+   "materials": "Paper and pencil.",
+   "setup": "Write {r}, and so on. The rule is to {d} each time.",
+   "say": "Ask, \"Which number is in the 10th place?\" Answer: {t}. Ask, \"And in the {p} place? Can you get there without writing them all?\" Answer: {a}. Then ask, \"Somebody says {w}. Why does that not work?\"",
+   "watch": [
+    {
+     "see": "Counts the steps, one less than the places.",
+     "means": "Your child may see that the first place needs no step.",
+     "next": "Ask, \"And the 25th?\""
+    },
+    {
+     "see": "Doubles the 10th number.",
+     "means": "This is a very usual shortcut. It counts the start twice.",
+     "next": "Test it on a small case: \"Is the 4th twice the 2nd?\""
+    },
+    {
+     "see": "Writes all twenty.",
+     "means": "This is sure and slow.",
+     "next": "Ask, \"How often did you take the step?\""
+    },
+    {
+     "see": "Takes 20 steps.",
+     "means": "Your child may count the start as a step.",
+     "next": "Ask, \"How many steps lead to the 2nd place?\""
+    }
+   ]
+  },
+  "which-one-wins": {
+   "title": "Which jar wins?",
+   "materials": "Paper and pencil.",
+   "setup": "Write two jars of points. Jar A {a}. Jar B {b}.",
+   "say": "Ask, \"Which jar would you like after five days? After two weeks? Guess first.\" Your child writes both rows, day by day. Ask, \"On which day does B pass A?\" Answer: {k}. That is {w}. Ask, \"What do the gaps do in A, and in B?\"",
+   "watch": [
+    {
+     "see": "Sees that the gaps in B grow.",
+     "means": "Your child may tell adding from doubling.",
+     "next": "Ask, \"Will A ever catch up again?\""
+    },
+    {
+     "see": "Guesses A forever, since it is far ahead.",
+     "means": "Most people do.",
+     "next": "Write four more days."
+    },
+    {
+     "see": "Adds the same to B each day.",
+     "means": "Your child may read doubling as adding the first step.",
+     "next": "Ask, \"Twice how much is it today?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "two.u1": "Which number is in the third place? Tap one. Then tap the check mark.",
+  "two.u1.why": "The second number is 3 × 2 − 1 = 5. The third is 5 × 2 − 1 = 9.",
+  "two.u2": "Which number is in the third place? Tap one. Then tap the check mark.",
+  "two.u2.why": "The second number is 1 × 2 + 3 = 5. The third is 5 × 2 + 3 = 13.",
+  "two.u3": "Which number is in the third place? Tap one. Then tap the check mark.",
+  "two.u3.why": "The second number is 2 × 3 − 2 = 4. The third is 4 × 3 − 2 = 10.",
+  "two.u4": "Which number is in the third place? Tap one. Then tap the check mark.",
+  "two.u4.why": "The second number is 4 × 2 − 3 = 5. The third is 5 × 2 − 3 = 7.",
+  "two.u5": "Which number is in the third place? Tap one. Then tap the check mark.",
+  "two.u5.why": "The second number is 5 × 2 + 1 = 11. The third is 11 × 2 + 1 = 23.",
+  "two.u6": "Which number is in the third place? Tap one. Then tap the check mark.",
+  "two.u6.why": "The second number is 2 × 2 + 4 = 8. The third is 8 × 2 + 4 = 20.",
+  "two.u7": "Which number is in the third place? Tap one. Then tap the check mark.",
+  "two.u7.why": "The second number is 1 × 3 + 1 = 4. The third is 4 × 3 + 1 = 13.",
+  "two.u8": "Which number is in the third place? Tap one. Then tap the check mark.",
+  "two.u8.why": "The second number is 6 × 2 − 4 = 8. The third is 8 × 2 − 4 = 12.",
+  "two.u9": "Which number is in the third place? Tap one. Then tap the check mark.",
+  "two.u9.why": "The second number is 3 × 3 − 4 = 5. The third is 5 × 3 − 4 = 11.",
+  "two.u10": "Which number is in the third place? Tap one. Then tap the check mark.",
+  "two.u10.why": "The second number is 10 × 2 − 5 = 15. The third is 15 × 2 − 5 = 25.",
+  "two.u11": "Which number is in the third place? Tap one. Then tap the check mark.",
+  "two.u11.why": "The second number is 2 × 4 − 3 = 5. The third is 5 × 4 − 3 = 17.",
+  "two.u12": "Which number is in the third place? Tap one. Then tap the check mark.",
+  "two.u12.why": "The second number is 4 × 3 − 5 = 7. The third is 7 × 3 − 5 = 16.",
+  "land": "Does the row land on it? Tap one. Then tap the check mark.",
+  "land.yes": "From the start to the number there is a full count of steps.",
+  "land.no": "The steps jump over the number.",
+  "land.w0": "48 − 3 = 45, and that is 9 steps of 5.",
+  "land.w1": "30 − 2 = 28, and that is 7 steps of 4.",
+  "land.w2": "43 − 1 = 42, and that is 7 steps of 6.",
+  "land.w3": "39 − 4 = 35, and that is 5 steps of 7.",
+  "land.w4": "41 − 5 = 36, and that is 12 steps of 3.",
+  "land.w5": "97 − 7 = 90, and that is 9 steps of 10.",
+  "land.w6": "30 − 6 = 24, and that is 8 steps of 3.",
+  "land.w7": "45 − 10 = 35, and that is 7 steps of 5.",
+  "land.w8": "36 − 8 = 28, and that is 7 steps of 4.",
+  "land.w9": "47 − 5 = 42, and that is 7 steps of 6.",
+  "land.w10": "The row goes to 43 and then to 48, so it jumps over 45.",
+  "land.w11": "The row goes to 30 and then to 34, so it jumps over 32.",
+  "land.w12": "The row goes to 37 and then to 43, so it jumps over 42.",
+  "land.w13": "The row goes to 39 and then to 46, so it jumps over 42.",
+  "land.w14": "The row goes to 44 and then to 47, so it jumps over 45.",
+  "land.w15": "The row goes to 67 and then to 77, so it jumps over 70.",
+  "land.w16": "The row goes to 30 and then to 33, so it jumps over 31.",
+  "land.w17": "The row goes to 45 and then to 50, so it jumps over 48.",
+  "land.w18": "The row goes to 32 and then to 36, so it jumps over 34.",
+  "land.w19": "The row goes to 47 and then to 53, so it jumps over 48."
+ }
+}

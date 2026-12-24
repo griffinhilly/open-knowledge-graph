@@ -1,0 +1,189 @@
+{
+  "title": "Kinds of syllables",
+  "intro": "Your child is learning that the letters in a syllable show which vowel sound to try first.",
+  "errors": {
+    "looks-only-at-the-last-letter": {
+      "means": "Your child may not have looked at what stands with the vowel.",
+      "next": "Find the vowel first, then look at what comes after it."
+    },
+    "takes-y-or-w-for-a-consonant": {
+      "means": "Your child may take ay or ow for a vowel and a consonant. Y and w are consonants at the start of a word, not here.",
+      "next": "Say the word and ask, \"Do you hear a w at the end of snow?\""
+    },
+    "pattern-always-wins": {
+      "means": "Your child may trust the pattern and not check the word.",
+      "next": "Say it both ways and ask, \"Which one is a word you know?\""
+    },
+    "always-short": {
+      "means": "Your child may have learned the short sounds best.",
+      "next": "Say the name of the letter, then the word."
+    },
+    "reads-the-double": {
+      "means": "Your child may read a word like \"bubble\" as if it were like \"table.\"",
+      "next": "Cover -le and what stands right before it. Ask, \"What is left?\""
+    },
+    "overlooks-the-single": {
+      "means": "Your child may not see that the first part is open.",
+      "next": "Cut before the consonant that stands with -le: mo-gle, as in ta-ble."
+    },
+    "wrong-group": {
+      "means": "The groups may not be clear to your child yet, or it was a guess.",
+      "next": "Find the vowel and look at what comes right after it."
+    }
+  },
+  "tasks": {
+    "which-kind-of-syllable": {
+      "title": "Which kind of syllable?",
+      "about": "This checks whether your child can sort one-beat words by the kind of syllable."
+    },
+    "tiger-or-cabin": {
+      "title": "Tiger or cabin?",
+      "about": "This checks whether your child can hear if the first vowel of a longer word says its name."
+    },
+    "made-up-words-with-le": {
+      "title": "Made-up words with -le",
+      "about": "This checks what your child tries first on a new word that ends in -le."
+    },
+    "try-it-two-ways": {
+      "title": "Try it two ways",
+      "materials": "Paper and a pencil.",
+      "setup": "Write only the word, large: {word}",
+      "say": "Your child puts a dot under each vowel. Ask, \"How many beats may it have?\" Your child tries the first vowel with its name, then short. Ask, \"Which one is a word you have heard?\" Show this line: {line} Ask, \"Does it fit?\" One way: {key}. Ask, \"Which did you try first, and why?\" Find another word in a book with one consonant in the middle and do the same.",
+      "watch": [
+        {
+          "see": "Tries both and picks the one that makes sense.",
+          "means": "Your child may be using the pattern as a first try.",
+          "next": "Take a word with three beats."
+        },
+        {
+          "see": "Says only one and stays with it.",
+          "means": "Your child may think that the rule decides.",
+          "next": "Say, \"The rule helps you to start. Your ear and the sentence decide.\""
+        },
+        {
+          "see": "Finds that both sound strange.",
+          "means": "The word may be new.",
+          "next": "Say it, tell what it means, and read the line together."
+        },
+        {
+          "see": "Knew it at once.",
+          "means": "Then there is nothing to work out.",
+          "next": "Let your child choose a harder one for you."
+        }
+      ]
+    },
+    "take-a-long-word-apart": {
+      "title": "Take a long word apart",
+      "materials": "Paper, and blunt scissors, or fold the paper.",
+      "setup": "Write this large, on a long strip: {word}",
+      "say": "Your child looks for known pieces, such as un, re, ful, ing, then for vowels, since each part needs a vowel sound. Your child marks where to cut, then cuts or folds there, reads each part and then the whole word. One way: {cut}. Ask, \"Which vowel became weak when you said it fast?\" About this word: {weak}. The exact cut matters less than the word you read.",
+      "watch": [
+        {
+          "see": "Puts the parts together and hears the word.",
+          "means": "Your child may have a way into long words.",
+          "next": "Choose three long words from a book your child wants to read."
+        },
+        {
+          "see": "Reads the parts well and does not know the word.",
+          "means": "The voice was the same on each part.",
+          "next": "Make one part stronger, then try another."
+        },
+        {
+          "see": "Cuts in another place than printed.",
+          "means": "That is fine if the word comes out right.",
+          "next": "Say both ways."
+        },
+        {
+          "see": "Cuts off single letters.",
+          "means": "Your child may still be going letter by letter.",
+          "next": "Say, \"Each part needs a vowel sound.\""
+        }
+      ],
+      "safety": "Use blunt scissors, sitting down."
+    },
+    "how-do-people-say-it": {
+      "title": "How do people say it?",
+      "materials": "Paper and a pencil.",
+      "setup": "Write down these words: {words}",
+      "say": "Your child says them, then you do. Ask, \"Do you hear an r sound at the end or not?\" In many parts of the United States people say it, and in much of England many do not. Listen to one more speaker, in person or on film. Ask, \"Do they spell it another way?\" No, so the type is about the letters on the page. Ask, \"Which vowel sounds the same in all these words when you say them?\"",
+      "watch": [
+        {
+          "see": "Hears a difference between two speakers.",
+          "means": "Your child listens closely.",
+          "next": "Collect more words that the two of you say differently."
+        },
+        {
+          "see": "Says that one of them is wrong.",
+          "means": "Your child may have heard that at some time.",
+          "next": "Say, \"Both are right. People say it so where they live.\""
+        },
+        {
+          "see": "Hears no difference.",
+          "means": "The two of you may speak alike.",
+          "next": "Listen to somebody from another place."
+        },
+        {
+          "see": "Speaks another language at home.",
+          "means": "Your child may hear more than others do.",
+          "next": "Ask, \"How does r sound there?\""
+        }
+      ]
+    }
+  },
+  "lines": {
+    "kind": "All these words have one beat. Which kind is it? Tap one. Then tap the check mark.",
+    "kind.c": "There is one vowel, and a consonant closes the door behind it.",
+    "kind.o": "There is one vowel, and nothing comes after it.",
+    "kind.t": "Two or more letters stand together for the vowel sound.",
+    "kind.e": "A vowel comes, then one consonant sound, then an e that you do not hear.",
+    "kind.yw": "Here y or w is a part of the vowel team.",
+    "kind.tc": "The word ends in a consonant, but two letters together make the vowel sound.",
+    "name": "Does the first vowel say its own name, as the o in go does? Tap one. Then tap the check mark.",
+    "name.y": "You hear the name of the letter. The first part is open.",
+    "name.n": "You do not hear the name of the letter.",
+    "name.robot": "You hear the name of the first vowel in ro-bot. The first part is open.",
+    "name.tiger": "You hear the name of the first vowel in ti-ger. The first part is open.",
+    "name.paper": "You hear the name of the first vowel in pa-per. The first part is open.",
+    "name.bacon": "You hear the name of the first vowel in ba-con. The first part is open.",
+    "name.spider": "You hear the name of the first vowel in spi-der. The first part is open.",
+    "name.open": "You hear the name of the first vowel in o-pen. The first part is open.",
+    "name.baby": "You hear the name of the first vowel in ba-by. The first part is open.",
+    "name.pilot": "You hear the name of the first vowel in pi-lot. The first part is open.",
+    "name.lady": "You hear the name of the first vowel in la-dy. The first part is open.",
+    "name.motor": "You hear the name of the first vowel in mo-tor. The first part is open.",
+    "name.silent": "You hear the name of the first vowel in si-lent. The first part is open.",
+    "name.cabin": "The first vowel is short in cab-in. That part is closed, though only one consonant stands in the middle.",
+    "name.river": "The first vowel is short in riv-er. That part is closed, though only one consonant stands in the middle.",
+    "name.lemon": "The first vowel is short in lem-on. That part is closed, though only one consonant stands in the middle.",
+    "name.seven": "The first vowel is short in sev-en. That part is closed, though only one consonant stands in the middle.",
+    "name.robin": "The first vowel is short in rob-in. That part is closed, though only one consonant stands in the middle.",
+    "name.planet": "The first vowel is short in plan-et. That part is closed, though only one consonant stands in the middle.",
+    "name.camel": "The first vowel is short in cam-el. That part is closed, though only one consonant stands in the middle.",
+    "name.travel": "The first vowel is short in trav-el. That part is closed, though only one consonant stands in the middle.",
+    "name.finish": "The first vowel is short in fin-ish. That part is closed, though only one consonant stands in the middle.",
+    "name.wagon": "The first vowel is short in wag-on. That part is closed, though only one consonant stands in the middle.",
+    "name.visit": "The first vowel is short in vis-it. That part is closed, though only one consonant stands in the middle.",
+    "name.never": "The first vowel is short in nev-er. That part is closed, though only one consonant stands in the middle.",
+    "le.mogle": "This word is made up. How would you try it first? Tap one. Then tap the check mark.",
+    "le.mogle.why": "Cut it mo-gle. The last part is gle, so the first part ends in its vowel, as in ta-ble.",
+    "le.moggle": "This word is made up. How would you try it first? Tap one. Then tap the check mark.",
+    "le.moggle.why": "Cut it mog-gle. One g closes the first part, as in bub-ble.",
+    "le.zable": "This word is made up. How would you try it first? Tap one. Then tap the check mark.",
+    "le.zable.why": "The word za-ble looks just like ta-ble.",
+    "le.zabble": "This word is made up. How would you try it first? Tap one. Then tap the check mark.",
+    "le.zabble.why": "Cut it zab-ble. One b closes the first part.",
+    "le.fidle": "This word is made up. How would you try it first? Tap one. Then tap the check mark.",
+    "le.fidle.why": "Cut it fi-dle. The first part is open.",
+    "le.gliddle": "This word is made up. How would you try it first? Tap one. Then tap the check mark.",
+    "le.gliddle.why": "Cut it glid-dle. One d closes the first part, as in mid-dle.",
+    "le.nuple": "This word is made up. How would you try it first? Tap one. Then tap the check mark.",
+    "le.nuple.why": "Cut it nu-ple. The first part is open.",
+    "le.nupple": "This word is made up. How would you try it first? Tap one. Then tap the check mark.",
+    "le.nupple.why": "Cut it nup-ple. One p closes the first part, as in ap-ple.",
+    "le.stimple": "This word is made up. How would you try it first? Tap one. Then tap the check mark.",
+    "le.stimple.why": "Cut it stim-ple. The m closes the first part, as in sim-ple.",
+    "le.crodle": "This word is made up. How would you try it first? Tap one. Then tap the check mark.",
+    "le.crodle.why": "Cut it cro-dle. The first part is open, as in cra-dle.",
+    "name.music": "You hear the name of the first vowel in mu-sic. The first part is open."
+  }
+}

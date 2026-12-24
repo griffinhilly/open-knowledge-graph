@@ -1,0 +1,167 @@
+{
+ "title": "Logic puzzles",
+ "intro": "Your child is learning to solve puzzles by crossing out what cannot be. An answer is sure only when no other way fits all the clues.",
+ "errors": {
+  "takes-the-name-in-the-clue": {
+   "means": "Your child may be reading past the word \"not\".",
+   "next": "Cross that box out in the grid."
+  },
+  "stops-after-one-clue": {
+   "means": "Your child may stop too soon.",
+   "next": "Read each clue again with the answer in place."
+  },
+  "takes-the-other-end": {
+   "means": "Your child may have mixed up two words such as \"older\" and \"younger\".",
+   "next": "Write the names on slips, lay them in a row, and say which end is asked for."
+  },
+  "middle-for-end": {
+   "means": "Your child may keep only the last clue in mind.",
+   "next": "Write the names on slips of paper and lay them in a row."
+  },
+  "takes-false-for-true": {
+   "means": "Your child may not have looked at what the clues rule out.",
+   "next": "Put it into the grid and ask, \"Does a clue rule it out?\""
+  },
+  "misses-a-proof": {
+   "means": "Your child may not have joined the clues.",
+   "next": "Draw a grid and cross out what cannot be."
+  },
+  "sure-without-proof": {
+   "means": "Your child may take a good guess for a proof.",
+   "next": "Try to find a second way that fits all the clues."
+  }
+ },
+ "tasks": {
+  "who-has-it": {
+   "title": "Who has it?",
+   "about": "This checks whether your child can use clues to find who has a thing."
+  },
+  "put-them-in-a-row": {
+   "title": "Put them in order",
+   "about": "This checks whether your child can join two clues to put three people in order."
+  },
+  "is-that-sure": {
+   "title": "Is that sure?",
+   "about": "This checks whether your child can tell what must be, what cannot be and what is still open."
+  },
+  "lay-out-the-clues": {
+   "title": "A table for the clues",
+   "materials": "Paper and pencil.",
+   "setup": "Draw a table with {p} down the side and {t} along the top. Each has just one, and no two have the same. Read or write the clues: {c}",
+   "say": "Say, \"Put a cross in every box that cannot be. When only one box is left in a row or column, put a check.\" At each mark ask, \"Which clue tells you that?\" A good first step: {f}. Answer: {a}. At the end read every clue again.",
+   "watch": [
+    {
+     "see": "Crosses out the row and the column after each check.",
+     "means": "Your child has the main idea.",
+     "next": "Ask, \"Which clue did you need first? Which last?\""
+    },
+    {
+     "see": "Guesses, then looks whether it fits.",
+     "means": "One answer that fits may not be the only one.",
+     "next": "Ask, \"Could it be any other way?\""
+    },
+    {
+     "see": "Skips a clue that does not help yet.",
+     "means": "Some clues work only later.",
+     "next": "Put a dot beside it and come back."
+    }
+   ]
+  },
+  "write-the-clues": {
+   "title": "Your child writes the clues",
+   "materials": "Paper and pencil.",
+   "setup": "Your child draws in secret: {p}.",
+   "say": "Say, \"Write clues so that I can find it out. Do not give an answer away. At least two clues must say what is not so.\" You solve it aloud, step by step. If two ways fit, show both and ask for one more clue. Often {k} clues are enough for {n}. Then ask, \"Can you leave one clue out so it still works?\"",
+   "watch": [
+    {
+     "see": "Tests the clues before giving them to you.",
+     "means": "Your child is looking from the side of the solver.",
+     "next": "Ask for a harder one with only \"not\" clues."
+    },
+    {
+     "see": "Two answers fit.",
+     "means": "This happens to puzzle makers too.",
+     "next": "Show both, and let your child find the clue that decides."
+    },
+    {
+     "see": "The clues shut each other out.",
+     "means": "One of them is a slip.",
+     "next": "Read them with the secret drawing beside them."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "who.z1": "Who has the fish? Tap one. Then tap the check mark.",
+  "who.z1.why": "Cross out what cannot be. What stays is Ana with the fish, Ben with the cat, Cal with the dog.",
+  "who.z2": "Who has the flute? Tap one. Then tap the check mark.",
+  "who.z2.why": "Cross out what cannot be. What stays is Dee with the drum, Eli with the flute, Fay with the harp.",
+  "who.z3": "Who has the blue hat? Tap one. Then tap the check mark.",
+  "who.z3.why": "Cross out what cannot be. What stays is Gus with the green hat, Hal with the red hat, Ivy with the blue hat.",
+  "who.z4": "Who has the plum? Tap one. Then tap the check mark.",
+  "who.z4.why": "Cross out what cannot be. What stays is Jo with the plum, Kim with the pear, Lee with the apple.",
+  "who.z5": "Who has the drum? Tap one. Then tap the check mark.",
+  "who.z5.why": "Cross out what cannot be. What stays is Ana with the harp, Ben with the flute, Cal with the drum.",
+  "who.z6": "Who has the red hat? Tap one. Then tap the check mark.",
+  "who.z6.why": "Cross out what cannot be. What stays is Dee with the green hat, Eli with the red hat, Fay with the blue hat.",
+  "who.z7": "Who has the apple? Tap one. Then tap the check mark.",
+  "who.z7.why": "Cross out what cannot be. What stays is Gus with the plum, Hal with the pear, Ivy with the apple.",
+  "who.z8": "Who has the dog? Tap one. Then tap the check mark.",
+  "who.z8.why": "Cross out what cannot be. What stays is Jo with the fish, Kim with the cat, Lee with the dog.",
+  "who.z9": "Who has the red hat? Tap one. Then tap the check mark.",
+  "who.z9.why": "Cross out what cannot be. What stays is Ana with the blue hat, Ben with the red hat, Cal with the green hat.",
+  "who.z10": "Who has the plum? Tap one. Then tap the check mark.",
+  "who.z10.why": "Cross out what cannot be. What stays is Dee with the pear, Eli with the apple, Fay with the plum.",
+  "who.z11": "Who has the cat? Tap one. Then tap the check mark.",
+  "who.z11.why": "Cross out what cannot be. What stays is Gus with the cat, Hal with the fish, Ivy with the dog.",
+  "who.z12": "Who has the drum? Tap one. Then tap the check mark.",
+  "who.z12.why": "Cross out what cannot be. What stays is Jo with the flute, Kim with the drum, Lee with the harp.",
+  "line.o1": "Who is the oldest? Tap one. Then tap the check mark.",
+  "line.o1.why": "From oldest to youngest: Ben, Ana, Cal.",
+  "line.o2": "Who has the shortest rope? Tap one. Then tap the check mark.",
+  "line.o2.why": "From the longest rope to the shortest: Fay, Dee, Eli.",
+  "line.o3": "Who comes in second? Tap one. Then tap the check mark.",
+  "line.o3.why": "From fastest to slowest: Ivy, Gus, Hal.",
+  "line.o4": "Who is the oldest? Tap one. Then tap the check mark.",
+  "line.o4.why": "From oldest to youngest: Jo, Lee, Kim.",
+  "line.o5": "Who has the lightest bag? Tap one. Then tap the check mark.",
+  "line.o5.why": "From the heaviest bag to the lightest: Ben, Ana, Cal.",
+  "line.o6": "Who comes in second? Tap one. Then tap the check mark.",
+  "line.o6.why": "From fastest to slowest: Eli, Fay, Dee.",
+  "line.o7": "Who is the oldest? Tap one. Then tap the check mark.",
+  "line.o7.why": "From oldest to youngest: Hal, Gus, Ivy.",
+  "line.o8": "Who has the shortest tower? Tap one. Then tap the check mark.",
+  "line.o8.why": "From the tallest tower to the shortest: Jo, Lee, Kim.",
+  "line.o9": "Who is the fastest? Tap one. Then tap the check mark.",
+  "line.o9.why": "From fastest to slowest: Cal, Ana, Ben.",
+  "line.o10": "Who is the youngest? Tap one. Then tap the check mark.",
+  "line.o10.why": "From oldest to youngest: Dee, Fay, Eli.",
+  "line.o11": "Who comes in second? Tap one. Then tap the check mark.",
+  "line.o11.why": "From fastest to slowest: Lee, Kim, Jo.",
+  "must": "Three people have one thing each, all different. Is the last sentence sure? Tap one. Then tap the check mark.",
+  "must.yes": "It must be so, because no other way fits the clues.",
+  "must.no": "It cannot be, because a clue rules it out.",
+  "must.open": "It is still open, because more than one way fits the clues.",
+  "must.w0": "Both ways fit the clues: Ana with the dog, and Ana with the fish.",
+  "must.w1": "Nothing else is left. In every way that fits, Dee has the drum.",
+  "must.w2": "The red hat belongs to Hal.",
+  "must.w3": "Nothing else is left. In every way that fits, Lee has the apple.",
+  "must.w4": "Both ways fit the clues: Cal with the drum, and Cal with the harp.",
+  "must.w5": "The green hat belongs to Dee.",
+  "must.w6": "Nothing else is left. In every way that fits, Ivy has the apple.",
+  "must.w7": "Both ways fit the clues: Jo with the fish, and Jo with the cat.",
+  "must.w8": "Nothing else is left. In every way that fits, Ana has the blue hat.",
+  "must.w9": "Eli has the apple, and each person has just one thing.",
+  "must.w10": "Nothing else is left. In every way that fits, Ivy has the dog.",
+  "must.w11": "Both ways fit the clues: Kim with the flute, and Kim with the harp.",
+  "must.w12": "The pear belongs to Ana.",
+  "must.w13": "Both ways fit the clues: Dee with the dog, and Dee with the fish.",
+  "must.w14": "Nothing else is left. In every way that fits, Ivy has the drum.",
+  "must.w15": "The green hat belongs to Kim.",
+  "must.w16": "The cat belongs to Ana.",
+  "must.w17": "Fay has the drum, since Dee and Eli do not. So Fay does not have the harp.",
+  "must.w18": "Both ways fit the clues: Ivy with the dog, and Ivy with the cat.",
+  "must.w19": "Both ways fit the clues: Lee with the pear, and Lee with the plum.",
+  "must.w20": "Nothing else is left. In every way that fits, Fay has the red hat."
+ }
+}

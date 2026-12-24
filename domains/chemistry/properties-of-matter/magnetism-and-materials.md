@@ -16,10 +16,10 @@ status: validated
 # Magnetism: Which Materials Are Magnetic?
 
 ## Core Idea
-Only certain materials are attracted to magnets. Iron, nickel, and cobalt are the three common magnetic metals — a magnet will pull them toward it. Most other materials, including wood, plastic, glass, copper, and aluminum, are not magnetic at all. You can test any object with a magnet to find out. Steel is magnetic because it contains iron. Knowing which materials are magnetic is useful for sorting, building, and understanding how everyday devices like refrigerator magnets and compasses work.
+Only certain materials are attracted to magnets. Iron, nickel, and cobalt are the three common magnetic metals — a magnet will pull them toward it. Most other materials, including wood, plastic, glass, copper, and aluminum, are not magnetic at all. You can test many everyday objects with a magnet to find out. Steel is magnetic because it contains iron. Knowing which materials are magnetic is useful for sorting, building, and understanding how everyday devices like refrigerator magnets and compasses work.
 
 ## How It's Best Learned
-Give each student a magnet and a tray of objects: paper clips, coins (some magnetic, some not), aluminum foil, a wooden block, a plastic spoon, a steel washer, a copper wire, and a rubber band. Have them predict which ones will be attracted to the magnet, then test and record results. Discuss patterns — most magnetic items contain iron.
+A grown-up hands out, and counts back, one big bar or horseshoe magnet per pair, bigger than a child's mouth; never use small, strong, round or loose magnets. If a magnet is swallowed, or maybe swallowed, go to the emergency room at once; do not wait for signs. If anything else from the tray is swallowed, call a doctor at once. Small objects are a choking risk for a child under 3 or one who mouths things. Keep magnets away from phones, cards and pacemakers. Give each pair a tray of objects: paper clips, coins (some magnetic, some not), aluminum foil, a wooden block, a plastic spoon, a steel washer, a copper wire, and a rubber band. Have them predict which ones will be attracted to the magnet, then test and record results. Discuss patterns — most magnetic items contain iron.
 
 ## Common Misconceptions
 - Thinking all metals are magnetic (copper, aluminum, gold, and silver are not).
@@ -57,7 +57,7 @@ Pick up a magnet and hold it near a paper clip. The paper clip jumps up and clin
 
 The three common **magnetic metals** are **iron**, **nickel**, and **cobalt**. If an object contains one of these metals, a magnet will attract it. Steel paper clips are magnetic because steel is an alloy that contains iron. The door of your refrigerator is magnetic for the same reason — it is made of steel. Nickel coins (real nickel ones, not just coins named "nickel") are magnetic because they contain the metal nickel.
 
-Here is the surprise that trips up many people: **most metals are not magnetic**. Copper, aluminum, gold, silver, tin, and lead are all metals, but a magnet does not attract any of them. You can hold the strongest magnet in the world next to a copper pipe and nothing will happen. Being shiny and metallic does not make something magnetic. Only those three specific metals — iron, nickel, and cobalt — respond to magnets.
+Here is the surprise that trips up many people: **most metals are not magnetic**. Copper, aluminum, gold, silver, tin, and lead are all metals, but a magnet does not attract any of them. Even a very strong magnet does not stick to a copper pipe. Being shiny and metallic does not make something magnetic. Only those three specific metals — iron, nickel, and cobalt — respond to magnets.
 
 Non-metal materials are never magnetic. Wood, plastic, glass, rubber, paper, and fabric all ignore magnets completely. This makes the magnet test a useful tool for identifying what something is made of. If a mystery object sticks to a magnet, you know it contains iron, nickel, or cobalt. If it does not, you have ruled those out.
 

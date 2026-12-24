@@ -30,7 +30,7 @@ status: validated
 A biological community is the assemblage of populations of different species inhabiting the same area and interacting with each other. Community structure is described by species richness (number of species), evenness (relative abundances), and diversity indices like Shannon-Wiener H'. Communities are shaped by local environmental conditions (habitat filtering) and species interactions (competition, predation, mutualism). The debate between 'equilibrium' (communities as stable assemblages) and 'non-equilibrium' (stochastic, individualistic) views continues to drive ecological research.
 
 ## How It's Best Learned
-Sample a simple community (e.g., a forest plot or tide pool) and calculate species diversity indices. Compare communities across a disturbance gradient. Distinguish between alpha diversity (within a site), beta diversity (turnover between sites), and gamma diversity (regional).
+Count species in a square of lawn, a flower bed or a forest plot beside a path, or use a published data set, and calculate species diversity indices. Look at the plants but do not touch or pull them (poison ivy), wear long trousers, and check for ticks afterward. Go to a tide pool only with an experienced leader at falling tide, get back to land before the tide turns, never turn your back on the waves, and touch no animals. Compare communities across a disturbance gradient. Distinguish between alpha diversity (within a site), beta diversity (turnover between sites), and gamma diversity (regional).
 
 ## Common Misconceptions
 - A species-rich community is not always more stable — the diversity-stability relationship is context-dependent.

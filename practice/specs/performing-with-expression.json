@@ -1,0 +1,539 @@
+{
+ "topic": "performing-with-expression",
+ "understand": {
+  "what": "the notes tell what to sing or play; expression is how you do it",
+  "four": "four things you can change: how loud | how fast | how the sounds hang together, smooth or short | where you breathe or wait",
+  "diff": "a change is heard because something else stays different: if all is soft, soft is nothing special",
+  "small": "a small change in the right place can do more than a big one",
+  "many": "there is not one right way; the next person may do it otherwise",
+  "body": "face and body may show something, too; they need not; some people show little and feel much",
+  "marks": "composers often write marks, such as p for soft and f for loud; between them the player still has choices"
+ },
+ "can": {
+  "which": {
+   "claim": "recognize",
+   "does": "says which of the four things was changed"
+  },
+  "serve": {
+   "claim": "recognize",
+   "does": "finds a change that does what somebody wants"
+  },
+  "plan": {
+   "claim": "produce",
+   "does": "plans one line and sings or plays it so"
+  },
+  "hear": {
+   "claim": "explain",
+   "does": "tells what another person changed"
+  },
+  "small": {
+   "claim": "transfer",
+   "does": "compares a small change with a big one"
+  }
+ },
+ "errors": {
+  "mixes-loud-and-fast": {
+   "looks": "takes louder for faster, or the other way around",
+   "suggests": "the two often come together",
+   "next": "say it softly and fast: which one has changed?"
+  },
+  "mixes-smooth-and-slow": {
+   "looks": "takes smooth for slow, or short for fast",
+   "suggests": "both feel alike in the body",
+   "next": "sing three short notes with long gaps: short, but not fast"
+  },
+  "mixes-breath-and-touch": {
+   "looks": "takes a breath between groups for short notes",
+   "suggests": "in both there is a gap",
+   "next": "ask: a gap after every note, or only here?"
+  },
+  "does-it-all-the-time": {
+   "looks": "makes the whole piece like that",
+   "suggests": "may think that more of it helps",
+   "next": "ask: and what is it different from?"
+  },
+  "changes-the-notes": {
+   "looks": "changes tune or words",
+   "suggests": "that is also a way to make it new",
+   "next": "ask: is it still the same song?"
+  },
+  "takes-the-opposite": {
+   "looks": "picks a change that works against the wish",
+   "suggests": "may be a guess",
+   "next": "try both and listen"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "the groups may not be clear yet, or it is a guess",
+   "next": "ask: louder, faster, shorter, or a breath?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-has-been-changed",
+   "can": "which",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "ask": "chg",
+    "groups": {
+     "l": "how loud",
+     "f": "how fast",
+     "t": "smooth or short notes",
+     "b": "where to breathe or wait"
+    },
+    "items": [
+     {
+      "t": "The last line is hardly more than a whisper.",
+      "g": "l",
+      "e": {
+       "f": "mixes-loud-and-fast"
+      }
+     },
+     {
+      "t": "Each verse gets a bit stronger than the one before.",
+      "g": "l",
+      "e": {
+       "f": "mixes-loud-and-fast"
+      }
+     },
+     {
+      "t": "She starts so that only the first row can hear her.",
+      "g": "l",
+      "e": {
+       "f": "mixes-loud-and-fast"
+      }
+     },
+     {
+      "t": "One word is as strong as a drum, the others are soft.",
+      "g": "l",
+      "e": {
+       "t": "mixes-breath-and-touch"
+      }
+     },
+     {
+      "t": "The echo comes back very softly.",
+      "g": "l",
+      "e": {
+       "f": "mixes-loud-and-fast"
+      }
+     },
+     {
+      "t": "The page says f here and p there.",
+      "g": "l",
+      "e": {
+       "f": "mixes-loud-and-fast"
+      }
+     },
+     {
+      "t": "The beat gets quicker toward the end.",
+      "g": "f",
+      "e": {
+       "l": "mixes-loud-and-fast"
+      }
+     },
+     {
+      "t": "He takes the whole song at walking pace.",
+      "g": "f",
+      "e": {
+       "t": "mixes-smooth-and-slow"
+      }
+     },
+     {
+      "t": "The middle part is slower than the rest.",
+      "g": "f",
+      "e": {
+       "t": "mixes-smooth-and-slow"
+      }
+     },
+     {
+      "t": "The dancers now have to run.",
+      "g": "f",
+      "e": {
+       "l": "mixes-loud-and-fast"
+      }
+     },
+     {
+      "t": "The beats come farther and farther apart.",
+      "g": "f",
+      "e": {
+       "t": "mixes-smooth-and-slow"
+      }
+     },
+     {
+      "t": "She counts 90 beats in a minute, not 60.",
+      "g": "f",
+      "e": {
+       "l": "mixes-loud-and-fast"
+      }
+     },
+     {
+      "t": "Each note is like a single drop of water.",
+      "g": "t",
+      "e": {
+       "f": "mixes-smooth-and-slow"
+      }
+     },
+     {
+      "t": "One note flows into the next with no gap.",
+      "g": "t",
+      "e": {
+       "f": "mixes-smooth-and-slow"
+      }
+     },
+     {
+      "t": "The notes hop, though the beat stays the same.",
+      "g": "t",
+      "e": {
+       "f": "mixes-smooth-and-slow"
+      }
+     },
+     {
+      "t": "He sings it as if on one long thread.",
+      "g": "t",
+      "e": {
+       "b": "mixes-breath-and-touch"
+      }
+     },
+     {
+      "t": "The left hand glides, the right hand plucks.",
+      "g": "t",
+      "e": {
+       "f": "mixes-smooth-and-slow"
+      }
+     },
+     {
+      "t": "Now there is a tiny gap after every note.",
+      "g": "t",
+      "e": {
+       "b": "mixes-breath-and-touch"
+      }
+     },
+     {
+      "t": "She fills her lungs after the word “home”.",
+      "g": "b",
+      "e": {
+       "t": "mixes-breath-and-touch"
+      }
+     },
+     {
+      "t": "He sings two lines before he takes a breath.",
+      "g": "b",
+      "e": {
+       "t": "mixes-breath-and-touch"
+      }
+     },
+     {
+      "t": "Just before the last word they all hold still.",
+      "g": "b",
+      "e": {
+       "f": "mixes-smooth-and-slow"
+      }
+     },
+     {
+      "t": "The flute player marks where to take in air.",
+      "g": "b",
+      "e": {
+       "t": "mixes-breath-and-touch"
+      }
+     },
+     {
+      "t": "There is a stop between the question and the answer.",
+      "g": "b",
+      "e": {
+       "t": "mixes-breath-and-touch"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-would-do-it",
+   "can": "serve",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 8,
+   "params": {
+    "ask": "serve",
+    "items": [
+     {
+      "id": "s1",
+      "show": "Ana wants the last line to sound far away. The song is strong until then.",
+      "a": "sing just that line softly",
+      "no": {
+       "sing the whole song softly": "does-it-all-the-time",
+       "write a new last line": "changes-the-notes"
+      }
+     },
+     {
+      "id": "s2",
+      "show": "Ben wants people to notice the word “gone”.",
+      "a": "wait a moment before that word",
+      "no": {
+       "wait a moment before each word": "does-it-all-the-time",
+       "sing another word there": "changes-the-notes"
+      }
+     },
+     {
+      "id": "s3",
+      "show": "The song tells of a frog that hops. Kim would like to hear the hops in the frog’s line.",
+      "a": "make the notes there short",
+      "no": {
+       "make every note of the song short": "does-it-all-the-time",
+       "make the notes there flow together": "takes-the-opposite"
+      }
+     },
+     {
+      "id": "s4",
+      "show": "Lu wants the end to come to rest.",
+      "a": "slow down in the last few notes",
+      "no": {
+       "speed up in the last few notes": "takes-the-opposite",
+       "be slow from start to end": "does-it-all-the-time"
+      }
+     },
+     {
+      "id": "s5",
+      "show": "Omar’s verses all sound alike to him. Verse two is about a storm.",
+      "a": "make verse two stronger",
+      "no": {
+       "make all the verses stronger": "does-it-all-the-time",
+       "put in a tune from another song": "changes-the-notes"
+      }
+     },
+     {
+      "id": "s6",
+      "show": "Mia’s listeners cannot tell the question from the answer in her duet.",
+      "a": "take a breath between the two",
+      "no": {
+       "join them without any gap at all": "takes-the-opposite",
+       "take a breath after each word": "does-it-all-the-time"
+      }
+     },
+     {
+      "id": "s7",
+      "show": "Raj plays a lullaby. It sounds like a march, and he wants it to rock.",
+      "a": "join the notes smoothly",
+      "no": {
+       "play each note short and hard": "takes-the-opposite",
+       "play a different lullaby": "changes-the-notes"
+      }
+     },
+     {
+      "id": "s8",
+      "show": "Tess wants the chorus to come as a surprise.",
+      "a": "get softer just before it",
+      "no": {
+       "get as loud as the chorus long before": "takes-the-opposite",
+       "be loud in all parts": "does-it-all-the-time"
+      }
+     },
+     {
+      "id": "s9",
+      "show": "Jo wants one note to shine.",
+      "a": "hold it a bit longer than the others",
+      "no": {
+       "hold all the notes longer": "does-it-all-the-time",
+       "leave the note out": "takes-the-opposite"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "guess-what-i-changed",
+   "can": "hear",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "change": [
+      "softer",
+      "faster",
+      "short, hopping notes",
+      "one breath in an odd place",
+      "a wait before the last word"
+     ],
+     "tune": [
+      "Row, Row, Row Your Boat",
+      "Twinkle, Twinkle, Little Star",
+      "one that you both know"
+     ]
+    }
+   },
+   "materials": "none",
+   "setup": "the tune: {tune}",
+   "ask": "sing or hum it once in your usual way | then once more with one change; begin with: {change} | child says what you changed, and where | swap | later change two things at once | ask: did the song tell something else now? | there is no best one; say what you heard",
+   "watch": [
+    {
+     "see": "names the change and the place",
+     "means": "may listen for how, not only what",
+     "next": "make the change smaller"
+    },
+    {
+     "see": "says louder when it was faster",
+     "means": "they often come together",
+     "next": "do both apart: soft and fast, strong and slow"
+    },
+    {
+     "see": "says: it was sad now",
+     "means": "heard the effect",
+     "next": "ask: what did I do that made it so?"
+    },
+    {
+     "see": "does not want to sing",
+     "means": "many people do not",
+     "next": "hum, tap or say a rhyme"
+    }
+   ],
+   "safety": "sing, do not shout; nothing loud close to an ear; music at a volume you can talk over"
+  },
+  {
+   "id": "a-plan-for-one-line",
+   "can": "plan",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "line": "The snow came down, and nobody knew."
+     },
+     {
+      "line": "Open the window, the birds are back."
+     },
+     {
+      "line": "One more step, one more step, and home."
+     },
+     {
+      "line": "Who is that knocking so late at night?"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write it large; we made it up; say it, or sing it on any tune: {line}",
+   "ask": "child draws into it: a curve that goes up for stronger and down for softer | a stroke where to breathe or wait | dots under short notes, a bow over smooth ones | sing or say it after the plan | change one sign and do it again | ask: what should a listener notice? | you do it after child’s plan without asking anything: was it what child meant? | if you like, record it for yourselves and delete it afterwards",
+   "watch": [
+    {
+     "see": "changes the plan after trying it",
+     "means": "may listen to themselves",
+     "next": "plan a second line that contrasts with it"
+    },
+    {
+     "see": "puts a sign on every word",
+     "means": "much to do at once",
+     "next": "ask: which one matters most?"
+    },
+    {
+     "see": "does it another way than the plan",
+     "means": "the voice had an idea",
+     "next": "draw that one"
+    },
+    {
+     "see": "is shy",
+     "means": "usual",
+     "next": "both sing at once, or child gives you the plan and you sing"
+    }
+   ],
+   "safety": "sing, do not shout; nothing loud close to an ear; music at a volume you can talk over"
+  },
+  {
+   "id": "a-little-or-a-lot",
+   "can": "small",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "what": [
+      "softer",
+      "slower",
+      "shorter notes",
+      "a wait before one word"
+     ],
+     "amount": [
+      "so little that one can just hear it",
+      "about half of what you can do",
+      "as much as you can, without shouting"
+     ]
+    }
+   },
+   "materials": "none",
+   "setup": "choose two lines of a song you both know | choose one change: {what}",
+   "ask": "do it three times: a little, a middling amount, a lot; start with this: {amount} | after each: what did the listener notice? | ask: which would you use in a small room? which for a clown? which for a sad story? | ask: can too much make it funny? | say together what a listener needs to notice a small change: that the rest stays the same",
+   "watch": [
+    {
+     "see": "chooses the amount by what the song is for",
+     "means": "may shape music with a purpose",
+     "next": "do it with a poem"
+    },
+    {
+     "see": "always likes the biggest",
+     "means": "it is the most fun",
+     "next": "ask: and if you do that at every line?"
+    },
+    {
+     "see": "does not hear the small one",
+     "means": "it was very small",
+     "next": "do it once more, and point when it comes"
+    },
+    {
+     "see": "likes another amount than you",
+     "means": "taste",
+     "next": "say what each does, and leave it"
+    }
+   ],
+   "safety": "sing, do not shout; nothing loud close to an ear; music at a volume you can talk over"
+  }
+ ],
+ "left_out": {
+  "sad music is slow, happy music is fast": "often heard, not a law; no key asks for a feeling",
+  "signs p, f, crescendo": "dynamics topics cover them",
+  "scoring a performance": "no contest and no marks",
+  "showing feelings with the face as a must": "people show them differently"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Phrasing_(music)",
+  "https://en.wikipedia.org/wiki/Musical_expression"
+ ],
+ "lines": {
+  "chg": "the tune stays the same: what does the singer or player change?",
+  "chg.l": "only the strength of the sound changes",
+  "chg.f": "only the speed of the beat changes",
+  "chg.t": "the notes hang together or stand apart; the beat can stay the same",
+  "chg.b": "the notes are the same; a breath or a wait parts them into groups",
+  "serve.s1": "which change does what this person wants?",
+  "serve.s1.why": "the line seems far away because the others are strong",
+  "serve.s2": "which change does what this person wants?",
+  "serve.s2.why": "one wait makes them listen; a wait before each word is only slow",
+  "serve.s3": "which change does what this person wants?",
+  "serve.s3.why": "short notes with gaps hop; if the whole song does so, the frog is lost in it",
+  "serve.s4": "which change does what this person wants?",
+  "serve.s4.why": "the end slows down against what was before",
+  "serve.s5": "which change does what this person wants?",
+  "serve.s5.why": "now one verse differs, and the words tell why",
+  "serve.s6": "which change does what this person wants?",
+  "serve.s6.why": "one breath parts the two; many breaths part everything",
+  "serve.s7": "which change does what this person wants?",
+  "serve.s7.why": "short, hard notes march; joined ones can rock",
+  "serve.s8": "which change does what this person wants?",
+  "serve.s8.why": "after something soft even a normal chorus seems big",
+  "serve.s9": "which change does what this person wants?",
+  "serve.s9.why": "it shines because the others do not last as long"
+ }
+}

@@ -21,7 +21,7 @@ status: validated
 Newton's Third Law states that for every action force, there is an equal and opposite reaction force. When you push on a wall, the wall pushes back on you with the same amount of force. These two forces always act on different objects, which is why they do not cancel out. Every force in the universe comes in a pair.
 
 ## How It's Best Learned
-Stand on a skateboard facing a wall and push — you roll backward because the wall pushes back on you. Blow up a balloon and release it to watch it fly as escaping air pushes one way and the balloon moves the other way. Discuss why a swimmer pushes water backward to move forward.
+Sit on an office chair with wheels, feet just off the floor, with a clear floor behind you and a grown-up beside you, and push gently on the wall — you roll back because the wall pushes back on you. Nobody stands on a skateboard: it shoots away and the person falls backward on the head. A grown-up blows up a balloon and lets it go away from faces: watch the escaping air go one way and the balloon the other. The pieces are thrown away at once, and there are no balloons near children under 8. Discuss why a swimmer pushes water backward to move forward.
 
 ## Common Misconceptions
 - Action and reaction forces cancel each other out. (They act on different objects, so they cannot cancel. You push on the wall; the wall pushes on you.)

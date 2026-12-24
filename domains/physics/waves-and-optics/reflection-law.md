@@ -28,7 +28,7 @@ status: validated
 When a wave strikes a surface, the angle of reflection equals the angle of incidence, both measured from the normal (the line perpendicular to the surface at the point of contact). This law holds for all wave types — water waves, sound, and light. Specular reflection (smooth surface) produces clear images; diffuse reflection (rough surface) scatters light in many directions, making objects visible but not mirror-like.
 
 ## How It's Best Learned
-Shine a laser at a mirror and measure incident and reflected angles with a protractor. Then compare reflection from a mirror vs. from matte paper to distinguish specular and diffuse reflection.
+In a dim room, cut a narrow slit in a card, tape it over a flashlight, and lay the flashlight on paper so that a thin line of light runs along the paper to an upright mirror. Trace both lines with a pencil, draw the normal, and measure both angles with a protractor. Use no laser, also no laser pointer or toy: the beam can harm an eye for good, also when it bounces off a mirror. Then compare reflection from a mirror vs. from matte paper to distinguish specular and diffuse reflection.
 
 ## Common Misconceptions
 - Angles are always measured from the normal, not from the surface itself; students frequently measure from the surface and get the complementary angle.

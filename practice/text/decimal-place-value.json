@@ -1,0 +1,207 @@
+{
+ "title": "Places in decimals",
+ "intro": "Your child is learning what each digit after the decimal point is worth. Each place is worth ten times the place to its right, also across the point.",
+ "errors": {
+  "neighbour-place": {
+   "means": "Your child may be one place off.",
+   "next": "Write the names of the places above the digits: tens, ones, tenths, hundredths."
+  },
+  "mixes-places-left-and-right": {
+   "means": "Your child may count the places the same on both sides.",
+   "next": "Say the number aloud and stress the end: hundredTHS."
+  },
+  "longer-is-larger": {
+   "means": "Your child may read the part after the point as a whole number.",
+   "next": "Write both with the same number of places: 0.35 and 0.40."
+  },
+  "calls-near-ones-equal": {
+   "means": "Your child may go by a digit that both numbers share, or take close for equal.",
+   "next": "Write both with the same number of places."
+  },
+  "misses-equal-ones": {
+   "means": "Your child may go by the look of the numbers.",
+   "next": "Write both with the same number of places."
+  },
+  "shorter-is-larger": {
+   "means": "Your child may think that tenths always beat hundredths.",
+   "next": "Compare place by place from the left: tenths, hundredths, thousandths."
+  },
+  "compares-the-wrong-way": {
+   "means": "Your child may look at one digit only.",
+   "next": "Write both with the same number of places."
+  },
+  "one-place-off": {
+   "means": "Your child may trade too many places, or too few.",
+   "next": "Ask, \"How many of these make 1?\""
+  },
+  "says-the-digit": {
+   "means": "Your child may forget the size of the part.",
+   "next": "Take one digit at a time. Ask, \"How many of the small parts is it worth?\""
+  }
+ },
+ "tasks": {
+  "what-is-this-digit-worth": {
+   "title": "What is this digit worth?",
+   "about": "This checks whether your child can name the place of a digit."
+  },
+  "longer-is-not-larger": {
+   "title": "Which one is larger?",
+   "about": "This checks whether your child can compare decimals of different length."
+  },
+  "how-many-of-these-make-it": {
+   "title": "How many make it?",
+   "about": "This checks whether your child can trade one place for another, such as tenths for hundredths."
+  },
+  "lay-the-number": {
+   "title": "Lay the number",
+   "materials": "Squared paper and blunt scissors. Cut two large squares of 10 by 10, ten strips of 1 by 10, and ten small squares.",
+   "setup": "Agree that the large square is 1.",
+   "say": "Ask, \"Then what is a strip worth? And a small square?\" Answer: a tenth and a hundredth. Say, \"Lay {n}.\" Answer: {p}. Then say, \"Change everything into small squares in your head. How many are there?\" Answer: {t}.",
+   "watch": [
+    {
+     "see": "Lays it and knows why.",
+     "means": "Your child may see that ten of one place make one of the next.",
+     "next": "Say, \"Now let the strip be 1. What is the large square, and the small one?\" Answer: 10 and one tenth."
+    },
+    {
+     "see": "Swaps strips and small squares.",
+     "means": "Your child may count the places from the wrong side.",
+     "next": "Ask, \"Which is larger, a tenth or a hundredth?\""
+    },
+    {
+     "see": "Lays small squares for every digit after the point.",
+     "means": "Your child may read the part after the point as a whole number.",
+     "next": "Ask, \"How many small squares lie in one strip?\""
+    }
+   ],
+   "safety": "Use blunt scissors, sitting down. The small squares are a choking risk for a child under 3 or one who mouths things. Keep them away from such a child."
+  },
+  "where-can-a-zero-go": {
+   "title": "Where can a zero go?",
+   "materials": "Paper and a pencil.",
+   "setup": "Write {n}.",
+   "say": "Say, \"You may put one more zero anywhere in it. Try all the places.\" Ask, \"Which numbers are new, and which is only {n} again? Why?\" The same number: {s}. Another number: {c}.",
+   "watch": [
+    {
+     "see": "Says that a zero matters when it pushes a digit to another place.",
+     "means": "Your child has found the heart of it.",
+     "next": "Ask, \"And what if we put it at the end of 25?\""
+    },
+    {
+     "see": "Says that 0 is nothing, so it never matters.",
+     "means": "Your child may think of adding 0.",
+     "next": "Lay or draw both numbers."
+    },
+    {
+     "see": "Says that a zero at the end makes it ten times larger.",
+     "means": "That is true for 25, but not for 2.5.",
+     "next": "Ask, \"Which place does the 5 stand in before, and after?\""
+    }
+   ]
+  },
+  "say-it-with-its-places": {
+   "title": "Say it without \"point\"",
+   "materials": "Two slips of paper and two pencils.",
+   "setup": "Sit back to back. Write {a} on a slip for your child.",
+   "say": "Say, \"Tell me this number, but without the word point.\" Write just what you hear, then compare. One way to say it: {b}. It is easily mixed up with {c}. Then you tell one and your child writes.",
+   "watch": [
+    {
+     "see": "Names the last place.",
+     "means": "That is how it is said in full.",
+     "next": "Ask, \"How would you say it digit by digit, as on the phone?\""
+    },
+    {
+     "see": "Says hundred for hundredths.",
+     "means": "One small sound makes a large difference.",
+     "next": "Write what you heard, and compare."
+    },
+    {
+     "see": "Cannot do it without the word point.",
+     "means": "Saying point is fine in daily life.",
+     "next": "Write ones, tenths, hundredths above the digits first."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "worth.v1": "How much is the 3 in this number worth? Tap one. Then tap the check mark.",
+  "worth.v1.why": "4.739 is 4 ones, 7 tenths, 3 hundredths and 9 thousandths.",
+  "worth.v2": "How much is the 7 in this number worth? Tap one. Then tap the check mark.",
+  "worth.v2.why": "4.739 is 4 ones, 7 tenths, 3 hundredths and 9 thousandths.",
+  "worth.v3": "How much is the 9 in this number worth? Tap one. Then tap the check mark.",
+  "worth.v3.why": "4.739 is 4 ones, 7 tenths, 3 hundredths and 9 thousandths.",
+  "worth.v4": "How much is the 8 in this number worth? Tap one. Then tap the check mark.",
+  "worth.v4.why": "52.08 is 5 tens, 2 ones and 8 hundredths.",
+  "worth.v5": "How much is the 5 in this number worth? Tap one. Then tap the check mark.",
+  "worth.v5.why": "52.08 is 5 tens, 2 ones and 8 hundredths.",
+  "worth.v6": "How much is the 4 in this number worth? Tap one. Then tap the check mark.",
+  "worth.v6.why": "306.4 is 3 hundreds, 6 ones and 4 tenths.",
+  "worth.v7": "How much is the 3 in this number worth? Tap one. Then tap the check mark.",
+  "worth.v7.why": "306.4 is 3 hundreds, 6 ones and 4 tenths.",
+  "worth.v8": "How much is the 2 in this number worth? Tap one. Then tap the check mark.",
+  "worth.v8.why": "0.625 is 6 tenths, 2 hundredths and 5 thousandths.",
+  "worth.v9": "How much is the 5 in this number worth? Tap one. Then tap the check mark.",
+  "worth.v9.why": "0.625 is 6 tenths, 2 hundredths and 5 thousandths.",
+  "worth.v10": "How much is the 1 in this number worth? Tap one. Then tap the check mark.",
+  "worth.v10.why": "18.27 is 1 ten, 8 ones, 2 tenths and 7 hundredths.",
+  "worth.v11": "How much is the 2 in this number worth? Tap one. Then tap the check mark.",
+  "worth.v11.why": "18.27 is 1 ten, 8 ones, 2 tenths and 7 hundredths.",
+  "worth.v12": "How much is the 3 in this number worth? Tap one. Then tap the check mark.",
+  "worth.v12.why": "7.103 is 7 ones, 1 tenth and 3 thousandths.",
+  "worth.v13": "How much is the 9 in this number worth? Tap one. Then tap the check mark.",
+  "worth.v13.why": "940.05 is 9 hundreds, 4 tens and 5 hundredths.",
+  "worth.v14": "How much is the 4 in this number worth? Tap one. Then tap the check mark.",
+  "worth.v14.why": "940.05 is 9 hundreds, 4 tens and 5 hundredths.",
+  "trade.h1": "How many hundredths make this number? Tap one. Then tap the check mark.",
+  "trade.h2": "How many hundredths make this number? Tap one. Then tap the check mark.",
+  "trade.h3": "How many hundredths make this number? Tap one. Then tap the check mark.",
+  "trade.h4": "How many tenths make this number? Tap one. Then tap the check mark.",
+  "trade.h5": "How many hundredths make this number? Tap one. Then tap the check mark.",
+  "trade.h6": "How many tenths make this number? Tap one. Then tap the check mark.",
+  "trade.h7": "How many tenths make this number? Tap one. Then tap the check mark.",
+  "trade.h8": "How many hundredths make this number? Tap one. Then tap the check mark.",
+  "trade.h9": "How many thousandths make this number? Tap one. Then tap the check mark.",
+  "trade.h10": "How many thousandths make this number? Tap one. Then tap the check mark.",
+  "trade.h11": "How many tenths make this number? Tap one. Then tap the check mark.",
+  "trade.h12": "How many tenths make this number? Tap one. Then tap the check mark.",
+  "trade.h13": "How many thousandths make this number? Tap one. Then tap the check mark.",
+  "len": "Which number is larger? Tap one. Then tap the check mark.",
+  "len.a": "Compare place by place from the left. The first has more in the first place that differs.",
+  "len.b": "Compare place by place from the left. The second has more in the first place that differs.",
+  "len.s": "A zero at the end adds nothing.",
+  "len.w0": "4 tenths against 3 tenths. You can also compare 0.40 with 0.35.",
+  "len.w1": "8 tenths against 7 tenths.",
+  "len.w2": "5 tenths against 4 tenths.",
+  "len.w3": "The tenths are the same. Then it is 3 hundredths against none.",
+  "len.w4": "3 tenths against no tenths.",
+  "len.w5": "The ones are the same. Then it is 2 tenths against 1 tenth.",
+  "len.w6": "They are the same up to the hundredths. Then it is 2 thousandths against none.",
+  "len.w7": "3 tenths against 4 tenths.",
+  "len.w8": "1 tenth against 3 tenths.",
+  "len.w9": "The tenths are the same. Then it is no hundredths against 5.",
+  "len.w10": "The ones are the same. Then it is 2 tenths against 5 tenths.",
+  "len.w11": "No tenths against 4 tenths.",
+  "len.w12": "They are the same up to the hundredths. Then the second has 1 thousandth more.",
+  "len.w13": "No tenths against 1 tenth.",
+  "len.w14": "3 tenths are 30 hundredths.",
+  "len.w15": "Both have 5 tenths and no hundredths.",
+  "len.w16": "The zeros at the end stand for empty places.",
+  "len.w17": "Both have 2 ones and no tenths.",
+  "len.w18": "Both have 7 hundredths and no thousandths.",
+  "len.w19": "1 tenth is 10 hundredths.",
+  "len.w20": "Both have 4 tenths and nothing else.",
+  "trade.h1.why": "1 tenth is 10 hundredths, so 4 tenths are 40.",
+  "trade.h2.why": "3 tenths are 30 hundredths, and 5 more make 35.",
+  "trade.h3.why": "7 tenths are 70 hundredths.",
+  "trade.h4.why": "1 is 10 tenths, and 2 more make 12.",
+  "trade.h5.why": "It has no tenths and 6 hundredths.",
+  "trade.h6.why": "Each 1 is 10 tenths, so 2 is 20 tenths.",
+  "trade.h7.why": "0.80 is the same as 0.8, and that is 8 tenths.",
+  "trade.h8.why": "1 is 100 hundredths, and 5 more make 105.",
+  "trade.h9.why": "1 tenth is 100 thousandths, so 3 tenths are 300.",
+  "trade.h10.why": "1 hundredth is 10 thousandths, so 4 hundredths are 40.",
+  "trade.h11.why": "0.50 is the same as 0.5, and that is 5 tenths.",
+  "trade.h12.why": "3 is 30 tenths, and 4 more make 34.",
+  "trade.h13.why": "The third place after the point counts thousandths, and it says 9."
+ }
+}

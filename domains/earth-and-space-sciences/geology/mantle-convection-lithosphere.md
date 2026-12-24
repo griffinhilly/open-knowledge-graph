@@ -27,7 +27,7 @@ status: validated
 Thermal convection in the mantle—driven by heat from the core and interior—moves material upward at ridges and downward in subduction zones. Convective flow is slowed by the rigid lithosphere but drives plate motion indirectly through density contrasts and stress transmission.
 
 ## How It's Best Learned
-Drop a ball of silly putty and then leave it on a table for an hour: it bounces on short timescales and flows on long ones, as the mantle does. Next, heat one end of a glass dish of water and add food coloring to see rising and sinking limbs. Then redraw the cell so a cold slab sinking from the top drives the flow. Put numbers on it: at 5 cm/year, a plate travels 1,000 km in 20 million years.
+Drop a ball of silly putty and then leave it on a table for an hour: it bounces on short timescales and flows on long ones, as the mantle does. Next, fill a clear plastic box with room-temperature water, put a closed bag of warm tap water at one end and a closed bag of ice at the other, and add food coloring at both ends to see rising and sinking limbs. Put no flame or burner under a glass dish: glass heated at one end can burst. Then redraw the cell so a cold slab sinking from the top drives the flow. Put numbers on it: at 5 cm/year, a plate travels 1,000 km in 20 million years.
 
 ## Common Misconceptions
 - The mantle is a layer of liquid magma. (The mantle is almost entirely solid rock that transmits S-waves; it flows by slow solid-state creep over millions of years.)

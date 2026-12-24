@@ -22,7 +22,7 @@ status: validated
 A knife's edge degrades with use — the thin metal folds and rolls at a microscopic level, causing the blade to feel dull. Honing with a steel rod realigns the existing edge without removing metal and should be done frequently (every few uses). Sharpening on a whetstone actually removes metal to create a new edge and is needed less often (a few times per year for home cooks). The sharpening angle matters: Western knives are typically ground at 20 degrees per side while Japanese knives use a steeper 15 degrees, and maintaining a consistent angle across strokes is the core skill.
 
 ## How It's Best Learned
-Start by honing before each cooking session until it becomes habit, using light pressure and a consistent angle against the steel. When the knife no longer responds to honing, practice sharpening on an inexpensive knife with a medium-grit whetstone (1000 grit). Use the marker trick — color the edge bevel with a Sharpie, then sharpen until the ink is evenly removed — to verify you are hitting the correct angle.
+Honing and sharpening are done by an adult, or by a sharpening service. As the learner, draw the edge in cross-section before and after honing and after sharpening, fold paper wedges of 15 and 20 degrees with a protractor, and compare them. Watch from the side, out of arm's reach, or watch a video, and name each step. The adult sets the whetstone on a damp cloth so that it cannot slide, uses slow strokes, keeps fingers off the edge and has nobody close by; the edge is never tested with a finger. For the marker trick, the adult colors the bevel and sharpens until the ink is gone evenly, which shows the angle. For a cut, press a clean cloth on it and call a grown-up; if it bleeds heavily, call 911 at once and keep pressing; if it is deep or keeps bleeding, get emergency care.
 
 ## Common Misconceptions
 - Honing and sharpening are the same thing — honing realigns the edge without removing metal; sharpening grinds away material to form a new edge.
@@ -40,17 +40,17 @@ Over time, even regular honing is not enough. The apex wears away entirely throu
 ## Questions
 
 ```yaml
-- question: "Before a long cooking session, should you hone or sharpen your knife? What is the physical reason?"
+- question: "Before a long cooking session, should an adult hone or sharpen the knife? What is the physical reason?"
   type: short-answer
   answer: "Hone before the session. Normal use causes the edge to roll and misalign at a microscopic level; honing realigns the apex without removing metal. Sharpening is only needed when the edge has worn beyond what honing can correct — which happens over months of use, not a single session."
   explanation: "The key is understanding that dullness from regular use is mostly edge misalignment, not metal loss. Honing addresses misalignment quickly and gently. Sharpening addresses actual material loss but is overkill if honing would restore the edge — overuse of a whetstone shortens the knife's lifespan unnecessarily."
 
-- question: "You are sharpening a Japanese knife. At what angle per side should you hold the blade on the whetstone, and why might this differ from a Western knife?"
+- question: "An adult is sharpening a Japanese knife. At what angle per side should the blade be held on the whetstone, and why might this differ from a Western knife?"
   type: short-answer
   answer: "15° per side for a Japanese knife; 20° per side for most Western knives. The shallower Japanese angle creates a more acute, razor-sharp edge suited to delicate cutting work but more prone to chipping. The wider Western angle produces a more durable, chip-resistant edge suited to heavier use. Grinding a Japanese knife at 20° works but wastes metal and changes the intended cutting geometry."
   explanation: "Angle determines the tradeoff between sharpness and durability. A more acute edge (smaller angle) is sharper but fragile; a more obtuse edge holds up to harder use. Each style of knife is designed around a specific balance of these properties."
 
-- question: "After honing your knife, it still feels dull and doesn't perform well on vegetables. What does this indicate, and what should you do?"
+- question: "After an adult has honed a knife, it still feels dull and doesn't perform well on vegetables. What does this indicate, and what should the adult do?"
   type: short-answer
   answer: "If honing no longer restores performance, the edge has worn beyond what realignment can fix — the apex has been lost through micro-chipping or material loss. The knife needs sharpening on a whetstone to grind a new edge. Honing maintains an existing edge; it cannot restore one that no longer exists."
   explanation: "This is the diagnostic test for knowing when to sharpen: if honing no longer produces a cutting edge that works, the edge structure itself is gone. A sharp knife that has been honed correctly should recover sharpness after a few strokes on the steel; if it doesn't, it's time for the whetstone."

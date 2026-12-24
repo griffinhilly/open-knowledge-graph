@@ -1,0 +1,465 @@
+{
+ "topic": "text-features",
+ "understand": {
+  "contents": "the table of contents stands at the front and lists the chapters in the order of the pages",
+  "index": "the index stands at the back and lists words from A to Z with all the pages where they come up; 14–16 means from page 14 to page 16",
+  "glossary": "the glossary tells what special words mean; it often stands at the back",
+  "heading": "a heading says what the next part is about",
+  "caption": "a caption tells what a picture shows; it can say things that you cannot see",
+  "labels": "a diagram shows parts or how something works; labels name the parts",
+  "bold": "a word in bold is often one that is explained nearby or in the glossary; the rest of the page is not unimportant",
+  "some": "not every book of facts has all of them, and some stories have some of them, such as a map or a list of chapters",
+  "check": "a picture or a chart can be wrong or old, too; look at the words and the year"
+ },
+ "can": {
+  "which": {
+   "claim": "recognize",
+   "does": "chooses the part of a book that helps with a question"
+  },
+  "use": {
+   "claim": "recognize",
+   "does": "finds the page from contents and index"
+  },
+  "caption": {
+   "claim": "explain",
+   "does": "shows how a caption changes what you see"
+  },
+  "build": {
+   "claim": "produce",
+   "does": "gives a plain text the helps it needs"
+  },
+  "both": {
+   "claim": "transfer",
+   "does": "looks one thing up in two ways in a real book"
+  }
+ },
+ "errors": {
+  "reads-the-wrong-line": {
+   "looks": "takes the number of the line above or below",
+   "suggests": "the eye slips easily",
+   "next": "lay a ruler or a finger under the line"
+  },
+  "takes-only-the-first-page": {
+   "looks": "takes one page where more are listed",
+   "suggests": "may think that there is one page for each word",
+   "next": "read on to the end of the line"
+  },
+  "looks-under-the-wrong-word": {
+   "looks": "looks under a word that is close, but not listed for this",
+   "suggests": "may match the first word that sounds right",
+   "next": "ask: under which bigger word could it stand?"
+  },
+  "reads-the-dash-as-and": {
+   "looks": "takes 14–16 for two pages",
+   "suggests": "the dash is new",
+   "next": "count from the first to the last number"
+  },
+  "mixes-contents-and-index": {
+   "looks": "looks in the wrong list",
+   "suggests": "both have words and page numbers",
+   "next": "ask: is it in the order of the pages, or from A to Z?"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks a near one",
+   "suggests": "may have read only a part of it",
+   "next": "ask: do you want a page, a meaning, or the name of a part?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks one that does not fit at all",
+   "suggests": "may be new, or a guess",
+   "next": "open a book of facts and find this part"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-part-helps",
+   "can": "which",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "matchUp",
+   "items": 9,
+   "params": {
+    "ask": "part",
+    "pairs": [
+     {
+      "q": "You want all the pages on which “otter” comes up.",
+      "a": "the index",
+      "near": [
+       "the table of contents",
+       "the glossary"
+      ]
+     },
+     {
+      "q": "You want to see what chapters there are, in order.",
+      "a": "the table of contents",
+      "near": [
+       "the index",
+       "a heading"
+      ]
+     },
+     {
+      "q": "The page says “dorsal fin”, and you want to know what “dorsal” means.",
+      "a": "the glossary",
+      "near": [
+       "the table of contents",
+       "a caption"
+      ]
+     },
+     {
+      "q": "You want to know what the next part of a page is about.",
+      "a": "a heading",
+      "near": [
+       "the table of contents",
+       "a caption"
+      ]
+     },
+     {
+      "q": "There is a photo of a man, and you want to know who he is.",
+      "a": "a caption",
+      "near": [
+       "a heading",
+       "the glossary"
+      ]
+     },
+     {
+      "q": "You want to see where on a bike the hub sits.",
+      "a": "a drawing with labels",
+      "near": [
+       "the table of contents",
+       "the glossary"
+      ]
+     },
+     {
+      "q": "You want to see where in the world the river runs.",
+      "a": "a map",
+      "near": [
+       "a drawing with labels",
+       "a timeline"
+      ]
+     },
+     {
+      "q": "You want to see which came first: the train, the bus or the bike.",
+      "a": "a timeline",
+      "near": [
+       "the index",
+       "a map"
+      ]
+     },
+     {
+      "q": "You want to compare how tall ten trees are, in numbers.",
+      "a": "a chart",
+      "near": [
+       "a timeline",
+       "a drawing with labels"
+      ]
+     },
+     {
+      "q": "You want to know in which year the book was printed.",
+      "a": "the page with the publisher’s name",
+      "near": [
+       "the table of contents",
+       "a timeline"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "find-the-page",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "page",
+    "items": [
+     {
+      "id": "c1",
+      "show": "CONTENTS: Nests 4. Eggs 10. Feathers 16. Long Trips 24.",
+      "a": "page 10",
+      "no": {
+       "page 4": "reads-the-wrong-line",
+       "page 16": "reads-the-wrong-line"
+      }
+     },
+     {
+      "id": "c2",
+      "show": "CONTENTS: Nests 4. Eggs 10. Feathers 16. Long Trips 24.",
+      "a": "in the chapter Long Trips",
+      "no": {
+       "in the chapter Nests": "looks-under-the-wrong-word",
+       "it is not in the book": "looks-under-the-wrong-word"
+      }
+     },
+     {
+      "id": "c3",
+      "show": "CONTENTS: Nests 4. Eggs 10. Feathers 16. Long Trips 24.",
+      "a": "6 pages",
+      "no": {
+       "10 pages": "reads-the-wrong-line",
+       "4 pages": "reads-the-wrong-line"
+      }
+     },
+     {
+      "id": "i1",
+      "show": "INDEX: otter 7, 12. owl 5, 14–16. oyster 21.",
+      "a": "pages 5, 14, 15 and 16",
+      "no": {
+       "page 5": "takes-only-the-first-page",
+       "pages 5, 14 and 16": "reads-the-dash-as-and"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "INDEX: otter 7, 12. owl 5, 14–16. oyster 21.",
+      "a": "pages 7 and 12",
+      "no": {
+       "page 7": "takes-only-the-first-page",
+       "pages 7 to 12": "reads-the-dash-as-and"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "INDEX: bridge 3, 9. brook, see stream. bus 30. stream 18.",
+      "a": "page 18",
+      "no": {
+       "pages 3 and 9": "reads-the-wrong-line",
+       "nowhere": "looks-under-the-wrong-word"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "INDEX: cats, big 8–10. cats, wild 22. cattle 31.",
+      "a": "page 22",
+      "no": {
+       "page 31": "reads-the-wrong-line",
+       "pages 8 to 10": "looks-under-the-wrong-word"
+      }
+     },
+     {
+      "id": "w1",
+      "show": "One list in a book reads: ant 9, bee 4, crab 30, duck 2.",
+      "a": "the index",
+      "no": {
+       "the table of contents": "mixes-contents-and-index",
+       "the glossary": "mixes-contents-and-index"
+      }
+     },
+     {
+      "id": "w2",
+      "show": "One list in a book reads: On the Farm 5, At the Dock 13, In the Woods 27.",
+      "a": "the table of contents",
+      "no": {
+       "the index": "mixes-contents-and-index",
+       "the captions": "mixes-contents-and-index"
+      }
+     },
+     {
+      "id": "w3",
+      "show": "One list in a book reads: hull: the body of a ship. mast: a tall pole for sails.",
+      "a": "the glossary",
+      "no": {
+       "the index": "mixes-contents-and-index",
+       "the table of contents": "mixes-contents-and-index"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-picture-two-captions",
+   "can": "caption",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "pic": "a man asleep on a bench",
+      "c1": "After forty hours of work the firefighter rests.",
+      "c2": "Mr. Lund missed his bus again."
+     },
+     {
+      "pic": "an empty room with one chair",
+      "c1": "The first school in the village had one pupil.",
+      "c2": "Everybody has gone to the parade."
+     },
+     {
+      "pic": "a dog that looks out of a window",
+      "c1": "Rex waits for the mail each day at ten.",
+      "c2": "Rex has just seen a cat."
+     },
+     {
+      "pic": "footprints in the snow",
+      "c1": "Only a rabbit passed here last night.",
+      "c2": "The search went on until morning."
+     }
+    ]
+   },
+   "materials": "paper and pencil | later a photo of your own or one from an old magazine",
+   "setup": "child draws it quickly, or you do: {pic}",
+   "ask": "put this below it: {c1} | ask: what do you see now? what do you think has happened? | change it for: {c2} | ask: the picture is the same; what is different? | ask: which part could you see, and which did you only read? | then child writes two captions for a photo of your own: a true one and one that would fool people | ask: how could a reader check?",
+   "watch": [
+    {
+     "see": "says that the words change what one sees",
+     "means": "may see the power of a caption",
+     "next": "cover the captions in a book, guess, then read them"
+    },
+    {
+     "see": "describes only what is in the picture",
+     "means": "exact looking",
+     "next": "ask: what would you like to know that it does not show?"
+    },
+    {
+     "see": "trusts the caption completely",
+     "means": "mostly one can",
+     "next": "ask: who wrote it? how would they know?"
+    },
+    {
+     "see": "writes a very funny one",
+     "means": "enjoy it",
+     "next": "ask for the true one, too"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "help-the-reader",
+   "can": "build",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "text": "A tent needs flat ground. Stones hurt your back. Lay the groundsheet down first. Pegs hold the ropes. Push them in at a slant. At night dew falls. Keep your shoes inside. In the morning shake everything out. Fold it only when it is dry.",
+      "helps": "three headings, such as Find a Place, Put It Up, Night and Morning; labels for peg, rope, groundsheet; bold for dew, and what it means"
+     },
+     {
+      "text": "Bread begins with flour, water and yeast. Yeast makes bubbles. The dough rises. The baker folds it and lets it rest. Then a grown-up puts it into a hot oven. The crust gets brown. A baker taps the loaf. If it sounds hollow, it is done.",
+      "helps": "headings, such as The Dough, In the Oven, Is It Done?; bold for yeast, and what it does; a drawing in steps"
+     },
+     {
+      "text": "The harbor has two walls. They keep the big waves out. A lighthouse stands on the left one. Fishing boats lie on the right. The ferry comes in the middle, four times a day. At low tide you can see the mud.",
+      "helps": "a map with labels: walls, lighthouse, boats, ferry; a heading; low tide in the glossary"
+     }
+    ]
+   },
+   "materials": "paper, pencil, one colored pencil",
+   "setup": "copy it, or write in large letters: {text}",
+   "ask": "say: no reader finds anything in here; help them | child parts it and gives each part a heading | chooses one or two words for bold and says what they mean at the bottom | draws one picture with labels or a caption | then you play the reader and ask a question; can you find the place at once? | some helps that would fit: {helps} | ask: which help did most? which one could go?",
+   "watch": [
+    {
+     "see": "the headings lead you to the right part",
+     "means": "may see what helps are for",
+     "next": "child does it with an own text"
+    },
+    {
+     "see": "makes nearly every word bold",
+     "means": "everything seems to matter",
+     "next": "ask: where should the eye go first?"
+    },
+    {
+     "see": "the headings are funny but do not tell what comes",
+     "means": "good for a story",
+     "next": "ask: would I find the pegs under that?"
+    },
+    {
+     "see": "only decorates",
+     "means": "it looks nice",
+     "next": "ask a question and time nothing; just see where you have to look"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "two-ways-in",
+   "can": "both",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "want": [
+      "something you want to know about an animal",
+      "something about a sport or a game",
+      "how something is made",
+      "a place you would like to go to"
+     ]
+    }
+   },
+   "materials": "a book of facts with an index, from a library or a shelf at home | paper and pencil; without an index: a cookbook, a school book or a catalog",
+   "setup": "child writes down a question: {want}",
+   "ask": "first way: table of contents; which chapter? find the place | second way: index; which word would it stand under? try two words if the first is not there | compare: did both lead to the same page? which one was better for this question? | write the answer and the page | ask: what is the book good for, and what does it not tell? | look at the year in which it was printed: could something have changed?",
+   "watch": [
+    {
+     "see": "tries a second word when the first is not listed",
+     "means": "may know how an index thinks",
+     "next": "child asks you a question to look up"
+    },
+    {
+     "see": "turns all the pages one by one",
+     "means": "works, and one sees much",
+     "next": "ask: what if the book had 600 pages?"
+    },
+    {
+     "see": "finds the page and stops",
+     "means": "has found the place, not yet the answer",
+     "next": "read that part aloud together"
+    },
+    {
+     "see": "the book has no index",
+     "means": "many have none",
+     "next": "say: then contents and headings must do; or child makes an index for ten pages"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "when to hunt and when to read all": "reading-for-information covers it",
+  "fancy letters": "no clear job",
+  "menus and links on web pages": "other pages teach them"
+ },
+ "sources": [
+  "https://www.readingrockets.org/topics/background-knowledge/articles/how-read-nonfiction-text"
+ ],
+ "lines": {
+  "part": "which part of a book helps best here?",
+  "part.why": "each part has its own job; ask first what you want: a page, a meaning, a name, a place or a time",
+  "page.c1": "where do you begin to read about how an egg hatches?",
+  "page.c1.why": "the chapter Eggs begins on page 10",
+  "page.c2": "where would you look first for how far geese fly?",
+  "page.c2.why": "flying far is a long trip; the word geese need not stand in the contents",
+  "page.c3": "how long is the chapter Nests?",
+  "page.c3.why": "it goes from page 4 to page 9, since Eggs begins on page 10: 6 pages",
+  "page.i1": "on which pages do owls come up?",
+  "page.i1.why": "14–16 means from 14 to 16, with 15 in it",
+  "page.i2": "on which pages do otters come up?",
+  "page.i2.why": "a comma stands between two single pages; a dash would mean from 7 to 12",
+  "page.i3": "where do you read about a brook?",
+  "page.i3.why": "see stream sends you on to another word; there you find page 18",
+  "page.i4": "where do you read about wild cats?",
+  "page.i4.why": "the word cats stands twice; the second word tells which ones",
+  "page.w1": "which list is it?",
+  "page.w1.why": "the words go from A to Z, and the page numbers jump; in a table of contents the pages go up",
+  "page.w2": "which list is it?",
+  "page.w2.why": "the page numbers go up, and the words are not from A to Z",
+  "page.w3": "which list is it?",
+  "page.w3.why": "it tells what words mean and gives no pages"
+ }
+}

@@ -1,0 +1,150 @@
+{
+ "title": "Taking away fractions with the same bottom number",
+ "intro": "Your child is learning that the bottom number tells what kind of part it is, so 5 eighths take away 2 eighths are 3 eighths. Taking away also answers how much more there is and how far apart two amounts are.",
+ "errors": {
+  "other-sum": {
+   "means": "Your child may not look at the sign.",
+   "next": "Read the line aloud."
+  },
+  "changes-the-bottom": {
+   "means": "Your child may treat the bottom numbers as things to add or take away.",
+   "next": "Say it in words: \"5 eighths take away 2 eighths.\""
+  },
+  "part-off": {
+   "means": "This may be a slip in counting.",
+   "next": "Draw the parts and cross them out."
+  },
+  "takes-1-for-one-part": {
+   "means": "Your child may take the whole number for a number of parts.",
+   "next": "Write 1 as 8/8, or as many parts as you need."
+  },
+  "takes-from-one-whole": {
+   "means": "Your child may begin with an amount that does not fit the story.",
+   "next": "Ask, \"Which amount do we begin with here, and why?\""
+  },
+  "follows-the-word": {
+   "means": "Your child may go by one word or by the numbers, and not by what happens.",
+   "next": "Act the story out. Ask, \"What happens, and what is asked?\""
+  },
+  "leaves-the-wholes": {
+   "means": "Your child may stop after taking away the parts.",
+   "next": "Write wholes under wholes and parts under parts, and take away both."
+  }
+ },
+ "tasks": {
+  "take-some-parts-away": {
+   "title": "Take some parts away",
+   "about": "This checks whether your child can take one fraction from another with the same bottom number."
+  },
+  "from-a-whole-and-more": {
+   "title": "From a whole and more",
+   "about": "This checks whether your child can take parts from 1, from 2 and from mixed numbers."
+  },
+  "which-line-fits-the-story": {
+   "title": "Which line fits the story?",
+   "about": "This checks whether your child can find what a story asks for."
+  },
+  "same-gap-other-places": {
+   "title": "Same gap, other places",
+   "materials": "A strip of paper, a sheet of paper and a pencil.",
+   "setup": "Your child draws a line from 0 to a little past 1 and marks it in {d}. Cut or tear the strip so that it is just {g} long on this line.",
+   "say": "Say, \"Slide the strip along the line. Each time both ends lie on marks, write it as a taking away with the answer {g}.\" Ask, \"What stays the same? What changes?\" Some that work: {x}. Then ask, \"Can one end lie on 1?\"",
+   "watch": [
+    {
+     "see": "Sees that both numbers grow by the same amount.",
+     "means": "Your child may see taking away as the distance between two points.",
+     "next": "Ask, \"Does it still work past 1?\""
+    },
+    {
+     "see": "Changes the bottom number too.",
+     "means": "Your child may treat top and bottom as two separate problems.",
+     "next": "Ask, \"Do the marks on our line change?\""
+    },
+    {
+     "see": "Finds only pairs that begin with 1.",
+     "means": "They are right, but there are more.",
+     "next": "Push the strip one mark to the left."
+    }
+   ]
+  },
+  "agree-or-not": {
+   "title": "Agree or not?",
+   "materials": "Paper and a pencil.",
+   "setup": "Write down what somebody says: {s}.",
+   "say": "Ask, \"Do you agree? How would you show it to that person with a drawing?\" Answer: {a}.",
+   "watch": [
+    {
+     "see": "Shows it with parts of a drawing.",
+     "means": "Your child may see what the bottom number stands for.",
+     "next": "Ask for a new line with the same slip."
+    },
+    {
+     "see": "Says only the rule that the bottom number stays.",
+     "means": "The rule is right. The reason is still open.",
+     "next": "Ask, \"Why does it stay? 5 apples take away 2 apples are 3 what?\""
+    },
+    {
+     "see": "Agrees with a wrong one.",
+     "means": "These are the usual slips.",
+     "next": "Check by adding back. Ask, \"Does it give what we had?\""
+    }
+   ],
+   "values": {
+    "not right: ninths stay ninths; 4/9": "not right. Ninths stay ninths; 4/9",
+    "not right: 1 is 7/7, so 5/7": "not right. 1 is 7/7, so 5/7",
+    "right: both names are good": "right. Both names are good",
+    "right: 0/5 is 0": "right. 0/5 is 0",
+    "not right: no whole was taken away; 2 2/4, or 2 1/2": "not right. No whole was taken away; 2 2/4, or 2 1/2",
+    "not right: these are different parts; 1/3 is 2/6, so 3/6; and 4/3 would be more than we had": "not right. These are different parts; 1/3 is 2/6, so 3/6; and 4/3 would be more than we had"
+   }
+  }
+ },
+ "lines": {
+  "from.s8d8m3": "How much is left? Tap one. Then tap the check mark.",
+  "from.s8d8m3.why": "1 is 8/8. 8/8 − 3/8 = 5/8.",
+  "from.s11d4m5": "How much is left? Tap one. Then tap the check mark.",
+  "from.s11d4m5.why": "Parts: 3/4 − 1/4 = 2/4. Wholes: 2 − 1 = 1. Together that is 1 2/4.",
+  "from.s5d5m2": "How much is left? Tap one. Then tap the check mark.",
+  "from.s5d5m2.why": "1 is 5/5. 5/5 − 2/5 = 3/5.",
+  "from.s19d5m6": "How much is left? Tap one. Then tap the check mark.",
+  "from.s19d5m6.why": "Parts: 4/5 − 1/5 = 3/5. Wholes: 3 − 1 = 2. Together that is 2 3/5.",
+  "from.s6d6m5": "How much is left? Tap one. Then tap the check mark.",
+  "from.s6d6m5.why": "1 is 6/6. 6/6 − 5/6 = 1/6.",
+  "from.s37d8m18": "How much is left? Tap one. Then tap the check mark.",
+  "from.s37d8m18.why": "Parts: 5/8 − 2/8 = 3/8. Wholes: 4 − 2 = 2. Together that is 2 3/8.",
+  "from.s6d3m1": "How much is left? Tap one. Then tap the check mark.",
+  "from.s6d3m1.why": "2 is 6/3. 6/3 − 1/3 = 5/3, and that is 1 2/3.",
+  "from.s10d10m7": "How much is left? Tap one. Then tap the check mark.",
+  "from.s10d10m7.why": "1 is 10/10. 10/10 − 7/10 = 3/10.",
+  "from.s35d6m22": "How much is left? Tap one. Then tap the check mark.",
+  "from.s35d6m22.why": "Parts: 5/6 − 4/6 = 1/6. Wholes: 5 − 3 = 2. Together that is 2 1/6.",
+  "from.s12d4m3": "How much is left? Tap one. Then tap the check mark.",
+  "from.s12d4m3.why": "3 is 12/4. 12/4 − 3/4 = 9/4, and that is 2 1/4.",
+  "from.s23d8m20": "How much is left? Tap one. Then tap the check mark.",
+  "from.s23d8m20.why": "Parts: 7/8 − 4/8 = 3/8. Wholes: 2 − 2 = 0. So 3/8 is left.",
+  "from.s12d12m5": "How much is left? Tap one. Then tap the check mark.",
+  "from.s12d12m5.why": "1 is 12/12. 12/12 − 5/12 = 7/12.",
+  "story.t1": "Which line fits the story? Tap one. Then tap the check mark.",
+  "story.t1.why": "The roll had 7/8, and 3/8 leaves it.",
+  "story.t2": "Which line fits the story? Tap one. Then tap the check mark.",
+  "story.t2.why": "The two walks are joined.",
+  "story.t3": "Which line fits the story? Tap one. Then tap the check mark.",
+  "story.t3.why": "The question asks how far apart the two amounts are.",
+  "story.t4": "Which line fits the story? Tap one. Then tap the check mark.",
+  "story.t4.why": "A full pan is 1, or 12/12.",
+  "story.t5": "Which line fits the story? Tap one. Then tap the check mark.",
+  "story.t5.why": "Put back what was used, and you have what Lee had at first.",
+  "story.t6": "Which line fits the story? Tap one. Then tap the check mark.",
+  "story.t6.why": "\"How much longer\" asks how far apart the two lengths are.",
+  "story.t7": "Which line fits the story? Tap one. Then tap the check mark.",
+  "story.t7.why": "Both painted parts belong together.",
+  "story.t8": "Which line fits the story? Tap one. Then tap the check mark.",
+  "story.t8.why": "The whole wall is 1. The rest is what is missing to 1.",
+  "story.t9": "Which line fits the story? Tap one. Then tap the check mark.",
+  "story.t9.why": "The bottle went from 7/9 to 2/9. The question asks for that change.",
+  "story.t10": "Which line fits the story? Tap one. Then tap the check mark.",
+  "story.t10.why": "The whole book is 1. Monday took 2/7 of it.",
+  "story.t11": "Which line fits the story? Tap one. Then tap the check mark.",
+  "story.t11.why": "Take out again what was poured in."
+ }
+}

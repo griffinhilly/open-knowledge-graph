@@ -24,7 +24,7 @@ status: validated
 Ohm's Law states that the voltage across a component equals the current through it times its resistance: V = IR. This can be rearranged to find current (I = V/R) or resistance (R = V/I). The law tells you that increasing voltage increases current, while increasing resistance decreases current. It is the fundamental equation for analyzing electric circuits.
 
 ## How It's Best Learned
-Build circuits with batteries and resistors, measuring voltage with a voltmeter and current with an ammeter. Change the voltage (add batteries) and observe the current increase. Change the resistance (swap resistors) and observe the current decrease. Plot voltage vs. current to see the linear relationship.
+Use a free online circuit simulator: raise the voltage and the current rises; raise the resistance and the current falls. Write down the pairs. A real circuit is built only by a teacher or other grown-up: one new plain zinc-carbon AA battery, 1.5 volts, in a holder, with one resistor of 100 ohms or more always in the loop. Add no batteries, and use no 9 volt, lithium or rechargeable ones. An ammeter goes in the loop, never straight across the battery: that is a short circuit. Plot voltage vs. current to see the linear relationship.
 
 ## Common Misconceptions
 - Ohm's Law applies to all electrical devices equally. (Ohm's Law is exact for simple resistors. Some devices like diodes and LEDs have non-linear behavior where V/I is not constant.)

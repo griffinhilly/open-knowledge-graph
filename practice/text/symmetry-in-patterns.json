@@ -1,0 +1,200 @@
+{
+ "title": "Symmetry in patterns",
+ "intro": "Your child is learning that a pattern is symmetric when a move leaves it looking just the same. The moves are flipping over a line, turning and sliding.",
+ "errors": {
+  "misses-the-same-order": {
+   "means": "Your child may expect a row that repeats.",
+   "next": "Read it aloud from the other end."
+  },
+  "hears-it-as-the-same": {
+   "means": "Your child may go by a general look, or see that the row repeats.",
+   "next": "Compare place by place, from both ends inward."
+  },
+  "mixes-the-order": {
+   "means": "Your child may have lost the order.",
+   "next": "Go outward from the mirror, one step on each side."
+  },
+  "copies-instead-of-mirroring": {
+   "means": "Your child may slide the row over instead of turning it round.",
+   "next": "Ask, \"Which one stands closest to the mirror?\""
+  },
+  "takes-a-turn-for-a-fold": {
+   "means": "Your child may feel only that the letter is even in some way.",
+   "next": "Cut the letter out. Fold it, then turn it."
+  },
+  "sees-one-that-is-not-there": {
+   "means": "Your child may go by a general look.",
+   "next": "Trace the letter and try it."
+  },
+  "misses-one-of-the-two": {
+   "means": "Your child may stop after the first way.",
+   "next": "Try both: fold it, then turn it half round."
+  }
+ },
+ "tasks": {
+  "from-the-other-end": {
+   "title": "From the other end",
+   "about": "This checks whether your child can tell if a row reads the same from both ends."
+  },
+  "behind-the-mirror": {
+   "title": "Behind the mirror",
+   "about": "This checks whether your child can say what stands on the other side of a mirror line."
+  },
+  "fold-it-or-turn-it": {
+   "title": "Fold it or turn it",
+   "about": "This checks whether your child can tell a fold from a half turn."
+  },
+  "make-a-border": {
+   "title": "Make a border",
+   "materials": "Stiff paper, scissors, a long strip of paper and a pencil.",
+   "setup": "Your child cuts out one crooked shape, such as a flag or a boot, that looks different when flipped. Mark one side with a dot.",
+   "say": "Say, \"Draw around it again and again along the strip. The rule for each next one: {m}.\" Then ask, \"{q}\" Answer: {a}. After that, you guess the rule of a border that your child makes in secret.",
+   "watch": [
+    {
+     "see": "Keeps the rule to the end of the strip.",
+     "means": "Your child may see that one move makes the whole border.",
+     "next": "Ask, \"How much of it must I see to go on with it?\""
+    },
+    {
+     "see": "Flips where the rule says turn.",
+     "means": "The dot tells: after a flip it lies underneath.",
+     "next": "Do the move slowly with the paper shape."
+    },
+    {
+     "see": "The steps are not equal.",
+     "means": "The hand slips.",
+     "next": "Mark equal steps on the edge first."
+    }
+   ],
+   "safety": "Use blunt scissors, sitting down.",
+   "values": {
+    "where must you slide it so that it fits?": "Where must you slide it so that it fits?",
+    "where are the mirror lines?": "Where are the mirror lines?",
+    "which point can you hold with a pencil tip while you turn?": "Which point can you hold with a pencil tip while you turn?",
+    "what does it remind you of?": "What does it remind you of?"
+   }
+  },
+  "a-part-tells-the-rest": {
+   "title": "A part tells the rest",
+   "materials": "Squared paper with an 8 by 8 square drawn on it, both middle lines marked, and colored pencils.",
+   "setup": "Your child colors five squares in the upper left part, not in an even pattern.",
+   "say": "Say, \"The rule is: {r}. Finish the design, and color nothing that the rule does not ask for.\" Ask, \"How do you know where each one goes?\" Answer: {k}. Check by folding or by turning the sheet. Ask, \"How few squares did I have to know?\"",
+   "watch": [
+    {
+     "see": "Counts the distance from the line or the middle.",
+     "means": "Your child may have a sure way for each square.",
+     "next": "Your child gives you a part and a rule next."
+    },
+    {
+     "see": "Slides the part over instead of flipping it.",
+     "means": "Your child may be copying the look, not the move.",
+     "next": "Fold on the line and hold it against a bright window by day."
+    },
+    {
+     "see": "Mirrors where the rule says turn.",
+     "means": "These two look alike at first.",
+     "next": "Turn the sheet a quarter turn and ask, \"Does it look the same?\""
+    }
+   ],
+   "safety": "Use a window you can reach from the floor. No climbing on sills. Never look at the sun."
+  },
+  "find-the-move": {
+   "title": "Find the move",
+   "materials": "Thin paper that shows what is under it, and a pencil.",
+   "setup": "Look for {w}.",
+   "say": "Say, \"Trace a piece of it. Then move your thin paper until it fits again somewhere else.\" Ask, \"Did you slide it, turn it or flip it? Is there another move that works?\" What to expect: {h}.",
+   "watch": [
+    {
+     "see": "Finds the smallest slide that fits.",
+     "means": "Your child may see what the repeating piece is.",
+     "next": "Draw a line around one such piece."
+    },
+    {
+     "see": "Finds two moves in one pattern.",
+     "means": "Most patterns have several.",
+     "next": "Ask, \"Which one works on the whole thing, and which only on a part?\""
+    },
+    {
+     "see": "Says it looks nice, so it is symmetric.",
+     "means": "Your child may take the word to mean pretty.",
+     "next": "Ask, \"Which move leaves it the same? Show me.\""
+    }
+   ],
+   "safety": "Use only plants you know are safe. No climbing plants on trunks (poison ivy, dead ones too). No berries or mushrooms. Nothing in the mouth. Wash hands after. Trace on a rug, a cloth or a wall you can reach from the floor."
+  }
+ },
+ "lines": {
+  "ends": "Read the row from the other end. Is the order the same? Tap one. Then tap the check mark.",
+  "ends.same": "The first and last match, then the next two, all the way to the middle.",
+  "ends.other": "At least one pair does not match.",
+  "ends.w0": "From the other end it reads red, blue, blue, red. That is the same.",
+  "ends.w1": "From the other end it reads red, blue, red. That is the same.",
+  "ends.w2": "From the other end it reads star, moon, sun, moon, star. That is the same.",
+  "ends.w3": "From the other end it reads 1, 2, 3, 3, 2, 1. That is the same.",
+  "ends.w4": "From the other end it reads big, big, small, big, big. That is the same.",
+  "ends.w5": "From the other end it reads circle, square, circle, square, circle. That is the same.",
+  "ends.w6": "From the other end it reads blue, blue, red, red, blue, blue. That is the same.",
+  "ends.w7": "From the other end it reads 4, 7, 7, 4. That is the same.",
+  "ends.w8": "From the other end it reads tap, clap, clap, tap. That is the same.",
+  "ends.w9": "From the other end it reads sun, star, star, star, sun. That is the same.",
+  "ends.w10": "From the other end it reads blue, red, blue, red. Place 1 is different.",
+  "ends.w11": "From the other end it reads green, blue, red, green, blue, red. Place 1 is different.",
+  "ends.w12": "From the other end it reads star, sun, moon, star. Place 2 is different.",
+  "ends.w13": "From the other end it reads 3, 2, 1, 3, 2, 1. Place 1 is different.",
+  "ends.w14": "From the other end it reads big, big, small, big. Place 2 is different.",
+  "ends.w15": "From the other end it reads square, circle, square, square, circle. Place 1 is different.",
+  "ends.w16": "From the other end it reads blue, red, blue, red, red, blue. Place 3 is different.",
+  "ends.w17": "From the other end it reads 7, 4, 7, 4. Place 1 is different.",
+  "ends.w18": "From the other end it reads tap, tap, clap, tap. Place 2 is different.",
+  "ends.w19": "From the other end it reads sun, moon, moon, star, sun. Place 2 is different.",
+  "mirror.m1": "What stands on the right, going away from the mirror? Tap one. Then tap the check mark.",
+  "mirror.m1.why": "Next to the mirror stands green on both sides. Then comes blue, and red is farthest away.",
+  "mirror.m2": "What stands on the left, read from left to right? Tap one. Then tap the check mark.",
+  "mirror.m2.why": "Next to the mirror stands star on both sides. Then comes moon, and sun is farthest away.",
+  "mirror.m3": "What stands on the right, going away from the mirror? Tap one. Then tap the check mark.",
+  "mirror.m3.why": "Next to the mirror stands 6 on both sides. Then comes 4, and 1 is farthest away.",
+  "mirror.m4": "What stands on the left, read from left to right? Tap one. Then tap the check mark.",
+  "mirror.m4.why": "Next to the mirror stands big on both sides. Then comes big, and small is farthest away.",
+  "mirror.m5": "What stands on the right, going away from the mirror? Tap one. Then tap the check mark.",
+  "mirror.m5.why": "Next to the mirror stands star on both sides. Then comes square, and circle is farthest away.",
+  "mirror.m6": "What stands on the left, read from left to right? Tap one. Then tap the check mark.",
+  "mirror.m6.why": "Next to the mirror stands blue on both sides. Then comes red, and red is farthest away.",
+  "mirror.m7": "What stands on the right, going away from the mirror? Tap one. Then tap the check mark.",
+  "mirror.m7.why": "Next to the mirror stands shell on both sides. Then comes leaf, and leaf is farthest away.",
+  "mirror.m8": "What stands on the left, read from left to right? Tap one. Then tap the check mark.",
+  "mirror.m8.why": "Next to the mirror stands 2 on both sides. Then comes 5, and 5 is farthest away.",
+  "mirror.m9": "What stands on the right, going away from the mirror? Tap one. Then tap the check mark.",
+  "mirror.m9.why": "Next to the mirror stands fork on both sides. Then comes spoon, and cup is farthest away.",
+  "mirror.m10": "What stands on the left, read from left to right? Tap one. Then tap the check mark.",
+  "mirror.m10.why": "Next to the mirror stands moon on both sides. Then comes sun, and sun is farthest away.",
+  "letter": "Think of plain capital letters, drawn straight and evenly. What leaves this looking the same? Tap one. Then tap the check mark.",
+  "letter.f": "A fold makes the halves meet, but a half turn does not leave it as it was.",
+  "letter.t": "A half turn leaves it as it was, but no fold makes the halves meet.",
+  "letter.b": "Both a fold and a half turn work.",
+  "letter.n": "No fold and no half turn works.",
+  "letter.w0": "Fold A on a line that runs upright, and the halves meet. Turned half round, it stands wrong.",
+  "letter.w1": "Fold T on a line that runs upright, and the halves meet. Turned half round, it stands wrong.",
+  "letter.w2": "Fold E on a line that runs across, and the halves meet. Turned half round, it stands wrong.",
+  "letter.w3": "Fold C on a line that runs across, and the halves meet. Turned half round, it stands wrong.",
+  "letter.w4": "Fold MOM on a line that runs upright, and the halves meet. Turned half round, it stands wrong.",
+  "letter.w5": "Fold BOX on a line that runs across, and the halves meet. Turned half round, it stands wrong.",
+  "letter.w6": "Turned half round, S looks the same. No fold makes its halves meet.",
+  "letter.w7": "Turned half round, N looks the same. No fold makes its halves meet.",
+  "letter.w8": "Turned half round, Z looks the same. No fold makes its halves meet.",
+  "letter.w9": "Turned half round, SOS looks the same. No fold makes its halves meet.",
+  "letter.w10": "Turned half round, NOON looks the same. No fold makes its halves meet.",
+  "letter.w11": "Turned half round, SIS looks the same. No fold makes its halves meet.",
+  "letter.w12": "H can be folded upright and across. A half turn also leaves it as it was.",
+  "letter.w13": "I can be folded upright and across. A half turn also leaves it as it was.",
+  "letter.w14": "O can be folded upright and across. A half turn also leaves it as it was.",
+  "letter.w15": "X can be folded upright and across. A half turn also leaves it as it was.",
+  "letter.w16": "OXO can be folded upright and across. A half turn also leaves it as it was.",
+  "letter.w17": "HOH can be folded upright and across. A half turn also leaves it as it was.",
+  "letter.w18": "No fold and no half turn leaves F as it was.",
+  "letter.w19": "No fold and no half turn leaves G as it was.",
+  "letter.w20": "No fold and no half turn leaves J as it was.",
+  "letter.w21": "No fold and no half turn leaves L as it was.",
+  "letter.w22": "No fold and no half turn leaves P as it was.",
+  "letter.w23": "No fold and no half turn leaves R as it was."
+ }
+}

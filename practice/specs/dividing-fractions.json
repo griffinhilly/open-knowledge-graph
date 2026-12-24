@@ -1,0 +1,817 @@
+{
+ "topic": "dividing-fractions",
+ "understand": {
+  "fit": "3 ÷ 1/4 asks how many quarters fit into 3",
+  "share": "1/2 ÷ 3 asks how much each gets when 3 share a half",
+  "size": "dividing by less than 1 gives more than you had; dividing by more than 1 gives less",
+  "same": "in the same kind of parts it is a count: 3/4 ÷ 3/8 is 6 eighths ÷ 3 eighths, 2",
+  "flip": "dividing by 1/4 is the same as times 4; so for any fraction: turn over the one you divide by"
+ },
+ "can": {
+  "more-or-less-than-before": {
+   "claim": "recognize",
+   "does": "tells before working whether the result grows"
+  },
+  "how-much-is-it": {
+   "claim": "produce",
+   "does": "divides with fractions"
+  },
+  "which-line-fits-the-story": {
+   "claim": "recognize",
+   "does": "finds what is cut up and what it is cut into"
+  },
+  "how-many-scoops": {
+   "claim": "transfer",
+   "does": "bets how many times a cup fits, then pours"
+  },
+  "share-a-part": {
+   "claim": "produce",
+   "does": "shares a fraction and names the new part"
+  },
+  "is-that-so": {
+   "claim": "explain",
+   "does": "judges a claim about dividing"
+  }
+ },
+ "errors": {
+  "misses-a-hidden-one": {
+   "looks": "does not see that 4/4 is 1",
+   "suggests": "may look at the digits only",
+   "next": "ask: how much is 4/4 of a pizza?"
+  },
+  "thinks-division-shrinks": {
+   "looks": "goes by the sign: dividing makes less",
+   "suggests": "may carry over what is true for 2, 3, 4",
+   "next": "ask: is the second number more than 1, less, or just 1?"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group",
+   "suggests": "may be guessing, or worked too fast",
+   "next": "say the reason for each group aloud, then try this one again"
+  },
+  "thinks-times-grows": {
+   "looks": "goes by the sign: multiplying makes more",
+   "suggests": "may carry over what is true for 2, 3, 4",
+   "next": "ask: is the second number more than 1, less, or just 1?"
+  },
+  "multiplies-instead": {
+   "looks": "multiplies where the question is how many fit, or how it is shared",
+   "suggests": "may forget what the division asks",
+   "next": "ask: how many of these fit into it?"
+  },
+  "one-group-off": {
+   "looks": "is off by one",
+   "suggests": "may have counted the first one twice",
+   "next": "draw it and count again"
+  },
+  "flips-the-wrong-one": {
+   "looks": "turns the wrong number over",
+   "suggests": "may remember a trick without its reason",
+   "next": "ask: about how large must the answer be?"
+  },
+  "adds-instead": {
+   "looks": "adds the two numbers",
+   "suggests": "may not look at the sign",
+   "next": "read the line aloud"
+  },
+  "turns-the-division-round": {
+   "looks": "divides the two numbers the other way round",
+   "suggests": "may think that the order does not matter",
+   "next": "ask: what is being shared or cut up?"
+  },
+  "follows-the-word": {
+   "looks": "divides where the story asks for so many times an amount",
+   "suggests": "may go by one word or by the numbers, not by what happens",
+   "next": "act the story out: what happens, and what is asked?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "more-or-less-than-before",
+   "can": "more-or-less-than-before",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "grow",
+    "groups": {
+     "m": "more than the first number",
+     "s": "just as much",
+     "l": "less than the first number"
+    },
+    "items": [
+     {
+      "t": "8 ÷ 1/2",
+      "g": "m",
+      "e": {
+       "l": "thinks-division-shrinks",
+       "s": "wrong-group"
+      },
+      "w": "w0"
+     },
+     {
+      "t": "5 ÷ 1/3",
+      "g": "m",
+      "e": {
+       "l": "thinks-division-shrinks",
+       "s": "wrong-group"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "1/2 ÷ 1/4",
+      "g": "m",
+      "e": {
+       "l": "thinks-division-shrinks",
+       "s": "wrong-group"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "6 ÷ 3/4",
+      "g": "m",
+      "e": {
+       "l": "thinks-division-shrinks",
+       "s": "wrong-group"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "8 × 3/2",
+      "g": "m",
+      "e": {
+       "l": "wrong-group",
+       "s": "wrong-group"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "2/3 ÷ 1/6",
+      "g": "m",
+      "e": {
+       "l": "thinks-division-shrinks",
+       "s": "wrong-group"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "1/2 × 3",
+      "g": "m",
+      "e": {
+       "l": "wrong-group",
+       "s": "wrong-group"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "8 × 1/2",
+      "g": "l",
+      "e": {
+       "m": "thinks-times-grows",
+       "s": "wrong-group"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "1/2 ÷ 4",
+      "g": "l",
+      "e": {
+       "m": "wrong-group",
+       "s": "wrong-group"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "6 ÷ 3/2",
+      "g": "l",
+      "e": {
+       "m": "wrong-group",
+       "s": "wrong-group"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "9 ÷ 2",
+      "g": "l",
+      "e": {
+       "m": "wrong-group",
+       "s": "wrong-group"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "5 × 2/3",
+      "g": "l",
+      "e": {
+       "m": "thinks-times-grows",
+       "s": "wrong-group"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "1/3 ÷ 2",
+      "g": "l",
+      "e": {
+       "m": "wrong-group",
+       "s": "wrong-group"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "10 ÷ 5/4",
+      "g": "l",
+      "e": {
+       "m": "wrong-group",
+       "s": "wrong-group"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "7 ÷ 1",
+      "g": "s",
+      "e": {
+       "m": "wrong-group",
+       "l": "thinks-division-shrinks"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "5 ÷ 4/4",
+      "g": "s",
+      "e": {
+       "m": "misses-a-hidden-one",
+       "l": "misses-a-hidden-one"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "1/2 ÷ 3/3",
+      "g": "s",
+      "e": {
+       "m": "misses-a-hidden-one",
+       "l": "misses-a-hidden-one"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "9 × 2/2",
+      "g": "s",
+      "e": {
+       "m": "misses-a-hidden-one",
+       "l": "misses-a-hidden-one"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "6 × 1",
+      "g": "s",
+      "e": {
+       "m": "thinks-times-grows",
+       "l": "wrong-group"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "2/5 ÷ 1",
+      "g": "s",
+      "e": {
+       "m": "wrong-group",
+       "l": "thinks-division-shrinks"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "4 × 8/8",
+      "g": "s",
+      "e": {
+       "m": "misses-a-hidden-one",
+       "l": "misses-a-hidden-one"
+      },
+      "w": "w20"
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "how-much-is-it",
+   "can": "how-much-is-it",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "div",
+    "items": [
+     {
+      "id": "d1",
+      "show": "3 ÷ 1/4",
+      "a": "12",
+      "no": {
+       "3/4": "multiplies-instead",
+       "1/12": "flips-the-wrong-one"
+      }
+     },
+     {
+      "id": "d2",
+      "show": "4 ÷ 1/2",
+      "a": "8",
+      "no": {
+       "2": "multiplies-instead",
+       "9": "one-group-off"
+      }
+     },
+     {
+      "id": "d3",
+      "show": "5 ÷ 1/3",
+      "a": "15",
+      "no": {
+       "1 2/3": "multiplies-instead",
+       "1/15": "flips-the-wrong-one"
+      }
+     },
+     {
+      "id": "d4",
+      "show": "1/2 ÷ 3",
+      "a": "1/6",
+      "no": {
+       "6": "flips-the-wrong-one",
+       "1 1/2": "multiplies-instead"
+      }
+     },
+     {
+      "id": "d5",
+      "show": "1/3 ÷ 4",
+      "a": "1/12",
+      "no": {
+       "12": "flips-the-wrong-one",
+       "1 1/3": "multiplies-instead"
+      }
+     },
+     {
+      "id": "d6",
+      "show": "1/4 ÷ 2",
+      "a": "1/8",
+      "no": {
+       "8": "flips-the-wrong-one",
+       "1/2": "multiplies-instead"
+      }
+     },
+     {
+      "id": "d7",
+      "show": "2/3 ÷ 1/6",
+      "a": "4",
+      "no": {
+       "5": "one-group-off",
+       "1/9": "multiplies-instead"
+      }
+     },
+     {
+      "id": "d8",
+      "show": "3/4 ÷ 1/8",
+      "a": "6",
+      "no": {
+       "3/32": "multiplies-instead",
+       "1/6": "flips-the-wrong-one"
+      }
+     },
+     {
+      "id": "d9",
+      "show": "3/4 ÷ 3/8",
+      "a": "2",
+      "no": {
+       "3": "one-group-off",
+       "9/32": "multiplies-instead"
+      }
+     },
+     {
+      "id": "d10",
+      "show": "1/2 ÷ 3/4",
+      "a": "2/3",
+      "no": {
+       "1 1/2": "flips-the-wrong-one",
+       "1 1/4": "adds-instead"
+      }
+     },
+     {
+      "id": "d11",
+      "show": "1/5 ÷ 2",
+      "a": "1/10",
+      "no": {
+       "10": "flips-the-wrong-one",
+       "2/5": "multiplies-instead"
+      }
+     },
+     {
+      "id": "d12",
+      "show": "6 ÷ 2/3",
+      "a": "9",
+      "no": {
+       "4": "multiplies-instead",
+       "1/9": "flips-the-wrong-one"
+      }
+     },
+     {
+      "id": "d13",
+      "show": "5 ÷ 1/2",
+      "a": "10",
+      "no": {
+       "11": "one-group-off",
+       "2 1/2": "multiplies-instead"
+      }
+     },
+     {
+      "id": "d14",
+      "show": "2 ÷ 3/4",
+      "a": "2 2/3",
+      "no": {
+       "1 1/2": "multiplies-instead",
+       "3/8": "flips-the-wrong-one"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "which-line-fits-the-story",
+   "can": "which-line-fits-the-story",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "story",
+    "items": [
+     {
+      "id": "t1",
+      "show": "We have 3 cups of rice. One scoop holds 1/4 cup. How many scoops is that?",
+      "a": "3 ÷ 1/4",
+      "no": {
+       "3 × 1/4": "multiplies-instead",
+       "1/4 ÷ 3": "turns-the-division-round"
+      }
+     },
+     {
+      "id": "t2",
+      "show": "Half a pizza is shared fairly by 3 people. How much of a pizza does each get?",
+      "a": "1/2 ÷ 3",
+      "no": {
+       "3 ÷ 1/2": "turns-the-division-round",
+       "1/2 × 3": "multiplies-instead"
+      }
+     },
+     {
+      "id": "t3",
+      "show": "A ribbon is 4 yards long. Each bow takes 2/3 of a yard. How many bows can we make?",
+      "a": "4 ÷ 2/3",
+      "no": {
+       "4 × 2/3": "multiplies-instead",
+       "2/3 ÷ 4": "turns-the-division-round"
+      }
+     },
+     {
+      "id": "t4",
+      "show": "There are 3 cups of rice. We cook 1/4 of it. How much do we cook?",
+      "a": "3 × 1/4",
+      "no": {
+       "3 ÷ 1/4": "follows-the-word",
+       "1/4 ÷ 3": "follows-the-word"
+      }
+     },
+     {
+      "id": "t5",
+      "show": "Four friends share 1/3 of a pan of cornbread fairly. How much of the pan does each get?",
+      "a": "1/3 ÷ 4",
+      "no": {
+       "4 ÷ 1/3": "turns-the-division-round",
+       "1/3 × 4": "multiplies-instead"
+      }
+     },
+     {
+      "id": "t6",
+      "show": "A path is 2 miles long. There is a bench every 1/5 of a mile. How many such stretches are there?",
+      "a": "2 ÷ 1/5",
+      "no": {
+       "2 × 1/5": "multiplies-instead",
+       "1/5 ÷ 2": "turns-the-division-round"
+      }
+     },
+     {
+      "id": "t7",
+      "show": "A bow takes 2/3 of a yard of ribbon. We make 4 bows. How much ribbon do we need?",
+      "a": "4 × 2/3",
+      "no": {
+       "4 ÷ 2/3": "follows-the-word",
+       "2/3 ÷ 4": "follows-the-word"
+      }
+     },
+     {
+      "id": "t8",
+      "show": "A jug holds 3/4 of a gallon. A cup holds 1/16 of a gallon. How many cups fill the jug?",
+      "a": "3/4 ÷ 1/16",
+      "no": {
+       "3/4 × 1/16": "multiplies-instead",
+       "1/16 ÷ 3/4": "turns-the-division-round"
+      }
+     },
+     {
+      "id": "t9",
+      "show": "Three people each eat 1/2 of a pizza. How much pizza do they eat?",
+      "a": "3 × 1/2",
+      "no": {
+       "3 ÷ 1/2": "follows-the-word",
+       "1/2 ÷ 3": "follows-the-word"
+      }
+     },
+     {
+      "id": "t10",
+      "show": "A job of 6 hours is done in turns of 3/4 of an hour. How many turns are there?",
+      "a": "6 ÷ 3/4",
+      "no": {
+       "6 × 3/4": "multiplies-instead",
+       "3/4 ÷ 6": "turns-the-division-round"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "how-many-scoops",
+   "can": "how-many-scoops",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "1 cup",
+      "c": "1/4 cup",
+      "r": "4",
+      "w": "1 ÷ 1/4"
+     },
+     {
+      "a": "2 cups",
+      "c": "1/3 cup",
+      "r": "6",
+      "w": "2 ÷ 1/3"
+     },
+     {
+      "a": "1 1/2 cups",
+      "c": "1/2 cup",
+      "r": "3",
+      "w": "1 1/2 ÷ 1/2"
+     },
+     {
+      "a": "1 cup",
+      "c": "2/3 cup",
+      "r": "1 1/2: one full, then half of one",
+      "w": "1 ÷ 2/3"
+     },
+     {
+      "a": "2/3 cup",
+      "c": "1/3 cup",
+      "r": "2",
+      "w": "2/3 ÷ 1/3"
+     }
+    ]
+   },
+   "materials": "measuring cups | water in a jug | a bowl | a tray and a cloth | for 2/3 cup without such a cup: fill 1/3 cup twice",
+   "setup": "put {a} of water into the bowl, on the tray",
+   "ask": "say: we take it out with the measure of {c} | ask first: how many times will it fit? how would you write that? | answer: {w} | your child scoops or pours and counts | answer: {r}",
+   "watch": [
+    {
+     "see": "bets by asking how many make one cup",
+     "means": "may see that dividing counts how many fit",
+     "next": "ask: and if we had twice as much water?"
+    },
+    {
+     "see": "bets less than there was, because it is dividing",
+     "means": "may think that dividing always makes less",
+     "next": "ask: how many quarter cups fill one cup?"
+    },
+    {
+     "see": "does not know what to call the last part",
+     "means": "the rest is a part of a scoop, not of a cup",
+     "next": "ask: how much of the measure is full now?"
+    },
+    {
+     "see": "the count is a little off",
+     "means": "water sticks and spills",
+     "next": "pour full cups back in to see if it fits"
+    }
+   ],
+   "safety": "wipe up spills at once, a wet floor is slippery | empty the bowl when you are done | keep small children away from the water"
+  },
+  {
+   "id": "share-a-part",
+   "can": "share-a-part",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "f": "1/2",
+      "n": "3",
+      "r": "1/6",
+      "k": "six such parts fill the sheet"
+     },
+     {
+      "f": "1/3",
+      "n": "2",
+      "r": "1/6",
+      "k": "six such parts fill the sheet"
+     },
+     {
+      "f": "1/4",
+      "n": "3",
+      "r": "1/12",
+      "k": "twelve such parts fill the sheet"
+     },
+     {
+      "f": "3/4",
+      "n": "2",
+      "r": "3/8",
+      "k": "an eighth is half of a fourth, and there are three of them"
+     },
+     {
+      "f": "2/3",
+      "n": "4",
+      "r": "1/6",
+      "k": "each third is cut in two, four parts in all"
+     }
+    ]
+   },
+   "materials": "a sheet of paper | pencil",
+   "setup": "your child folds or draws the sheet into equal parts and shades {f} of it",
+   "ask": "say: {n} people share the shaded part fairly. Show each part | ask: how much of the whole sheet does each get? | answer: {r}: {k} | then: write it as a division | answer: {f} ÷ {n} = {r}",
+   "watch": [
+    {
+     "see": "goes on cutting the unshaded parts too",
+     "means": "sees that the name depends on the whole sheet",
+     "next": "ask: what if one more person comes?"
+    },
+    {
+     "see": "names the part of the shaded piece, such as 1/3 for 1/2 ÷ 3",
+     "means": "right for the shaded piece, but the whole is the sheet",
+     "next": "ask: how many of these would fill the whole sheet?"
+    },
+    {
+     "see": "cuts unequal parts",
+     "means": "the drawing is hard",
+     "next": "fold instead of drawing"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "is-that-so",
+   "can": "is-that-so",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "5 ÷ 1/2 is 2 1/2, because half of 5 is 2 1/2",
+      "a": "not so: half of 5 is 5 ÷ 2; 5 ÷ 1/2 asks how many halves fit into 5: 10"
+     },
+     {
+      "s": "2/3 ÷ 3/4 is 3/2 × 4/3",
+      "a": "not so: turn over the one you divide by, not the first: 2/3 × 4/3 = 8/9"
+     },
+     {
+      "s": "6 ÷ 1/3 and 6 × 3 are the same",
+      "a": "right: each 1 holds 3 thirds, so 6 hold 18"
+     },
+     {
+      "s": "dividing always makes a number smaller",
+      "a": "only when you divide by more than 1 and start with more than 0; 3 ÷ 1/4 is 12"
+     },
+     {
+      "s": "4/5 ÷ 2/5 is 2/5",
+      "a": "not so: 2 fifths fit into 4 fifths just 2 times"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write down the claim",
+   "ask": "say: somebody says: {s} | ask: is that so? how can you show it? | answer: {a}",
+   "watch": [
+    {
+     "see": "draws it, or asks how many fit",
+     "means": "has a way to test the rule",
+     "next": "ask your child to make up a false claim for you"
+    },
+    {
+     "see": "uses the rule and cannot say why",
+     "means": "the rule is right; the reason is still open",
+     "next": "go back to 3 ÷ 1/4 and draw three sheets"
+    },
+    {
+     "see": "agrees with a wrong one",
+     "means": "these are the usual slips",
+     "next": "ask: about how large must it be?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "a part of a part": "multiplying-fractions",
+  "the leftover when sharing whole things": "fractions-as-division"
+ },
+ "sources": [
+  "https://mrbartonmaths.com/dividing-fractions-probing-questions/"
+ ],
+ "lines": {
+  "grow": "Do not work it out. How does the result compare with the first number?",
+  "grow.m": "dividing by less than 1, or multiplying by more than 1",
+  "grow.s": "dividing or multiplying by 1",
+  "grow.l": "dividing by more than 1, or multiplying by less than 1",
+  "grow.w0": "16 halves fit into 8",
+  "grow.w1": "15 thirds fit into 5",
+  "grow.w2": "2 quarters fit into a half, and 2 is more than 1/2",
+  "grow.w3": "3/4 is less than 1, so it fits more than 6 times",
+  "grow.w4": "3/2 is more than 1",
+  "grow.w5": "4 sixths fit into 2/3",
+  "grow.w6": "three halves are more than one",
+  "grow.w7": "half of 8 is 4",
+  "grow.w8": "a half shared by 4",
+  "grow.w9": "3/2 is more than 1, so it fits fewer than 6 times",
+  "grow.w10": "9 shared by 2",
+  "grow.w11": "2/3 is less than 1",
+  "grow.w12": "a third shared by 2",
+  "grow.w13": "5/4 is more than 1",
+  "grow.w14": "1 fits into 7 seven times",
+  "grow.w15": "4/4 is 1",
+  "grow.w16": "3/3 is 1",
+  "grow.w17": "2/2 is 1",
+  "grow.w18": "one time 6",
+  "grow.w19": "1 changes nothing",
+  "grow.w20": "8/8 is 1",
+  "div.d1": "What is it?",
+  "div.d1.why": "4 times 1/4 make 1, so 3 holds 12",
+  "div.d2": "What is it?",
+  "div.d2.why": "2 times 1/2 make 1, so 4 holds 8",
+  "div.d3": "What is it?",
+  "div.d3.why": "3 times 1/3 make 1, so 5 holds 15",
+  "div.d4": "What is it?",
+  "div.d4.why": "cut 1/2 into 3 equal parts; each is 1/6",
+  "div.d5": "What is it?",
+  "div.d5.why": "cut 1/3 into 4 equal parts; each is 1/12",
+  "div.d6": "What is it?",
+  "div.d6.why": "cut 1/4 into 2 equal parts; each is 1/8",
+  "div.d7": "What is it?",
+  "div.d7.why": "6 times 1/6 make 1, so 2/3 holds 4",
+  "div.d8": "What is it?",
+  "div.d8.why": "8 times 1/8 make 1, so 3/4 holds 6",
+  "div.d9": "What is it?",
+  "div.d9.why": "in equal parts: 24/32 ÷ 12/32 = 24 ÷ 12 = 2",
+  "div.d10": "What is it?",
+  "div.d10.why": "in equal parts: 4/8 ÷ 6/8 = 4 ÷ 6 = 2/3",
+  "div.d11": "What is it?",
+  "div.d11.why": "cut 1/5 into 2 equal parts; each is 1/10",
+  "div.d12": "What is it?",
+  "div.d12.why": "in equal parts: 18/3 ÷ 2/3 = 18 ÷ 2 = 9",
+  "div.d13": "What is it?",
+  "div.d13.why": "2 times 1/2 make 1, so 5 holds 10",
+  "div.d14": "What is it?",
+  "div.d14.why": "in equal parts: 8/4 ÷ 3/4 = 8 ÷ 3 = 2 2/3",
+  "story.t1": "Which line fits the story?",
+  "story.t1.why": "how many quarters fit into 3",
+  "story.t2": "Which line fits the story?",
+  "story.t2.why": "the half is cut into 3 equal parts",
+  "story.t3": "Which line fits the story?",
+  "story.t3.why": "how many pieces of 2/3 fit into 4",
+  "story.t4": "Which line fits the story?",
+  "story.t4.why": "a fourth of 3 cups is asked for",
+  "story.t5": "Which line fits the story?",
+  "story.t5.why": "the third is cut into 4 equal parts",
+  "story.t6": "Which line fits the story?",
+  "story.t6.why": "how many fifths fit into 2",
+  "story.t7": "Which line fits the story?",
+  "story.t7.why": "four times two thirds",
+  "story.t8": "Which line fits the story?",
+  "story.t8.why": "how many sixteenths fit into 3/4",
+  "story.t9": "Which line fits the story?",
+  "story.t9.why": "three halves together",
+  "story.t10": "Which line fits the story?",
+  "story.t10.why": "how many turns of 3/4 fit into 6"
+ }
+}

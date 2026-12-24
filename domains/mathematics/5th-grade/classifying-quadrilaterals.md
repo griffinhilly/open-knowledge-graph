@@ -23,29 +23,40 @@ status: validated
 # Classifying Quadrilaterals
 
 ## Core Idea
-Quadrilaterals form a hierarchy based on properties of sides and angles. A parallelogram has two pairs of parallel sides. A rectangle is a parallelogram with four right angles. A rhombus is a parallelogram with four equal sides. A square is both a rectangle and a rhombus -- it has four right angles and four equal sides. A trapezoid has exactly one pair of parallel sides (in the U.S. definition). Understanding this hierarchy means understanding that properties accumulate: every square has all the properties of rectangles, rhombuses, and parallelograms. This hierarchical thinking is an example of mathematical classification and logical inclusion.
+Quadrilaterals form a hierarchy based on properties of sides and angles. A parallelogram has two pairs of parallel sides. A rectangle is a parallelogram with four right angles. A rhombus is a parallelogram with four equal sides. A square is both a rectangle and a rhombus -- it has four right angles and four equal sides. Schools use two rules for a trapezoid: exactly one pair of parallel sides, or at least one pair. Ask which one your class uses. Understanding this hierarchy means understanding that properties accumulate: every square has all the properties of rectangles, rhombuses, and parallelograms. This hierarchical thinking is an example of mathematical classification and logical inclusion.
 
 ## How It's Best Learned
-Use property cards (has right angles, has parallel sides, has equal sides) and sort quadrilaterals by which properties they have. Build a hierarchy diagram showing the relationships. Use "always, sometimes, never" questions: "A parallelogram is sometimes a rectangle." Have students draw quadrilaterals given property constraints. Use rulers and protractors to verify classifications.
+You need stiff paper strips (two long, two short), tape, a ruler, a pencil and a sheet of paper for its square corner. If you use stiff cardboard, a grown-up cuts it.
+
+1. Lay the strips as a frame, long and short in turn. Tape the corners loosely.
+2. Make the corners square. Now it is a rectangle. Count what is true: opposite sides are equal and parallel, and there are four right angles.
+3. Push one corner to the side. Now it is a parallelogram without right angles. Its sides did not change, but its angles did.
+4. Think of four equal strips. With square corners they make a square, and pushed over a rhombus.
+5. For any drawing ask three questions. Which sides are parallel? Which are equal? Are there right angles?
+6. Write all the names that fit. A square gets four: square, rectangle, rhombus and parallelogram.
+7. Play a game. Somebody says one fact, such as: all sides are equal. You say the closest name you can be sure of: a rhombus, not a square.
+
+If you are stuck, read the rule of the name and check it point by point.
 
 ## Common Misconceptions
-- Thinking squares are not rectangles (or that rectangles are not parallelograms).
-- Confusing rhombus with diamond -- rhombus is defined by equal side lengths, not orientation.
-- Not recognizing that a shape can belong to multiple categories simultaneously.
-- Thinking trapezoids must be isosceles (have equal non-parallel sides).
+- You may say that a square is no rectangle. A rectangle needs four right angles, and a square has them. Equal sides do no harm.
+- You may say that rectangles are not parallelograms. Check their opposite sides: they are parallel.
+- You may call a square on its corner a new shape, a diamond. Turn the paper, and you see that the sides and angles are the same.
+- You may be sure too soon. A shape with four equal sides may lean, so call it a rhombus, not a square.
+- You may think that a trapezoid must look even on both sides. Its slanted sides may differ.
 
 ## Questions
 
 ```yaml
-- question: "A student says: 'A square is not a rectangle because rectangles don't have to have equal sides, and squares do — so they're different shapes.' What is wrong with this reasoning?"
+- question: "Somebody says: A square is not a rectangle, because a rectangle does not need equal sides and a square does. What is right?"
   type: multiple-choice
   options:
-    - "Nothing — the student is correct that squares and rectangles are distinct, non-overlapping categories"
-    - "The student has the properties backward — rectangles have equal sides and squares have right angles"
-    - "The student confuses 'different' with 'not included in.' A square satisfies every property a rectangle requires (four right angles, two pairs of parallel sides), plus has the bonus of equal sides — so it is always a rectangle"
-    - "The statement is partially correct — a square is not a rectangle unless it is also a rhombus"
+    - "They are right. A shape can have only one name, so it is one or the other."
+    - "They mixed it up. Rectangles have equal sides, squares have right angles."
+    - "A square has four right angles, so it is a rectangle as well."
+    - "A square is a rectangle only when it lies flat on one side."
   answer: 2
-  explanation: "Rectangle is defined by its required properties: four right angles and two pairs of parallel sides. A square has four right angles and two pairs of parallel sides — it satisfies every requirement for being a rectangle. Having additional properties (equal sides) doesn't disqualify it. The relationship is logical inclusion: square ⊂ rectangle. Saying 'a square isn't a rectangle because it has extra properties' is like saying a golden retriever isn't a dog because it has a specific coat. The category contains everything meeting the criteria, and squares qualify completely."
+  explanation: "A rectangle needs four right angles, and a square has them. Its equal sides are something extra and do no harm. In the same way a poodle is still a dog."
 
 - question: "Which of the following is ALWAYS true, regardless of any additional properties a shape may have?"
   type: multiple-choice
@@ -60,25 +71,32 @@ Use property cards (has right angles, has parallel sides, has equal sides) and s
 - question: "A shape can only belong to one quadrilateral category at a time — a square is a square, not also a rectangle or a rhombus."
   type: true-false
   answer: false
-  explanation: "Shapes can and do belong to multiple categories simultaneously. A square is a quadrilateral, a parallelogram, a rectangle, and a rhombus — all at once. It satisfies every property each of those categories requires. The hierarchy is: square ⊂ rectangle ⊂ parallelogram ⊂ quadrilateral, and also square ⊂ rhombus ⊂ parallelogram ⊂ quadrilateral. Category membership is about satisfying property requirements, not about being a 'pure' member of a single group."
+  explanation: "Shapes can and do belong to multiple categories simultaneously. A square is a quadrilateral, a parallelogram, a rectangle, and a rhombus — all at once. It satisfies every property each of those categories requires. Every square is a rectangle and a rhombus. Every rectangle and every rhombus is a parallelogram, and every parallelogram is a quadrilateral. Category membership is about satisfying property requirements, not about being a 'pure' member of a single group."
 
 - question: "Every rectangle is also a parallelogram, because rectangles have two pairs of parallel sides."
   type: true-false
   answer: true
   explanation: "Yes — this is a direct consequence of the property hierarchy. A parallelogram is defined as having two pairs of parallel sides. A rectangle is defined as a parallelogram with four right angles — the parallelogram properties (two pairs of parallel sides, opposite sides equal, opposite angles equal) are inherited. Every rectangle automatically satisfies everything needed to be a parallelogram. The rectangle adds constraints on top; it does not lose the parallelogram properties."
 
-- question: "A student says 'rectangles and squares are different shapes.' What is wrong with this statement, and how does the hierarchy of quadrilateral properties explain the correct relationship?"
+- question: "Somebody says: Rectangles and squares are different shapes. What would you tell them?"
   type: short-answer
-  answer: "The statement conflates 'different in appearance' with 'different categories.' A square is a special case of rectangle — one where all four sides are equal. The rectangle category is defined by having four right angles and two pairs of parallel sides. A square satisfies both requirements, so it belongs to the rectangle category. The hierarchy shows that properties accumulate: square ⊂ rectangle ⊂ parallelogram ⊂ quadrilateral. A square doesn't leave the rectangle category by having extra properties; it is the most constrained member of it."
-  explanation: "This is the key conceptual shift in quadrilateral classification: moving from 'different shapes look different' to 'categories are defined by properties, and shapes can satisfy multiple category definitions simultaneously.' A square is a rectangle the way a square meal is still a meal — the extra properties don't cancel membership, they add to it. Understanding this logical inclusion structure is what allows 'always, sometimes, never' questions to be answered correctly."
+  answer: "A rectangle needs four right angles. A square has four right angles, so every square is a rectangle. Not every rectangle is a square, because its sides may differ."
+  explanation: "Names of shapes stand for rules. A shape has every name whose rules it keeps. Extra features, such as equal sides, do not take a name away."
 ```
 
 ## Explainer
 
-You already know how to classify 2D shapes by their basic properties, and you can identify parallel and perpendicular lines. Quadrilateral classification takes those two skills and builds a logical system from them — one where the categories nest inside each other like Russian dolls. The key insight is that quadrilaterals are not just different shapes side by side; they form a **hierarchy** based on which properties each shape has.
+A **quadrilateral** has four straight sides. More rules give a shape more names.
 
-Start with the broadest category: any four-sided polygon is a **quadrilateral**. Now add one property — two pairs of parallel sides — and you get a **parallelogram**. Every parallelogram has opposite sides that are equal in length and opposite angles that are equal. From there, add more constraints to get more specific shapes. Add "all four angles must be right angles" to a parallelogram and you get a **rectangle**. Add "all four sides must be equal length" to a parallelogram and you get a **rhombus**. Add *both* constraints — right angles *and* equal sides — and you get a **square**.
+- A **parallelogram** has two pairs of opposite sides that are parallel. Its opposite sides are then equal too.
+- A **rectangle** has four right angles.
+- A **rhombus** has four equal sides.
+- A **square** has both, four right angles and four equal sides.
 
-Here is the critical logical consequence of this hierarchy: **every square is a rectangle, and every square is also a rhombus**. A square satisfies every property a rectangle requires (four right angles, two pairs of parallel sides) plus the bonus of equal sides. Saying "a square is not a rectangle" is like saying "a golden retriever is not a dog." The category contains everything with those properties, and squares qualify completely. The hierarchy flows: square ⊂ rectangle ⊂ parallelogram ⊂ quadrilateral.
+Rectangles and rhombuses always have two parallel pairs, so both are parallelograms. A square keeps all these rules. So it is also a rectangle, a rhombus and a parallelogram, just as a poodle is also a dog and an animal. It does not go back the other way, because most rectangles are not squares.
 
-The **trapezoid** sits outside the parallelogram family (in the U.S. definition) because it has exactly *one* pair of parallel sides, not two. It's a quadrilateral but not a parallelogram. "Always, sometimes, never" questions test this hierarchy thinking directly: "A rectangle is ___ a square." The answer is *sometimes* — when all four sides happen to be equal. "A square is ___ a rectangle." The answer is *always* — by definition. Getting these right requires understanding that the question is about the logical relationship between property sets, not about what a "typical" drawing of the shape looks like.
+What can you be sure of when you know only a little? Say the sides are 5, 3, 5 and 3 inches in this order. Then it is a parallelogram, but it may lean. Add one right angle, and it is a rectangle. Three right angles are enough for a rectangle too. The four angles of a quadrilateral make 360 degrees together, so the last one must also be 90.
+
+The **trapezoid** needs some care, because schools use two rules. Some say that it has exactly one pair of parallel sides. Others say that it has at least one pair. By the second rule every parallelogram is a trapezoid too. Ask which rule your class uses.
+
+Turning a shape changes no name. A square that stands on one corner still has four equal sides and four right angles, so it is still a square.

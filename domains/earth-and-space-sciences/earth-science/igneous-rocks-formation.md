@@ -27,7 +27,7 @@ status: validated
 Igneous rocks form when hot, melted rock (called magma underground or lava at the surface) cools and hardens. When magma cools slowly deep underground, the minerals have time to grow into large crystals you can see, producing rocks like granite. When lava cools quickly at the surface, the crystals are tiny or absent, producing rocks like basalt or obsidian. The speed of cooling — not what the rock is made of — determines whether the crystals are big or small.
 
 ## How It's Best Learned
-Compare hand samples of granite (large visible crystals) and basalt (smooth, no visible crystals) side by side and ask students to hypothesize why they look so different. A sugar crystal experiment works well: dissolve sugar in hot water, then compare crystals from a solution cooled slowly over days versus one cooled quickly — slow cooling produces larger crystals. Connect to volcanoes students may have seen in videos.
+Compare hand samples of granite (large visible crystals) and basalt (smooth, no visible crystals) side by side and ask students to hypothesize why they look so different. A sugar crystal experiment works well: an adult makes the hot sugar water and pours it into heat-proof cups, because hot sugar syrup sticks and burns deeply, and learners get it when it has cooled. Then compare crystals from a solution cooled slowly over days versus one cooled quickly — slow cooling produces larger crystals. Connect to volcanoes students may have seen in videos.
 
 ## Common Misconceptions
 - All igneous rocks come from volcanoes. Many form underground from magma that never reaches the surface (like granite).

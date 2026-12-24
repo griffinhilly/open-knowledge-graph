@@ -1,0 +1,142 @@
+{
+  "title": "Tempo words",
+  "intro": "Your child is learning what Italian tempo words such as allegro and adagio say about speed.",
+  "errors": {
+    "tempo-is-loudness": {
+      "means": "Fast and loud often come together, so your child may mix them up.",
+      "next": "Whisper something very fast and ask, \"Is it loud?\""
+    },
+    "the-word-is-exact": {
+      "means": "Your child may think of the word as one exact number.",
+      "next": "Let two people walk. Ask, \"Do they walk at the same speed?\""
+    },
+    "the-word-is-a-mood": {
+      "means": "The Italian word allegro does mean cheerful.",
+      "next": "Ask, \"Can something fast be scary?\""
+    },
+    "turns-the-order-around": {
+      "means": "Your child may mix the two words up.",
+      "next": "Think of adagio as \"take your time\" and allegro as \"get going.\""
+    },
+    "takes-a-change-for-a-speed": {
+      "means": "Both kinds of word stand above the notes.",
+      "next": "Ask, \"Does it stay so, or does it get so?\""
+    },
+    "mixes-up-near-ones": {
+      "means": "Your child may have read only a part of it.",
+      "next": "Hum a tune at the speed you think of, then at the other one."
+    },
+    "does-not-know-it-yet": {
+      "means": "This may be new to your child, or a guess.",
+      "next": "Ask, \"Is it a speed, or a change of speed?\""
+    },
+    "starts-at-the-end": {
+      "means": "Your child may have read the question the other way around.",
+      "next": "Read again and ask, \"From slow to fast, or from fast to slow?\""
+    },
+    "swaps-two-steps": {
+      "means": "Your child may be unsure about these two.",
+      "next": "Walk to them and ask, \"Which one is quicker?\""
+    }
+  },
+  "tasks": {
+    "word-and-speed": {
+      "title": "Word and speed",
+      "about": "This checks whether your child knows what the tempo words mean."
+    },
+    "put-the-words-in-order": {
+      "title": "Put the words in order",
+      "about": "This checks whether your child can order tempo words by speed."
+    },
+    "what-does-the-word-tell": {
+      "title": "What does the word tell?",
+      "about": "This checks whether your child knows what a tempo word says and what it does not say."
+    },
+    "draw-a-word-and-hum": {
+      "title": "Draw a word and hum",
+      "materials": "Five slips of paper with adagio, andante, moderato, allegro and presto.",
+      "setup": "The tune is {tune}.",
+      "say": "One draws a slip in secret. For a start, take {w}. That person hums or says it in that tempo, and the other says which word it was. Near ones are hard to tell apart, so say why you thought so. Swap. Then tap the beat for one word, talk about something else and tap it again. Ask, \"Is it the same speed? Which word makes this tune sound strange, and why?\"",
+      "watch": [
+        {
+          "see": "Chooses clearly different speeds.",
+          "means": "Your child may have an order in mind.",
+          "next": "Play only with neighbors, andante and moderato."
+        },
+        {
+          "see": "Gets louder when it should be faster.",
+          "means": "The two come together easily.",
+          "next": "Do presto in a whisper."
+        },
+        {
+          "see": "Guesses the neighbor word.",
+          "means": "There is no sharp line.",
+          "next": "Say, \"Both could be right. Who was thinking of what?\""
+        },
+        {
+          "see": "Mixes up adagio and allegro.",
+          "means": "Both begin with a.",
+          "next": "Make a move for each word."
+        }
+      ],
+      "safety": "Sing, do not shout. Nothing loud close to an ear. Play music at a volume you can talk over."
+    },
+    "tempo-words-for-the-day": {
+      "title": "Tempo words for the day",
+      "materials": "Paper and a pencil.",
+      "setup": "Three scenes: {one}; {two}; {three}.",
+      "say": "Your child gives each a tempo word and says why. One idea is {idea}, and other words can be just as right. Show it with your fingers walking over the table. Your child writes tempo words for a day of their own, and you walk it. Ask, \"Where does the speed change bit by bit, and where all at once?\" Look for such words in a program or on a recording.",
+      "watch": [
+        {
+          "see": "Uses a word for a change where something changes.",
+          "means": "Your child may know speed from change of speed.",
+          "next": "Your child makes scenes for you to name."
+        },
+        {
+          "see": "Uses only allegro and adagio.",
+          "means": "That is a good start.",
+          "next": "Ask, \"Is it that fast from the first second?\""
+        },
+        {
+          "see": "Gives another word than the idea above.",
+          "means": "That is fine with a reason.",
+          "next": "Let your fingers decide."
+        },
+        {
+          "see": "Says allegro because it is fun.",
+          "means": "The Italian word does mean cheerful.",
+          "next": "Ask, \"Is it fast, too?\""
+        }
+      ]
+    }
+  },
+  "lines": {
+    "word": "What does this tempo word mean? Tap one. Then tap the check mark.",
+    "word.flip": "Which tempo word says this? Tap one. Then tap the check mark.",
+    "word.why": "Most tempo words are Italian. Some name a speed, and others a change of speed.",
+    "up": "Put them in order, from slow to fast. Tap them in order. Then tap the check mark.",
+    "up.why": "Adagio is slow, andante a walking pace, moderato medium, allegro fast and presto very fast.",
+    "down": "Now go from fast to slow. Tap them in order. Then tap the check mark.",
+    "down.why": "Presto is very fast, allegro fast, moderato medium, andante a walking pace and adagio slow.",
+    "move": "Which move fits which word? Put the moves in order: adagio, andante, allegro, presto. Tap them in order. Then tap the check mark.",
+    "move.why": "Adagio is slow, andante walks, allegro is quick and lively and presto is very fast.",
+    "tell.t1": "Who plays an allegro? Tap one. Then tap the check mark.",
+    "tell.t1.why": "The word gives a rough speed, and each player chooses within it.",
+    "tell.t2": "How do you play it? Tap one. Then tap the check mark.",
+    "tell.t2.why": "Allegro tells the speed, and p tells the loudness. Piano means soft.",
+    "tell.t3": "Can that be right? Tap one. Then tap the check mark.",
+    "tell.t3.why": "In Italian the word means cheerful, but in music it stands for a fast tempo.",
+    "tell.t4": "What happens near the end? Tap one. Then tap the check mark.",
+    "tell.t4.why": "Ritardando is a change: slower bit by bit.",
+    "tell.t5": "What should she tell the drummer? Tap one. Then tap the check mark.",
+    "tell.t5.why": "Adagio is slow, so more time passes between the beats. The beat may still be strong.",
+    "tell.t6": "How does it go on after a tempo? Tap one. Then tap the check mark.",
+    "tell.t6.why": "A tempo ends the change and goes back to the old speed.",
+    "tell.t7": "Which page tells the speed more exactly? Tap one. Then tap the check mark.",
+    "tell.t7.why": "Adagio leaves room, and 60 beats in a minute can be measured with a clock.",
+    "tell.t8": "What must be different each time? Tap one. Then tap the check mark.",
+    "tell.t8.why": "The faster the tempo, the sooner it is over. High and loud can stay as they are.",
+    "tell.t9": "May she do that? Tap one. Then tap the check mark.",
+    "tell.t9.why": "Italian words are used most, but composers also write in other languages."
+  }
+}

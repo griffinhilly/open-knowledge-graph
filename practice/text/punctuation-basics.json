@@ -1,0 +1,184 @@
+{
+ "title": "Periods, question marks and commas",
+ "intro": "Your child is learning that punctuation marks show a reader how the words belong together.",
+ "errors": {
+  "counts-each-word": {
+   "means": "Your child may be counting words and not commas.",
+   "next": "Say what stands between two commas as one breath, such as \"apple juice.\""
+  },
+  "runs-two-together": {
+   "means": "Your child may have read past a comma.",
+   "next": "Touch each comma and stop there."
+  },
+  "counts-the-lines": {
+   "means": "Your child may think that each line ends with a period.",
+   "next": "Look only for \".\" \"?\" and \"!\""
+  },
+  "counts-the-commas-too": {
+   "means": "Your child may see any mark as a stop.",
+   "next": "Read on after the comma and ask, \"Does the thought go on?\""
+  },
+  "misses-an-end": {
+   "means": "Your child may not look for marks inside a line.",
+   "next": "Put a finger on each \".\" \"?\" and \"!\""
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may have read only a part of it.",
+   "next": "The words are the same, so look only at the very last mark."
+  },
+  "does-not-know-it-yet": {
+   "means": "This may be new to your child, or a guess.",
+   "next": "Read the words first and ask, \"Which sentence has the same ones?\""
+  }
+ },
+ "tasks": {
+  "same-words-other-mark": {
+   "title": "Same words, other mark",
+   "about": "This checks whether your child can choose the end mark that fits what somebody means."
+  },
+  "how-many-in-the-list": {
+   "title": "How many in the list?",
+   "about": "This checks whether your child can use commas to count the things in a list."
+  },
+  "line-or-sentence": {
+   "title": "Line or sentence?",
+   "about": "This checks whether your child can count sentences when they run over the ends of lines."
+  },
+  "hear-the-mark": {
+   "title": "Hear the mark",
+   "materials": "Three slips of paper, one with a period, one with a question mark and one with an exclamation point.",
+   "setup": "The words are \"{line}.\"",
+   "say": "Your child draws a slip in secret and says the words so that you can hear the mark. Hold up the mark you heard, then swap. Say, \"{other}\" as you would at home. Ask, \"Did my voice go up or down at the end?\" Many people go down there, and it is still a question. Ask, \"So what tells a reader for certain that it is a question?\" The mark does.",
+   "watch": [
+    {
+     "see": "You hear the right mark.",
+     "means": "The voice carries it.",
+     "next": "Your child writes three short sentences for you to read."
+    },
+    {
+     "see": "Makes the \"!\" only louder.",
+     "means": "Fear, joy and anger can all have this mark.",
+     "next": "Ask, \"Why is somebody calling that out?\""
+    },
+    {
+     "see": "Says it the same way each time.",
+     "means": "Your child may be shy, or may not hear it yet.",
+     "next": "Say it three ways and let your child guess."
+    },
+    {
+     "see": "Says it in another way than you would.",
+     "means": "People and places differ.",
+     "next": "Ask, \"Could a listener still tell?\""
+    }
+   ]
+  },
+  "put-the-marks-back": {
+   "title": "Put the marks back",
+   "materials": "Paper and two pencils.",
+   "setup": "Write this down with no marks: {bare}",
+   "say": "Your child reads it aloud, hears where a thought stops, and puts in periods, question marks and at most one exclamation point. Then come the list commas and capitals after each end. Ask at each mark, \"What does it do for the reader?\" One way: {one} Ask, \"Where would another mark also be right?\" Your child then writes four lines with no marks for you.",
+   "watch": [
+    {
+     "see": "Reads aloud and marks where a thought ends.",
+     "means": "Your child may be using sense, not looks.",
+     "next": "Do it with something your child wrote last week."
+    },
+    {
+     "see": "Puts a period at the end of each line.",
+     "means": "The end of the line looks like a stop.",
+     "next": "Read over the end of the line without stopping."
+    },
+    {
+     "see": "Puts a comma where a period belongs.",
+     "means": "This is a very common slip, also among grown-ups.",
+     "next": "Ask, \"Could each part stand alone?\" Then it needs more than a comma."
+    },
+    {
+     "see": "Chooses \"!\" where a period is printed.",
+     "means": "This can be right.",
+     "next": "Ask, \"How does it change the voice?\""
+    }
+   ]
+  },
+  "only-one-exclamation-point": {
+   "title": "Only one exclamation point",
+   "materials": "Paper and a pencil.",
+   "setup": "Write this down as it is: {text}",
+   "say": "Say, \"You have only one exclamation point to spend.\" Your child reads it aloud, chooses the place and reads it again with the new mark. Choose another place and read yours. Ask, \"How does the story change?\" Put \"!\" after every sentence, read it aloud and ask, \"What happened to the strong place?\" Your child finds an exclamation point in a book, sign or comic. Ask, \"What is it for?\"",
+   "watch": [
+    {
+     "see": "Chooses one place and says why.",
+     "means": "Your child may feel that a mark works by being rare.",
+     "next": "Your child checks a story of their own for marks that can go."
+    },
+    {
+     "see": "Wants to spend five.",
+     "means": "It is an exciting story.",
+     "next": "Read both versions aloud and compare."
+    },
+    {
+     "see": "Chooses another place than you.",
+     "means": "Both can be good.",
+     "next": "Ask, \"What does the reader feel there?\""
+    },
+    {
+     "see": "Chooses none.",
+     "means": "A calm voice can be exciting, too.",
+     "next": "Read it that way, slowly."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "mark": "Which one is written for this? Tap one. Then tap the check mark.",
+  "mark.why": "A period tells it, and a question mark asks it. An exclamation point calls it out with strong feeling.",
+  "list.plates2": "How many different things do we need? Tap one. Then tap the check mark.",
+  "list.plates2.why": "Paper plates are one thing, since no comma stands between the two words.",
+  "list.plates1": "How many different things do we need? Tap one. Then tap the check mark.",
+  "list.plates1.why": "A comma parts paper from plates, so they are two things.",
+  "list.juice1": "How many different things are on the tray? Tap one. Then tap the check mark.",
+  "list.juice1.why": "Orange juice is one drink.",
+  "list.juice2": "How many different things are on the tray? Tap one. Then tap the check mark.",
+  "list.juice2.why": "A comma parts the oranges from the juice.",
+  "list.mary1": "How many friends came? Tap one. Then tap the check mark.",
+  "list.mary1.why": "Each comma parts one name from the next.",
+  "list.mary2": "How many friends came? Tap one. Then tap the check mark.",
+  "list.mary2.why": "No comma stands between Mary and Lou. This is one person with two names.",
+  "list.boots": "How many kinds of things stand by the door? Tap one. Then tap the check mark.",
+  "list.boots.why": "A list of two needs no comma. The word \"and\" does the work.",
+  "list.oxford": "How many kinds of things does the shop sell? Tap one. Then tap the check mark.",
+  "list.oxford.why": "The comma before \"and\" may stand there or not. It stays the same list.",
+  "list.cook": "How many things does the cook want? Tap one. Then tap the check mark.",
+  "list.cook.why": "Commas part the first things, and \"and\" adds the bowl. The word \"big\" only tells about the bowl.",
+  "list.play": "How many things did we do? Tap one. Then tap the check mark.",
+  "list.play.why": "A list can be made of things you do, too.",
+  "ends.goat": "The sign / shows where a line on the page ends. How many sentences are there? Tap one. Then tap the check mark.",
+  "ends.goat.why": "The first sentence goes on over the end of the line. There are two periods.",
+  "ends.boat": "The sign / shows where a line on the page ends. How many sentences are there? Tap one. Then tap the check mark.",
+  "ends.boat.why": "There is only one period. A comma does not end a sentence.",
+  "ends.door": "The sign / shows where a line on the page ends. How many sentences are there? Tap one. Then tap the check mark.",
+  "ends.door.why": "A question mark, a period and an exclamation point each end a sentence.",
+  "ends.rain": "The sign / shows where a line on the page ends. How many sentences are there? Tap one. Then tap the check mark.",
+  "ends.rain.why": "Count the periods. The line cuts \"It poured,\" but no mark does.",
+  "ends.cat": "The sign / shows where a line on the page ends. How many sentences are there? Tap one. Then tap the check mark.",
+  "ends.cat.why": "The only period is at the very end. The commas only part the list.",
+  "ends.soup": "The sign / shows where a line on the page ends. How many sentences are there? Tap one. Then tap the check mark.",
+  "ends.soup.why": "\"No.\" is a very short answer with a mark of its own.",
+  "ends.snow": "The sign / shows where a line on the page ends. How many sentences are there? Tap one. Then tap the check mark.",
+  "ends.snow.why": "There are four lines, but only two periods.",
+  "ends.lost": "The sign / shows where a line on the page ends. How many sentences are there? Tap one. Then tap the check mark.",
+  "ends.lost.why": "An exclamation point, a question mark and a period each end a sentence.",
+  "ends.long": "The sign / shows where a line on the page ends. How many sentences are there? Tap one. Then tap the check mark.",
+  "ends.long.why": "The two commas hold a piece in the middle. The thought goes on to the period.",
+  "ends.bell": "The sign / shows where a line on the page ends. How many sentences are there? Tap one. Then tap the check mark.",
+  "ends.bell.why": "The first line holds two whole sentences."
+ },
+ "words": {
+  "one": "1",
+  "two": "2",
+  "three": "3",
+  "four": "4",
+  "five": "5",
+  "six": "6"
+ }
+}

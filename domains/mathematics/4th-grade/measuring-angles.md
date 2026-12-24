@@ -20,12 +20,24 @@ status: validated
 A protractor measures angles in degrees, a unit defined so that a full rotation is 360 degrees. To measure an angle, place the protractor's center point on the vertex and align the baseline with one ray, then read the degree marking where the other ray crosses the scale. Protractors have two scales (inner and outer); choosing the correct one requires thinking about whether the angle is acute or obtuse. Students also learn to draw angles of a specified size. Angle measurement connects to real applications in navigation, construction, and later in trigonometry.
 
 ## How It's Best Learned
-Provide plenty of hands-on practice with physical protractors. Start by measuring angles that students have already classified as acute or obtuse, so they can check their reading against their classification (an acute angle must be less than 90 degrees). Practice both measuring existing angles and drawing angles of given measures. Use benchmark angles (90, 45, 180) as reference points.
+You need a protractor made of plastic or printed on paper, a ruler, paper and a pencil.
+
+1. Draw an angle with long sides.
+2. Say first whether it is smaller or larger than a square corner. Guess the degrees.
+3. Put the center mark of the protractor on the corner of the angle.
+4. Turn the protractor until its zero line lies along one side. On many protractors the zero line is a bit above the lower edge.
+5. Find the 0 on this side. Follow that row of numbers to the other side of the angle and read the number there.
+6. Compare it with what you said first. If you said smaller than a square corner, the number must be under 90.
+7. Measure again with the other side on the zero line. You should get about the same.
+8. Now draw an angle of 60 degrees. Make its sides longer and measure again. It is still 60.
+
+If you are stuck because a side is too short to reach the numbers, make it longer with the ruler.
 
 ## Common Misconceptions
-- Reading the wrong scale on the protractor (reading 120 instead of 60, or vice versa).
-- Not aligning the vertex properly with the protractor's center point.
-- Thinking that angles are measured by the distance between the endpoints of the rays rather than the rotation between them.
+- You may read the other row of numbers and say 130 for 50. First say whether the angle is smaller or larger than a square corner.
+- You may put the corner of the plastic on the angle instead of the center mark. Look for the small cross or hole.
+- You may think that long sides make a large angle. An angle is a turn, so make the sides longer and measure again.
+- You may read 75 when one side is at 20 and the other at 75. Count from 20 to 75, and you get 55 degrees.
 
 ## Questions
 
@@ -40,15 +52,15 @@ Provide plenty of hands-on practice with physical protractors. Start by measurin
   answer: 1
   explanation: "A protractor has two scales that run in opposite directions. If you align the left ray and accidentally read the right-to-left scale, you get the supplement of the correct angle (130° instead of 50°). The error-checking rule is: classify the angle first. An acute angle must be less than 90° — a reading of 130° for an obviously acute angle means you read the wrong scale. The correct reading is 180° − 130° = 50°."
 
-- question: "Two students both draw a 40° angle. One uses short rays; the other uses rays three times as long. Which statement is true?"
+- question: "Two people each draw an angle of 40 degrees. One draws short sides, the other draws sides three times as long. Which is true?"
   type: multiple-choice
   options:
-    - "The student with longer rays has a larger angle because the rays extend farther"
-    - "Both angles measure exactly 40° because degrees measure rotation, not the length of the rays"
-    - "The student with longer rays has an angle of 120° (40° × 3)"
-    - "It is impossible to tell which angle is larger without measuring both with a protractor"
+    - "The angle with the long sides is larger, since it takes up more paper."
+    - "Both angles are 40 degrees, since the turn of the sides is the same."
+    - "The angle with the long sides is 120 degrees, since 3 times 40 is 120."
+    - "Nobody can know without measuring the lengths of the sides."
   answer: 1
-  explanation: "Degrees measure the amount of rotation between the two rays — the opening between them — not how far the rays extend. A 40° angle is a 40° angle regardless of whether the rays are 1 cm or 1 meter long. This is a fundamental property of angle measurement: ray length is irrelevant. Option A describes the most common misconception, where students confuse physical size on paper with the actual angle measure."
+  explanation: "Degrees tell how far one side is turned from the other. The length of the sides does not change the turn, so both angles are 40 degrees."
 
 - question: "An acute angle measured with a protractor must give a reading less than 90°."
   type: true-false
@@ -68,8 +80,12 @@ Provide plenty of hands-on practice with physical protractors. Start by measurin
 
 ## Explainer
 
-You already know how to classify angles: a right angle is a perfect square corner, an acute angle is smaller than a right angle, and an obtuse angle is bigger. Classification tells you the category; **measurement** gives you the exact number of degrees. The **degree** is the unit of angle measurement, and a full rotation around a point is defined as 360 degrees. A right angle is exactly 90 degrees (one quarter of 360), a straight angle is 180 degrees (one half), and a tiny sliver of an angle might be just 5 or 10 degrees.
+An angle tells how far one side is turned away from the other. You measure a turn in **degrees**. A full turn is 360 degrees. Half a turn makes a straight line, and that is 180. A quarter turn makes a square corner, and that is 90. Half of a square corner is 45. A clock shows angles too. Its 12 hours share 360 degrees, so from one hour to the next is 30. At 3:00 the hands make 90 degrees.
 
-A **protractor** is a semicircular tool with two number scales running in opposite directions — one from left to right (0 to 180) and one from right to left (0 to 180). To measure an angle, place the small hole or dot at the center of the protractor exactly on the **vertex** (the corner point of the angle), and line up the straight baseline of the protractor with one of the rays. Then look at where the other ray crosses the curved scale and read the number. The two-scale design is the main source of confusion: you must choose the scale whose 0 is aligned with the ray you lined up. If you aligned the left ray and used the left-to-right scale, read that scale; do not accidentally read the other one.
+A **protractor** is half a circle with numbers from 0 to 180. The numbers stand in two rows that run in opposite ways, so that you can start from the left or from the right. Each row is called a scale. At each mark the two numbers make 180 together, such as 50 and 130.
 
-Your classification skill is your error-checking tool. Before you read the number, ask yourself: is this angle acute or obtuse? An acute angle must be less than 90 degrees; an obtuse angle must be between 90 and 180. If your protractor reading says 130 for what is clearly an acute angle, you have read the wrong scale — the correct reading is 180 − 130 = 50. This habit of estimating first, measuring second, and checking third makes your measurements reliable. An angle's measure never changes based on how long its rays are drawn — a 40-degree angle drawn with long rays is the same 40 degrees as one drawn with short rays, because degrees measure rotation, not length.
+Which row do you read? Use the row that has its 0 on your first side. Then check the number. If the angle is smaller than a square corner, the number must be under 90. If it is larger, the number must be over 90.
+
+Sometimes no side lies on 0. Then take the difference between the two numbers on the same row. From 30 to 110 is 80, so the angle is 80 degrees. Long sides change nothing. An angle of 40 degrees stays 40 degrees when you make its sides longer.
+
+You can also draw an angle of the size you want. Draw one side and put the center mark on its end, with the zero line along the side. Make a small dot at the number you want. Take the protractor away and join the dot to the end of the side.

@@ -1,0 +1,461 @@
+{
+ "topic": "understanding-genres",
+ "understand": {
+  "what": "a genre is a kind of story; the name tells you roughly what to expect",
+  "four": "mystery: a riddle to solve | adventure: into danger or the unknown | fantasy: things that cannot happen in our world | realistic fiction: made up, but it could happen",
+  "heart": "ask what drives the story, not which things are in it: a dragon, a ship or a detective’s hat alone decides nothing",
+  "mix": "many books are two at once: a riddle in a land with magic is mystery and fantasy",
+  "shelf": "people do not always agree where a book belongs; a library has to choose one shelf",
+  "surprise": "writers play with what you expect",
+  "taste": "no kind is better than another; you may like one today and another next year"
+ },
+ "can": {
+  "mix": {
+   "claim": "recognize",
+   "does": "finds the two kinds that are mixed in a story"
+  },
+  "clue": {
+   "claim": "recognize",
+   "does": "finds what shows the kind"
+  },
+  "shelf": {
+   "claim": "explain",
+   "does": "gives reasons for a shelf, also for a mixed book"
+  },
+  "turn": {
+   "claim": "produce",
+   "does": "takes one start into two kinds of story"
+  },
+  "expect": {
+   "claim": "transfer",
+   "does": "says what a kind of story promises and how a book plays with it"
+  }
+ },
+ "errors": {
+  "sees-one-of-the-two": {
+   "looks": "has one kind right and the other wrong",
+   "suggests": "may have stopped after the first sign",
+   "next": "ask: is there a riddle? is there danger? can it happen here?"
+  },
+  "goes-by-one-thing": {
+   "looks": "goes by a thing or a place in it",
+   "suggests": "a ship or a castle looks like a sign",
+   "next": "ask: would it be another kind of story without this thing?"
+  },
+  "not-about-the-kind": {
+   "looks": "picks something that any story could have",
+   "suggests": "may choose what is easy to remember",
+   "next": "ask: could that stand in every other kind, too?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "two-in-one",
+   "can": "mix",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 8,
+   "params": {
+    "ask": "two",
+    "items": [
+     {
+      "id": "wand",
+      "show": "In a school for young wizards somebody has stolen the oldest wand. Two pupils question the talking paintings.",
+      "a": "mystery and fantasy",
+      "no": {
+       "mystery and realistic fiction": "sees-one-of-the-two",
+       "adventure and realistic fiction": "goes-by-one-thing"
+      }
+     },
+     {
+      "id": "storm",
+      "show": "Ida and her father are caught by a storm on a mountain in Norway. They have one rope and no light.",
+      "a": "adventure and realistic fiction",
+      "no": {
+       "adventure and fantasy": "sees-one-of-the-two",
+       "mystery and realistic fiction": "sees-one-of-the-two"
+      }
+     },
+     {
+      "id": "bakery",
+      "show": "Each night somebody bakes in the shut bakery on Mill Street. Three neighbors hide and watch.",
+      "a": "mystery and realistic fiction",
+      "no": {
+       "mystery and fantasy": "sees-one-of-the-two",
+       "adventure and fantasy": "goes-by-one-thing"
+      }
+     },
+     {
+      "id": "dragon",
+      "show": "Tam rides a dragon across the burning sea to bring the ice queen home.",
+      "a": "adventure and fantasy",
+      "no": {
+       "adventure and realistic fiction": "sees-one-of-the-two",
+       "mystery and fantasy": "sees-one-of-the-two"
+      }
+     },
+     {
+      "id": "clock",
+      "show": "At midnight the town clock talks backward. Lu writes it down. Slowly she works out who has put a spell on it.",
+      "a": "mystery and fantasy",
+      "no": {
+       "mystery and adventure": "sees-one-of-the-two",
+       "adventure and realistic fiction": "goes-by-one-thing"
+      }
+     },
+     {
+      "id": "ship",
+      "show": "The ship’s cook finds letters in the flour. Who writes them? The ship lies safely in the harbor all year.",
+      "a": "mystery and realistic fiction",
+      "no": {
+       "adventure and realistic fiction": "goes-by-one-thing",
+       "mystery and fantasy": "sees-one-of-the-two"
+      }
+     },
+     {
+      "id": "bus",
+      "show": "A school bus breaks down in the desert. The driver is hurt. Two pupils walk through the night to get help.",
+      "a": "adventure and realistic fiction",
+      "no": {
+       "mystery and realistic fiction": "sees-one-of-the-two",
+       "adventure and fantasy": "sees-one-of-the-two"
+      }
+     },
+     {
+      "id": "shoes",
+      "show": "Whoever puts on the red shoes must run to the end of the world, through ice, fire and nine kingdoms.",
+      "a": "adventure and fantasy",
+      "no": {
+       "mystery and fantasy": "sees-one-of-the-two",
+       "mystery and realistic fiction": "goes-by-one-thing"
+      }
+     },
+     {
+      "id": "castle",
+      "show": "In a castle that is now a museum, a king’s ring is missing. The guard and her nephew look at every fingerprint.",
+      "a": "mystery and realistic fiction",
+      "no": {
+       "mystery and fantasy": "goes-by-one-thing",
+       "adventure and fantasy": "goes-by-one-thing"
+      }
+     },
+     {
+      "id": "fog",
+      "show": "Fog eats one house each night. Kit follows the tracks it leaves and finds out who called it.",
+      "a": "mystery and fantasy",
+      "no": {
+       "mystery and realistic fiction": "sees-one-of-the-two",
+       "adventure and realistic fiction": "goes-by-one-thing"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-gives-it-away",
+   "can": "clue",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "askAbout",
+   "items": 8,
+   "params": {
+    "ask": "sign",
+    "items": [
+     {
+      "id": "f1",
+      "show": "Ana lives in Chicago. She has a gray cat. On Mondays the cat reads her the news.",
+      "a": "the cat reads the news",
+      "no": {
+       "she lives in a big city": "not-about-the-kind",
+       "she has a gray cat": "not-about-the-kind"
+      }
+     },
+     {
+      "id": "m1",
+      "show": "The plan of the old house shows ten rooms. Rosa counts only nine. Where is the tenth room?",
+      "a": "one room is missing",
+      "no": {
+       "the house is a very old one": "goes-by-one-thing",
+       "Rosa can count to nine": "not-about-the-kind"
+      }
+     },
+     {
+      "id": "a1",
+      "show": "Jon’s boat drifts out to sea. The wind grows. He has half a bottle of water.",
+      "a": "he is alone and in danger",
+      "no": {
+       "there is a boat in it": "goes-by-one-thing",
+       "he has something to drink": "not-about-the-kind"
+      }
+     },
+     {
+      "id": "r1",
+      "show": "Mei moves to a new street. Nobody plays with her. She builds a swing that is big enough for two.",
+      "a": "all of it could really happen",
+      "no": {
+       "it happened to the writer": "not-about-the-kind",
+       "there is a street in it": "not-about-the-kind"
+      }
+     },
+     {
+      "id": "f2",
+      "show": "The king has a crown and a cook. When he lies, his crown gets heavier.",
+      "a": "the crown knows when he lies",
+      "no": {
+       "there is a king in it": "goes-by-one-thing",
+       "he has a cook": "not-about-the-kind"
+      }
+     },
+     {
+      "id": "m2",
+      "show": "A detective in a long coat drinks tea in a café. Her umbrella is wet, but it has not rained for a week.",
+      "a": "the wet umbrella",
+      "no": {
+       "the long coat of the detective": "goes-by-one-thing",
+       "she drinks tea": "not-about-the-kind"
+      }
+     },
+     {
+      "id": "a2",
+      "show": "Grandma packs a rope and a lamp. The cave is deep, and the last map ends at the lake.",
+      "a": "she goes where no map helps",
+      "no": {
+       "she packs a lamp": "goes-by-one-thing",
+       "she is somebody’s grandmother": "not-about-the-kind"
+      }
+     },
+     {
+      "id": "r2",
+      "show": "Paul sells lemonade in the park. A dog follows him home, and his aunt says no.",
+      "a": "nothing in it is impossible",
+      "no": {
+       "there is a dog in it": "goes-by-one-thing",
+       "it begins in the park": "not-about-the-kind"
+      }
+     },
+     {
+      "id": "f3",
+      "show": "Two sisters quarrel about a red coat. The coat gets up and walks out.",
+      "a": "the coat walks out",
+      "no": {
+       "two sisters quarrel": "not-about-the-kind",
+       "the coat is red": "not-about-the-kind"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-shelf-for-each",
+   "can": "shelf",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "books": "The Clock That Lied: who turned back the town clock? / Nine Days on the Ice: two sisters, a broken sled / My Neighbor Is a Cloud / The Quiet Year: a boy stops speaking to his father / The Ghost Ship: a talking ship looks for its captain",
+      "hard": "The Ghost Ship: adventure, fantasy and riddle at once"
+     },
+     {
+      "books": "Footprints in the Library / The Boy Who Rented a Dragon / Over the Pass: a mule, a storm, a doctor’s bag / Second Best: a girl who always loses to her twin / The Map in the Violin: an old map sends two friends into a cave",
+      "hard": "The Map in the Violin: a riddle and an adventure"
+     },
+     {
+      "books": "The Shop That Sold Tuesdays / Who Fed the Lions? / Alone on Gull Rock / New Shoes, Old School / The Witch’s Alibi: a witch must prove that she did not do it",
+      "hard": "The Witch’s Alibi: fantasy and mystery"
+     }
+    ]
+   },
+   "materials": "five slips of paper | four sheets as shelves: mystery, adventure, fantasy, realistic",
+   "setup": "write one title on each slip; we made these books up; each / shows where a new one begins: {books}",
+   "ask": "child puts each one on a shelf and says why | you ask: what drives the story? | the hard one: {hard} | ask: which shelf, if there can be only one? who would look for it there? | you argue for another shelf | then do it with books, films or games that you have | ask: which one would you take home?",
+   "watch": [
+    {
+     "see": "gives a reason about what drives the story",
+     "means": "may see what a kind is",
+     "next": "child invents a book that would drive a librarian mad"
+    },
+    {
+     "see": "goes by one thing in the title",
+     "means": "titles are all we have",
+     "next": "ask: what else could it be about?"
+    },
+    {
+     "see": "wants a slip on two shelves",
+     "means": "fair",
+     "next": "ask: and if the library owns only one copy?"
+    },
+    {
+     "see": "puts it elsewhere than you would",
+     "means": "can be just as good",
+     "next": "say your reasons, and leave both"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "same-start-two-stories",
+   "can": "turn",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "start": "When Nils opened his school bag, there was a key in it that was not his.",
+      "k1": "a mystery",
+      "k2": "a fantasy"
+     },
+     {
+      "start": "The bridge behind them was gone.",
+      "k1": "an adventure",
+      "k2": "realistic fiction about two sisters who have quarreled"
+     },
+     {
+      "start": "Every evening at six the phone rang once.",
+      "k1": "realistic fiction",
+      "k2": "a mystery"
+     },
+     {
+      "start": "The new neighbor moved in at night.",
+      "k1": "a fantasy",
+      "k2": "a mystery"
+     }
+    ]
+   },
+   "materials": "none; paper if you like",
+   "setup": "the first sentence: {start}",
+   "ask": "child goes on with it, five or six sentences, so that it becomes {k1} | then from the same start again, now as {k2} | ask: what did you have to change? when could a listener tell? | ask: could one story be both? | then you start one, and child guesses the kind",
+   "watch": [
+    {
+     "see": "the two really go different ways",
+     "means": "may know what drives each kind",
+     "next": "try to mix both"
+    },
+    {
+     "see": "only adds a wizard or a detective",
+     "means": "goes by the things",
+     "next": "ask: what does the reader want to find out?"
+    },
+    {
+     "see": "the same story twice",
+     "means": "liked the first one",
+     "next": "ask: what if nothing impossible may happen?"
+    },
+    {
+     "see": "tells little",
+     "means": "the start is hard",
+     "next": "you say one sentence, child the next"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "the-promise",
+   "can": "expect",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "kind": [
+      "a mystery",
+      "an adventure",
+      "a fantasy",
+      "realistic fiction"
+     ]
+    }
+   },
+   "materials": "none",
+   "setup": "say: somebody gives you {kind}",
+   "ask": "ask: what do you expect to find in it? what would you be sorry to miss? what would surprise you? | now think of a book, a film or a game of this kind: did it keep the promise? where did it do something else? | child invents one that breaks the promise in a good way, such as a mystery that nobody can solve | ask: who would like that, and who not? | no kind is better; you may both say which one you like today",
+   "watch": [
+    {
+     "see": "says what one waits for in it",
+     "means": "may read with an expectation",
+     "next": "try a kind that neither of you knows"
+    },
+    {
+     "see": "knows no example",
+     "means": "may have met few of them",
+     "next": "take an old tale or a cartoon"
+    },
+    {
+     "see": "says that one kind is stupid",
+     "means": "a taste",
+     "next": "ask: what does somebody who loves it find in it?"
+    },
+    {
+     "see": "invents a wild mix",
+     "means": "writers do that",
+     "next": "give it a name together"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "one kind for each book": "many mix; the game says so in its question",
+  "horror": "not needed here",
+  "the favorite kind as a test": "taste is never scored",
+  "could it happen, in single sentences": "realistic-fiction-genre and fantasy-stories-introduction have it"
+ },
+ "sources": [
+  "https://imc.library.appstate.edu/book-lists/genres/",
+  "https://libraryguides.nau.edu/children/fiction"
+ ],
+ "lines": {
+  "two.wand": "this story mixes two kinds: which two?",
+  "two.wand.why": "who stole it is the riddle; talking paintings cannot be in our world",
+  "two.storm": "this story mixes two kinds: which two?",
+  "two.storm.why": "there is danger, and it could happen; nothing in it is a riddle or magic",
+  "two.bakery": "this story mixes two kinds: which two?",
+  "two.bakery.why": "who bakes there is the riddle; all of it could happen in a real street",
+  "two.dragon": "this story mixes two kinds: which two?",
+  "two.dragon.why": "a dangerous way, and a dragon to ride; nobody has to solve a riddle",
+  "two.clock": "this story mixes two kinds: which two?",
+  "two.clock.why": "she works out who did it, and there is a real spell",
+  "two.ship": "this story mixes two kinds: which two?",
+  "two.ship.why": "a ship alone makes no adventure; it lies safely, and the riddle drives the story",
+  "two.bus": "this story mixes two kinds: which two?",
+  "two.bus.why": "they go into danger, and it could happen",
+  "two.shoes": "this story mixes two kinds: which two?",
+  "two.shoes.why": "a long way full of danger, and shoes with a power that no shoe has",
+  "two.castle": "this story mixes two kinds: which two?",
+  "two.castle.why": "castles and kings’ rings are real; the riddle is who took it",
+  "two.fog": "this story mixes two kinds: which two?",
+  "two.fog.why": "fog cannot eat houses here; Kit has to find out who called it",
+  "sign.f1": "what shows that it is a fantasy?",
+  "sign.f1.why": "cats and cities are real; a cat that reads the news aloud is not",
+  "sign.m1": "what shows that it is a mystery?",
+  "sign.m1.why": "a question drives the story; many old houses have none",
+  "sign.a1": "what shows that it is an adventure?",
+  "sign.a1.why": "a boat on a quiet lake would not be enough",
+  "sign.r1": "what shows that it is realistic fiction?",
+  "sign.r1.why": "the writer made her up, and nothing in it is impossible",
+  "sign.f2": "what shows that it is a fantasy?",
+  "sign.f2.why": "there have been real kings with crowns; no real crown can do that",
+  "sign.m2": "what shows that it is a mystery?",
+  "sign.m2.why": "something does not fit, and you want to know why; a coat does not make a riddle",
+  "sign.a2": "what shows that it is an adventure?",
+  "sign.a2.why": "she goes into the unknown; a lamp could also stand beside a bed",
+  "sign.r2": "what shows that it is realistic fiction?",
+  "sign.r2.why": "a stand, a dog and an aunt who says no: all of it could happen",
+  "sign.f3": "what shows that it is a fantasy?",
+  "sign.f3.why": "quarrels are real enough; coats do not walk"
+ }
+}

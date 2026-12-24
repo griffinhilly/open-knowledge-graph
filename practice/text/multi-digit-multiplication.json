@@ -1,0 +1,191 @@
+{
+ "title": "Multiplying two-digit numbers",
+ "intro": "Your child is learning to multiply two numbers of two digits by cutting both into tens and ones. Every part of one number meets every part of the other, and that gives four pieces.",
+ "errors": {
+  "takes-the-whole-number": {
+   "means": "Your child may not see that the number was cut.",
+   "next": "Point at the side of the piece and ask, \"How long is just this part?\""
+  },
+  "forgets-the-place": {
+   "means": "Your child may read each digit as ones.",
+   "next": "Ask, \"What is this digit worth here?\""
+  },
+  "adds-instead": {
+   "means": "This may be a slip in reading the sign.",
+   "next": "Say it aloud as so many rows of so many."
+  },
+  "takes-it-as-good": {
+   "means": "Your child may not check the size.",
+   "next": "Round both numbers and multiply in your head."
+  },
+  "wrong-direction": {
+   "means": "This may be a slip.",
+   "next": "Have your child say a rough answer first, then compare."
+  },
+  "does-not-trust-it": {
+   "means": "Your child may have rounded too far.",
+   "next": "Round one number up and the other down."
+  },
+  "multiplies-one-part-only": {
+   "means": "Your child may lose a piece of the rectangle.",
+   "next": "Draw the rectangle, cut it into tens and ones, and name all four pieces."
+  },
+  "one-group-off": {
+   "means": "This may be a slip in a fact.",
+   "next": "Work out the same product in another order."
+  },
+  "already-there": {
+   "means": "Your child may not have checked the list.",
+   "next": "Cross out the pieces you already have."
+  }
+ },
+ "tasks": {
+  "which-piece-is-missing": {
+   "title": "Which piece is missing?",
+   "about": "This checks whether your child sees all four pieces of a product."
+  },
+  "can-that-be-right": {
+   "title": "Can that be right?",
+   "about": "This checks whether your child tests a result by a rough answer."
+  },
+  "two-digits-by-two-digits": {
+   "title": "Two digits by two digits",
+   "about": "This checks whether your child can multiply two numbers of two digits."
+  },
+  "cut-the-rectangle": {
+   "title": "Cut the rectangle",
+   "materials": "Paper, a pencil and colored pencils.",
+   "setup": "Your child draws a rectangle, writes {a} along the top and {b} down the side.",
+   "say": "Say, \"Cut it both ways into tens and ones. Write into each piece how much it holds.\" Answer: {p}, together {t}. Then your child works it out the short way, in two rows. Answer: {r}. Ask, \"Which pieces of the drawing hide in each row? Color them.\"",
+   "watch": [
+    {
+     "see": "Finds two pieces in each row.",
+     "means": "Your child may see why the short way works.",
+     "next": "Ask, \"Why does the second row end in 0?\""
+    },
+    {
+     "see": "Writes only two pieces.",
+     "means": "Your child may multiply tens by tens and ones by ones, and stop.",
+     "next": "Point at an empty piece and ask, \"Who counts these?\""
+    },
+    {
+     "see": "Makes the second row ten times too small.",
+     "means": "Your child may read the tens digit as ones.",
+     "next": "Point at that strip and ask, \"How tall is it?\""
+    },
+    {
+     "see": "Draws it far out of scale.",
+     "means": "A sketch is enough.",
+     "next": "Go on. The numbers count."
+    }
+   ]
+  },
+  "what-did-they-lose": {
+   "title": "What did they lose?",
+   "materials": "Paper and a pencil.",
+   "setup": "Write this down: {w}",
+   "say": "Say, \"Somebody worked this out.\" Before any work ask, \"Is the size about right?\" Then ask, \"Is it right? If not, what was lost?\" Answer: {a}.",
+   "values": {
+    "not right: the 2 in 26 is 20, so the second row is 680; 204 + 680 = 884": "not right. The 2 in 26 is 20, so the second row is 680, and 204 + 680 = 884",
+    "not right: only 40 × 30 and 5 × 2; also 40 × 2 = 80 and 5 × 30 = 150, so 1440": "not right. It has only 40 × 30 and 5 × 2. With 40 × 2 = 80 and 5 × 30 = 150 it makes 1440",
+    "right: 10 times 27 and 8 times 27; the order of the rows does not matter": "right. It is 10 times 27 and 8 times 27, and the order of the rows does not matter",
+    "right, and clever: 20 times 23 is 460, one 23 too many": "right, and clever. 20 times 23 is 460, and that is one 23 too many",
+    "not right: 4 × 38 is 152, a carried 3 was lost; 152 + 380 = 532": "not right. 4 × 38 is 152, so a carried 3 was lost, and 152 + 380 = 532"
+   },
+   "watch": [
+    {
+     "see": "Starts with a rough answer.",
+     "means": "Your child has a check that costs little.",
+     "next": "Ask your child to hide a slip for you."
+    },
+    {
+     "see": "Works it out anew and compares.",
+     "means": "That is sure, but it does not show the slip.",
+     "next": "Ask, \"Where do the two ways part?\""
+    },
+    {
+     "see": "Calls an unusual right way wrong.",
+     "means": "Your child may know one way only.",
+     "next": "Draw the rectangle for it."
+    }
+   ]
+  },
+  "too-many-to-count": {
+   "title": "Too many to count",
+   "materials": "A book or a sheet of squared paper, paper and a pencil.",
+   "setup": "Choose the page together.",
+   "say": "Ask, \"How many {t}? Guess first.\" Then ask, \"What do you have to count to find out?\" One way: {o}, times {m}. Your child counts these two and multiplies. Ask, \"Is that exact?\" Answer: {e}.",
+   "watch": [
+    {
+     "see": "Picks a line that is typical.",
+     "means": "Your child thinks about how good the number is.",
+     "next": "Ask, \"What if we took the shortest line?\""
+    },
+    {
+     "see": "Starts to count them all.",
+     "means": "Your child may not see the rows yet.",
+     "next": "Cover all but one line."
+    },
+    {
+     "see": "Gets a result ten times off the rough guess.",
+     "means": "A place was lost, or the guess was wild.",
+     "next": "Round both numbers and try it in the head."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "piece.p36x24": "Which piece is missing? Tap one. Then tap the check mark.",
+  "piece.p36x24.why": "36 is 30 + 6 and 24 is 20 + 4. Every part meets every part, so 6 × 20 = 120 belongs to it.",
+  "piece.p47x32": "Which piece is missing? Tap one. Then tap the check mark.",
+  "piece.p47x32.why": "47 is 40 + 7 and 32 is 30 + 2. Every part meets every part, so 40 × 30 = 1200 belongs to it.",
+  "piece.p28x53": "Which piece is missing? Tap one. Then tap the check mark.",
+  "piece.p28x53.why": "28 is 20 + 8 and 53 is 50 + 3. Every part meets every part, so 8 × 3 = 24 belongs to it.",
+  "piece.p64x27": "Which piece is missing? Tap one. Then tap the check mark.",
+  "piece.p64x27.why": "64 is 60 + 4 and 27 is 20 + 7. Every part meets every part, so 60 × 7 = 420 belongs to it.",
+  "piece.p35x42": "Which piece is missing? Tap one. Then tap the check mark.",
+  "piece.p35x42.why": "35 is 30 + 5 and 42 is 40 + 2. Every part meets every part, so 5 × 40 = 200 belongs to it.",
+  "piece.p73x26": "Which piece is missing? Tap one. Then tap the check mark.",
+  "piece.p73x26.why": "73 is 70 + 3 and 26 is 20 + 6. Every part meets every part, so 70 × 6 = 420 belongs to it.",
+  "piece.p58x34": "Which piece is missing? Tap one. Then tap the check mark.",
+  "piece.p58x34.why": "58 is 50 + 8 and 34 is 30 + 4. Every part meets every part, so 50 × 30 = 1500 belongs to it.",
+  "piece.p49x62": "Which piece is missing? Tap one. Then tap the check mark.",
+  "piece.p49x62.why": "49 is 40 + 9 and 62 is 60 + 2. Every part meets every part, so 9 × 2 = 18 belongs to it.",
+  "piece.p86x23": "Which piece is missing? Tap one. Then tap the check mark.",
+  "piece.p86x23.why": "86 is 80 + 6 and 23 is 20 + 3. Every part meets every part, so 6 × 20 = 120 belongs to it.",
+  "piece.p25x74": "Which piece is missing? Tap one. Then tap the check mark.",
+  "piece.p25x74.why": "25 is 20 + 5 and 74 is 70 + 4. Every part meets every part, so 20 × 4 = 80 belongs to it.",
+  "piece.p67x45": "Which piece is missing? Tap one. Then tap the check mark.",
+  "piece.p67x45.why": "67 is 60 + 7 and 45 is 40 + 5. Every part meets every part, so 7 × 5 = 35 belongs to it.",
+  "piece.p94x38": "Which piece is missing? Tap one. Then tap the check mark.",
+  "piece.p94x38.why": "94 is 90 + 4 and 38 is 30 + 8. Every part meets every part, so 90 × 30 = 2700 belongs to it.",
+  "size": "Do not work it out. Can this be right? Tap one. Then tap the check mark.",
+  "size.ok": "The rough answer is close to it.",
+  "size.lo": "The rough answer is much larger.",
+  "size.hi": "The rough answer is much smaller.",
+  "size.w0": "About 40 × 20 = 800. That fits.",
+  "size.w1": "About 50 × 30 = 1500. That fits.",
+  "size.w2": "About 20 × 40 = 800. That fits.",
+  "size.w3": "About 30 × 30 = 900. That fits.",
+  "size.w4": "About 60 × 20 = 1200. That fits.",
+  "size.w5": "About 50 × 20 = 1000. That fits.",
+  "size.w6": "About 70 × 10 = 700. That fits.",
+  "size.w7": "About 80 × 30 = 2400. That fits.",
+  "size.w8": "About 50 × 20 = 1000. 144 is far less. The 2 in 21 was taken for 2, not for 20.",
+  "size.w9": "About 30 × 30 = 900. 352 is far less. The 2 in 29 was taken for 2, not for 20.",
+  "size.w10": "About 60 × 40 = 2400. 285 is far less. The 4 in 41 was taken for 4, not for 40.",
+  "size.w11": "About 20 × 40 = 800. 253 is far less. The 3 in 38 was taken for 3, not for 30.",
+  "size.w12": "About 70 × 20 = 1400. 396 is far less. The 1 in 15 was taken for 1, not for 10.",
+  "size.w13": "About 70 × 30 = 2100. 355 is far less. The 3 in 32 was taken for 3, not for 30.",
+  "size.w14": "About 80 × 20 = 1600. 420 is far less. The 2 in 23 was taken for 2, not for 20.",
+  "size.w15": "About 90 × 50 = 4500. 552 is far less. The 5 in 51 was taken for 5, not for 50.",
+  "size.w16": "About 20 × 30 = 600. 5890 is about ten times too much.",
+  "size.w17": "About 30 × 10 = 300. 3120 is about ten times too much.",
+  "size.w18": "About 10 × 20 = 200. 3080 is about ten times too much.",
+  "size.w19": "About 30 × 30 = 900. 8680 is about ten times too much.",
+  "size.w20": "About 40 × 10 = 400. 4730 is about ten times too much.",
+  "size.w21": "About 20 × 20 = 400. 3570 is about ten times too much.",
+  "size.w22": "About 10 × 30 = 300. 4080 is about ten times too much.",
+  "size.w23": "About 30 × 20 = 600. 6960 is about ten times too much."
+ }
+}

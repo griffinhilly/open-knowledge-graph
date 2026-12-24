@@ -1,0 +1,493 @@
+{
+ "topic": "poems-plays-and-prose",
+ "understand": {
+  "prose": "prose runs on in sentences and paragraphs; the lines end where the page ends",
+  "poem": "in most poems the writer decides where each line ends; groups of lines are called stanzas; sound and rhythm matter; rhyme is a choice",
+  "play": "a play is written to be acted: a list of the people, names before what each one says, and stage directions",
+  "dirs": "stage directions tell what to do or show; nobody says them aloud, unless a play wants it so",
+  "looks": "the look of the page helps, but there are mixed ones: a poem can be printed as prose, a play can be in verse",
+  "same": "the same moment can be told in each form; each lets you notice something else"
+ },
+ "can": {
+  "form": {
+   "claim": "recognize",
+   "does": "tells the form from how it is made"
+  },
+  "aloud": {
+   "claim": "recognize",
+   "does": "knows what is spoken aloud in a play"
+  },
+  "turn": {
+   "claim": "produce",
+   "does": "tells one moment in another form"
+  },
+  "lines": {
+   "claim": "explain",
+   "does": "says what a line break does"
+  },
+  "stage": {
+   "claim": "transfer",
+   "does": "turns a story into a scene and finds what the narrator did"
+  }
+ },
+ "errors": {
+  "rhyme-means-poem": {
+   "looks": "goes by rhyme, or thinks that a poem must have it",
+   "suggests": "many first poems rhyme",
+   "next": "ask: who decides where the line ends?"
+  },
+  "talking-means-play": {
+   "looks": "takes talk in a story for a play",
+   "suggests": "both have people who speak",
+   "next": "look for he said, and for a name in front of the words"
+  },
+  "reads-the-directions": {
+   "looks": "says the stage directions aloud",
+   "suggests": "they stand in the same line",
+   "next": "cover what is in the parentheses"
+  },
+  "reads-the-name": {
+   "looks": "says the name in front aloud",
+   "suggests": "it stands before the words",
+   "next": "ask: would you say your own name each time you speak?"
+  },
+  "leaves-out-words": {
+   "looks": "leaves out words that are spoken",
+   "suggests": "may take only the first bit",
+   "next": "what is left when name and directions are gone?"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "the groups may not be clear yet, or it is a guess",
+   "next": "ask: is it for acting? if not: does the writer decide where a line ends?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "poem-play-or-prose",
+   "can": "form",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "ask": "form",
+    "groups": {
+     "o": "a poem",
+     "a": "a play",
+     "r": "prose"
+    },
+    "items": [
+     {
+      "t": "Rain on the roof, / tapping, / asking to come in.",
+      "g": "o",
+      "e": {
+       "r": "rhyme-means-poem"
+      },
+      "w": "norhyme"
+     },
+     {
+      "t": "My shoes / know the way. / I only follow.",
+      "g": "o",
+      "e": {
+       "r": "rhyme-means-poem"
+      },
+      "w": "norhyme"
+     },
+     {
+      "t": "The moon came by / with a slice of pie.",
+      "g": "o"
+     },
+     {
+      "t": "Its lines stand in groups called stanzas.",
+      "g": "o"
+     },
+     {
+      "t": "An old gray gate, / a bird, / no wind.",
+      "g": "o",
+      "e": {
+       "r": "rhyme-means-poem"
+      },
+      "w": "norhyme"
+     },
+     {
+      "t": "The writer ends a line in the middle of a thought.",
+      "g": "o"
+     },
+     {
+      "t": "Up went the kite, / out of sight.",
+      "g": "o"
+     },
+     {
+      "t": "BEN: (whispering) Who is there? / LU: Me.",
+      "g": "a",
+      "e": {
+       "r": "talking-means-play"
+      }
+     },
+     {
+      "t": "First comes the cast list, then Scene 1.",
+      "g": "a"
+     },
+     {
+      "t": "(A bell rings. ANA hides under the table.)",
+      "g": "a"
+     },
+     {
+      "t": "MOM: Did you eat it? / DOG: (looks away)",
+      "g": "a",
+      "e": {
+       "o": "wrong-group"
+      }
+     },
+     {
+      "t": "A name stands in front of each thing that is said.",
+      "g": "a",
+      "e": {
+       "r": "talking-means-play"
+      }
+     },
+     {
+      "t": "Scene 2. The kitchen at night.",
+      "g": "a"
+     },
+     {
+      "t": "It tells an actor when to walk off.",
+      "g": "a"
+     },
+     {
+      "t": "“Who is there?” whispered Ben, and he held the lamp higher.",
+      "g": "r",
+      "e": {
+       "a": "talking-means-play"
+      },
+      "w": "talk"
+     },
+     {
+      "t": "It is split into chapters and paragraphs.",
+      "g": "r"
+     },
+     {
+      "t": "The cat sat on the mat, and that was that.",
+      "g": "r",
+      "e": {
+       "o": "rhyme-means-poem"
+      },
+      "w": "rhyme"
+     },
+     {
+      "t": "“Did you eat it?” asked Mom. The dog looked away.",
+      "g": "r",
+      "e": {
+       "a": "talking-means-play"
+      },
+      "w": "talk"
+     },
+     {
+      "t": "One day a goat walked in and asked for the mayor.",
+      "g": "r"
+     },
+     {
+      "t": "He ran to the store and then out of the door.",
+      "g": "r",
+      "e": {
+       "o": "rhyme-means-poem"
+      },
+      "w": "rhyme"
+     },
+     {
+      "t": "Each line simply runs on to the edge of the page.",
+      "g": "r"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-is-said-aloud",
+   "can": "aloud",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "askAbout",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "aloud",
+    "items": [
+     {
+      "id": "ana",
+      "show": "ANA: (opening the door) Snow!",
+      "a": "Snow!",
+      "no": {
+       "Opening the door. Snow!": "reads-the-directions",
+       "Ana. Snow!": "reads-the-name"
+      }
+     },
+     {
+      "id": "king",
+      "show": "KING: Bring me my crown! (He sits down on it.) Ow!",
+      "a": "Bring me my crown! Ow!",
+      "no": {
+       "Bring me my crown!": "leaves-out-words",
+       "Bring me my crown! He sits down on it. Ow!": "reads-the-directions"
+      }
+     },
+     {
+      "id": "dog",
+      "show": "LU: (to the dog) Sit. (The dog runs away.) Good dog.",
+      "a": "Sit. Good dog.",
+      "no": {
+       "To the dog. Sit. Good dog.": "reads-the-directions",
+       "Sit.": "leaves-out-words"
+      }
+     },
+     {
+      "id": "owl",
+      "show": "OWL: Who? MOUSE: (shaking) Me.",
+      "a": "Owl: “Who?” Mouse: “Me.”",
+      "no": {
+       "Owl: “Who, me?”": "leaves-out-words",
+       "Owl: “Who?” Mouse: “Shaking. Me.”": "reads-the-directions"
+      }
+     },
+     {
+      "id": "sad",
+      "show": "GRANDMA: (sadly) The soup is gone.",
+      "a": "The soup is gone.",
+      "no": {
+       "Sadly, the soup is gone.": "reads-the-directions",
+       "Grandma: the soup is gone.": "reads-the-name"
+      }
+     },
+     {
+      "id": "song",
+      "show": "SAILOR: (sings) Home, home, home. (He stops.) Listen!",
+      "a": "Home, home, home. Listen!",
+      "no": {
+       "Home, home, home. He stops. Listen!": "reads-the-directions",
+       "Sailor. Home, home, home.": "reads-the-name"
+      }
+     },
+     {
+      "id": "tree",
+      "show": "TREE: (after a long silence) Good morning.",
+      "a": "Good morning.",
+      "no": {
+       "After a long silence, good morning.": "reads-the-directions",
+       "Tree. Good morning.": "reads-the-name"
+      }
+     },
+     {
+      "id": "cook",
+      "show": "COOK: Salt. (tastes) More salt. (tastes) Too much.",
+      "a": "Salt. More salt. Too much.",
+      "no": {
+       "Salt. Tastes. More salt.": "reads-the-directions",
+       "Too much.": "leaves-out-words"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-moment-three-ways",
+   "can": "turn",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "moment": "the last bus drives off without you",
+      "see": "red lights, a wet street, silence"
+     },
+     {
+      "moment": "somebody opens a box, and something jumps out",
+      "see": "the lid, the jump, the face"
+     },
+     {
+      "moment": "the power goes out during supper",
+      "see": "dark, a giggle, a spoon that falls"
+     },
+     {
+      "moment": "a tooth comes out in an apple",
+      "see": "the crunch, the hole, the look in the mirror"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "the moment: {moment} | say together what you see and hear: {see}",
+   "ask": "child writes it as prose: two or three sentences | then as a poem: three or four short lines, no rhyme needed | then as a play: a name, what they say, one stage direction in parentheses | read or act all three | ask: what could the play show that the prose had to say? what did the poem leave out? | which one fits this moment best?",
+   "watch": [
+    {
+     "see": "each form brings out something else",
+     "means": "may see what a form is for",
+     "next": "choose a longer moment"
+    },
+    {
+     "see": "the poem is the same sentence cut up",
+     "means": "a fair start",
+     "next": "ask: which words can go? where do you want a pause?"
+    },
+    {
+     "see": "looks for rhymes and loses the moment",
+     "means": "may think that poems must rhyme",
+     "next": "say: try it without; keep one sound that you like"
+    },
+    {
+     "see": "the play has he said in it",
+     "means": "mixes it with a story",
+     "next": "put the name in front and leave he said out"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "where-does-the-line-end",
+   "can": "lines",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "run": "Who has seen the wind? Neither I nor you: But when the leaves hang trembling The wind is passing through.",
+      "from": "by Christina Rossetti, from her book Sing-Song, 1872",
+      "key": "Who has seen the wind? / Neither I nor you: / But when the leaves hang trembling / The wind is passing through."
+     },
+     {
+      "run": "The clock has stopped. Nobody minds. The cat sleeps in the hour that is left.",
+      "from": "made up for this card",
+      "key": "The clock has stopped. / Nobody minds. / The cat sleeps / in the hour / that is left."
+     },
+     {
+      "run": "I found a stone. It was warm. Somebody had held it before me.",
+      "from": "made up for this card",
+      "key": "I found a stone. / It was warm. / Somebody / had held it / before me."
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write it down as one long line: {run} | it is {from}",
+   "ask": "child reads it aloud and makes a stroke wherever a new line could begin | writes it out so | reads it again: where did you stop a little? what stands alone now? | then compare: {key} | ask: what is different? which do you like better? | now put one break in a very odd place and read it | ask: what does that do? | only the poet knows why; you can say what you hear",
+   "watch": [
+    {
+     "see": "says what a break does: a stop, a surprise, a word alone",
+     "means": "may hear lines",
+     "next": "child writes four lines and tries two ways"
+    },
+    {
+     "see": "breaks only at a period",
+     "means": "works well, too",
+     "next": "try one break in the middle of a thought"
+    },
+    {
+     "see": "has other breaks than the printed poem",
+     "means": "right as an own version",
+     "next": "say: now it is another poem with the same words"
+    },
+    {
+     "see": "reads over the breaks",
+     "means": "reads for the sense",
+     "next": "wait one breath at the end of each line and listen"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "the-narrator-is-ill",
+   "can": "stage",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "text": "It was midnight. Rosa was hungry, but she did not want to wake anybody. She crept to the kitchen. There sat her father with the last piece of pie. “I heard a mouse,” he said."
+     },
+     {
+      "text": "The old giant was lonely. Every day he put two cups on the table. One day a bird sat on the second cup. The giant did not dare to breathe."
+     },
+     {
+      "text": "Jon and Ella had not spoken for a week. The bus was full, and only two seats were free, side by side. They both looked out of the same window."
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "read: {text} | say: today the narrator is ill; we have to do without",
+   "ask": "child underlines what a narrator tells and nobody says: the time, a wish, a feeling | for each: how can we show it on a stage? by light, a sound, a prop, a face, a line of talk | child writes the scene: names, words, stage directions | act it together | ask: what got lost? what got better?",
+   "watch": [
+    {
+     "see": "finds a way to show a feeling without saying it",
+     "means": "may see what a play can do",
+     "next": "let somebody who does not know the story watch, and say what they understood"
+    },
+    {
+     "see": "lets a person say all of it: I am hungry and I do not want to wake anybody",
+     "means": "a way out that some plays use",
+     "next": "ask: could her stomach say it?"
+    },
+    {
+     "see": "writes long stage directions",
+     "means": "the narrator is back",
+     "next": "ask: can the audience see that?"
+    },
+    {
+     "see": "would like to act at once",
+     "means": "good",
+     "next": "act first, write after"
+    }
+   ],
+   "safety": "acting in the dark: leave a light on, clear floor"
+  }
+ ],
+ "left_out": {
+  "names of poem forms": "later topics",
+  "which form is best": "taste",
+  "long poems by living writers": "they belong to somebody; only old or own ones are printed here"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Prose_poetry",
+  "https://en.wikipedia.org/wiki/Who_Has_Seen_the_Wind%3F_(poem)",
+  "https://www.thecorestandards.org/ELA-Literacy/RL/4/",
+  "https://gutenberg.org/files/76703/76703-0.txt",
+  "https://www.lieder.net/lieder/get_text.html?TextId=13956"
+ ],
+ "lines": {
+  "form": "the sign / shows a line that the writer ended on purpose: what is it from?",
+  "form.o": "the writer decides where each line ends",
+  "form.norhyme": "the writer decides where each line ends; it needs no rhyme",
+  "form.a": "it is written to be acted: names, spoken words, and what to do on the stage",
+  "form.r": "it runs on in sentences and paragraphs",
+  "form.talk": "somebody speaks here, but a storyteller tells it: said Ben",
+  "form.rhyme": "it rhymes, and still it runs on as a plain sentence",
+  "aloud.ana": "what does the actor say aloud?",
+  "aloud.ana.why": "the name shows who speaks, and the words in parentheses tell what to do",
+  "aloud.king": "what does the actor say aloud?",
+  "aloud.king.why": "the actor speaks, sits down, and speaks again",
+  "aloud.dog": "what does the actor say aloud?",
+  "aloud.dog.why": "both parts in parentheses are for acting only",
+  "aloud.owl": "who says what?",
+  "aloud.owl.why": "two names, so two actors; the mouse shakes and says one word",
+  "aloud.sad": "what does the actor say aloud?",
+  "aloud.sad.why": "sadly tells how to say it",
+  "aloud.song": "what does the actor say aloud?",
+  "aloud.song.why": "he stops is something you see, not something you hear",
+  "aloud.tree": "what does the actor say aloud?",
+  "aloud.tree.why": "the actor waits, and then says two words",
+  "aloud.cook": "what does the actor say aloud?",
+  "aloud.cook.why": "tasting is done, not said"
+ }
+}

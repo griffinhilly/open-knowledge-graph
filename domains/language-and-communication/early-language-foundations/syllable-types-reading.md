@@ -22,72 +22,77 @@ status: validated
 # Syllable Types - Reading
 
 ## Core Idea
-Syllable types are patterns that determine how a vowel in a syllable is pronounced. There are six common syllable types in English: closed (vowel followed by a consonant, short vowel sound), open (vowel at the end, long vowel sound), vowel team (vowel digraph), r-controlled (vowel followed by 'r'), silent 'e' (vowel-consonant-silent e, long vowel), and consonant 'le' (ending with consonant + le, as in 'table'). Understanding syllable types helps children decode multi-syllabic words by identifying patterns within each syllable.
+A syllable is a beat of a word with one vowel sound. Syllable types are patterns that tell you which vowel sound to try first. The types are closed (nap), open (he), vowel team (rain), vowel with r (star), silent e (make) and consonant with -le (the end of ta-ble). They are a good first try, not a law. In ti-ger the first part is open, but in riv-er it is closed. Try, listen, and check with the sentence.
 
 ## How It's Best Learned
-Teach one syllable type at a time with clear examples and visual representations. Have children identify syllable types in words. Practice marking syllable boundaries and identifying the type. Use word families and sorting activities. Focus on closed and open syllables first, as they're most common. Then add vowel team, r-controlled, and silent 'e' syllables. Finally, introduce consonant 'le' as a separate syllable type.
+1. Begin with one-beat words: he, hen; go, got; hi, him.
+2. Look at the end. Does the vowel stand last, or does a consonant close it? Listen to the vowel.
+3. Then take a word with two consonants in the middle, such as nap-kin or rab-bit. The first vowel is mostly short.
+4. Then take one with a single consonant in the middle. Try it both ways: ti-ger, tig-er; riv-er, ri-ver.
+5. Keep the way that is a word you know and that fits the sentence.
+6. Look for the ending -le. It takes the consonant before it along: ta-ble, bub-ble.
+7. In a long word, look first for pieces you know, such as un, re, ful and ing. Each part needs a vowel sound.
+8. Read the parts, then say the whole word as people say it. Some vowels get weak.
+
+If you are stuck, ask somebody how it is said. Then look at the word again.
 
 ## Common Misconceptions
-- Confusing syllables with syllable types — a multi-syllabic word contains multiple syllables, each of which has a type.
-- Thinking all vowels follow one pronunciation rule — vowel pronunciation depends on syllable type, so the same letter (like 'a') can sound different in different syllable types.
+- You may think the type tells you for sure how to say a word. It tells you what to try first. "Have," "river" and "lemon" go their own way.
+- You may think you must cut a word in exactly the right place. Any cut that helps you to read it is good.
+- You may think "snow" ends in a consonant. Here ow is a vowel team.
+- You may think "she" has a silent e at the end. You hear this e, and it is an open syllable.
+- You may think somebody who says "car" without the sound of r says it wrong. People speak differently.
 
 ## Questions
 
 ```yaml
-- question: "What is the primary difference between a closed syllable and an open syllable?"
+- question: "What makes the syllable him closed?"
   type: multiple-choice
   options:
-    - "A closed syllable has a consonant sound at the end; an open syllable ends with a vowel sound"
-    - "A closed syllable is harder to read; an open syllable is easier"
-    - "A closed syllable contains a vowel team; an open syllable does not"
-    - "A closed syllable has a short vowel; an open syllable has a consonant cluster"
-  answer: 0
-  explanation: "Closed syllables end in a consonant, which 'closes' the syllable and typically causes the vowel to be short (cat, sit, hop). Open syllables end in a vowel, leaving the syllable 'open' and typically causing the vowel to be long (go, me, so). This is a fundamental distinction in syllable types."
+    - "It is short and easy to read."
+    - "A consonant comes after its vowel."
+    - "It has a vowel team, and that shuts it at the end."
+    - "It has an h."
+  answer: 1
+  explanation: "The m closes it, and the i is short. In hi nothing comes after the vowel, so hi is an open syllable."
 
-- question: "In the word 'napkin,' identify the syllable types of each syllable."
+- question: "Napkin has two parts: nap and kin. Which types are they?"
   type: multiple-choice
   options:
-    - "First syllable: closed (nap); second syllable: open (kin)"
-    - "First syllable: open (nap); second syllable: closed (kin)"
-    - "First syllable: closed (nap); second syllable: closed (kin)"
-    - "Both syllables are vowel team syllables"
+    - "closed and open"
+    - "open and closed"
+    - "closed and closed"
+    - "two vowel team parts"
   answer: 2
-  explanation: "'Napkin' has two syllables: 'nap' and 'kin.' 'Nap' is a closed syllable — the vowel 'a' is followed by consonants 'p,' which closes the syllable and makes the vowel short. 'Kin' is also closed — the vowel 'i' is followed by the consonant 'n,' making the vowel short. Both are closed syllable types."
+  explanation: "The p closes nap, and the n closes kin. Both vowels are short."
 
-- question: "Recognizing syllable types in a word helps a reader predict how a vowel will be pronounced without needing to memorize each word."
+- question: "Syllable types tell you which vowel sound to try first."
   type: true-false
   answer: true
-  explanation: "This is the power of syllable types. If you see 'napkin' and recognize 'nap' as a closed syllable, you know the 'a' is short. If you see 'happen,' you recognize 'hap' as closed, so the 'a' is short. Once you know the syllable type patterns, you can apply them to new words. This makes decoding multi-syllabic words possible — you don't need to memorize thousands of words; you apply syllable type rules."
+  explanation: "They are a good first try. Then you check: is it a word you know, and does it fit the sentence? Napkin fits the pattern, but river does not sound like ri-ver."
 
-- question: "In the silent 'e' syllable type, the silent 'e' at the end of a syllable causes the preceding vowel to be long. This pattern occurs in one-syllable words and in the final syllable of multi-syllabic words."
+- question: "In make the e at the end is silent, and the a says its name."
   type: true-false
   answer: true
-  explanation: "The silent 'e' syllable type creates long vowel sounds. In 'make,' the silent 'e' makes the 'a' long. In 'table,' the final syllable is 'ble,' but the syllable before it is 'ta' — a silent 'e' syllable (ta-ble, where the 'a' is long because 'e' is silent). Understanding this pattern helps readers decode words like 'make,' 'bike,' 'cake,' 'table,' 'apple,' and many others."
+  explanation: "Make is a silent e syllable. Table is another case: ta-ble has an open first part, and ble is a part of its own. In ap-ple the first part is closed and the a is short."
 
-- question: "Explain how understanding syllable types helps a child decode a long word they have never encountered before."
+- question: "How can syllable types help you to read a long word that is new to you?"
   type: short-answer
-  answer: "A child can divide the word into syllables, identify the type of each syllable, and apply the pronunciation rules for that type. For example, 'garden' = 'gar-den.' 'Gar' is r-controlled, so the 'a' is modified by the 'r.' 'Den' is closed, so the 'e' is short. The syllable types give the child a decoding strategy for unfamiliar words."
-  explanation: "Syllable types are the key to decoding multi-syllabic words. Without them, a child might try to sound out each letter separately and become lost. With syllable type knowledge, a child can organize the word into manageable chunks, apply known rules to each chunk, and decode the whole word. This is why syllable types are crucial in the transition from simple one-syllable words to reading more complex, longer words."
+  answer: "Cut the word into parts and try the sound that each type suggests, as in nap-kin. Then check: is it a word you know, and does it fit the sentence? Some vowels get weak when you say the whole word."
+  explanation: "A good answer has parts, a first try and a check. Known pieces such as un and ful help as well."
 ```
 
 ## Explainer
 
-So far, you've focused on single-syllable words: CVC words like "cat," words with consonant blends like "blend," words with vowel teams like "boat." Now you're ready to tackle **multi-syllabic words** — words with more than one syllable. To decode these longer words, you need to understand how vowels sound in different syllable contexts. **Syllable types** are patterns that predict vowel pronunciation.
+Long words are made of parts called **syllables**. Each has one vowel sound, and nap-kin has two. Look at what comes after the vowel. It tells you which sound to try first.
 
-There are six major syllable types in English:
+1. **Closed:** a consonant comes after the one vowel. The vowel is mostly short: nap, him, lunch.
+2. **Open:** the one vowel stands at the end. It mostly says its name: he, go, ro- in robot.
+3. **Vowel team:** letters work together: rain, boat, snow.
+4. **Vowel with r:** star, bird, corn. How it sounds depends on where you live.
+5. **Silent e:** make, five. The e is not heard, and the vowel mostly says its name.
+6. **Consonant with -le** at the end of a word: ta-ble, bub-ble. In bubble, bub is closed, so its u is short. In table, ta is open.
 
-1. **Closed Syllables**: A syllable that ends in a consonant, making the vowel sound short. Examples: "cat," "sit," "up," "nap," "kin." In these syllables, the vowel is "closed" by the consonant that follows.
+The types are a first try and not a law. With two consonants in the middle, as in napkin and rabbit, the first vowel is short in about eight of ten words with two parts. With only one consonant you have to try both: ti-ger and ro-bot, but riv-er and lem-on. The right one is a word you know, and it fits the sentence.
 
-2. **Open Syllables**: A syllable that ends in a vowel, making the vowel sound long. Examples: "go," "me," "so," "ba-by." The vowel is "open" because nothing closes it, so it keeps its long sound.
-
-3. **Vowel Team Syllables**: A syllable containing a vowel team (like "ai," "oa," "ee") that makes a single vowel sound. Examples: "rain," "boat," "tree," "rai-sin."
-
-4. **R-Controlled Syllables**: A vowel followed by the letter 'r,' which modifies the vowel sound. Examples: "car," "her," "stir," "or," "far." The 'r' changes how the vowel sounds.
-
-5. **Silent 'E' Syllables**: A syllable ending in consonant + silent 'e,' which makes the preceding vowel long. Examples: "make," "bite," "tape," "ta-ble," "cu-te."
-
-6. **Consonant + 'LE' Syllables**: Words ending in consonant + 'le' (like 'ble,' 'tle,' 'dle'), which forms its own syllable. Examples: "ta-ble," "ap-ple," "bub-ble." The 'le' acts as a separate syllable.
-
-How does this help with decoding? Consider "napkin": when you divide it into syllables ("nap-kin"), you recognize "nap" as a closed syllable (so 'a' is short) and "kin" as a closed syllable (so 'i' is short). You don't need to memorize the word; the syllable type rules tell you how to pronounce it. Or consider "table": "ta-ble." The first syllable "ta" is an open syllable (so 'a' is long), and "ble" is a consonant 'le' syllable. Again, syllable type rules guide pronunciation.
-
-The instructional sequence is important: students learn closed and open syllables first, then vowel team syllables, then r-controlled, then silent 'e,' then consonant 'le.' This progression matches increasing complexity. The payoff is significant: once a child understands syllable types, they can attempt to decode long, unfamiliar words by dividing them into syllables and applying the syllable type rules. Reading becomes more productive and less dependent on memorization.
+In longer words, look first for pieces you know, as in un-help-ful. Some vowels get weak when you say the whole word. The o in lemon is hardly heard.

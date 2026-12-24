@@ -1,0 +1,503 @@
+{
+ "topic": "reading-comprehension-basics",
+ "understand": {
+  "more": "saying the words right is one thing, understanding them is another; you need both",
+  "topic": "the topic is what a text is about, in a word or two; the main idea is what it says about it, all in all",
+  "detail": "details show or explain the main idea; a detail is true and still not the main idea",
+  "know": "what you know about a thing helps you to understand a text about it",
+  "text": "when the text says something else than you expect, go by the text for what it says",
+  "again": "reading again is what good readers do",
+  "copy": "you can sometimes answer by copying words and still not understand; say it in your own words to find out"
+ },
+ "can": {
+  "main": {
+   "claim": "recognize",
+   "does": "finds what a short text says, all in all"
+  },
+  "says": {
+   "claim": "recognize",
+   "does": "answers from the text, also when it is not what is usual"
+  },
+  "know": {
+   "claim": "explain",
+   "does": "tells how knowing the subject changes what a text means"
+  },
+  "back": {
+   "claim": "produce",
+   "does": "says the main idea in own words and backs it with details"
+  },
+  "copy": {
+   "claim": "transfer",
+   "does": "tells an answer that is copied from one that is understood"
+  }
+ },
+ "errors": {
+  "gives-the-topic-only": {
+   "looks": "gives a word or two about the subject",
+   "suggests": "has found what it is about, not yet what is said",
+   "next": "ask: and what about it?"
+  },
+  "gives-one-detail": {
+   "looks": "gives one true detail",
+   "suggests": "may take the clearest sentence for the whole",
+   "next": "ask: are the other sentences also about that?"
+  },
+  "goes-by-what-is-usual": {
+   "looks": "answers with what is usual",
+   "suggests": "may read with own knowledge and skip the words; common around seven",
+   "next": "put a finger on the words that say it"
+  },
+  "takes-another-fact": {
+   "looks": "picks another fact from the text",
+   "suggests": "may have stopped at the first number or name",
+   "next": "read the question again, then look for that very thing"
+  },
+  "overlooks-it": {
+   "looks": "says that it is not told",
+   "suggests": "may not have looked at each sentence",
+   "next": "read it once more, one sentence at a time"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-does-it-say-all-in-all",
+   "can": "main",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 8,
+   "params": {
+    "ask": "main",
+    "items": [
+     {
+      "id": "orlo",
+      "show": "In Orlo people get about by boat. The mail comes by boat. Even the school bus is a boat.",
+      "a": "In Orlo boats take the place of cars.",
+      "no": {
+       "The different kinds of boats that people in Orlo have.": "gives-the-topic-only",
+       "The school bus is a boat.": "gives-one-detail"
+      }
+     },
+     {
+      "id": "wall",
+      "show": "A stone wall needs no paint. It does not rot. Some stand for hundreds of years.",
+      "a": "Stone walls last a long time.",
+      "no": {
+       "Walls and stones.": "gives-the-topic-only",
+       "It needs no paint.": "gives-one-detail"
+      }
+     },
+     {
+      "id": "swim",
+      "show": "Tess’s dog had never swum. First he only sniffed at the lake. The next day he put in one paw. By Sunday he was swimming.",
+      "a": "A dog learns to swim.",
+      "no": {
+       "What dogs like to do at a lake.": "gives-the-topic-only",
+       "The dog only sniffed at the lake at first.": "gives-one-detail"
+      }
+     },
+     {
+      "id": "bell",
+      "show": "The bell of the clock tower wakes the baby. At noon shopkeepers shut their windows. Now the town may stop it at night.",
+      "a": "The bell bothers many people.",
+      "no": {
+       "An old tower and its bell in the town.": "gives-the-topic-only",
+       "It wakes up the baby.": "gives-one-detail"
+      }
+     },
+     {
+      "id": "paper",
+      "show": "Old newspapers become egg boxes. Old boxes become new ones. Even an old ticket can end up in a book.",
+      "a": "Old paper can become new things.",
+      "no": {
+       "Paper and boxes.": "gives-the-topic-only",
+       "An egg box may be made of old newspapers.": "gives-one-detail"
+      }
+     },
+     {
+      "id": "roof",
+      "show": "Ravi’s garden is on a roof. He carried the soil up in buckets. He carried the water, too. Now he picks beans high above the street.",
+      "a": "Hard work made a garden on a roof.",
+      "no": {
+       "All about gardens and roofs in a big city.": "gives-the-topic-only",
+       "All the soil came up to the roof in buckets.": "gives-one-detail"
+      }
+     },
+     {
+      "id": "ferry",
+      "show": "The ferry used to run every hour. Then the new bridge opened. Last week the ferry carried nine people.",
+      "a": "The bridge took the ferry’s riders.",
+      "no": {
+       "How bridges and ferries work and look.": "gives-the-topic-only",
+       "Last week it carried nine people.": "gives-one-detail"
+      }
+     },
+     {
+      "id": "market",
+      "show": "The night market opens at dusk. By ten you can hardly move. Cooks, singers and shoppers stay until two.",
+      "a": "The night market is a very busy place.",
+      "no": {
+       "Markets.": "gives-the-topic-only",
+       "It opens at dusk.": "gives-one-detail"
+      }
+     },
+     {
+      "id": "glass",
+      "show": "Some boats have a floor of glass. You see fish and plants go by below you. You do not even get wet.",
+      "a": "A glass floor lets you look under water.",
+      "no": {
+       "Boats with a glass floor, and the fish in the sea.": "gives-the-topic-only",
+       "You do not get wet.": "gives-one-detail"
+      }
+     },
+     {
+      "id": "twins",
+      "show": "Ada likes to get up early; Ida sleeps until ten. Ada swims; Ida is afraid of water. People still mix them up.",
+      "a": "Two people can look alike and be very different.",
+      "no": {
+       "Two sisters.": "gives-the-topic-only",
+       "Ada swims, and Ida does not.": "gives-one-detail"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "go-by-the-text",
+   "can": "says",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "askAbout",
+   "items": 8,
+   "params": {
+    "ask": "says",
+    "items": [
+     {
+      "id": "lunch",
+      "show": "At Bo’s school the first class starts at six in the morning. So they eat lunch at ten.",
+      "a": "at ten",
+      "no": {
+       "at noon": "goes-by-what-is-usual",
+       "at six": "takes-another-fact"
+      }
+     },
+     {
+      "id": "bed",
+      "show": "In Nell’s house the cat has the bed, and Nell takes the sofa.",
+      "a": "on the sofa",
+      "no": {
+       "in her bed": "goes-by-what-is-usual",
+       "the text does not say": "overlooks-it"
+      }
+     },
+     {
+      "id": "light",
+      "show": "On this machine red means go. Green means that something is broken.",
+      "a": "red",
+      "no": {
+       "green": "goes-by-what-is-usual",
+       "the text does not say": "overlooks-it"
+      }
+     },
+     {
+      "id": "july",
+      "show": "Pablo has his birthday in July. Where he lives, July is in winter. This year they all went skating.",
+      "a": "cold",
+      "no": {
+       "hot": "goes-by-what-is-usual",
+       "the text does not say": "overlooks-it"
+      }
+     },
+     {
+      "id": "hare",
+      "show": "The tortoise set off after the hare. The hare had slept well the night before, and she never stopped once. The tortoise saw only her dust.",
+      "a": "the hare",
+      "no": {
+       "the tortoise": "goes-by-what-is-usual",
+       "the text does not say": "overlooks-it"
+      }
+     },
+     {
+      "id": "giant",
+      "show": "Tiny is a giant. In his family he is the smallest, even smaller than the baby.",
+      "a": "he is smaller",
+      "no": {
+       "he is bigger": "goes-by-what-is-usual",
+       "the text does not say": "overlooks-it"
+      }
+     },
+     {
+      "id": "swim2",
+      "show": "Grandpa learned to swim this year. His grandson taught him, and his neighbor watched.",
+      "a": "his grandson",
+      "no": {
+       "his neighbor": "takes-another-fact",
+       "his father": "goes-by-what-is-usual"
+      }
+     },
+     {
+      "id": "ship",
+      "show": "The sailors on the night ship get up at six in the evening. They eat breakfast at seven and go to bed when the sun comes up.",
+      "a": "in the evening",
+      "no": {
+       "in the morning": "goes-by-what-is-usual",
+       "at six": "takes-another-fact"
+      }
+     },
+     {
+      "id": "dragon",
+      "show": "The princess fought the dragon. The prince held the horse and cheered.",
+      "a": "the princess",
+      "no": {
+       "the prince": "goes-by-what-is-usual",
+       "the text does not say": "overlooks-it"
+      }
+     },
+     {
+      "id": "shop",
+      "show": "From Monday to Friday the store sells shoes. On Saturday the same family bakes bread there and sells it.",
+      "a": "bread",
+      "no": {
+       "shoes": "goes-by-what-is-usual",
+       "the text does not say": "overlooks-it"
+      }
+     },
+     {
+      "id": "truck",
+      "show": "Uncle Ed painted an old fire truck himself. Now he drives it in the parade, with a yellow flag.",
+      "a": "the text does not say",
+      "no": {
+       "red": "goes-by-what-is-usual",
+       "yellow": "takes-another-fact"
+      }
+     },
+     {
+      "id": "cake",
+      "show": "On Sunday there was a cake on the table. Leo cut it, and Grandma ate the first piece.",
+      "a": "the text does not say",
+      "no": {
+       "Grandma": "goes-by-what-is-usual",
+       "Leo": "takes-another-fact"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-text-with-no-title",
+   "can": "know",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "text": "Cross the two ends. One goes under. Pull, but not too hard. Make one ear, and walk around it with the other. Small people practice this for weeks. Later you do it without looking.",
+      "title": "Tying Your Shoes"
+     },
+     {
+      "text": "Open it only when you need it. If you do it too early, people smile. On a windy day it may turn against you. Shake it before you go in. Many are left behind on trains.",
+      "title": "The Umbrella"
+     },
+     {
+      "text": "Somebody has to count. You must be quick, and then very quiet. Behind a door is a poor choice. If nobody comes for a long time, you may have been too good.",
+      "title": "Hide-and-Seek"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "say: listen, I will not tell you what this is about | read it aloud: {text}",
+   "ask": "ask: did you know all the words? do you know what it is about? | child tells back what is left in mind | now say the title: {title} | read it again | ask: what makes sense now that did not before? | which word had another meaning than you first thought? | ask: what does that tell you about reading something on a subject you know nothing about? | child makes up a riddle text without a title for you",
+   "watch": [
+    {
+     "see": "guesses the subject before you say it",
+     "means": "put the clues together",
+     "next": "ask: at which sentence did you know?"
+    },
+    {
+     "see": "remembers much more the second time",
+     "means": "knowing the subject gave the words a place",
+     "next": "before a new book on facts, talk about the subject first"
+    },
+    {
+     "see": "has another idea that fits",
+     "means": "may be just as good",
+     "next": "check it line by line"
+    },
+    {
+     "see": "is annoyed not to know",
+     "means": "this is what a hard text feels like",
+     "next": "say: you read well; the text kept a secret"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "one-line-and-two-proofs",
+   "can": "back",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "what": [
+      "one page about an animal",
+      "one page about how something is made",
+      "a short piece of news that you chose for your child",
+      "the page on the back of a game or a package"
+     ]
+    }
+   },
+   "materials": "{what} | paper and pencil",
+   "setup": "read it together or by turns: {what}",
+   "ask": "cover the text | child says in one word what it is about: that is the topic | then in one sentence what it says about that: the main idea | uncover it | child finds two details that show it | ask: is there a sentence you did not understand? read it again, or ask | ask: what did you know before that helped you? | then you say a wrong main idea, much too small or much too wide, and child says why it does not fit",
+   "watch": [
+    {
+     "see": "says a sentence, not only a word",
+     "means": "may tell topic and main idea apart",
+     "next": "try a longer text"
+    },
+    {
+     "see": "tells all that is left in mind",
+     "means": "has understood much and not weighed it yet",
+     "next": "ask: if you could keep one sentence, which one?"
+    },
+    {
+     "see": "reads the first sentence aloud",
+     "means": "sometimes that is the main idea, not always",
+     "next": "ask: do the other sentences help that one?"
+    },
+    {
+     "see": "reads slowly and tells it well",
+     "means": "understanding does not depend on speed",
+     "next": "say what you noticed in the telling"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "the-blick-in-the-sarn",
+   "can": "copy",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "text": "The blick fell into the sarn. It was all tolmy. So the blick wobbled home and sat by the furd.",
+      "q": "Where did the blick fall? What was it then? Where did it sit?",
+      "a": "into the sarn; tolmy; by the furd",
+      "real": "the duck fell into the mud. It was all dirty. So the duck wobbled home and sat by the fire."
+     },
+     {
+      "text": "Two mavs were plinking on the grop. The big mav plinked too far. Now there is a hole in the grop.",
+      "q": "Who was plinking? Where? What is there now?",
+      "a": "two mavs; on the grop; a hole in the grop",
+      "real": "two boys were pulling on the rug. The big boy pulled too far. Now there is a hole in the rug."
+     },
+     {
+      "text": "Every zell the florn opens at six. People bring their old lups. She turns them into new lups.",
+      "q": "When does the florn open? What do people bring?",
+      "a": "every zell at six; their old lups",
+      "real": "every day the shop opens at six. People bring their old shoes. She turns them into new shoes."
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "say: some of these words are made up | read it aloud: {text}",
+   "ask": "ask, and child answers from the text: {q} | right answers: {a} | ask: were your answers right? do you know what happened? | no: you can answer by copying words | now child puts real words in place of the made-up ones so that it makes sense | one way: {real} | ask: how can you find out if you have really understood a page? | say it in your own words, draw it or act it out",
+   "watch": [
+    {
+     "see": "laughs and says: I have no idea what it means",
+     "means": "sees the trick",
+     "next": "child makes up such a text for you"
+    },
+    {
+     "see": "thinks that the right answers show understanding",
+     "means": "they often do, not here",
+     "next": "ask: what does a blick look like?"
+    },
+    {
+     "see": "finds other real words than ours",
+     "means": "fine if the sentences fit together",
+     "next": "ask: which word told you most?"
+    },
+    {
+     "see": "finds the made-up words hard to say",
+     "means": "nobody has ever said them before",
+     "next": "you read, child answers"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "noticing when it stops making sense, and what to do then": "reading-comprehension-strategies-early covers it",
+  "headings and contents": "text-features has them",
+  "the main events of a story": "story-retelling-and-summary has them",
+  "reading speed": "it does not show whether somebody has understood"
+ },
+ "sources": [
+  "https://ies.ed.gov/sites/default/files/rel-west/document/2025/01/Improving%20Reading%20Comprehension%20in%20Kindergarten%20Through%203rd%20Grade.pdf",
+  "https://en.wikipedia.org/wiki/Baseball_Study",
+  "https://frontiersin.org/articles/10.3389/fpsyg.2014.00168/full"
+ ],
+ "lines": {
+  "main.orlo": "what does it say, all in all?",
+  "main.orlo.why": "people, mail and school: each sentence shows how boats do the work of cars",
+  "main.wall": "what does it say, all in all?",
+  "main.wall.why": "no rot, no paint, hundreds of years: all of it shows how well they last",
+  "main.swim": "what does it say, all in all?",
+  "main.swim.why": "sniff, paw, swim: the steps lead to the end",
+  "main.bell": "what does it say, all in all?",
+  "main.bell.why": "the baby, the shopkeepers and the town all have trouble with it",
+  "main.paper": "what does it say, all in all?",
+  "main.paper.why": "each sentence has something old that turns into something new",
+  "main.roof": "what does it say, all in all?",
+  "main.roof.why": "all the carrying, and the beans at the end: that is the whole of it",
+  "main.ferry": "what does it say, all in all?",
+  "main.ferry.why": "every hour before, nine people now, and the bridge in between",
+  "main.market": "what does it say, all in all?",
+  "main.market.why": "so many people that you can hardly move, and until two",
+  "main.glass": "what does it say, all in all?",
+  "main.glass.why": "the floor, the fish and staying dry all tell what such a boat is good for",
+  "main.twins": "what does it say, all in all?",
+  "main.twins.why": "they are mixed up, so they look alike; all else about them differs",
+  "says.lunch": "when is lunch at Bo’s school?",
+  "says.lunch.why": "the text says ten; in many schools it is later, but not here",
+  "says.bed": "where does Nell sleep?",
+  "says.bed.why": "the cat has the bed, so the sofa is what is left for Nell",
+  "says.light": "which light tells you that you can start?",
+  "says.light.why": "on a street it would be green; this machine has its own rule",
+  "says.july": "what was the weather like on his birthday?",
+  "says.july.why": "south of the equator, winter is in July; the skating fits, too",
+  "says.hare": "who was faster?",
+  "says.hare.why": "in the old fable the tortoise wins; in this one the hare does not stop",
+  "says.giant": "how big is Tiny beside the baby?",
+  "says.giant.why": "the text says even smaller than the baby",
+  "says.swim2": "who taught Grandpa to swim?",
+  "says.swim2.why": "often the older ones teach the younger; here it is the other way around",
+  "says.ship": "when do they have breakfast?",
+  "says.ship.why": "they get up at six in the evening, so seven is in the evening, too",
+  "says.dragon": "who fought the dragon?",
+  "says.dragon.why": "in many old tales it is the prince; not in this one",
+  "says.shop": "what can you buy there on Saturday?",
+  "says.shop.why": "the text says that on Saturday they sell the bread they bake",
+  "says.truck": "what color is the truck?",
+  "says.truck.why": "many fire trucks are red, but the text names a color only for the flag",
+  "says.cake": "who baked the cake?",
+  "says.cake.why": "the text tells who cut it and who ate first, not who baked it"
+ }
+}

@@ -1,0 +1,525 @@
+{
+ "topic": "book-recommendations",
+ "understand": {
+  "who": "a good recommendation starts with the other person: what do they like, what do they not like, what do they want just now?",
+  "tease": "tell how it starts and what the trouble is; keep the end and the big surprises to yourself",
+  "honest": "say why you think it fits, and also what may bother them: it starts slowly, a dog dies",
+  "taste": "tastes differ; no book is for everybody, and that is nobody’s fault",
+  "nogo": "if they do not like it, ask why; that helps you to find the next one",
+  "any": "comics, books of facts, recordings, picture books and books you did not finish can all be talked about",
+  "ask": "librarians are good at this; tell them what you liked last and what you did not like"
+ },
+ "can": {
+  "match": {
+   "claim": "recognize",
+   "does": "chooses the book that fits what a person has said"
+  },
+  "tease": {
+   "claim": "recognize",
+   "does": "tells a line that makes curious from one that gives too much away or tells nothing"
+  },
+  "ask": {
+   "claim": "produce",
+   "does": "asks somebody and then recommends"
+  },
+  "note": {
+   "claim": "produce",
+   "does": "writes a short honest note about a book"
+  },
+  "miss": {
+   "claim": "transfer",
+   "does": "uses a book that was not liked to find a better one"
+  }
+ },
+ "errors": {
+  "half-fits": {
+   "looks": "picks a book that fits one of the two wishes",
+   "suggests": "may have stopped at the first thing they said",
+   "next": "read it again: what else do they want, or not want?"
+  },
+  "own-or-famous": {
+   "looks": "picks what the giver loves or what is famous",
+   "suggests": "it is natural to want to share a favorite",
+   "next": "ask: which words tell us that this person would like it?"
+  },
+  "goes-by-who-they-are": {
+   "looks": "picks by age, or because it is a boy or a girl",
+   "suggests": "many people do that",
+   "next": "ask: what did the person say?"
+  },
+  "gives-it-away": {
+   "looks": "takes a line that tells the end for a good one",
+   "suggests": "the end is what one wants to talk about most",
+   "next": "ask: would you still want to find out?"
+  },
+  "says-nothing-about-it": {
+   "looks": "takes praise for a reason",
+   "suggests": "may feel how warm it sounds",
+   "next": "ask: what do I know about the book now?"
+  },
+  "takes-a-start-for-a-spoiler": {
+   "looks": "thinks that any part of the story gives it away",
+   "suggests": "may be very careful",
+   "next": "ask: is it from the beginning, and is there still a question?"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "the groups may not be clear yet, or it is a guess",
+   "next": "ask: what do I know about the book now, and is there still a question open?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-book-for-whom",
+   "can": "match",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 8,
+   "params": {
+    "ask": "whom",
+    "items": [
+     {
+      "id": "ola",
+      "show": "Ola loves jokes. “But no long books for me, please,” she says.",
+      "a": "a thin book of funny poems",
+      "no": {
+       "a very long and very funny novel": "half-fits",
+       "the book that you love best": "own-or-famous"
+      }
+     },
+     {
+      "id": "pete",
+      "show": "Pete wants to know how things work. “I do not care for made-up stories,” he says.",
+      "a": "a book on how clocks are made",
+      "no": {
+       "a funny story about a clock that talks": "half-fits",
+       "the most famous book in town": "own-or-famous"
+      }
+     },
+     {
+      "id": "ida",
+      "show": "Ida is ten. She has read every book about horses in the library. “Now I want something quite different,” she says.",
+      "a": "a story about a lighthouse",
+      "no": {
+       "a new book about horses": "half-fits",
+       "any book that girls of ten like": "goes-by-who-they-are"
+      }
+     },
+     {
+      "id": "tom",
+      "show": "Tom likes ghost stories, but not at bedtime. He wants a book for just before he sleeps.",
+      "a": "a calm story about a garden",
+      "no": {
+       "a very good ghost story": "half-fits",
+       "a book that all boys love": "goes-by-who-they-are"
+      }
+     },
+     {
+      "id": "grandpa",
+      "show": "Grandpa’s eyes are weak now. He has always loved stories of the sea.",
+      "a": "a recording of a sea story",
+      "no": {
+       "a sea story in tiny print": "half-fits",
+       "a book on being old": "goes-by-who-they-are"
+      }
+     },
+     {
+      "id": "mei",
+      "show": "Mei has just learned English. She likes cooking.",
+      "a": "a cookbook with photos and short lines",
+      "no": {
+       "a thick novel about a cook": "half-fits",
+       "your own favorite poems": "own-or-famous"
+      }
+     },
+     {
+      "id": "sam",
+      "show": "Sam liked the riddles in his last book. He did not like that a dog died in it.",
+      "a": "a book of happy riddles",
+      "no": {
+       "a book of riddles in which a cat dies": "half-fits",
+       "a book that has won a prize": "own-or-famous"
+      }
+     },
+     {
+      "id": "lee",
+      "show": "Lee has one long bus trip and nothing to read. He gets ill if he looks at a page in a bus.",
+      "a": "a story to listen to",
+      "no": {
+       "a comic with very small pictures": "half-fits",
+       "the book that everybody is reading": "own-or-famous"
+      }
+     },
+     {
+      "id": "ana",
+      "show": "Ana wants to read the same book as her little brother, who cannot read yet.",
+      "a": "a picture book that has jokes for both of them",
+      "no": {
+       "a chapter book for her age": "half-fits",
+       "a baby book, since he is small": "goes-by-who-they-are"
+      }
+     },
+     {
+      "id": "max",
+      "show": "Max is seventy. He asks for something about dragons.",
+      "a": "a story about dragons",
+      "no": {
+       "a book about old age": "goes-by-who-they-are",
+       "the book you are reading now": "own-or-famous"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "curious-too-much-or-nothing",
+   "can": "tease",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "line",
+    "groups": {
+     "c": "it makes you curious",
+     "g": "it gives too much away",
+     "n": "it tells nothing about the book"
+    },
+    "items": [
+     {
+      "t": "A girl finds a warm door in a cold attic.",
+      "g": "c",
+      "e": {
+       "g": "takes-a-start-for-a-spoiler"
+      }
+     },
+     {
+      "t": "Every night one more sheep is missing.",
+      "g": "c",
+      "e": {
+       "g": "takes-a-start-for-a-spoiler"
+      }
+     },
+     {
+      "t": "Two brothers have to share one invisible coat.",
+      "g": "c",
+      "e": {
+       "g": "takes-a-start-for-a-spoiler"
+      }
+     },
+     {
+      "t": "A town wakes up, and nobody can laugh.",
+      "g": "c",
+      "e": {
+       "g": "takes-a-start-for-a-spoiler"
+      }
+     },
+     {
+      "t": "A boy gets a letter in his own handwriting.",
+      "g": "c",
+      "e": {
+       "g": "takes-a-start-for-a-spoiler"
+      }
+     },
+     {
+      "t": "The new neighbor never opens her curtains.",
+      "g": "c",
+      "e": {
+       "g": "takes-a-start-for-a-spoiler"
+      }
+     },
+     {
+      "t": "He has one hour to find a goat in a big city.",
+      "g": "c",
+      "e": {
+       "g": "takes-a-start-for-a-spoiler"
+      }
+     },
+     {
+      "t": "In the end the thief is her own uncle.",
+      "g": "g",
+      "e": {
+       "c": "gives-it-away"
+      }
+     },
+     {
+      "t": "They find the gold on the last page, under the bed.",
+      "g": "g",
+      "e": {
+       "c": "gives-it-away"
+      }
+     },
+     {
+      "t": "Do not worry, the dog comes home at the end.",
+      "g": "g",
+      "e": {
+       "c": "gives-it-away"
+      }
+     },
+     {
+      "t": "You will never guess: it was all a dream!",
+      "g": "g",
+      "e": {
+       "c": "gives-it-away"
+      }
+     },
+     {
+      "t": "The ghost turns out to be the baker.",
+      "g": "g",
+      "e": {
+       "c": "gives-it-away"
+      }
+     },
+     {
+      "t": "After ten chapters she wins the race by an inch.",
+      "g": "g",
+      "e": {
+       "c": "gives-it-away"
+      }
+     },
+     {
+      "t": "The key was in his own pocket all the time.",
+      "g": "g",
+      "e": {
+       "c": "gives-it-away"
+      }
+     },
+     {
+      "t": "It is so good, you have to read it.",
+      "g": "n",
+      "e": {
+       "c": "says-nothing-about-it"
+      }
+     },
+     {
+      "t": "Everybody in my class loves it.",
+      "g": "n",
+      "e": {
+       "c": "says-nothing-about-it"
+      }
+     },
+     {
+      "t": "I liked it very much, and my sister did, too.",
+      "g": "n",
+      "e": {
+       "c": "says-nothing-about-it"
+      }
+     },
+     {
+      "t": "It is the best book in the world.",
+      "g": "n",
+      "e": {
+       "c": "says-nothing-about-it"
+      }
+     },
+     {
+      "t": "It is great, really, really great.",
+      "g": "n",
+      "e": {
+       "c": "says-nothing-about-it"
+      }
+     },
+     {
+      "t": "It is my favorite book of all.",
+      "g": "n",
+      "e": {
+       "c": "says-nothing-about-it"
+      }
+     },
+     {
+      "t": "You will love it, I promise.",
+      "g": "n",
+      "e": {
+       "c": "says-nothing-about-it"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-questions-first",
+   "can": "ask",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "who": [
+      "you, the grown-up",
+      "an older person in the family",
+      "a friend or a cousin",
+      "you, playing somebody who says that they hate to read"
+     ]
+    }
+   },
+   "materials": "paper and pencil | books, comics or stories that child knows",
+   "setup": "child is the librarian today; the visitor is {who}",
+   "ask": "child asks three things: do you want real or made-up? what did you like lately, a book or a film, and what about it? what do you not want? | the visitor answers in short sentences | child thinks: which one do I know that fits? | recommends one: how it starts, why it fits you, and what may bother you | no ending! | visitor says which part made them want to try it, or not | ask: which question helped most?",
+   "watch": [
+    {
+     "see": "uses what the visitor said",
+     "means": "may see that it is about the other person",
+     "next": "try it with somebody who likes other things"
+    },
+    {
+     "see": "recommends the own favorite, whatever they say",
+     "means": "loves it and wants to share",
+     "next": "say: tell me which of my words it fits"
+    },
+    {
+     "see": "knows no book that fits",
+     "means": "happens to librarians, too",
+     "next": "ask a librarian together, or pick a film, a song or a story told at home"
+    },
+    {
+     "see": "gives the end away",
+     "means": "hard not to",
+     "next": "ask: where could you have stopped?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "note-in-the-book",
+   "can": "note",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "from": [
+      "a book you have finished",
+      "a book you stopped reading, and that somebody else may like",
+      "a comic or a book of facts",
+      "a story you listened to"
+     ]
+    }
+   },
+   "materials": "a slip of paper as long as a finger | pencil",
+   "setup": "choose {from}",
+   "ask": "write a note for the next reader: how it begins, in one or two sentences | for whom it could be: if you like ... | one honest warning: slow at first, sad in the middle, tiny print | your first name or a sign, or nothing | put it into your own book, or give it to somebody; a library book gets no note without asking the librarian | later ask: did anybody try it?",
+   "watch": [
+    {
+     "see": "writes who could like it",
+     "means": "thinks of a reader",
+     "next": "start a box with such notes at home"
+    },
+    {
+     "see": "writes only: it is good",
+     "means": "a beginning",
+     "next": "ask: what happens on the first pages?"
+    },
+    {
+     "see": "does not like to write",
+     "means": "talking counts, too",
+     "next": "child says it, you write it down"
+    },
+    {
+     "see": "has not read anything lately",
+     "means": "no matter",
+     "next": "take a story from the family or a film"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "it-was-not-for-me",
+   "can": "miss",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "says": "You gave me a book about pirates. I gave up after ten pages. There were so many names.",
+      "think": "it may be the names, not the pirates: try one with two people in it"
+     },
+     {
+      "says": "It was funny, but nothing happened in it.",
+      "think": "funny is right; look for one with more going on"
+     },
+     {
+      "says": "I had nightmares from that one.",
+      "think": "something calmer; and say sorry; next time warn them"
+     },
+     {
+      "says": "I only read books about facts. But you gave me a story, and I finished it.",
+      "think": "ask what kept them reading; it may be the place or a true thing in it"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "you play a friend who brings the book back and says: {says}",
+   "ask": "ask child: what could you ask me now? what would you give me next, and why? | one way to think: {think} | then child tells of a book, a film or a game that was not for them: what was it that did not fit? | ask: is the book bad, then? who might love it?",
+   "watch": [
+    {
+     "see": "asks what did not fit",
+     "means": "may see that a miss helps",
+     "next": "keep a list: they liked, they did not like"
+    },
+    {
+     "see": "is hurt, or says that the friend is wrong",
+     "means": "wanted to give something good",
+     "next": "tell of a present of yours that did not fit"
+    },
+    {
+     "see": "wants to give the same again",
+     "means": "hopes for a second try",
+     "next": "ask: what would be different this time?"
+    },
+    {
+     "see": "says that the book is bad",
+     "means": "one person’s taste",
+     "next": "ask: who could like just that?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "choosing a book for oneself": "choosing-books covers it",
+  "reviews on the internet": "no accounts and no posting for practice",
+  "stars and points for books": "they say nothing about who a book is for"
+ },
+ "sources": [
+  "https://www.alsc.ala.org/blog/?p=30354"
+ ],
+ "lines": {
+  "whom.ola": "which book would you offer first?",
+  "whom.ola.why": "funny and short: it fits both things she said",
+  "whom.pete": "which book would you offer first?",
+  "whom.pete.why": "it tells how things work, and it is not made up",
+  "whom.ida": "which book would you offer first?",
+  "whom.ida.why": "she had enough of horses and asks for something different",
+  "whom.tom": "which book would you offer first?",
+  "whom.tom.why": "he told us when he wants to read it; ghosts can wait for the afternoon",
+  "whom.grandpa": "which book would you offer first?",
+  "whom.grandpa.why": "he can listen to it, and it is about the sea",
+  "whom.mei": "which book would you offer first?",
+  "whom.mei.why": "photos and short lines help while a language is new, and it is about what she likes",
+  "whom.sam": "which book would you offer first?",
+  "whom.sam.why": "what somebody did not like helps as much as what they liked",
+  "whom.lee": "which book would you offer first?",
+  "whom.lee.why": "with a recording he can look out of the window",
+  "whom.ana": "which book would you offer first?",
+  "whom.ana.why": "it has to be fun for two people at once",
+  "whom.max": "which book would you offer first?",
+  "whom.max.why": "he said dragons; people of any age may love them",
+  "line": "somebody recommends a story and says this: what does the line do?",
+  "line.c": "you learn who or where, and a question stays open",
+  "line.g": "now you know how it comes out, and the surprise is gone",
+  "line.n": "it is praise; it could be said about any book"
+ }
+}

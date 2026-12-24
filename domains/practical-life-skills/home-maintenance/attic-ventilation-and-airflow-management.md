@@ -30,7 +30,7 @@ status: validated
 Proper attic ventilation prevents moisture buildup that damages roofing and framing, reduces heat in summer, and extends roof life. Ventilation requires both intake (soffit vents) and exhaust (ridge or gable vents) to create continuous airflow.
 
 ## How It's Best Learned
-Examine soffit and ridge vents in an attic. Check for blocked vents, proper spacing, and signs of moisture. Learn about the 1/150 ventilation ratio (1 square foot of vent per 150 square feet of attic area).
+From the ground outside, look for soffit, ridge, and gable vents; from inside, look at the top-floor ceilings for stains. An adult may look into the attic from the hatch, in cool weather, on a firm ladder with a helper, with a flashlight and a dust mask: their body stays at the hatch, they take a photo and they touch nothing. Loose, pebble-like, gray-brown or silver-gold insulation may be vermiculite with asbestos: do not touch or stir it, close the hatch, keep out, and call a trained professional. Only a professional walks in an attic: between the joists the ceiling breaks, cables can be bare, nails stick through the roof, and there is heat in summer. Compare photos of open and blocked vents. Learn about the 1/150 ventilation ratio (1 square foot of vent per 150 square feet of attic area).
 
 ## Common Misconceptions
 More insulation reduces ventilation needs (proper ventilation is still required for moisture control); blocking vents saves energy (creates moisture and mold problems); inadequate ventilation won't cause problems if insulation is thick.

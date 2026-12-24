@@ -1,0 +1,169 @@
+{
+ "title": "Patterns of long and short sounds",
+ "intro": "Your child is learning to find the piece that repeats in a pattern of long sounds, short sounds and silences.",
+ "errors": {
+  "cuts-too-early": {
+   "means": "The start came again, so the piece looked done.",
+   "next": "Put the piece side by side many times. Is it the same as the row?"
+  },
+  "takes-two-rounds": {
+   "means": "The piece fits, but there is a shorter one.",
+   "next": "Ask, \"Are the two halves the same?\""
+  },
+  "starts-in-the-middle": {
+   "means": "Your child may have caught the pattern on the way.",
+   "next": "Begin at the very first sound."
+  },
+  "puts-in-the-other-sound": {
+   "means": "Your child may go by what stands beside the gap.",
+   "next": "Find the piece first, then see where the gap lies in it."
+  },
+  "forgets-the-silence": {
+   "means": "A silence is easy to overlook.",
+   "next": "Say \"shh\" aloud each time."
+  },
+  "puts-in-a-silence": {
+   "means": "The gap looks like a silence.",
+   "next": "Look at the same place in the round before."
+  }
+ },
+ "tasks": {
+  "which-piece-repeats": {
+   "title": "Which piece repeats?",
+   "about": "This checks whether your child can find the shortest piece that repeats."
+  },
+  "what-is-in-the-gap": {
+   "title": "What is in the gap?",
+   "about": "This checks whether your child can find the sound or silence that is missing."
+  },
+  "three-slips-many-patterns": {
+   "title": "Three slips, many patterns",
+   "materials": "Three slips of paper and a pencil.",
+   "setup": "Write one on each slip: {slips}. Long is a long hum over two taps, short over one, shh one silent tap.",
+   "say": "Ask, \"How many different orders are there?\" Your child lays them in a row and you both say it three times without stopping. Write it down, change the order, go again. All orders: {count}. Ask, \"Going round, do two sound alike if you do not know the start? How could you show where it begins?\" Keep one and say why.",
+   "watch": [
+    {
+     "see": "Finds a way not to miss any.",
+     "means": "Your child may go through them in order.",
+     "next": "Try it with four slips."
+    },
+    {
+     "see": "Says the same one again.",
+     "means": "It is easy to lose track.",
+     "next": "Lay the written ones in a row."
+    },
+    {
+     "see": "Makes all sounds the same length.",
+     "means": "The lengths are not clear yet.",
+     "next": "One keeps tapping while the other hums."
+    },
+    {
+     "see": "Chooses one and cannot say why.",
+     "means": "That is fine.",
+     "next": "Ask, \"What could you do to it: march, rock or sneak?\""
+    }
+   ],
+   "safety": "Tap and clap softly, not close to an ear."
+  },
+  "keep-it-while-i-change": {
+   "title": "Keep it while I change",
+   "materials": "No materials.",
+   "setup": "Your child keeps this going with knee taps, hums or claps: {pat}.",
+   "say": "Your child does it alone, four rounds. Then your child goes on while the other person {other}. Swap. Without stopping, your child moves the pattern from knees to table, or from table to voice. Ask, \"Is it still the same pattern? What changed, and what did not? Where in the round did you get lost?\"",
+   "watch": [
+    {
+     "see": "Keeps it, or finds the way back.",
+     "means": "Your child may have the piece as one thing in mind.",
+     "next": "Change to another pattern at a nod."
+    },
+    {
+     "see": "Gets faster.",
+     "means": "This is very common.",
+     "next": "Walk in place to it."
+    },
+    {
+     "see": "Falls into the other person's rhythm.",
+     "means": "People like to go together.",
+     "next": "Look away, or say the words softly."
+    },
+    {
+     "see": "Stops when it goes wrong.",
+     "means": "Your child wants it right.",
+     "next": "Say, \"Go on. The next round comes at once.\""
+    }
+   ],
+   "safety": "Tap and clap softly, not close to an ear. Clear the floor. Wear shoes or go barefoot, not in socks. Step softly."
+  },
+  "a-pattern-for-a-job": {
+   "title": "A pattern for a job",
+   "materials": "No materials. Paper if you want to write it down.",
+   "setup": "Your child makes a pattern {job}. The rule is {limit}.",
+   "say": "Make two that could do it. Try both: do the job, or pretend, and keep the pattern going. Ask, \"Which one helps more, and why?\" Change one single sound and try again. Write it with long, short and shh, so that somebody else can do it. Ask, \"What happens if you make it twice as long?\"",
+   "watch": [
+    {
+     "see": "Changes it after trying.",
+     "means": "Your child may listen for the use.",
+     "next": "Try it with somebody who was not there."
+    },
+    {
+     "see": "Makes something new each time, and nothing repeats.",
+     "means": "Your child enjoys inventing.",
+     "next": "Ask, \"Which bit do you want to hear again?\""
+    },
+    {
+     "see": "Makes it very long.",
+     "means": "A long one is hard to keep.",
+     "next": "Ask, \"Which half could go?\""
+    },
+    {
+     "see": "Finds one that is funny and useless.",
+     "means": "Enjoy it.",
+     "next": "Ask, \"What would it be good for?\""
+    }
+   ],
+   "safety": "Tap and clap softly, not close to an ear."
+  }
+ },
+ "lines": {
+  "piece.a": "Shh is a silence. Which is the shortest piece that repeats from the start? Tap one. Then tap the check mark.",
+  "piece.a.why": "Long short short comes again and again, and nothing is left over.",
+  "piece.b": "Shh is a silence. Which is the shortest piece that repeats from the start? Tap one. Then tap the check mark.",
+  "piece.b.why": "Long short comes again and again, and nothing is left over.",
+  "piece.c": "Shh is a silence. Which is the shortest piece that repeats from the start? Tap one. Then tap the check mark.",
+  "piece.c.why": "Long long short comes again and again, and nothing is left over.",
+  "piece.d": "Shh is a silence. Which is the shortest piece that repeats from the start? Tap one. Then tap the check mark.",
+  "piece.d.why": "Short short shh comes again and again, and nothing is left over.",
+  "piece.e": "Shh is a silence. Which is the shortest piece that repeats from the start? Tap one. Then tap the check mark.",
+  "piece.e.why": "Long shh comes again and again, and nothing is left over.",
+  "piece.f": "Shh is a silence. Which is the shortest piece that repeats from the start? Tap one. Then tap the check mark.",
+  "piece.f.why": "Short short long comes again and again, and nothing is left over.",
+  "piece.g": "Shh is a silence. Which is the shortest piece that repeats from the start? Tap one. Then tap the check mark.",
+  "piece.g.why": "Long short long long comes again and again, and nothing is left over.",
+  "piece.h": "Shh is a silence. Which is the shortest piece that repeats from the start? Tap one. Then tap the check mark.",
+  "piece.h.why": "Long short short shh comes again and again, and nothing is left over.",
+  "piece.i": "Shh is a silence. Which is the shortest piece that repeats from the start? Tap one. Then tap the check mark.",
+  "piece.i.why": "Short long comes again and again. At the end the next round has just begun.",
+  "piece.j": "Shh is a silence. Which is the shortest piece that repeats from the start? Tap one. Then tap the check mark.",
+  "piece.j.why": "Short short short long comes again and again. At the end the next round has just begun.",
+  "gap.g1": "Shh is a silence, and the line is a gap. What belongs there? Tap one. Then tap the check mark.",
+  "gap.g1.why": "The piece is long short short. Its third sound is short.",
+  "gap.g2": "Shh is a silence, and the line is a gap. What belongs there? Tap one. Then tap the check mark.",
+  "gap.g2.why": "The piece is short short long. It ends with long.",
+  "gap.g3": "Shh is a silence, and the line is a gap. What belongs there? Tap one. Then tap the check mark.",
+  "gap.g3.why": "The piece is long short shh. The third place is silent.",
+  "gap.g4": "Shh is a silence, and the line is a gap. What belongs there? Tap one. Then tap the check mark.",
+  "gap.g4.why": "The piece is long shh. After each long there is a silence.",
+  "gap.g5": "Shh is a silence, and the line is a gap. What belongs there? Tap one. Then tap the check mark.",
+  "gap.g5.why": "The piece is long long short. The second sound is long.",
+  "gap.g6": "Shh is a silence, and the line is a gap. What belongs there? Tap one. Then tap the check mark.",
+  "gap.g6.why": "The piece is short long.",
+  "gap.g7": "Shh is a silence, and the line is a gap. What belongs there? Tap one. Then tap the check mark.",
+  "gap.g7.why": "The piece is short short shh. The second sound is short.",
+  "gap.g8": "Shh is a silence, and the line is a gap. What belongs there? Tap one. Then tap the check mark.",
+  "gap.g8.why": "The piece is shh short short. It begins with a silence.",
+  "gap.g9": "Shh is a silence, and the line is a gap. What belongs there? Tap one. Then tap the check mark.",
+  "gap.g9.why": "The piece is long long shh.",
+  "gap.g10": "Shh is a silence, and the line is a gap. What belongs there? Tap one. Then tap the check mark.",
+  "gap.g10.why": "The piece is long short short short. After the long one comes a short one."
+ }
+}

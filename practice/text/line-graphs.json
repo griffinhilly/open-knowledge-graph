@@ -1,0 +1,191 @@
+{
+ "title": "Line graphs",
+ "intro": "Your child is learning to read and draw a graph that shows how one thing changes over time. Each dot is one measurement, and a steep line means a fast change.",
+ "words": {
+  "A ball is thrown up and comes down: its height.": "A ball is tossed high, then caught: its height.",
+  "A pot heats fast, then keeps boiling: its heat.": "A pot heats fast, then keeps boiling: its temperature.",
+  "Somebody walks slowly, then runs: the way covered.": "Somebody strolls, then runs: the distance covered.",
+  "You run, then walk slowly: the way you have covered.": "You run, then stroll: the distance covered.",
+  "A road leads down to a flat valley, then up: how high you are.": "A road drops into a flat valley, then climbs: the height of the road."
+ },
+ "errors": {
+  "takes-the-other-direction": {
+   "means": "Your child may look only at how steep it is.",
+   "next": "Follow the line with a finger from left to right."
+  },
+  "goes-by-the-height": {
+   "means": "Your child may mix up high and steep.",
+   "next": "Ask, \"How much does it change from this dot to the next?\""
+  },
+  "smaller-step": {
+   "means": "Your child may have looked at one pair only.",
+   "next": "Write the change between each two dots."
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may have seen only a part of it.",
+   "next": "Put the two side by side and ask, \"What is different?\""
+  },
+  "does-not-trust-a-dot": {
+   "means": "Your child may be unsure where to look.",
+   "next": "Find the time at the bottom, go up to the dot, then across."
+  },
+  "reads-more-than-there-is": {
+   "means": "Your child may take the line for more measurements.",
+   "next": "Ask, \"At which dot do you read that?\""
+  }
+ },
+ "tasks": {
+  "steepest-stretch": {
+   "title": "The steepest stretch",
+   "about": "This checks whether your child finds the fastest change."
+  },
+  "which-line-tells-the-story": {
+   "title": "Which line tells the story?",
+   "about": "This checks whether your child can join a story and the shape of its line."
+  },
+  "read-it-or-guess": {
+   "title": "Read it or guess?",
+   "about": "This checks whether your child knows what a graph tells and what it does not."
+  },
+  "watch-it-change": {
+   "title": "Watch it change",
+   "materials": "Squared paper, a ruler and a pencil. You will measure {w}.",
+   "setup": "Agree when to measure: {m}. Write each number at once in a small table. {x}.",
+   "say": "Say, \"Draw a line for the time at the bottom, with equal steps, and one for the amount at the side.\" Your child sets a dot for each measurement and joins them. Ask, \"{q}\" Then ask, \"What may have happened between two dots? Do we know?\"",
+   "values": {
+    "the heat on a thermometer in the shade, every hour, five times": "the temperature on a thermometer in the shade, every hour, five times",
+    "when did it change fastest?": "When did it change fastest?",
+    "where is the line steepest?": "Where is the line steepest?",
+    "did it grow the same each time?": "Did it grow the same each time?",
+    "why does the line go down?": "Why does the line go down?",
+    "use a thermometer without silver liquid": "Use a thermometer without silver liquid",
+    "measure from the soil; wash hands after touching soil": "Measure from the soil, and wash hands after touching soil",
+    "put a mark on the outside and write the day beside it": "Put a mark on the outside and write the day beside it",
+    "the box must not move; look at the shadow, never at the sun": "The box must not move. Look at the shadow, never at the sun"
+   },
+   "watch": [
+    {
+     "see": "Leaves equal spaces for equal times.",
+     "means": "Your child may see that the bottom line is a scale too.",
+     "next": "Ask, \"What if we had missed one time?\" Leave its place empty."
+    },
+    {
+     "see": "Numbers the side with just the measured numbers.",
+     "means": "Then steep and flat mean nothing any more.",
+     "next": "Count up in equal steps at the side."
+    },
+    {
+     "see": "Finds that hardly anything changed.",
+     "means": "That is a result as well.",
+     "next": "Ask, \"How would the line look?\" Then measure for longer."
+    },
+    {
+     "see": "Draws bars.",
+     "means": "Bars also show it, but the line shows the change better.",
+     "next": "Ask, \"Where can you see at once how fast it went?\""
+    }
+   ],
+   "safety": "Never look at the sun, also not through a window or glass. Use only a thermometer without mercury. A silver liquid inside means mercury, and children never use one. Wash hands after touching soil. Put nothing of clear glass or clear plastic in the sun, also no bottle of water: it can gather the light and start a fire."
+  },
+  "same-numbers-two-pictures": {
+   "title": "Same numbers, two pictures",
+   "materials": "Squared paper, a pencil and a ruler.",
+   "setup": "Write: {d}. Draw two empty frames of the same size, 10 squares high.",
+   "say": "Say, \"Draw the same numbers twice. Number the first frame {a}, the second one {b}.\" Ask, \"Which looks as if a lot happened? How much did it really change?\" Answer: {c}. Then ask, \"Who might like to show the second one? What do you look at first from now on?\"",
+   "watch": [
+    {
+     "see": "Reads the side numbers before saying anything.",
+     "means": "Your child has the habit that protects from being fooled.",
+     "next": "Look for a graph in a newspaper and read its side line first."
+    },
+    {
+     "see": "Says that the second one shows a larger change.",
+     "means": "Your child may go by the picture.",
+     "next": "Let your child read two dots on each and take away."
+    },
+    {
+     "see": "Calls the second one a lie.",
+     "means": "It is right, but easy to misread.",
+     "next": "Ask, \"When is such a close look useful?\""
+    }
+   ]
+  },
+  "a-graph-with-no-numbers": {
+   "title": "A graph with no numbers",
+   "materials": "Paper and a pencil.",
+   "setup": "Draw a line across for the time and one up for the amount, with no numbers.",
+   "say": "Say, \"Draw a line for this: {t}.\" Your child draws, then tells what happens at each bend. One way: {h}. Then you draw a line, and your child makes up the story.",
+   "values": {
+    "no right one: ask what happens at each bend": "there is no one right line, so ask what happens at each bend"
+   },
+   "watch": [
+    {
+     "see": "Draws a level part where nothing changes.",
+     "means": "Your child may see that time goes on also when nothing happens.",
+     "next": "Ask, \"What would a steeper line here mean?\""
+    },
+    {
+     "see": "Draws a map or a picture of the thing.",
+     "means": "Your child may take the graph for a picture.",
+     "next": "Say, \"Put a finger on the start. How much is it now? And a bit later?\""
+    },
+    {
+     "see": "Lets the line run back to the left.",
+     "means": "Time does not go back.",
+     "next": "Move a finger evenly from left to right while the story is told."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "steep.g1": "Where does the line go up most steeply? Tap one. Then tap the check mark.",
+  "steep.g1.why": "The steps are +2, +7, +2 and +1. The largest rise is 7.",
+  "steep.g2": "Where does the line go up most steeply? Tap one. Then tap the check mark.",
+  "steep.g2.why": "The steps are +1, −6, +1 and +7. The largest rise is 7.",
+  "steep.g3": "Where does the line go up most steeply? Tap one. Then tap the check mark.",
+  "steep.g3.why": "The steps are +9, +2, +4 and +1. The largest rise is 9.",
+  "steep.g4": "Where does the line go up most steeply? Tap one. Then tap the check mark.",
+  "steep.g4.why": "The steps are +2, +3, +1 and +9. The largest rise is 9.",
+  "steep.g5": "Where does the line go up most steeply? Tap one. Then tap the check mark.",
+  "steep.g5.why": "The steps are −6, +1, +7 and +4. The largest rise is 7.",
+  "steep.g6": "Where does the line go up most steeply? Tap one. Then tap the check mark.",
+  "steep.g6.why": "The steps are −10, +8, +3 and +2. The largest rise is 8.",
+  "steep.g7": "Where does the line go down most steeply? Tap one. Then tap the check mark.",
+  "steep.g7.why": "The steps are −2, −1, −8 and −1. The largest fall is 8.",
+  "steep.g8": "Where does the line go down most steeply? Tap one. Then tap the check mark.",
+  "steep.g8.why": "The steps are +2, −9, −2 and −1. The largest fall is 9.",
+  "steep.g9": "Where does the line go down most steeply? Tap one. Then tap the check mark.",
+  "steep.g9.why": "The steps are −9, −1, −3 and −1. The largest fall is 9.",
+  "steep.g10": "Where does the line go down most steeply? Tap one. Then tap the check mark.",
+  "steep.g10.why": "The steps are +2, −1, −2 and −8. The largest fall is 8.",
+  "steep.g11": "Where does the line go down most steeply? Tap one. Then tap the check mark.",
+  "steep.g11.why": "The steps are +5, −2, −9 and −2. The largest fall is 9.",
+  "steep.g12": "Where does the line go down most steeply? Tap one. Then tap the check mark.",
+  "steep.g12.why": "The steps are −8, +4, −1 and −5. The largest fall is 8.",
+  "tale": "What does the line look like, from left to right? Tap one. Then tap the check mark.",
+  "tale.why": "Go through the story bit by bit. Does the amount grow, shrink or stay? Is it fast or slow?",
+  "know": "The temperature outside was measured each day at noon, Monday to Friday. The dots are joined. Can you read this off? Tap one. Then tap the check mark.",
+  "know.yes": "It needs only the dots.",
+  "know.no": "Nobody measured that.",
+  "know.w0": "There is a dot for Tuesday noon.",
+  "know.w1": "Compare two dots.",
+  "know.w2": "Look for the lowest dot.",
+  "know.w3": "Read two dots and take away.",
+  "know.w4": "Compare the steps from dot to dot.",
+  "know.w5": "Count the dots.",
+  "know.w6": "Look for two dots at one height.",
+  "know.w7": "Count the dots above the first one.",
+  "know.w8": "The line passes there, but nobody measured at midnight.",
+  "know.w9": "The graph ends on Friday.",
+  "know.w10": "It may have been at night, when nobody measured.",
+  "know.w11": "The graph shows how warm it was. It does not show rain.",
+  "know.w12": "A graph shows that it changed. It does not show why.",
+  "know.w13": "Between the noons nobody measured.",
+  "know.w14": "It was measured in one place only.",
+  "know.w15": "The graph starts on Monday.",
+  "know.w16": "Look for the highest dot.",
+  "know.w17": "Compare the dots of these two days.",
+  "know.w18": "The graph shows how warm it was. It does not show the sky.",
+  "know.w19": "It was measured outside only."
+ }
+}

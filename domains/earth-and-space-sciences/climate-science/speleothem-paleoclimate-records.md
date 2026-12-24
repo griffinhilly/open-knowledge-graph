@@ -27,7 +27,7 @@ status: validated
 Speleothems (stalagmites and stalactites) grow by slow precipitation of CaCO3 from cave seepage, creating annual to sub-annual laminations that can be dated by U/Th methods. δ18O and δ13C in speleothems reflect rainfall isotopic composition and cave temperature; growth rate variations indicate precipitation changes. High-resolution speleothem records reveal abrupt climate shifts and monsoon intensity changes with decadal precision.
 
 ## How It's Best Learned
-Extract a speleothem from a cave, measure its δ18O profile at millimeter intervals, U/Th date key horizons, and construct an age model. Plot δ18O and growth rate against age to identify abrupt transitions correlated with known climate events.
+Take a published speleothem record from an open data archive and plot its δ18O profile at millimeter intervals (nobody enters a cave or breaks a formation for this, because of falls, floods and getting lost; formations do not grow back, and taking one from a US national park cave needs a permit), U/Th date key horizons, and construct an age model. Plot δ18O and growth rate against age to identify abrupt transitions correlated with known climate events.
 
 ## Common Misconceptions
 - Speleothem δ18O is not purely a temperature proxy; it also depends on rainfall isotopic composition, which varies with climate and atmospheric circulation. - Assuming that fast growth means wet conditions; fast growth can occur during wet or dry periods depending on other factors like cave ventilation.

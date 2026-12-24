@@ -1,0 +1,764 @@
+{
+ "topic": "multiplying-mixed-numbers",
+ "understand": {
+  "plus": "2 1/3 means 2 and 1/3 more, so each part has to be multiplied",
+  "four": "two mixed numbers give four pieces, as in a rectangle",
+  "change": "written as 7/3 and 3/2 the numbers can be multiplied at once: top times top, bottom times bottom",
+  "size": "the result lies between the whole numbers below and the whole numbers above",
+  "form": "21/6, 7/2 and 3 1/2 are the same number; the mixed form shows the size best"
+ },
+ "can": {
+  "about-how-large": {
+   "claim": "recognize",
+   "does": "finds the size before working"
+  },
+  "find-the-missing-piece": {
+   "claim": "explain",
+   "does": "sees all four pieces of the product"
+  },
+  "what-does-it-make": {
+   "claim": "produce",
+   "does": "multiplies two mixed numbers"
+  },
+  "count-the-squares": {
+   "claim": "explain",
+   "does": "draws the rectangle and joins the broken squares"
+  },
+  "one-and-a-half-times": {
+   "claim": "transfer",
+   "does": "makes a recipe larger"
+  },
+  "who-slipped-where": {
+   "claim": "explain",
+   "does": "finds the slip in worked work"
+  }
+ },
+ "errors": {
+  "wrong-size": {
+   "looks": "puts it in the wrong range",
+   "suggests": "may have looked at one number only",
+   "next": "multiply the whole numbers first, then both rounded up"
+  },
+  "takes-the-whole-number": {
+   "looks": "uses the whole mixed number instead of one part",
+   "suggests": "may not see that the side was cut",
+   "next": "point at the side of the piece: how long is just this part?"
+  },
+  "already-there": {
+   "looks": "picks one that is there already",
+   "suggests": "may not have checked the list",
+   "next": "cross out what you have"
+  },
+  "adds-the-numbers": {
+   "looks": "adds the two numbers",
+   "suggests": "may not look at the sign",
+   "next": "read the line aloud: so many times so much"
+  },
+  "multiplies-parts-separately": {
+   "looks": "multiplies whole by whole and part by part, no more",
+   "suggests": "may do it as in adding",
+   "next": "draw the rectangle: which pieces have not been counted?"
+  },
+  "rounds-both": {
+   "looks": "rounds both numbers and stops",
+   "suggests": "may take the rough answer for the exact one",
+   "next": "the rough answer is for checking; now work it out"
+  },
+  "loses-the-top": {
+   "looks": "leaves out the small part when changing the form",
+   "suggests": "may forget to add the top number",
+   "next": "ask: how many halves are in 1? and one more?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "about-how-large",
+   "can": "about-how-large",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "size",
+    "groups": {
+     "a": "between 3 and 6",
+     "b": "between 6 and 12",
+     "c": "between 12 and 20"
+    },
+    "items": [
+     {
+      "t": "1 1/2 × 2 1/4",
+      "g": "a",
+      "e": {
+       "b": "wrong-size",
+       "c": "wrong-size"
+      },
+      "w": "w0"
+     },
+     {
+      "t": "2 1/3 × 1 1/2",
+      "g": "a",
+      "e": {
+       "b": "wrong-size",
+       "c": "wrong-size"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "1 1/4 × 3 1/2",
+      "g": "a",
+      "e": {
+       "b": "wrong-size",
+       "c": "wrong-size"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "2 1/2 × 1 3/4",
+      "g": "a",
+      "e": {
+       "b": "wrong-size",
+       "c": "wrong-size"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "1 1/3 × 4 1/4",
+      "g": "a",
+      "e": {
+       "b": "wrong-size",
+       "c": "wrong-size"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "1 1/8 × 5",
+      "g": "a",
+      "e": {
+       "b": "wrong-size",
+       "c": "wrong-size"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "3 1/2 × 2 1/2",
+      "g": "b",
+      "e": {
+       "a": "wrong-size",
+       "c": "wrong-size"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "2 3/4 × 2 1/2",
+      "g": "b",
+      "e": {
+       "a": "wrong-size",
+       "c": "wrong-size"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "4 1/3 × 1 3/4",
+      "g": "b",
+      "e": {
+       "a": "wrong-size",
+       "c": "wrong-size"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "5 1/2 × 1 1/2",
+      "g": "b",
+      "e": {
+       "a": "wrong-size",
+       "c": "wrong-size"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "3 1/4 × 3",
+      "g": "b",
+      "e": {
+       "a": "wrong-size",
+       "c": "wrong-size"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "2 1/2 × 4 1/4",
+      "g": "b",
+      "e": {
+       "a": "wrong-size",
+       "c": "wrong-size"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "4 1/2 × 3 1/4",
+      "g": "c",
+      "e": {
+       "a": "wrong-size",
+       "b": "wrong-size"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "5 1/4 × 2 1/2",
+      "g": "c",
+      "e": {
+       "a": "wrong-size",
+       "b": "wrong-size"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "5 × 3 1/2",
+      "g": "c",
+      "e": {
+       "a": "wrong-size",
+       "b": "wrong-size"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "6 1/3 × 2 1/2",
+      "g": "c",
+      "e": {
+       "a": "wrong-size",
+       "b": "wrong-size"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "4 1/4 × 4 1/2",
+      "g": "c",
+      "e": {
+       "a": "wrong-size",
+       "b": "wrong-size"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "2 1/8 × 8",
+      "g": "c",
+      "e": {
+       "a": "wrong-size",
+       "b": "wrong-size"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "2 1/5 × 1 1/2",
+      "g": "a",
+      "e": {
+       "b": "wrong-size",
+       "c": "wrong-size"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "3 1/3 × 2 1/4",
+      "g": "b",
+      "e": {
+       "a": "wrong-size",
+       "c": "wrong-size"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "4 1/2 × 3 2/3",
+      "g": "c",
+      "e": {
+       "a": "wrong-size",
+       "b": "wrong-size"
+      },
+      "w": "w20"
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "find-the-missing-piece",
+   "can": "find-the-missing-piece",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "piece",
+    "items": [
+     {
+      "id": "c1",
+      "show": "A rectangle is 2 1/2 by 3 1/4. It is cut into wholes and rest on both sides. Three of the four pieces are 1/2 × 3, 2 × 3, 1/2 × 1/4.",
+      "a": "2 × 1/4",
+      "no": {
+       "1/2 × 3": "already-there",
+       "2 1/2 × 1/4": "takes-the-whole-number"
+      }
+     },
+     {
+      "id": "c2",
+      "show": "A rectangle is 4 1/3 by 2 1/2. It is cut into wholes and rest on both sides. Three of the four pieces are 4 × 1/2, 4 × 2, 1/3 × 1/2.",
+      "a": "1/3 × 2",
+      "no": {
+       "1/3 × 1/2": "already-there",
+       "1/3 + 2": "adds-the-numbers"
+      }
+     },
+     {
+      "id": "c3",
+      "show": "A rectangle is 3 1/2 by 5 1/3. It is cut into wholes and rest on both sides. Three of the four pieces are 3 × 1/3, 1/2 × 5, 1/2 × 1/3.",
+      "a": "3 × 5",
+      "no": {
+       "1/2 × 5": "already-there",
+       "3 + 5": "adds-the-numbers"
+      }
+     },
+     {
+      "id": "c4",
+      "show": "A rectangle is 5 1/4 by 2 1/3. It is cut into wholes and rest on both sides. Three of the four pieces are 1/4 × 2, 5 × 2, 1/4 × 1/3.",
+      "a": "5 × 1/3",
+      "no": {
+       "1/4 × 2": "already-there",
+       "5 + 1/3": "adds-the-numbers"
+      }
+     },
+     {
+      "id": "c5",
+      "show": "A rectangle is 2 2/3 by 4 1/2. It is cut into wholes and rest on both sides. Three of the four pieces are 2 × 1/2, 2 × 4, 2/3 × 1/2.",
+      "a": "2/3 × 4",
+      "no": {
+       "2/3 × 1/2": "already-there",
+       "2/3 × 4 1/2": "takes-the-whole-number"
+      }
+     },
+     {
+      "id": "c6",
+      "show": "A rectangle is 6 1/2 by 3 1/5. It is cut into wholes and rest on both sides. Three of the four pieces are 6 × 1/5, 1/2 × 3, 6 × 3.",
+      "a": "1/2 × 1/5",
+      "no": {
+       "6 × 3": "already-there",
+       "1/2 + 1/5": "adds-the-numbers"
+      }
+     },
+     {
+      "id": "c7",
+      "show": "A rectangle is 3 3/4 by 2 1/3. It is cut into wholes and rest on both sides. Three of the four pieces are 3 × 1/3, 3/4 × 2, 3/4 × 1/3.",
+      "a": "3 × 2",
+      "no": {
+       "3/4 × 1/3": "already-there",
+       "3 + 2": "adds-the-numbers"
+      }
+     },
+     {
+      "id": "c8",
+      "show": "A rectangle is 4 1/2 by 5 1/4. It is cut into wholes and rest on both sides. Three of the four pieces are 1/2 × 5, 4 × 5, 1/2 × 1/4.",
+      "a": "4 × 1/4",
+      "no": {
+       "4 × 5": "already-there",
+       "4 + 1/4": "adds-the-numbers"
+      }
+     },
+     {
+      "id": "c9",
+      "show": "A rectangle is 2 1/5 by 6 1/2. It is cut into wholes and rest on both sides. Three of the four pieces are 2 × 1/2, 2 × 6, 1/5 × 1/2.",
+      "a": "1/5 × 6",
+      "no": {
+       "2 × 1/2": "already-there",
+       "1/5 × 6 1/2": "takes-the-whole-number"
+      }
+     },
+     {
+      "id": "c10",
+      "show": "A rectangle is 7 1/2 by 2 3/4. It is cut into wholes and rest on both sides. Three of the four pieces are 7 × 3/4, 1/2 × 2, 7 × 2.",
+      "a": "1/2 × 3/4",
+      "no": {
+       "7 × 3/4": "already-there",
+       "1/2 + 3/4": "adds-the-numbers"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "what-does-it-make",
+   "can": "what-does-it-make",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "prod",
+    "items": [
+     {
+      "id": "x1",
+      "show": "2 1/3 × 1 1/2",
+      "a": "3 1/2",
+      "no": {
+       "6": "rounds-both",
+       "3 5/6": "adds-the-numbers"
+      }
+     },
+     {
+      "id": "x2",
+      "show": "1 1/2 × 1 1/2",
+      "a": "2 1/4",
+      "no": {
+       "1 1/4": "multiplies-parts-separately",
+       "1 1/2": "loses-the-top"
+      }
+     },
+     {
+      "id": "x3",
+      "show": "2 1/2 × 3 1/2",
+      "a": "8 3/4",
+      "no": {
+       "12": "rounds-both",
+       "6 1/4": "multiplies-parts-separately"
+      }
+     },
+     {
+      "id": "x4",
+      "show": "3 1/4 × 2",
+      "a": "6 1/2",
+      "no": {
+       "6 1/4": "multiplies-parts-separately",
+       "5 1/4": "adds-the-numbers"
+      }
+     },
+     {
+      "id": "x5",
+      "show": "2 1/4 × 1 1/2",
+      "a": "3 3/8",
+      "no": {
+       "6": "rounds-both",
+       "3 3/4": "adds-the-numbers"
+      }
+     },
+     {
+      "id": "x6",
+      "show": "2 1/4 × 1 1/3",
+      "a": "3",
+      "no": {
+       "2 1/12": "multiplies-parts-separately",
+       "3 7/12": "adds-the-numbers"
+      }
+     },
+     {
+      "id": "x7",
+      "show": "1 3/4 × 2",
+      "a": "3 1/2",
+      "no": {
+       "4": "rounds-both",
+       "3 3/4": "adds-the-numbers"
+      }
+     },
+     {
+      "id": "x8",
+      "show": "3 1/3 × 1 1/2",
+      "a": "5",
+      "no": {
+       "3 1/6": "multiplies-parts-separately",
+       "4 5/6": "adds-the-numbers"
+      }
+     },
+     {
+      "id": "x9",
+      "show": "2 1/3 × 1 1/4",
+      "a": "2 11/12",
+      "no": {
+       "2 1/12": "multiplies-parts-separately",
+       "3 7/12": "adds-the-numbers"
+      }
+     },
+     {
+      "id": "x10",
+      "show": "1 1/5 × 1 1/2",
+      "a": "1 4/5",
+      "no": {
+       "4": "rounds-both",
+       "2 7/10": "adds-the-numbers"
+      }
+     },
+     {
+      "id": "x11",
+      "show": "4 1/2 × 1 1/3",
+      "a": "6",
+      "no": {
+       "4 1/6": "multiplies-parts-separately",
+       "5 5/6": "adds-the-numbers"
+      }
+     },
+     {
+      "id": "x12",
+      "show": "1 1/4 × 1 3/5",
+      "a": "2",
+      "no": {
+       "1 3/20": "multiplies-parts-separately",
+       "2 17/20": "adds-the-numbers"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "count-the-squares",
+   "can": "count-the-squares",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "2 1/2",
+      "b": "3 1/2",
+      "p": "6 whole, 5 halves and 1 fourth",
+      "t": "8 3/4"
+     },
+     {
+      "a": "1 1/2",
+      "b": "2 1/2",
+      "p": "2 whole, 3 halves and 1 fourth",
+      "t": "3 3/4"
+     },
+     {
+      "a": "3 1/2",
+      "b": "4",
+      "p": "12 whole and 4 halves",
+      "t": "14"
+     },
+     {
+      "a": "1 1/2",
+      "b": "1 1/2",
+      "p": "1 whole, 2 halves and 1 fourth",
+      "t": "2 1/4"
+     }
+    ]
+   },
+   "materials": "squared paper, or paper with lines 1 inch apart both ways | a ruler | two colored pencils",
+   "setup": "agree that one square of the paper is 1, or four squares if they are small | your child draws a rectangle of {a} by {b} on the lines, starting in a corner",
+   "ask": "say: color the whole squares in one color, the broken ones in the other | ask: how many whole ones? how many halves? is there a fourth? | answer: {p} | ask: how much is that together? | answer: {t} | then: which pieces would be lost if you only multiplied whole by whole and part by part?",
+   "watch": [
+    {
+     "see": "joins two halves to a whole",
+     "means": "may see where each piece comes from",
+     "next": "write a line for each piece"
+    },
+    {
+     "see": "counts broken squares as whole",
+     "means": "may count and not measure",
+     "next": "fold a square of paper in halves and lay it on"
+    },
+    {
+     "see": "misses the small corner",
+     "means": "it is easy to overlook",
+     "next": "ask: how large is the piece in the corner, half of a half?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "one-and-a-half-times",
+   "can": "one-and-a-half-times",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "i": "2 1/4 cups of flour",
+      "n": "1 1/2",
+      "a": "3 3/8 cups",
+      "h": "2 1/4 and half of it, 1 1/8"
+     },
+     {
+      "i": "1 1/3 cups of milk",
+      "n": "1 1/2",
+      "a": "2 cups",
+      "h": "1 1/3 and half of it, 2/3"
+     },
+     {
+      "i": "1 3/4 cups of oats",
+      "n": "2 1/2",
+      "a": "4 3/8 cups",
+      "h": "twice is 3 1/2, half is 7/8"
+     },
+     {
+      "i": "2 1/2 cups of water",
+      "n": "2 1/2",
+      "a": "6 1/4 cups",
+      "h": "twice is 5, half is 1 1/4"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write: the recipe takes {i}; we want to make it {n} times as large",
+   "ask": "ask: about how much will we need? | then your child works it out, in any way | answer: {a} | one way in the head: {h} | ask: does it fit your guess?",
+   "watch": [
+    {
+     "see": "splits the number of times: once, and half of it",
+     "means": "a good way in the head",
+     "next": "ask: which line did that save you?"
+    },
+    {
+     "see": "multiplies the wholes only, then the parts only",
+     "means": "the usual slip; the answer comes out too small",
+     "next": "ask: what is one time the whole amount? is your answer larger than that by enough?"
+    },
+    {
+     "see": "ends with a fraction such as 27/8",
+     "means": "right, but hard to measure",
+     "next": "ask: how many full cups is that?"
+    }
+   ],
+   "safety": "on paper only; raw flour is not for tasting"
+  },
+  {
+   "id": "who-slipped-where",
+   "can": "who-slipped-where",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "2 1/3 × 1 1/2 = 2 1/6",
+      "a": "not right: only 2 × 1 and 1/3 × 1/2; also 2 × 1/2 = 1 and 1/3 × 1 = 1/3, so 3 1/2"
+     },
+     {
+      "w": "3 1/4 × 2 = 6 1/2",
+      "a": "right: twice 3 and twice 1/4"
+     },
+     {
+      "w": "2 2/5 × 1 1/4 = 12/5 × 5/4 = 60/20 = 3",
+      "a": "right: and 2 2/5 with a fourth of it, 3/5, makes 3"
+     },
+     {
+      "w": "1 3/4 × 2 1/2 = 4/4 × 5/2 = 2 1/2",
+      "a": "not right: 1 3/4 is 7/4, the 3 was lost; 35/8 is 4 3/8"
+     },
+     {
+      "w": "2 1/3 × 1 1/2 = 7/3 × 3/2 = 21/6, and that is wrong because it is not a mixed number",
+      "a": "not wrong: 21/6 is the same number as 3 1/2; only the size is harder to see"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write: {w}",
+   "ask": "ask first: can the size be right? between which whole numbers must it lie? | then: is it right? if not, what was lost? | answer: {a}",
+   "watch": [
+    {
+     "see": "tests the size first",
+     "means": "finds large slips at once",
+     "next": "ask: which slip would this test not find?"
+    },
+    {
+     "see": "works it out anew",
+     "means": "sure, but the slip stays hidden",
+     "next": "ask: at which step do you two part?"
+    },
+    {
+     "see": "calls a right one wrong because the way is new",
+     "means": "may know only one way",
+     "next": "draw the rectangle for it"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "changing 2 1/3 to 7/3": "mixed-numbers-and-improper-fractions",
+  "a part of a part": "multiplying-fractions"
+ },
+ "sources": [
+  "https://gdaymath.com/lessons/powerarea/1-7-multiplying-mixed-numbers-multiplying-decimals/",
+  "https://tasks.illustrativemathematics.org/content-standards/tasks/1988"
+ ],
+ "lines": {
+  "size": "Do not work it out in full. How large is it?",
+  "size.a": "multiply the wholes, then both rounded up; the result lies in between",
+  "size.b": "multiply the wholes, then both rounded up; the result lies in between",
+  "size.c": "multiply the wholes, then both rounded up; the result lies in between",
+  "size.w0": "more than 1 × 2 = 2 and less than 2 × 3 = 6; in full it is 3 3/8",
+  "size.w1": "more than 2 × 1 = 2 and less than 3 × 2 = 6; in full it is 3 1/2",
+  "size.w2": "1 times 3 1/2 is 3 1/2, and a fourth of it more is less than 1; in full it is 4 3/8",
+  "size.w3": "more than 2 × 1 = 2 and less than 3 × 2 = 6; in full it is 4 3/8",
+  "size.w4": "1 times 4 1/4 is 4 1/4, and a third of it more is less than 1 1/2; in full it is 5 2/3",
+  "size.w5": "1 times 5 is 5, and an eighth of 5 more is less than 1; in full it is 5 5/8",
+  "size.w6": "more than 3 × 2 = 6 and less than 4 × 3 = 12; in full it is 8 3/4",
+  "size.w7": "2 times 2 1/2 is 5, and three fourths of 2 1/2 more is over 1; in full it is 6 7/8",
+  "size.w8": "4 times 1 3/4 is 7, and a third of 1 3/4 more is less than 1; in full it is 7 7/12",
+  "size.w9": "1 times 5 1/2 is 5 1/2, and half of it more is less than 3; in full it is 8 1/4",
+  "size.w10": "more than 3 × 3 = 9 and less than 4 × 3 = 12; in full it is 9 3/4",
+  "size.w11": "2 times 4 1/4 is 8 1/2, and half of 4 1/4 more is less than 3; in full it is 10 5/8",
+  "size.w12": "more than 4 × 3 = 12 and less than 5 × 4 = 20; in full it is 14 5/8",
+  "size.w13": "5 times 2 1/2 is 12 1/2, and a fourth of 2 1/2 more is less than 1; in full it is 13 1/8",
+  "size.w14": "more than 3 × 5 = 15 and less than 4 × 5 = 20; in full it is 17 1/2",
+  "size.w15": "more than 6 × 2 = 12 and less than 7 × 3 = 21; in full it is 15 5/6",
+  "size.w16": "more than 4 × 4 = 16 and less than 5 × 5 = 25; in full it is 19 1/8",
+  "size.w17": "more than 2 × 8 = 16 and less than 3 × 8 = 24; in full it is 17",
+  "piece.c1": "Which piece is missing?",
+  "piece.c1.why": "2 and 1/2 each meet 3 and 1/4; 2 × 1/4 has not been counted yet",
+  "piece.c2": "Which piece is missing?",
+  "piece.c2.why": "4 and 1/3 each meet 2 and 1/2; 1/3 × 2 has not been counted yet",
+  "piece.c3": "Which piece is missing?",
+  "piece.c3.why": "3 and 1/2 each meet 5 and 1/3; 3 × 5 has not been counted yet",
+  "piece.c4": "Which piece is missing?",
+  "piece.c4.why": "5 and 1/4 each meet 2 and 1/3; 5 × 1/3 has not been counted yet",
+  "piece.c5": "Which piece is missing?",
+  "piece.c5.why": "2 and 2/3 each meet 4 and 1/2; 2/3 × 4 has not been counted yet",
+  "piece.c6": "Which piece is missing?",
+  "piece.c6.why": "6 and 1/2 each meet 3 and 1/5; 1/2 × 1/5 has not been counted yet",
+  "piece.c7": "Which piece is missing?",
+  "piece.c7.why": "3 and 3/4 each meet 2 and 1/3; 3 × 2 has not been counted yet",
+  "piece.c8": "Which piece is missing?",
+  "piece.c8.why": "4 and 1/2 each meet 5 and 1/4; 4 × 1/4 has not been counted yet",
+  "piece.c9": "Which piece is missing?",
+  "piece.c9.why": "2 and 1/5 each meet 6 and 1/2; 1/5 × 6 has not been counted yet",
+  "piece.c10": "Which piece is missing?",
+  "piece.c10.why": "7 and 1/2 each meet 2 and 3/4; 1/2 × 3/4 has not been counted yet",
+  "prod.x1": "What is it?",
+  "prod.x1.why": "2 1/3 is 7/3 and 1 1/2 is 3/2; 7 × 3 = 21 and 3 × 2 = 6, so 3 1/2",
+  "prod.x2": "What is it?",
+  "prod.x2.why": "1 1/2 is 3/2 and 1 1/2 is 3/2; 3 × 3 = 9 and 2 × 2 = 4, so 2 1/4",
+  "prod.x3": "What is it?",
+  "prod.x3.why": "2 1/2 is 5/2 and 3 1/2 is 7/2; 5 × 7 = 35 and 2 × 2 = 4, so 8 3/4",
+  "prod.x4": "What is it?",
+  "prod.x4.why": "3 1/4 is 13/4; 2 × 13 = 26 parts, so 6 1/2",
+  "prod.x5": "What is it?",
+  "prod.x5.why": "2 1/4 is 9/4 and 1 1/2 is 3/2; 9 × 3 = 27 and 4 × 2 = 8, so 3 3/8",
+  "prod.x6": "What is it?",
+  "prod.x6.why": "2 1/4 is 9/4 and 1 1/3 is 4/3; 9 × 4 = 36 and 4 × 3 = 12, so 3",
+  "prod.x7": "What is it?",
+  "prod.x7.why": "1 3/4 is 7/4; 2 × 7 = 14 parts, so 3 1/2",
+  "prod.x8": "What is it?",
+  "prod.x8.why": "3 1/3 is 10/3 and 1 1/2 is 3/2; 10 × 3 = 30 and 3 × 2 = 6, so 5",
+  "prod.x9": "What is it?",
+  "prod.x9.why": "2 1/3 is 7/3 and 1 1/4 is 5/4; 7 × 5 = 35 and 3 × 4 = 12, so 2 11/12",
+  "prod.x10": "What is it?",
+  "prod.x10.why": "1 1/5 is 6/5 and 1 1/2 is 3/2; 6 × 3 = 18 and 5 × 2 = 10, so 1 4/5",
+  "prod.x11": "What is it?",
+  "prod.x11.why": "4 1/2 is 9/2 and 1 1/3 is 4/3; 9 × 4 = 36 and 2 × 3 = 6, so 6",
+  "prod.x12": "What is it?",
+  "prod.x12.why": "1 1/4 is 5/4 and 1 3/5 is 8/5; 5 × 8 = 40 and 4 × 5 = 20, so 2",
+  "size.w18": "more than 2 × 1 = 2 and less than 3 × 2 = 6; in full it is 3 3/10",
+  "size.w19": "more than 3 × 2 = 6 and less than 4 × 3 = 12; in full it is 7 1/2",
+  "size.w20": "more than 4 × 3 = 12 and less than 5 × 4 = 20; in full it is 16 1/2"
+ }
+}

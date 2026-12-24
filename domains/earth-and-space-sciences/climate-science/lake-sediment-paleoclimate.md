@@ -25,7 +25,7 @@ status: validated
 Lake sediments provide high-resolution continental paleoclimate records through varves (annual laminations), fossil assemblages (diatoms, chironomids, pollen), bulk sediment properties, and geochemistry. Lake level changes reflect precipitation minus evaporation, salinity shifts indicate hydrologic change, and biotic assemblages reveal temperature and moisture shifts. Lakes are distributed globally and sensitive to regional climate variability.
 
 ## How It's Best Learned
-Core a lake, identify varves under microscope and count them to establish a varve chronology, measure sediment geochemistry and isotopes, and identify diatom and pollen assemblages at regular intervals. Correlate these changes to known climate events and use them to infer regional climate variability.
+Work from photos or published data of a lake core (coring itself is done by a trained field team: deep mud, boats and thin ice drown people); identify varves and count them to establish a varve chronology, measure sediment geochemistry and isotopes, and identify diatom and pollen assemblages at regular intervals. Correlate these changes to known climate events and use them to infer regional climate variability.
 
 ## Common Misconceptions
 - Not all lake sediments are annually laminated; varve formation requires specific conditions (glacial flour, meromictic lake, or high-sediment-flux environment). - Lake level is controlled by multiple factors (precipitation, evaporation, runoff, groundwater); interpreting lake-level change as a simple precipitation proxy can be misleading.

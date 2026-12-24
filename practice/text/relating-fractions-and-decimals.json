@@ -1,0 +1,178 @@
+{
+ "title": "Fractions and decimals",
+ "intro": "Your child is learning that a fraction and a decimal can be two names for one number. Change the bottom number to 10 or 100, and you can write the fraction with a decimal point.",
+ "errors": {
+  "bottom-after-the-point": {
+   "means": "Your child may think that 0.5 means a fifth.",
+   "next": "Say it aloud: 0.5 is 5 tenths. Ask, \"How much is that?\""
+  },
+  "one-place-off": {
+   "means": "Your child may mix up tenths and hundredths.",
+   "next": "Say the number aloud with its place: tenths, hundredths."
+  },
+  "digits-into-a-decimal": {
+   "means": "Your child may take the point for a kind of fraction bar.",
+   "next": "Say it aloud: 0.14 is 14 hundredths. Ask, \"Is that a fourth?\""
+  },
+  "compares-the-wrong-way": {
+   "means": "Your child may be looking at one digit only.",
+   "next": "Write both with the same number of places."
+  },
+  "misses-equal-ones": {
+   "means": "Your child may go by the look of the numbers.",
+   "next": "Write both with hundredths."
+  },
+  "longer-is-larger": {
+   "means": "Your child may read the part after the point as a whole number.",
+   "next": "Write both with the same number of places, such as 0.35 and 0.40."
+  },
+  "calls-near-ones-equal": {
+   "means": "Your child may go by a digit that both numbers share, or take close for equal.",
+   "next": "Write both with hundredths."
+  },
+  "shorter-is-larger": {
+   "means": "Your child may think that tenths always beat hundredths.",
+   "next": "Compare the tenths first, then the hundredths."
+  }
+ },
+ "tasks": {
+  "write-it-with-a-point": {
+   "title": "Write it with a point",
+   "about": "This checks whether your child can find the decimal for a fraction."
+  },
+  "which-is-more": {
+   "title": "Which is more?",
+   "about": "This checks whether your child can compare a fraction with a decimal."
+  },
+  "color-the-hundred": {
+   "title": "Color the hundred",
+   "materials": "Squared paper with a square of 10 by 10 drawn on it, and a colored pencil.",
+   "setup": "Agree that the whole square is 1. One row is a tenth, and one small square is a hundredth.",
+   "say": "Say, \"Color {f} of it, any way you like.\" Ask, \"How many small squares is that? How do you write it as a decimal?\" Answer: {a}. Then ask, \"Does {f} fit into 100 squares with nothing left over? How can you know before you color?\" Answer: {w}.",
+   "watch": [
+    {
+     "see": "Finds the number by sharing 100.",
+     "means": "Your child may see why the bottom number decides.",
+     "next": "Ask, \"Which other bottom numbers will fit?\""
+    },
+    {
+     "see": "Colors as many squares as the digits say, such as 14 for 1/4.",
+     "means": "Your child may be moving the digits over.",
+     "next": "Ask, \"Is that {f} of the square?\""
+    },
+    {
+     "see": "Rounds the leftover away.",
+     "means": "That is close, but not equal.",
+     "next": "Ask, \"What about the square that is left?\""
+    },
+    {
+     "see": "Writes 0.6 where you have 0.60.",
+     "means": "Both are right.",
+     "next": "Say, \"Show me 6 rows and 60 squares.\""
+    }
+   ],
+   "values": {
+    "no: 3 × 33 is 99, one square is left to share, and this goes on for ever": "no. 3 × 33 is 99, one square is left to share, and this goes on forever",
+    "yes: 100 ÷ 4 = 25": "yes. 100 ÷ 4 = 25",
+    "yes: a fifth is 20 squares": "yes. A fifth is 20 squares",
+    "yes: a twentieth is 5 squares": "yes. A twentieth is 5 squares",
+    "not into full squares: 12 1/2; with thousandths it works out": "not into full squares. 12 1/2; with thousandths it works out"
+   }
+  },
+  "the-scale-says": {
+   "title": "The scale says",
+   "materials": "Paper and a pencil.",
+   "setup": "Write, \"The recipe says {r}. The scale, in pounds, shows {s}.\"",
+   "say": "Ask, \"Is that enough, too much, or just right?\" Your child explains it with a drawing or with hundredths. Answer: {a}. Then your child makes one up for you.",
+   "watch": [
+    {
+     "see": "Changes one form into the other and compares.",
+     "means": "Your child may see them as one number.",
+     "next": "Ask, \"Which form was easier here?\""
+    },
+    {
+     "see": "Says it cannot be compared.",
+     "means": "Your child may take them for two kinds of number.",
+     "next": "Put both on a line from 0 to 2."
+    },
+    {
+     "see": "Goes by the digits, such as 1/5 and 0.5.",
+     "means": "Your child may think the bottom number stands behind the point.",
+     "next": "Ask, \"How much is 0.5? Is 1/5 more or less than that?\""
+    }
+   ],
+   "values": {
+    "a little too little: 1/2 is 0.50": "not quite enough. 1/2 is 0.50",
+    "a little too little: 1/3 is about 0.33; for cooking it is near enough": "not quite enough. 1/3 is about 0.33; for cooking it is near enough",
+    "just right: 3/4 is 0.75": "just right. 3/4 is 0.75",
+    "too much: 1 1/4 is 1.25": "too much. 1 1/4 is 1.25",
+    "far too much: 1/5 is 0.2; 0.5 is one half": "far too much. 1/5 is 0.2; 0.5 is one half",
+    "just right: 2/5 is 4/10": "just right. 2/5 is 4/10"
+   }
+  }
+ },
+ "words": {
+  "0.6": "0.60",
+  "0.7": "0.70",
+  "0.8": "0.80",
+  "0.9": "0.90",
+  "1.2": "1.20"
+ },
+ "lines": {
+  "point.f1": "Which decimal is the same number? Tap one. Then tap the check mark.",
+  "point.f2": "Which decimal is the same number? Tap one. Then tap the check mark.",
+  "point.f3": "Which decimal is the same number? Tap one. Then tap the check mark.",
+  "point.f4": "Which decimal is the same number? Tap one. Then tap the check mark.",
+  "point.f5": "Which decimal is the same number? Tap one. Then tap the check mark.",
+  "point.f6": "Which decimal is the same number? Tap one. Then tap the check mark.",
+  "point.f7": "Which decimal is the same number? Tap one. Then tap the check mark.",
+  "point.f8": "Which decimal is the same number? Tap one. Then tap the check mark.",
+  "point.f9": "Which decimal is the same number? Tap one. Then tap the check mark.",
+  "point.f10": "Which decimal is the same number? Tap one. Then tap the check mark.",
+  "point.f11": "Which decimal is the same number? Tap one. Then tap the check mark.",
+  "point.f12": "Which decimal is the same number? Tap one. Then tap the check mark.",
+  "point.f13": "Which decimal is the same number? Tap one. Then tap the check mark.",
+  "point.f14": "Which decimal is the same number? Tap one. Then tap the check mark.",
+  "point.f15": "Which decimal is the same number? Tap one. Then tap the check mark.",
+  "point.f1.why": "1/2 is 5/10. That is 5 tenths.",
+  "point.f2.why": "1/4 is 25/100. That is 25 hundredths.",
+  "point.f3.why": "3/4 is 75/100. That is 75 hundredths.",
+  "point.f4.why": "1/5 is 2/10. That is 2 tenths.",
+  "point.f5.why": "2/5 is 4/10. That is 4 tenths.",
+  "point.f6.why": "3/5 is 6/10, and 6 tenths are 60 hundredths.",
+  "point.f7.why": "4/5 is 8/10, and 8 tenths are 80 hundredths.",
+  "point.f8.why": "7/10 is 7 tenths. Tenths stand in the first place after the point.",
+  "point.f9.why": "3/100 is 3 hundredths. They stand in the second place after the point. The tenths are empty.",
+  "point.f10.why": "47 hundredths are 4 tenths and 7 hundredths.",
+  "point.f11.why": "1/20 is 5/100. That is 5 hundredths.",
+  "point.f12.why": "1/25 is 4/100. That is 4 hundredths.",
+  "point.f13.why": "9/10 is 9 tenths. Tenths stand in the first place after the point.",
+  "point.f14.why": "30 hundredths are 3 tenths.",
+  "point.f15.why": "10 tenths make 1, and 2 tenths are left.",
+  "pair": "Which of the two is more? Tap one. Then tap the check mark.",
+  "pair.f": "Written with hundredths, the fraction has more of them.",
+  "pair.d": "Written with hundredths, the decimal has more of them.",
+  "pair.s": "Both are the same number of hundredths.",
+  "pair.w0": "0.3 is 3/10. Three times 3/10 is only 9/10, so 1/3 is a little more.",
+  "pair.w1": "1/2 is 0.50, and that is more than 0.15.",
+  "pair.w2": "3/4 is 0.75, and 0.7 is 0.70.",
+  "pair.w3": "1/5 is 0.20, and that is more than 0.15.",
+  "pair.w4": "4/10 is 0.40, and that is more than 0.35.",
+  "pair.w5": "1/4 is 0.25, and 0.2 is 0.20.",
+  "pair.w6": "1/10 is 0.10, and that is more than 0.09.",
+  "pair.w7": "0.5 is one half. 1/5 is only 0.2.",
+  "pair.w8": "1/4 is 0.25, and 0.4 is 0.40.",
+  "pair.w9": "3/100 is 0.03. 0.3 is ten times as much.",
+  "pair.w10": "1/2 is 0.5, and that is less than 0.6.",
+  "pair.w11": "2/5 is 0.40, and that is less than 0.45.",
+  "pair.w12": "3/4 is 0.75, and 0.8 is 0.80.",
+  "pair.w13": "1/8 is less than 1/4. 0.8 is close to 1.",
+  "pair.w14": "Both are 3 tenths.",
+  "pair.w15": "1/4 is 25/100, and 0.25 is 25 hundredths.",
+  "pair.w16": "6 tenths are 60 hundredths.",
+  "pair.w17": "Both are 4 hundredths.",
+  "pair.w18": "2/5 is 4/10, and 0.4 is 4 tenths.",
+  "pair.w19": "50 hundredths are 5 tenths.",
+  "pair.w20": "3/4 is 75/100, and 0.75 is 75 hundredths."
+ }
+}

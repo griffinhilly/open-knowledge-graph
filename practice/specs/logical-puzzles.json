@@ -1,0 +1,709 @@
+{
+ "topic": "logical-puzzles",
+ "understand": {
+  "cross": "each clue crosses something out; what stays must be the answer",
+  "grid": "a table of people and things keeps track",
+  "once": "when each thing belongs to one person, a found pair crosses out a whole row and column",
+  "sure": "an answer is sure only when no other way fits all clues",
+  "check": "at the end read every clue again with the answer in place"
+ },
+ "can": {
+  "who-has-it": {
+   "claim": "produce",
+   "does": "finds the one answer that fits all clues"
+  },
+  "put-them-in-a-row": {
+   "claim": "produce",
+   "does": "joins two comparisons"
+  },
+  "is-that-sure": {
+   "claim": "explain",
+   "does": "tells what must be, what cannot be and what is still open"
+  },
+  "lay-out-the-clues": {
+   "claim": "produce",
+   "does": "solves a puzzle with four people on the table"
+  },
+  "write-the-clues": {
+   "claim": "transfer",
+   "does": "makes clues that leave just one answer"
+  }
+ },
+ "errors": {
+  "takes-the-name-in-the-clue": {
+   "looks": "picks somebody a clue has ruled out",
+   "suggests": "may read past the word not",
+   "next": "cross that box out in the grid"
+  },
+  "stops-after-one-clue": {
+   "looks": "picks one that fits one clue, not all",
+   "suggests": "may stop too soon",
+   "next": "read each clue again with your answer in place"
+  },
+  "middle-for-end": {
+   "looks": "picks somebody who is not at the end asked for",
+   "suggests": "may keep only the last clue in mind",
+   "next": "write the names on slips and lay them in a row"
+  },
+  "takes-false-for-true": {
+   "looks": "mixes up what must be and what cannot be",
+   "suggests": "may not have looked at what the clues rule out",
+   "next": "put it into the grid: does a clue rule it out?"
+  },
+  "misses-a-proof": {
+   "looks": "cannot tell, though the clues settle it",
+   "suggests": "may not have joined the clues",
+   "next": "draw a grid and cross out what cannot be"
+  },
+  "sure-without-proof": {
+   "looks": "is sure, though another answer is still open",
+   "suggests": "may take a good guess for a proof",
+   "next": "try to find a second way that fits all clues"
+  },
+  "takes-the-other-end": {
+   "looks": "picks the one at the other end of the row",
+   "suggests": "may have mixed up two words such as older and younger",
+   "next": "write the names on slips, lay them in a row, and say which end is asked for"
+  }
+ },
+ "tasks": [
+  {
+   "id": "who-has-it",
+   "can": "who-has-it",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "askAbout",
+   "params": {
+    "ask": "who",
+    "items": [
+     {
+      "id": "z1",
+      "show": "Ana, Ben and Cal each have one thing: a cat, a dog or a fish. No two have the same. Ana does not have the cat. Cal does not have the cat. Cal has the dog.",
+      "a": "Ana",
+      "no": {
+       "Ben": "stops-after-one-clue",
+       "Cal": "stops-after-one-clue"
+      }
+     },
+     {
+      "id": "z2",
+      "show": "Dee, Eli and Fay each have one thing: a drum, a flute or a harp. No two have the same. Dee does not have the flute. Dee does not have the harp. Eli does not have the harp.",
+      "a": "Eli",
+      "no": {
+       "Dee": "takes-the-name-in-the-clue",
+       "Fay": "stops-after-one-clue"
+      }
+     },
+     {
+      "id": "z3",
+      "show": "Gus, Hal and Ivy each have one thing: a red hat, a blue hat or a green hat. No two have the same. Hal has the red hat. Gus does not have the blue hat.",
+      "a": "Ivy",
+      "no": {
+       "Gus": "takes-the-name-in-the-clue",
+       "Hal": "stops-after-one-clue"
+      }
+     },
+     {
+      "id": "z4",
+      "show": "Jo, Kim and Lee each have one thing: an apple, a pear or a plum. No two have the same. Lee does not have the pear. Lee does not have the plum. Jo does not have the pear.",
+      "a": "Jo",
+      "no": {
+       "Kim": "stops-after-one-clue",
+       "Lee": "takes-the-name-in-the-clue"
+      }
+     },
+     {
+      "id": "z5",
+      "show": "Ana, Ben and Cal each have one thing: a drum, a flute or a harp. No two have the same. Ben does not have the drum. Ana does not have the drum. Ben does not have the harp.",
+      "a": "Cal",
+      "no": {
+       "Ana": "takes-the-name-in-the-clue",
+       "Ben": "takes-the-name-in-the-clue"
+      }
+     },
+     {
+      "id": "z6",
+      "show": "Dee, Eli and Fay each have one thing: a red hat, a blue hat or a green hat. No two have the same. Dee has the green hat. Fay does not have the red hat.",
+      "a": "Eli",
+      "no": {
+       "Dee": "stops-after-one-clue",
+       "Fay": "takes-the-name-in-the-clue"
+      }
+     },
+     {
+      "id": "z7",
+      "show": "Gus, Hal and Ivy each have one thing: an apple, a pear or a plum. No two have the same. Gus does not have the apple. Gus does not have the pear. Hal does not have the apple.",
+      "a": "Ivy",
+      "no": {
+       "Gus": "takes-the-name-in-the-clue",
+       "Hal": "takes-the-name-in-the-clue"
+      }
+     },
+     {
+      "id": "z8",
+      "show": "Jo, Kim and Lee each have one thing: a cat, a dog or a fish. No two have the same. Kim does not have the fish. Lee does not have the fish. Kim does not have the dog.",
+      "a": "Lee",
+      "no": {
+       "Jo": "stops-after-one-clue",
+       "Kim": "takes-the-name-in-the-clue"
+      }
+     },
+     {
+      "id": "z9",
+      "show": "Ana, Ben and Cal each have one thing: a red hat, a blue hat or a green hat. No two have the same. Ben does not have the blue hat. Cal does not have the blue hat. Cal does not have the red hat.",
+      "a": "Ben",
+      "no": {
+       "Ana": "stops-after-one-clue",
+       "Cal": "takes-the-name-in-the-clue"
+      }
+     },
+     {
+      "id": "z10",
+      "show": "Dee, Eli and Fay each have one thing: an apple, a pear or a plum. No two have the same. Eli has the apple. Dee does not have the plum.",
+      "a": "Fay",
+      "no": {
+       "Dee": "takes-the-name-in-the-clue",
+       "Eli": "stops-after-one-clue"
+      }
+     },
+     {
+      "id": "z11",
+      "show": "Gus, Hal and Ivy each have one thing: a cat, a dog or a fish. No two have the same. Ivy does not have the fish. Ivy does not have the cat. Gus does not have the fish.",
+      "a": "Gus",
+      "no": {
+       "Hal": "stops-after-one-clue",
+       "Ivy": "takes-the-name-in-the-clue"
+      }
+     },
+     {
+      "id": "z12",
+      "show": "Jo, Kim and Lee each have one thing: a drum, a flute or a harp. No two have the same. Jo does not have the harp. Jo does not have the drum. Lee does not have the drum.",
+      "a": "Kim",
+      "no": {
+       "Jo": "takes-the-name-in-the-clue",
+       "Lee": "takes-the-name-in-the-clue"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "put-them-in-a-row",
+   "can": "put-them-in-a-row",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "line",
+    "items": [
+     {
+      "id": "o1",
+      "show": "Ben is older than Ana. Cal is younger than Ana.",
+      "a": "Ben",
+      "no": {
+       "Ana": "middle-for-end",
+       "Cal": "takes-the-other-end"
+      }
+     },
+     {
+      "id": "o2",
+      "show": "Dee's rope is shorter than Fay's rope. Eli's rope is shorter than Dee's rope.",
+      "a": "Eli",
+      "no": {
+       "Fay": "takes-the-other-end",
+       "Dee": "middle-for-end"
+      }
+     },
+     {
+      "id": "o3",
+      "show": "Gus is faster than Hal. Ivy is faster than Gus.",
+      "a": "Gus",
+      "no": {
+       "Ivy": "stops-after-one-clue",
+       "Hal": "stops-after-one-clue"
+      }
+     },
+     {
+      "id": "o4",
+      "show": "Lee is younger than Jo. Lee is older than Kim.",
+      "a": "Jo",
+      "no": {
+       "Lee": "middle-for-end",
+       "Kim": "takes-the-other-end"
+      }
+     },
+     {
+      "id": "o5",
+      "show": "Cal's bag is lighter than Ana's bag. Ben's bag is heavier than Ana's bag.",
+      "a": "Cal",
+      "no": {
+       "Ben": "takes-the-other-end",
+       "Ana": "middle-for-end"
+      }
+     },
+     {
+      "id": "o6",
+      "show": "Fay is slower than Eli. Dee is slower than Fay.",
+      "a": "Fay",
+      "no": {
+       "Eli": "stops-after-one-clue",
+       "Dee": "stops-after-one-clue"
+      }
+     },
+     {
+      "id": "o7",
+      "show": "Hal is older than Gus. Ivy is not older than Gus, and not the same age.",
+      "a": "Hal",
+      "no": {
+       "Gus": "middle-for-end",
+       "Ivy": "takes-the-other-end"
+      }
+     },
+     {
+      "id": "o8",
+      "show": "Kim's tower is not taller than Lee's tower, and not the same height. Jo's tower is taller than Lee's tower.",
+      "a": "Kim",
+      "no": {
+       "Jo": "takes-the-other-end",
+       "Lee": "middle-for-end"
+      }
+     },
+     {
+      "id": "o9",
+      "show": "Ana is slower than Cal. Ana is faster than Ben.",
+      "a": "Cal",
+      "no": {
+       "Ana": "middle-for-end",
+       "Ben": "takes-the-other-end"
+      }
+     },
+     {
+      "id": "o10",
+      "show": "Eli is younger than Fay. Fay is younger than Dee.",
+      "a": "Eli",
+      "no": {
+       "Dee": "takes-the-other-end",
+       "Fay": "middle-for-end"
+      }
+     },
+     {
+      "id": "o11",
+      "show": "Kim is faster than Jo. Kim is slower than Lee.",
+      "a": "Kim",
+      "no": {
+       "Lee": "stops-after-one-clue",
+       "Jo": "stops-after-one-clue"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "is-that-sure",
+   "can": "is-that-sure",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "must",
+    "groups": {
+     "yes": "yes, it must be so",
+     "no": "no, it cannot be",
+     "open": "it is still open"
+    },
+    "items": [
+     {
+      "t": "Ana, Ben, Cal; cat, dog, fish. Ana does not have the cat. So Ana has the dog.",
+      "g": "open",
+      "e": {
+       "yes": "sure-without-proof",
+       "no": "sure-without-proof"
+      },
+      "w": "w0"
+     },
+     {
+      "t": "Dee, Eli, Fay; drum, flute, harp. Dee does not have the flute. Dee does not have the harp. So Dee has the drum.",
+      "g": "yes",
+      "e": {
+       "open": "misses-a-proof",
+       "no": "misses-a-proof"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Gus, Hal, Ivy; red hat, blue hat, green hat. Hal has the red hat. So Gus has the red hat.",
+      "g": "no",
+      "e": {
+       "open": "misses-a-proof",
+       "yes": "takes-false-for-true"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Jo, Kim, Lee; apple, pear, plum. Lee does not have the pear. Lee does not have the plum. So Lee has the apple.",
+      "g": "yes",
+      "e": {
+       "open": "misses-a-proof",
+       "no": "misses-a-proof"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Ana, Ben, Cal; drum, flute, harp. Ben does not have the drum. So Cal has the drum.",
+      "g": "open",
+      "e": {
+       "yes": "sure-without-proof",
+       "no": "sure-without-proof"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Dee, Eli, Fay; red hat, blue hat, green hat. Dee has the green hat. So Fay has the green hat.",
+      "g": "no",
+      "e": {
+       "open": "misses-a-proof",
+       "yes": "takes-false-for-true"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Gus, Hal, Ivy; apple, pear, plum. Gus does not have the apple. Hal does not have the apple. So Ivy has the apple.",
+      "g": "yes",
+      "e": {
+       "open": "misses-a-proof",
+       "no": "misses-a-proof"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Jo, Kim, Lee; cat, dog, fish. Kim does not have the fish. So Jo has the fish.",
+      "g": "open",
+      "e": {
+       "yes": "sure-without-proof",
+       "no": "sure-without-proof"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Ana, Ben, Cal; red hat, blue hat, green hat. Ben does not have the blue hat. Cal does not have the blue hat. So Ana has the blue hat.",
+      "g": "yes",
+      "e": {
+       "open": "misses-a-proof",
+       "no": "misses-a-proof"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Dee, Eli, Fay; apple, pear, plum. Eli has the apple. So Eli has the plum.",
+      "g": "no",
+      "e": {
+       "open": "misses-a-proof",
+       "yes": "takes-false-for-true"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Gus, Hal, Ivy; cat, dog, fish. Ivy does not have the fish. Ivy does not have the cat. So Ivy has the dog.",
+      "g": "yes",
+      "e": {
+       "open": "misses-a-proof",
+       "no": "misses-a-proof"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Jo, Kim, Lee; drum, flute, harp. Jo does not have the harp. So Kim has the flute.",
+      "g": "open",
+      "e": {
+       "yes": "sure-without-proof",
+       "no": "sure-without-proof"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Ana, Ben, Cal; apple, pear, plum. Ana has the pear. So Cal has the pear.",
+      "g": "no",
+      "e": {
+       "open": "misses-a-proof",
+       "yes": "takes-false-for-true"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Dee, Eli, Fay; cat, dog, fish. Fay has the cat. So Dee has the dog.",
+      "g": "open",
+      "e": {
+       "yes": "sure-without-proof",
+       "no": "sure-without-proof"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Gus, Hal, Ivy; drum, flute, harp. Gus has the harp. Hal does not have the drum. So Ivy has the drum.",
+      "g": "yes",
+      "e": {
+       "open": "misses-a-proof",
+       "no": "misses-a-proof"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Jo, Kim, Lee; red hat, blue hat, green hat. Kim does not have the red hat. Kim does not have the blue hat. So Jo has the green hat.",
+      "g": "no",
+      "e": {
+       "open": "misses-a-proof",
+       "yes": "takes-false-for-true"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Ana, Ben, Cal; cat, dog, fish. Ben has the fish. Ana does not have the dog. So Cal has the cat.",
+      "g": "no",
+      "e": {
+       "open": "misses-a-proof",
+       "yes": "takes-false-for-true"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Dee, Eli, Fay; drum, flute, harp. Dee does not have the drum. Eli does not have the drum. So Fay has the harp.",
+      "g": "no",
+      "e": {
+       "open": "misses-a-proof",
+       "yes": "takes-false-for-true"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Gus, Hal, Ivy; cat, dog, fish. Hal does not have the dog. So Ivy has the dog.",
+      "g": "open",
+      "e": {
+       "yes": "sure-without-proof",
+       "no": "sure-without-proof"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Jo, Kim, Lee; apple, pear, plum. Kim has the apple. So Lee has the pear.",
+      "g": "open",
+      "e": {
+       "yes": "sure-without-proof",
+       "no": "sure-without-proof"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Dee, Eli, Fay; red hat, blue hat, green hat. Eli has the blue hat. Dee does not have the red hat. So Fay has the red hat.",
+      "g": "yes",
+      "e": {
+       "open": "misses-a-proof",
+       "no": "misses-a-proof"
+      },
+      "w": "w20"
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "lay-out-the-clues",
+   "can": "lay-out-the-clues",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "Ana, Ben, Cal and Dee",
+      "t": "a cat, a dog, a fish and a bird",
+      "c": "Ana has neither the cat nor the dog. Ben has the fish. Dee does not have the dog.",
+      "a": "Ana the bird, Ben the fish, Cal the dog, Dee the cat",
+      "f": "Ben has the fish, so Ana has the bird"
+     },
+     {
+      "p": "Eli, Fay, Gus and Hal",
+      "t": "red, blue, green and yellow",
+      "c": "Eli has red or blue. Fay has red or blue. Gus does not have yellow. Fay does not have red.",
+      "a": "Eli red, Fay blue, Gus green, Hal yellow",
+      "f": "red and blue go to Eli and Fay, so Gus has green"
+     },
+     {
+      "p": "Ivy, Jo, Kim and Lee",
+      "t": "Monday, Tuesday, Wednesday and Thursday",
+      "c": "Jo comes on the day right after Ivy. Kim comes on Monday. Lee does not come on Thursday.",
+      "a": "Kim Monday, Lee Tuesday, Ivy Wednesday, Jo Thursday",
+      "f": "Ivy and Jo need two days side by side, Tuesday and Wednesday or Wednesday and Thursday"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "draw a table: {p} down the side, {t} along the top | explain: each has just one, and no two have the same | read the clues or write them down: {c}",
+   "ask": "say: put a cross in every box that cannot be. When only one box is left in a row or a column, put a check | ask at each mark: which clue tells you that? | a good first step: {f} | answer: {a} | at the end read every clue once more: does it fit?",
+   "watch": [
+    {
+     "see": "crosses out the row and the column after each check",
+     "means": "has the main idea",
+     "next": "ask: which clue did you need first? which last?"
+    },
+    {
+     "see": "guesses, then looks whether it fits",
+     "means": "one that fits may not be the only one",
+     "next": "ask: could it be any other way?"
+    },
+    {
+     "see": "skips a clue that does not help yet",
+     "means": "some clues work only later",
+     "next": "put a dot beside it and come back"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "write-the-clues",
+   "can": "write-the-clues",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "three animals behind three doors",
+      "n": "three",
+      "k": "two or three"
+     },
+     {
+      "p": "four people in a line",
+      "n": "four",
+      "k": "three or four"
+     },
+     {
+      "p": "three friends and their three favorite soups",
+      "n": "three",
+      "k": "two or three"
+     },
+     {
+      "p": "four cups of different colors in a row",
+      "n": "four",
+      "k": "three or four"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "your child draws in secret: {p}",
+   "ask": "say: write clues, so that I can find it out. Do not give an answer away; at least two clues must say what is not so | you solve it aloud, step by step | if two ways fit, show both and ask for one more clue | often {k} clues are enough for {n} | then: can you leave one clue out, and it still works?",
+   "watch": [
+    {
+     "see": "tests the clues before giving them to you",
+     "means": "looks from the side of the solver",
+     "next": "ask for a harder one with only not clues"
+    },
+    {
+     "see": "two answers fit",
+     "means": "this happens to puzzle makers too",
+     "next": "show both; let your child find the clue that decides"
+    },
+    {
+     "see": "the clues shut each other out",
+     "means": "one of them is a slip",
+     "next": "read them with the secret drawing beside them"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "if and then": "if-then-statements",
+  "and, or": "and-or-everyday",
+  "not": "negation-logic-intro"
+ },
+ "sources": [
+  "https://www.mdpi.com/2227-7102/10/6/169"
+ ],
+ "lines": {
+  "who.z1": "Who has the fish?",
+  "who.z1.why": "cross out what cannot be; what stays is Ana: fish, Ben: cat, Cal: dog",
+  "who.z2": "Who has the flute?",
+  "who.z2.why": "cross out what cannot be; what stays is Dee: drum, Eli: flute, Fay: harp",
+  "who.z3": "Who has the blue hat?",
+  "who.z3.why": "cross out what cannot be; what stays is Gus: green hat, Hal: red hat, Ivy: blue hat",
+  "who.z4": "Who has the plum?",
+  "who.z4.why": "cross out what cannot be; what stays is Jo: plum, Kim: pear, Lee: apple",
+  "who.z5": "Who has the drum?",
+  "who.z5.why": "cross out what cannot be; what stays is Ana: harp, Ben: flute, Cal: drum",
+  "who.z6": "Who has the red hat?",
+  "who.z6.why": "cross out what cannot be; what stays is Dee: green hat, Eli: red hat, Fay: blue hat",
+  "who.z7": "Who has the apple?",
+  "who.z7.why": "cross out what cannot be; what stays is Gus: plum, Hal: pear, Ivy: apple",
+  "who.z8": "Who has the dog?",
+  "who.z8.why": "cross out what cannot be; what stays is Jo: fish, Kim: cat, Lee: dog",
+  "who.z9": "Who has the red hat?",
+  "who.z9.why": "cross out what cannot be; what stays is Ana: blue hat, Ben: red hat, Cal: green hat",
+  "who.z10": "Who has the plum?",
+  "who.z10.why": "cross out what cannot be; what stays is Dee: pear, Eli: apple, Fay: plum",
+  "who.z11": "Who has the cat?",
+  "who.z11.why": "cross out what cannot be; what stays is Gus: cat, Hal: fish, Ivy: dog",
+  "who.z12": "Who has the drum?",
+  "who.z12.why": "cross out what cannot be; what stays is Jo: flute, Kim: drum, Lee: harp",
+  "line.o1": "Who is the oldest?",
+  "line.o1.why": "in a row from one end to the other: Ben, Ana, Cal",
+  "line.o2": "Who has the shortest rope?",
+  "line.o2.why": "from the longest rope to the shortest: Fay, Dee, Eli",
+  "line.o3": "Who comes in second?",
+  "line.o3.why": "in a row from one end to the other: Ivy, Gus, Hal",
+  "line.o4": "Who is the oldest?",
+  "line.o4.why": "in a row from one end to the other: Jo, Lee, Kim",
+  "line.o5": "Who has the lightest bag?",
+  "line.o5.why": "in a row from one end to the other: Ben, Ana, Cal",
+  "line.o6": "Who comes in second?",
+  "line.o6.why": "in a row from one end to the other: Eli, Fay, Dee",
+  "line.o7": "Who is the oldest?",
+  "line.o7.why": "in a row from one end to the other: Hal, Gus, Ivy",
+  "line.o8": "Who has the shortest tower?",
+  "line.o8.why": "from the tallest tower to the shortest: Jo, Lee, Kim",
+  "line.o9": "Who is the fastest?",
+  "line.o9.why": "in a row from one end to the other: Cal, Ana, Ben",
+  "line.o10": "Who is the youngest?",
+  "line.o10.why": "in a row from one end to the other: Dee, Fay, Eli",
+  "line.o11": "Who comes in second?",
+  "line.o11.why": "in a row from one end to the other: Lee, Kim, Jo",
+  "must": "Three people have one thing each, all different. Is the last sentence sure?",
+  "must.yes": "no other way fits the clues",
+  "must.no": "a clue rules it out",
+  "must.open": "more than one way fits the clues",
+  "must.w0": "both ways fit the clues: Ana with the dog, and Ana with the fish",
+  "must.w1": "nothing else is left: in every way that fits, Dee has the drum",
+  "must.w2": "the red hat belongs to Hal",
+  "must.w3": "nothing else is left: in every way that fits, Lee has the apple",
+  "must.w4": "both ways fit the clues: Cal with the drum, and Cal with the harp",
+  "must.w5": "the green hat belongs to Dee",
+  "must.w6": "nothing else is left: in every way that fits, Ivy has the apple",
+  "must.w7": "both ways fit the clues: Jo with the fish, and Jo with the cat",
+  "must.w8": "nothing else is left: in every way that fits, Ana has the blue hat",
+  "must.w9": "a clue forbids it",
+  "must.w10": "nothing else is left: in every way that fits, Ivy has the dog",
+  "must.w11": "both ways fit the clues: Kim with the flute, and Kim with the harp",
+  "must.w12": "the pear belongs to Ana",
+  "must.w13": "both ways fit the clues: Dee with the dog, and Dee with the fish",
+  "must.w14": "nothing else is left: in the only way that fits, Ivy has the drum",
+  "must.w15": "the green hat belongs to Kim",
+  "must.w16": "the cat belongs to Ana",
+  "must.w17": "a clue forbids it",
+  "must.w18": "both ways fit the clues: Ivy with the dog, and Ivy with the cat",
+  "must.w19": "both ways fit the clues: Lee with the pear, and Lee with the plum",
+  "must.w20": "nothing else is left: in every way that fits, Fay has the red hat"
+ }
+}

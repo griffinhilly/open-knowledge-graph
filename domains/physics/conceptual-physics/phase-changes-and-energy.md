@@ -27,7 +27,7 @@ status: validated
 When a substance changes phase (solid to liquid, liquid to gas, or the reverse), it absorbs or releases energy without changing temperature. This energy, called latent heat, is used to break or form bonds between particles rather than to increase their speed. The heat of fusion is the energy needed to melt a substance, and the heat of vaporization is the energy needed to boil it. For water, vaporization requires about seven times more energy than melting.
 
 ## How It's Best Learned
-Heat ice from well below 0°C and graph its temperature over time. Observe the flat plateaus where temperature stays constant during melting (0°C) and boiling (100°C) even though heat is being added continuously. Calculate the energy needed for each stage of the process.
+A teacher or other grown-up, with goggles on, heats ice from well below 0°C in a heat-proof beaker on a hot plate; learners read or hear the temperature from a distance and graph it over time. No hands or faces go over the steam, and the grown-up turns the plate off before the beaker boils dry. Or use a ready data table. Observe the flat plateaus where temperature stays constant during melting (0°C) and boiling (100°C) even though heat is being added continuously. Calculate the energy needed for each stage of the process.
 
 ## Common Misconceptions
 - Temperature always rises when you add heat. (During a phase change, temperature stays constant. All added energy goes into changing the particle arrangement, not increasing kinetic energy.)
@@ -56,7 +56,7 @@ Heat ice from well below 0°C and graph its temperature over time. Observe the f
 ```
 
 ## Explainer
-If you put a pot of ice on a stove and track its temperature with a thermometer, you will notice something surprising. The temperature rises steadily through the frozen phase, then **stops rising** when the ice begins to melt. Heat keeps flowing in from the stove, but the temperature stays stubbornly at 0°C until every last bit of ice has melted. Then the temperature starts climbing again through the liquid phase — until it reaches 100°C, where it stops once more as the water boils. Temperature holds at 100°C until all the liquid has become steam.
+Picture a pot of ice heating on a stove while a thermometer tracks its temperature. The graph shows something surprising. The temperature rises steadily through the frozen phase, then **stops rising** when the ice begins to melt. Heat keeps flowing in from the stove, but the temperature stays stubbornly at 0°C until every last bit of ice has melted. Then the temperature starts climbing again through the liquid phase — until it reaches 100°C, where it stops once more as the water boils. Temperature holds at 100°C until all the liquid has become steam.
 
 Those flat spots on the temperature graph reveal one of the most important ideas in thermal physics: **energy and temperature are not the same thing**. During a phase change, all the heat energy you add goes into rearranging how the molecules are connected — breaking the rigid bonds of a solid to create the flowing structure of a liquid, or tearing molecules completely free from each other to create a gas. This energy is called **latent heat** (from the Latin word for "hidden") because it is absorbed without any visible temperature change.
 

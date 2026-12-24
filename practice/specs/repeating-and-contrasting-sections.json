@@ -1,0 +1,499 @@
+{
+ "topic": "repeating-and-contrasting-sections",
+ "understand": {
+  "letters": "each new part gets the next letter: A, B, C; if a part comes back, it gets its old letter again",
+  "aba": "A B A: something, something else, and the first one again; coming home needs that you were away",
+  "prime": "if A comes back a little changed, one can write A′, said: A prime",
+  "contrast": "a contrast can be small or big: another tune, louder, slower, higher, other instruments; mostly something stays the same, so that it still belongs together",
+  "judge": "where little changed ends and new begins is a judgment; people may differ",
+  "why": "what comes back can be remembered and joined in with; what is new keeps you listening; some music hardly changes at all, on purpose, and many people like it so"
+ },
+ "can": {
+  "letters": {
+   "claim": "recognize",
+   "does": "writes the plan of a piece in letters"
+  },
+  "same": {
+   "claim": "recognize",
+   "does": "tells same, a little changed and new"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "makes a piece in three parts with a contrast"
+  },
+  "enough": {
+   "claim": "explain",
+   "does": "says what makes a part feel new or still at home"
+  },
+  "rondo": {
+   "claim": "transfer",
+   "does": "builds a longer piece around one part that comes back"
+  }
+ },
+ "errors": {
+  "new-letter-each-time": {
+   "looks": "gives a part that comes back a new letter",
+   "suggests": "may be counting parts",
+   "next": "ask: have we heard this one before?"
+  },
+  "misses-what-is-new": {
+   "looks": "takes a new part for one that was there",
+   "suggests": "may have heard only that it goes on",
+   "next": "say the first one again, then this one"
+  },
+  "takes-changed-for-new": {
+   "looks": "calls it new though the tune is still the old one",
+   "suggests": "the change was easy to hear",
+   "next": "ask: could you still sing along?"
+  },
+  "takes-changed-for-same": {
+   "looks": "misses the small change",
+   "suggests": "heard the tune and knew it",
+   "next": "ask: was anything different at all?"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks a near one",
+   "suggests": "may have read only a part of it",
+   "next": "say each part aloud and point to its letter"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks one that does not fit at all",
+   "suggests": "may be new, or a guess",
+   "next": "the first part is always A; the next one that is different is B"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "the groups may not be clear yet, or it is a guess",
+   "next": "ask: do I know this tune already? is all of it just as before?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "write-it-in-letters",
+   "can": "letters",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "plan",
+    "pairs": [
+     {
+      "q": "clap, stomp, clap",
+      "a": "A B A",
+      "near": [
+       "A B C",
+       "A A B"
+      ]
+     },
+     {
+      "q": "clap, clap, stomp",
+      "a": "A A B",
+      "near": [
+       "A B A",
+       "A B B"
+      ]
+     },
+     {
+      "q": "clap, stomp, stomp",
+      "a": "A B B",
+      "near": [
+       "A B C",
+       "A A B"
+      ]
+     },
+     {
+      "q": "clap, stomp, hum",
+      "a": "A B C",
+      "near": [
+       "A B A",
+       "A B B"
+      ]
+     },
+     {
+      "q": "hum, clap, hum, stomp, hum",
+      "a": "A B A C A",
+      "near": [
+       "A B C D E",
+       "A B A B A"
+      ]
+     },
+     {
+      "q": "hum, clap, hum, clap, hum",
+      "a": "A B A B A",
+      "near": [
+       "A B A C A",
+       "A B C D E"
+      ]
+     },
+     {
+      "q": "hum, clap, stomp, tap, sing",
+      "a": "A B C D E",
+      "near": [
+       "A B A C A",
+       "A B A B A"
+      ]
+     },
+     {
+      "q": "tap, tap, hum, tap",
+      "a": "A A B A",
+      "near": [
+       "A B A A",
+       "A B C B"
+      ]
+     },
+     {
+      "q": "tap, hum, tap, tap",
+      "a": "A B A A",
+      "near": [
+       "A A B A",
+       "A B C B"
+      ]
+     },
+     {
+      "q": "tap, hum, clap, hum",
+      "a": "A B C B",
+      "near": [
+       "A A B A",
+       "A B A A"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "same-changed-or-new",
+   "can": "same",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "back",
+    "groups": {
+     "s": "the same again",
+     "c": "the old one, a little changed",
+     "n": "something new"
+    },
+    "items": [
+     {
+      "t": "They go back and play the first part just as before.",
+      "g": "s",
+      "e": {
+       "c": "takes-changed-for-same"
+      }
+     },
+     {
+      "t": "Words and tune are as they were at the start.",
+      "g": "s",
+      "e": {
+       "c": "takes-changed-for-same"
+      }
+     },
+     {
+      "t": "You could lay the two recordings on top of each other.",
+      "g": "s"
+     },
+     {
+      "t": "The page says: play this part twice.",
+      "g": "s"
+     },
+     {
+      "t": "Nothing is different, down to the last note.",
+      "g": "s"
+     },
+     {
+      "t": "The eight claps from before come once more.",
+      "g": "s"
+     },
+     {
+      "t": "The whole first part is played once more.",
+      "g": "s"
+     },
+     {
+      "t": "It is the first tune, with a drum under it now.",
+      "g": "c",
+      "e": {
+       "s": "takes-changed-for-same",
+       "n": "takes-changed-for-new"
+      }
+     },
+     {
+      "t": "The first tune comes back, but it ends higher.",
+      "g": "c",
+      "e": {
+       "s": "takes-changed-for-same",
+       "n": "takes-changed-for-new"
+      }
+     },
+     {
+      "t": "You can sing along, only a bit slower.",
+      "g": "c",
+      "e": {
+       "s": "takes-changed-for-same",
+       "n": "takes-changed-for-new"
+      }
+     },
+     {
+      "t": "The tune from the start is back, played by a flute.",
+      "g": "c",
+      "e": {
+       "s": "takes-changed-for-same",
+       "n": "takes-changed-for-new"
+      }
+     },
+     {
+      "t": "The first tune has two extra notes at the end now.",
+      "g": "c",
+      "e": {
+       "s": "takes-changed-for-same",
+       "n": "takes-changed-for-new"
+      }
+     },
+     {
+      "t": "The first part again, but softly.",
+      "g": "c",
+      "e": {
+       "s": "takes-changed-for-same",
+       "n": "takes-changed-for-new"
+      }
+     },
+     {
+      "t": "You know the tune, and its words are new.",
+      "g": "c",
+      "e": {
+       "s": "takes-changed-for-same",
+       "n": "takes-changed-for-new"
+      }
+     },
+     {
+      "t": "A tune starts that you have not heard before.",
+      "g": "n",
+      "e": {
+       "c": "misses-what-is-new"
+      }
+     },
+     {
+      "t": "The claps stop, and a long hum begins.",
+      "g": "n",
+      "e": {
+       "c": "misses-what-is-new"
+      }
+     },
+     {
+      "t": "Nobody could sing along yet.",
+      "g": "n",
+      "e": {
+       "c": "misses-what-is-new"
+      }
+     },
+     {
+      "t": "Both tune and rhythm are different now.",
+      "g": "n",
+      "e": {
+       "c": "misses-what-is-new"
+      }
+     },
+     {
+      "t": "The song is over; the drummer plays something of her own.",
+      "g": "n",
+      "e": {
+       "c": "misses-what-is-new"
+      }
+     },
+     {
+      "t": "It would get a letter that is not on the page yet.",
+      "g": "n",
+      "e": {
+       "c": "misses-what-is-new"
+      }
+     },
+     {
+      "t": "High bells play a tune of their own.",
+      "g": "n",
+      "e": {
+       "c": "misses-what-is-new"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "away-and-home-again",
+   "can": "make",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "a": [
+      "four even claps, twice",
+      "the first line of a song you know",
+      "long, short, short, long on your knees",
+      "a hummed tune of four notes"
+     ],
+     "how": [
+      "much softer",
+      "half as fast",
+      "with your feet",
+      "with long notes",
+      "with a new tune"
+     ]
+    }
+   },
+   "materials": "none; two slips of paper with A and B",
+   "setup": "part A: {a}",
+   "ask": "child makes a part B that differs from it: {how} | play A B A with no stop in between | ask: what stayed the same, and what changed? | now play A B and stop | ask: how does that feel? what is missing, or is it better? | then let A come back a little changed: A′ | child decides which ending to keep",
+   "watch": [
+    {
+     "see": "hears that A is back",
+     "means": "may feel the way home",
+     "next": "add a part C"
+    },
+    {
+     "see": "B is very much like A",
+     "means": "may like it calm",
+     "next": "ask: could somebody next door notice the change?"
+    },
+    {
+     "see": "forgets A on the way",
+     "means": "much to keep in mind",
+     "next": "draw A as a picture"
+    },
+    {
+     "see": "wants to stay with A",
+     "means": "fine; there is music like that",
+     "next": "ask: what could change in it bit by bit?"
+    }
+   ],
+   "safety": "tap and clap softly, not close to an ear; clear floor, shoes or bare feet, not socks; step softly"
+  },
+  {
+   "id": "how-different-is-enough",
+   "can": "enough",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "a line of a song that you both know",
+      "steps": "the same line softer / the same line with short notes / the same rhythm on one single note / a line from another song"
+     },
+     {
+      "a": "eight even taps on the table",
+      "steps": "eight taps, softer / eight taps with two left out / eight taps on your knees / a long hum"
+     },
+     {
+      "a": "a rhyme said in your usual voice",
+      "steps": "said higher / said as a question / only its rhythm, tapped / another rhyme"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "part A: {a}",
+   "ask": "you play A, and after it one of these, one after the other: {steps} | after each child decides: the same, a little changed (A′), or new (B)? | write the letters down | ask: where was it hard to decide? what made you say B? | you say what you would have written; you need not agree | ask: what would a dancer say, who only feels the beat?",
+   "watch": [
+    {
+     "see": "gives a reason: the tune, the beat, the sound",
+     "means": "may know what they are listening for",
+     "next": "child makes four steps for you"
+    },
+    {
+     "see": "calls each change B",
+     "means": "hears every difference",
+     "next": "ask: do you still know the tune?"
+    },
+    {
+     "see": "calls all of them A",
+     "means": "hears what stays",
+     "next": "ask: would you notice if they were swapped?"
+    },
+    {
+     "see": "decides otherwise than you",
+     "means": "musicians also differ",
+     "next": "write both plans down"
+    }
+   ],
+   "safety": "tap and clap softly, not close to an ear"
+  },
+  {
+   "id": "a-rondo-for-the-family",
+   "can": "rondo",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "home": [
+      "a clapped pattern that all can do",
+      "two lines that all can sing",
+      "a silly sentence with a rhythm"
+     ],
+     "solo": [
+      "a sound from the kitchen, made softly",
+      "four beats of moving on the spot",
+      "a hum",
+      "two spoken words, again and again"
+     ]
+    }
+   },
+   "materials": "none",
+   "setup": "everybody learns part A: {home}",
+   "ask": "all do A | then one person alone does something new, for as long: {solo} | all do A again | then the next person | so it goes A B A C A | two people are enough: take turns with the solos | write the plan in letters | ask: what does A do for the others? what would happen without it? | this form is called a rondo",
+   "watch": [
+    {
+     "see": "comes back to A in time",
+     "means": "may hear when a part is over",
+     "next": "each solo must differ in another way"
+    },
+    {
+     "see": "the solos all sound alike",
+     "means": "it is hard to think of something new so quickly",
+     "next": "plan them before: one soft, one long, one on the knees"
+    },
+    {
+     "see": "somebody does not want to do a solo",
+     "means": "fine",
+     "next": "they start A each time"
+    },
+    {
+     "see": "laughs and loses the beat",
+     "means": "part of it",
+     "next": "start again with A"
+    }
+   ],
+   "safety": "tap and clap softly, not close to an ear; clear floor, shoes or bare feet, not socks; step softly; no glass or knives from the kitchen"
+  }
+ ],
+ "left_out": {
+  "verse and chorus": "musical-form-verse-and-chorus covers them",
+  "repeat signs on the page": "repeats-and-endings covers them",
+  "which music is boring": "taste",
+  "famous recordings": "the engine has only tones and speech"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Ternary_form",
+  "https://en.wikipedia.org/wiki/Rondo"
+ ],
+ "lines": {
+  "plan": "a new part gets a new letter, a part that comes back gets its old one: which plan is it?",
+  "plan.why": "go from left to right: heard before, old letter; new, next letter",
+  "back": "the first part is over: what comes now?",
+  "back.s": "tune, words and way of playing are as before",
+  "back.c": "you still know the tune, and something small is different",
+  "back.n": "it is not the tune from before"
+ }
+}

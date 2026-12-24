@@ -25,7 +25,7 @@ status: validated
 Many animals begin life inside an egg. Birds, reptiles, fish, amphibians, and insects all lay eggs. Inside the egg, the baby animal develops and grows until it is ready to hatch. Some animals that hatch look like miniature adults, while others (like tadpoles and caterpillars) look very different and must change as they grow.
 
 ## How It's Best Learned
-Hatch chicken eggs in an incubator and observe the process. Compare the eggs of different animals — a chicken egg, a frog egg mass, a butterfly egg, a fish egg. Discuss why different animals lay different numbers of eggs. Draw the journey from egg to adult for two different animals.
+Watch a video or a webcam of chicks hatching. See a real incubator only at a farm, a museum or with a trained keeper; children look and do not touch. Chicks can carry Salmonella, also when they look clean: no child under 5 touches them, and there are none in schools or child care with children under 5. After any contact, wash with soap and water with a grown-up, and do not kiss or snuggle a chick. Wash hands after touching raw eggs and shells. Compare pictures of the eggs of different animals, and leave wild eggs and nests where they are — a chicken egg, a frog egg mass, a butterfly egg, a fish egg. Discuss why different animals lay different numbers of eggs. Draw the journey from egg to adult for two different animals.
 
 ## Common Misconceptions
 - Children may think all eggs look like chicken eggs (eggs vary enormously in size and appearance).

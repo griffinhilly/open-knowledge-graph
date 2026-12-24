@@ -27,12 +27,24 @@ status: validated
 Dividing by a fraction answers the question "how many groups of this fraction fit into that amount?" 3 / (1/4) = 12, because 12 quarter-pieces fit into 3 wholes. The algorithm -- "invert and multiply" (multiply by the reciprocal) -- is efficient but needs conceptual grounding. Dividing a/b by c/d is equivalent to multiplying a/b by d/c because division asks "how many of c/d fit in a/b?" and flipping the divisor converts the question into a multiplication. At fifth grade, students focus on dividing a whole number by a unit fraction and a unit fraction by a whole number, with extension to general fraction division.
 
 ## How It's Best Learned
-Start with whole numbers divided by unit fractions using visual models: "How many 1/4-cup servings are in 3 cups?" Draw 3 rectangles, partition each into 4 parts, count 12. Then do unit fractions divided by whole numbers: "If 1/2 a pizza is shared among 3 people, each gets 1/6." Build toward the invert-and-multiply rule, always grounding it in the question "how many groups?"
+You need measuring cups, a jug of lukewarm water, a bowl on a tray and a cloth. Have a grown-up beside you for the water part. Use plastic, not glass, and never hot water. Wipe up spills at once, because a wet floor is slippery. Keep small children away from the water.
+
+1. Pour 1 cup of water into the bowl. Bet how many times 1/4 cup fits. Scoop and count: 4.
+2. Write it: 1 ÷ 1/4 = 4. Empty the bowl at once when you are done.
+3. Now work without water. How many quarters are in 3? Draw 3 bars and cut each into 4. There are 12.
+4. Share a part. Shade 1/2 of a sheet and cut the shaded part for 3 people. Each gets 1/6 of the sheet: 1/2 ÷ 3 = 1/6.
+5. Before each one, say: more or less than the first number?
+6. Try two fractions: 3/4 ÷ 3/8. Write both as eighths. 6 eighths ÷ 3 eighths = 2.
+7. The short way: turn over the second number and multiply: 3 ÷ 1/4 = 3 × 4.
+
+If you get stuck, ask how many of these fit into it, and draw it.
 
 ## Common Misconceptions
-- Not inverting (multiplying by the divisor instead of its reciprocal).
-- Inverting the wrong fraction (flipping the dividend instead of the divisor).
-- Thinking division always makes numbers smaller (dividing by a fraction less than 1 makes the result larger).
+- You may multiply and not divide, and write 4 ÷ 1/2 = 2. Ask how many halves fit into 4.
+- You may turn over the first number. Turn over the one you divide by, the second.
+- You may think dividing always makes less. How many quarters are in 3? There are 12.
+- You may think multiplying always makes more. But 8 × 1/2 is 4.
+- You may turn the story round. When 3 people share 1/2, it is 1/2 ÷ 3, not 3 ÷ 1/2.
 
 ## Questions
 
@@ -47,20 +59,20 @@ Start with whole numbers divided by unit fractions using visual models: "How man
   answer: 2
   explanation: "4 ÷ (1/2) asks: 'How many half-sized pieces fit into 4 wholes?' Each whole contains 2 halves, so 4 wholes contain 4 × 2 = 8 halves. The answer is 8 — LARGER than what we started with (4). This surprises students who expect division to always make numbers smaller, but that assumption only holds when dividing by numbers greater than 1. Dividing by a fraction less than 1 always produces a result larger than the dividend."
 
-- question: "To solve (2/3) ÷ (3/4) using invert-and-multiply, a student writes (3/2) × (4/3). What error did the student make?"
+- question: "Somebody wants to work out 2/3 ÷ 3/4 and writes 3/2 × 4/3. What went wrong?"
   type: multiple-choice
   options:
-    - "No error — the student correctly inverted the divisor"
-    - "The student inverted the dividend (2/3) instead of the divisor (3/4)"
-    - "The student should have added the fractions first, then inverted"
-    - "Invert-and-multiply only works for unit fractions"
+    - "Nothing. Both numbers have to be turned over."
+    - "The first number must not be turned over too."
+    - "They should have added the two fractions first."
+    - "This way works only when the top number is 1."
   answer: 1
-  explanation: "The invert-and-multiply rule requires flipping the DIVISOR — the fraction you are dividing BY (the one after the ÷ sign). The divisor here is 3/4, so you flip it to 4/3. The dividend (2/3) stays unchanged. The correct setup is (2/3) × (4/3). The student flipped 2/3 instead of 3/4 — inverting the wrong fraction. Always ask: 'What am I dividing by?' — that is the fraction to flip."
+  explanation: "Only the number you divide by is turned over. Here that is 3/4, and it becomes 4/3. The first number stays 2/3. So it is 2/3 × 4/3 = 8/9."
 
-- question: "Dividing a whole number by a fraction less than 1 always produces a result larger than the original whole number."
+- question: "You divide 5 by a fraction that is more than 0 and less than 1. The result is more than 5."
   type: true-false
   answer: true
-  explanation: "When you divide by a fraction less than 1 (like 1/4 or 1/3), you are asking how many tiny pieces fit into the whole. More small pieces fit than the original count — so the result grows. For example, 5 ÷ (1/4) = 20, because 20 quarter-pieces fit in 5 wholes. The assumption that division always makes numbers smaller is only valid for divisors greater than 1."
+  explanation: "Such a piece is smaller than 1, so more than 5 of them fit into 5. For example, 5 ÷ 1/4 = 20, and 5 ÷ 3/4 = 6 2/3. Dividing makes less only when you divide by more than 1."
 
 - question: "The expression (1/3) ÷ 4 gives the same answer as (1/3) ÷ (1/4), because both involve the numbers 3 and 4."
   type: true-false
@@ -75,8 +87,12 @@ Start with whole numbers divided by unit fractions using visual models: "How man
 
 ## Explainer
 
-Division always asks the same question: **how many groups of this size fit into that total?** 12 ÷ 3 asks "how many groups of 3 fit into 12?" — the answer is 4. When you divide by a fraction, the question is identical, just with a fractional group size. 3 ÷ (1/4) asks "how many quarter-sized groups fit into 3 wholes?" Picture three rectangles, each cut into four equal pieces — you have 12 quarter-pieces in total. So 3 ÷ (1/4) = 12. Notice that dividing by a number *less than 1* gave an answer *larger* than what you started with. This surprises many students who assume division always makes things smaller — but that assumption only holds when you divide by numbers greater than 1.
+Dividing can ask two things: how many fit, or how much each one gets. 3 ÷ 1/4 asks how many quarters fit into 3. Each 1 has 4 quarters, so the answer is 12. 1/2 ÷ 3 asks how much each of 3 people gets when they share a half. Each gets 1/6 of the whole.
 
-The **invert-and-multiply** rule — "flip the divisor and multiply" — is a shortcut for this counting process. To divide a/b by c/d, you compute (a/b) × (d/c). The reason it works is this: multiplying by the reciprocal d/c is precisely equivalent to asking "how many times does c/d fit?" You already know how to multiply fractions from your prerequisite, so once you accept the rule you can execute it reliably. The critical step is to flip the *divisor* (the number you are dividing *by*), not the dividend (the number being divided). A common error is flipping the wrong one. Keep track by labeling: "What am I dividing by?" — that is the fraction to flip.
+You can often see the size of the answer before you work. Dividing by less than 1 gives more than you had, if you start with more than 0. Dividing by 1 gives the same. Dividing by more than 1 gives less. So 6 ÷ 3/4 must be more than 6. It is 8.
 
-For unit fractions divided by whole numbers — the other main case at this level — the picture is different. (1/2) ÷ 3 asks "if 1/2 of a pizza is shared equally among 3 people, how much does each person get?" Draw half a pizza and cut that half into 3 equal slices. Each slice is 1/6 of the whole pizza. So (1/2) ÷ 3 = 1/6. Using the rule: flip 3 to get 1/3, then (1/2) × (1/3) = 1/6. The result is smaller than the original fraction, which makes sense — you are splitting a part into even smaller parts. Visualizing both cases — a whole divided into fraction-sized pieces (result grows) and a fraction divided into whole-number groups (result shrinks) — builds the conceptual intuition that no amount of practice with the algorithm alone can provide.
+When both numbers are in the same kind of parts, you can count. 3/4 ÷ 1/8 is 6 eighths ÷ 1 eighth, and that is 6. The result need not be a whole number. 1/2 ÷ 3/4 is 2 fourths ÷ 3 fourths, and that is 2/3. In the kitchen, two thirds of a 3/4 cup fill 1/2 cup.
+
+There is also a short way: turn over the second number and multiply. Why does it work? 4 quarters make 1, so dividing by 1/4 is the same as times 4. What about dividing by 2/3? Times 3 gives you the thirds. Then you make groups of 2 thirds, so there are half as many groups. Together that is times 3/2. So 4 ÷ 2/3 = 6.
+
+Only the number you divide by is turned over: 2/3 ÷ 3/4 = 2/3 × 4/3 = 8/9. You can check any answer by multiplying back. 3 ÷ 1/4 is 12, and 12 × 1/4 = 3.

@@ -23,7 +23,7 @@ status: validated
 In a parallel circuit, components are connected across the same two points, giving current multiple paths to follow. Each branch receives the full battery voltage. The total current from the battery splits among the branches, with more current flowing through lower-resistance paths. The total resistance is less than the smallest individual resistance: 1/R_total = 1/R₁ + 1/R₂ + .... If one branch breaks, the others continue working.
 
 ## How It's Best Learned
-Connect two light bulbs in parallel with a battery and observe that each shines at full brightness. Remove one bulb and see that the other stays lit. Measure the current in each branch and verify that the branch currents add up to the total current from the battery.
+Use only a new plain zinc-carbon AA or AAA battery, 1.5 volts, in a holder, never a button, lithium, rechargeable, 9 volt or car battery, and never an outlet. A grown-up is beside you, builds the circuit and puts the battery in last. Each branch has its own bulb: a branch without a bulb is a short circuit and gets hot enough to burn. With two small bulbs in holders side by side, observe that each shines about as bright as one alone. The grown-up unscrews one, and the other stays lit. Take the branch currents from a free online circuit simulator or a table and add them up: an ammeter put across the battery is a short circuit.
 
 ## Common Misconceptions
 - Total resistance in parallel is the sum of individual resistances. (This is the series rule. In parallel, 1/R_total = 1/R₁ + 1/R₂ + ..., making the total resistance less than any individual branch.)

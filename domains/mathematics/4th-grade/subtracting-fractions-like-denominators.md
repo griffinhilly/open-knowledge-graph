@@ -19,24 +19,36 @@ status: validated
 Subtracting fractions with the same denominator follows the same logic as adding them: the denominator names the unit, so subtract the numerators and keep the denominator. 5/8 - 2/8 = 3/8, just as 5 eighths minus 2 eighths equals 3 eighths. This extends to subtracting from mixed numbers when regrouping is not needed (2 3/4 - 1 1/4 = 1 2/4 = 1 1/2). Subtraction of fractions models real situations like "how much is left?" or "what is the difference?"
 
 ## How It's Best Learned
-Use fraction strips: start with a shaded amount and remove parts. Connect to the number line by showing the distance between two fractions. Practice word problems involving remaining portions or differences.
+You need a strip of paper, a pencil and paper to write on.
+
+1. Fold the strip in half three times and open it. You have 8 equal parts.
+2. Color 5 parts. That is 5/8. Cross out 2 of them, and 3 are left: 5/8 − 2/8 = 3/8.
+3. Look at the parts. They are still eighths, so the bottom number stays.
+4. The whole strip is 8/8. Take away 3/8 and 5/8 is left, so 1 − 3/8 = 5/8.
+5. Now find how far apart two fractions are. Mark 2/8 and 7/8 on a line and count the steps between them. There are 5, so the answer is 5/8.
+6. Try it with whole numbers: 2 3/4 − 1 1/4. Whole from whole is 1, and fourths from fourths is 2/4. That gives 1 2/4, which is 1 1/2.
+7. Check by adding back: 3/8 + 2/8 = 5/8.
+
+If you get stuck, say the parts as a word: 5 eighths take away 2 eighths.
 
 ## Common Misconceptions
-- Subtracting both numerators and denominators (computing 5/8 - 2/8 = 3/0 or 3/6).
-- Difficulty when subtraction from a mixed number requires regrouping (e.g., 3 1/4 - 1 3/4), which is typically addressed in 5th grade.
+- You may take bottom from bottom and write 5/8 − 2/8 = 3/0. The parts are still eighths, so it is 3/8.
+- You may not know what to do with 1 − 2/7. Write 1 as 7/7.
+- You may take away only the fractions and forget the wholes, or the other way round. Do both, and write one under the other.
+- You may see the word "more" and add. "How much more" asks how far apart two amounts are.
 
 ## Questions
 
 ```yaml
-- question: "A student computes 7/9 − 3/9 and gets 4/0. What error did they make?"
+- question: "Somebody works out 7/9 − 3/9 and gets 4/0. What went wrong?"
   type: multiple-choice
   options:
-    - "They subtracted the numerators incorrectly — it should be 10/0"
-    - "They subtracted the denominators when they should have kept the denominator as 9"
-    - "They should have found a common denominator before subtracting"
-    - "Fractions with the same denominator cannot be subtracted"
+    - "The top numbers were taken away wrongly; it is 5/0."
+    - "The bottom numbers were taken away from each other too."
+    - "The two fractions need a new bottom number first."
+    - "Ninths can be added, but nobody can ever take them away."
   answer: 1
-  explanation: "The denominator names the unit — 'ninths' — and units don't change when you remove some of them. 7 ninths minus 3 ninths = 4 ninths (7/9 − 3/9 = 4/9). The denominator stays 9 because the size of each piece is unchanged; you simply have fewer of them. Subtracting the denominators (9 − 9 = 0) produces the nonsensical 4/0, which is undefined. This is the most common error in fraction subtraction."
+  explanation: "7 ninths take away 3 ninths are 4 ninths, or 4/9. The bottom number names the kind of part, and it stays. Working out 9 − 9 = 0 has no meaning here."
 
 - question: "A student has 2 3/5 cups of flour and uses 1 1/5 cups. How much flour is left?"
   type: multiple-choice
@@ -53,24 +65,26 @@ Use fraction strips: start with a shaded amount and remove parts. Connect to the
   answer: true
   explanation: "Exactly right. The denominator (7) names the unit: 'sevenths.' When you remove 2 sevenths from 4 sevenths, you have 2 sevenths left. The unit name doesn't change — you're still dealing with sevenths. This is identical to saying '4 apples minus 2 apples equals 2 apples.' You'd never change the word 'apples' in that sentence, and you don't change 'sevenths' either."
 
-- question: "5/8 − 2/8 = 3/6 because you subtract both the numerators (5−2=3) and the denominators (8−2=6)."
+- question: "5/8 − 2/8 = 3/0, because you take top from top and bottom from bottom."
   type: true-false
   answer: false
-  explanation: "This is the classic fraction subtraction error. The correct answer is 3/8, not 3/6. The denominator 8 stays unchanged — you never subtract denominators when the fractions share the same denominator. Only the numerators are subtracted: 5 − 2 = 3, leaving 3/8. Subtracting the denominators changes the size of the pieces (from eighths to sixths), which is not what's happening mathematically."
+  explanation: "Only the top numbers are taken away. The parts stay eighths. 5 eighths take away 2 eighths are 3 eighths, or 3/8."
 
 - question: "When subtracting fractions with the same denominator, why do you only subtract the numerators and leave the denominator unchanged?"
   type: short-answer
-  answer: "The denominator names the unit (the size of each piece). When you subtract, you're removing some pieces of that size from a collection of pieces of that size — the unit doesn't change, only the count does. Subtracting the denominators would change the unit, which makes no sense: taking 2 eighths away from 5 eighths leaves 3 eighths, not 3 sixths."
+  answer: "The denominator names the unit (the size of each piece). When you subtract, you're removing some pieces of that size from a collection of pieces of that size — the unit doesn't change, only the count does. Subtracting the denominators would change the unit, which makes no sense: taking 2 eighths away from 5 eighths leaves 3 eighths, and the parts do not turn into another kind."
   explanation: "Think of it like subtracting 'apples.' 5 apples minus 2 apples = 3 apples — you never change the word 'apples.' Eighths work the same way. The denominator is not a quantity being operated on; it's a description of what kind of pieces you have. This insight carries forward into all fraction arithmetic."
 ```
 
 ## Explainer
 
-You already know how to add fractions with the same denominator — you add the numerators and keep the denominator unchanged, because the denominator names the unit and units don't change when you combine or remove them. Subtraction follows the same rule. If you have 5/8 and remove 2/8, you are removing 2 eighth-pieces from a collection of 5 eighth-pieces, leaving 3 eighth-pieces: 5/8 − 2/8 = 3/8.
+5 apples take away 2 apples are 3 apples. In the same way, 5 eighths take away 2 eighths are 3 eighths. We write 5/8 − 2/8 = 3/8. The bottom number names the kind of part, and that does not change. If you took bottom from bottom, you would get 3/0. Parts of size nothing make no sense.
 
-The key is thinking of the denominator as a unit name, not a number to operate on. "Eighths" is a unit, like "apples." If you have 5 apples and take away 2 apples, you have 3 apples — you never change the word "apples." Fractions work the same way: 5 eighths minus 2 eighths equals 3 eighths. The denominator stays 8 because the size of each piece has not changed; you just have fewer of them.
+You can also take parts from a whole. 1 can be written as 5/5, 8/8 or 12/12, so take the kind of part that you need. For 1 − 2/5, write 1 as 5/5. Then 3/5 is left. It works from 2 as well. 2 is 6/3, so 2 − 1/3 = 5/3, which is 1 2/3.
 
-This means the denominator is only unchanged when the two fractions share the same denominator — when they are measured in the same unit. You cannot directly subtract 5/8 − 1/3 using this rule because the pieces are different sizes. That problem requires converting to like denominators first, which comes later. For now, same-denominator subtraction is the clean, simple case, and mastering it builds the intuition you will need.
+With wholes and parts, do both. In 3 4/5 − 1 1/5 the wholes give 2 and the fifths give 3, so the answer is 2 3/5. This works if there are enough parts to take from. 3 1/4 − 1 3/4 needs one more idea, and that comes later.
 
-For **mixed numbers** like 2 3/4 − 1 1/4, handle the whole-number parts and fraction parts separately. Subtract the fractions: 3/4 − 1/4 = 2/4. Subtract the whole numbers: 2 − 1 = 1. The result is 1 2/4, which simplifies to 1 1/2. This works as long as the fraction you are subtracting is not larger than the fraction you are subtracting from — the regrouping case, where you need to borrow from the whole number, is a harder step addressed later.
+Taking away answers three questions: how much is left, how much more there is, and how far apart two amounts are. Say one jug holds 5/6 of a quart and another holds 1/6 of a quart. Nobody pours anything out, but you still take away to compare them. The first jug holds 4/6 of a quart more.
+
+Fractions with other parts, such as 5/8 − 1/3, must first be made alike. That comes later too. Whatever you work out, check it by adding back: 3/8 + 2/8 = 5/8. And if your answer is 4/8, that is right. So is 1/2, because both name the same amount.
 

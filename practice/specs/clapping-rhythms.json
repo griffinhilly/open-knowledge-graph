@@ -1,0 +1,477 @@
+{
+ "topic": "clapping-rhythms",
+ "understand": {
+  "signs": "ta fills one beat with one clap; ti-ti fills one beat with two quick, even claps; shh is one beat with no clap",
+  "same": "each box lasts just as long, whatever is in it",
+  "rest": "a silence is a part of the rhythm; it is as long as a clap would be",
+  "write": "what you clap can be written down so that somebody else can clap it",
+  "soft": "clear is better than loud; rhythm can be tapped on knees, felt or watched, so you need not hear it",
+  "names": "ta and ti-ti are helpers from one way of teaching; other teachers say other words"
+ },
+ "can": {
+  "count": {
+   "claim": "recognize",
+   "does": "knows how many claps a chart asks for"
+  },
+  "compare": {
+   "claim": "recognize",
+   "does": "finds the beat in which clapping and chart differ"
+  },
+  "write": {
+   "claim": "produce",
+   "does": "writes a rhythm that another person can clap"
+  },
+  "two": {
+   "claim": "produce",
+   "does": "keeps an own chart beside another one"
+  },
+  "silence": {
+   "claim": "explain",
+   "does": "shows that a silence has a length"
+  }
+ },
+ "errors": {
+  "counts-ti-ti-once": {
+   "looks": "counts ti-ti as one clap",
+   "suggests": "may count boxes and not claps",
+   "next": "say it slowly and clap: ti, ti"
+  },
+  "claps-the-silence": {
+   "looks": "counts shh as a clap",
+   "suggests": "the box looks like the others",
+   "next": "open your hands on shh, so that they cannot clap"
+  },
+  "loses-count": {
+   "looks": "is off by one or two",
+   "suggests": "may have lost the place",
+   "next": "point to each box while you count"
+  },
+  "names-the-neighbor": {
+   "looks": "names the beat beside it",
+   "suggests": "may have started to count too late",
+   "next": "put one finger on each box"
+  },
+  "misses-the-change": {
+   "looks": "says that all is as written",
+   "suggests": "the claps can sound alike when one goes fast",
+   "next": "go box by box: how many claps here?"
+  },
+  "sees-one-that-is-not-there": {
+   "looks": "finds a mistake where there is none",
+   "suggests": "may expect one each time",
+   "next": "say the box, then what was clapped, one by one"
+  }
+ },
+ "tasks": [
+  {
+   "id": "how-many-claps",
+   "can": "count",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "askAbout",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "claps",
+    "items": [
+     {
+      "id": "c1",
+      "show": "ta, ta, ti-ti, ta",
+      "a": "five",
+      "no": {
+       "four": "counts-ti-ti-once",
+       "three": "loses-count"
+      }
+     },
+     {
+      "id": "c2",
+      "show": "ta, shh, ta, ta",
+      "a": "three",
+      "no": {
+       "four": "claps-the-silence",
+       "five": "loses-count"
+      }
+     },
+     {
+      "id": "c3",
+      "show": "ti-ti, ta, shh, ta",
+      "a": "four",
+      "no": {
+       "three": "counts-ti-ti-once",
+       "five": "claps-the-silence"
+      }
+     },
+     {
+      "id": "c4",
+      "show": "ti-ti, ti-ti, ta, ta",
+      "a": "six",
+      "no": {
+       "four": "counts-ti-ti-once",
+       "three": "loses-count"
+      }
+     },
+     {
+      "id": "c5",
+      "show": "shh, ta, shh, ta",
+      "a": "two",
+      "no": {
+       "four": "claps-the-silence",
+       "three": "loses-count"
+      }
+     },
+     {
+      "id": "c6",
+      "show": "ti-ti, shh, ti-ti, ta",
+      "a": "five",
+      "no": {
+       "three": "counts-ti-ti-once",
+       "six": "claps-the-silence"
+      }
+     },
+     {
+      "id": "c7",
+      "show": "ti-ti, ti-ti, ti-ti, ta",
+      "a": "seven",
+      "no": {
+       "four": "counts-ti-ti-once",
+       "six": "loses-count"
+      }
+     },
+     {
+      "id": "c8",
+      "show": "ta, shh, ta, shh",
+      "a": "two",
+      "no": {
+       "four": "claps-the-silence",
+       "five": "loses-count"
+      }
+     },
+     {
+      "id": "c9",
+      "show": "ti-ti, ti-ti, ti-ti, shh",
+      "a": "six",
+      "no": {
+       "three": "counts-ti-ti-once",
+       "seven": "claps-the-silence"
+      }
+     },
+     {
+      "id": "c10",
+      "show": "ta, ti-ti, ti-ti, ti-ti, ta",
+      "a": "eight",
+      "no": {
+       "five": "counts-ti-ti-once",
+       "seven": "loses-count"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "where-is-it-different",
+   "can": "compare",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "differ",
+    "items": [
+     {
+      "id": "d1",
+      "show": "CHART: ta, ti-ti, ta, shh. CLAPPED: once, once, once, not at all.",
+      "a": "on beat two",
+      "no": {
+       "on beat three": "names-the-neighbor",
+       "on none": "misses-the-change"
+      }
+     },
+     {
+      "id": "d2",
+      "show": "CHART: ta, shh, ta, ta. CLAPPED: once, not at all, once, once.",
+      "a": "on none",
+      "no": {
+       "on beat two": "sees-one-that-is-not-there",
+       "on beat four": "sees-one-that-is-not-there"
+      }
+     },
+     {
+      "id": "d3",
+      "show": "CHART: ti-ti, ta, shh, ta. CLAPPED: twice, once, once, once.",
+      "a": "on beat three",
+      "no": {
+       "on beat four": "names-the-neighbor",
+       "on none": "misses-the-change"
+      }
+     },
+     {
+      "id": "d4",
+      "show": "CHART: ta, ta, ti-ti, ti-ti. CLAPPED: once, once, twice, once.",
+      "a": "on beat four",
+      "no": {
+       "on beat three": "names-the-neighbor",
+       "on none": "misses-the-change"
+      }
+     },
+     {
+      "id": "d5",
+      "show": "CHART: ta, ti-ti, shh, ta. CLAPPED: twice, twice, not at all, once.",
+      "a": "on beat one",
+      "no": {
+       "on beat two": "names-the-neighbor",
+       "on none": "misses-the-change"
+      }
+     },
+     {
+      "id": "d6",
+      "show": "CHART: ti-ti, shh, ti-ti, ta. CLAPPED: twice, not at all, twice, once.",
+      "a": "on none",
+      "no": {
+       "on beat two": "sees-one-that-is-not-there",
+       "on beat three": "sees-one-that-is-not-there"
+      }
+     },
+     {
+      "id": "d7",
+      "show": "CHART: ta, ta, ta, shh. CLAPPED: once, once, once, once.",
+      "a": "on beat four",
+      "no": {
+       "on beat three": "names-the-neighbor",
+       "on none": "misses-the-change"
+      }
+     },
+     {
+      "id": "d8",
+      "show": "CHART: shh, ta, ti-ti, ta. CLAPPED: not at all, twice, twice, once.",
+      "a": "on beat two",
+      "no": {
+       "on beat one": "sees-one-that-is-not-there",
+       "on none": "misses-the-change"
+      }
+     },
+     {
+      "id": "d9",
+      "show": "CHART: ti-ti, ti-ti, ta, ta. CLAPPED: twice, twice, twice, once.",
+      "a": "on beat three",
+      "no": {
+       "on beat two": "names-the-neighbor",
+       "on none": "misses-the-change"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-chart-for-you",
+   "can": "write",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "boxes": [
+      "four boxes",
+      "six boxes",
+      "eight boxes in two rows"
+     ],
+     "rule": [
+      "at least one silence",
+      "a silence at the very start",
+      "two ti-ti side by side",
+      "a start and an end that are the same"
+     ]
+    }
+   },
+   "materials": "paper and pencil",
+   "setup": "child draws {boxes} and writes ta, ti-ti or shh into each; there must be {rule}",
+   "ask": "first tap an even, slow beat together | you clap what child wrote; child follows with a finger and says if it was right | swap: you write, child claps | then listen: you clap four boxes with no paper, child writes them down | compare: was it the writing or the clapping that went wrong? | ask: what makes a chart hard?",
+   "watch": [
+    {
+     "see": "notices two claps in one beat and writes ti-ti",
+     "means": "may link sound and sign",
+     "next": "try four boxes with two silences"
+    },
+    {
+     "see": "makes ti-ti as slow as two ta",
+     "means": "the box gets twice as long",
+     "next": "one taps the beat on the table, evenly, while the other says it"
+    },
+    {
+     "see": "jumps over shh",
+     "means": "a silence is easy to hurry",
+     "next": "open the hands on shh"
+    },
+    {
+     "see": "would rather tap than clap",
+     "means": "any clear sound or move will do",
+     "next": "knees, fingertips, a nod"
+    }
+   ],
+   "safety": "tap and clap softly, not close to an ear"
+  },
+  {
+   "id": "two-charts-at-once",
+   "can": "two",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "mine": "ta, ta, ta, ta",
+      "yours": "ti-ti, ta, shh, ta",
+      "both": "both clap on beats one, two and four; on beat three only the grown-up"
+     },
+     {
+      "mine": "ta, shh, ta, shh",
+      "yours": "shh, ta, shh, ta",
+      "both": "never at the same time; together it sounds like ta, ta, ta, ta"
+     },
+     {
+      "mine": "ti-ti, ti-ti, ta, shh",
+      "yours": "ta, shh, ti-ti, ta",
+      "both": "on beats one and three the first claps meet; on beat two only the first chart claps, on beat four only the second"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write down the grown-up’s chart: {mine} | and child’s: {yours}",
+   "ask": "bet: on which beats will we both clap? | each practices alone, on a slow tap | both together, round and round; one claps, the other taps the table, so that you can tell them apart | check: {both} | swap charts | ask: what helps you to stay with your own? | then child writes a second chart that fits well with the first one, and says why",
+   "watch": [
+    {
+     "see": "stays with the own chart",
+     "means": "may feel the beat under both",
+     "next": "go a little slower or a little faster"
+    },
+    {
+     "see": "slides into the other one",
+     "means": "very common",
+     "next": "sit back to back, or say your own words softly"
+    },
+    {
+     "see": "gets lost and stops",
+     "means": "happens to everybody",
+     "next": "do not go back; wait and come in again on one"
+    },
+    {
+     "see": "the bet was wrong",
+     "means": "reading two rows at once is hard",
+     "next": "write the charts one below the other, box under box"
+    }
+   ],
+   "safety": "tap and clap softly, not close to an ear"
+  },
+  {
+   "id": "how-long-is-nothing",
+   "can": "silence",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "chart": [
+      "ta, ta, ta, shh",
+      "ta, shh, ta, shh",
+      "ti-ti, ta, shh, shh",
+      "shh, ta, shh, ta"
+     ],
+     "fill": [
+      "open your hands",
+      "nod",
+      "lift one finger",
+      "breathe in"
+     ]
+    }
+   },
+   "materials": "none",
+   "setup": "the chart: {chart}",
+   "ask": "clap it round and round, four times | on each shh: {fill}, just for one beat | now one of you shuts the eyes and claps, the other watches: does the silence keep its length? | then leave the silence out and close up the gap | ask: what has happened to the rhythm? | child says to somebody who is not there: what is shh good for, if you cannot hear it?",
+   "watch": [
+    {
+     "see": "says that without the silence the pattern gets shorter or changes",
+     "means": "may see that nothing is also counted",
+     "next": "write a chart with more silence than claps"
+    },
+    {
+     "see": "hurries through it",
+     "means": "nothing to do feels long",
+     "next": "make the move on shh bigger"
+    },
+    {
+     "see": "fills it with a clap",
+     "means": "hands go on by themselves",
+     "next": "put the hands on the knees for shh"
+    },
+    {
+     "see": "thinks that shh means clapping softly",
+     "means": "the word says so",
+     "next": "say: no clap at all; the beat goes on"
+    }
+   ],
+   "safety": "tap and clap softly, not close to an ear"
+  }
+ ],
+ "left_out": {
+  "clapping along on the screen": "the screen cannot listen or see",
+  "which clapper is best": "no contest",
+  "names and chains of words": "beat-vs-rhythm covers them",
+  "note values with their names": "a later topic"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Kod%C3%A1ly_method",
+  "https://en.wikipedia.org/wiki/Rhythm",
+  "https://en.wikipedia.org/wiki/Evelyn_Glennie"
+ ],
+ "lines": {
+  "claps.c1": "ta is one clap, ti-ti is two quick ones, shh is none: how many claps are there?",
+  "claps.c1.why": "ta is one clap, ti-ti is two, and shh has none: 1 + 1 + 2 + 1 = 5",
+  "claps.c2": "ta is one clap, ti-ti is two quick ones, shh is none: how many claps are there?",
+  "claps.c2.why": "ta is one clap, ti-ti is two, and shh has none: 1 + 0 + 1 + 1 = 3",
+  "claps.c3": "ta is one clap, ti-ti is two quick ones, shh is none: how many claps are there?",
+  "claps.c3.why": "ta is one clap, ti-ti is two, and shh has none: 2 + 1 + 0 + 1 = 4",
+  "claps.c4": "ta is one clap, ti-ti is two quick ones, shh is none: how many claps are there?",
+  "claps.c4.why": "ta is one clap, ti-ti is two, and shh has none: 2 + 2 + 1 + 1 = 6",
+  "claps.c5": "ta is one clap, ti-ti is two quick ones, shh is none: how many claps are there?",
+  "claps.c5.why": "ta is one clap, ti-ti is two, and shh has none: 0 + 1 + 0 + 1 = 2",
+  "claps.c6": "ta is one clap, ti-ti is two quick ones, shh is none: how many claps are there?",
+  "claps.c6.why": "ta is one clap, ti-ti is two, and shh has none: 2 + 0 + 2 + 1 = 5",
+  "claps.c7": "ta is one clap, ti-ti is two quick ones, shh is none: how many claps are there?",
+  "claps.c7.why": "ta is one clap, ti-ti is two, and shh has none: 2 + 2 + 2 + 1 = 7",
+  "claps.c8": "ta is one clap, ti-ti is two quick ones, shh is none: how many claps are there?",
+  "claps.c8.why": "ta is one clap, ti-ti is two, and shh has none: 1 + 0 + 1 + 0 = 2",
+  "claps.c9": "ta is one clap, ti-ti is two quick ones, shh is none: how many claps are there?",
+  "claps.c9.why": "ta is one clap, ti-ti is two, and shh has none: 2 + 2 + 2 + 0 = 6",
+  "claps.c10": "ta is one clap, ti-ti is two quick ones, shh is none: how many claps are there?",
+  "claps.c10.why": "ta is one clap, ti-ti is two, and shh has none: 1 + 2 + 2 + 2 + 1 = 8",
+  "differ.d1": "somebody clapped the chart: on which beat was it not as written?",
+  "differ.d1.why": "ti-ti asks for two claps, and there was one",
+  "differ.d2": "somebody clapped the chart: on which beat was it not as written?",
+  "differ.d2.why": "on shh the hands stay still; this is just as written",
+  "differ.d3": "somebody clapped the chart: on which beat was it not as written?",
+  "differ.d3.why": "shh asks for no clap",
+  "differ.d4": "somebody clapped the chart: on which beat was it not as written?",
+  "differ.d4.why": "the second ti-ti lost a clap",
+  "differ.d5": "somebody clapped the chart: on which beat was it not as written?",
+  "differ.d5.why": "ta asks for one clap, and there were two",
+  "differ.d6": "somebody clapped the chart: on which beat was it not as written?",
+  "differ.d6.why": "each box was clapped as it is written",
+  "differ.d7": "somebody clapped the chart: on which beat was it not as written?",
+  "differ.d7.why": "the last beat is a silence",
+  "differ.d8": "somebody clapped the chart: on which beat was it not as written?",
+  "differ.d8.why": "a chart may begin with a silence; the ta after it got two claps",
+  "differ.d9": "somebody clapped the chart: on which beat was it not as written?",
+  "differ.d9.why": "the quick claps went on for one beat too long"
+ }
+}

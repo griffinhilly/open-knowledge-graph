@@ -20,15 +20,29 @@ status: draft
 # Allegro and Adagio: Tempo Words
 
 ## Core Idea
-Musicians use Italian words to describe tempo. Allegro means fast and lively, adagio means slow and gentle, moderato means a medium speed, and presto means very fast. These words appear at the beginning of a piece of music to tell performers how fast to play.
+Many musicians use Italian words for the tempo. From slow to fast they are **adagio** (slow), **andante** (at a walking pace), **moderato** (medium), **allegro** (fast and lively) and **presto** (very fast). They stand at the beginning, and again where the speed changes. They give a rough speed, not an exact one.
 
 ## How It's Best Learned
-Make flashcards with tempo words and their meanings. Listen to pieces labeled allegro, adagio, moderato, and presto, and match the music to the word. Play a game where children move at the speed of the tempo word called out.
+1. Let two fingers walk over the table at an easy pace. That is andante.
+2. Let them go slowly, with time for each step: adagio.
+3. Quick and lively is allegro. Very fast is presto.
+4. In the middle, neither fast nor slow, is moderato.
+5. Write the five words on slips and lay them from slow to fast.
+6. Hum one tune in each tempo and let somebody guess the word.
+7. Whisper something in presto. Fast need not be loud.
+8. Then learn three words for changes: accelerando is faster bit by bit, ritardando is slower bit by bit and a tempo is back to the old speed.
+
+Sing, do not shout. Nothing loud close to an ear. Play music at a volume you can talk over.
+
+If you mix up two words, think of adagio as "take your time" and allegro as "get going." Somebody else's allegro may be a bit faster than yours, and that is fine.
 
 ## Common Misconceptions
-- Thinking tempo words are exact speeds; they are approximate ranges, and different performers may interpret them slightly differently.
-- Believing you must memorize many Italian words to play music; just a handful cover most situations.
-- Confusing allegro (fast) with allegretto (moderately fast); the suffix "-etto" makes it slightly slower.
+- You may think allegro is an exact speed. It is a rough one, and a number of beats in a minute is exact.
+- You may think allegro means loud. It says nothing about that, and the word for loud is forte.
+- You may think allegro means happy. In everyday Italian it means cheerful. In music it means fast, and the piece can be angry or sad.
+- You may think adagio means soft or sad. It means slow.
+- You may think ritardando is a slow speed. It is a change, slower bit by bit.
+- You may think you need all of the words. A handful is enough for a start.
 
 ## Questions
 
@@ -46,33 +60,33 @@ Make flashcards with tempo words and their meanings. Listen to pieces labeled al
 - question: Adagio is a faster tempo than allegro.
   type: true-false
   answer: false
-  explanation: No, adagio is much slower. Adagio means slowly and calmly. Allegro is fast and lively by comparison.
+  explanation: No, adagio is much slower. Adagio means slow, with time for each note. Allegro is fast and lively by comparison.
 
-- question: When a musician sees 'allegro' written in their music, what should they do?
+- question: "Above the notes it says allegro, and below them p for piano. How do you play?"
   type: multiple-choice
   options:
-  - Play softly
-  - Play with expression
-  - Play at a fast, lively tempo
-  - Play one note at a time
-  answer: 2
-  explanation: Allegro tells the musician to play fast and lively, with energy and forward motion.
+    - "fast and soft"
+    - "fast and as loud as you can"
+    - "slowly and softly, so that nobody wakes up"
+    - "on the piano"
+  answer: 0
+  explanation: "Allegro tells the speed, and p tells the loudness. Here piano means soft and not the instrument."
 
-- question: The words allegro and adagio are English words that musicians use everywhere.
+- question: "Two good players may play the same allegro at slightly different speeds."
   type: true-false
-  answer: false
-  explanation: They're actually Italian words, but musicians all over the world use them because of music's international history.
+  answer: true
+  explanation: "The word gives a rough speed. An exact one needs a number, such as 132 beats in a minute."
 
-- question: Give an example of when you might use allegro tempo and when you might use adagio tempo.
+- question: "Choose one thing that you do each day and give it a tempo word. Say why."
   type: short-answer
-  answer: Allegro for a fast, happy dance; adagio for a slow, peaceful lullaby or sad song.
-  explanation: A good answer shows understanding that allegro is for lively, energetic music and adagio is for slow, calm music.
+  answer: "For example, brushing my teeth is moderato, neither fast nor slow. Looking for my shoe is accelerando, because I get faster and faster."
+  explanation: "A good answer uses the word for a speed or for a change of speed, and gives a reason."
 ```
 
 ## Explainer
 
-**Allegro** and **adagio** are Italian words that musicians use to describe tempo. Allegro means fast and lively—it's the tempo you use for upbeat, energetic music. Adagio means slowly and calmly—it's the tempo for peaceful, gentle, or thoughtful music. These words are part of music's international language. Musicians all over the world, no matter what language they speak, use these Italian terms because music is shared across cultures and has been for centuries.
+**Allegro** means fast and lively, and **adagio** means slow, with time for each note. Both are Italian. Italian words for music spread through many countries long ago. Some composers write in their own language, such as German or English, and a lot of music has no tempo word at all. Between the two are **andante**, at a walking pace, and **moderato**, medium. Faster than allegro is **presto**.
 
-Musicians write these tempo words at the beginning of pieces or at spots where the tempo changes. When you see 'allegro' in written music, it's like a message telling you to play with energy and forward motion—make it bouncy and lively! When you see 'adagio,' it's telling you to slow down and savor each note—let the music breathe and flow gently. These words help musicians communicate about how music should sound without having to use words in different languages.
+Tempo words stand at the beginning, and again where the speed changes. Some words tell of a change: **accelerando** is faster bit by bit, **ritardando** (often written rit.) is slower bit by bit and **a tempo** is back to the old speed. You may also meet **prestissimo**, as fast as can be, **ma non troppo**, but not too much, and **tempo di marcia**, at the speed of a march. They say nothing about loud or soft, so you can play an allegro softly. The speed is rough. If a composer wants it exact, there is a number of beats in a minute.
 
-When you're learning to play music or sing, paying attention to tempo markings like allegro and adagio helps you understand the composer's intention. A piece marked allegro should sound excited and moving, while one marked adagio should sound flowing and peaceful. Some pieces change tempo during them—they might start slow (adagio) and then speed up to allegro. Learning these Italian words opens doors to understanding music from composers and musicians all around the world, and it connects you to a long history of musicians sharing their art!
+In everyday Italian, allegro means cheerful. In music it became a word for fast, and a piece marked allegro can sound angry, scary or happy. An adagio can be calm, sad or very strong. Some pieces begin adagio and go on allegro, so listen for the place. Try it: hum one tune in adagio and in allegro. What changes for you?

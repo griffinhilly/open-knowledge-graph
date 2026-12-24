@@ -30,56 +30,68 @@ status: draft
 Simple rhythm patterns are short sequences of long and short sounds that repeat. Patterns like "long-short-short, long-short-short" or "short-short-long, short-short-long" form the building blocks of musical rhythm. Learning to recognize, perform, and create these patterns is essential for making music.
 
 ## How It's Best Learned
-Read simple rhythm patterns from cards using icons or rhythm syllables and clap them. Create patterns by arranging cards in different orders. Play pattern-building games where each child adds one more beat to an existing pattern.
+1. Say "long short short." Hum the long one over two taps and each short one over one tap.
+2. Say it three times with no stop in between.
+3. Write it down. Draw a ring around the shortest piece that comes again.
+4. Put a silence in: long short shh. The silence takes one tap.
+5. Write long, short and shh on three slips. Change the order and say each new order three times.
+6. Keep the one that you like. Do it on a table, then with your voice. It is still the same pattern.
+7. Let somebody hide one sound, and find out what is missing.
+
+Tap and clap softly, not close to an ear.
+
+If you are stuck, look at the same place in the round before. If you get faster, walk to it. Clear the floor, wear shoes or go barefoot, not in socks, and step softly. If you are lost, stop and begin with the first sound.
 
 ## Common Misconceptions
-- Thinking rhythm patterns must be complex to be musical; the simplest patterns appear in music worldwide.
-- Believing you create rhythms by randomly mixing long and short sounds; effective patterns have an intentional structure.
-- Assuming a pattern must be long; even a two-beat pattern is a valid and useful musical idea.
+- You may think the piece ends when the first sound comes back. Check that your piece gives the whole row. Long long short starts again after three, not after one.
+- You may think silence is nothing. It is a part of the piece and has a length.
+- You may think a pattern must be long. Two sounds are enough.
+- You may think it is another pattern on another instrument. It sounds different, and the pattern is the same.
+- You may think each song has its own. Many songs share one.
 
 ## Questions
 
 ```yaml
-- question: What is a rhythm pattern?
+- question: "You hear long short short long short short long short short. Which is the shortest piece that repeats?"
   type: multiple-choice
   options:
-  - A way to decorate a song
-  - A repeating combination of long and short sounds
-  - The speed of the music
-  - A musical instrument
+    - "long short"
+    - "long short short"
+    - "long short short long"
+    - "short short"
   answer: 1
-  explanation: A rhythm pattern is a combination of long and short sounds that repeats and creates the structure of a song.
+  explanation: "Long short short, three times, gives the whole row. Long short alone would give long short long short."
 
-- question: All songs use the same rhythm pattern.
+- question: "Two different songs can have the same rhythm pattern."
   type: true-false
-  answer: false
-  explanation: Every song has its own unique rhythm patterns that make it sound the way it does. This is why different songs feel so different.
+  answer: true
+  explanation: "The tune and the words make them different. Many dances and marches share a pattern."
 
-- question: If you learn to clap one simple rhythm pattern, you could then play it on different instruments.
+- question: "You clap a pattern and then hum it on one note. What stays the same?"
   type: multiple-choice
   options:
-  - True, the pattern stays the same no matter what makes the sound
-  - False, each instrument needs a different pattern
-  - True, but only on drums
-  - False, you can only clap patterns
+    - "Which sounds are long and which are short."
+    - "Everything; nobody could tell the two apart at all."
+    - "Nothing; now it is another pattern."
+    - "Only how loud it is."
   answer: 0
-  explanation: Absolutely! Once you understand a rhythm pattern, you can play it on any instrument. The pattern is about timing, not about what makes the sound.
+  explanation: "The sound is a new one, but long and short come in the same order."
 
-- question: Rhythm patterns in music are random and never repeat.
+- question: "If you know the piece that repeats, you can say what comes next."
   type: true-false
-  answer: false
-  explanation: Rhythm patterns repeat throughout a song. This repetition is what makes songs have structure and makes them easier to learn and remember.
+  answer: true
+  explanation: "After long short short, long short comes short. In music a player may change it on purpose, and that is a surprise."
 
-- question: Give an example of a simple rhythm pattern you can clap, using short sounds and longer sounds.
+- question: "Make a pattern out of long, short and silence. Write it so that one can see the piece that repeats."
   type: short-answer
-  answer: Quick-quick-slow or short-short-short-long, making sure the pattern repeats.
-  explanation: A good answer shows a pattern with at least two different sound lengths that could repeat. Examples like clap-clap-rest, fast-fast-slow, or one-two-three-FOUR all work.
+  answer: "For example, long short shh, long short shh. The piece is long short shh."
+  explanation: "A good answer shows the same piece at least twice. It needs two different things, such as long and short, or a sound and a silence."
 ```
 
 ## Explainer
 
 A **rhythm pattern** is a repeating combination of long and short sounds that forms the basic structure of music. Think of it like a pattern in a piece of fabric—it repeats over and over, making something recognizable and interesting. In music, rhythm patterns are made of sounds (long, short, rests) arranged in a way that repeats throughout a song. When you know the pattern, you can predict what comes next!
 
-Simple rhythm patterns are perfect for learning because they use just a few different note lengths. You might have a pattern like short-short-long or long-short-short-short. When you clap or play this pattern over and over, your brain starts to feel it naturally. It's like learning a chant—once you know it, you can keep going without thinking too hard. Different songs have different patterns, which is part of what makes each song unique and recognizable.
+A pattern can be very short, such as long short, or short short long. To find it, look for the shortest piece that gives the whole row when you put it side by side. In long long short long long short, the piece is long long short, not long. A silence can be in it: long shh, long shh. When you know the piece, you know what comes next.
 
-The wonderful thing about rhythm patterns is that they're the same no matter what makes the sound. Once you can clap a pattern, you can play it on a drum, a xylophone, a piano, or any other instrument. This means that learning rhythm patterns on one instrument helps you learn all instruments! Patterns also help you remember songs better and make it easier to play music with friends because everyone can follow the same rhythmic structure.
+You can clap a pattern, drum it, hum it or play it on a piano. It stays the same pattern. How to hold and play each instrument you still have to learn. Two songs can share a pattern, and tune, words and speed make them different. If all know the pattern, they can play together.

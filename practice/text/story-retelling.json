@@ -1,0 +1,182 @@
+{
+  "title": "Retelling a story",
+  "intro": "Your child is learning to tell a story again in their own words, so that somebody who was not there can follow it.",
+  "errors": {
+    "wants-the-same-words": {
+      "means": "Your child may think that retelling is saying it by heart.",
+      "next": "Ask, \"Who did it, why, and how did it end? Is that still so?\""
+    },
+    "misses-the-change": {
+      "means": "The words sound alike, so it may seem the same to your child.",
+      "next": "Tell both with your fingers and ask, \"Who did what?\""
+    },
+    "names-another-change": {
+      "means": "Your child may be guessing which kind of change it is.",
+      "next": "Ask, \"Is it the same person? The same order? Is there something new?\""
+    },
+    "turns-it-around": {
+      "means": "Both words tie a cause to an event, so your child may swap them.",
+      "next": "Ask, \"Which of the two came first?\""
+    },
+    "misses-the-surprise": {
+      "means": "Your child may be reading the two parts one by one.",
+      "next": "Ask, \"Is that what you would expect?\""
+    },
+    "expects-a-surprise": {
+      "means": "\"But\" is a common word between two parts, or this is a guess.",
+      "next": "Ask, \"Is the second part a surprise, or just what you would expect?\""
+    }
+  },
+  "tasks": {
+    "is-it-still-the-same-story": {
+      "title": "Is it the same story?",
+      "about": "This checks whether your child can tell what a retelling has changed."
+    },
+    "so-because-or-but": {
+      "title": "So, because or but?",
+      "about": "This checks whether your child can choose the word that links two parts of a story."
+    },
+    "five-fingers": {
+      "title": "Five fingers",
+      "materials": "No materials. A sheet with an outline of a hand if you like.",
+      "setup": "Read or tell this once, slowly: {story}",
+      "say": "Your child retells it to somebody who has not heard it, or to you with your eyes shut. Say nothing until the end. Then one finger for each: \"Who? Where? What did they want? What went wrong? How did it end?\" Here: {key}. Ask about a finger left out, \"What about this one?\" Your child tells it again. Ask, \"What made one thing lead to the next?\"",
+      "watch": [
+        {
+          "see": "Uses own words, and a stranger could follow.",
+          "means": "Your child may be holding the whole story.",
+          "next": "Let your child tell it to somebody on the phone."
+        },
+        {
+          "see": "Says \"and then, and then.\"",
+          "means": "Your child has the events, not yet the reasons.",
+          "next": "At one place ask, \"Why did that happen?\""
+        },
+        {
+          "see": "Tells a small thing differently from the text.",
+          "means": "This is usual in a retelling.",
+          "next": "Leave it, unless the story breaks."
+        },
+        {
+          "see": "Stops after the start.",
+          "means": "Your child may have lost the thread, or be shy.",
+          "next": "Say how it went on for a few words and let your child continue, or take turns, one sentence each."
+        }
+      ],
+      "values": {
+        "the lamplighter; a street at night; to light the lamps; wet matches; the people put lamps in their windows": "the lamplighter; a street at night; to light the lamps; wet matches; the people put lamps in their windows",
+        "two brothers and a tailor; a cold place; to go out both; one coat and no money; the coat gets wider": "two brothers and a tailor; a cold place; both wanted to go out; one coat and no money; the coat gets wider",
+        "a driver and the owner; a bus at the last stop; to play, and to find the owner; nobody comes and it sounds awful; the owner gives it to the driver": "a driver and the owner; a bus at the last stop; to play, and to find the owner; nobody comes and it sounds awful; the owner gives the trumpet to the driver"
+      }
+    },
+    "somebody-else-tells-it": {
+      "title": "Somebody else tells it",
+      "materials": "No materials.",
+      "setup": "Read this: {story}",
+      "say": "Your child retells it as {who}, starting with \"I.\" Ask first, \"What does this one know, and what not? {think}\" After it ask, \"What stayed the same? What sounds different now? Is somebody nicer or worse in this one?\" Then you tell it as another one in the story.",
+      "watch": [
+        {
+          "see": "Tells only what this one can know.",
+          "means": "Your child may see through somebody else's eyes.",
+          "next": "Try it with a chapter of a book."
+        },
+        {
+          "see": "Says \"I\" but tells what only others saw.",
+          "means": "The two are hard to keep apart.",
+          "next": "Ask, \"How do you know that?\""
+        },
+        {
+          "see": "Changes what happens.",
+          "means": "Then it is a new story, which can be good, too.",
+          "next": "Ask, \"Which parts would the others also agree on?\""
+        },
+        {
+          "see": "Plays it with voice and body.",
+          "means": "This is one more way to tell.",
+          "next": "Enjoy it."
+        }
+      ],
+      "values": {
+        "what did he smell? did he think that it was stealing?": "What did the dog smell? Did the dog think that it was stealing?",
+        "did they know where she was? were they worried?": "Did the cousins know where the girl was? Were they worried?",
+        "who is it? why do they not show themselves?": "Who is it? Why do they not show themselves?"
+      }
+    },
+    "from-mouth-to-mouth": {
+      "title": "From mouth to mouth",
+      "materials": "No materials. A phone if somebody lives elsewhere.",
+      "setup": "Read this aloud to your child once: {story}",
+      "say": "Your child tells it to a second person who has not heard it. That person tells it to a third, or back to you. Listen without helping. Read the story again and compare: {facts}. Ask, \"What got lost, changed or came in new? Which part did everybody keep, and why?\" Say, \"Old tales were passed on like this. So there are many versions of one tale.\"",
+      "watch": [
+        {
+          "see": "Finds that strange parts stayed and names or numbers were lost.",
+          "means": "Your child may see what the mind holds on to.",
+          "next": "Ask, \"How could you help a listener keep the number?\""
+        },
+        {
+          "see": "Blames the one who forgot.",
+          "means": "Everybody loses something.",
+          "next": "Show what you lost yourself."
+        },
+        {
+          "see": "Finds the new version funnier.",
+          "means": "This happens, and so stories grow.",
+          "next": "Write both down."
+        },
+        {
+          "see": "Only two of you are there.",
+          "means": "This also works.",
+          "next": "Wait a day, then your child tells it back to you."
+        }
+      ]
+    }
+  },
+  "lines": {
+    "same.map": "Read the story and the retelling. What about the retelling? Tap one. Then tap the check mark.",
+    "same.map.why": "The goat, the map, the lost girls and the boy are all there, in the right order.",
+    "same.ducks": "Read the story and the retelling. What about the retelling? Tap one. Then tap the check mark.",
+    "same.ducks.why": "In the story the fall is the reason. In the retelling it is the other way around.",
+    "same.cake": "Read the story and the retelling. What about the retelling? Tap one. Then tap the check mark.",
+    "same.cake.why": "Rosa and her uncle have changed places.",
+    "same.bell": "Read the story and the retelling. What about the retelling? Tap one. Then tap the check mark.",
+    "same.bell.why": "Nobody in the story spoke of a fire. The boy only wanted to hear the bell.",
+    "same.key": "Read the story and the retelling. What about the retelling? Tap one. Then tap the check mark.",
+    "same.key.why": "The listener will ask, \"And where was it?\"",
+    "same.snail": "Read the story and the retelling. What about the retelling? Tap one. Then tap the check mark.",
+    "same.snail.why": "\"Late\" is told as \"when the snail got there.\" All else is as in the story.",
+    "same.hat": "Read the story and the retelling. What about the retelling? Tap one. Then tap the check mark.",
+    "same.hat.why": "In the story the wind took the hat. Now the sister gets the blame.",
+    "same.door": "Read the story and the retelling. What about the retelling? Tap one. Then tap the check mark.",
+    "same.door.why": "What was behind the door is what we want to know.",
+    "same.king": "Read the story and the retelling. What about the retelling? Tap one. Then tap the check mark.",
+    "same.king.why": "The story gives the reason last, and the retelling gives it first. The reason is the same.",
+    "same.boat": "Read the story and the retelling. What about the retelling? Tap one. Then tap the check mark.",
+    "same.boat.why": "The boat sank because it was too full, not because the people swam.",
+    "same.bird": "Read the story and the retelling. What about the retelling? Tap one. Then tap the check mark.",
+    "same.bird.why": "The thanks are a nice idea, but they are not in the story.",
+    "link.b1": "Which word joins the two parts? We left the commas out. Tap one. Then tap the check mark.",
+    "link.b1.why": "The broken bridge comes first. That nobody can cross is what came of it.",
+    "link.b2": "Which word joins the two parts? We left the commas out. Tap one. Then tap the check mark.",
+    "link.b2.why": "The second part gives the reason.",
+    "link.b3": "Which word joins the two parts? We left the commas out. Tap one. Then tap the check mark.",
+    "link.b3.why": "In a tiny boat you do not expect nine people.",
+    "link.n1": "Which word joins the two parts? We left the commas out. Tap one. Then tap the check mark.",
+    "link.n1.why": "The noise came first, and it is the reason.",
+    "link.n2": "Which word joins the two parts? We left the commas out. Tap one. Then tap the check mark.",
+    "link.n2.why": "The noise comes first. Sitting up is what came of it.",
+    "link.n3": "Which word joins the two parts? We left the commas out. Tap one. Then tap the check mark.",
+    "link.n3.why": "You would expect a loud noise to wake the baby.",
+    "link.s1": "Which word joins the two parts? We left the commas out. Tap one. Then tap the check mark.",
+    "link.s1.why": "That nobody could eat it is what came of the heat.",
+    "link.s2": "Which word joins the two parts? We left the commas out. Tap one. Then tap the check mark.",
+    "link.s2.why": "The heat is why nobody could eat the soup.",
+    "link.s3": "Which word joins the two parts? We left the commas out. Tap one. Then tap the check mark.",
+    "link.s3.why": "You would expect Ben to leave that soup.",
+    "link.l1": "Which word joins the two parts? We left the commas out. Tap one. Then tap the check mark.",
+    "link.l1.why": "The lost key comes first. That she cannot get in is what came of it.",
+    "link.l2": "Which word joins the two parts? We left the commas out. Tap one. Then tap the check mark.",
+    "link.l2.why": "The second part gives the reason.",
+    "link.l3": "Which word joins the two parts? We left the commas out. Tap one. Then tap the check mark.",
+    "link.l3.why": "You would expect the right key to open the door."
+  }
+}

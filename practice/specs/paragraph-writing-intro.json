@@ -1,0 +1,470 @@
+{
+ "topic": "paragraph-writing-intro",
+ "understand": {
+  "one": "a paragraph is a group of sentences that belong to one main idea; a new idea gets a new paragraph",
+  "lead": "a topic sentence says the main idea; the start is a good place for it when you begin; writers also put it later, and some paragraphs have none",
+  "details": "the other sentences tell more: why, how, for example, what then",
+  "word": "a sentence can have the same word in it and still not belong: the color of the shed says nothing about how busy it is",
+  "end": "a last sentence can round it off; it is a choice, not a law",
+  "look": "the reader sees a new paragraph by a gap or by a first line that starts further in; how long it is does not decide",
+  "story": "in a story a new paragraph often starts when somebody else speaks, or when place or time changes"
+ },
+ "can": {
+  "belong": {
+   "claim": "recognize",
+   "does": "finds the sentence that does not help the main idea"
+  },
+  "lead": {
+   "claim": "recognize",
+   "does": "finds the first sentence that is wide enough for all details and no wider"
+  },
+  "two": {
+   "claim": "explain",
+   "does": "parts mixed sentences into two paragraphs and says why"
+  },
+  "write": {
+   "claim": "produce",
+   "does": "tells and then writes a paragraph with one main idea"
+  },
+  "same": {
+   "claim": "transfer",
+   "does": "chooses details that suit the main idea"
+  }
+ },
+ "errors": {
+  "drops-a-detail": {
+   "looks": "would take out a sentence that tells more about the main idea",
+   "suggests": "may be looking for the least interesting one",
+   "next": "say the first sentence, then this one: does it show that the first is so?"
+  },
+  "too-narrow": {
+   "looks": "picks a first sentence that covers one detail only",
+   "suggests": "may take the first fact for the main idea",
+   "next": "ask: do the other sentences fit under it, too?"
+  },
+  "too-wide": {
+   "looks": "picks a first sentence that could stand over many other texts",
+   "suggests": "the word is right, so it seems to fit",
+   "next": "ask: what does it promise? is that what comes next?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-one-does-not-belong",
+   "can": "belong",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "askAbout",
+   "items": 8,
+   "params": {
+    "ask": "stray",
+    "items": [
+     {
+      "id": "shed",
+      "show": "Our shed is a busy place. Grandpa mends bikes there. The shed is green. On Saturdays my aunt builds shelves in it.",
+      "a": "The shed is green.",
+      "no": {
+       "Grandpa mends bikes there.": "drops-a-detail",
+       "My aunt builds shelves in it.": "drops-a-detail"
+      }
+     },
+     {
+      "id": "rabbit",
+      "show": "Mia takes good care of her rabbit. Rabbits are in many old tales. She fills the bowl each morning. She cleans the cage on Sundays.",
+      "a": "Rabbits are in many old tales.",
+      "no": {
+       "She fills the bowl each morning.": "drops-a-detail",
+       "She cleans the cage on Sundays.": "drops-a-detail"
+      }
+     },
+     {
+      "id": "bridge",
+      "show": "The old bridge is not safe. Two boards are missing. One of the ropes is torn. My cousin lives near the bridge.",
+      "a": "My cousin lives near the bridge.",
+      "no": {
+       "Two boards are missing.": "drops-a-detail",
+       "One of the ropes is torn.": "drops-a-detail"
+      }
+     },
+     {
+      "id": "soup",
+      "show": "Soup is an easy supper. You need only one pot. You can use what is left over. Our neighbor sells pots.",
+      "a": "Our neighbor sells pots.",
+      "no": {
+       "You need only one pot.": "drops-a-detail",
+       "You can use what is left over.": "drops-a-detail"
+      }
+     },
+     {
+      "id": "picnic",
+      "show": "Rain spoiled our picnic. The bread got wet. We had a picnic last year, too. The wind took the blanket.",
+      "a": "We had a picnic last year, too.",
+      "no": {
+       "The bread got wet.": "drops-a-detail",
+       "The wind took the blanket.": "drops-a-detail"
+      }
+     },
+     {
+      "id": "bakery",
+      "show": "Lou’s bakery starts work very early. The door is blue. Lou gets up at three. The first bread is ready at five.",
+      "a": "The door is blue.",
+      "no": {
+       "Lou gets up at three.": "drops-a-detail",
+       "The first bread is ready at five.": "drops-a-detail"
+      }
+     },
+     {
+      "id": "library",
+      "show": "The library helps us a lot. It lends us books. It has a quiet room for homework. It stands on Mill Street.",
+      "a": "It stands on Mill Street.",
+      "no": {
+       "It lends us books.": "drops-a-detail",
+       "It has a quiet room for homework.": "drops-a-detail"
+      }
+     },
+     {
+      "id": "loses",
+      "show": "My brother is always losing things. He is two years older than I am. On Monday it was a glove. Yesterday it was his lunch box.",
+      "a": "He is two years older than I am.",
+      "no": {
+       "On Monday it was a glove.": "drops-a-detail",
+       "Yesterday it was his lunch box.": "drops-a-detail"
+      }
+     },
+     {
+      "id": "bus",
+      "show": "The night bus is a help to many people. Nurses ride home on it. Its seats are red. Bakers take it to work.",
+      "a": "Its seats are red.",
+      "no": {
+       "Nurses ride home on it.": "drops-a-detail",
+       "Bakers take it to work.": "drops-a-detail"
+      }
+     },
+     {
+      "id": "beans",
+      "show": "It is easy to plant a bean. My aunt eats beans on toast. Make a small hole. Drop one in and cover it.",
+      "a": "My aunt eats beans on toast.",
+      "no": {
+       "Make a small hole.": "drops-a-detail",
+       "Drop one in and cover it.": "drops-a-detail"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-sentence-comes-first",
+   "can": "lead",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 8,
+   "params": {
+    "ask": "lead",
+    "items": [
+     {
+      "id": "swing",
+      "show": "___ The slide is rusty. One swing has no seat. The gate does not shut.",
+      "a": "Our playground needs repair.",
+      "no": {
+       "The slide at our playground is rusty.": "too-narrow",
+       "Many towns have playgrounds.": "too-wide"
+      }
+     },
+     {
+      "id": "music",
+      "show": "___ She sings while she cooks. She hums on the bus. She even whistles in the rain.",
+      "a": "Aunt Bea makes music all day.",
+      "no": {
+       "Aunt Bea sings in the kitchen.": "too-narrow",
+       "Music is good for people everywhere.": "too-wide"
+      }
+     },
+     {
+      "id": "camp",
+      "show": "___ First our tent fell down. Then the milk ran out. At night it poured.",
+      "a": "Our camping trip went wrong.",
+      "no": {
+       "Our tent fell down on the trip.": "too-narrow",
+       "A lot of people like to go camping.": "too-wide"
+      }
+     },
+     {
+      "id": "omar",
+      "show": "___ He reads to the little ones. He carries bags for the cook. He waters the plants.",
+      "a": "Omar helps all over the school.",
+      "no": {
+       "Omar waters plants.": "too-narrow",
+       "Schools need helpers.": "too-wide"
+      }
+     },
+     {
+      "id": "tree",
+      "show": "___ In spring it is full of blossoms. In summer we sit in its shade. In fall it gives us apples.",
+      "a": "Our tree is good all year long.",
+      "no": {
+       "Our tree has blossoms.": "too-narrow",
+       "There are many kinds of trees.": "too-wide"
+      }
+     },
+     {
+      "id": "dogs",
+      "show": "___ Some guard sheep. Others find people in the snow. Some lead people who cannot see.",
+      "a": "Dogs can do many jobs.",
+      "no": {
+       "Some dogs look after sheep on farms.": "too-narrow",
+       "There are lots of animals in the world.": "too-wide"
+      }
+     },
+     {
+      "id": "way",
+      "show": "___ The map was upside down. The bus went the other way. We had to ask three people.",
+      "a": "We had trouble finding the zoo.",
+      "no": {
+       "We held the map the wrong way up.": "too-narrow",
+       "Zoos are places with animals.": "too-wide"
+      }
+     },
+     {
+      "id": "box",
+      "show": "___ You can read in it. You can hide in it. You can even sail to the moon in it.",
+      "a": "A big box can be many things.",
+      "no": {
+       "A big box is good to hide in.": "too-narrow",
+       "Boxes come in all sizes.": "too-wide"
+      }
+     },
+     {
+      "id": "cat",
+      "show": "___ It wakes me at six. It knocks over my cup. It sleeps on my homework.",
+      "a": "Our cat makes a lot of trouble.",
+      "no": {
+       "Our cat wakes me up early.": "too-narrow",
+       "Cats are animals with four legs and a tail.": "too-wide"
+      }
+     },
+     {
+      "id": "stall",
+      "show": "___ The bread was gone by nine. By ten there was no cheese. At noon they sold the last egg.",
+      "a": "The market sold out quickly.",
+      "no": {
+       "The market had no bread left by nine o’clock.": "too-narrow",
+       "You can buy food at a market.": "too-wide"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-paragraphs-got-mixed",
+   "can": "two",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "mixed": "Our street is loud. / The buses start at five. / Our yard is quiet. / You can hear the bees there. / Somebody is always drilling. / Even the neighbor’s dog whispers there.",
+      "key": "loud street: buses, drilling; quiet yard: bees, the dog that whispers"
+     },
+     {
+      "mixed": "My grandfather is a good cook. / His soup makes people sing. / He is a bad driver. / He once parked in a flower bed. / Neighbors knock when he bakes. / He turns left when we say right.",
+      "key": "cook: soup, neighbors who knock; driver: flower bed, left for right"
+     },
+     {
+      "mixed": "Winter is hard for our hens. / Their water freezes. / Winter is fun for us. / We build a slide of snow. / They will not step into the snow. / At night we drink hot milk.",
+      "key": "hens: frozen water, not stepping into the snow; us: the slide, the hot milk"
+     }
+    ]
+   },
+   "materials": "six strips of paper | pencil",
+   "setup": "write one sentence on each strip and mix them; each / shows where a strip ends: {mixed}",
+   "ask": "child reads all six | makes two paragraphs out of them | ask: which strip says the main idea of each one? what does each other strip do for it? | then child finds a good order inside each paragraph | one way to part them: {key} | ask: how would a reader see on the page where the second one starts? | child writes one more strip for each",
+   "watch": [
+    {
+     "see": "asks of each strip which main idea it helps",
+     "means": "may see what holds a paragraph together",
+     "next": "mix two paragraphs of child’s own"
+    },
+    {
+     "see": "goes by a word that both share",
+     "means": "the word is easy to see, the idea is not",
+     "next": "say each main idea aloud, then hold the strip beside it"
+    },
+    {
+     "see": "makes three piles",
+     "means": "may have found another idea; can be right",
+     "next": "ask what the third one is about"
+    },
+    {
+     "see": "puts the main idea last",
+     "means": "writers do that, too",
+     "next": "read both ways aloud: which do you like better?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "tell-it-then-write-it",
+   "can": "write",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "about": [
+      "something you know how to do",
+      "a place that you know well",
+      "why something at home is useful",
+      "a small thing that went wrong"
+     ],
+     "stuck": [
+      "why is that so?",
+      "can you give an example?",
+      "and what comes of that?"
+     ]
+    }
+   },
+   "materials": "paper and pencil, or a keyboard",
+   "setup": "choose together: {about}",
+   "ask": "child tells you about it; you only listen | ask: what is the one thing you want me to know? child says it in one sentence: that is the main idea | ask: what shows that it is so? child says two or three things | if stuck, ask: {stuck} | now child writes: the main idea, then the details | reads it aloud and asks of each sentence: does it help the main idea? | if you want, add a last sentence that is not the first one again | ask: what will you change?",
+   "watch": [
+    {
+     "see": "the details show that the main idea is so",
+     "means": "may write with a plan",
+     "next": "write a second paragraph about the next idea"
+    },
+    {
+     "see": "writes everything that comes to mind",
+     "means": "usual when it is told for the first time",
+     "next": "child underlines the main idea and crosses out what does not help"
+    },
+    {
+     "see": "the last sentence says the first one again",
+     "means": "may have learned that an end is a must",
+     "next": "leave it out and read aloud: is anything missing?"
+    },
+    {
+     "see": "talks a lot and writes little",
+     "means": "the writing itself may be the hard part",
+     "next": "you write down what child says; child puts it in order"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "same-facts-other-idea",
+   "can": "same",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "facts": "The puppy chewed two shoes. It sleeps on my feet. It has to go out at five. It cheers up my grandmother. It ate the mail.",
+      "one": "A puppy is a lot of work.",
+      "two": "A puppy makes a home happier."
+     },
+     {
+      "facts": "The tent is small. You hear the rain on it. A tent leaks. You see the stars. The ground is hard. Everybody tells stories.",
+      "one": "Sleeping in a tent is lovely.",
+      "two": "Sleeping in a tent is not for everybody."
+     },
+     {
+      "facts": "The old bus is slow. The driver knows everybody. It breaks down in winter. You can talk on the way. It is never full.",
+      "one": "We should keep the old bus.",
+      "two": "We need a new bus."
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "read the facts together: {facts}",
+   "ask": "you take the first main idea: {one} | child takes the second: {two} | each of you picks only the facts that help and writes a short paragraph | read both aloud | ask: did we lie? what did each of us leave out? | could one fact serve both? | how can a reader notice what was left out?",
+   "watch": [
+    {
+     "see": "picks other facts than you did",
+     "means": "may see that the main idea chooses the details",
+     "next": "swap main ideas"
+    },
+    {
+     "see": "uses all the facts",
+     "means": "does not want to lose any",
+     "next": "ask of each one: does it help my sentence?"
+    },
+    {
+     "see": "makes up new facts",
+     "means": "good for a story, not for this one",
+     "next": "say: only what stands on the sheet"
+    },
+    {
+     "see": "says that both are right",
+     "means": "a good thought",
+     "next": "ask: what would a fair paragraph say?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "hamburger pictures": "the names of the parts are not the skill; the strips show the same with own words",
+  "paragraphs that must have five sentences": "no such rule",
+  "whole and broken sentences": "writing-complete-sentences has them"
+ },
+ "sources": [
+  "https://owl.purdue.edu/owl/general_writing/academic_writing/paragraphs_and_paragraphing/index.html"
+ ],
+ "lines": {
+  "stray.shed": "the first sentence says the main idea: which sentence does not help it?",
+  "stray.shed.why": "the color does not show that the shed is busy; the bikes and the shelves do",
+  "stray.rabbit": "the first sentence says the main idea: which sentence does not help it?",
+  "stray.rabbit.why": "old tales say nothing about how Mia cares for hers",
+  "stray.bridge": "the first sentence says the main idea: which sentence does not help it?",
+  "stray.bridge.why": "where the cousin lives does not make a bridge safe or unsafe",
+  "stray.soup": "the first sentence says the main idea: which sentence does not help it?",
+  "stray.soup.why": "pots are named, but who sells them does not make soup easy",
+  "stray.picnic": "the first sentence says the main idea: which sentence does not help it?",
+  "stray.picnic.why": "last year has nothing to do with the rain today; a storm of rain and wind does",
+  "stray.bakery": "the first sentence says the main idea: which sentence does not help it?",
+  "stray.bakery.why": "three and five o’clock show how early it is; the door does not",
+  "stray.library": "the first sentence says the main idea: which sentence does not help it?",
+  "stray.library.why": "the street tells where it is, not how it helps",
+  "stray.loses": "the first sentence says the main idea: which sentence does not help it?",
+  "stray.loses.why": "his age is about him, but not about losing things",
+  "stray.bus": "the first sentence says the main idea: which sentence does not help it?",
+  "stray.bus.why": "red or blue, the bus would help just as much",
+  "stray.beans": "the first sentence says the main idea: which sentence does not help it?",
+  "stray.beans.why": "eating is another idea; the hole and the soil tell how to plant",
+  "lead.swing": "the first sentence is missing: which one fits all the others?",
+  "lead.swing.why": "rust, a missing seat and a bad gate are all things to repair",
+  "lead.music": "the first sentence is missing: which one fits all the others?",
+  "lead.music.why": "kitchen, bus and rain: she does it everywhere she goes",
+  "lead.camp": "the first sentence is missing: which one fits all the others?",
+  "lead.camp.why": "each of the three is a thing that went wrong",
+  "lead.omar": "the first sentence is missing: which one fits all the others?",
+  "lead.omar.why": "reading, carrying and watering are three ways to help",
+  "lead.tree": "the first sentence is missing: which one fits all the others?",
+  "lead.tree.why": "spring, summer and fall each bring something good",
+  "lead.dogs": "the first sentence is missing: which one fits all the others?",
+  "lead.dogs.why": "guarding, finding and leading are three jobs",
+  "lead.way": "the first sentence is missing: which one fits all the others?",
+  "lead.way.why": "map, bus and asking all tell how hard it was to get there",
+  "lead.box": "the first sentence is missing: which one fits all the others?",
+  "lead.box.why": "a reading room, a hiding place, a rocket: many things",
+  "lead.cat": "the first sentence is missing: which one fits all the others?",
+  "lead.cat.why": "waking, knocking over and sleeping on homework are three kinds of trouble",
+  "lead.stall": "the first sentence is missing: which one fits all the others?",
+  "lead.stall.why": "bread, cheese, eggs: one after the other was gone by noon"
+ }
+}

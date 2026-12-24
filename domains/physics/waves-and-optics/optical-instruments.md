@@ -37,7 +37,7 @@ status: validated
 Optical instruments use lens combinations to magnify or focus images. A simple magnifier uses a converging lens to produce a magnified virtual image at the near point. A compound microscope uses an objective (short focal length) to form a real magnified intermediate image, then an eyepiece to magnify that image again: M_total = M_obj × M_eye. A refracting telescope uses a large-aperture objective for light-gathering and an eyepiece for angular magnification M = −f_obj/f_eye. Resolution is ultimately limited by diffraction.
 
 ## How It's Best Learned
-Build a simple telescope using two lenses in a cardboard tube; measure the angular magnification by comparing the apparent size of a distant ruler with and without the telescope. Derive the formula from the two-lens analysis.
+Build a simple telescope using two lenses in a cardboard tube, with a grown-up there. Use it indoors or on a tree or sign away from the sun. Never point it at or near the sun, also not at sunrise or sunset: it burns the eye for good in a moment, without pain. Afterward put caps or a cloth on the lenses and keep them out of the sun: lenses can start a fire. Then do this: measure the angular magnification by comparing the apparent size of a distant ruler with and without the telescope. Derive the formula from the two-lens analysis.
 
 ## Common Misconceptions
 - Magnification and resolution are distinct; a telescope can magnify greatly but still not resolve two close stars if the aperture is too small.

@@ -1,0 +1,162 @@
+{
+ "title": "Measuring angles",
+ "intro": "Your child is learning to measure how far one side of an angle is turned from the other, in degrees. A full turn is 360 degrees, and a square corner is 90.",
+ "errors": {
+  "counts-back-from-the-ten": {
+   "means": "Your child may not see which way the numbers grow.",
+   "next": "Ask, \"Which ten comes next on your scale?\""
+  },
+  "reads-the-other-scale": {
+   "means": "Your child may not look where that scale starts.",
+   "next": "Ask first, \"Is it smaller or larger than a square corner?\""
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may have seen only a part of it.",
+   "next": "Put the two side by side and ask, \"What is different?\""
+  },
+  "reads-only-the-end": {
+   "means": "Your child may give the number at one side only.",
+   "next": "Ask, \"How far is it from the one side to the other?\""
+  },
+  "ten-off": {
+   "means": "This may be a slip.",
+   "next": "Go from ten to ten with a finger."
+  },
+  "adds-instead": {
+   "means": "Your child may take any two numbers and join them.",
+   "next": "Show the two sides with your hands and ask, \"Which part lies between them?\""
+  }
+ },
+ "tasks": {
+  "which-of-the-two-numbers": {
+   "title": "Which of the two numbers?",
+   "about": "This checks whether your child picks the right scale on a protractor."
+  },
+  "how-many-degrees": {
+   "title": "How many degrees?",
+   "about": "This checks whether your child knows some angles by heart and builds others from them."
+  },
+  "from-side-to-side": {
+   "title": "From side to side",
+   "about": "This checks whether your child can find an angle that does not start at 0."
+  },
+  "draw-it-to-order": {
+   "title": "Draw it to order",
+   "materials": "A protractor, plastic or printed on paper, a ruler, paper and a pencil.",
+   "setup": "Your child draws one straight side and marks the corner point at one end.",
+   "say": "Say, \"Draw an angle of {n} degrees. First tell me: about how will it look?\" Answer: {g}. Then your child puts the center mark on the corner and the zero line on the side, makes a small dot at {n}, and joins it to the corner. Say, \"Now make both sides twice as long. How many degrees is it now?\" Answer: still {n}. At the same place the other scale shows {o}.",
+   "watch": [
+    {
+     "see": "Says first how it will look.",
+     "means": "Your child has a check against the wrong scale.",
+     "next": "Ask for one that opens to the other side."
+    },
+    {
+     "see": "Draws the angle for the other scale.",
+     "means": "This is the usual slip, since two numbers stand at each mark.",
+     "next": "Ask, \"Is this smaller or larger than a square corner?\""
+    },
+    {
+     "see": "Puts the end of the ruler edge on the corner, not the center mark.",
+     "means": "On many protractors the zero line lies above the edge.",
+     "next": "Look for the small cross or hole together."
+    },
+    {
+     "see": "Thinks that longer sides give more degrees.",
+     "means": "Your child may see an angle as the space between the ends.",
+     "next": "Measure it again with the longer sides."
+    }
+   ]
+  },
+  "how-wide-does-it-open": {
+   "title": "How wide does it open?",
+   "materials": "A protractor, plastic or printed on paper, a ruler, paper and a pencil. You also need {t}.",
+   "setup": "Use {t}: {h}. Make the lines longer with the ruler so that they reach the numbers.",
+   "say": "First ask, \"Is it smaller or larger than a square corner? How many degrees do you guess?\" Then your child measures. Ask, \"How far off was the guess?\" Then {b}.",
+   "values": {
+    "your hand with thumb and first finger spread": "a hand with thumb and first finger spread"
+   },
+   "watch": [
+    {
+     "see": "Guesses within 15 degrees.",
+     "means": "Your child has a good eye for angles.",
+     "next": "Guess the next one without a square corner to compare."
+    },
+    {
+     "see": "Gets a reading that does not fit the first answer.",
+     "means": "Most likely it comes from the other scale.",
+     "next": "Let your child find that out. Ask, \"Can that be?\""
+    },
+    {
+     "see": "Finds that the lines do not meet at a point.",
+     "means": "Real things are not perfect.",
+     "next": "Draw the lines on until they meet. The corner is there."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "scale.r64": "How large is the angle? Tap one. Then tap the check mark.",
+  "scale.r64.why": "It is smaller than 90°, so 64 is the number. 116 belongs to an angle that opens to the other side.",
+  "scale.r116": "How large is the angle? Tap one. Then tap the check mark.",
+  "scale.r116.why": "It is larger than 90°, so 116 is the number. 64 belongs to an angle that opens to the other side.",
+  "scale.r38": "How large is the angle? Tap one. Then tap the check mark.",
+  "scale.r38.why": "It is smaller than 90°, so 38 is the number. 142 belongs to an angle that opens to the other side.",
+  "scale.r142": "How large is the angle? Tap one. Then tap the check mark.",
+  "scale.r142.why": "It is larger than 90°, so 142 is the number. 38 belongs to an angle that opens to the other side.",
+  "scale.r27": "How large is the angle? Tap one. Then tap the check mark.",
+  "scale.r27.why": "It is smaller than 90°, so 27 is the number. 153 belongs to an angle that opens to the other side.",
+  "scale.r153": "How large is the angle? Tap one. Then tap the check mark.",
+  "scale.r153.why": "It is larger than 90°, so 153 is the number. 27 belongs to an angle that opens to the other side.",
+  "scale.r72": "How large is the angle? Tap one. Then tap the check mark.",
+  "scale.r72.why": "It is smaller than 90°, so 72 is the number. 108 belongs to an angle that opens to the other side.",
+  "scale.r108": "How large is the angle? Tap one. Then tap the check mark.",
+  "scale.r108.why": "It is larger than 90°, so 108 is the number. 72 belongs to an angle that opens to the other side.",
+  "scale.r51": "How large is the angle? Tap one. Then tap the check mark.",
+  "scale.r51.why": "It is smaller than 90°, so 51 is the number. 129 belongs to an angle that opens to the other side.",
+  "scale.r129": "How large is the angle? Tap one. Then tap the check mark.",
+  "scale.r129.why": "It is larger than 90°, so 129 is the number. 51 belongs to an angle that opens to the other side.",
+  "scale.r83": "How large is the angle? Tap one. Then tap the check mark.",
+  "scale.r83.why": "It is smaller than 90°, so 83 is the number. 97 belongs to an angle that opens to the other side.",
+  "scale.r97": "How large is the angle? Tap one. Then tap the check mark.",
+  "scale.r97.why": "It is larger than 90°, so 97 is the number. 83 belongs to an angle that opens to the other side.",
+  "deg": "How many degrees is that? Tap one. Then tap the check mark.",
+  "deg.why": "A full turn is 360 degrees. Share it, or start from 90 for a square corner.",
+  "deg.w0": "Four square corners fill a full turn: 360 ÷ 4 = 90.",
+  "deg.w1": "It is half of 90: 90 ÷ 2 = 45.",
+  "deg.w2": "It is two square corners side by side: 90 + 90 = 180.",
+  "deg.w3": "It is four square corners: 4 × 90 = 360.",
+  "deg.w4": "Each quarter turn is 90: 3 × 90 = 270.",
+  "deg.w5": "Share 90 by three: 90 ÷ 3 = 30.",
+  "deg.w6": "90 ÷ 3 = 30, and 2 × 30 = 60.",
+  "deg.w7": "A square corner and half of one: 90 + 45 = 135.",
+  "deg.w8": "Share the full turn by three: 360 ÷ 3 = 120.",
+  "deg.w9": "12 hours share 360 degrees, so one hour is 30.",
+  "deg.w10": "Two hours, 30 degrees each: 2 × 30 = 60.",
+  "deg.w11": "Four hours, 30 degrees each: 4 × 30 = 120.",
+  "deg.w12": "Five hours, 30 degrees each: 5 × 30 = 150.",
+  "deg.w13": "Two thirds of 90 is 60, and 90 + 60 = 150.",
+  "deg.w14": "Share the full turn by six: 360 ÷ 6 = 60.",
+  "deg.w15": "Share the full turn by eight: 360 ÷ 8 = 45.",
+  "between.b20a75": "How large is the angle between the two sides? Tap one. Then tap the check mark.",
+  "between.b20a75.why": "The angle is the turn from 20 to 75: 75 − 20 = 55.",
+  "between.b30a110": "How large is the angle between the two sides? Tap one. Then tap the check mark.",
+  "between.b30a110.why": "The angle is the turn from 30 to 110: 110 − 30 = 80.",
+  "between.b15a60": "How large is the angle between the two sides? Tap one. Then tap the check mark.",
+  "between.b15a60.why": "The angle is the turn from 15 to 60: 60 − 15 = 45.",
+  "between.b40a130": "How large is the angle between the two sides? Tap one. Then tap the check mark.",
+  "between.b40a130.why": "The angle is the turn from 40 to 130: 130 − 40 = 90.",
+  "between.b25a65": "How large is the angle between the two sides? Tap one. Then tap the check mark.",
+  "between.b25a65.why": "The angle is the turn from 25 to 65: 65 − 25 = 40.",
+  "between.b10a100": "How large is the angle between the two sides? Tap one. Then tap the check mark.",
+  "between.b10a100.why": "The angle is the turn from 10 to 100: 100 − 10 = 90.",
+  "between.b50a120": "How large is the angle between the two sides? Tap one. Then tap the check mark.",
+  "between.b50a120.why": "The angle is the turn from 50 to 120: 120 − 50 = 70.",
+  "between.b35a155": "How large is the angle between the two sides? Tap one. Then tap the check mark.",
+  "between.b35a155.why": "The angle is the turn from 35 to 155: 155 − 35 = 120.",
+  "between.b60a90": "How large is the angle between the two sides? Tap one. Then tap the check mark.",
+  "between.b60a90.why": "The angle is the turn from 60 to 90: 90 − 60 = 30.",
+  "between.b45a170": "How large is the angle between the two sides? Tap one. Then tap the check mark.",
+  "between.b45a170.why": "The angle is the turn from 45 to 170: 170 − 45 = 125."
+ }
+}

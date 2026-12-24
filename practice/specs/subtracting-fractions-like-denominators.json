@@ -1,0 +1,494 @@
+{
+ "topic": "subtracting-fractions-like-denominators",
+ "understand": {
+  "unit": "the bottom number tells what kind of part it is: 5 eighths take away 2 eighths are 3 eighths",
+  "whole": "1 can be written in any parts: 8/8, 5/5",
+  "two": "taking away also answers: how much more? how far apart?",
+  "mixed": "wholes from wholes, parts from parts, if there are enough parts",
+  "back": "check by adding back"
+ },
+ "can": {
+  "take-some-parts-away": {
+   "claim": "produce",
+   "does": "takes one fraction from another with the same bottom"
+  },
+  "from-a-whole-and-more": {
+   "claim": "produce",
+   "does": "takes parts from 1, from 2 and from mixed numbers"
+  },
+  "which-line-fits-the-story": {
+   "claim": "recognize",
+   "does": "finds what a story asks for"
+  },
+  "same-gap-other-places": {
+   "claim": "explain",
+   "does": "finds many pairs that lie equally far apart"
+  },
+  "agree-or-not": {
+   "claim": "explain",
+   "does": "answers somebody who made a slip"
+  }
+ },
+ "errors": {
+  "other-sum": {
+   "looks": "adds where it should take away, or takes away where it should add",
+   "suggests": "may not look at the sign",
+   "next": "read the line aloud"
+  },
+  "changes-the-bottom": {
+   "looks": "works with the bottom numbers too",
+   "suggests": "may treat them as things to add or take away",
+   "next": "say it in words: 5 eighths take away 2 eighths"
+  },
+  "part-off": {
+   "looks": "is off by one part",
+   "suggests": "may be a slip in counting",
+   "next": "draw the parts and cross them out"
+  },
+  "takes-1-for-one-part": {
+   "looks": "takes a whole number for that many parts",
+   "suggests": "may see only the digit",
+   "next": "write 1 as 8/8, or as many parts as you need"
+  },
+  "takes-from-one-whole": {
+   "looks": "picks a line that begins with the wrong amount",
+   "suggests": "may begin with an amount that does not fit the story",
+   "next": "ask: which amount do we begin with here, and why?"
+  },
+  "follows-the-word": {
+   "looks": "adds where the story takes away, or the other way round",
+   "suggests": "may go by one word or by the numbers, not by what happens",
+   "next": "act the story out: what happens, and what is asked?"
+  },
+  "leaves-the-wholes": {
+   "looks": "takes away the parts and leaves the wholes as they were",
+   "suggests": "may stop after the parts",
+   "next": "write wholes and parts one under the other and do both"
+  }
+ },
+ "tasks": [
+  {
+   "id": "take-some-parts-away",
+   "can": "take-some-parts-away",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "fracSum",
+   "params": {
+    "ops": [
+     "-"
+    ],
+    "max": 12
+   },
+   "items": 8
+  },
+  {
+   "id": "from-a-whole-and-more",
+   "can": "from-a-whole-and-more",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "from",
+    "items": [
+     {
+      "id": "s8d8m3",
+      "show": "1 − 3/8",
+      "a": "5/8",
+      "no": {
+       "6/8": "part-off",
+       "1 3/8": "other-sum"
+      }
+     },
+     {
+      "id": "s11d4m5",
+      "show": "2 3/4 − 1 1/4",
+      "a": "1 2/4",
+      "no": {
+       "1 1/4": "part-off",
+       "2 2/4": "leaves-the-wholes"
+      }
+     },
+     {
+      "id": "s5d5m2",
+      "show": "1 − 2/5",
+      "a": "3/5",
+      "no": {
+       "1/5": "takes-1-for-one-part",
+       "2/5": "part-off"
+      }
+     },
+     {
+      "id": "s19d5m6",
+      "show": "3 4/5 − 1 1/5",
+      "a": "2 3/5",
+      "no": {
+       "3 3/5": "leaves-the-wholes",
+       "2 4/5": "part-off"
+      }
+     },
+     {
+      "id": "s6d6m5",
+      "show": "1 − 5/6",
+      "a": "1/6",
+      "no": {
+       "4/6": "takes-1-for-one-part",
+       "2/6": "part-off"
+      }
+     },
+     {
+      "id": "s37d8m18",
+      "show": "4 5/8 − 2 2/8",
+      "a": "2 3/8",
+      "no": {
+       "2 2/8": "part-off",
+       "2 3/16": "changes-the-bottom"
+      }
+     },
+     {
+      "id": "s6d3m1",
+      "show": "2 − 1/3",
+      "a": "1 2/3",
+      "no": {
+       "2": "part-off",
+       "1/3": "takes-1-for-one-part"
+      }
+     },
+     {
+      "id": "s10d10m7",
+      "show": "1 − 7/10",
+      "a": "3/10",
+      "no": {
+       "2/10": "part-off",
+       "6/10": "takes-1-for-one-part"
+      }
+     },
+     {
+      "id": "s35d6m22",
+      "show": "5 5/6 − 3 4/6",
+      "a": "2 1/6",
+      "no": {
+       "2": "part-off",
+       "2 1/12": "changes-the-bottom"
+      }
+     },
+     {
+      "id": "s12d4m3",
+      "show": "3 − 3/4",
+      "a": "2 1/4",
+      "no": {
+       "2 2/4": "part-off",
+       "3 3/4": "other-sum"
+      }
+     },
+     {
+      "id": "s23d8m20",
+      "show": "2 7/8 − 2 4/8",
+      "a": "3/8",
+      "no": {
+       "2/8": "part-off",
+       "3/16": "changes-the-bottom"
+      }
+     },
+     {
+      "id": "s12d12m5",
+      "show": "1 − 5/12",
+      "a": "7/12",
+      "no": {
+       "4/12": "takes-1-for-one-part",
+       "8/12": "part-off"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "which-line-fits-the-story",
+   "can": "which-line-fits-the-story",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "story",
+    "items": [
+     {
+      "id": "t1",
+      "show": "7/8 of a yard of ribbon is on the roll. Mia cuts off 3/8 of a yard. How much is on the roll now?",
+      "a": "7/8 − 3/8",
+      "no": {
+       "7/8 + 3/8": "follows-the-word",
+       "1 − 3/8": "takes-from-one-whole"
+      }
+     },
+     {
+      "id": "t2",
+      "show": "Ben has walked 3/8 of a mile. He walks 2/8 of a mile more. How far has he walked now?",
+      "a": "3/8 + 2/8",
+      "no": {
+       "3/8 − 2/8": "follows-the-word",
+       "1 − 3/8": "takes-from-one-whole"
+      }
+     },
+     {
+      "id": "t3",
+      "show": "One jug holds 5/6 of a quart, another holds 1/6 of a quart. How much more is in the first?",
+      "a": "5/6 − 1/6",
+      "no": {
+       "5/6 + 1/6": "follows-the-word",
+       "1 − 5/6": "takes-from-one-whole"
+      }
+     },
+     {
+      "id": "t4",
+      "show": "A full pan of cornbread. We eat 5/12 of it. How much of the pan is left?",
+      "a": "1 − 5/12",
+      "no": {
+       "1 + 5/12": "follows-the-word",
+       "7/12 − 5/12": "takes-from-one-whole"
+      }
+     },
+     {
+      "id": "t5",
+      "show": "Lee used 2/10 of a pound of flour and has 5/10 of a pound left. How much did Lee have at first?",
+      "a": "5/10 + 2/10",
+      "no": {
+       "5/10 − 2/10": "follows-the-word",
+       "1 − 2/10": "takes-from-one-whole"
+      }
+     },
+     {
+      "id": "t6",
+      "show": "A pencil is 9/10 as long as my hand, a crayon 6/10. How much longer is the pencil?",
+      "a": "9/10 − 6/10",
+      "no": {
+       "9/10 + 6/10": "follows-the-word",
+       "1 − 6/10": "takes-from-one-whole"
+      }
+     },
+     {
+      "id": "t7",
+      "show": "3/5 of the wall is painted blue, 1/5 is painted green. How much of the wall is painted?",
+      "a": "3/5 + 1/5",
+      "no": {
+       "3/5 − 1/5": "follows-the-word",
+       "1 − 3/5": "takes-from-one-whole"
+      }
+     },
+     {
+      "id": "t8",
+      "show": "3/5 of the wall is blue and the rest is white. How much is white?",
+      "a": "1 − 3/5",
+      "no": {
+       "1 + 3/5": "follows-the-word",
+       "3/5 − 2/5": "takes-from-one-whole"
+      }
+     },
+     {
+      "id": "t9",
+      "show": "A bottle was 7/9 full. Now it is 2/9 full. How much was poured out?",
+      "a": "7/9 − 2/9",
+      "no": {
+       "7/9 + 2/9": "follows-the-word",
+       "1 − 2/9": "takes-from-one-whole"
+      }
+     },
+     {
+      "id": "t10",
+      "show": "Ana read 2/7 of the book on Monday, and 3/7 is left to read after Tuesday. How much was left after Monday?",
+      "a": "1 − 2/7",
+      "no": {
+       "3/7 + 2/7": "follows-the-word",
+       "3/7 − 2/7": "takes-from-one-whole"
+      }
+     },
+     {
+      "id": "t11",
+      "show": "After 1/4 of a cup is poured in, there are 3/4 of a cup. How much was there before?",
+      "a": "3/4 − 1/4",
+      "no": {
+       "3/4 + 1/4": "follows-the-word",
+       "1 − 1/4": "takes-from-one-whole"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "same-gap-other-places",
+   "can": "same-gap-other-places",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "g": "3/8",
+      "d": "eighths",
+      "x": "5/8 − 2/8, 7/8 − 4/8, 1 − 5/8, 9/8 − 6/8"
+     },
+     {
+      "g": "2/5",
+      "d": "fifths",
+      "x": "4/5 − 2/5, 3/5 − 1/5, 1 − 3/5, 6/5 − 4/5"
+     },
+     {
+      "g": "1/6",
+      "d": "sixths",
+      "x": "5/6 − 4/6, 2/6 − 1/6, 1 − 5/6, 7/6 − 1"
+     },
+     {
+      "g": "4/10",
+      "d": "tenths",
+      "x": "9/10 − 5/10, 7/10 − 3/10, 1 − 6/10, 12/10 − 8/10"
+     }
+    ]
+   },
+   "materials": "a strip of paper | paper and pencil",
+   "setup": "your child draws a line from 0 to a little past 1 and marks it in {d} | cut or tear the strip so that it is just {g} long on this line",
+   "ask": "say: slide the strip along the line. Each time both ends lie on marks, write it as a taking away with the answer {g} | ask: what stays the same? what changes? | some: {x} | then: can one end lie on 1?",
+   "watch": [
+    {
+     "see": "sees that both numbers grow by the same",
+     "means": "may see taking away as the distance between two points",
+     "next": "ask: does it still work past 1?"
+    },
+    {
+     "see": "changes the bottom number too",
+     "means": "may treat top and bottom as two sums",
+     "next": "ask: do the marks on our line change?"
+    },
+    {
+     "see": "finds only pairs that begin with 1",
+     "means": "right, but there are more",
+     "next": "push the strip one mark to the left"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "agree-or-not",
+   "can": "agree-or-not",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "7/9 − 3/9 is 4/0, because 9 − 9 is 0",
+      "a": "not right: ninths stay ninths; 4/9"
+     },
+     {
+      "s": "1 − 2/7 cannot be done, because 1 has no sevenths",
+      "a": "not right: 1 is 7/7, so 5/7"
+     },
+     {
+      "s": "6/8 − 2/8 is 4/8, and that is one half",
+      "a": "right: both names are good"
+     },
+     {
+      "s": "4/5 − 4/5 is 0/5, so nothing is left",
+      "a": "right: 0/5 is 0"
+     },
+     {
+      "s": "2 3/4 − 1/4 is 1 2/4",
+      "a": "not right: no whole was taken away; 2 2/4, or 2 1/2"
+     },
+     {
+      "s": "5/6 − 1/3 is 4/3, just take top from top and bottom from bottom",
+      "a": "not right: these are different parts; 1/3 is 2/6, so 3/6; and 4/3 would be more than we had"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write down what somebody says: {s}",
+   "ask": "ask: do you agree? how would you show it to that person, with a drawing? | answer: {a}",
+   "watch": [
+    {
+     "see": "shows it with parts of a drawing",
+     "means": "may see what the bottom number stands for",
+     "next": "ask for a new line with the same slip"
+    },
+    {
+     "see": "says the rule only: the bottom stays",
+     "means": "right; the reason is still open",
+     "next": "ask: why does it stay? 5 apples take away 2 apples are 3 what?"
+    },
+    {
+     "see": "agrees with a wrong one",
+     "means": "these are the usual slips",
+     "next": "check by adding back: does it give what we had?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "breaking up a whole, as in 3 1/4 − 1 3/4; other parts": "subtracting-fractions-unlike-denominators",
+  "adding": "adding-fractions-like-denominators"
+ },
+ "sources": [
+  "https://ies.ed.gov/ncee/WWC/PracticeGuide/15",
+  "https://files.eric.ed.gov/fulltext/EJ1139514.pdf (whole-number thinking)"
+ ],
+ "lines": {
+  "from.s8d8m3": "How much is left?",
+  "from.s8d8m3.why": "1 is 8/8, and 8/8 − 3/8 = 5/8",
+  "from.s11d4m5": "How much is left?",
+  "from.s11d4m5.why": "parts: 3/4 − 1/4 = 2/4; wholes: 2 − 1 = 1; together 1 2/4",
+  "from.s5d5m2": "How much is left?",
+  "from.s5d5m2.why": "1 is 5/5, and 5/5 − 2/5 = 3/5",
+  "from.s19d5m6": "How much is left?",
+  "from.s19d5m6.why": "parts: 4/5 − 1/5 = 3/5; wholes: 3 − 1 = 2; together 2 3/5",
+  "from.s6d6m5": "How much is left?",
+  "from.s6d6m5.why": "1 is 6/6, and 6/6 − 5/6 = 1/6",
+  "from.s37d8m18": "How much is left?",
+  "from.s37d8m18.why": "parts: 5/8 − 2/8 = 3/8; wholes: 4 − 2 = 2; together 2 3/8",
+  "from.s6d3m1": "How much is left?",
+  "from.s6d3m1.why": "2 is 6/3, and 6/3 − 1/3 = 5/3, which is 1 2/3",
+  "from.s10d10m7": "How much is left?",
+  "from.s10d10m7.why": "1 is 10/10, and 10/10 − 7/10 = 3/10",
+  "from.s35d6m22": "How much is left?",
+  "from.s35d6m22.why": "parts: 5/6 − 4/6 = 1/6; wholes: 5 − 3 = 2; together 2 1/6",
+  "from.s12d4m3": "How much is left?",
+  "from.s12d4m3.why": "3 is 12/4, and 12/4 − 3/4 = 9/4, which is 2 1/4",
+  "from.s23d8m20": "How much is left?",
+  "from.s23d8m20.why": "parts: 7/8 − 4/8 = 3/8; wholes: 2 − 2 = 0; together 3/8",
+  "from.s12d12m5": "How much is left?",
+  "from.s12d12m5.why": "1 is 12/12, and 12/12 − 5/12 = 7/12",
+  "story.t1": "Which line fits the story?",
+  "story.t1.why": "the roll had 7/8, and 3/8 leaves it",
+  "story.t2": "Which line fits the story?",
+  "story.t2.why": "the two walks are joined",
+  "story.t3": "Which line fits the story?",
+  "story.t3.why": "the question is how far apart the two amounts are",
+  "story.t4": "Which line fits the story?",
+  "story.t4.why": "a full pan is 1, or 12/12",
+  "story.t5": "Which line fits the story?",
+  "story.t5.why": "put back what was used",
+  "story.t6": "Which line fits the story?",
+  "story.t6.why": "longer than asks for the difference",
+  "story.t7": "Which line fits the story?",
+  "story.t7.why": "both painted parts belong together",
+  "story.t8": "Which line fits the story?",
+  "story.t8.why": "the rest is what is missing to the whole wall",
+  "story.t9": "Which line fits the story?",
+  "story.t9.why": "the change from 7/9 to 2/9",
+  "story.t10": "Which line fits the story?",
+  "story.t10.why": "the whole book is 1; Monday took 2/7 of it",
+  "story.t11": "Which line fits the story?",
+  "story.t11.why": "take out again what was poured in"
+ }
+}

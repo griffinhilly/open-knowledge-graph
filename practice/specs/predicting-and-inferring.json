@@ -1,0 +1,518 @@
+{
+ "topic": "predicting-and-inferring",
+ "understand": {
+  "infer": "to infer is to work out something the text does not say, from clues in the text and what you know",
+  "predict": "to predict is to say what may come next; to infer is about what is so already",
+  "three": "three kinds: the text says it; you can work it out; nothing tells",
+  "text": "what you know helps, but the text has the last word: on a cold beach people wear coats",
+  "clue": "a good answer can point to the words it comes from",
+  "unsure": "some gaps stay open; saying we cannot tell is a good answer",
+  "people": "you work out feelings from what people do; with real people you can be wrong, so ask them"
+ },
+ "can": {
+  "work": {
+   "claim": "recognize",
+   "does": "tells what can be worked out from what is said and from what is only possible"
+  },
+  "clue": {
+   "claim": "recognize",
+   "does": "finds the words that carry the inference"
+  },
+  "three": {
+   "claim": "explain",
+   "does": "says of a claim whether it is said, worked out or open"
+  },
+  "unsaid": {
+   "claim": "produce",
+   "does": "writes so that a reader can work something out"
+  },
+  "settle": {
+   "claim": "transfer",
+   "does": "says which new clue would decide between two readings"
+  }
+ },
+ "errors": {
+  "says-it-already": {
+   "looks": "picks something that stands in the text",
+   "suggests": "may think that a true answer is always the right one",
+   "next": "put a finger on it: is it written there? then you did not have to work it out"
+  },
+  "goes-by-what-is-usual": {
+   "looks": "picks what is usual in life, though the text speaks against it",
+   "suggests": "may be reading with own knowledge only; common around seven",
+   "next": "ask: which words say something else?"
+  },
+  "no-clue-for-it": {
+   "looks": "picks something possible that no word points to",
+   "suggests": "may enjoy going on with the story",
+   "next": "ask: which words made you think so?"
+  },
+  "picks-a-detail": {
+   "looks": "picks a detail that would be the same either way",
+   "suggests": "may choose what is easy to remember",
+   "next": "ask: would that be different if it were not so?"
+  },
+  "believes-the-words": {
+   "looks": "takes what somebody says for what is so",
+   "suggests": "may not have looked at what they do",
+   "next": "ask: what did they do while they said it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-can-you-work-out",
+   "can": "work",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "work",
+    "items": [
+     {
+      "id": "coat",
+      "show": "Ana shook the water from her coat and put her umbrella in the tub.",
+      "a": "Ana has just been out in the rain.",
+      "no": {
+       "Ana has an umbrella.": "says-it-already",
+       "Ana has lost her key.": "no-clue-for-it"
+      }
+     },
+     {
+      "id": "bowl",
+      "show": "The bowl by the door was still full. “Where can she be?” said Dad. He shook the box of cat food and called again.",
+      "a": "Their cat is missing.",
+      "no": {
+       "Dad called again.": "says-it-already",
+       "The cat has climbed a tall tree.": "no-clue-for-it"
+      }
+     },
+     {
+      "id": "noon",
+      "show": "It was noon, and the sun was high. Tom shut the curtains and lay down. He had worked at the bakery all night.",
+      "a": "Tom is going to sleep by day.",
+      "no": {
+       "It is late at night.": "goes-by-what-is-usual",
+       "Tom has a bad cold.": "no-clue-for-it"
+      }
+     },
+     {
+      "id": "beach",
+      "show": "Everybody on the beach wore a thick coat. The ice cream stand was shut.",
+      "a": "It is cold there.",
+      "no": {
+       "It is hot, as on every beach.": "goes-by-what-is-usual",
+       "The ice cream stand is shut.": "says-it-already"
+      }
+     },
+     {
+      "id": "ticket",
+      "show": "“One ticket, please,” said Grandma. “And one for the dog?” asked the driver.",
+      "a": "Grandma has brought a dog along.",
+      "no": {
+       "Grandma asks for one ticket.": "says-it-already",
+       "The dog is afraid.": "no-clue-for-it"
+      }
+     },
+     {
+      "id": "candles",
+      "show": "It took Leo three breaths to blow out his birthday candles. “Eighty-one!” he puffed, and the whole family clapped.",
+      "a": "Leo is an old man.",
+      "no": {
+       "Leo is a little boy.": "goes-by-what-is-usual",
+       "Leo got a new bike.": "no-clue-for-it"
+      }
+     },
+     {
+      "id": "truck",
+      "show": "Nia wrote KITCHEN on the last box. The walls were bare. A truck waited outside.",
+      "a": "Her family is moving.",
+      "no": {
+       "A truck waits outside.": "says-it-already",
+       "They will live by the sea.": "no-clue-for-it"
+      }
+     },
+     {
+      "id": "chair",
+      "show": "The teacher sat on a tiny chair with her knees at her ears. Small coats hung on low hooks.",
+      "a": "She teaches very young children.",
+      "no": {
+       "The teacher is very small.": "goes-by-what-is-usual",
+       "The hooks are low.": "says-it-already"
+      }
+     },
+     {
+      "id": "cheese",
+      "show": "Ben looked at the cheese and gave it to Kim. “You know I can’t,” he said. “It makes me ill.”",
+      "a": "Ben cannot eat cheese.",
+      "no": {
+       "Ben gave it to Kim.": "says-it-already",
+       "Kim made the lunch for him.": "no-clue-for-it"
+      }
+     },
+     {
+      "id": "snowman",
+      "show": "The snowman had lost his hat. His nose lay in a puddle.",
+      "a": "It has gotten warmer.",
+      "no": {
+       "It is winter, so it is freezing.": "goes-by-what-is-usual",
+       "The hat is gone.": "says-it-already"
+      }
+     },
+     {
+      "id": "page",
+      "show": "A young woman came in, and the class stood up. She wrote her name on the board. “Sit down, please,” she said. “Page ten.”",
+      "a": "She is the teacher.",
+      "no": {
+       "She is new in town and lonely.": "no-clue-for-it",
+       "She wrote her name.": "says-it-already"
+      }
+     },
+     {
+      "id": "letter",
+      "show": "Mom read the letter twice. Then she danced around the table with the baby.",
+      "a": "The letter brought good news.",
+      "no": {
+       "Mom read the letter two times.": "says-it-already",
+       "Mom has won a big boat.": "no-clue-for-it"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "where-is-the-clue",
+   "can": "clue",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 8,
+   "params": {
+    "ask": "clue",
+    "items": [
+     {
+      "id": "cold",
+      "show": "Raj hung up his blue scarf. He held his stiff fingers around the hot cup.",
+      "a": "how he held the cup",
+      "no": {
+       "the color of his scarf": "picks-a-detail",
+       "that he had a cup": "picks-a-detail"
+      }
+     },
+     {
+      "id": "waits",
+      "show": "The shop was small. Mr. Ito wiped the clean table for the third time and looked at the door.",
+      "a": "he looked at the door",
+      "no": {
+       "the shop was small": "picks-a-detail",
+       "there was a table in it": "picks-a-detail"
+      }
+     },
+     {
+      "id": "unsure",
+      "show": "Sara’s pencil was green. She erased her answer, wrote it again, and erased it again.",
+      "a": "she erased it twice",
+      "no": {
+       "her pencil was green": "picks-a-detail",
+       "she had a pencil to write with": "picks-a-detail"
+      }
+     },
+     {
+      "id": "car",
+      "show": "The old car stood in the yard. Its doors were red. Grass grew up through its floor.",
+      "a": "the grass in it",
+      "no": {
+       "its red doors": "picks-a-detail",
+       "where it stood": "picks-a-detail"
+      }
+     },
+     {
+      "id": "cross",
+      "show": "Dan has a brother. “I’m fine,” said Dan, and he kicked the door shut.",
+      "a": "he kicked the door",
+      "no": {
+       "he said he was fine": "believes-the-words",
+       "he has a brother at home": "picks-a-detail"
+      }
+     },
+     {
+      "id": "doll",
+      "show": "It was Friday. Lily counted her coins twice, sighed, and put the doll back on the shelf.",
+      "a": "she counted her coins and sighed",
+      "no": {
+       "it was a Friday in the toy shop": "picks-a-detail",
+       "the doll had been on a shelf": "picks-a-detail"
+      }
+     },
+     {
+      "id": "soup",
+      "show": "“What lovely soup,” said Uncle Jo. The bowl was yellow. When nobody looked, he gave the soup to the plant.",
+      "a": "where the soup went",
+      "no": {
+       "he called the soup lovely": "believes-the-words",
+       "the bowl was yellow": "picks-a-detail"
+      }
+     },
+     {
+      "id": "twin",
+      "show": "The twins sat in row two. When the magician asked for help, one of them slid down in her seat.",
+      "a": "she slid down in her seat",
+      "no": {
+       "they sat in the second row": "picks-a-detail",
+       "a magician asked": "picks-a-detail"
+      }
+     },
+     {
+      "id": "house",
+      "show": "The key turned hard. Thick dust lay on the piano. The curtains were long.",
+      "a": "the dust",
+      "no": {
+       "the long curtains": "picks-a-detail",
+       "the piano": "picks-a-detail"
+      }
+     },
+     {
+      "id": "hat",
+      "show": "“I love your hat,” said Mia. She bit her lip so as not to laugh. The hat had a ribbon.",
+      "a": "she bit her lip",
+      "no": {
+       "she said that she loved it": "believes-the-words",
+       "the hat had a ribbon": "picks-a-detail"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "said-worked-out-or-open",
+   "can": "three",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "text": "The bus driver waited. An old man came running, one shoe in his hand. “Every Monday,” said the driver, and shut the door behind him.",
+      "c1": "the man was running",
+      "c2": "the driver knows the man",
+      "c3": "the man has a dog",
+      "key": "said; worked out from every Monday and from the waiting; nothing tells"
+     },
+     {
+      "text": "Two plates stood on the table. Rosa ate slowly and looked at the clock. At nine she put the second plate in the oven to keep it warm.",
+      "c1": "Rosa is sad",
+      "c2": "there were two plates",
+      "c3": "somebody is late",
+      "key": "nothing tells for sure, though she may be; said; worked out from the second plate and the clock"
+     },
+     {
+      "text": "Kim opened the shed. Nine kittens looked at her. “So that is where the milk went,” she said.",
+      "c1": "the kittens are gray",
+      "c2": "milk had been missing",
+      "c3": "Kim opened the shed",
+      "key": "nothing tells; worked out from what she says; said"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "read aloud or together: {text}",
+   "ask": "say one claim at a time: {c1} | {c2} | {c3} | child decides for each: the text says it, I can work it out, or nothing tells | ask each time: which words? | in the same order: {key} | then child makes three claims about it for you, one of each kind | ask: what would you like to ask the writer?",
+   "watch": [
+    {
+     "see": "points to words for what was worked out",
+     "means": "may know where an inference comes from",
+     "next": "do it with one page of a real book"
+    },
+    {
+     "see": "calls everything true that could be",
+     "means": "may be filling the gaps with own ideas",
+     "next": "ask: could it also be otherwise? do the words forbid it?"
+    },
+    {
+     "see": "says nothing tells to all that is not written",
+     "means": "careful; may not trust own thinking yet",
+     "next": "ask: what would have to be so for these words to make sense?"
+    },
+    {
+     "see": "disagrees with the printed answer and has a clue",
+     "means": "may well be right",
+     "next": "let the clue decide"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "do-not-say-it",
+   "can": "unsaid",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "secret": [
+      "she is cold",
+      "he is in a hurry",
+      "it is somebody’s birthday",
+      "they have just had a quarrel",
+      "nobody has slept well",
+      "the house is by the sea"
+     ]
+    }
+   },
+   "materials": "paper and pencil",
+   "setup": "only child sees this secret: {secret}",
+   "ask": "child writes two or three sentences that let you work it out, without using the word or saying it | you read them aloud and say what you worked out, and from which words | swap: child gives you a secret | ask: which clue was the strongest? was there one that could also mean something else? | child makes one clue a little harder",
+   "watch": [
+    {
+     "see": "shows it by what people do, see or say",
+     "means": "may see how writers leave gaps on purpose",
+     "next": "look for such a place in a book"
+    },
+    {
+     "see": "says it in another word, such as freezing for cold",
+     "means": "half of the way",
+     "next": "ask: what would I see if I stood there?"
+    },
+    {
+     "see": "you work out something else",
+     "means": "one clue can fit two things",
+     "next": "child adds one more clue"
+    },
+    {
+     "see": "writes nothing",
+     "means": "may have no picture yet",
+     "next": "act it out first, then write what you did"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "which-clue-would-settle-it",
+   "can": "settle",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "text": "Lu came home without his bike. He went straight to his room.",
+      "a": "the bike was stolen",
+      "b": "he lent it to a friend",
+      "settle": "a call: thanks for the bike; or a cut lock in his hand"
+     },
+     {
+      "text": "The lamp in number nine burned all night.",
+      "a": "somebody could not sleep",
+      "b": "they went away and forgot it",
+      "settle": "a shadow behind the curtain; or mail piling up at the door"
+     },
+     {
+      "text": "The two friends did not speak all the way home.",
+      "a": "they had quarreled",
+      "b": "they were both very tired",
+      "settle": "one crosses the street to walk alone; or both yawn"
+     },
+     {
+      "text": "When the band began to play, Grandma wiped her eyes.",
+      "a": "the song made her sad",
+      "b": "she was happy",
+      "settle": "she smiles and sings along; or she leaves the room. It can be both at once"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "read: {text}",
+   "ask": "say: one reader thinks: {a}. another thinks: {b} | ask: does the text decide? | child makes up one more sentence that would speak for the first | and one that would speak for the second | some ways: {settle} | ask: what third thing could it be? | ask: if it were somebody you know, how could you find out? | by asking them, kindly",
+   "watch": [
+    {
+     "see": "finds a sentence that changes the answer",
+     "means": "may see how a clue works",
+     "next": "child makes up a start with two meanings"
+    },
+    {
+     "see": "stays with one reading",
+     "means": "the first idea is strong",
+     "next": "ask: is there a word that rules the other one out?"
+    },
+    {
+     "see": "says: we cannot know",
+     "means": "right, so far",
+     "next": "ask: what would you need to see?"
+    },
+    {
+     "see": "starts to talk about a quarrel or a sad thing of their own",
+     "means": "the story came close",
+     "next": "listen, thank them, and leave the game for now"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "changing a prediction when new clues come": "making-predictions covers it",
+  "clues in a mystery": "mystery-stories-introduction has them",
+  "reading real faces": "a face does not show for certain what somebody feels"
+ },
+ "sources": [
+  "https://frontiersin.org/articles/10.3389/fpsyg.2014.00168/full",
+  "https://ies.ed.gov/sites/default/files/rel-west/document/2025/01/Improving%20Reading%20Comprehension%20in%20Kindergarten%20Through%203rd%20Grade.pdf"
+ ],
+ "lines": {
+  "work.coat": "what can you work out, though the text does not say it?",
+  "work.coat.why": "water on the coat and a wet umbrella point to rain; the umbrella itself is named in the text",
+  "work.bowl": "what can you work out, though the text does not say it?",
+  "work.bowl.why": "a full bowl, cat food and calling point to a missing cat; where she is, nobody tells",
+  "work.noon": "what can you work out, though the text does not say it?",
+  "work.noon.why": "he worked all night and lies down at noon; most people sleep at night, but the text says noon",
+  "work.beach": "what can you work out, though the text does not say it?",
+  "work.beach.why": "thick coats point to cold; not every day on a beach is hot",
+  "work.ticket": "what can you work out, though the text does not say it?",
+  "work.ticket.why": "the driver sees a dog that needs a ticket; how the dog feels is not told",
+  "work.candles": "what can you work out, though the text does not say it?",
+  "work.candles.why": "eighty-one candles are for eighty-one years; we often think of children when we read of birthdays",
+  "work.truck": "what can you work out, though the text does not say it?",
+  "work.truck.why": "boxes, bare walls and a truck belong together; where they will live is not told",
+  "work.chair": "what can you work out, though the text does not say it?",
+  "work.chair.why": "tiny chairs, small coats and low hooks are made for small people; her knees show that she is not one of them",
+  "work.cheese": "what can you work out, though the text does not say it?",
+  "work.cheese.why": "it makes him ill, so he gives it away; who made the lunch is open",
+  "work.snowman": "what can you work out, though the text does not say it?",
+  "work.snowman.why": "a puddle means that snow has melted",
+  "work.page": "what can you work out, though the text does not say it?",
+  "work.page.why": "the class stands up for her, and she tells them what to do",
+  "work.letter": "what can you work out, though the text does not say it?",
+  "work.letter.why": "she dances after reading it; what the good news was, we do not know",
+  "clue.cold": "what tells you best that Raj was cold?",
+  "clue.cold.why": "stiff fingers around something hot: he wants to warm them",
+  "clue.waits": "what tells you best that Mr. Ito was waiting for somebody?",
+  "clue.waits.why": "people come in by the door; wiping a clean table fills the time",
+  "clue.unsure": "what tells you best that Sara was not sure?",
+  "clue.unsure.why": "somebody who is sure lets the answer stand",
+  "clue.car": "what tells you best that nobody had driven the car for a long time?",
+  "clue.car.why": "grass needs time to grow, and driving would have crushed it",
+  "clue.cross": "what tells you best that Dan was cross?",
+  "clue.cross.why": "what he does speaks louder than what he says",
+  "clue.doll": "what tells you best that the doll cost too much?",
+  "clue.doll.why": "she counts, sighs and puts it back; the day has nothing to do with it",
+  "clue.soup": "what tells you best that Uncle Jo did not like the soup?",
+  "clue.soup.why": "he is polite with his words, and the plant gets the soup",
+  "clue.twin": "what tells you best that she did not want to go up?",
+  "clue.twin.why": "she makes herself small so that he will not see her",
+  "clue.house": "what tells you best that nobody had been in the room for a while?",
+  "clue.house.why": "dust grows thick when nobody wipes it or uses the thing",
+  "clue.hat": "what tells you best that Mia found the hat funny?",
+  "clue.hat.why": "she holds back a laugh; her words are only polite"
+ }
+}

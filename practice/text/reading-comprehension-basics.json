@@ -1,0 +1,171 @@
+{
+  "title": "Understanding what you read",
+  "intro": "Your child is learning to understand what a text says, which is more than saying the words right.",
+  "errors": {
+    "gives-the-topic-only": {
+      "means": "Your child has found what it is about, not yet what is said.",
+      "next": "Ask, \"And what about it?\""
+    },
+    "gives-one-detail": {
+      "means": "Your child may be taking the clearest sentence for the whole.",
+      "next": "Ask, \"Are the other sentences also about that?\""
+    },
+    "goes-by-what-is-usual": {
+      "means": "Your child may be reading with own knowledge and skipping the words, which is common around seven.",
+      "next": "Put a finger on the words that say it."
+    },
+    "takes-another-fact": {
+      "means": "Your child may have stopped at the first number or name.",
+      "next": "Read the question again, then look for that very thing."
+    },
+    "overlooks-it": {
+      "means": "Your child may not have looked at each sentence.",
+      "next": "Read it once more, one sentence at a time."
+    }
+  },
+  "tasks": {
+    "what-does-it-say-all-in-all": {
+      "title": "What does it say?",
+      "about": "This checks whether your child can choose the main idea of a short text."
+    },
+    "go-by-the-text": {
+      "title": "Go by the text",
+      "about": "This checks whether your child answers from the text, also when it says something unusual."
+    },
+    "the-text-with-no-title": {
+      "title": "The text with no title",
+      "materials": "No materials.",
+      "setup": "Say, \"Listen. I will not tell you what this is about.\" Read it aloud: {text}",
+      "say": "Ask, \"Did you know all the words? What is it about?\" Your child tells back what stayed. Say the title, {title}, and read again. Ask, \"What makes sense now? Which word meant something else than you first thought? What does that tell you about reading on a new subject?\" Your child makes up a riddle text without a title for you.",
+      "watch": [
+        {
+          "see": "Guesses the subject before you say it.",
+          "means": "Your child put the clues together.",
+          "next": "Ask, \"At which sentence did you know?\""
+        },
+        {
+          "see": "Remembers much more the second time.",
+          "means": "Knowing the subject gave the words a place.",
+          "next": "Before a new book on facts, talk about the subject first."
+        },
+        {
+          "see": "Has another idea that fits.",
+          "means": "It may be just as good.",
+          "next": "Check it line by line."
+        },
+        {
+          "see": "Is annoyed not to know.",
+          "means": "This is what a hard text feels like.",
+          "next": "Say, \"You read well. The text kept a secret.\""
+        }
+      ]
+    },
+    "one-line-and-two-proofs": {
+      "title": "One line and two proofs",
+      "materials": "You need {what}. Also paper and a pencil.",
+      "setup": "Read it together or by turns.",
+      "say": "Cover the text. Ask, \"In one word, what is it about?\" That is the topic. Ask, \"What does it say about that?\" That sentence is the main idea. Uncover it, and your child finds two details that show it. Ask, \"Is there a sentence you did not understand? What did you know before that helped?\" Then say a main idea that is much too small or too wide. Your child says why it does not fit.",
+      "watch": [
+        {
+          "see": "Says a sentence, not only a word.",
+          "means": "Your child may tell topic and main idea apart.",
+          "next": "Try a longer text."
+        },
+        {
+          "see": "Tells all that is left in mind.",
+          "means": "Your child has understood much and not weighed it yet.",
+          "next": "Ask, \"If you could keep one sentence, which one?\""
+        },
+        {
+          "see": "Reads the first sentence aloud.",
+          "means": "Sometimes that is the main idea, not always.",
+          "next": "Ask, \"Do the other sentences help that one?\""
+        },
+        {
+          "see": "Reads slowly and tells it well.",
+          "means": "Understanding does not depend on speed.",
+          "next": "Tell your child what you noticed in the telling."
+        }
+      ]
+    },
+    "the-blick-in-the-sarn": {
+      "title": "The blick in the sarn",
+      "materials": "No materials.",
+      "setup": "Say, \"Some of these words are made up.\" Read it aloud: {text}",
+      "say": "Ask, \"{q}\" Your child answers from the text. Right answers: {a}. Ask, \"Were your answers right? Do you know what happened?\" You can answer by copying words. Your child now puts real words in place of the made-up ones. One way: {real} Ask, \"How can you find out if you have understood a page?\" Say it in your own words, draw it or act it out.",
+      "watch": [
+        {
+          "see": "Laughs and says it makes no sense.",
+          "means": "Your child sees the trick.",
+          "next": "Your child makes up such a text for you."
+        },
+        {
+          "see": "Thinks that the right answers show understanding.",
+          "means": "They often do, not here.",
+          "next": "Ask, \"What does a blick look like?\""
+        },
+        {
+          "see": "Finds other real words than these.",
+          "means": "That is fine if the sentences fit together.",
+          "next": "Ask, \"Which word told you most?\""
+        },
+        {
+          "see": "Finds the made-up words hard to say.",
+          "means": "Nobody has ever said them before.",
+          "next": "You read, and your child answers."
+        }
+      ],
+      "values": {
+        "the duck fell into the mud. It was all dirty. So the duck wobbled home and sat by the fire.": "The duck fell into the mud. It was all dirty. So the duck wobbled home and sat by the fire.",
+        "two boys were pulling on the rug. The big boy pulled too far. Now there is a hole in the rug.": "Two boys were pulling on the rug. The big boy pulled too far. Now there is a hole in the rug.",
+        "every day the shop opens at six. People bring their old shoes. She turns them into new shoes.": "Every day the shop opens at six. People bring their old shoes. She turns them into new shoes."
+      }
+    }
+  },
+  "lines": {
+    "main.orlo": "What does it say, all in all? Tap one. Then tap the check mark.",
+    "main.orlo.why": "People, mail and school each show how boats do the work of cars.",
+    "main.wall": "What does it say, all in all? Tap one. Then tap the check mark.",
+    "main.wall.why": "No paint, no rot and hundreds of years all show how well the walls last.",
+    "main.swim": "What does it say, all in all? Tap one. Then tap the check mark.",
+    "main.swim.why": "Sniff, paw, swim: the steps lead to the end.",
+    "main.bell": "What does it say, all in all? Tap one. Then tap the check mark.",
+    "main.bell.why": "The baby, the shopkeepers and the town all have trouble with the bell.",
+    "main.paper": "What does it say, all in all? Tap one. Then tap the check mark.",
+    "main.paper.why": "Each sentence has something old that turns into something new.",
+    "main.roof": "What does it say, all in all? Tap one. Then tap the check mark.",
+    "main.roof.why": "All the carrying, and the beans at the end, show what it took to make the garden.",
+    "main.ferry": "What does it say, all in all? Tap one. Then tap the check mark.",
+    "main.ferry.why": "It ran every hour before, then the bridge opened, and now few people ride.",
+    "main.market": "What does it say, all in all? Tap one. Then tap the check mark.",
+    "main.market.why": "So many people come that you can hardly move, and they stay until two.",
+    "main.glass": "What does it say, all in all? Tap one. Then tap the check mark.",
+    "main.glass.why": "The floor, the fish and staying dry all tell what such a boat is good for.",
+    "main.twins": "What does it say, all in all? Tap one. Then tap the check mark.",
+    "main.twins.why": "People mix them up, so they look alike. All else about them differs.",
+    "says.lunch": "When is lunch at Bo's school? Tap one. Then tap the check mark.",
+    "says.lunch.why": "The text says ten. In many schools it is later, but not here.",
+    "says.bed": "Where does Nell sleep? Tap one. Then tap the check mark.",
+    "says.bed.why": "The cat has the bed, so Nell takes the sofa.",
+    "says.light": "Which light tells you that you can start? Tap one. Then tap the check mark.",
+    "says.light.why": "On a street it would be green. This machine has its own rule.",
+    "says.july": "What was the weather like on his birthday? Tap one. Then tap the check mark.",
+    "says.july.why": "South of the equator, July is in winter. The skating fits, too.",
+    "says.hare": "Who was faster? Tap one. Then tap the check mark.",
+    "says.hare.why": "In the old fable the tortoise wins. In this one the hare does not stop.",
+    "says.giant": "How big is Tiny beside the baby? Tap one. Then tap the check mark.",
+    "says.giant.why": "The text says that he is even smaller than the baby.",
+    "says.swim2": "Who taught Grandpa to swim? Tap one. Then tap the check mark.",
+    "says.swim2.why": "Often the older ones teach the younger. Here it is the other way around.",
+    "says.ship": "When do they have breakfast? Tap one. Then tap the check mark.",
+    "says.ship.why": "They get up at six in the evening, so seven is in the evening, too.",
+    "says.dragon": "Who fought the dragon? Tap one. Then tap the check mark.",
+    "says.dragon.why": "In many old tales it is the prince. Not in this one.",
+    "says.shop": "What can you buy there on Saturday? Tap one. Then tap the check mark.",
+    "says.shop.why": "The text says that on Saturday the family bakes bread there and sells it.",
+    "says.truck": "What color is the truck? Tap one. Then tap the check mark.",
+    "says.truck.why": "Many fire trucks are red, but the text names a color only for the flag.",
+    "says.cake": "Who baked the cake? Tap one. Then tap the check mark.",
+    "says.cake.why": "The text tells who cut it and who ate first, not who baked it."
+  }
+}

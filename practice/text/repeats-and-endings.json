@@ -1,0 +1,178 @@
+{
+  "title": "Repeat signs and endings",
+  "intro": "Your child is learning what repeat signs and first and second endings tell a player to do.",
+  "errors": {
+    "plays-it-once": {
+      "means": "Your child may not have noticed the dots.",
+      "next": "Stop at each end sign and ask, \"Have I been back yet?\""
+    },
+    "goes-back-too-far": {
+      "means": "This would be right if there were no start sign.",
+      "next": "Look back until you find the start sign, with its dots facing you."
+    },
+    "plays-both-endings": {
+      "means": "The two endings stand side by side, so your child may play both.",
+      "next": "The second time, cover ending 1 with your finger."
+    },
+    "plays-the-same-ending-twice": {
+      "means": "Your child may have forgotten ending 2.",
+      "next": "Ask, \"Which time is it?\""
+    },
+    "repeats-too-little": {
+      "means": "Your child may think that the sign belongs to the bar beside it.",
+      "next": "Look for where the part begins."
+    },
+    "repeats-the-wrong-part": {
+      "means": "Your child may be unsure where the signs stand.",
+      "next": "Write down what lies between the start sign and the end sign."
+    }
+  },
+  "tasks": {
+    "which-way-does-it-go": {
+      "title": "Which way does it go?",
+      "about": "This checks whether your child can follow repeat signs and two endings."
+    },
+    "the-short-way-to-write-it": {
+      "title": "The short way to write it",
+      "about": "This checks whether your child can write what is heard with repeat signs."
+    },
+    "walk-the-page": {
+      "title": "Walk the page",
+      "materials": "One sheet of paper for each move and each sign, and tape or a table.",
+      "setup": "‖: is the start sign, with dots facing what is repeated. :‖ is the end sign: go back once. Write each move and sign on its own sheet and lay them in a row without the commas: {row} Tape them down, or point on a table.",
+      "say": "Ask, \"How many moves will it be?\" Your child walks beside the row, or points, and does what is there while you watch. If a sign is missed, ask, \"What did this one want?\" The path: {path}. Your child moves or adds one sign, and you walk. Ask, \"What has changed?\" On real music the letters are bars.",
+      "watch": [
+        {
+          "see": "Goes back to the right place and then on.",
+          "means": "Your child may read the signs as orders.",
+          "next": "Write one with two repeats."
+        },
+        {
+          "see": "Goes round and round.",
+          "means": "Your child reads back as back each time.",
+          "next": "Say, \"Once back, then on.\" Lay a coin on the sign after the first time."
+        },
+        {
+          "see": "Does both endings in a row.",
+          "means": "The two lie side by side.",
+          "next": "Turn over ending 1 after the first time."
+        },
+        {
+          "see": "Goes back to the very start each time.",
+          "means": "Your child is overlooking the start sign.",
+          "next": "Ask, \"Where do the dots face you?\""
+        }
+      ],
+      "safety": "Step beside the sheets, not on them. Clear the floor. Wear shoes or go barefoot, not in socks. Step softly.",
+      "values": {
+        "‖: clap, nod :‖ turn": "‖: clap, nod :‖ turn.",
+        "clap ‖: nod, tap :‖ turn": "clap ‖: nod, tap :‖ turn.",
+        "‖: Clap, Nod, 1. Tap :‖ 2. Turn": "‖: Clap, Nod, 1. Tap :‖ 2. Turn.",
+        "clap, tap :‖ nod": "clap, tap :‖ nod."
+      }
+    },
+    "make-it-short": {
+      "title": "Make it short",
+      "materials": "Paper and a pencil.",
+      "setup": "Say this aloud in an even beat and write it in full: {long}.",
+      "say": "Your child finds what comes twice and writes it with as few words as possible, using ‖: and :‖, and two endings if needed. Say it from the short version only. Ask, \"Is it still the same?\" One way: {short}. Ask, \"How many words did we save? When is it not worth it?\" Then your child makes a long one for you.",
+      "watch": [
+        {
+          "see": "Writes a short one that gives back the long one.",
+          "means": "Your child may use the signs both ways.",
+          "next": "Try one with two endings."
+        },
+        {
+          "see": "Shortens so far that something is lost.",
+          "means": "Your child is eager to save.",
+          "next": "Say it from the page and compare word by word."
+        },
+        {
+          "see": "Finds another short way.",
+          "means": "There can be more than one.",
+          "next": "Check it: does it give the same?"
+        },
+        {
+          "see": "Writes \"twice\" beside it instead of signs.",
+          "means": "That is clear, too, and some pages do so.",
+          "next": "Ask, \"Could you show it with dots?\""
+        }
+      ],
+      "values": {
+        "‖: tea, bread :‖ jam": "‖: tea, bread :‖ jam",
+        "‖: Up, Down, 1. Side :‖ 2. Stop": "‖: Up, Down, 1. Side :‖ 2. Stop",
+        "ding ‖: dong :‖ ding": "ding ‖: dong :‖ ding",
+        "‖: hop :‖ ‖: clap :‖ bow": "‖: hop :‖ ‖: clap :‖ bow"
+      }
+    },
+    "two-endings-for-one-tune": {
+      "title": "Two endings for one tune",
+      "materials": "Paper and a pencil.",
+      "setup": "We made it up. Write it with signs: ‖: {start} 1. {e1} :‖ 2. {e2}",
+      "say": "Say or sing it after the signs, on any tune. Ask, \"How does it feel after ending 1, and after ending 2?\" Read it with the endings swapped. Ask, \"Which one wants to go on, and which can stop?\" Your child writes a new ending 1 or 2. Ask, \"Why not simply write the same end twice?\" On real music, if you have some, look for two brackets marked \"1.\" and \"2.\"",
+      "watch": [
+        {
+          "see": "Says that ending 1 leaves it open and ending 2 closes.",
+          "means": "Your child may hear why there are two.",
+          "next": "Hum two endings with no words."
+        },
+        {
+          "see": "Likes them swapped.",
+          "means": "That is also possible.",
+          "next": "Ask, \"Would the listeners know that it is over?\""
+        },
+        {
+          "see": "Says both, one after the other.",
+          "means": "The two stand side by side.",
+          "next": "Cover ending 1 the second time."
+        },
+        {
+          "see": "Finds no real music at home.",
+          "means": "Many homes have none.",
+          "next": "A hymn book, a school book or the library may have some."
+        }
+      ],
+      "safety": "Sing, do not shout. Nothing loud close to an ear. Play music at a volume you can talk over."
+    }
+  },
+  "lines": {
+    "path.p1": "Each letter is a bar. ‖: starts a repeat and :‖ ends it. What is played? Tap one. Then tap the check mark.",
+    "path.p1.why": "A and B stand between the signs. They come twice, and then C.",
+    "path.p2": "Each letter is a bar. ‖: starts a repeat and :‖ ends it. What is played? Tap one. Then tap the check mark.",
+    "path.p2.why": "The start sign stands after A, so only B comes twice.",
+    "path.p3": "Each letter is a bar. ‖: starts a repeat and :‖ ends it. What is played? Tap one. Then tap the check mark.",
+    "path.p3.why": "There is no start sign, so you go back to the beginning.",
+    "path.p4": "Each letter is a bar. ‖: starts a repeat and :‖ ends it. What is played? Tap one. Then tap the check mark.",
+    "path.p4.why": "There are two repeats. First A comes twice, then B twice.",
+    "path.p5": "Each letter is a bar. ‖: starts a repeat and :‖ ends it. What is played? Tap one. Then tap the check mark.",
+    "path.p5.why": "You go back to the start sign before B, not to A.",
+    "path.e1": "Each letter is a bar. ‖: starts a repeat and :‖ ends it. The numbers mark the two endings. What is played? Tap one. Then tap the check mark.",
+    "path.e1.why": "First come A and ending 1, then A and ending 2. The second time you skip B.",
+    "path.e2": "Each letter is a bar. ‖: starts a repeat and :‖ ends it. The numbers mark the two endings. What is played? Tap one. Then tap the check mark.",
+    "path.e2.why": "The second time you jump over C to D.",
+    "path.e3": "Each letter is a bar. ‖: starts a repeat and :‖ ends it. The numbers mark the two endings. What is played? Tap one. Then tap the check mark.",
+    "path.e3.why": "After ending 2 the piece goes on.",
+    "path.e4": "Each letter is a bar. ‖: starts a repeat and :‖ ends it. The numbers mark the two endings. What is played? Tap one. Then tap the check mark.",
+    "path.e4.why": "You go back only to B, and then comes ending 2.",
+    "path.p6": "Each letter is a bar. ‖: starts a repeat and :‖ ends it. What is played? Tap one. Then tap the check mark.",
+    "path.p6.why": "The sign stands at the end and there is no start sign, so all of it comes once more.",
+    "short.w1": "This is what you hear, bar by bar. Which short way writes it? Tap one. Then tap the check mark.",
+    "short.w1.why": "Only A comes twice.",
+    "short.w2": "This is what you hear, bar by bar. Which short way writes it? Tap one. Then tap the check mark.",
+    "short.w2.why": "A and B come as a pair, two times.",
+    "short.w3": "This is what you hear, bar by bar. Which short way writes it? Tap one. Then tap the check mark.",
+    "short.w3.why": "Without the start sign one would go back to A.",
+    "short.w4": "This is what you hear, bar by bar. Which short way writes it? Tap one. Then tap the check mark.",
+    "short.w4.why": "Each of them has a repeat of its own.",
+    "short.w5": "This is what you hear, bar by bar. Which short way writes it? Tap one. Then tap the check mark.",
+    "short.w5.why": "The start is the same, and only the endings differ.",
+    "short.w6": "This is what you hear, bar by bar. Which short way writes it? Tap one. Then tap the check mark.",
+    "short.w6.why": "A B comes twice, first with C, then with D.",
+    "short.w7": "This is what you hear, bar by bar. Which short way writes it? Tap one. Then tap the check mark.",
+    "short.w7.why": "A comes only once, so the start sign stands after it.",
+    "short.w8": "This is what you hear, bar by bar. Which short way writes it? Tap one. Then tap the check mark.",
+    "short.w8.why": "B alone stands between the signs.",
+    "short.w9": "This is what you hear, bar by bar. Which short way writes it? Tap one. Then tap the check mark.",
+    "short.w9.why": "Nothing comes twice, so there is nothing to shorten."
+  }
+}

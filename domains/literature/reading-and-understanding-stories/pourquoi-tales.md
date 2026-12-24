@@ -28,28 +28,40 @@ status: validated
 A pourquoi tale is a folk story that explains why something in nature is the way it is, such as why the leopard has spots or why mosquitoes buzz. *Pourquoi* is the French word for "why." These stories come from cultures all over the world, and their explanations are imaginative, not scientific. The plot usually builds through cause and effect to a final change that is still true "to this day."
 
 ## How It's Best Learned
-Read two pourquoi tales from different cultures, then find the sentence near the end that tells what changed forever. Fill in a chart with three boxes: what things were like before, what happened, and how things are now. Then let students pick an animal feature, such as a rabbit's long ears, and write their own short pourquoi tale.
+1. Read or listen to one of the tales below, or one from the library.
+2. Say whose tale it is: which people or place, and who wrote it down.
+3. Draw three boxes: before, what happened, since then.
+4. Fill them in. For the bear of Norway: a long tail; he fished with it through the ice, and it froze; a short tail.
+5. Ask what made it happen: a trick, pride or kindness.
+6. Then make one up about something small, such as why socks go missing.
+7. Begin with "Once, all socks ..." and end with "Since then ..."
+8. Write under it: I made this up. Do not call your own tale an old tale of some people.
+9. Last, find out what is really known about it.
+
+If you are stuck, begin with the end, and ask what could have made it so.
 
 ## Common Misconceptions
-- A pourquoi tale gives the scientific reason for something. (It gives a story reason. Science explains the leopard's spots through biology, while a pourquoi tale invents a memorable event.)
-- Pourquoi tales come from only one country. (They are found in many traditions, including West African, Native American and Asian folklore, and authors such as Rudyard Kipling have written their own.)
-- Every story with an animal in it is a pourquoi tale. (It must explain the origin of something. A fable with animals usually teaches a lesson instead.)
+- You may think a pourquoi tale gives the real reason. It gives a story. What is so is found out by looking and testing.
+- You may think every tale with an animal is a pourquoi tale. Something must stay changed at the end. A fable shows how to act.
+- You may think each text with "why" in the title is one. It can also be a report.
+- You may hear "an old African tale." Ask which people or place, since Africa has many hundreds of peoples.
+- You may think anybody may tell every old tale. Some are holy, or are told only by some people or at some times. Ask, and leave those to them.
 
 ## Questions
 ```yaml
-- question: "What does a pourquoi tale explain?"
+- question: "What is special about a pourquoi tale?"
   type: multiple-choice
   options:
-    - "How to solve a math problem"
-    - "Why something in nature is the way it is, using an imaginative story"
-    - "The true history of a famous king"
-    - "How to build a house step by step"
+    - "It has animals in it."
+    - "It tells how something came to be."
+    - "It shows that you should never tell a lie to a friend."
+    - "It is always very old."
   answer: 1
-  explanation: "Pourquoi means 'why' in French. These tales answer 'why' questions about nature, like why the sun and moon live in the sky, with a story instead of a science lesson."
-- question: "A pourquoi tale gives the scientific explanation for an animal's features."
+  explanation: "It is made up and ends with something that has been so ever since. Some have no animals, and some were written by authors not long ago."
+- question: "A tale says that Bear has a short tail because it froze in the ice. This is how scientists explain it, too."
   type: true-false
   answer: false
-  explanation: "Pourquoi tales are imaginative. They tell a made-up event, like a camel being punished with a hump, to explain a feature. Scientists explain the same features with evidence."
+  explanation: "The tale from Norway is made up. Bears are born with short tails. To find out more, people look at bones and at living bears."
 - question: "Which title most likely belongs to a pourquoi tale?"
   type: multiple-choice
   options:
@@ -59,21 +71,21 @@ Read two pourquoi tales from different cultures, then find the sentence near the
     - "The Camel Who Learned to Share"
   answer: 1
   explanation: "'How the Camel Got His Hump' is one of Rudyard Kipling's Just So Stories (1902) and explains an animal feature. 'Ten Facts About Camels' is nonfiction, and 'The Camel Who Learned to Share' sounds like a fable with a lesson."
-- question: "In the West African tale 'Why Mosquitoes Buzz in People's Ears,' a mosquito's silly lie starts a chain of trouble among the animals. Why is cause and effect so important in this kind of story?"
+- question: "A tale from the south of what is now Nigeria tells why Sun and Moon live in the sky: Sun built a very big house, so Water came in. Why does the order of events matter?"
   type: short-answer
-  answer: "Each event causes the next one, and the chain leads to the final result that explains something we still see today, like mosquitoes buzzing in people's ears."
-  explanation: "A pourquoi tale needs a clear chain of causes so that the ending feels earned. Verna Aardema's retelling, illustrated by Leo and Diane Dillon, won the Caldecott Medal in 1976."
+  answer: "One thing leads to the next. Sun builds a big house, so Water can visit. Water rises, so Sun and Moon sit on the roof and then go up into the sky, where they still are."
+  explanation: "A pourquoi tale needs a chain of causes that ends in what we see today. Without the big house there is no flood, and without the flood Sun and Moon would still live on the earth. Elphinstone Dayrell printed this tale in 1910."
 ```
 
 ## Explainer
-Long before people had science books, they still wondered about the world. Why does the turtle have a cracked shell? Why do mosquitoes whine in our ears? Why does the sun live in the sky? One way people answered these questions was with stories. We call them pourquoi tales. *Pourquoi* (say "poor-KWAH") is French for "why."
+Why does a bean have a dark mark? Why does the sun live in the sky? People everywhere like to ask why. One kind of answer is a story: a **pourquoi tale**. *Pourquoi* (say "poor-KWAH") is French for "why." We do not know if the tellers believed these tales. Some told them for fun, or to say something about pride or tricks. The people who told them also knew nature well.
 
-A pourquoi tale usually starts by describing a time long ago when things were different. Maybe the leopard had no spots, or the camel had a flat back. Then something happens. A character does something foolish, proud, clever or kind. That action causes a change. At the end, the story tells us the change has lasted "to this day." So the leopard still has spots, and the camel still has a hump.
+Such a tale has three parts: before, what happened and since then. Here is one from Norway, collected by Asbjørnsen and Moe and put into English by George Webbe Dasent. Bear had a long tail. Fox, who had some stolen fish, told him to put his tail through a hole in the ice and wait. The tail froze fast. Bear pulled, and it snapped off. To this day he has a stump. Before, he had a long tail; since then, a short one. Do not try it: nobody goes on ice unless a grown-up knows that it is safe.
 
-Cause and effect drives these stories. In the West African tale "Why Mosquitoes Buzz in People's Ears," a mosquito tells the iguana a silly lie. The iguana gets annoyed and puts sticks in his ears so he will not hear any more nonsense. That causes a chain of accidents among the other animals, and one of them leads to a sad loss. In the end, the animals blame the mosquito. Ever since, the mosquito buzzes in people's ears to ask if everyone is still angry. The ending makes sense because of every step before it.
+In a tale like this, one thing leads to the next. Here is one from the south of what is now Nigeria. Elphinstone Dayrell printed it in 1910 and did not say which people told it. Sun and Moon lived on the earth. Water never visited them, since their house was too small. So Sun built a very large one. Water came in with all the fish, and rose and rose. Sun and Moon sat on the roof. Then they had to go up into the sky, and there they are still. Without the big house there is no flood, and without the flood they would still live here. Verna Aardema's book *Why Mosquitoes Buzz in People's Ears* is another chain of this kind. That book, too, says only that the tale is West African. When the people are not named, notice it.
 
-Pourquoi tales come from all over the world. Some are very old folktales, passed down by storytellers. Others were written by authors who liked the form. Rudyard Kipling wrote a book of them called *Just So Stories* (1902), with titles such as "How the Camel Got His Hump" and "How the Leopard Got His Spots."
+Such tales are told in many parts of the world, so say whose they are. The bean with the black seam is from Germany, in the tales of the brothers Grimm. Straw lies over a brook as a bridge, and Coal burns her through. Bean laughs until she bursts, and a tailor sews her up with black thread. Some peoples have tales that are holy, or that only some people tell. Leave these to them. Some tales were written by one author: Rudyard Kipling made up "How the Camel Got His Hump" (*Just So Stories*, 1902). Grown-ups, read his book first: the old text of the leopard story has a slur for Black people.
 
-A scientist would explain a leopard's spots using evidence about how leopards hunt and hide. A pourquoi tale gives an imaginative reason instead. Both can be enjoyable, but they do different jobs.
+A tale gives a made-up reason. To find out what is so, people look, count and test. For example, the mark on a bean is the place where it was joined to its pod. Some questions are still open: nobody can say for sure why bears have such short tails. You can like the tale and want to know the answer, too.
 
 When you read a pourquoi tale, ask three questions. What was the world like before? What happened? What is still true today because of it? Then try writing one of your own.

@@ -22,7 +22,7 @@ status: validated
 The separation between adjacent bright fringes (fringe spacing Δy = λD/d) depends on wavelength, distance to screen (D), and source separation (d). Longer wavelengths and greater distances produce wider fringes; closer sources also widen fringes. This relationship quantifies the diffraction-like spreading of interference patterns.
 
 ## How It's Best Learned
-Start from a worked case: λ = 600 nm, D = 2.0 m and d = 0.40 mm give Δy = (600 × 10⁻⁹ × 2.0)/(0.40 × 10⁻³) = 3.0 mm. Then change one variable at a time; doubling d gives 1.5 mm. With a laser and a double slit, measure across ten fringes and divide by ten to cut the measurement error.
+Start from a worked case: λ = 600 nm, D = 2.0 m and d = 0.40 mm give Δy = (600 × 10⁻⁹ × 2.0)/(0.40 × 10⁻³) = 3.0 mm. Then change one variable at a time; doubling d gives 1.5 mm. For a double slit, a teacher or lab instructor sets up and switches on a class 2 laser made for teaching (at most 1 milliwatt), not a laser pointer, because the labels on pointers are often wrong. The laser is clamped, with the beam level and well below eye height, and ends on a matte screen or card. Nobody looks into the beam or its reflection, and watches, rings and other shiny things are out of the way: a reflected beam also harms. The beam can harm an eye for good, and it may not hurt at first; if an eye is hit, or may have been hit, see a doctor at once. Then measure across ten fringes on the screen and divide by ten to cut the measurement error. With no lab, use a photo of fringes with a scale.
 
 ## Common Misconceptions
 - Moving the slits farther apart spreads the fringes out. (d is in the denominator, so a larger slit separation packs the fringes closer together.)

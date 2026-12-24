@@ -1,0 +1,587 @@
+{
+ "topic": "writing-complete-sentences",
+ "understand": {
+  "need": "a complete sentence tells who or what, and what they do or are, and it can stand alone",
+  "alone": "because, when, if and after make a sentence lean on another one: When the bell rang ... what then?",
+  "who": "the dog that ate my shoe only says which dog; what about it?",
+  "order": "orders are complete: in Sit down! everybody knows that you is meant",
+  "two": "two complete sentences need a period between them, or a comma with and, but or so",
+  "long": "length does not decide: Birds sing. is complete, A long, cold, windy night. is not",
+  "use": "pieces are fine in talk, on signs, in messages and in stories, when the writer wants them; in school texts and letters to strangers complete ones help the reader"
+ },
+ "can": {
+  "kind": {
+   "claim": "recognize",
+   "does": "tells complete sentences from pieces and from two that ran together"
+  },
+  "mend": {
+   "claim": "recognize",
+   "does": "finds the way that really completes a piece"
+  },
+  "ask": {
+   "claim": "produce",
+   "does": "completes a piece in two ways by asking what is missing"
+  },
+  "grow": {
+   "claim": "produce",
+   "does": "makes a sentence longer and keeps it one sentence"
+  },
+  "use": {
+   "claim": "explain",
+   "does": "says where a piece works well and where it does not"
+  }
+ },
+ "errors": {
+  "piece-looks-complete": {
+   "looks": "calls a piece complete",
+   "suggests": "capital, period and a verb make it look done",
+   "next": "say it to somebody and stop: do they wait for more?"
+  },
+  "short-means-not-complete": {
+   "looks": "calls a short sentence or an order a piece",
+   "suggests": "may go by length, or miss the hidden you",
+   "next": "ask: could you say just that and be understood?"
+  },
+  "long-means-too-much": {
+   "looks": "takes one longer sentence for two",
+   "suggests": "may stop at the comma",
+   "next": "ask: could each part stand alone, just as it is?"
+  },
+  "misses-the-seam": {
+   "looks": "does not see that two sentences ran together",
+   "suggests": "reads on without a stop",
+   "next": "read it aloud: where does the first thought end?"
+  },
+  "adds-but-does-not-complete": {
+   "looks": "makes the piece longer, and it is still a piece",
+   "suggests": "may think that more words complete it",
+   "next": "ask: and? what about it?"
+  },
+  "spoils-another-part": {
+   "looks": "completes nothing and moves words about",
+   "suggests": "may be guessing",
+   "next": "read it aloud: does it make sense?"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "the groups may not be clear yet, or it is a guess",
+   "next": "say it aloud and stop: is it done, does it wait, or are there two?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "done-waiting-or-two",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "kind",
+    "groups": {
+     "w": "one complete sentence",
+     "p": "a piece: you wait for more",
+     "r": "two sentences that ran together"
+    },
+    "items": [
+     {
+      "t": "Stop!",
+      "g": "w",
+      "e": {
+       "p": "short-means-not-complete"
+      },
+      "w": "cmd"
+     },
+     {
+      "t": "Sit down, please.",
+      "g": "w",
+      "e": {
+       "p": "short-means-not-complete",
+       "r": "long-means-too-much"
+      },
+      "w": "cmd"
+     },
+     {
+      "t": "Because it rained, we stayed in.",
+      "g": "w",
+      "e": {
+       "r": "long-means-too-much"
+      },
+      "w": "dep"
+     },
+     {
+      "t": "When the bell rang, Mia ran home.",
+      "g": "w",
+      "e": {
+       "r": "long-means-too-much"
+      },
+      "w": "dep"
+     },
+     {
+      "t": "There is a hole in my sock.",
+      "g": "w",
+      "e": {
+       "p": "short-means-not-complete"
+      }
+     },
+     {
+      "t": "My sister and her friend sang.",
+      "g": "w",
+      "e": {
+       "r": "long-means-too-much"
+      }
+     },
+     {
+      "t": "Birds sing.",
+      "g": "w",
+      "e": {
+       "p": "short-means-not-complete"
+      }
+     },
+     {
+      "t": "The dog that bit me ran away.",
+      "g": "w",
+      "e": {
+       "r": "long-means-too-much"
+      }
+     },
+     {
+      "t": "Because it rained all day.",
+      "g": "p",
+      "e": {
+       "w": "piece-looks-complete"
+      },
+      "w": "lean"
+     },
+     {
+      "t": "When the bell rang.",
+      "g": "p",
+      "e": {
+       "w": "piece-looks-complete"
+      },
+      "w": "lean"
+     },
+     {
+      "t": "If you find my other glove.",
+      "g": "p",
+      "e": {
+       "w": "piece-looks-complete"
+      },
+      "w": "lean"
+     },
+     {
+      "t": "After the baby fell asleep.",
+      "g": "p",
+      "e": {
+       "w": "piece-looks-complete"
+      },
+      "w": "lean"
+     },
+     {
+      "t": "The dog that ate my shoe.",
+      "g": "p",
+      "e": {
+       "w": "piece-looks-complete"
+      },
+      "w": "which"
+     },
+     {
+      "t": "Running to the park.",
+      "g": "p",
+      "e": {
+       "w": "piece-looks-complete"
+      }
+     },
+     {
+      "t": "My sister and her best friend.",
+      "g": "p",
+      "e": {
+       "w": "piece-looks-complete"
+      }
+     },
+     {
+      "t": "In the box under the stairs.",
+      "g": "p",
+      "e": {
+       "w": "piece-looks-complete"
+      }
+     },
+     {
+      "t": "It rained we stayed in.",
+      "g": "r",
+      "e": {
+       "w": "misses-the-seam"
+      }
+     },
+     {
+      "t": "The bell rang Mia ran home.",
+      "g": "r",
+      "e": {
+       "w": "misses-the-seam"
+      }
+     },
+     {
+      "t": "My sock is wet I need a new one.",
+      "g": "r",
+      "e": {
+       "w": "misses-the-seam"
+      }
+     },
+     {
+      "t": "The dog barked the cat ran away.",
+      "g": "r",
+      "e": {
+       "w": "misses-the-seam"
+      }
+     },
+     {
+      "t": "I like soup my brother likes rice.",
+      "g": "r",
+      "e": {
+       "w": "misses-the-seam"
+      }
+     },
+     {
+      "t": "We found a key it opened nothing.",
+      "g": "r",
+      "e": {
+       "w": "misses-the-seam"
+      }
+     },
+     {
+      "t": "Dad made soup we set the table.",
+      "g": "r",
+      "e": {
+       "w": "misses-the-seam"
+      }
+     },
+     {
+      "t": "The bus was late we walked.",
+      "g": "r",
+      "e": {
+       "w": "misses-the-seam"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-one-completes-it",
+   "can": "mend",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "mend",
+    "items": [
+     {
+      "id": "rain",
+      "show": "Because it rained.",
+      "a": "Because it rained, we got wet.",
+      "no": {
+       "Because it rained hard all day long.": "adds-but-does-not-complete",
+       "It because rained.": "spoils-another-part"
+      }
+     },
+     {
+      "id": "bell",
+      "show": "When the bell rang.",
+      "a": "The bell rang.",
+      "no": {
+       "When the bell rang loudly.": "adds-but-does-not-complete",
+       "When rang the bell.": "spoils-another-part"
+      }
+     },
+     {
+      "id": "dog",
+      "show": "The dog that ate my shoe.",
+      "a": "The dog that ate my shoe is ill.",
+      "no": {
+       "The brown dog that ate it.": "adds-but-does-not-complete",
+       "The dog that my shoe.": "spoils-another-part"
+      }
+     },
+     {
+      "id": "park",
+      "show": "Running to the park.",
+      "a": "Ann is running to the park.",
+      "no": {
+       "Running very fast to the park with a ball.": "adds-but-does-not-complete",
+       "Running the to park.": "spoils-another-part"
+      }
+     },
+     {
+      "id": "two",
+      "show": "My sister and her friend.",
+      "a": "My sister and her best friend sang songs.",
+      "no": {
+       "My big sister and her friend.": "adds-but-does-not-complete",
+       "And my sister her friend.": "spoils-another-part"
+      }
+     },
+     {
+      "id": "box",
+      "show": "In the box under the stairs.",
+      "a": "It is in the box.",
+      "no": {
+       "In the little red box under the old stairs.": "adds-but-does-not-complete",
+       "Under the box in stairs the.": "spoils-another-part"
+      }
+     },
+     {
+      "id": "glove",
+      "show": "If you find my glove.",
+      "a": "If you find my glove, please call me.",
+      "no": {
+       "If you find my blue glove.": "adds-but-does-not-complete",
+       "You if find my glove.": "spoils-another-part"
+      }
+     },
+     {
+      "id": "night",
+      "show": "A long, cold, windy night.",
+      "a": "The night was cold.",
+      "no": {
+       "A long, dark, cold, windy night in January.": "adds-but-does-not-complete",
+       "A long and cold and.": "spoils-another-part"
+      }
+     },
+     {
+      "id": "baby",
+      "show": "After the baby fell asleep.",
+      "a": "The baby fell asleep.",
+      "no": {
+       "After the baby fell fast asleep.": "adds-but-does-not-complete",
+       "After fell the baby.": "spoils-another-part"
+      }
+     },
+     {
+      "id": "ate",
+      "show": "Ate all the plums.",
+      "a": "Who ate all the plums?",
+      "no": {
+       "Ate all the sweet ripe plums in the bowl.": "adds-but-does-not-complete",
+       "All plums the ate.": "spoils-another-part"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "and-what-about-it",
+   "can": "ask",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "piece": "The key under the mat.",
+      "q": "what about it?",
+      "ways": "The key under the mat is gone. / I found the key under the mat."
+     },
+     {
+      "piece": "When Grandpa sneezes.",
+      "q": "what happens then?",
+      "ways": "When Grandpa sneezes, the cat jumps. / Grandpa sneezes."
+     },
+     {
+      "piece": "Danced on the table.",
+      "q": "who did?",
+      "ways": "Two mice danced on the table. / Who danced on the table?"
+     },
+     {
+      "piece": "Because of the noise.",
+      "q": "what came of it?",
+      "ways": "Because of the noise, nobody slept. / I shut the window because of the noise."
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "say it to child, stop, and look as if you wait: {piece}",
+   "ask": "ask: are you done? what do you want to ask me? | a good question here: {q} | child writes two different complete sentences out of it | two ways: {ways} | read each aloud and stop: does anybody still wait? | then child says a piece to you and you ask",
+   "watch": [
+    {
+     "see": "asks for what is missing, then puts it in",
+     "means": "may hear when a sentence is not done",
+     "next": "child looks for a waiting piece in an own text"
+    },
+    {
+     "see": "adds words and it is still a piece",
+     "means": "longer feels more complete",
+     "next": "say it aloud and stop: do I still wait?"
+    },
+    {
+     "see": "takes the first word away, such as when",
+     "means": "clever, and right",
+     "next": "ask: does it still say the same?"
+    },
+    {
+     "see": "makes something silly",
+     "means": "fine if it is complete",
+     "next": "write it down"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "let-it-grow",
+   "can": "grow",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "start": [
+      "The cat ran.",
+      "A man laughed.",
+      "The door opened.",
+      "My aunt sings."
+     ],
+     "more": [
+      "when?",
+      "where?",
+      "what kind of?",
+      "why?"
+     ]
+    }
+   },
+   "materials": "paper and pencil, or strips of paper",
+   "setup": "write in the middle of the page: {start}",
+   "ask": "take turns; each turn answers one question and adds it to the sentence; begin with: {more} | write the whole new sentence each time | after each turn read it aloud: is it still one complete sentence? | go on until it is too full; then cut it into two complete ones | ask: which size did you like best? what would you leave out?",
+   "watch": [
+    {
+     "see": "new words, and it stays one sentence",
+     "means": "may keep the center in mind",
+     "next": "move one part to the front: how does it sound?"
+    },
+    {
+     "see": "joins more and more sentences with and",
+     "means": "this is a chain",
+     "next": "ask: where could a period go?"
+    },
+    {
+     "see": "the start gets lost",
+     "means": "a lot to hold at once",
+     "next": "underline who and what they do in color"
+    },
+    {
+     "see": "writes little and says much",
+     "means": "the writing itself may be the hard part",
+     "next": "you write, child decides where it goes"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "pieces-on-purpose",
+   "can": "use",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "piece": "Wet paint.",
+      "where": "on a sign",
+      "view": "good there: short, and you see the bench; in a letter you would write: The paint on the bench is wet."
+     },
+     {
+      "piece": "Silence. Then a bang.",
+      "where": "in a story",
+      "view": "good there: it makes you hold your breath; a writer chose it"
+     },
+     {
+      "piece": "Because I was ill.",
+      "where": "as an answer to: Why were you not here?",
+      "view": "good in talk: the question holds the other half; in a note to school you would write: I was not there because I was ill."
+     },
+     {
+      "piece": "Running late. Back at six.",
+      "where": "in a message to somebody at home",
+      "view": "good there: they know who writes; a stranger would ask who"
+     }
+    ]
+   },
+   "materials": "none; a page of a story, an ad or a package",
+   "setup": "show or say: {piece} | it stands {where}",
+   "ask": "ask: is it a complete sentence? does it work there? why? | one view: {view} | child makes a complete one out of it | ask: which is better in that place? | then hunt in the house for three more pieces that work | ask: who reads this, and what do they know already?",
+   "watch": [
+    {
+     "see": "says that it depends on the place and the reader",
+     "means": "may see that rules have a purpose",
+     "next": "child writes one thing twice: for a friend and for a stranger"
+    },
+    {
+     "see": "calls every piece a mistake",
+     "means": "may have learned it so for school",
+     "next": "ask: would you write a whole sentence on that sign?"
+    },
+    {
+     "see": "thinks that pieces are fine everywhere",
+     "means": "they are common around us",
+     "next": "read one to somebody who does not know what it is about"
+    },
+    {
+     "see": "finds a good one in a book",
+     "means": "a reader’s eye",
+     "next": "ask: what would be lost if it were complete?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "the first capital and the end mark": "simple-sentence-writing covers them",
+  "joining short sentences": "simple-sentence-writing has two-into-one",
+  "the words independent clause": "later grammar topics"
+ },
+ "sources": [
+  "https://owl.purdue.edu/owl/general_writing/mechanics/sentence_fragments.html"
+ ],
+ "lines": {
+  "kind": "what is it?",
+  "kind.w": "it tells who or what, and what they do or are; it can stand alone",
+  "kind.cmd": "an order is complete: everybody knows that you is meant",
+  "kind.dep": "the first part leans on the second one; together they are complete",
+  "kind.p": "something is missing: who does it, or what they do or are",
+  "kind.lean": "a word such as because, when, if or after makes you wait for the rest",
+  "kind.which": "it only says which one is meant; what about it?",
+  "kind.r": "each half could stand alone; between them you need a period, or a comma with a joining word",
+  "mend.rain": "this is only a piece: which one is a complete sentence?",
+  "mend.rain.why": "now we know what came of the rain",
+  "mend.bell": "this is only a piece: which one is a complete sentence?",
+  "mend.bell.why": "taking when away also completes it: nothing is left to wait for",
+  "mend.dog": "this is only a piece: which one is a complete sentence?",
+  "mend.dog.why": "now it says something about that dog",
+  "mend.park": "this is only a piece: which one is a complete sentence?",
+  "mend.park.why": "now we know who, and is belongs to running",
+  "mend.two": "this is only a piece: which one is a complete sentence?",
+  "mend.two.why": "now we know what they did",
+  "mend.box": "this is only a piece: which one is a complete sentence?",
+  "mend.box.why": "\"it is\" makes it whole; the long choice still tells only where",
+  "mend.glove": "this is only a piece: which one is a complete sentence?",
+  "mend.glove.why": "now we know what to do",
+  "mend.night": "this is only a piece: which one is a complete sentence?",
+  "mend.night.why": "was tells what the night was like",
+  "mend.baby": "this is only a piece: which one is a complete sentence?",
+  "mend.baby.why": "without after nobody waits for more",
+  "mend.ate": "this is only a piece: which one is a complete sentence?",
+  "mend.ate.why": "a question can be complete, too"
+ }
+}

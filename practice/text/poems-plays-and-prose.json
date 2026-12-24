@@ -1,0 +1,150 @@
+{
+ "title": "Poems, plays and prose",
+ "intro": "Your child is learning to tell poems, plays and prose apart and to read each in its own way.",
+ "errors": {
+  "rhyme-means-poem": {
+   "means": "Your child may be going by rhyme, as many first poems rhyme.",
+   "next": "Ask, \"Who decides where the line ends?\""
+  },
+  "talking-means-play": {
+   "means": "A story and a play both have people who speak, so your child may mix them up.",
+   "next": "Look for \"he said,\" and for a name in front of the words."
+  },
+  "reads-the-directions": {
+   "means": "The stage directions stand in the same line, so your child may say them too.",
+   "next": "Cover what is in the parentheses."
+  },
+  "reads-the-name": {
+   "means": "The name stands before the words, so your child may say it.",
+   "next": "Ask, \"Would you say your own name each time you speak?\""
+  },
+  "leaves-out-words": {
+   "means": "Your child may be taking only the first bit.",
+   "next": "Ask, \"What is left when the name and directions are gone?\""
+  },
+  "wrong-group": {
+   "means": "The groups may not be clear to your child yet, or it was a guess.",
+   "next": "Ask, \"Is it for acting? If not, does the writer decide where a line ends?\""
+  }
+ },
+ "tasks": {
+  "poem-play-or-prose": {
+   "title": "Poem, play or prose?",
+   "about": "This checks whether your child can tell a poem, a play and prose apart."
+  },
+  "what-is-said-aloud": {
+   "title": "What is said aloud?",
+   "about": "This checks whether your child can pick out the words an actor says from a line of a play."
+  },
+  "one-moment-three-ways": {
+   "title": "One moment, three ways",
+   "materials": "Paper and a pencil.",
+   "setup": "The moment: {moment}. Say together what you see and hear: {see}.",
+   "say": "Your child writes it as prose in two or three sentences, then as a poem in three or four short lines, then as a play with a name, what they say and one stage direction in parentheses. Read or act all three. Ask, \"What could the play show that the prose had to say? What did the poem leave out? Which fits this moment best?\"",
+   "watch": [
+    {
+     "see": "Brings out something else in each form.",
+     "means": "Your child may see what a form is for.",
+     "next": "Choose a longer moment."
+    },
+    {
+     "see": "Makes the poem by cutting up the same sentence.",
+     "means": "That is a fair start.",
+     "next": "Ask, \"Which words can go? Where do you want a pause?\""
+    },
+    {
+     "see": "Looks for rhymes and loses the moment.",
+     "means": "Your child may think that poems must rhyme.",
+     "next": "Say, \"Try it without. Keep one sound that you like.\""
+    },
+    {
+     "see": "Writes \"he said\" in the play.",
+     "means": "Your child is mixing it with a story.",
+     "next": "Put the name in front and leave \"he said\" out."
+    }
+   ]
+  },
+  "where-does-the-line-end": {
+   "title": "Where does the line end?",
+   "materials": "Paper and a pencil.",
+   "setup": "The words are {from}. Write them down as one long line: {run}",
+   "say": "Your child reads it aloud, marks where a new line could begin, writes it out that way and reads again. Ask, \"Where did you stop a little? What stands alone now?\" Compare: {key} Ask, \"What is different, and which do you like better?\" Put one break in a very odd place, read it and ask, \"What does that do?\" Only the poet knows why.",
+   "watch": [
+    {
+     "see": "Says what a break does, such as a stop or a surprise.",
+     "means": "Your child may hear lines.",
+     "next": "Your child writes four lines and tries two ways."
+    },
+    {
+     "see": "Breaks only at a period.",
+     "means": "That works well, too.",
+     "next": "Try one break in the middle of a thought."
+    },
+    {
+     "see": "Has other breaks than the printed poem.",
+     "means": "It is right as an own version.",
+     "next": "Say, \"Now it is another poem with the same words.\""
+    },
+    {
+     "see": "Reads over the breaks.",
+     "means": "Your child is reading for the sense.",
+     "next": "Wait one breath at the end of each line and listen."
+    }
+   ]
+  },
+  "the-narrator-is-ill": {
+   "title": "The narrator is ill",
+   "materials": "Paper and a pencil.",
+   "setup": "Read this: {text} Say, \"Today the narrator is ill. We have to do without.\"",
+   "say": "Your child underlines what a narrator tells and nobody says, such as the time, a wish or a feeling. Ask for each, \"How can we show it on a stage?\" Think of light, sound, a prop, a face or a line of talk. Your child writes the scene with names, words and stage directions. Act it together. Ask, \"What got lost, and what got better?\"",
+   "watch": [
+    {
+     "see": "Finds a way to show a feeling without saying it.",
+     "means": "Your child may see what a play can do.",
+     "next": "Let somebody who does not know the story watch and say what they understood."
+    },
+    {
+     "see": "Lets a person say all of it aloud, feelings and wishes too.",
+     "means": "This is a way out that some plays use.",
+     "next": "Ask, \"Could a face or a sound say it?\""
+    },
+    {
+     "see": "Writes long stage directions.",
+     "means": "The narrator is back.",
+     "next": "Ask, \"Can the audience see that?\""
+    },
+    {
+     "see": "Would like to act at once.",
+     "means": "That is good.",
+     "next": "Act first, write after."
+    }
+   ],
+   "safety": "If you act in the dark, leave a light on and clear the floor."
+  }
+ },
+ "lines": {
+  "form": "The sign / shows a line that the writer ended on purpose. What is it from? Tap one. Then tap the check mark.",
+  "form.o": "The writer decides where each line ends.",
+  "form.norhyme": "The writer decides where each line ends. A poem needs no rhyme.",
+  "form.a": "It is written to be acted, with names, spoken words and what to do on the stage.",
+  "form.r": "It runs on in sentences and paragraphs.",
+  "form.talk": "Somebody speaks here, but a storyteller tells it, as in \"said Ben.\"",
+  "form.rhyme": "It rhymes, and still it runs on as a plain sentence.",
+  "aloud.ana": "What does the actor say aloud? Tap one. Then tap the check mark.",
+  "aloud.ana.why": "The name shows who speaks, and the words in parentheses tell what to do.",
+  "aloud.king": "What does the actor say aloud? Tap one. Then tap the check mark.",
+  "aloud.king.why": "The actor speaks, sits down and speaks again.",
+  "aloud.dog": "What does the actor say aloud? Tap one. Then tap the check mark.",
+  "aloud.dog.why": "Both parts in parentheses are for acting only.",
+  "aloud.owl": "Who says what? Tap one. Then tap the check mark.",
+  "aloud.owl.why": "There are two names, so two actors. The mouse shakes and says one word.",
+  "aloud.sad": "What does the actor say aloud? Tap one. Then tap the check mark.",
+  "aloud.sad.why": "\"Sadly\" tells how to say it.",
+  "aloud.song": "What does the actor say aloud? Tap one. Then tap the check mark.",
+  "aloud.song.why": "\"He stops\" is something you see, not something you hear.",
+  "aloud.tree": "What does the actor say aloud? Tap one. Then tap the check mark.",
+  "aloud.tree.why": "The actor waits, and then says two words.",
+  "aloud.cook": "What does the actor say aloud? Tap one. Then tap the check mark.",
+  "aloud.cook.why": "Tasting is done, not said."
+ }
+}

@@ -24,28 +24,41 @@ status: draft
 # Clapping Rhythms
 
 ## Core Idea
-Clapping rhythms is a hands-on way to practice reading and performing rhythm patterns. By clapping different combinations of long and short sounds in time with a beat, you develop coordination and internalize how rhythms work. This skill transfers directly to playing any instrument.
+Clapping rhythms is a hands-on way to practice reading and performing rhythm patterns. By clapping different combinations of long and short sounds in time with a beat, you develop coordination and internalize how rhythms work. The same rhythms come back on every instrument, and playing each one still has to be learned.
 
 ## How It's Best Learned
-Start with simple two-beat patterns and gradually add complexity. Use rhythm syllables like "ta" for long and "ti-ti" for short to help children internalize patterns. Write simple rhythm charts using large and small symbols and have children clap what they see.
+1. Tap an even, slow beat with your foot or on the table.
+2. On each beat say "ta" and clap once.
+3. Say "ti-ti" on one beat with two quick, even claps. Both must fit into the time of one ta.
+4. Say "shh" on one beat. Open your hands and do not clap. It lasts just as long.
+5. Draw four boxes and write ta, ti-ti or shh into each, such as ta, ti-ti, ta, shh.
+6. Clap it round and round without stopping at the end of the row.
+7. Give it to somebody and see if they clap what you meant.
+8. Swap charts.
+
+Tap and clap softly, not close to an ear. You can also tap on your knees, or nod.
+
+If you are stuck, go slower. Say it first and clap after. If you are still stuck, let somebody else keep the beat for you.
 
 ## Common Misconceptions
-- Thinking clapping is too simple to be real music practice; it isolates rhythm so you can focus on it without the distraction of an instrument.
-- Believing you must clap loudly to be doing it right; controlled, precise clapping is more important than volume.
-- Assuming rhythm only matters for drummers; every musician needs strong rhythm skills.
+- You may give ti-ti as much time as two beats. Tap the beat and put both claps into one tap.
+- You may skip shh. A silence is as long as a clap, so open your hands for it.
+- You may think louder is better. Clear and even is better.
+- You may think faster shows that you are good. Slow and even is harder.
+- You may think you need your ears for it. You can also watch or feel the taps.
 
 ## Questions
 
 ```yaml
-- question: What skill are you practicing when you clap along to a song?
+- question: A chart says ta, ti-ti, ta, shh. How many claps is that?
   type: multiple-choice
   options:
-  - How to sing louder
-  - How to follow the rhythm and keep time with the music
-  - How to read music
-  - How to play an instrument
+  - three
+  - four, with one beat of silence
+  - five claps, one for each sign and one more
+  - none
   answer: 1
-  explanation: Clapping along helps you feel the rhythm and learn to stay with the music at the right time.
+  explanation: There is one clap for ta, two for ti-ti, one for ta and none for shh, so four claps in four beats. Three would count ti-ti once.
 
 - question: You can clap different rhythms than your friends and still be clapping the same song.
   type: true-false
@@ -62,21 +75,21 @@ Start with simple two-beat patterns and gradually add complexity. Use rhythm syl
   answer: 1
   explanation: You're clapping the pattern of long and short sounds that match the song. This is the rhythm, which is different from the steady beat.
 
-- question: Clapping requires hearing the music but not understanding it.
+- question: You can follow a rhythm by watching or feeling it, not only by hearing it.
   type: true-false
-  answer: false
-  explanation: To clap rhythms well, you need to listen carefully and understand the pattern of long and short sounds in the music.
+  answer: true
+  explanation: You can see hands move and feel taps on a table. The drummer Evelyn Glennie is deaf and feels sound with her body.
 
-- question: What can you learn about a song by clapping its rhythm with a friend?
+- question: What does the clapped rhythm of a song show you, and what does it leave out?
   type: short-answer
-  answer: You can learn how the melody goes, notice patterns, and understand how different parts fit together.
-  explanation: A good answer shows that clapping teaches you to listen carefully, feel timing, and understand how a song is built from smaller pieces.
+  answer: It shows how long and short the sounds are and where there is silence. It leaves out how high or low they are, and the words.
+  explanation: A good answer names at least one thing on each side. So two songs can have the same clapped rhythm.
 ```
 
 ## Explainer
 
 **Clapping rhythms** means using your hands to copy the pattern of long and short sounds in music. When you clap along to a song, you're not always clapping on every beat—instead, you're clapping the exact pattern of when sounds happen in the melody or lyrics. This is a powerful way to understand how music works and to develop your sense of rhythm.
 
-When you clap the rhythm of a song's words, you're showing when each sound starts and stops. For example, in "Twinkle Twinkle Little Star," you might clap with each syllable of the words as you sing them. But you could also clap the rhythm of just the melody, or the rhythm that a drum or guitar plays. Different instruments can have different rhythms even in the same song!
+A clap shows when a sound starts, not how long it is held. In "Twinkle, Twinkle, Little Star" you clap once for each part of a word: twin-kle, twin-kle, lit-tle star. The word "star" is held longer, so the next clap has to wait. A drum, a guitar and a singer can have different rhythms over the same beat.
 
-Clapping rhythms teaches you to listen carefully and to match your body to what you hear. It helps you understand the shape and feeling of a song. When you clap with others, you learn how to stay together as a group and how different rhythmic patterns can work at the same time. It's like a puzzle—each person is clapping their own piece, but they all fit together. The more you practice clapping different rhythms, the better you get at understanding music and at playing instruments or singing with expression.
+You can write a rhythm down in boxes, one box for each beat. "Ta" is one clap, "ti-ti" is two quick ones and "shh" is none. For example, ta, ti-ti, ta, shh has four beats and four claps. Then somebody else can clap it. Two people can clap different charts at once if they share the beat. If you get lost, wait and come in again at the first box.

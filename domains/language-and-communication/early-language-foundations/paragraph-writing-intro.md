@@ -22,60 +22,72 @@ status: validated
 # Introduction to Paragraph Writing
 
 ## Core Idea
-A paragraph is a group of sentences about one main idea. It has three parts: a topic sentence that states the main idea, supporting detail sentences that give examples or explanations, and a concluding sentence that wraps up the thought. Learning to write paragraphs is the transition from composing individual sentences to organizing ideas into coherent, multi-sentence units -- the fundamental building block of all longer writing.
+A paragraph is a group of sentences that belong to one main idea. A good way to begin is with a topic sentence that says the main idea, then two or three sentences that tell more: why, how or for example. You may add a last sentence that rounds it off, though not every paragraph has one. A new idea gets a new paragraph. Paragraphs help a reader see where one idea stops and the next begins.
 
 ## How It's Best Learned
-Use a hamburger or sandwich model: the top bun is the topic sentence, the fillings are supporting details, and the bottom bun is the concluding sentence. Start by writing collaborative paragraphs as a class, then move to guided practice with graphic organizers. Give children a topic sentence and have them generate supporting details before writing. Color-code the parts (topic sentence in green, details in yellow, conclusion in red) to make the structure visible.
+1. Choose something you know well and tell somebody about it.
+2. Say the one thing you want them to know. That is your main idea.
+3. Write it as your first sentence.
+4. Find two or three things that show it is so. Write one sentence for each.
+5. Read each sentence after the first one and ask, "Does it help my main idea?"
+6. Cross out one that does not, also when it is true and has the same word in it. In "Our shed is a busy place," a sentence that says "The shed is green" does not help.
+7. If you like, add a last sentence that does not just say the first one again.
+8. Show the start of a new paragraph by a gap, or start the first line a little further in.
+
+Stuck for details? Ask why, how or for example. Stuck for the main idea? Write the details on strips of paper first and ask what they share.
 
 ## Common Misconceptions
-- That a paragraph is just "a bunch of sentences" -- children need to understand that all sentences in a paragraph must relate to one central idea.
-- That the topic sentence always comes first -- while this is the best starting convention for beginners, more advanced writers sometimes embed or delay the topic sentence.
+- You may think a paragraph is any bunch of sentences. Its sentences belong to one main idea, so test each one against it.
+- You may think a sentence belongs if it has the same word in it. A green shed says nothing about a busy shed.
+- You may think the topic sentence must come first. At the start it is a good help for you and your reader, but writers also put it later or leave it out.
+- You may think a paragraph must have five sentences. A good one can be short.
+- You may think the last sentence must say the first one again. Say something new about it, or stop.
 
 ## Questions
 
 ```yaml
-- question: "A student writes a paragraph with the topic sentence 'Dogs make great family pets.' The paragraph includes sentences about dogs' loyalty, dogs' playfulness, and a sentence about how cats are very independent animals. What is wrong?"
+- question: "A paragraph begins: Dogs make great family pets. It tells how loyal dogs are and how they love to play. Then it says: Cats like to be alone. What is wrong?"
   type: multiple-choice
   options:
-    - "Nothing — including more information makes a paragraph stronger."
-    - "The sentence about cats does not belong — it introduces a new idea unrelated to the topic sentence, breaking the paragraph's unity."
-    - "The topic sentence should come at the end, not the beginning."
-    - "Supporting sentences should only state facts, not give examples."
+    - "Nothing; more facts make a paragraph better."
+    - "The cat sentence belongs to another idea."
+    - "The first sentence should come at the very end."
+    - "There should be no facts in a paragraph."
   answer: 1
-  explanation: "The core rule of paragraph unity is that every sentence must relate back to the topic sentence. The sentence about cats' independence does not support 'dogs make great family pets' — it belongs in a different paragraph with its own topic sentence. Including off-topic sentences is the most common paragraph-writing error and reflects not understanding what a paragraph is: a group of sentences all about ONE main idea."
+  explanation: "The paragraph is about why dogs are good family pets. What cats like does not help that idea. The cat sentence could begin a paragraph of its own."
 
-- question: "Which of the following is the strongest topic sentence for a paragraph about the importance of eating breakfast?"
+- question: "You want to write why your street needs a crosswalk. Which first sentence fits best?"
   type: multiple-choice
   options:
-    - "'Breakfast is a meal eaten in the morning.'"
-    - "'Some people eat breakfast and some people skip it.'"
-    - "'Eating breakfast gives your brain and body the energy they need to focus and perform well in the morning.'"
-    - "'My favorite breakfast is eggs and toast with orange juice.'"
+    - "A street is a road with houses."
+    - "Some people walk, and some people drive cars."
+    - "Our street needs a safe place to cross."
+    - "On Tuesday at 7:15 a red car went by our house."
   answer: 2
-  explanation: "A topic sentence must make a specific, arguable claim that several supporting sentences can explain. Option A is too obvious to need explanation. Option B makes no real claim. Option D is a supporting detail, not a main idea — it's too specific to guide a whole paragraph. Option C makes a clear, focused claim about why breakfast matters, which is broad enough to need explanation but specific enough to keep the paragraph on track."
+  explanation: "It says one clear idea, and you can show with several sentences why it is so. The sentences about what a street is and about who walks or drives could stand over any text about streets. The red car is a small detail."
 
-- question: "A concluding sentence should echo the main idea of the paragraph but not simply copy the topic sentence word for word."
+- question: "A paragraph can be complete without a last sentence that says the main idea again."
   type: true-false
   answer: true
-  explanation: "The concluding sentence 'closes the circle' — it reminds the reader of the main idea after all the details, but a word-for-word copy of the topic sentence feels redundant and flat. The best concluding sentences restate the idea in fresh language or explain why it matters, giving the paragraph a sense of completion rather than just repetition."
+  explanation: "A last sentence can round a paragraph off, and it is better if it is not a copy of the first. Many good paragraphs simply stop when all is said."
 
 - question: "A paragraph can cover several different topics, as long as most of the sentences are long and detailed."
   type: true-false
   answer: false
-  explanation: "Length and detail do not make a paragraph — unity does. A paragraph is defined by having one main idea that all its sentences support. A collection of long, detailed sentences about unrelated topics is not a paragraph; it is unorganized writing. The moment a new idea needs to be developed, a new paragraph must begin."
+  explanation: "Long sentences do not make a paragraph. Its sentences belong to one main idea. When you go on to another idea, start a new paragraph."
 
 - question: "What is the job of a topic sentence, and what makes one 'just right'?"
   type: short-answer
-  answer: "The topic sentence makes a promise to the reader: it states the one main idea that every other sentence in the paragraph will support. A good topic sentence is specific enough to guide the supporting details — not so broad that anything could follow it — but broad enough that it takes several sentences to explain fully. It should make a claim or observation worth proving, not state something too obvious or too narrow."
-  explanation: "Thinking of the topic sentence as a 'promise' is the key insight. Students who write generic openers ('Dogs are animals') set no real direction for the paragraph. When students understand that the topic sentence defines the boundaries for everything that follows, they naturally evaluate each supporting sentence by asking: 'Does this keep my promise?'"
+  answer: "It tells the reader the main idea, like a promise: all I write now will be about this. It is just right when all the other sentences fit under it and not much else would. 'Dogs are animals' is too wide, and 'My dog ate at 7:15' is too narrow."
+  explanation: "A good answer says what the sentence is for and names too wide and too narrow. To test your own paragraph, ask of each sentence: does this keep my promise?"
 ```
 
 ## Explainer
 
 You already know how to write a sentence — a complete thought with a subject doing something. A paragraph is the next step up: instead of one complete thought, you are organizing several sentences around a single shared idea. Think of it this way: a sentence is like one brick, and a paragraph is a small wall built from those bricks. The bricks have to fit together — they all need to be about the same thing — and the wall needs a clear shape. That shape is what a paragraph structure gives you.
 
-Every paragraph starts with a **topic sentence**, which is the most important sentence in the paragraph. The topic sentence tells the reader what the whole paragraph is going to be about, just like a title tells you what a book is about. It is a promise: "Everything I write next will be about this idea." A good topic sentence is not too broad ("Dogs are animals") and not too specific ("My dog Biscuit ate his food at 7:15 this morning"). It is just right — specific enough to guide the paragraph but broad enough to need several sentences to explain. For example: "Dogs make excellent pets for families because they are loyal and playful."
+When you begin, start with a **topic sentence**. It says the main idea. It is like a promise: "All I write now will be about this." "Dogs are animals" is too wide. "My dog Biscuit ate at 7:15 this morning" is too narrow. "Dogs make good family pets" is about right. Later you will meet paragraphs with the main idea in the middle or at the end, and some that do not say it at all.
 
-After the topic sentence come the **supporting detail sentences**. These are the evidence and explanation that back up your topic sentence. Each supporting sentence should answer a question the reader is probably thinking: "Why?" or "How?" or "For example?" If your topic sentence is about dogs being loyal, a supporting sentence might explain what loyalty looks like — "Dogs remember their owners even after years apart and greet them with excitement every day." Then maybe another example. These sentences are the middle of your paragraph, and they need to connect directly back to the topic sentence. If a sentence is about something unrelated to your topic, it does not belong in this paragraph — it belongs in a different paragraph with its own topic sentence.
+Then come sentences that tell more. They answer a question your reader may have: Why? How? For example? If your main idea is that dogs make good family pets, you can write: "Our dog waits at the door for my sister. He plays ball with my little brother." A sentence about cats belongs to another paragraph. Each sentence should help the main idea, and having the same word in it is not enough.
 
-The paragraph ends with a **concluding sentence** that wraps up the idea. Think of it as closing the circle: you began by stating the idea, you proved it with details, and now you remind the reader why it mattered. A concluding sentence should not just repeat the topic sentence word for word, but should echo the idea in a slightly different way or point forward to why it matters. "For all these reasons, a dog can become one of the most trusted members of a family." Once you understand that every paragraph is built from these three parts — topic sentence, supporting details, concluding sentence — you have the foundation for every kind of writing you will ever do, from school essays to reports to stories.
+You may round your paragraph off with a last sentence. Say what follows from your main idea, and do not just say the first sentence again. For example: "So there is always somebody to play with." If all is said, you may also simply stop. When you go on to another idea, start a new paragraph. In a story, a new paragraph often starts when somebody else speaks, or when the place or time changes.

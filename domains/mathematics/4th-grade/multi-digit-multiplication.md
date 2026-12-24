@@ -50,25 +50,37 @@ status: validated
 Multiplying multi-digit numbers (e.g., 36 x 24) means finding the total when you have 24 groups of 36 (or equivalently, the area of a 36-by-24 rectangle). The standard algorithm breaks this into partial products using place value: 36 x 4 and 36 x 20, then adds the results. Each partial product is itself a multi-digit-by-single-digit multiplication with possible regrouping. Understanding that the algorithm is an organized application of the distributive property -- (30 + 6) x (20 + 4) -- gives students insight into why it works rather than just how.
 
 ## How It's Best Learned
-Begin with area models (drawing a rectangle partitioned into place-value sections) to make partial products visible. Transition to the partial products written method, then to the compact standard algorithm. The area model and partial products should be used long enough that students see the standard algorithm as a shortcut for what they already understand, not a mysterious procedure.
+You need paper, a pencil and two colors.
+
+1. Take 36 × 24. Guess first: 36 is near 40 and 24 is near 20, so it is about 800.
+2. Draw a rectangle. Write 36 along the top and 24 down the side.
+3. Cut the top into 30 and 6, and the side into 20 and 4.
+4. Fill the four pieces: 30 × 20 = 600, 6 × 20 = 120, 30 × 4 = 120 and 6 × 4 = 24.
+5. Add them: 600 + 120 + 120 + 24 = 864. That is near your guess.
+6. Now work it out the short way, in two rows: 36 × 4 = 144 and 36 × 20 = 720. Together they make 864.
+7. Color the two pieces that hide in the first row. Use the other color for the two in the second row.
+8. Try 23 × 14 alone. The rows are 92 and 230, and they make 322.
+
+If you are stuck, go back to the rectangle and ask which piece is still empty.
 
 ## Common Misconceptions
-- Forgetting to account for the place value of the tens digit (writing 36 x 2 instead of 36 x 20 in the second partial product).
-- Regrouping errors within partial products.
-- Omitting one of the four partial products in a 2-by-2 multiplication.
+- You may multiply by 2 when the 2 stands for 20. Ask what the digit is worth: 36 × 20 is 720, not 72.
+- You may take only tens times tens and ones times ones. 45 × 32 is more than 1200 + 10, because two pieces are missing. Draw the rectangle to find them.
+- You may forget a number that you carried. Write it small above the next place.
+- You may be happy with any answer. Compare it with a guess: 216 is far too small for 36 × 24.
 
 ## Questions
 
 ```yaml
-- question: "A student computes 36 × 24 and writes two partial products: 144 (from 36 × 4) and 72 (from 36 × 2). Their final answer is 216. What error did they make?"
+- question: "Somebody works out 36 × 24. They write 144 for 36 × 4 and 72 for 36 × 2, and get 216. What went wrong?"
   type: multiple-choice
   options:
-    - "They computed 36 × 4 incorrectly"
-    - "They forgot to account for the place value of the tens digit — 36 × 2 should be 36 × 20 = 720, not 72"
-    - "They added the partial products incorrectly"
-    - "They should have computed 36 × 24 as 24 × 36 instead"
+    - "36 × 4 was worked out wrongly; it is not 144."
+    - "The 2 in 24 stands for 20, so 720 is needed, not 72."
+    - "The two rows were added wrongly; they do not make 216."
+    - "The numbers should have been written as 24 × 36."
   answer: 1
-  explanation: "The 2 in 24 represents 20, not 2, so the partial product is 36 × 20 = 720. Writing 36 × 2 = 72 ignores the place value of the tens digit. The correct partial products are 144 + 720 = 864. This is the most common error in multi-digit multiplication: treating every digit as a ones digit regardless of its position."
+  explanation: "The 2 in 24 is worth 20, and 36 × 20 is 720. Then 144 + 720 = 864. A guess shows the slip at once: 40 × 20 is 800, and 216 is far away from that."
 
 - question: "The standard algorithm for multi-digit multiplication is built on the distributive property."
   type: true-false
@@ -83,12 +95,12 @@ Begin with area models (drawing a rectangle partitioned into place-value section
 
 ## Explainer
 
-You have already learned that multiplication means equal groups or, equivalently, the area of a rectangle. You also know your single-digit multiplication facts and how multiples of ten work. Multi-digit multiplication combines these ideas: multiplying 36 × 24 is exactly the same kind of thing as multiplying 6 × 4, just with larger numbers. The question is how to organize the work so you do not lose track of anything.
+36 × 24 means 24 rows of 36. That is a lot to count, but you can cut both numbers into tens and ones. 36 is 30 + 6, and 24 is 20 + 4.
 
-The area model makes the structure visible. Draw a rectangle that is 36 wide and 24 tall. Now split the width into 30 and 6, and the height into 20 and 4. You have divided the big rectangle into four smaller ones. Their areas are: 30 × 20 = 600, 30 × 4 = 120, 6 × 20 = 120, and 6 × 4 = 24. Add all four: 600 + 120 + 120 + 24 = 864. This is the *partial products* method — you have computed the same thing the standard algorithm computes, just with every step written out explicitly.
+Think of a rectangle with 36 along the top and 24 down the side. The two cuts make four pieces. They hold 30 × 20 = 600, 6 × 20 = 120, 30 × 4 = 120 and 6 × 4 = 24. Together that is 864. Every part of one number meets every part of the other, so there are four pieces and not two.
 
-The connection to the distributive property is worth pausing on: 36 × 24 = (30 + 6) × (20 + 4). The distributive property says you must multiply every piece of one factor by every piece of the other — four multiplications, not two. This is the precise reason you must treat the 2 in 24 as 20, not as 2. When you write the second partial product in the standard algorithm on its own indented line, the indentation is a shorthand for that multiplication by 10. Forgetting the indentation — or thinking 36 × 2 instead of 36 × 20 — is the most common error, and it comes from ignoring place value.
+The short way puts the four pieces in two rows. The first row is 36 × 4 = 144. In the drawing this is the strip that is 4 high. The second row is 36 × 20 = 720. This is the strip that is 20 high. It ends in 0 because it counts tens. Now add the rows: 144 + 720 = 864.
 
-The standard algorithm compresses the area model into a more compact procedure. Instead of labeling four sub-rectangles, you write two rows of partial products and add. The first row is the bottom strip (× ones digit), the second row is the left strip (× tens digit), shifted one place left to honor place value. Once this compression makes sense to you — because you have seen the area model enough times — the algorithm is fast and reliable. If you can ever not remember why you are shifting left, draw the rectangle.
+Guess before you work. 36 is near 40 and 24 is near 20, so the answer should be about 40 × 20 = 800. The answer 864 fits. What if you got 216? That comes out when the 2 in 24 is read as 2 and not as 20, because 144 + 72 = 216. And 8640 would be ten times too much. Your guess shows both slips at once.
 
-Estimation is your best check. Before computing 36 × 24, round to 40 × 25 = 1000. Your answer should be near 1000 — not 216 or 8640. If your answer is off by a factor of 10, you almost certainly made the place-value error on a partial product. If it is off by a smaller amount, check your regrouping. Building the habit of estimating first means that large errors announce themselves immediately.
+You can use this to find how many there are when you cannot count one by one. How many letters are on a page of your book? Count the letters in one line and the lines on the page. Then multiply the two numbers.

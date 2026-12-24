@@ -1,0 +1,156 @@
+{
+ "title": "Singing and playing with expression",
+ "intro": "Your child is learning that the notes tell what to sing or play, and expression is how you do it.",
+ "errors": {
+  "mixes-loud-and-fast": {
+   "means": "Louder and faster often come together, so your child may mix them up.",
+   "next": "Say it softly and fast, then ask, \"Which one has changed?\""
+  },
+  "mixes-smooth-and-slow": {
+   "means": "Smooth and slow, or short and fast, can feel alike in the body.",
+   "next": "Sing three short notes with long gaps: short, but not fast."
+  },
+  "mixes-breath-and-touch": {
+   "means": "A breath and short notes both leave a gap, so your child may mix them up.",
+   "next": "Ask, \"Is there a gap after every note, or only here?\""
+  },
+  "does-it-all-the-time": {
+   "means": "Your child may think that more of it helps.",
+   "next": "Ask, \"And what is it different from?\""
+  },
+  "changes-the-notes": {
+   "means": "Changing the tune or words is also a way to make it new.",
+   "next": "Ask, \"Is it still the same song?\""
+  },
+  "takes-the-opposite": {
+   "means": "This may be a guess.",
+   "next": "Try both and listen."
+  },
+  "wrong-group": {
+   "means": "The groups may not be clear to your child yet, or it was a guess.",
+   "next": "Ask, \"Louder, faster, shorter or a breath?\""
+  }
+ },
+ "tasks": {
+  "what-has-been-changed": {
+   "title": "What has been changed?",
+   "about": "This checks whether your child can tell how loud, how fast, smooth or short, and breathing apart."
+  },
+  "what-would-do-it": {
+   "title": "What would do it?",
+   "about": "This checks whether your child can choose a change that does what somebody wants."
+  },
+  "guess-what-i-changed": {
+   "title": "Guess what I changed",
+   "materials": "No materials.",
+   "setup": "The tune is {tune}.",
+   "say": "Sing or hum it once in your usual way, then once more with one change. Begin with this change: {change}. Your child says what you changed, and where. Swap. Later change two things at once. Ask, \"Did the song tell something else now?\" There is no best one, so say what you heard.",
+   "watch": [
+    {
+     "see": "Names the change and the place.",
+     "means": "Your child may be listening for how, not only what.",
+     "next": "Make the change smaller."
+    },
+    {
+     "see": "Says louder when it was faster.",
+     "means": "The two often come together.",
+     "next": "Do them apart: soft and fast, strong and slow."
+    },
+    {
+     "see": "Says that it was sad now.",
+     "means": "Your child heard the effect.",
+     "next": "Ask, \"What did I do that made it so?\""
+    },
+    {
+     "see": "Does not want to sing.",
+     "means": "Many people do not.",
+     "next": "Hum, tap or say a rhyme."
+    }
+   ],
+   "safety": "Sing, do not shout. Nothing loud close to an ear. Play music at a volume you can talk over."
+  },
+  "a-plan-for-one-line": {
+   "title": "A plan for one line",
+   "materials": "Paper and a pencil.",
+   "setup": "Write this large: {line} We made it up. Say it, or sing it on any tune.",
+   "say": "Your child draws a curve up for stronger and down for softer, a stroke for a breath or wait, dots under short notes and a bow over smooth ones. Your child sings or says it, changes one sign and does it again. Ask, \"What should a listener notice?\" Follow the plan yourself without asking anything, then ask if it was what your child meant. You may record it, then delete it.",
+   "watch": [
+    {
+     "see": "Changes the plan after trying it.",
+     "means": "Your child may be listening to themselves.",
+     "next": "Plan a second line that contrasts with it."
+    },
+    {
+     "see": "Puts a sign on every word.",
+     "means": "That is much to do at once.",
+     "next": "Ask, \"Which one matters most?\""
+    },
+    {
+     "see": "Does it another way than the plan.",
+     "means": "The voice had an idea.",
+     "next": "Draw that one."
+    },
+    {
+     "see": "Is shy.",
+     "means": "This is usual.",
+     "next": "Both sing at once, or your child gives you the plan and you sing."
+    }
+   ],
+   "safety": "Sing, do not shout. Nothing loud close to an ear. Play music at a volume you can talk over."
+  },
+  "a-little-or-a-lot": {
+   "title": "A little or a lot",
+   "materials": "No materials.",
+   "setup": "Choose two lines of a song you both know. Choose one change: {what}.",
+   "say": "Do it three times, a little, a middling amount and a lot. Start with this: {amount}. After each ask, \"What did you notice?\" Then ask, \"Which would you use in a small room? For a clown? For a sad story? Can too much make it funny?\" Say together that a listener notices a small change when the rest stays the same.",
+   "watch": [
+    {
+     "see": "Chooses the amount by what the song is for.",
+     "means": "Your child may shape music with a purpose.",
+     "next": "Do it with a poem."
+    },
+    {
+     "see": "Always likes the biggest.",
+     "means": "It is the most fun.",
+     "next": "Ask, \"And if you do that at every line?\""
+    },
+    {
+     "see": "Does not hear the small one.",
+     "means": "It was very small.",
+     "next": "Do it once more, and point when it comes."
+    },
+    {
+     "see": "Likes another amount than you.",
+     "means": "That is taste.",
+     "next": "Say what each does, and leave it."
+    }
+   ],
+   "safety": "Sing, do not shout. Nothing loud close to an ear. Play music at a volume you can talk over."
+  }
+ },
+ "lines": {
+  "chg": "The tune stays the same. What does the singer or player change? Tap one. Then tap the check mark.",
+  "chg.l": "Only the strength of the sound changes.",
+  "chg.f": "Only the speed of the beat changes.",
+  "chg.t": "The notes hang together or stand apart, and the beat can stay the same.",
+  "chg.b": "The notes are the same. A breath or a wait parts them into groups.",
+  "serve.s1": "Which change does what this person wants? Tap one. Then tap the check mark.",
+  "serve.s1.why": "The line seems far away because the other lines are strong.",
+  "serve.s2": "Which change does what this person wants? Tap one. Then tap the check mark.",
+  "serve.s2.why": "One wait makes people listen. A wait before each word is only slow.",
+  "serve.s3": "Which change does what this person wants? Tap one. Then tap the check mark.",
+  "serve.s3.why": "Short notes with gaps hop. If the whole song does so, the frog gets lost in it.",
+  "serve.s4": "Which change does what this person wants? Tap one. Then tap the check mark.",
+  "serve.s4.why": "The end slows down compared with what came before.",
+  "serve.s5": "Which change does what this person wants? Tap one. Then tap the check mark.",
+  "serve.s5.why": "Now one verse differs, and the words tell why.",
+  "serve.s6": "Which change does what this person wants? Tap one. Then tap the check mark.",
+  "serve.s6.why": "One breath parts the two. Many breaths part everything.",
+  "serve.s7": "Which change does what this person wants? Tap one. Then tap the check mark.",
+  "serve.s7.why": "Short, hard notes march. Joined ones can rock.",
+  "serve.s8": "Which change does what this person wants? Tap one. Then tap the check mark.",
+  "serve.s8.why": "After something soft, even a normal chorus seems big.",
+  "serve.s9": "Which change does what this person wants? Tap one. Then tap the check mark.",
+  "serve.s9.why": "It shines because the other notes do not last as long."
+ }
+}

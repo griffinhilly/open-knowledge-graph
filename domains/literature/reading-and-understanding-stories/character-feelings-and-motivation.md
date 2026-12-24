@@ -24,42 +24,61 @@ status: draft
 Motivation is the reason a character does what they do. Characters act based on what they want, what they fear, and how they feel. A character who is lonely might reach out to make a new friend. A character who is afraid might run away or find courage to face the challenge. Understanding motivation helps you predict what characters will do and makes their actions feel believable rather than random.
 
 ## How It's Best Learned
-Choose a character from a story and ask: What does this character want? What are they afraid of? Why did they make that choice? Find evidence in the text -- dialogue, actions, and descriptions -- that reveals the character's feelings and motivation. Discuss whether you would have made the same choice in their situation.
+1. Choose one thing that somebody in a story does.
+2. Ask, "What do they want just then? What are they afraid of? What do they know?"
+3. Say a reason with "because."
+4. Look for words that point to it: what they do, say or think.
+5. Compare what they say with what they do. "I am not cold," said Jo, with blue lips.
+6. Look for a second reason. Two can be true at once.
+7. Ask, "What would they do if that reason were gone?"
+8. Read on and check. A reason may change.
+
+If you are stuck, play the person. Say "I want ..." and see what fits. If you are still stuck, say that the story does not tell yet.
 
 ## Common Misconceptions
-- Thinking characters do things for no reason; even when the reason is not stated directly, there is almost always a motivation behind a character's actions.
-- Believing characters always know their own motivations; sometimes characters act on feelings they do not fully understand, just like real people.
-- Assuming all characters in a story are motivated by the same thing; different characters have different wants and fears, which is often the source of conflict.
+- You may think somebody did it because he is bad. That is a name for him, not a reason. What did he want?
+- You may think the usual reason must be the right one. Check it against the words. Somebody may leave a light on for somebody else.
+- You may think they said so, so it is true. Look at what they do.
+- You may think one act has one reason. Often there are two, and they may pull in different directions.
+- You may think that if you understand why, you have to find it right. You can understand it and still find it wrong.
 
 ## Questions
 
 ```yaml
-- question: "What is **motivation**?"
+- question: "What does motivation mean in a story?"
   type: multiple-choice
-  options: ["The color of a character's clothes", "The reason a character does something", "Where a character lives", "The book's title"]
+  options:
+    - "What somebody does."
+    - "Why somebody does something."
+    - "How a story makes you feel when you read it."
+    - "Where they live."
   answer: 1
-  explanation: "Motivation is why a character acts the way they do. It is their reason or goal."
+  explanation: "Running away is what they do. Being afraid of the storm is why."
 
 - question: "Characters' feelings affect why they make the choices they do."
   type: true-false
   answer: true
   explanation: "True. A scared character might run away. An angry character might yell. Feelings drive motivation."
 
-- question: "If a character is searching for treasure, what might be their motivation?"
+- question: "A girl digs for treasure. She gives the first coin to the doctor and asks her to come to her brother. What does the girl want?"
   type: multiple-choice
-  options: ["They have nothing else to do", "They want to be rich, help their family, or prove something", "The weather is nice", "Motivation doesn't matter"]
-  answer: 1
-  explanation: "Different motivations explain why a character wants treasure—it could be selfish, noble, or a mix of both."
+  options:
+    - "To be rich."
+    - "To dig for treasure."
+    - "To help her brother."
+    - "To show everybody that she is the best at digging."
+  answer: 2
+  explanation: "What she does with the coin shows it. Digging is what she does, not why."
 
-- question: "Every character's motivation is obvious from the first page."
+- question: "What somebody in a story says is always the real reason for what they do."
   type: true-false
   answer: false
-  explanation: "False. Sometimes you discover a character's true motivation later in the story. They might hide what they really want."
+  explanation: "They may hide it, or not know it themselves. Compare what they say with what they do."
 
-- question: "Pick a character from a story you know. What are they motivated to do, and why do they feel that way?"
+- question: "Choose somebody from a story. What do they want, and how do you know?"
   type: short-answer
-  answer: "Example: Cinderella wants to go to the ball because she wants to escape her difficult life and feel valued. Her motivation is happiness and freedom."
-  explanation: "Good responses show understanding that feelings and motivations connect—they show depth of character understanding."
+  answer: "Example: in many versions of Cinderella she wants to go to the ball. She asks for help, and she cries when the others go without her."
+  explanation: "A good answer says what they want and points to something in the story that shows it."
 
 ```
 
@@ -71,4 +90,4 @@ Sometimes a character's motivation is clear: they want to win a race, find a los
 
 Characters are like real people—they have multiple, sometimes conflicting feelings and motivations. Maybe a character wants to be brave AND wants to stay safe. Maybe they want to help their friend AND want to win the game for themselves. These mixed feelings create **interesting conflict** in stories. You might wonder: Will the character choose one motivation over the other? What matters more to them?
 
-By paying attention to characters' feelings and motivations, you become better at **understanding people in real life too**. When someone does something you don't understand, you can ask: What might they be feeling? What might they want? This teaches empathy and helps you see that people always have reasons for what they do, even if those reasons are not obvious at first.
+With people in a story you can check: read on. With real people you cannot look inside. You can think, "Maybe there is a reason that I do not see." Then ask them kindly, or let them be. To understand why somebody did a thing does not mean that it was all right. If somebody hurts you, you do not have to find a reason. Tell a grown-up you trust.

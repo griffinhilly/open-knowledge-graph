@@ -1,0 +1,809 @@
+{
+ "topic": "syllable-types-reading",
+ "understand": {
+  "part": "a syllable is a beat of a word with one vowel sound in it: nap-kin has two",
+  "closed": "closed: a consonant stands after the single vowel; the vowel is mostly short: nap, him, lunch",
+  "open": "open: the part ends in its single vowel, which mostly says its name: he, go, ro- in robot",
+  "others": "four more: vowel team (rain), vowel with silent e (make), vowel with r (star), and -le with the consonant before it at the end of a word (ta-ble)",
+  "try": "the types tell you what to try first, not what must be; in one count about eight of ten two-beat words like napkin followed the pattern, but fewer than half of those like tiger did",
+  "flex": "with one consonant in the middle try both: ti-ger, cab-in; the right one is a word you know",
+  "weak": "in long words some vowels are weak and sound like uh: the a in about, the o in lemon",
+  "accent": "people say vowels and r in different ways; car with or without the sound of r is the same syllable"
+ },
+ "can": {
+  "kind": {
+   "claim": "recognize",
+   "does": "looks at the end of a syllable and sees which type it is"
+  },
+  "both": {
+   "claim": "recognize",
+   "does": "knows when the first vowel says its name and when it does not"
+  },
+  "le": {
+   "claim": "recognize",
+   "does": "reads -le words by what stands before it"
+  },
+  "flex": {
+   "claim": "produce",
+   "does": "tries a long word in two ways and checks with the sense"
+  },
+  "long": {
+   "claim": "transfer",
+   "does": "takes a long word apart and puts it together"
+  },
+  "accent": {
+   "claim": "explain",
+   "does": "keeps spelling pattern and own way of speaking apart"
+  }
+ },
+ "errors": {
+  "looks-only-at-the-last-letter": {
+   "looks": "goes by the last letter alone",
+   "suggests": "may not have looked at what stands with the vowel",
+   "next": "find the vowel first, then look at what comes after it"
+  },
+  "takes-y-or-w-for-a-consonant": {
+   "looks": "takes ay or ow for vowel and consonant",
+   "suggests": "y and w are consonants at the start of a word, not here",
+   "next": "say it: do you hear a w at the end of snow?"
+  },
+  "pattern-always-wins": {
+   "looks": "makes the vowel say its name, though the word does not",
+   "suggests": "may trust the pattern and not check the word",
+   "next": "say it both ways: which one is a word you know?"
+  },
+  "always-short": {
+   "looks": "makes the vowel short, though it says its name",
+   "suggests": "may have learned the short sounds best",
+   "next": "say the name of the letter, then the word"
+  },
+  "reads-the-double": {
+   "looks": "overlooks the two consonants",
+   "suggests": "may read bubble like table",
+   "next": "cover -le and what stands right before it: what is left?"
+  },
+  "overlooks-the-single": {
+   "looks": "makes the vowel short where only one consonant stands before -le",
+   "suggests": "may not see that the first part is open",
+   "next": "cut before ble: ta-ble"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "the groups may not be clear yet, or it is a guess",
+   "next": "find the vowel and look at what comes right after it"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-kind-of-syllable",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "kind",
+    "groups": {
+     "c": "closed: a consonant after one vowel",
+     "o": "open: ends in its one vowel",
+     "t": "vowel team: letters together, one vowel sound",
+     "e": "silent e at the end"
+    },
+    "items": [
+     {
+      "t": "him",
+      "g": "c",
+      "e": {
+       "o": "wrong-group"
+      }
+     },
+     {
+      "t": "lunch",
+      "g": "c"
+     },
+     {
+      "t": "spring",
+      "g": "c"
+     },
+     {
+      "t": "desk",
+      "g": "c"
+     },
+     {
+      "t": "got",
+      "g": "c"
+     },
+     {
+      "t": "black",
+      "g": "c"
+     },
+     {
+      "t": "hi",
+      "g": "o"
+     },
+     {
+      "t": "she",
+      "g": "o",
+      "e": {
+       "e": "looks-only-at-the-last-letter"
+      }
+     },
+     {
+      "t": "go",
+      "g": "o"
+     },
+     {
+      "t": "we",
+      "g": "o",
+      "e": {
+       "e": "looks-only-at-the-last-letter"
+      }
+     },
+     {
+      "t": "no",
+      "g": "o"
+     },
+     {
+      "t": "me",
+      "g": "o",
+      "e": {
+       "e": "looks-only-at-the-last-letter"
+      }
+     },
+     {
+      "t": "snow",
+      "g": "t",
+      "e": {
+       "c": "takes-y-or-w-for-a-consonant"
+      },
+      "w": "yw"
+     },
+     {
+      "t": "play",
+      "g": "t",
+      "e": {
+       "c": "takes-y-or-w-for-a-consonant"
+      },
+      "w": "yw"
+     },
+     {
+      "t": "rain",
+      "g": "t",
+      "e": {
+       "c": "looks-only-at-the-last-letter"
+      },
+      "w": "tc"
+     },
+     {
+      "t": "boat",
+      "g": "t",
+      "e": {
+       "c": "looks-only-at-the-last-letter"
+      },
+      "w": "tc"
+     },
+     {
+      "t": "tree",
+      "g": "t",
+      "e": {
+       "e": "looks-only-at-the-last-letter",
+       "o": "looks-only-at-the-last-letter"
+      }
+     },
+     {
+      "t": "green",
+      "g": "t",
+      "e": {
+       "c": "looks-only-at-the-last-letter"
+      },
+      "w": "tc"
+     },
+     {
+      "t": "make",
+      "g": "e",
+      "e": {
+       "o": "looks-only-at-the-last-letter"
+      }
+     },
+     {
+      "t": "five",
+      "g": "e",
+      "e": {
+       "o": "looks-only-at-the-last-letter"
+      }
+     },
+     {
+      "t": "rope",
+      "g": "e",
+      "e": {
+       "o": "looks-only-at-the-last-letter"
+      }
+     },
+     {
+      "t": "smile",
+      "g": "e",
+      "e": {
+       "o": "looks-only-at-the-last-letter"
+      }
+     },
+     {
+      "t": "cute",
+      "g": "e",
+      "e": {
+       "o": "looks-only-at-the-last-letter"
+      }
+     },
+     {
+      "t": "plane",
+      "g": "e",
+      "e": {
+       "o": "looks-only-at-the-last-letter"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "tiger-or-cabin",
+   "can": "both",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "name",
+    "groups": {
+     "y": "yes, it says its name",
+     "n": "no, it does not"
+    },
+    "items": [
+     {
+      "t": "robot",
+      "g": "y",
+      "e": {
+       "n": "always-short"
+      },
+      "w": "robot"
+     },
+     {
+      "t": "tiger",
+      "g": "y",
+      "e": {
+       "n": "always-short"
+      },
+      "w": "tiger"
+     },
+     {
+      "t": "paper",
+      "g": "y",
+      "e": {
+       "n": "always-short"
+      },
+      "w": "paper"
+     },
+     {
+      "t": "bacon",
+      "g": "y",
+      "e": {
+       "n": "always-short"
+      },
+      "w": "bacon"
+     },
+     {
+      "t": "spider",
+      "g": "y",
+      "e": {
+       "n": "always-short"
+      },
+      "w": "spider"
+     },
+     {
+      "t": "open",
+      "g": "y",
+      "e": {
+       "n": "always-short"
+      },
+      "w": "open"
+     },
+     {
+      "t": "baby",
+      "g": "y",
+      "e": {
+       "n": "always-short"
+      },
+      "w": "baby"
+     },
+     {
+      "t": "pilot",
+      "g": "y",
+      "e": {
+       "n": "always-short"
+      },
+      "w": "pilot"
+     },
+     {
+      "t": "music",
+      "g": "y",
+      "e": {
+       "n": "always-short"
+      },
+      "w": "music"
+     },
+     {
+      "t": "lady",
+      "g": "y",
+      "e": {
+       "n": "always-short"
+      },
+      "w": "lady"
+     },
+     {
+      "t": "motor",
+      "g": "y",
+      "e": {
+       "n": "always-short"
+      },
+      "w": "motor"
+     },
+     {
+      "t": "silent",
+      "g": "y",
+      "e": {
+       "n": "always-short"
+      },
+      "w": "silent"
+     },
+     {
+      "t": "cabin",
+      "g": "n",
+      "e": {
+       "y": "pattern-always-wins"
+      },
+      "w": "cabin"
+     },
+     {
+      "t": "river",
+      "g": "n",
+      "e": {
+       "y": "pattern-always-wins"
+      },
+      "w": "river"
+     },
+     {
+      "t": "lemon",
+      "g": "n",
+      "e": {
+       "y": "pattern-always-wins"
+      },
+      "w": "lemon"
+     },
+     {
+      "t": "seven",
+      "g": "n",
+      "e": {
+       "y": "pattern-always-wins"
+      },
+      "w": "seven"
+     },
+     {
+      "t": "robin",
+      "g": "n",
+      "e": {
+       "y": "pattern-always-wins"
+      },
+      "w": "robin"
+     },
+     {
+      "t": "planet",
+      "g": "n",
+      "e": {
+       "y": "pattern-always-wins"
+      },
+      "w": "planet"
+     },
+     {
+      "t": "camel",
+      "g": "n",
+      "e": {
+       "y": "pattern-always-wins"
+      },
+      "w": "camel"
+     },
+     {
+      "t": "travel",
+      "g": "n",
+      "e": {
+       "y": "pattern-always-wins"
+      },
+      "w": "travel"
+     },
+     {
+      "t": "finish",
+      "g": "n",
+      "e": {
+       "y": "pattern-always-wins"
+      },
+      "w": "finish"
+     },
+     {
+      "t": "wagon",
+      "g": "n",
+      "e": {
+       "y": "pattern-always-wins"
+      },
+      "w": "wagon"
+     },
+     {
+      "t": "visit",
+      "g": "n",
+      "e": {
+       "y": "pattern-always-wins"
+      },
+      "w": "visit"
+     },
+     {
+      "t": "never",
+      "g": "n",
+      "e": {
+       "y": "pattern-always-wins"
+      },
+      "w": "never"
+     }
+    ]
+   }
+  },
+  {
+   "id": "made-up-words-with-le",
+   "can": "le",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "le",
+    "items": [
+     {
+      "id": "mogle",
+      "show": "mogle",
+      "a": "mo- as in go",
+      "no": {
+       "mog- as in hot": "overlooks-the-single",
+       "mol- as in doll": "looks-only-at-the-last-letter"
+      }
+     },
+     {
+      "id": "moggle",
+      "show": "moggle",
+      "a": "mog- as in hot",
+      "no": {
+       "mo- as in go": "reads-the-double",
+       "mole- as in hole": "looks-only-at-the-last-letter"
+      }
+     },
+     {
+      "id": "zable",
+      "show": "zable",
+      "a": "za- as in table",
+      "no": {
+       "zab- as in cab": "overlooks-the-single",
+       "zal- as in Al": "looks-only-at-the-last-letter"
+      }
+     },
+     {
+      "id": "zabble",
+      "show": "zabble",
+      "a": "zab- as in grab",
+      "no": {
+       "za- as in day": "reads-the-double",
+       "zale- as in whale": "looks-only-at-the-last-letter"
+      }
+     },
+     {
+      "id": "fidle",
+      "show": "fidle",
+      "a": "fi- as in Friday",
+      "no": {
+       "fid- as in lid": "overlooks-the-single",
+       "fil- as in ill": "looks-only-at-the-last-letter"
+      }
+     },
+     {
+      "id": "gliddle",
+      "show": "gliddle",
+      "a": "glid- as in slid",
+      "no": {
+       "gli- as in hi": "reads-the-double",
+       "glide- as in ride": "looks-only-at-the-last-letter"
+      }
+     },
+     {
+      "id": "nuple",
+      "show": "nuple",
+      "a": "nu- as in music",
+      "no": {
+       "nup- as in cup": "overlooks-the-single",
+       "nul- as in dull": "looks-only-at-the-last-letter"
+      }
+     },
+     {
+      "id": "nupple",
+      "show": "nupple",
+      "a": "nup- as in cup",
+      "no": {
+       "nu- as in Lu": "reads-the-double",
+       "nule- as in mule": "looks-only-at-the-last-letter"
+      }
+     },
+     {
+      "id": "stimple",
+      "show": "stimple",
+      "a": "stim- as in swim",
+      "no": {
+       "sti- as in hi": "reads-the-double",
+       "stile- as in smile": "looks-only-at-the-last-letter"
+      }
+     },
+     {
+      "id": "crodle",
+      "show": "crodle",
+      "a": "cro- as in go",
+      "no": {
+       "crod- as in rod": "overlooks-the-single",
+       "crol- as in doll": "looks-only-at-the-last-letter"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "try-it-two-ways",
+   "can": "flex",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "word": "lemon",
+      "line": "He squeezed a lemon into the tea.",
+      "key": "lem-on; lee-mon is no word we know"
+     },
+     {
+      "word": "pilot",
+      "line": "The pilot landed the plane.",
+      "key": "pi-lot"
+     },
+     {
+      "word": "comet",
+      "line": "A comet with a long tail crossed the sky.",
+      "key": "com-et"
+     },
+     {
+      "word": "hotel",
+      "line": "They slept in a hotel by the lake.",
+      "key": "ho-tel, with the voice stronger on the second part"
+     },
+     {
+      "word": "dragon",
+      "line": "The dragon sneezed, and the hay caught fire.",
+      "key": "drag-on"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write only the word, large: {word}",
+   "ask": "child finds the vowels and puts a dot under each: how many beats may it have? | tries the first vowel with its name | then short | ask: which one is a word you have heard? | now show the line: {line} | does it fit? | {key} | ask: which one did you try first, and why? | look for another word with one consonant in the middle in a book and do the same",
+   "watch": [
+    {
+     "see": "tries both and picks the one that makes sense",
+     "means": "may use the pattern as a first try",
+     "next": "take a word with three beats"
+    },
+    {
+     "see": "says only one and stays with it",
+     "means": "may think that the rule decides",
+     "next": "say: the rule helps you to start; your ear and the sentence decide"
+    },
+    {
+     "see": "both sound strange",
+     "means": "the word may be new",
+     "next": "say it, tell what it means, and read the line together"
+    },
+    {
+     "see": "knew it at once",
+     "means": "then there is nothing to work out",
+     "next": "let child choose a harder one for you"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "take-a-long-word-apart",
+   "can": "long",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "word": "fantastic",
+      "cut": "fan-tas-tic",
+      "weak": "all three parts are closed"
+     },
+     {
+      "word": "remember",
+      "cut": "re-mem-ber",
+      "weak": "the first e is weak or like the e in he; ber has the sound of er"
+     },
+     {
+      "word": "explode",
+      "cut": "ex-plode",
+      "weak": "closed, then silent e"
+     },
+     {
+      "word": "unhelpful",
+      "cut": "un-help-ful",
+      "weak": "un and ful are pieces with a meaning of their own: not, and full of"
+     },
+     {
+      "word": "potato",
+      "cut": "po-ta-to",
+      "weak": "the first o is weak for many people; the a says its name for most Americans, but not for everybody"
+     }
+    ]
+   },
+   "materials": "paper | blunt scissors, or fold the paper",
+   "setup": "write it large, on a long strip: {word}",
+   "ask": "first look for pieces that you know: un, re, ful, ing | then for vowels: each part needs a vowel sound | child marks where to cut; cut or fold there | reads each part, then all together, first slowly, then as people say it | one way: {cut} | ask: which vowel became weak when you said it fast? | about this one: {weak} | where exactly you cut does not matter much; the word you read does",
+   "watch": [
+    {
+     "see": "puts the parts together and hears the word",
+     "means": "may have a way into long words",
+     "next": "choose three long words from a book child wants to read"
+    },
+    {
+     "see": "reads the parts well and does not know the word",
+     "means": "the voice was the same on each part",
+     "next": "make one part stronger, then try another"
+    },
+    {
+     "see": "cuts in another place than printed",
+     "means": "fine if the word comes out right",
+     "next": "say both ways"
+    },
+    {
+     "see": "cuts off single letters",
+     "means": "may still go letter by letter",
+     "next": "say: each part needs a vowel sound"
+    }
+   ],
+   "safety": "scissors blunt, sitting down"
+  },
+  {
+   "id": "how-do-people-say-it",
+   "can": "accent",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "words": [
+      "car, star, far",
+      "fir, her, fur",
+      "for, door, more",
+      "paper, tiger, river"
+     ]
+    }
+   },
+   "materials": "paper and pencil",
+   "setup": "write down: {words}",
+   "ask": "child says them | you say them | ask: do you hear an r sound at the end or not? | in many parts of the United States people say it; in much of England, for example, many do not | ask one more person you know, or listen to a film or a speaker from elsewhere | ask: do they spell it another way? no | so the type is about the letters on the page, and each accent says it in its own way | ask: which vowel sounds the same in all of these words when you say them?",
+   "watch": [
+    {
+     "see": "hears a difference between two speakers",
+     "means": "listens closely",
+     "next": "collect more words that you two say differently"
+    },
+    {
+     "see": "says that one of them is wrong",
+     "means": "may have heard that at some time",
+     "next": "say: both are right; people say it so where they live"
+    },
+    {
+     "see": "hears no difference",
+     "means": "you may speak alike",
+     "next": "listen to somebody from another place"
+    },
+    {
+     "see": "speaks another language at home",
+     "means": "may hear more than others do",
+     "next": "ask: how does r sound there?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "vowel teams with two sounds": "vowel-teams-reading covers them",
+  "doubling when you spell": "spelling-patterns covers it",
+  "naming all types in long words": "the names help little; reading the word is the aim",
+  "words on which accents split, as pasta or tomato": "no single right answer"
+ },
+ "sources": [
+  "https://www.readingrockets.org/topics/spelling-and-word-study/articles/six-syllable-types",
+  "https://dyslexiahelp.umich.edu/ask-dr-pierson/syllable-division-new-data-can-inform-intervention/"
+ ],
+ "lines": {
+  "kind": "all these words have one beat: which kind is it?",
+  "kind.c": "one vowel, and a consonant closes the door behind it",
+  "kind.o": "one vowel, and nothing comes after it",
+  "kind.t": "two or more letters stand together for the vowel sound",
+  "kind.e": "one vowel, one consonant sound, and an e that you do not hear",
+  "kind.yw": "here y or w is a part of the vowel team",
+  "kind.tc": "the word ends in a consonant, but two letters together make the vowel sound",
+  "name": "does the first vowel say its own name, as the i in tiger?",
+  "name.y": "you hear the name of the letter; the first part is open",
+  "name.n": "you do not hear the name of the letter",
+  "name.robot": "you hear the name of the first vowel: ro-bot; the first part is open",
+  "name.tiger": "you hear the name of the first vowel: ti-ger; the first part is open",
+  "name.paper": "you hear the name of the first vowel: pa-per; the first part is open",
+  "name.bacon": "you hear the name of the first vowel: ba-con; the first part is open",
+  "name.spider": "you hear the name of the first vowel: spi-der; the first part is open",
+  "name.open": "you hear the name of the first vowel: o-pen; the first part is open",
+  "name.baby": "you hear the name of the first vowel: ba-by; the first part is open",
+  "name.pilot": "you hear the name of the first vowel: pi-lot; the first part is open",
+  "name.lady": "you hear the name of the first vowel: la-dy; the first part is open",
+  "name.motor": "you hear the name of the first vowel: mo-tor; the first part is open",
+  "name.silent": "you hear the name of the first vowel: si-lent; the first part is open",
+  "name.cabin": "the first vowel is short: cab-in; the first part is closed, though only one consonant stands in the middle",
+  "name.river": "the first vowel is short: riv-er; the first part is closed, though only one consonant stands in the middle",
+  "name.lemon": "the first vowel is short: lem-on; the first part is closed, though only one consonant stands in the middle",
+  "name.seven": "the first vowel is short: sev-en; the first part is closed, though only one consonant stands in the middle",
+  "name.robin": "the first vowel is short: rob-in; the first part is closed, though only one consonant stands in the middle",
+  "name.planet": "the first vowel is short: plan-et; the first part is closed, though only one consonant stands in the middle",
+  "name.camel": "the first vowel is short: cam-el; the first part is closed, though only one consonant stands in the middle",
+  "name.travel": "the first vowel is short: trav-el; the first part is closed, though only one consonant stands in the middle",
+  "name.finish": "the first vowel is short: fin-ish; the first part is closed, though only one consonant stands in the middle",
+  "name.wagon": "the first vowel is short: wag-on; the first part is closed, though only one consonant stands in the middle",
+  "name.visit": "the first vowel is short: vis-it; the first part is closed, though only one consonant stands in the middle",
+  "name.never": "the first vowel is short: nev-er; the first part is closed, though only one consonant stands in the middle",
+  "le.mogle": "this word is made up: how would you try it first?",
+  "le.mogle.why": "mo-gle: the last part is gle; one vowel is left at the end of the first part, as in ta-ble",
+  "le.moggle": "this word is made up: how would you try it first?",
+  "le.moggle.why": "mog-gle: one g closes the first part, as in bub-ble",
+  "le.zable": "this word is made up: how would you try it first?",
+  "le.zable.why": "za-ble looks just like ta-ble",
+  "le.zabble": "this word is made up: how would you try it first?",
+  "le.zabble.why": "zab-ble: one b closes the first part",
+  "le.fidle": "this word is made up: how would you try it first?",
+  "le.fidle.why": "fi-dle: the first part is open",
+  "le.gliddle": "this word is made up: how would you try it first?",
+  "le.gliddle.why": "glid-dle: one d closes the first part, as in mid-dle",
+  "le.nuple": "this word is made up: how would you try it first?",
+  "le.nuple.why": "nu-ple: the first part is open",
+  "le.nupple": "this word is made up: how would you try it first?",
+  "le.nupple.why": "nup-ple: one p closes the first part, as in ap-ple",
+  "le.stimple": "this word is made up: how would you try it first?",
+  "le.stimple.why": "stim-ple: the m closes the first part, as in sim-ple",
+  "le.crodle": "this word is made up: how would you try it first?",
+  "le.crodle.why": "cro-dle: the first part is open, as in cra-dle",
+  "name.music": "you hear the name of the first vowel in mu-sic; the first part is open"
+ }
+}

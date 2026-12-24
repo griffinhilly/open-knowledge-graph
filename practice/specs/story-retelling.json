@@ -1,0 +1,521 @@
+{
+ "topic": "story-retelling",
+ "understand": {
+  "own": "to retell is to tell a story again in your own words, so that somebody who was not there can follow it",
+  "links": "a good retelling says why things happen: so, because, but; not only and then, and then",
+  "same": "words may change; who did it, why, and in what order it matters may not, or it becomes another story",
+  "order": "a teller may start in the middle and go back, as long as the listener can still follow",
+  "who": "the same story sounds different when somebody else in it tells it",
+  "pass": "a story that goes from mouth to mouth changes a little each time; that is how old tales got so many versions",
+  "helps": "telling it helps you to remember and to notice what you did not understand"
+ },
+ "can": {
+  "check": {
+   "claim": "recognize",
+   "does": "compares a retelling with the story"
+  },
+  "link": {
+   "claim": "recognize",
+   "does": "chooses the word that joins two events rightly"
+  },
+  "hold": {
+   "claim": "produce",
+   "does": "retells a story so that a listener can follow"
+  },
+  "other": {
+   "claim": "transfer",
+   "does": "tells the story as another person in it"
+  },
+  "pass": {
+   "claim": "explain",
+   "does": "finds what changed on the way from mouth to mouth"
+  }
+ },
+ "errors": {
+  "wants-the-same-words": {
+   "looks": "calls a retelling wrong because the words are new",
+   "suggests": "may think that retelling is saying it by heart",
+   "next": "ask: who, why, how did it end: is that still so?"
+  },
+  "misses-the-change": {
+   "looks": "says that nothing has changed",
+   "suggests": "the words sound alike, so it seems the same",
+   "next": "tell both with your fingers: who did what?"
+  },
+  "names-another-change": {
+   "looks": "sees a change and names the wrong one",
+   "suggests": "may be guessing which kind it is",
+   "next": "ask: is it the same person? the same order? is there something new?"
+  },
+  "turns-it-around": {
+   "looks": "swaps what made it happen and what came of it",
+   "suggests": "both words tie a cause to an event",
+   "next": "ask: which of the two came first?"
+  },
+  "misses-the-surprise": {
+   "looks": "misses that the second part goes against the first",
+   "suggests": "may read the two parts one by one",
+   "next": "ask: is that what you would expect?"
+  },
+  "expects-a-surprise": {
+   "looks": "chooses but where one thing simply leads to the other",
+   "suggests": "but is a common word between two parts, or it is a guess",
+   "next": "ask: is the second part a surprise, or just what you would expect?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "is-it-still-the-same-story",
+   "can": "check",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "same",
+    "items": [
+     {
+      "id": "map",
+      "show": "STORY: The goat ate the map, so the girls got lost. A boy showed them the way. RETELLING: Two girls lost their way, since the goat had their map for lunch. In the end a boy helped them.",
+      "a": "only the words are new",
+      "no": {
+       "somebody else does it": "wants-the-same-words",
+       "something was added": "wants-the-same-words"
+      }
+     },
+     {
+      "id": "ducks",
+      "show": "STORY: Sam fell into the pond. He was wet, so he went home and missed the parade. RETELLING: Sam missed the parade, so he fell into the pond.",
+      "a": "the reason has changed",
+      "no": {
+       "only the words are new": "misses-the-change",
+       "somebody else does it": "names-another-change"
+      }
+     },
+     {
+      "id": "cake",
+      "show": "STORY: Rosa burned the cake. Her uncle ate it all the same. RETELLING: Rosa’s uncle burned the cake, and Rosa ate it.",
+      "a": "somebody else does it",
+      "no": {
+       "only the words are new": "misses-the-change",
+       "the end is missing": "names-another-change"
+      }
+     },
+     {
+      "id": "bell",
+      "show": "STORY: A boy rang the old bell. The whole village came. He had only wanted to hear it. RETELLING: A boy rang the bell because of a fire, and the whole village came.",
+      "a": "something was added",
+      "no": {
+       "only the words are new": "misses-the-change",
+       "somebody else does it": "names-another-change"
+      }
+     },
+     {
+      "id": "key",
+      "show": "STORY: Lu lost her key. She looked all day. It was in her shoe. RETELLING: Lu could not find her key, and she looked for it all day long.",
+      "a": "the end is missing",
+      "no": {
+       "only the words are new": "misses-the-change",
+       "something was added": "names-another-change"
+      }
+     },
+     {
+      "id": "snail",
+      "show": "STORY: The snail was late for the feast. All the food was gone. So the frogs cooked again, just for her. RETELLING: When the snail got there, there was nothing left to eat. The frogs made a second meal for her.",
+      "a": "only the words are new",
+      "no": {
+       "the end is missing": "wants-the-same-words",
+       "somebody else does it": "wants-the-same-words"
+      }
+     },
+     {
+      "id": "hat",
+      "show": "STORY: The wind took Ben’s hat. His sister caught it. RETELLING: Ben’s sister took his hat, and the wind caught it.",
+      "a": "somebody else does it",
+      "no": {
+       "only the words are new": "misses-the-change",
+       "the end is missing": "names-another-change"
+      }
+     },
+     {
+      "id": "door",
+      "show": "STORY: Kim was afraid of the dark door. One night she opened it. Behind it slept the cat. RETELLING: Kim was afraid of a door, and one night she opened it.",
+      "a": "the end is missing",
+      "no": {
+       "only the words are new": "misses-the-change",
+       "something was added": "names-another-change"
+      }
+     },
+     {
+      "id": "king",
+      "show": "STORY: The king gave away his crown. It hurt his head. RETELLING: The king had pain from his crown, and so he gave it away.",
+      "a": "only the words are new",
+      "no": {
+       "the reason has changed": "wants-the-same-words",
+       "something was added": "wants-the-same-words"
+      }
+     },
+     {
+      "id": "boat",
+      "show": "STORY: The boat was too full, so it sank. The people swam home. RETELLING: The people swam home, so the boat sank.",
+      "a": "the reason has changed",
+      "no": {
+       "only the words are new": "misses-the-change",
+       "something was added": "names-another-change"
+      }
+     },
+     {
+      "id": "bird",
+      "show": "STORY: Max found a bird’s nest in his boot. He wore his slippers for a month. RETELLING: Max found a nest in his boot. He wore slippers for a month, and the birds thanked him.",
+      "a": "something was added",
+      "no": {
+       "only the words are new": "misses-the-change",
+       "somebody else does it": "names-another-change"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "so-because-or-but",
+   "can": "link",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "link",
+    "items": [
+     {
+      "id": "b1",
+      "show": "The bridge broke ___ nobody could cross the river.",
+      "a": "so",
+      "no": {
+       "because": "turns-it-around",
+       "but": "expects-a-surprise"
+      }
+     },
+     {
+      "id": "b2",
+      "show": "Nobody could cross the river ___ the bridge had broken.",
+      "a": "because",
+      "no": {
+       "so": "turns-it-around",
+       "but": "expects-a-surprise"
+      }
+     },
+     {
+      "id": "b3",
+      "show": "The boat was tiny ___ all nine of them fit in.",
+      "a": "but",
+      "no": {
+       "so": "misses-the-surprise",
+       "because": "misses-the-surprise"
+      }
+     },
+     {
+      "id": "n1",
+      "show": "Kim sat up in bed ___ a noise had woken her.",
+      "a": "because",
+      "no": {
+       "so": "turns-it-around",
+       "but": "expects-a-surprise"
+      }
+     },
+     {
+      "id": "n2",
+      "show": "A noise woke Kim ___ she sat up in bed.",
+      "a": "so",
+      "no": {
+       "because": "turns-it-around",
+       "but": "expects-a-surprise"
+      }
+     },
+     {
+      "id": "n3",
+      "show": "The noise was very loud ___ the baby slept on.",
+      "a": "but",
+      "no": {
+       "so": "misses-the-surprise",
+       "because": "misses-the-surprise"
+      }
+     },
+     {
+      "id": "s1",
+      "show": "The soup was far too hot ___ nobody could eat it.",
+      "a": "so",
+      "no": {
+       "because": "turns-it-around",
+       "but": "expects-a-surprise"
+      }
+     },
+     {
+      "id": "s2",
+      "show": "Nobody could eat the soup ___ it was far too hot.",
+      "a": "because",
+      "no": {
+       "so": "turns-it-around",
+       "but": "expects-a-surprise"
+      }
+     },
+     {
+      "id": "s3",
+      "show": "The soup was cold and salty ___ Ben ate it all.",
+      "a": "but",
+      "no": {
+       "so": "misses-the-surprise",
+       "because": "misses-the-surprise"
+      }
+     },
+     {
+      "id": "l1",
+      "show": "Lu lost her key ___ she could not get in.",
+      "a": "so",
+      "no": {
+       "because": "turns-it-around",
+       "but": "expects-a-surprise"
+      }
+     },
+     {
+      "id": "l2",
+      "show": "Lu could not get in ___ she had lost her key.",
+      "a": "because",
+      "no": {
+       "so": "turns-it-around",
+       "but": "expects-a-surprise"
+      }
+     },
+     {
+      "id": "l3",
+      "show": "Lu had the right key ___ the door stayed shut.",
+      "a": "but",
+      "no": {
+       "so": "misses-the-surprise",
+       "because": "misses-the-surprise"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "five-fingers",
+   "can": "hold",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "story": "A lamplighter lit forty lamps every night. One night his matches were wet. He sat down on the steps and did not know what to do. A little girl put her bedside lamp in the window. Her neighbor did the same, and then the whole street. That night nobody needed the street lamps.",
+      "key": "the lamplighter; a street at night; to light the lamps; wet matches; the people put lamps in their windows"
+     },
+     {
+      "story": "Two brothers shared one coat. On cold days one of them had to stay at home. They asked the tailor for a second coat, but they had no money. The tailor laughed and made the coat wider. From then on they went out in it together.",
+      "key": "two brothers and a tailor; a cold place; to go out both; one coat and no money; the coat gets wider"
+     },
+     {
+      "story": "A bus driver found a trumpet on the back seat. Nobody came for it. Each evening, at the last stop, he tried to play. It sounded awful. One evening somebody at the stop clapped. It was the owner of the trumpet. “Keep it,” she said. “I only ever played it at home.”",
+      "key": "a driver and the owner; a bus at the last stop; to play, and to find the owner; nobody comes and it sounds awful; the owner gives it to the driver"
+     }
+    ]
+   },
+   "materials": "none; a sheet with an outline of a hand if you like",
+   "setup": "read or tell it once, slowly: {story}",
+   "ask": "child tells it back in own words to somebody who has not heard it, or to you with your eyes shut | you say nothing until the end | then one finger for each: who? where? what did they want? what went wrong? how did it end? | here: {key} | ask about a finger that was left out: what about this one? | child tells it again with that part in it | ask: what made one thing lead to the next?",
+   "watch": [
+    {
+     "see": "own words, and a stranger could follow it",
+     "means": "may hold the whole story",
+     "next": "let child tell it to somebody on the phone"
+    },
+    {
+     "see": "and then, and then",
+     "means": "has the events, not yet the reasons",
+     "next": "ask at one place: why did that happen?"
+    },
+    {
+     "see": "a small thing is different from the text",
+     "means": "usual; it is a retelling",
+     "next": "leave it, unless the story breaks"
+    },
+    {
+     "see": "stops after the start",
+     "means": "may have lost the thread, or be shy",
+     "next": "say: they were sitting on the steps... and let child go on; or take turns, one sentence each"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "somebody-else-tells-it",
+   "can": "other",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "story": "A dog stole a sausage from a picnic. The family ran after him, but he was too fast. He ate it under a bench.",
+      "who": "the dog",
+      "think": "what did he smell? did he think that it was stealing?"
+     },
+     {
+      "story": "A girl hid behind the long curtains for an hour. Her cousins looked everywhere, gave up, and ate the pie without her.",
+      "who": "one of the cousins",
+      "think": "did they know where she was? were they worried?"
+     },
+     {
+      "story": "Every night a boy put a slice of bread on the window sill. In the morning it was always gone. He never saw who took it.",
+      "who": "the one who took the bread",
+      "think": "who is it? why do they not show themselves?"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "read it: {story}",
+   "ask": "child retells it as {who}: I ... | ask first: what does this one know, and what not? {think} | after it: what stayed the same? what sounds different now? | is somebody nicer or worse in this version? | then you tell it as another one in the story",
+   "watch": [
+    {
+     "see": "tells only what this one can know",
+     "means": "may see through somebody else’s eyes",
+     "next": "try it with a chapter of a book"
+    },
+    {
+     "see": "says I but tells what only others saw",
+     "means": "hard to keep apart",
+     "next": "ask: how do you know that? you were under the bench"
+    },
+    {
+     "see": "changes what happens",
+     "means": "then it is a new story, which can be good, too",
+     "next": "ask: which parts would the others also agree on?"
+    },
+    {
+     "see": "plays it with voice and body",
+     "means": "one more way to tell",
+     "next": "enjoy it"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "from-mouth-to-mouth",
+   "can": "pass",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "story": "On Tuesday a man in a green hat bought eleven eggs. On the way home he met a goose and gave her one. She sat on it. In May the man had a duck that thought it was a goose.",
+      "facts": "Tuesday; green hat; eleven eggs; a goose gets one; she sits on it; May; a duck that thinks it is a goose"
+     },
+     {
+      "story": "A baker’s boy fell asleep on a sack of flour. When he woke up, he was white from head to foot. His own dog barked at him. So he put his head under the pump, and then he was covered with dough.",
+      "facts": "baker’s boy; sack of flour; white; his own dog barks; the pump; dough"
+     },
+     {
+      "story": "Three sisters had one pair of red shoes. The oldest wore them to work, the second to dance at night. The youngest got them on Sunday, when they were too tired to do anything but walk to the lake.",
+      "facts": "three sisters; red shoes; work; dancing at night; Sunday; the lake"
+     }
+    ]
+   },
+   "materials": "none; a phone if somebody lives elsewhere",
+   "setup": "read it aloud to child once: {story}",
+   "ask": "child tells it to a second person, who has not heard it | the second person tells it to a third one, or back to you | listen without helping | then read the story again and compare: {facts} | ask: what got lost? what was changed? what came in new? | which part did everybody keep? why that one? | say: old tales were passed on like this; so there are many versions of one tale",
+   "watch": [
+    {
+     "see": "finds that the strange parts stayed and names or numbers were lost",
+     "means": "may see what the mind holds on to",
+     "next": "ask: how could you help a listener to keep the number?"
+    },
+    {
+     "see": "blames the one who forgot",
+     "means": "everybody loses something",
+     "next": "show what you lost yourself"
+    },
+    {
+     "see": "the new version is funnier",
+     "means": "happens; so stories grow",
+     "next": "write both down"
+    },
+    {
+     "see": "only two of you are there",
+     "means": "also works",
+     "next": "wait a day, then child tells it back to you"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "making it short": "story-retelling-and-summary covers it",
+  "telling with toys": "retelling-a-story covers it for younger children",
+  "telling a painful event": "never asked for practice"
+ },
+ "sources": [
+  
+  "https://www.readingrockets.org/resources/resource-library/retelling-stories-strategy-improving-young-childrens-comprehension"
+ ],
+ "lines": {
+  "same.map": "read the story and the retelling: what about the retelling?",
+  "same.map.why": "goat, map, lost, boy: all is there, and in the right order",
+  "same.ducks": "read the story and the retelling: what about the retelling?",
+  "same.ducks.why": "in the story the fall is the reason; in the retelling it is the other way around",
+  "same.cake": "read the story and the retelling: what about the retelling?",
+  "same.cake.why": "Rosa and her uncle have changed places",
+  "same.bell": "read the story and the retelling: what about the retelling?",
+  "same.bell.why": "nobody spoke of a fire; he only wanted to hear the bell",
+  "same.key": "read the story and the retelling: what about the retelling?",
+  "same.key.why": "the listener will ask: and where was it?",
+  "same.snail": "read the story and the retelling: what about the retelling?",
+  "same.snail.why": "late is told as when she got there; all else is as in the story",
+  "same.hat": "read the story and the retelling: what about the retelling?",
+  "same.hat.why": "the wind took the hat; now the sister gets the blame",
+  "same.door": "read the story and the retelling: what about the retelling?",
+  "same.door.why": "what was behind the door is what we want to know",
+  "same.king": "read the story and the retelling: what about the retelling?",
+  "same.king.why": "the story gives the reason last, the retelling gives it first; the reason is the same",
+  "same.boat": "read the story and the retelling: what about the retelling?",
+  "same.boat.why": "it sank because it was too full, not because they swam",
+  "same.bird": "read the story and the retelling: what about the retelling?",
+  "same.bird.why": "the thanks are a nice idea, but they are not in the story",
+  "link.b1": "which word joins the two parts? (we left the commas out)",
+  "link.b1.why": "the broken bridge comes first; that nobody can cross is what came of it",
+  "link.b2": "which word joins the two parts? (we left the commas out)",
+  "link.b2.why": "the second part gives the reason",
+  "link.b3": "which word joins the two parts? (we left the commas out)",
+  "link.b3.why": "in a tiny boat you do not expect nine people",
+  "link.n1": "which word joins the two parts? (we left the commas out)",
+  "link.n1.why": "the noise came first and is the reason",
+  "link.n2": "which word joins the two parts? (we left the commas out)",
+  "link.n2.why": "the noise comes first; sitting up is what came of it",
+  "link.n3": "which word joins the two parts? (we left the commas out)",
+  "link.n3.why": "you would expect a loud noise to wake the baby",
+  "link.s1": "which word joins the two parts? (we left the commas out)",
+  "link.s1.why": "that nobody could eat it is what came of the heat",
+  "link.s2": "which word joins the two parts? (we left the commas out)",
+  "link.s2.why": "the heat is why nobody could eat the soup",
+  "link.s3": "which word joins the two parts? (we left the commas out)",
+  "link.s3.why": "you would expect him to leave it",
+  "link.l1": "which word joins the two parts? (we left the commas out)",
+  "link.l1.why": "the lost key comes first; that she cannot get in is what came of it",
+  "link.l2": "which word joins the two parts? (we left the commas out)",
+  "link.l2.why": "the second part gives the reason",
+  "link.l3": "which word joins the two parts? (we left the commas out)",
+  "link.l3.why": "you would expect the right key to open the door"
+ }
+}

@@ -21,12 +21,24 @@ status: validated
 To multiply mixed numbers, convert them to improper fractions first, then multiply numerators and denominators. 2 1/3 x 1 1/2 = 7/3 x 3/2 = 21/6 = 3 1/2. While it is possible to use the distributive property (2 1/3 x 1 1/2 = 2 x 1 + 2 x 1/2 + 1/3 x 1 + 1/3 x 1/2), this is error-prone with four partial products. Converting to improper fractions is more reliable. Students should estimate first (2 1/3 x 1 1/2 is about 2 x 1.5 = 3) to check the reasonableness of their answer.
 
 ## How It's Best Learned
-Practice converting mixed numbers to improper fractions until fluent (prerequisite skill). Then apply the fraction multiplication algorithm. Emphasize estimation before computing. Use area models for simple cases (1 1/2 x 2 1/3) to build intuition. Always convert the answer back to a mixed number and simplify.
+You need squared paper, a pencil and two colors.
+
+1. Take 2 1/2 × 3 1/2. Guess first. It is more than 2 × 3 = 6 and less than 3 × 4 = 12.
+2. Draw a rectangle 2 1/2 squares high and 3 1/2 squares long. Color the whole squares in one color and the broken ones in the other.
+3. Count 6 whole squares, 5 halves, and 1 fourth in the corner.
+4. Add them: 6 + 2 1/2 + 1/4 = 8 3/4. It lies between 6 and 12.
+5. Now try the short way. 2 1/2 is 5/2, and 3 1/2 is 7/2.
+6. Multiply top times top and bottom times bottom. You get 35/4, which is 8 3/4.
+7. Try 2 1/3 × 1 1/2 both ways. The four pieces 2, 1, 1/3 and 1/6 make 3 1/2. And 7/3 × 3/2 = 21/6 = 3 1/2.
+8. Multiply by a whole number: 3 1/4 × 2 is 6 and 2/4, so 6 1/2.
+
+If you get stuck, draw the rectangle and ask which piece is not counted yet.
 
 ## Common Misconceptions
-- Multiplying whole-number parts and fraction parts separately (2 1/3 x 1 1/2 = 2 x 1 and 1/3 x 1/2 = 2 1/6, which is wrong).
-- Errors in converting to improper fractions (especially forgetting to add the whole-number contribution).
-- Not simplifying the final answer.
+- You may multiply only whole by whole and part by part, and write 2 1/3 × 1 1/2 = 2 1/6. Two pieces are missing, so draw the rectangle.
+- You may lose the top number when you change the form, and write 1 3/4 = 4/4. 1 is 4/4, and 3 more make 7/4.
+- You may add and not multiply. Say it as so many times so much.
+- You may think 21/6 is wrong. It is the same number as 3 1/2. Write it as 3 1/2 if you want to see the size.
 
 ## Questions
 
@@ -36,41 +48,47 @@ Practice converting mixed numbers to improper fractions until fluent (prerequisi
   options:
     - "The student added the results instead of multiplying them together"
     - "The student should multiply fractions before whole numbers"
-    - "The student missed two cross-term products: 2 × ½ and ⅓ × 1"
+    - "The student missed two of the four pieces: 2 × ½ and ⅓ × 1"
     - "The student forgot to find a common denominator before multiplying"
   answer: 2
-  explanation: "Multiplying separately misses the cross-terms required by the distributive property. The full expansion of (2 + ⅓)(1 + ½) has four terms: 2×1, 2×½, ⅓×1, and ⅓×½. The shortcut only computes the first and last. The two missing terms — 2×½ = 1 and ⅓×1 = ⅓ — contribute 1⅓ to the answer. The correct answer is 3½, not 2⅙. Converting to improper fractions (7/3 × 3/2 = 21/6 = 3½) sidesteps this problem entirely."
+  explanation: "Multiplying separately misses two pieces. (2 + ⅓)(1 + ½) has four pieces: 2×1, 2×½, ⅓×1 and ⅓×½. The shortcut computes only 2×1 and ⅓×½. The two missing pieces, 2×½ = 1 and ⅓×1 = ⅓, add 1⅓ to the answer. The correct answer is 3½, not 2⅙. Changing to improper fractions (7/3 × 3/2 = 21/6 = 3½) avoids this problem."
 
-- question: "Why is converting mixed numbers to improper fractions before multiplying more reliable than applying the distributive property directly?"
+- question: "Why can it help to write 2 1/3 as 7/3 and 1 1/2 as 3/2 before you multiply?"
   type: multiple-choice
   options:
-    - "Improper fractions always have larger numerators, which makes multiplication simpler"
-    - "Improper fractions can be multiplied with a single operation rather than managing four separate partial products"
-    - "The distributive property does not apply to fractions"
-    - "Converting to improper fractions automatically simplifies the final answer"
+    - "The numbers get larger, and larger numbers are easier to multiply."
+    - "One multiplication does the work of four pieces."
+    - "Mixed numbers cannot be multiplied in any other way."
+    - "The result is then a whole number every time."
   answer: 1
-  explanation: "When you convert 2⅓ to 7/3 and 1½ to 3/2, you multiply numerators (7 × 3 = 21) and denominators (3 × 2 = 6) in one clean step: 21/6 = 3½. The distributive approach would require tracking four partial products and then combining them — a process with many more opportunities for error. The convert-first method is more reliable precisely because it reduces a multi-step problem to one familiar operation."
+  explanation: "7/3 × 3/2 = 21/6 = 3 1/2 in one go. With the mixed numbers you need four pieces: 2, 1, 1/3 and 1/6. Both ways are right, but with four pieces it is easy to lose one."
 
 - question: "Before computing 2⅓ × 1½, it is useful to estimate the answer (approximately 2 × 2 = 4) so you can check whether your final answer is reasonable."
   type: true-false
   answer: true
-  explanation: "Estimation is a built-in error check. 2⅓ is slightly more than 2, and 1½ is between 1 and 2, so the product should be in the range of 3 to 5. The correct answer of 3½ is comfortably in that range. If a calculation produced 21 or 0.35, the estimate would immediately reveal an error (likely a misplaced decimal or a unit error). Estimating first takes seconds and prevents accepting obviously wrong answers."
+  explanation: "Estimation is a built-in error check. 2⅓ lies between 2 and 3, and 1½ lies between 1 and 2, so the product lies between 2 × 1 = 2 and 3 × 2 = 6. The correct answer of 3½ is in that range and near 4. If a calculation produced 21 or 0.35, the estimate would immediately reveal an error (likely a misplaced decimal or a unit error). Estimating first takes seconds and prevents accepting obviously wrong answers."
 
 - question: "To multiply 2⅓ × 1½, you can multiply the whole-number parts and fraction parts separately: the answer is (2 × 1) + (⅓ × ½) = 2⅙."
   type: true-false
   answer: false
-  explanation: "This is the most common error in mixed-number multiplication. The separate-parts method misses the cross-terms 2 × ½ = 1 and ⅓ × 1 = ⅓, which together add 1⅓ to the product. The correct answer is 3½. The reliable method is to convert both mixed numbers to improper fractions first: 7/3 × 3/2 = 21/6 = 3½."
+  explanation: "This is an easy slip to make. The separate-parts method misses two of the four pieces, 2 × ½ = 1 and ⅓ × 1 = ⅓, which together add 1⅓ to the product. The correct answer is 3½. The reliable method is to convert both mixed numbers to improper fractions first: 7/3 × 3/2 = 21/6 = 3½."
 
-- question: "Why does the shortcut of 'multiply whole parts together and fraction parts together' give the wrong answer for 2⅓ × 1½? What terms does it miss, and why does converting to improper fractions avoid this problem?"
+- question: "Why does the shortcut of 'multiply whole parts together and fraction parts together' give the wrong answer for 2⅓ × 1½? Which pieces does it miss, and why does converting to improper fractions avoid this problem?"
   type: short-answer
-  answer: "The shortcut only computes 2×1 and ⅓×½, but the distributive property requires four terms: 2×1, 2×½, ⅓×1, and ⅓×½. The two cross-terms (2×½ = 1 and ⅓×1 = ⅓) are omitted, causing an error of 1⅓. Converting to improper fractions (7/3 × 3/2) collapses all four terms into a single fraction multiplication, so no cross-terms can be forgotten."
-  explanation: "A mixed number is a sum (2 + ⅓), so multiplying two mixed numbers means multiplying two sums — which requires the full distributive property (FOIL, in algebra terms). The shortcut is appealing because it feels analogous to how you add mixed numbers (add whole parts, add fraction parts), but multiplication doesn't work that way. The convert-first method sidesteps the whole issue by eliminating the addition structure before multiplying."
+  answer: "The shortcut only computes 2×1 and ⅓×½, but there are four pieces: 2×1, 2×½, ⅓×1 and ⅓×½. Two pieces (2×½ = 1 and ⅓×1 = ⅓) are missing, so the answer is 1⅓ too small. With improper fractions (7/3 × 3/2) one multiplication does the work of all four pieces, so none can be forgotten."
+  explanation: "A mixed number is a sum (2 + ⅓), so multiplying two mixed numbers means multiplying two sums — so each part of one has to meet each part of the other. The shortcut is appealing because it feels analogous to how you add mixed numbers (add whole parts, add fraction parts), but multiplication doesn't work that way. The convert-first method sidesteps the whole issue by eliminating the addition structure before multiplying."
 ```
 
 ## Explainer
 
-You already know two key skills: how to multiply fractions (multiply the numerators, multiply the denominators) and how to convert a mixed number into an improper fraction (multiply the whole number by the denominator, add the numerator, keep the denominator). Multiplying mixed numbers is simply a combination of these two skills — and the reason you convert first is to make the fraction multiplication step clean and reliable.
+2 1/3 means 2 and 1/3 more. So in 2 1/3 × 1 1/2 each part of one number meets each part of the other, and you get four pieces. Think of a rectangle 2 1/3 long and 1 1/2 high. Cut each side into its whole part and the rest.
 
-Consider 2⅓ × 1½. Converting: 2⅓ = 7/3 (since 2 × 3 + 1 = 7) and 1½ = 3/2. Now multiply: 7/3 × 3/2 = 21/6. Simplify: 21/6 = 3½. The convert-then-multiply method works because improper fractions behave exactly like ordinary fractions — there is no special rule needed. The most common mistake is to try to multiply the whole-number parts and the fraction parts separately: 2⅓ × 1½ ≠ (2 × 1) + (⅓ × ½). That approach misses two **cross terms**: 2 × ½ and 1 × ⅓. The distributive property actually requires four partial products, not two, so the separate-parts method almost always gives the wrong answer.
+The pieces are 2 × 1 = 2, 2 × 1/2 = 1, 1/3 × 1 = 1/3 and 1/3 × 1/2 = 1/6. Together they make 3 1/2. If you counted only the first and the last piece, you would get 2 1/6. That is too small, because two pieces of the rectangle are missing.
 
-Before you compute, always **estimate**. Round each mixed number to the nearest whole number: 2⅓ is close to 2, and 1½ is close to 2, so the answer should be around 4. Your computed answer of 3½ is in that ballpark — reasonable. If your calculation had come out as 21 or 0.35, the estimate would immediately flag the error. After multiplying, convert the improper fraction back to a mixed number and simplify if possible (cancel common factors before multiplying when you can, to keep the numbers small). The full sequence — estimate, convert, multiply, simplify, check — is the reliable routine for every mixed-number multiplication problem.
+There is a short way too. Write both numbers as one fraction. 2 is 6/3, and 1/3 more is 7/3. 1 1/2 is 3/2. Now multiply top times top and bottom times bottom: 7/3 × 3/2 = 21/6. How much is that? 18/6 is 3, and the 3/6 that are left are a half. So it is 3 1/2 again.
+
+Guess before you work, and you will notice a large slip. 2 1/3 × 1 1/2 is more than 2 × 1 = 2 and less than 3 × 2 = 6. You can come closer. 2 1/3 is near 2, and 2 times 1 1/2 is 3, so the answer is a bit over 3.
+
+In the kitchen you can often do it in your head. Say you need 1 1/2 times 2 1/4 cups. Take 2 1/4 and half of it, which is 1 1/8. That makes 3 3/8 cups.
+
+An answer can be written in more than one way. 21/6, 7/2 and 3 1/2 are all right, and 3 1/2 shows the size best.

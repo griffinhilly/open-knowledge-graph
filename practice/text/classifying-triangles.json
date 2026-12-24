@@ -1,0 +1,178 @@
+{
+ "title": "Sorting triangles by angles and sides",
+ "intro": "Your child is learning that a triangle gets one name for its angles and one for its sides. Turning or shrinking it changes neither name.",
+ "errors": {
+  "judges-by-the-two-shown": {
+   "means": "Your child may forget the third angle.",
+   "next": "Ask, \"What do the two make together? Take that from 180.\""
+  },
+  "misses-the-third-angle": {
+   "means": "Your child may have slipped in taking the sum from 180.",
+   "next": "Work the third angle out together on paper."
+  },
+  "thinks-it-cannot-be": {
+   "means": "Your child may think that the two names shut each other out.",
+   "next": "Try to draw one. The corner of a sheet of paper helps."
+  },
+  "thinks-it-can-be": {
+   "means": "Your child may not be checking the sum of the angles.",
+   "next": "Add the angles together. With more than 180 degrees the triangle cannot close."
+  },
+  "mixes-up-the-side-names": {
+   "means": "Your child may mix up the names for the sides.",
+   "next": "Ask, \"How many equal sides does each name need?\""
+  },
+  "doubts-a-flat-one": {
+   "means": "Your child may think that a triangle cannot be so flat or so thin.",
+   "next": "Add the three angles. If they make 180 degrees, there is such a triangle."
+  }
+ },
+ "tasks": {
+  "look-for-the-third-angle": {
+   "title": "The third angle",
+   "about": "This checks whether your child can name a triangle by its angles when only two are given."
+  },
+  "is-there-such-a-triangle": {
+   "title": "Can it exist?",
+   "about": "This checks whether your child knows which names and angles can go together."
+  },
+  "lay-it-with-strips": {
+   "title": "Triangles from strips",
+   "materials": "Narrow paper strips, a ruler with inches, scissors and a sheet of paper for its corner.",
+   "setup": "Your child cuts three strips: {l}.",
+   "say": "Say, \"Lay them end to end as a triangle.\" Before testing, ask, \"Which name fits its sides? Which fits its angles?\" Test the largest angle with the corner of the sheet. Answer: {a}.",
+   "watch": [
+    {
+     "see": "Gives both names.",
+     "means": "Your child may keep the two questions apart.",
+     "next": "Ask, \"Change one strip so that only one of the names changes.\""
+    },
+    {
+     "see": "Gives one name only.",
+     "means": "Your child may think that one name is enough.",
+     "next": "Ask, \"And what about its angles, or its sides?\""
+    },
+    {
+     "see": "Tests a small angle.",
+     "means": "Only the largest angle can be right or obtuse.",
+     "next": "Ask, \"Across from which side is the largest angle?\""
+    },
+    {
+     "see": "The ends do not meet neatly.",
+     "means": "The strips have some width.",
+     "next": "Let the inner edges meet. A corner that is nearly square needs a second look."
+    }
+   ],
+   "safety": "Use blunt scissors, sitting down."
+  },
+  "tear-off-the-corners": {
+   "title": "Tear off the corners",
+   "materials": "Paper, a ruler, a pencil and scissors.",
+   "setup": "Your child draws a large triangle, {k}, with the ruler. They mark each corner with a dot and cut the triangle out.",
+   "say": "Say, \"Tear off the three corners. We will lay the dots together, side by side.\" First ask, \"What do you think they will make?\" Answer: a straight line, 180 degrees. Then ask, \"Would a quite different triangle make more, or less?\" Try one. Ask, \"Why can there not be two square corners?\"",
+   "watch": [
+    {
+     "see": "Says that two square corners would fill the whole line.",
+     "means": "Your child may be using the sum as a reason.",
+     "next": "Ask, \"And two that are larger than square?\""
+    },
+    {
+     "see": "Thinks that a larger triangle makes more.",
+     "means": "Your child may mix up size and angle.",
+     "next": "Cut out a tiny one and compare."
+    },
+    {
+     "see": "The line has a gap or a bend.",
+     "means": "Tearing is never exact.",
+     "next": "Say so, and try again with a larger triangle."
+    },
+    {
+     "see": "Lays the torn edges together.",
+     "means": "This is an easy mix-up.",
+     "next": "Show it: the dots go to the middle, and the straight edges drawn with the ruler touch."
+    }
+   ],
+   "safety": "Use blunt scissors, sitting down."
+  },
+  "do-you-agree": {
+   "title": "Do you agree?",
+   "materials": "Paper, a pencil and a ruler.",
+   "setup": "Your child listens first and draws when it helps.",
+   "say": "Say, \"Somebody says: {s}. Do you agree? Draw me one that shows it.\" Answer: {a}.",
+   "watch": [
+    {
+     "see": "Draws one that breaks the claim.",
+     "means": "One such triangle is enough.",
+     "next": "Ask, \"Could you make the claim true by changing a few words?\""
+    },
+    {
+     "see": "Gives in when you ask why.",
+     "means": "Your child may know it and not trust it.",
+     "next": "Go back to the rule for the name."
+    },
+    {
+     "see": "Draws the same usual triangle each time.",
+     "means": "Your child may have one picture in mind.",
+     "next": "Ask for a long thin one that leans."
+    }
+   ],
+   "values": {
+    "by the rule at least two equal sides it is both; some old books say exactly two, so ask which rule is meant": "by the rule of at least two equal sides, it is both. Some old books say exactly two, so ask which rule is meant",
+    "every triangle has at least two acute angles; the largest one decides": "every triangle has at least two acute angles, and the largest angle decides"
+   }
+  }
+ },
+ "lines": {
+  "third": "Two angles of a triangle are known. Which kind is it? Tap one. Then tap the check mark.",
+  "third.a": "All three angles are smaller than 90 degrees, so the triangle is acute.",
+  "third.r": "One angle is exactly 90 degrees, so the triangle is right.",
+  "third.o": "One angle is larger than 90 degrees, so the triangle is obtuse.",
+  "third.w0": "50 plus 60 is 110, so the third angle is 70°. The largest angle is 70°.",
+  "third.w1": "70 plus 80 is 150, so the third angle is 30°. The largest angle is 80°.",
+  "third.w2": "45 plus 55 is 100, so the third angle is 80°. The largest angle is 80°.",
+  "third.w3": "65 plus 40 is 105, so the third angle is 75°. The largest angle is 75°.",
+  "third.w4": "80 plus 35 is 115, so the third angle is 65°. The largest angle is 80°.",
+  "third.w5": "30 plus 85 is 115, so the third angle is 65°. The largest angle is 85°.",
+  "third.w6": "60 plus 60 is 120, so the third angle is 60°. The largest angle is 60°.",
+  "third.w7": "72 plus 28 is 100, so the third angle is 80°. The largest angle is 80°.",
+  "third.w8": "40 plus 50 is 90, so the third angle is 90°. The largest angle is 90°.",
+  "third.w9": "30 plus 60 is 90, so the third angle is 90°. The largest angle is 90°.",
+  "third.w10": "25 plus 65 is 90, so the third angle is 90°. The largest angle is 90°.",
+  "third.w11": "15 plus 75 is 90, so the third angle is 90°. The largest angle is 90°.",
+  "third.w12": "45 plus 45 is 90, so the third angle is 90°. The largest angle is 90°.",
+  "third.w13": "10 plus 80 is 90, so the third angle is 90°. The largest angle is 90°.",
+  "third.w14": "35 plus 55 is 90, so the third angle is 90°. The largest angle is 90°.",
+  "third.w15": "22 plus 68 is 90, so the third angle is 90°. The largest angle is 90°.",
+  "third.w16": "30 plus 40 is 70, so the third angle is 110°. The largest angle is 110°.",
+  "third.w17": "20 plus 50 is 70, so the third angle is 110°. The largest angle is 110°.",
+  "third.w18": "45 plus 30 is 75, so the third angle is 105°. The largest angle is 105°.",
+  "third.w19": "15 plus 25 is 40, so the third angle is 140°. The largest angle is 140°.",
+  "third.w20": "60 plus 20 is 80, so the third angle is 100°. The largest angle is 100°.",
+  "third.w21": "35 plus 35 is 70, so the third angle is 110°. The largest angle is 110°.",
+  "third.w22": "10 plus 70 is 80, so the third angle is 100°. The largest angle is 100°.",
+  "third.w23": "25 plus 45 is 70, so the third angle is 110°. The largest angle is 110°.",
+  "exist": "Is there such a triangle? Tap one. Then tap the check mark.",
+  "exist.yes": "There is one. Its three angles can make 180 degrees.",
+  "exist.no": "There is none. The rules shut each other out.",
+  "exist.w0": "One has angles of 90, 45 and 45 degrees.",
+  "exist.w1": "One has angles of 100, 40 and 40 degrees.",
+  "exist.w2": "One has angles of 110, 40 and 30 degrees.",
+  "exist.w3": "A triangle with sides of 3, 4 and 5 is one.",
+  "exist.w4": "One has angles of 50, 60 and 70 degrees.",
+  "exist.w5": "Three equal sides are at least two equal sides.",
+  "exist.w6": "An equilateral triangle has angles of 60, 60 and 60 degrees.",
+  "exist.w7": "The angles make 180 degrees. It is very flat, and it is still a triangle.",
+  "exist.w8": "The angles make 180 degrees. It is very thin, and it is still a triangle.",
+  "exist.w9": "One has angles of 70, 70 and 40 degrees.",
+  "exist.w10": "Equal sides give equal angles, 60 degrees each. None can be 90.",
+  "exist.w11": "Equal sides give equal angles, 60 degrees each.",
+  "exist.w12": "Scalene means that no sides are equal.",
+  "exist.w13": "Scalene means that no sides are equal. Isosceles needs two equal sides.",
+  "exist.w14": "An angle of 90 and an angle over 90 are already more than 180 together.",
+  "exist.w15": "90 and 90 make 180. Nothing is left for the third angle.",
+  "exist.w16": "Both angles are over 90, so together they pass 180.",
+  "exist.w17": "These angles make 210, not 180.",
+  "exist.w18": "These angles make 190, not 180.",
+  "exist.w19": "The other two angles would be 90 or more each. Together that is 180 or more."
+ }
+}

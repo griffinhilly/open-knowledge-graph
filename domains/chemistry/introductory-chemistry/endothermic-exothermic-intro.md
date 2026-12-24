@@ -26,7 +26,7 @@ status: validated
 Every chemical reaction either releases energy or absorbs energy. Reactions that release energy (usually as heat) are called exothermic — the surroundings warm up. Reactions that absorb energy from the surroundings are called endothermic — the surroundings cool down. Burning wood is exothermic (you feel heat). A cold pack activating is endothermic (it absorbs heat from your skin). The energy change comes from the difference between the energy needed to break bonds in the reactants and the energy released when new bonds form in the products.
 
 ## How It's Best Learned
-Use two hands-on experiences: mix baking soda and vinegar and feel the container get slightly cooler (endothermic), then discuss or demonstrate a burning candle or hand warmer (exothermic). Measuring temperature before and after each reaction with a thermometer makes the concept quantitative and real.
+Use two hands-on experiences: mix baking soda and vinegar and feel the container get slightly cooler (endothermic), then have a grown-up open a shop-bought hand warmer and lay it on the table, and hold a thermometer to it or touch it briefly through a cloth (exothermic); do not wear it on bare skin or tear the packet open. A burning candle is only talked about, not lit. Wear goggles for the baking soda and vinegar, and mix them only in an open cup. Measuring temperature before and after each reaction with a thermometer makes the concept quantitative and real.
 
 ## Common Misconceptions
 - Endothermic reactions do not create cold — they absorb heat from the surroundings, which makes the surroundings feel cooler.
@@ -51,13 +51,13 @@ Use two hands-on experiences: mix baking soda and vinegar and feel the container
 - question: "Explain why an instant cold pack feels cold when you activate it."
   type: short-answer
   answer: "The chemical reaction inside the cold pack is endothermic — it absorbs heat from your skin and the surrounding area, making it feel cold."
-  explanation: "Instant cold packs typically contain ammonium nitrate and water separated by a barrier. When the barrier is broken and they mix, the dissolving process absorbs energy from the surroundings. Your skin loses heat to the pack, which is why it feels cold. The cold is not being created — heat is being absorbed."
+  explanation: "Instant cold packs often contain ammonium nitrate and water, separated by a barrier. The pack stays shut, with a cloth between it and the skin: never cut one open or use what is inside. When the barrier is broken and they mix, the dissolving process absorbs energy from the surroundings. Your skin loses heat to the pack, which is why it feels cold. The cold is not being created — heat is being absorbed."
 ```
 
 ## Explainer
 Chemical reactions do not just rearrange atoms — they also involve **energy changes**. Every reaction either releases energy to its surroundings or absorbs energy from its surroundings. Understanding which direction the energy flows is one of the most important concepts in chemistry.
 
-**Exothermic reactions** release energy, usually in the form of heat. The word "exothermic" comes from Greek roots: "exo" means out, and "thermic" refers to heat — so energy flows *out* of the reaction. When you burn wood, natural gas, or a candle, you can feel the heat radiating outward. Burning is one of the most dramatic exothermic processes, but many quieter reactions are exothermic too. Rusting iron releases a small amount of heat (so slowly you do not notice it). Hand warmers use exothermic reactions — the iron powder inside reacts with oxygen, and the released heat warms your hands.
+**Exothermic reactions** release energy, usually in the form of heat. The word "exothermic" comes from Greek roots: "exo" means out, and "thermic" refers to heat — so energy flows *out* of the reaction. When wood, natural gas, or a candle burns, heat radiates outward. Burning is one of the most dramatic exothermic processes, but many quieter reactions are exothermic too. Rusting iron releases a small amount of heat (so slowly you do not notice it). Hand warmers use exothermic reactions — the iron powder inside reacts with oxygen, and the released heat warms your hands.
 
 **Endothermic reactions** absorb energy from their surroundings. "Endo" means in — energy flows *into* the reaction. When you activate an instant cold pack, chemicals inside mix and undergo an endothermic process, pulling heat away from your skin and making the pack feel cold. Mixing baking soda and vinegar is slightly endothermic — if you touch the container, it feels cooler afterward. Photosynthesis is also endothermic: plants absorb light energy from the sun to drive the reaction that turns carbon dioxide and water into glucose and oxygen.
 

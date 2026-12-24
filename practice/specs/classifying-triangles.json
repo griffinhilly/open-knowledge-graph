@@ -1,0 +1,716 @@
+{
+ "topic": "classifying-triangles",
+ "understand": {
+  "two": "a triangle gets one name for its angles and one for its sides",
+  "largest": "the largest angle gives the name: less than 90 acute, exactly 90 right, more than 90 obtuse",
+  "sum": "the three angles together make 180 degrees, so only one can be right or obtuse",
+  "sides": "at least two equal sides: isosceles; all three equal: equilateral, and so isosceles as well; none equal: scalene",
+  "turn": "turning or shrinking a triangle changes neither name"
+ },
+ "can": {
+  "look-for-the-third-angle": {
+   "claim": "produce",
+   "does": "names a triangle when two angles are known"
+  },
+  "is-there-such-a-triangle": {
+   "claim": "explain",
+   "does": "tells which names go together"
+  },
+  "lay-it-with-strips": {
+   "claim": "produce",
+   "does": "builds a triangle from three lengths and gives it both names"
+  },
+  "tear-off-the-corners": {
+   "claim": "explain",
+   "does": "finds out what the three angles make together"
+  },
+  "do-you-agree": {
+   "claim": "explain",
+   "does": "answers a claim about triangles"
+  }
+ },
+ "errors": {
+  "judges-by-the-two-shown": {
+   "looks": "calls it acute because the two angles shown are small",
+   "suggests": "may forget the third angle",
+   "next": "add the two, take the sum from 180"
+  },
+  "misses-the-third-angle": {
+   "looks": "picks a kind that the third angle rules out",
+   "suggests": "may have slipped in taking from 180",
+   "next": "work the third angle out on paper"
+  },
+  "thinks-it-cannot-be": {
+   "looks": "says impossible, though there is such a triangle",
+   "suggests": "may think that the names shut each other out",
+   "next": "try to draw one; use the corner of a sheet"
+  },
+  "thinks-it-can-be": {
+   "looks": "says possible, though the angles or sides do not allow it",
+   "suggests": "may not check the sum of the angles",
+   "next": "add the angles: more than 180 cannot close"
+  },
+  "mixes-up-the-side-names": {
+   "looks": "says possible, though the two names for the sides shut each other out",
+   "suggests": "may mix up the names for the sides",
+   "next": "ask: how many equal sides does each name need?"
+  },
+  "doubts-a-flat-one": {
+   "looks": "says impossible, though the angles make 180",
+   "suggests": "may think that a triangle cannot be so flat or so thin",
+   "next": "add the three angles: 180 degrees make a triangle"
+  }
+ },
+ "tasks": [
+  {
+   "id": "look-for-the-third-angle",
+   "can": "look-for-the-third-angle",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "third",
+    "groups": {
+     "a": "acute",
+     "r": "right",
+     "o": "obtuse"
+    },
+    "items": [
+     {
+      "t": "50° and 60°",
+      "g": "a",
+      "e": {
+       "r": "misses-the-third-angle",
+       "o": "misses-the-third-angle"
+      },
+      "w": "w0"
+     },
+     {
+      "t": "70° and 80°",
+      "g": "a",
+      "e": {
+       "r": "misses-the-third-angle",
+       "o": "misses-the-third-angle"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "45° and 55°",
+      "g": "a",
+      "e": {
+       "r": "misses-the-third-angle",
+       "o": "misses-the-third-angle"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "65° and 40°",
+      "g": "a",
+      "e": {
+       "r": "misses-the-third-angle",
+       "o": "misses-the-third-angle"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "80° and 35°",
+      "g": "a",
+      "e": {
+       "r": "misses-the-third-angle",
+       "o": "misses-the-third-angle"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "30° and 85°",
+      "g": "a",
+      "e": {
+       "r": "misses-the-third-angle",
+       "o": "misses-the-third-angle"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "60° and 60°",
+      "g": "a",
+      "e": {
+       "r": "misses-the-third-angle",
+       "o": "misses-the-third-angle"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "72° and 28°",
+      "g": "a",
+      "e": {
+       "r": "misses-the-third-angle",
+       "o": "misses-the-third-angle"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "40° and 50°",
+      "g": "r",
+      "e": {
+       "a": "judges-by-the-two-shown",
+       "o": "misses-the-third-angle"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "30° and 60°",
+      "g": "r",
+      "e": {
+       "a": "judges-by-the-two-shown",
+       "o": "misses-the-third-angle"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "25° and 65°",
+      "g": "r",
+      "e": {
+       "a": "judges-by-the-two-shown",
+       "o": "misses-the-third-angle"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "15° and 75°",
+      "g": "r",
+      "e": {
+       "a": "judges-by-the-two-shown",
+       "o": "misses-the-third-angle"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "45° and 45°",
+      "g": "r",
+      "e": {
+       "a": "judges-by-the-two-shown",
+       "o": "misses-the-third-angle"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "10° and 80°",
+      "g": "r",
+      "e": {
+       "a": "judges-by-the-two-shown",
+       "o": "misses-the-third-angle"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "35° and 55°",
+      "g": "r",
+      "e": {
+       "a": "judges-by-the-two-shown",
+       "o": "misses-the-third-angle"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "22° and 68°",
+      "g": "r",
+      "e": {
+       "a": "judges-by-the-two-shown",
+       "o": "misses-the-third-angle"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "30° and 40°",
+      "g": "o",
+      "e": {
+       "a": "judges-by-the-two-shown",
+       "r": "misses-the-third-angle"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "20° and 50°",
+      "g": "o",
+      "e": {
+       "a": "judges-by-the-two-shown",
+       "r": "misses-the-third-angle"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "45° and 30°",
+      "g": "o",
+      "e": {
+       "a": "judges-by-the-two-shown",
+       "r": "misses-the-third-angle"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "15° and 25°",
+      "g": "o",
+      "e": {
+       "a": "judges-by-the-two-shown",
+       "r": "misses-the-third-angle"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "60° and 20°",
+      "g": "o",
+      "e": {
+       "a": "judges-by-the-two-shown",
+       "r": "misses-the-third-angle"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "35° and 35°",
+      "g": "o",
+      "e": {
+       "a": "judges-by-the-two-shown",
+       "r": "misses-the-third-angle"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "10° and 70°",
+      "g": "o",
+      "e": {
+       "a": "judges-by-the-two-shown",
+       "r": "misses-the-third-angle"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "25° and 45°",
+      "g": "o",
+      "e": {
+       "a": "judges-by-the-two-shown",
+       "r": "misses-the-third-angle"
+      },
+      "w": "w23"
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "is-there-such-a-triangle",
+   "can": "is-there-such-a-triangle",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "exist",
+    "groups": {
+     "yes": "yes, there is",
+     "no": "no, there is none"
+    },
+    "items": [
+     {
+      "t": "right and isosceles",
+      "g": "yes",
+      "e": {
+       "no": "thinks-it-cannot-be"
+      },
+      "w": "w0"
+     },
+     {
+      "t": "obtuse and isosceles",
+      "g": "yes",
+      "e": {
+       "no": "thinks-it-cannot-be"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "obtuse and scalene",
+      "g": "yes",
+      "e": {
+       "no": "thinks-it-cannot-be"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "right and scalene",
+      "g": "yes",
+      "e": {
+       "no": "thinks-it-cannot-be"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "acute and scalene",
+      "g": "yes",
+      "e": {
+       "no": "thinks-it-cannot-be"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "isosceles (at least two equal sides) and equilateral",
+      "g": "yes",
+      "e": {
+       "no": "thinks-it-cannot-be"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "equilateral and acute",
+      "g": "yes",
+      "e": {
+       "no": "thinks-it-cannot-be"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "angles of 1°, 1° and 178°",
+      "g": "yes",
+      "e": {
+       "no": "doubts-a-flat-one"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "angles of 90°, 89° and 1°",
+      "g": "yes",
+      "e": {
+       "no": "doubts-a-flat-one"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "acute and isosceles",
+      "g": "yes",
+      "e": {
+       "no": "thinks-it-cannot-be"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "equilateral and right",
+      "g": "no",
+      "e": {
+       "yes": "thinks-it-can-be"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "equilateral and obtuse",
+      "g": "no",
+      "e": {
+       "yes": "thinks-it-can-be"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "equilateral and scalene",
+      "g": "no",
+      "e": {
+       "yes": "mixes-up-the-side-names"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "isosceles and scalene",
+      "g": "no",
+      "e": {
+       "yes": "mixes-up-the-side-names"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "right and obtuse",
+      "g": "no",
+      "e": {
+       "yes": "thinks-it-can-be"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "with two right angles",
+      "g": "no",
+      "e": {
+       "yes": "thinks-it-can-be"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "with two obtuse angles",
+      "g": "no",
+      "e": {
+       "yes": "thinks-it-can-be"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "angles of 70°, 70° and 70°",
+      "g": "no",
+      "e": {
+       "yes": "thinks-it-can-be"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "angles of 90°, 50° and 50°",
+      "g": "no",
+      "e": {
+       "yes": "thinks-it-can-be"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "with only one acute angle",
+      "g": "no",
+      "e": {
+       "yes": "thinks-it-can-be"
+      },
+      "w": "w19"
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "lay-it-with-strips",
+   "can": "lay-it-with-strips",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "3, 4 and 5 inches",
+      "a": "right and scalene"
+     },
+     {
+      "l": "4, 4 and 4 inches",
+      "a": "acute and equilateral, so isosceles too"
+     },
+     {
+      "l": "5, 5 and 3 inches",
+      "a": "acute and isosceles"
+     },
+     {
+      "l": "3, 3 and 5 inches",
+      "a": "obtuse and isosceles"
+     },
+     {
+      "l": "4, 5 and 6 inches",
+      "a": "acute and scalene"
+     },
+     {
+      "l": "3, 4 and 6 inches",
+      "a": "obtuse and scalene"
+     },
+     {
+      "l": "2, 3 and 6 inches",
+      "a": "none at all: 2 and 3 together are shorter than 6, the ends never meet"
+     }
+    ]
+   },
+   "materials": "narrow paper strips | a ruler with inches | scissors | a sheet of paper, for its corner",
+   "setup": "your child cuts three strips of {l}",
+   "ask": "say: lay them end to end as a triangle | ask before testing: which name for its sides? which for its angles? | test the largest angle with the corner of the sheet | answer: {a}",
+   "watch": [
+    {
+     "see": "gives both names",
+     "means": "may keep the two questions apart",
+     "next": "ask: change one strip so that only one of the names changes"
+    },
+    {
+     "see": "gives one name only",
+     "means": "may think that one name is enough",
+     "next": "ask: and what about its angles, or its sides?"
+    },
+    {
+     "see": "tests a small angle",
+     "means": "only the largest one can be right or obtuse",
+     "next": "ask: across from which side is the largest angle?"
+    },
+    {
+     "see": "the ends do not meet neatly",
+     "means": "the strips have some width",
+     "next": "let the inner edges meet; a corner that is nearly square needs a second look"
+    }
+   ],
+   "safety": "blunt scissors, used sitting down"
+  },
+  {
+   "id": "tear-off-the-corners",
+   "can": "tear-off-the-corners",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "k": "long and thin"
+     },
+     {
+      "k": "with a square corner"
+     },
+     {
+      "k": "with one very wide angle"
+     },
+     {
+      "k": "with three sides that look about equal"
+     }
+    ]
+   },
+   "materials": "paper | a ruler | a pencil | scissors",
+   "setup": "your child draws a large triangle, {k}, with the ruler, marks each corner with a dot and cuts the triangle out",
+   "ask": "say: tear off the three corners. We will lay the dots together, side by side | ask first: what do you think they will make? | answer: a straight line, 180 degrees | then: would a quite different triangle make more, or less? try one | ask: why can there not be two square corners?",
+   "watch": [
+    {
+     "see": "says that two square corners would fill the whole line",
+     "means": "may use the sum as a reason",
+     "next": "ask: and two that are larger than square?"
+    },
+    {
+     "see": "thinks that a larger triangle makes more",
+     "means": "may mix up size and angle",
+     "next": "cut out a tiny one and compare"
+    },
+    {
+     "see": "the line has a gap or a bend",
+     "means": "tearing is never exact",
+     "next": "say so; try again with a larger triangle"
+    },
+    {
+     "see": "lays the torn edges together",
+     "means": "an easy mix-up",
+     "next": "show it: the dots go to the middle, the ruler-straight edges touch"
+    }
+   ],
+   "safety": "blunt scissors, used sitting down"
+  },
+  {
+   "id": "do-you-agree",
+   "can": "do-you-agree",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "an equilateral triangle is not isosceles, it has three equal sides, not two",
+      "a": "by the rule at least two equal sides it is both; some old books say exactly two, so ask which rule is meant"
+     },
+     {
+      "s": "this one is upside down, so it is another kind",
+      "a": "not so: turning changes no side and no angle"
+     },
+     {
+      "s": "it has two small angles, so it is acute",
+      "a": "every triangle has at least two acute angles; the largest one decides"
+     },
+     {
+      "s": "a triangle half as large has angles half as large",
+      "a": "not so: the angles stay, they still make 180"
+     },
+     {
+      "s": "a right triangle always has two equal sides",
+      "a": "not so: sides of 3, 4 and 5 make a right one without equal sides"
+     }
+    ]
+   },
+   "materials": "paper, pencil, a ruler",
+   "setup": "your child listens first and draws when it helps",
+   "ask": "say: somebody says: {s} | ask: do you agree? draw me one that shows it | answer: {a}",
+   "watch": [
+    {
+     "see": "draws one that breaks the claim",
+     "means": "one such triangle is enough",
+     "next": "ask: could you make the claim true by changing a few words?"
+    },
+    {
+     "see": "gives in when you ask why",
+     "means": "may know it and not trust it",
+     "next": "go back to the rule for the name"
+    },
+    {
+     "see": "draws the same usual triangle each time",
+     "means": "may have one picture in mind",
+     "next": "ask for a long thin one that leans"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "drawing triangles to order": "classifying-angles",
+  "reading a protractor": "measuring-angles"
+ },
+ "sources": [
+  "https://mrbartonmaths.com/properties-of-triangles-probing-questions/"
+ ],
+ "lines": {
+  "third": "Two angles of a triangle are known. Which kind is it?",
+  "third.a": "all three angles are smaller than 90 degrees",
+  "third.r": "one angle is exactly 90 degrees",
+  "third.o": "one angle is larger than 90 degrees",
+  "third.w0": "50 + 60 = 110, so the third is 70°; the largest is 70°",
+  "third.w1": "70 + 80 = 150, so the third is 30°; the largest is 80°",
+  "third.w2": "45 + 55 = 100, so the third is 80°; the largest is 80°",
+  "third.w3": "65 + 40 = 105, so the third is 75°; the largest is 75°",
+  "third.w4": "80 + 35 = 115, so the third is 65°; the largest is 80°",
+  "third.w5": "30 + 85 = 115, so the third is 65°; the largest is 85°",
+  "third.w6": "60 + 60 = 120, so the third is 60°; the largest is 60°",
+  "third.w7": "72 + 28 = 100, so the third is 80°; the largest is 80°",
+  "third.w8": "40 + 50 = 90, so the third is 90°; the largest is 90°",
+  "third.w9": "30 + 60 = 90, so the third is 90°; the largest is 90°",
+  "third.w10": "25 + 65 = 90, so the third is 90°; the largest is 90°",
+  "third.w11": "15 + 75 = 90, so the third is 90°; the largest is 90°",
+  "third.w12": "45 + 45 = 90, so the third is 90°; the largest is 90°",
+  "third.w13": "10 + 80 = 90, so the third is 90°; the largest is 90°",
+  "third.w14": "35 + 55 = 90, so the third is 90°; the largest is 90°",
+  "third.w15": "22 + 68 = 90, so the third is 90°; the largest is 90°",
+  "third.w16": "30 + 40 = 70, so the third is 110°; the largest is 110°",
+  "third.w17": "20 + 50 = 70, so the third is 110°; the largest is 110°",
+  "third.w18": "45 + 30 = 75, so the third is 105°; the largest is 105°",
+  "third.w19": "15 + 25 = 40, so the third is 140°; the largest is 140°",
+  "third.w20": "60 + 20 = 80, so the third is 100°; the largest is 100°",
+  "third.w21": "35 + 35 = 70, so the third is 110°; the largest is 110°",
+  "third.w22": "10 + 70 = 80, so the third is 100°; the largest is 100°",
+  "third.w23": "25 plus 45 is 70, so the third angle is 110°; the largest angle is 110°",
+  "exist": "Is there such a triangle?",
+  "exist.yes": "the angles can make 180 degrees",
+  "exist.no": "the rules shut each other out",
+  "exist.w0": "angles of 90, 45 and 45",
+  "exist.w1": "angles of 100, 40 and 40",
+  "exist.w2": "angles of 110, 40 and 30",
+  "exist.w3": "sides of 3, 4 and 5",
+  "exist.w4": "angles of 50, 60 and 70",
+  "exist.w5": "three equal sides are at least two equal sides",
+  "exist.w6": "its angles are 60, 60 and 60",
+  "exist.w7": "they make 180; it is very flat, and still a triangle",
+  "exist.w8": "they make 180; it is very thin",
+  "exist.w9": "angles of 70, 70 and 40",
+  "exist.w10": "equal sides give equal angles: 60 each, never 90",
+  "exist.w11": "equal sides give equal angles: 60 each",
+  "exist.w12": "scalene means no equal sides",
+  "exist.w13": "scalene means no equal sides, isosceles needs two",
+  "exist.w14": "90 and more than 90 are already over 180",
+  "exist.w15": "90 and 90 make 180; nothing is left for the third",
+  "exist.w16": "both are over 90, so together they pass 180",
+  "exist.w17": "they make 210, not 180",
+  "exist.w18": "they make 190, not 180",
+  "exist.w19": "the other two would be 90 or more, together 180 or more"
+ }
+}

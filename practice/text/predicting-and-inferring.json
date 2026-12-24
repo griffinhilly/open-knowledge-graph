@@ -1,0 +1,186 @@
+{
+ "title": "Predicting and working things out",
+ "intro": "Your child is learning to work out what a text does not say, from clues and from what they know. To predict is to say what may come next.",
+ "errors": {
+  "says-it-already": {
+   "means": "Your child may think that a true answer is always the right one.",
+   "next": "Put a finger on it and ask, \"Is it written there?\" If so, you did not have to work it out."
+  },
+  "goes-by-what-is-usual": {
+   "means": "Your child may be reading with own knowledge only, which is common around seven.",
+   "next": "Ask, \"Which words say something else?\""
+  },
+  "no-clue-for-it": {
+   "means": "Your child may enjoy going on with the story.",
+   "next": "Ask, \"Which words made you think so?\""
+  },
+  "picks-a-detail": {
+   "means": "Your child may be choosing what is easy to remember.",
+   "next": "Ask, \"Would that be different if it were not so?\""
+  },
+  "believes-the-words": {
+   "means": "Your child may not have looked at what the person does.",
+   "next": "Ask, \"What did they do while they said it?\""
+  }
+ },
+ "tasks": {
+  "what-can-you-work-out": {
+   "title": "What can you work out?",
+   "about": "This checks whether your child can work out what a short text does not say."
+  },
+  "where-is-the-clue": {
+   "title": "Where is the clue?",
+   "about": "This checks whether your child can point to the words that give an answer away."
+  },
+  "said-worked-out-or-open": {
+   "title": "Said, worked out or open?",
+   "materials": "No materials.",
+   "setup": "Read this aloud or together: {text}",
+   "say": "Say one claim at a time: \"{c1}\" \"{c2}\" \"{c3}\" Your child decides for each: \"The text says it,\" \"I can work it out\" or \"Nothing tells.\" Ask each time, \"Which words?\" {key} Your child then makes up one claim of each kind for you. Ask, \"What would you like to ask the writer?\"",
+   "watch": [
+    {
+     "see": "Points to words for what was worked out.",
+     "means": "Your child may know where an inference comes from.",
+     "next": "Do it with one page of a real book."
+    },
+    {
+     "see": "Calls everything true that could be.",
+     "means": "Your child may be filling the gaps with own ideas.",
+     "next": "Ask, \"Could it also be otherwise? Do the words forbid it?\""
+    },
+    {
+     "see": "Says nothing tells to all that is not written.",
+     "means": "Your child is careful and may not trust own thinking yet.",
+     "next": "Ask, \"What would have to be so for these words to make sense?\""
+    },
+    {
+     "see": "Disagrees with the printed answer and has a clue.",
+     "means": "Your child may well be right.",
+     "next": "Let the clue decide."
+    }
+   ],
+   "values": {
+    "the man was running": "The man was running.",
+    "the driver knows the man": "The driver knows the man.",
+    "the man has a dog": "The man has a dog.",
+    "said; worked out from every Monday and from the waiting; nothing tells": "The text says the first. The second can be worked out from \"every Monday\" and the waiting. Nothing tells the third.",
+    "Rosa is sad": "Rosa is sad.",
+    "there were two plates": "There were two plates.",
+    "somebody is late": "Somebody is late.",
+    "nothing tells for sure, though she may be; said; worked out from the second plate and the clock": "Nothing tells the first for sure, though she may be. The text says the second. The third can be worked out from the second plate and the clock.",
+    "the kittens are gray": "The kittens are gray.",
+    "milk had been missing": "Milk had been missing.",
+    "Kim opened the shed": "Kim opened the shed.",
+    "nothing tells; worked out from what she says; said": "Nothing tells the first. The second can be worked out from what Kim says. The text says the third."
+   }
+  },
+  "do-not-say-it": {
+   "title": "Show it, do not say it",
+   "materials": "Paper and a pencil.",
+   "setup": "Only your child sees this secret: {secret}.",
+   "say": "Your child writes two or three sentences that let you work it out, without using the word or saying it. Read them aloud, and say what you worked out and from which words. Swap, and let your child give you a secret. Ask, \"Which clue was the strongest? Could one of them also mean something else?\" Your child makes one clue a little harder.",
+   "watch": [
+    {
+     "see": "Shows it by what people do, see or say.",
+     "means": "Your child may see how writers leave gaps on purpose.",
+     "next": "Look for such a place in a book."
+    },
+    {
+     "see": "Says it in another word, such as freezing for cold.",
+     "means": "That is half of the way.",
+     "next": "Ask, \"What would I see if I stood there?\""
+    },
+    {
+     "see": "You work out something else.",
+     "means": "One clue can fit two things.",
+     "next": "Your child adds one more clue."
+    },
+    {
+     "see": "Writes nothing.",
+     "means": "Your child may have no picture yet.",
+     "next": "Act it out first, then write what you did."
+    }
+   ]
+  },
+  "which-clue-would-settle-it": {
+   "title": "Which clue would settle it?",
+   "materials": "No materials.",
+   "setup": "Read this aloud: {text}",
+   "say": "Say, \"One reader thinks {a}. Another thinks {b}.\" Ask, \"Does the text decide?\" Your child makes up one sentence that would speak for the first, and one for the second. Some ways: {settle} Ask, \"What third thing could it be? If it were somebody you know, how could you find out?\" By asking them, kindly.",
+   "watch": [
+    {
+     "see": "Finds a sentence that changes the answer.",
+     "means": "Your child may see how a clue works.",
+     "next": "Your child makes up a start with two meanings."
+    },
+    {
+     "see": "Stays with one reading.",
+     "means": "The first idea is strong.",
+     "next": "Ask, \"Is there a word that rules the other one out?\""
+    },
+    {
+     "see": "Says that we cannot know.",
+     "means": "That is right, so far.",
+     "next": "Ask, \"What would you need to see?\""
+    },
+    {
+     "see": "Starts to talk about a quarrel or a sad thing of their own.",
+     "means": "The story came close.",
+     "next": "Listen, thank your child, and leave the game for now."
+    }
+   ],
+   "values": {
+    "a call: thanks for the bike; or a cut lock in his hand": "a friend calls to say thanks for the bike, or Lu has a cut lock in his hand.",
+    "a shadow behind the curtain; or mail piling up at the door": "a shadow moves behind the curtain, or mail piles up at the door.",
+    "one crosses the street to walk alone; or both yawn": "one crosses the street to walk alone, or both yawn.",
+    "she smiles and sings along; or she leaves the room. It can be both at once": "Grandma smiles and sings along, or she leaves the room. It can be both at once."
+   }
+  }
+ },
+ "lines": {
+  "work.coat": "What can you work out that the text does not say? Tap one. Then tap the check mark.",
+  "work.coat.why": "The water on her coat and the umbrella point to rain. The text already says she has an umbrella.",
+  "work.bowl": "What can you work out that the text does not say? Tap one. Then tap the check mark.",
+  "work.bowl.why": "The full bowl, the cat food and the calling point to a missing cat. Nobody tells where it is.",
+  "work.noon": "What can you work out that the text does not say? Tap one. Then tap the check mark.",
+  "work.noon.why": "Tom worked all night and lies down at noon. Most people sleep at night, but the text says noon.",
+  "work.beach": "What can you work out that the text does not say? Tap one. Then tap the check mark.",
+  "work.beach.why": "Thick coats point to cold. Not every day on a beach is hot.",
+  "work.ticket": "What can you work out that the text does not say? Tap one. Then tap the check mark.",
+  "work.ticket.why": "The driver sees a dog that may need a ticket. The text does not tell how the dog feels.",
+  "work.candles": "What can you work out that the text does not say? Tap one. Then tap the check mark.",
+  "work.candles.why": "Eighty-one candles are for eighty-one years, though birthdays often make us think of children.",
+  "work.truck": "What can you work out that the text does not say? Tap one. Then tap the check mark.",
+  "work.truck.why": "Boxes, bare walls and a truck belong to moving. The text does not tell where they will live.",
+  "work.chair": "What can you work out that the text does not say? Tap one. Then tap the check mark.",
+  "work.chair.why": "Tiny chairs, small coats and low hooks are made for small people. Her knees show she is not one.",
+  "work.cheese": "What can you work out that the text does not say? Tap one. Then tap the check mark.",
+  "work.cheese.why": "Cheese makes Ben ill, so he gives it away. The text does not tell who made the lunch.",
+  "work.snowman": "What can you work out that the text does not say? Tap one. Then tap the check mark.",
+  "work.snowman.why": "A puddle means that snow has melted.",
+  "work.page": "What can you work out that the text does not say? Tap one. Then tap the check mark.",
+  "work.page.why": "The class stands up for her, and she tells them what to do.",
+  "work.letter": "What can you work out that the text does not say? Tap one. Then tap the check mark.",
+  "work.letter.why": "Mom dances after reading the letter. We do not know what the good news was.",
+  "clue.cold": "What tells you best that Raj was cold? Tap one. Then tap the check mark.",
+  "clue.cold.why": "He holds his stiff fingers around something hot to warm them.",
+  "clue.waits": "What tells you best that Mr. Ito was waiting for somebody? Tap one. Then tap the check mark.",
+  "clue.waits.why": "People come in by the door. Wiping a clean table fills the time.",
+  "clue.unsure": "What tells you best that Sara was not sure? Tap one. Then tap the check mark.",
+  "clue.unsure.why": "Somebody who is sure lets the answer stand.",
+  "clue.car": "What tells you best that nobody had driven the car for a long time? Tap one. Then tap the check mark.",
+  "clue.car.why": "Grass needs time to grow, and driving would have crushed it.",
+  "clue.cross": "What tells you best that Dan was cross? Tap one. Then tap the check mark.",
+  "clue.cross.why": "What he does tells more than what he says.",
+  "clue.doll": "What tells you best that the doll cost too much? Tap one. Then tap the check mark.",
+  "clue.doll.why": "She counts her coins, sighs and puts it back. The day has nothing to do with it.",
+  "clue.soup": "What tells you best that Uncle Jo did not like the soup? Tap one. Then tap the check mark.",
+  "clue.soup.why": "His words are polite, but the plant gets the soup.",
+  "clue.twin": "What tells you best that she did not want to go up? Tap one. Then tap the check mark.",
+  "clue.twin.why": "She makes herself small so that the magician will not see her.",
+  "clue.house": "What tells you best that nobody had been in the room for a while? Tap one. Then tap the check mark.",
+  "clue.house.why": "Dust grows thick when nobody wipes it off or uses the thing.",
+  "clue.hat": "What tells you best that Mia found the hat funny? Tap one. Then tap the check mark.",
+  "clue.hat.why": "She holds back a laugh. Her words are only polite."
+ }
+}

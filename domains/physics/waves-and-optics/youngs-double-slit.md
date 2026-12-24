@@ -37,7 +37,7 @@ status: validated
 Thomas Young's 1801 experiment demonstrated the wave nature of light by passing it through two narrow slits and observing alternating bright and dark bands (fringes) on a screen. Bright fringes occur where the path difference from the two slits is an integer number of wavelengths (dsinθ = mλ); dark fringes occur at half-integer path differences. The fringe spacing Δy ≈ λL/d provides a precise way to measure the wavelength of light.
 
 ## How It's Best Learned
-Set up a laser pointer shining through a double-slit card onto a wall. Measure fringe spacing and back-calculate λ. Then vary slit separation d and screen distance L to see how fringe spacing changes.
+A teacher or lab instructor sets up and switches on a class 2 laser made for teaching (at most 1 milliwatt), not a laser pointer, because the labels on pointers are often wrong. The laser is clamped, the beam is level and well below eye height, and it ends on a matte screen or card. Nobody looks into the beam or its reflection. Watches, rings and other shiny things are out of the way: a reflected beam also harms. The beam can harm an eye for good, and it may not hurt at first. If an eye is hit, or maybe hit, see a doctor at once. The laser is off whenever a slit, card or screen is changed or moved. Then the beam goes through a double-slit card onto a matte wall. With no lab, use a free online double-slit simulator or a photo with a scale. Measure fringe spacing and back-calculate λ. Then vary slit separation d and screen distance L to see how fringe spacing changes.
 
 ## Common Misconceptions
 - The double-slit pattern is not simply two overlapping single-slit images; it arises from wave interference between the two coherent sources.

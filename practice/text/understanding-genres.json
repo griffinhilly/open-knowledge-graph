@@ -1,0 +1,157 @@
+{
+  "title": "Kinds of stories",
+  "intro": "Your child is learning that a genre is a kind of story, and that its name tells roughly what to expect.",
+  "errors": {
+    "sees-one-of-the-two": {
+      "means": "Your child may have stopped after the first sign.",
+      "next": "Ask, \"Is there a riddle? Is there danger? Can it happen here?\""
+    },
+    "goes-by-one-thing": {
+      "means": "A ship or a castle can look like a sign to your child.",
+      "next": "Ask, \"Would it be another kind of story without this thing?\""
+    },
+    "not-about-the-kind": {
+      "means": "Your child may be choosing what is easy to remember.",
+      "next": "Ask, \"Could that stand in every other kind, too?\""
+    }
+  },
+  "tasks": {
+    "two-in-one": {
+      "title": "Two in one",
+      "about": "This checks whether your child can name both kinds of a story that mixes two."
+    },
+    "what-gives-it-away": {
+      "title": "What gives it away?",
+      "about": "This checks whether your child can find what shows the kind of a story."
+    },
+    "one-shelf-for-each": {
+      "title": "One shelf for each",
+      "materials": "Five slips of paper, and four sheets as shelves marked mystery, adventure, fantasy and realistic.",
+      "setup": "Write one title on each slip. We made these books up. Each / shows where a new one begins: {books}",
+      "say": "Your child puts each on a shelf and says why. Ask, \"What drives the story?\" The hard one is {hard}. Ask, \"Which shelf, if there can be only one? Who would look for it there?\" Argue for another shelf. Then do it with books, films or games that you have. Ask, \"Which one would you take home?\"",
+      "watch": [
+        {
+          "see": "Gives a reason about what drives the story.",
+          "means": "Your child may see what a kind is.",
+          "next": "Your child invents a book that would drive a librarian mad."
+        },
+        {
+          "see": "Goes by one thing in the title.",
+          "means": "Titles are all we have here.",
+          "next": "Ask, \"What else could it be about?\""
+        },
+        {
+          "see": "Wants a slip on two shelves.",
+          "means": "That is fair.",
+          "next": "Ask, \"And if the library owns only one copy?\""
+        },
+        {
+          "see": "Puts it elsewhere than you would.",
+          "means": "This can be just as good.",
+          "next": "Say your reasons, and leave both."
+        }
+      ],
+      "values": {
+        "The Ghost Ship: adventure, fantasy and riddle at once": "\"The Ghost Ship,\" which is adventure, fantasy and riddle at once",
+        "The Map in the Violin: a riddle and an adventure": "\"The Map in the Violin,\" which is a riddle and an adventure",
+        "The Witch’s Alibi: fantasy and mystery": "\"The Witch’s Alibi,\" which is fantasy and mystery"
+      }
+    },
+    "same-start-two-stories": {
+      "title": "Same start, two stories",
+      "materials": "No materials. Paper if you like.",
+      "setup": "The first sentence is \"{start}\"",
+      "say": "Your child goes on for five or six sentences so that it becomes {k1}. Then your child starts again from the same sentence and makes it {k2}. Ask, \"What did you have to change? When could a listener tell? Could one story be both?\" Then you start one, and your child guesses the kind.",
+      "watch": [
+        {
+          "see": "Takes the two different ways.",
+          "means": "Your child may know what drives each kind.",
+          "next": "Try to mix both."
+        },
+        {
+          "see": "Only adds a wizard or a detective.",
+          "means": "Your child is going by the things.",
+          "next": "Ask, \"What does the reader want to find out?\""
+        },
+        {
+          "see": "Tells the same story twice.",
+          "means": "Your child liked the first one.",
+          "next": "Ask, \"What if nothing impossible may happen?\""
+        },
+        {
+          "see": "Tells little.",
+          "means": "The start is hard.",
+          "next": "You say one sentence, and your child says the next."
+        }
+      ]
+    },
+    "the-promise": {
+      "title": "The promise",
+      "materials": "No materials.",
+      "setup": "Say, \"Somebody gives you {kind}.\"",
+      "say": "Ask, \"What do you expect to find in it? What would you be sorry to miss? What would surprise you?\" Your child thinks of a book, film or game of this kind. Ask, \"Did it keep the promise? Where did it do something else?\" Your child invents one that breaks the promise in a good way. Ask, \"Who would like that?\" No kind is better, and you may both say which you like today.",
+      "watch": [
+        {
+          "see": "Says what one waits for in it.",
+          "means": "Your child may read with an expectation.",
+          "next": "Try a kind that neither of you knows."
+        },
+        {
+          "see": "Knows no example.",
+          "means": "Your child may have met few of them.",
+          "next": "Take an old tale or a cartoon."
+        },
+        {
+          "see": "Says that one kind is stupid.",
+          "means": "That is a taste.",
+          "next": "Ask, \"What does somebody who loves it find in it?\""
+        },
+        {
+          "see": "Invents a wild mix.",
+          "means": "Writers do that.",
+          "next": "Give it a name together."
+        }
+      ]
+    }
+  },
+  "lines": {
+    "two.wand": "This story mixes two kinds. Which two? Tap one. Then tap the check mark.",
+    "two.wand.why": "Who stole the wand is the riddle. Talking paintings cannot be in our world.",
+    "two.storm": "This story mixes two kinds. Which two? Tap one. Then tap the check mark.",
+    "two.storm.why": "There is danger, and it could happen. Nothing in it is a riddle or magic.",
+    "two.bakery": "This story mixes two kinds. Which two? Tap one. Then tap the check mark.",
+    "two.bakery.why": "Who bakes there is the riddle. All of it could happen in a real street.",
+    "two.dragon": "This story mixes two kinds. Which two? Tap one. Then tap the check mark.",
+    "two.dragon.why": "There is a dangerous way and a dragon to ride. Nobody has to solve a riddle.",
+    "two.clock": "This story mixes two kinds. Which two? Tap one. Then tap the check mark.",
+    "two.clock.why": "Lu works out who did it, and there is a real spell.",
+    "two.ship": "This story mixes two kinds. Which two? Tap one. Then tap the check mark.",
+    "two.ship.why": "A ship alone makes no adventure. It lies safely, and the riddle drives the story.",
+    "two.bus": "This story mixes two kinds. Which two? Tap one. Then tap the check mark.",
+    "two.bus.why": "The pupils go into danger, and it could happen.",
+    "two.shoes": "This story mixes two kinds. Which two? Tap one. Then tap the check mark.",
+    "two.shoes.why": "It is a long way full of danger, and the shoes have a power that no shoe has.",
+    "two.castle": "This story mixes two kinds. Which two? Tap one. Then tap the check mark.",
+    "two.castle.why": "Castles and kings' rings are real. The riddle is who took the ring.",
+    "two.fog": "This story mixes two kinds. Which two? Tap one. Then tap the check mark.",
+    "two.fog.why": "Fog cannot eat houses here. Kit has to find out who called it.",
+    "sign.f1": "What shows that it is a fantasy? Tap one. Then tap the check mark.",
+    "sign.f1.why": "Cats and cities are real. A cat that reads the news aloud is not.",
+    "sign.m1": "What shows that it is a mystery? Tap one. Then tap the check mark.",
+    "sign.m1.why": "A question drives the story. Many old houses have none.",
+    "sign.a1": "What shows that it is an adventure? Tap one. Then tap the check mark.",
+    "sign.a1.why": "A boat on a quiet lake would not be enough.",
+    "sign.r1": "What shows that it is realistic fiction? Tap one. Then tap the check mark.",
+    "sign.r1.why": "The writer made Mei up, and nothing in it is impossible.",
+    "sign.f2": "What shows that it is a fantasy? Tap one. Then tap the check mark.",
+    "sign.f2.why": "There have been real kings with crowns. No real crown can do that.",
+    "sign.m2": "What shows that it is a mystery? Tap one. Then tap the check mark.",
+    "sign.m2.why": "Something does not fit, and you want to know why. A coat does not make a riddle.",
+    "sign.a2": "What shows that it is an adventure? Tap one. Then tap the check mark.",
+    "sign.a2.why": "She goes into the unknown. A lamp could also stand beside a bed.",
+    "sign.r2": "What shows that it is realistic fiction? Tap one. Then tap the check mark.",
+    "sign.r2.why": "A stand, a dog and an aunt who says no: all of it could happen.",
+    "sign.f3": "What shows that it is a fantasy? Tap one. Then tap the check mark.",
+    "sign.f3.why": "Quarrels are real enough. Coats do not walk."
+  }
+}

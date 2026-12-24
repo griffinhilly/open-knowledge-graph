@@ -1,0 +1,177 @@
+{
+ "title": "Parentheses, brackets and braces",
+ "intro": "Your child is learning that a pair of ( ), [ ] or { } says: first find out what is inside. With pairs inside pairs, you start with the innermost and go outward.",
+ "errors": {
+  "starts-outside": {
+   "means": "Your child may start outside the innermost pair.",
+   "next": "Look for the pair with nothing left to open inside."
+  },
+  "goes-from-the-left": {
+   "means": "Your child may read the line like a sentence.",
+   "next": "Ring the pair that has no other pair inside."
+  },
+  "one-off": {
+   "means": "This may be a slip in one step.",
+   "next": "Write a new line after each step."
+  },
+  "drops-a-pair": {
+   "means": "Your child may lose a pair when there are several.",
+   "next": "Color both ends of each pair alike."
+  },
+  "does-not-see-the-change": {
+   "means": "Your child may think that such pairs are only decoration.",
+   "next": "Work it out both ways on paper."
+  },
+  "thinks-every-pair-matters": {
+   "means": "Your child may think that each pair must do something.",
+   "next": "Work it out without the pair and ask, \"What comes first now?\""
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may have seen only a part of it.",
+   "next": "Put the two side by side and ask, \"What is different?\""
+  }
+ },
+ "tasks": {
+  "which-part-goes-first": {
+   "title": "Which part goes first?",
+   "about": "This checks whether your child finds the innermost pair."
+  },
+  "work-it-from-the-inside": {
+   "title": "Work from the inside",
+   "about": "This checks whether your child finds the value of a line with pairs inside pairs."
+  },
+  "is-the-pair-needed": {
+   "title": "Is the pair needed?",
+   "about": "This checks whether your child can tell if a pair changes the value."
+  },
+  "from-words-to-a-line": {
+   "title": "From words to a line",
+   "about": "This checks whether your child finds the line that says what the words say."
+  },
+  "one-line-many-values": {
+   "title": "One line, many values",
+   "materials": "Paper and a pencil.",
+   "setup": "Write {l} on several lines, one under the other.",
+   "say": "Ask, \"What is it as it stands?\" Answer: {n}. Say, \"Now put in one pair of parentheses, in as many different places as you like. Work each one out.\" Ask, \"Which values did you find? Which pairs changed nothing? Why?\" Some answers: {o}. Also: {t}.",
+   "values": {
+    "two pairs: (2 + 3) × (4 − 1) = 15": "with two pairs, (2 + 3) × (4 − 1) = 15",
+    "pairs inside pairs: (20 − (6 − 3)) × 2 = 34": "with pairs inside pairs, (20 − (6 − 3)) × 2 = 34"
+   },
+   "watch": [
+    {
+     "see": "Tries places in some order.",
+     "means": "That is a way to be sure that none is missing.",
+     "next": "Ask, \"How do you know that you have them all?\""
+    },
+    {
+     "see": "Puts a pair around one number.",
+     "means": "That is allowed, and it changes nothing.",
+     "next": "Ask, \"Does it do any work there?\""
+    },
+    {
+     "see": "Works from the left whatever the pair says.",
+     "means": "Your child may see the pair and not use it.",
+     "next": "Cover all but the pair with your hands."
+    }
+   ]
+  },
+  "mend-the-pairs": {
+   "title": "Mend the pairs",
+   "materials": "Paper and three colored pencils.",
+   "setup": "Copy this line just as it is: {l}",
+   "say": "Say, \"Something is wrong with the signs that hold it together.\" Your child colors each opening sign and its partner in the same color. Ask, \"What is wrong? Mend it, then work it out.\" Answer: {a}.",
+   "watch": [
+    {
+     "see": "Starts with the innermost pair.",
+     "means": "That is a sure way, since the partner comes next.",
+     "next": "Let your child write a broken line for you."
+    },
+    {
+     "see": "Mends it in another way that also works.",
+     "means": "That is right if every sign has its partner and none cross.",
+     "next": "Work out both and ask, \"Is the value the same?\""
+    },
+    {
+     "see": "Thinks that the shapes mean different work.",
+     "means": "Here all three mean the same.",
+     "next": "Rewrite the line with round signs only."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "first.f1": "Which part do you work out first? Tap one. Then tap the check mark.",
+  "first.f1.why": "8 − 5 stands in the innermost pair. Nothing is left to open inside it.",
+  "first.f2": "Which part do you work out first? Tap one. Then tap the check mark.",
+  "first.f2.why": "4 + 2 stands in the innermost pair. Nothing is left to open inside it.",
+  "first.f3": "Which part do you work out first? Tap one. Then tap the check mark.",
+  "first.f3.why": "3 + 4 stands in the innermost pair. Nothing is left to open inside it.",
+  "first.f4": "Which part do you work out first? Tap one. Then tap the check mark.",
+  "first.f4.why": "2 + 3 stands in the innermost pair. Nothing is left to open inside it.",
+  "first.f5": "Which part do you work out first? Tap one. Then tap the check mark.",
+  "first.f5.why": "19 − 16 stands in the innermost pair. Nothing is left to open inside it.",
+  "first.f6": "Which part do you work out first? Tap one. Then tap the check mark.",
+  "first.f6.why": "7 − 3 stands in the innermost pair. Nothing is left to open inside it.",
+  "first.f7": "Which part do you work out first? Tap one. Then tap the check mark.",
+  "first.f7.why": "16 − 11 stands in the innermost pair. Nothing is left to open inside it.",
+  "first.f8": "Which part do you work out first? Tap one. Then tap the check mark.",
+  "first.f8.why": "1 + 2 stands in the innermost pair. Nothing is left to open inside it.",
+  "first.f9": "Which part do you work out first? Tap one. Then tap the check mark.",
+  "first.f9.why": "16 + 9 stands in the innermost pair. Nothing is left to open inside it.",
+  "first.f10": "Which part do you work out first? Tap one. Then tap the check mark.",
+  "first.f10.why": "4 + 1 stands in the innermost pair. Nothing is left to open inside it.",
+  "first.f11": "Which part do you work out first? Tap one. Then tap the check mark.",
+  "first.f11.why": "2 + 6 stands in the innermost pair. Nothing is left to open inside it.",
+  "first.f12": "Which part do you work out first? Tap one. Then tap the check mark.",
+  "first.f12.why": "5 × 2 stands in the innermost pair. Nothing is left to open inside it.",
+  "value.v1": "What is it? Tap one. Then tap the check mark.",
+  "value.v1.why": "3 + 4 comes first: 7. Put that in its place: 20 − [2 × 7] = 6.",
+  "value.v2": "What is it? Tap one. Then tap the check mark.",
+  "value.v2.why": "8 − 6 comes first: 2. Put that in its place: 3 × [2 + 2] = 12.",
+  "value.v3": "What is it? Tap one. Then tap the check mark.",
+  "value.v3.why": "4 + 2 comes first: 6. Put that in its place: [6 × 3] − 5 = 13.",
+  "value.v4": "What is it? Tap one. Then tap the check mark.",
+  "value.v4.why": "1 + 3 comes first: 4. Put that in its place: 2 × [9 − 4] = 10.",
+  "value.v5": "What is it? Tap one. Then tap the check mark.",
+  "value.v5.why": "4 − 1 comes first: 3. Put that in its place: {2 × [3 + 3]} + 5 = 17.",
+  "value.v6": "What is it? Tap one. Then tap the check mark.",
+  "value.v6.why": "6 − 2 comes first: 4. Put that in its place: [10 − 4] × 3 = 18.",
+  "value.v7": "What is it? Tap one. Then tap the check mark.",
+  "value.v7.why": "9 − 6 comes first: 3. Put that in its place: 5 × [3 + 2] = 25.",
+  "value.v8": "What is it? Tap one. Then tap the check mark.",
+  "value.v8.why": "1 + 3 comes first: 4. Put that in its place: 24 ÷ [2 × 4] = 3.",
+  "value.v9": "What is it? Tap one. Then tap the check mark.",
+  "value.v9.why": "6 − 1 comes first: 5. Put that in its place: [8 + 2 × 5] ÷ 3 = 6.",
+  "value.v10": "What is it? Tap one. Then tap the check mark.",
+  "value.v10.why": "4 + 1 comes first: 5. Put that in its place: 30 − {2 × [8 − 5]} = 24.",
+  "value.v11": "What is it? Tap one. Then tap the check mark.",
+  "value.v11.why": "1 + 2 comes first: 3. Put that in its place: 4 × [12 ÷ 3] = 16.",
+  "value.v12": "What is it? Tap one. Then tap the check mark.",
+  "value.v12.why": "6 + 9 comes first: 15. Put that in its place: [15 ÷ 5] × 7 = 21.",
+  "need": "Take the parentheses away. What happens to the value? Tap one. Then tap the check mark.",
+  "need.new": "Without the pair, another part comes first.",
+  "need.same": "The same part would come first anyway, or the order makes no difference.",
+  "need.w0": "With the pair it is 20, and without it 14.",
+  "need.w1": "With the pair it is 4, and without it 8.",
+  "need.w2": "With the pair it is 5, and without it 3.",
+  "need.w3": "With the pair it is 18, and without it 16.",
+  "need.w4": "With the pair it is 2, and without it 18.",
+  "need.w5": "With the pair it is 2, and without it 8.",
+  "need.w6": "With the pair it is 13, and without it 17.",
+  "need.w7": "With the pair it is 8, and without it 11.",
+  "need.w8": "With the pair it is 4, and without it 1.",
+  "need.w9": "With the pair it is 6, and without it 9.",
+  "need.w10": "With the pair it is 10, and without it 10 too.",
+  "need.w11": "With the pair it is 14, and without it 14 too.",
+  "need.w12": "With the pair it is 8, and without it 8 too.",
+  "need.w13": "With the pair it is 15, and without it 15 too.",
+  "need.w14": "With the pair it is 30, and without it 30 too.",
+  "need.w15": "With the pair it is 18, and without it 18 too.",
+  "need.w16": "With the pair it is 17, and without it 17 too.",
+  "need.w17": "With the pair it is 12, and without it 12 too.",
+  "need.w18": "With the pair it is 11, and without it 11 too.",
+  "need.w19": "With the pair it is 2, and without it 2 too.",
+  "words": "Which line says the same? Tap one. Then tap the check mark.",
+  "words.why": "Ask which part has to be done first. If the usual order would do another part first, it needs a pair."
+ }
+}
