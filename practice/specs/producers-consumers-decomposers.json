@@ -1,0 +1,678 @@
+{
+ "topic": "producers-consumers-decomposers",
+ "understand": {
+  "three": "producers make their own food, nearly all with light; consumers eat others; decomposers (bacteria and fungi) break down what is dead, and waste",
+  "scav": "vultures, crabs and worms that eat dead things have a mouth and a gut: they are consumers that help; the last work is done by bacteria and fungi, which digest outside their bodies",
+  "round": "stuff goes round and round: minerals, water and carbon are used again",
+  "through": "energy goes through once: it comes as light and leaves as warmth, so new light is needed every day",
+  "small": "when little can break down, dead things pile up and minerals run short"
+ },
+ "can": {
+  "role": {
+   "claim": "recognize",
+   "does": "tells the job from how something gets its food"
+  },
+  "round": {
+   "claim": "explain",
+   "does": "tells what goes round from what passes through"
+  },
+  "reason": {
+   "claim": "explain",
+   "does": "uses the three jobs to explain odd cases"
+  },
+  "ring": {
+   "claim": "produce",
+   "does": "draws the ring for a place, with two kinds of arrows"
+  },
+  "story": {
+   "claim": "transfer",
+   "does": "tells what becomes of something dead over the years"
+  }
+ },
+ "errors": {
+  "goes-by-moving": {
+   "looks": "goes by whether it moves",
+   "suggests": "may think that plants never eat and animals always hunt",
+   "next": "ask: where does its food come from?"
+  },
+  "leaves-people-out": {
+   "looks": "gives people a job of their own",
+   "suggests": "may not think of people as part of nature",
+   "next": "ask: do we make our food out of light?"
+  },
+  "takes-eaters-of-the-dead-for-decomposers": {
+   "looks": "calls a vulture or a crab a decomposer",
+   "suggests": "they do eat dead things; many books put them close together",
+   "next": "ask: does it bite and swallow, or does it soak its food up?"
+  },
+  "takes-fungi-for-plants": {
+   "looks": "takes a fungus for a plant or a producer",
+   "suggests": "mushrooms stand still and grow from the ground",
+   "next": "ask: is it green? does it need light?"
+  },
+  "thinks-energy-goes-round": {
+   "looks": "says energy is used again and again",
+   "suggests": "many drawings show one ring for everything",
+   "next": "ask: can you catch the warmth of a run and use it again?"
+  },
+  "thinks-minerals-give-energy": {
+   "looks": "says plants or fungi get energy from minerals",
+   "suggests": "may have heard the words plant food",
+   "next": "say: minerals are for building; energy comes from sugar"
+  },
+  "thinks-only-light-will-do": {
+   "looks": "says nothing can live without light",
+   "suggests": "true nearly everywhere",
+   "next": "say: a few bacteria deep in the sea use stuff from hot springs instead"
+  },
+  "thinks-stuff-disappears": {
+   "looks": "says the stuff is gone",
+   "suggests": "may think that rotting makes things vanish",
+   "next": "ask: where did the minerals go? where did the gas go?"
+  },
+  "does-not-know-the-three-jobs": {
+   "looks": "picks a job that does not fit how it gets its food",
+   "suggests": "may not have the three jobs clear yet, or tapped too fast",
+   "next": "ask: does it make its food, eat others, or break down what is dead?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks an answer that does not fit",
+   "suggests": "may not know this one yet, or tapped too fast",
+   "next": "read the question again | look it up in the lesson together"
+  }
+ },
+ "lines": {
+  "job-in-nature": "how does it get its food? so what is its job?",
+  "job-in-nature.pro": "it makes its own sugar with light",
+  "job-in-nature.con": "it eats others, living or dead, and digests them inside its body",
+  "job-in-nature.dec": "bacteria and fungi break down what is dead, and soak up what comes loose",
+  "job-in-nature.w3": "a flytrap makes its sugar with light, so it is a producer; it is an odd one, since it also digests insects for their minerals",
+  "round-through": "can nature use this again and again, or does it pass through only once?",
+  "round-through.round": "this is stuff: it changes its place and its form, but it is still there and is used again",
+  "round-through.through": "this is energy: in the end it is warmth that spreads out, and no living thing can collect it again",
+  "job-why.cave": "who made the food in the first place?",
+  "job-why.cave.why": "the insects outside had eaten plants; the bats carried that food into the cave",
+  "job-why.mushroom": "where does it get its energy?",
+  "job-why.mushroom.why": "its threads digest the wood; the sugar in the wood was made by the tree",
+  "job-why.vulture": "is the work done now?",
+  "job-why.vulture.why": "vultures leave scraps and droppings; bacteria and fungi break those down until the minerals are free",
+  "job-why.person": "what is the cook’s job in nature?",
+  "job-why.person.why": "cooking changes food; making food from light is what plants do",
+  "job-why.field": "what will the soil have less of?",
+  "job-why.field.why": "the minerals leave with the plants; that is why farmers bring back compost or fertilizer",
+  "job-why.freezer": "why did only one get moldy?",
+  "job-why.freezer.why": "mold spores are nearly everywhere; they need warmth and water to grow",
+  "job-why.vent": "what are these bacteria?",
+  "job-why.vent.why": "they make food themselves, so they are producers; worms and crabs there live on them",
+  "job-why.jar-light": "what still has to come in from outside?",
+  "job-why.jar-light.why": "water and minerals go round inside; energy leaves as warmth, so new light must come in",
+  "job-why.log": "where is the old tree now?",
+  "job-why.log.why": "fungi and bacteria took it apart: gas went into the air, minerals into the soil, and roots took them up"
+ },
+ "tasks": [
+  {
+   "id": "what-is-its-job",
+   "can": "role",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "job-in-nature",
+    "groups": {
+     "pro": "producer",
+     "con": "consumer",
+     "dec": "decomposer"
+    },
+    "items": [
+     {
+      "t": "A tiny drifter in the sea makes sugar with light.",
+      "g": "pro",
+      "e": {
+       "con": "does-not-know-the-three-jobs",
+       "dec": "does-not-know-the-three-jobs"
+      }
+     },
+     {
+      "t": "A water lily spreads its leaves in the sun.",
+      "g": "pro",
+      "e": {
+       "con": "does-not-know-the-three-jobs",
+       "dec": "does-not-know-the-three-jobs"
+      }
+     },
+     {
+      "t": "A flytrap makes sugar in its green leaves. The flies only give it minerals.",
+      "g": "pro",
+      "e": {
+       "con": "goes-by-moving",
+       "dec": "does-not-know-the-three-jobs"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Seaweed sways in the light near the shore.",
+      "g": "pro",
+      "e": {
+       "con": "does-not-know-the-three-jobs",
+       "dec": "does-not-know-the-three-jobs"
+      }
+     },
+     {
+      "t": "A cactus stores the sugar that its green stem made.",
+      "g": "pro",
+      "e": {
+       "con": "does-not-know-the-three-jobs",
+       "dec": "does-not-know-the-three-jobs"
+      }
+     },
+     {
+      "t": "Clover comes up between the stones.",
+      "g": "pro",
+      "e": {
+       "con": "does-not-know-the-three-jobs",
+       "dec": "does-not-know-the-three-jobs"
+      }
+     },
+     {
+      "t": "A moss cushion turns green after rain.",
+      "g": "pro",
+      "e": {
+       "con": "does-not-know-the-three-jobs",
+       "dec": "does-not-know-the-three-jobs"
+      }
+     },
+     {
+      "t": "A vulture tears meat from a dead zebra.",
+      "g": "con",
+      "e": {
+       "pro": "does-not-know-the-three-jobs",
+       "dec": "takes-eaters-of-the-dead-for-decomposers"
+      }
+     },
+     {
+      "t": "A crab picks at a dead fish.",
+      "g": "con",
+      "e": {
+       "pro": "does-not-know-the-three-jobs",
+       "dec": "takes-eaters-of-the-dead-for-decomposers"
+      }
+     },
+     {
+      "t": "A raven swallows bits of a dead deer.",
+      "g": "con",
+      "e": {
+       "pro": "does-not-know-the-three-jobs",
+       "dec": "takes-eaters-of-the-dead-for-decomposers"
+      }
+     },
+     {
+      "t": "A hyena cracks an old bone and eats what is inside.",
+      "g": "con",
+      "e": {
+       "pro": "does-not-know-the-three-jobs",
+       "dec": "takes-eaters-of-the-dead-for-decomposers"
+      }
+     },
+     {
+      "t": "A panda chews bamboo all day.",
+      "g": "con",
+      "e": {
+       "pro": "does-not-know-the-three-jobs",
+       "dec": "does-not-know-the-three-jobs"
+      }
+     },
+     {
+      "t": "A sea sponge sits still and filters algae out of the water.",
+      "g": "con",
+      "e": {
+       "pro": "goes-by-moving",
+       "dec": "does-not-know-the-three-jobs"
+      }
+     },
+     {
+      "t": "A tick sucks the blood of a dog.",
+      "g": "con",
+      "e": {
+       "pro": "does-not-know-the-three-jobs",
+       "dec": "does-not-know-the-three-jobs"
+      }
+     },
+     {
+      "t": "Thin white threads soften a fallen log.",
+      "g": "dec",
+      "e": {
+       "pro": "takes-fungi-for-plants",
+       "con": "does-not-know-the-three-jobs"
+      }
+     },
+     {
+      "t": "Blue fuzz spreads over a forgotten orange.",
+      "g": "dec",
+      "e": {
+       "pro": "takes-fungi-for-plants",
+       "con": "does-not-know-the-three-jobs"
+      }
+     },
+     {
+      "t": "Bacteria turn grass clippings into dark crumbs.",
+      "g": "dec",
+      "e": {
+       "pro": "does-not-know-the-three-jobs",
+       "con": "does-not-know-the-three-jobs"
+      }
+     },
+     {
+      "t": "A mushroom’s threads digest dead leaves in the ground.",
+      "g": "dec",
+      "e": {
+       "pro": "takes-fungi-for-plants",
+       "con": "does-not-know-the-three-jobs"
+      }
+     },
+     {
+      "t": "Bacteria on the sea floor break down what is left of a whale.",
+      "g": "dec",
+      "e": {
+       "pro": "does-not-know-the-three-jobs",
+       "con": "does-not-know-the-three-jobs"
+      }
+     },
+     {
+      "t": "Shelf-shaped fungi grow on a dead birch trunk.",
+      "g": "dec",
+      "e": {
+       "pro": "takes-fungi-for-plants",
+       "con": "does-not-know-the-three-jobs"
+      }
+     },
+     {
+      "t": "Yeast and mold work on a rotten plum.",
+      "g": "dec",
+      "e": {
+       "pro": "takes-fungi-for-plants",
+       "con": "does-not-know-the-three-jobs"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "round-or-through",
+   "can": "round",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "round-through",
+    "groups": {
+     "round": "It goes round.",
+     "through": "It passes through once."
+    },
+    "items": [
+     {
+      "t": "minerals from a fallen leaf",
+      "g": "round",
+      "e": {
+       "through": "thinks-stuff-disappears"
+      }
+     },
+     {
+      "t": "the juice of a melon",
+      "g": "round",
+      "e": {
+       "through": "thinks-stuff-disappears"
+      }
+     },
+     {
+      "t": "the carbon of a rotting log",
+      "g": "round",
+      "e": {
+       "through": "thinks-stuff-disappears"
+      }
+     },
+     {
+      "t": "nitrogen from bird droppings",
+      "g": "round",
+      "e": {
+       "through": "thinks-stuff-disappears"
+      }
+     },
+     {
+      "t": "the calcium of a snail’s shell",
+      "g": "round",
+      "e": {
+       "through": "thinks-stuff-disappears"
+      }
+     },
+     {
+      "t": "the carbon dioxide that a fox breathes out",
+      "g": "round",
+      "e": {
+       "through": "thinks-stuff-disappears"
+      }
+     },
+     {
+      "t": "the iron in a dead mouse",
+      "g": "round",
+      "e": {
+       "through": "thinks-stuff-disappears"
+      }
+     },
+     {
+      "t": "the rain that a root takes up",
+      "g": "round",
+      "e": {
+       "through": "thinks-stuff-disappears"
+      }
+     },
+     {
+      "t": "the stuff in an apple core on the compost",
+      "g": "round",
+      "e": {
+       "through": "thinks-stuff-disappears"
+      }
+     },
+     {
+      "t": "the phosphorus in an old bone",
+      "g": "round",
+      "e": {
+       "through": "thinks-stuff-disappears"
+      }
+     },
+     {
+      "t": "the warmth of a running rabbit",
+      "g": "through",
+      "e": {
+       "round": "thinks-energy-goes-round"
+      }
+     },
+     {
+      "t": "the light that falls on a meadow",
+      "g": "through",
+      "e": {
+       "round": "thinks-energy-goes-round"
+      }
+     },
+     {
+      "t": "the energy that a hawk spends on flying",
+      "g": "through",
+      "e": {
+       "round": "thinks-energy-goes-round"
+      }
+     },
+     {
+      "t": "the warmth that a compost heap gives off",
+      "g": "through",
+      "e": {
+       "round": "thinks-energy-goes-round"
+      }
+     },
+     {
+      "t": "the energy that a frog puts into croaking",
+      "g": "through",
+      "e": {
+       "round": "thinks-energy-goes-round"
+      }
+     },
+     {
+      "t": "the heat of a sleeping bear",
+      "g": "through",
+      "e": {
+       "round": "thinks-energy-goes-round"
+      }
+     },
+     {
+      "t": "the energy that keeps your heart beating",
+      "g": "through",
+      "e": {
+       "round": "thinks-energy-goes-round"
+      }
+     },
+     {
+      "t": "the sunshine that a leaf has caught",
+      "g": "through",
+      "e": {
+       "round": "thinks-energy-goes-round"
+      }
+     },
+     {
+      "t": "the energy a deer uses for one big jump",
+      "g": "through",
+      "e": {
+       "round": "thinks-energy-goes-round"
+      }
+     },
+     {
+      "t": "the warmth of a full beehive",
+      "g": "through",
+      "e": {
+       "round": "thinks-energy-goes-round"
+      }
+     }
+    ]
+   },
+   "items": 12
+  },
+  {
+   "id": "odd-cases",
+   "can": "reason",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "job-why",
+    "items": [
+     {
+      "id": "cave",
+      "a": "Green plants",
+      "no": {
+       "The fungi": "takes-fungi-for-plants",
+       "The beetles at the end": "goes-by-moving"
+      },
+      "show": "No light ever reaches a deep cave. Bats sleep there and hunt insects outside. On their droppings live fungi, and beetles eat the fungi."
+     },
+     {
+      "id": "mushroom",
+      "a": "From the wood",
+      "no": {
+       "From the minerals in the soil": "thinks-minerals-give-energy",
+       "From light": "takes-fungi-for-plants"
+      },
+      "show": "A white mushroom grows out of a dead log in the dark."
+     },
+     {
+      "id": "vulture",
+      "a": "No, bacteria and fungi go on.",
+      "no": {
+       "Yes, vultures are the last decomposers.": "takes-eaters-of-the-dead-for-decomposers",
+       "Yes, the rest just vanishes.": "thinks-stuff-disappears"
+      },
+      "show": "Vultures have eaten a dead zebra. Only bones and skin are left."
+     },
+     {
+      "id": "person",
+      "a": "Consumer",
+      "no": {
+       "Producer, since cooks make food": "leaves-people-out",
+       "None, people stand outside nature": "leaves-people-out"
+      },
+      "show": "A cook makes a salad with egg and eats it."
+     },
+     {
+      "id": "field",
+      "a": "Minerals",
+      "no": {
+       "Sunlight": "thinks-energy-goes-round",
+       "Nothing, soil makes new minerals": "does-not-know-it-yet"
+      },
+      "show": "A farmer takes away the whole harvest every year, with stems and leaves, and brings nothing back."
+     },
+     {
+      "id": "freezer",
+      "a": "Fungi hardly grow when it is icy.",
+      "no": {
+       "There are no fungi in a clean kitchen.": "does-not-know-it-yet",
+       "Mold is made by the bread itself.": "does-not-know-it-yet"
+      },
+      "show": "Two loaves of bread are a month old. One was in the freezer, one on the shelf."
+     },
+     {
+      "id": "vent",
+      "a": "Producers without light",
+      "no": {
+       "Decomposers, since they are bacteria": "does-not-know-the-three-jobs",
+       "Nothing can live there without light": "thinks-only-light-will-do"
+      },
+      "show": "Deep in the sea it is always dark. At hot springs live bacteria that make their own food with stuff from the water."
+     },
+     {
+      "id": "jar-light",
+      "a": "Light",
+      "no": {
+       "New minerals": "thinks-stuff-disappears",
+       "Nothing at all": "thinks-energy-goes-round"
+      },
+      "show": "A closed glass garden with plants, soil and bacteria has done well for years on a bright sill."
+     },
+     {
+      "id": "log",
+      "a": "In the soil, the air and new plants",
+      "no": {
+       "Nowhere, it is gone": "thinks-stuff-disappears",
+       "It has sunk deep down below the ground as a whole": "thinks-stuff-disappears"
+      },
+      "show": "A dead tree lies in the forest. After forty years there is only a soft, dark strip with young trees on it."
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "two-kinds-of-arrows",
+   "can": "ring",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "place": "a forest",
+      "who": "oak, caterpillar, blue jay, hawk, fungi and bacteria, soil",
+      "tip": "dead leaves, droppings and dead animals go to the fungi and bacteria"
+     },
+     {
+      "place": "a pond",
+      "who": "algae, water fleas, small fish, heron, bacteria, water and mud",
+      "tip": "dead algae and fish droppings sink into the mud, where bacteria work"
+     },
+     {
+      "place": "a vegetable garden",
+      "who": "bean plants, snail, thrush, cat, fungi and bacteria, soil",
+      "tip": "if people eat the beans, some minerals leave the garden: compost brings some back"
+     }
+    ]
+   },
+   "materials": "a large sheet of paper | two colored pencils | a pencil",
+   "setup": "write these in a ring for {place}: {who} | write sun above the ring",
+   "ask": "say: the first color is for stuff, such as minerals. draw its way: who gets it from whom, until you are back at the start | the second color is for energy. where does it come in? who gets it next? where does it go in the end? | answer: stuff makes a ring: {tip} | energy comes from the sun, is handed on, and leaves everybody as warmth | ask: which color makes a ring, and which one does not? | ask: what if we took away the fungi and bacteria? and what if we took away the sun?",
+   "watch": [
+    {
+     "see": "draws the energy back to the plants",
+     "means": "many books draw one ring for everything",
+     "next": "ask: how would the warmth of an animal get back into the plant?"
+    },
+    {
+     "see": "forgets that every living thing dies or leaves waste",
+     "means": "may think only of who eats whom",
+     "next": "ask: what about old leaves and droppings?"
+    },
+    {
+     "see": "draws arrows from the one who eats to the food",
+     "means": "reads the arrow as eats",
+     "next": "say: here an arrow shows where the stuff goes"
+    },
+    {
+     "see": "draws warmth leaving at every step",
+     "means": "may see why new light is needed each day",
+     "next": "ask: so why are there fewer hunters than plant eaters?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "what-becomes-of-it",
+   "can": "story",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "dead": "an old oak that fell in a storm",
+      "eg": "beetles bore into the bark; fungi soften the wood; woodpeckers look for grubs; moss and ferns grow on it; after some decades it crumbles and young trees stand on it",
+      "cold": "on dry, cold mountains it can take hundreds of years"
+     },
+     {
+      "dead": "an apple that dropped into the grass",
+      "eg": "wasps and a blackbird eat of it; yeast and mold spread; it turns brown and soft; within some weeks only seeds and a brown skin are left; the grass there grows well",
+      "cold": "in the refrigerator it would last for months"
+     },
+     {
+      "dead": "a whale that sank to the sea floor",
+      "eg": "sharks and crabs eat the flesh for months; small worms and snails come for the scraps; bacteria live on the fat in the bones for many years",
+      "cold": "in the cold deep sea all this goes slowly"
+     }
+    ]
+   },
+   "materials": "paper and pencil for a strip of five pictures",
+   "setup": "this is a story to tell and draw; nothing dead or moldy is touched or collected",
+   "ask": "say: tell me what becomes of {dead}. who comes first? who comes next? what is left at the end? draw five pictures | one way it can go: {eg} | ask: which of them are consumers, which are decomposers? | ask: where is the stuff at the end? | ask: what would make it faster or slower? | {cold}",
+   "watch": [
+    {
+     "see": "ends with: it is gone",
+     "means": "may think that rotting makes things vanish",
+     "next": "ask: what does the young plant on that spot use?"
+    },
+    {
+     "see": "calls the crab, the wasp or the beetle a decomposer",
+     "means": "close: they eat dead things, and some books say so",
+     "next": "ask: does it have a mouth? who does the very last bit?"
+    },
+    {
+     "see": "finds it disgusting",
+     "means": "fine: the smell keeps us away from germs",
+     "next": "say: right, we keep our hands off; and still the forest needs it"
+    },
+    {
+     "see": "asks about a pet or a person who died",
+     "means": "may be thinking of somebody",
+     "next": "stop the game, listen, answer simply and truthfully, and stay close"
+    }
+   ],
+   "safety": "mushrooms, mold, dead animals, droppings and rotting things: look from a distance, never touch, taste or collect them; do not grow mold at home"
+  }
+ ],
+ "left_out": {
+  "who makes food, who eats, who breaks down, by name": "covered by food-chains",
+  "earthworms and wood lice as a quiz item": "books disagree whether to call them decomposers",
+  "rotting food in a jar, soil samples": "no mold and no soil cultures"
+ },
+ "sources": [
+  "https://beyondpenguins.ehe.osu.edu/?p=2417 (summary only)",
+  "https://dnte.hbcse.tifr.res.in/wp-content/uploads/2023/06/2021-SS-FoodRelations-Iwonder.pdf (summary only)",
+  "https://arboretum.harvard.edu/wp-content/uploads/2020/07/Energy-flow-misconceptions.pdf (summary only)"
+ ]
+}

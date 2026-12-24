@@ -1,0 +1,146 @@
+{
+ "title": "Chiaroscuro: light and dark",
+ "intro": "Your child is learning to build a picture from strong light and deep shadow. The word is chiaroscuro (say: kee-ah-roh-SKOO-roh), which is Italian for light-dark.",
+ "errors": {
+  "goes-by-color": {
+   "means": "Your child may think that a dark thing makes a dark picture.",
+   "next": "Ask, \"Where does the light come from? How dark is its other side?\""
+  },
+  "any-light-will-do": {
+   "means": "Your child may not have looked for shadows.",
+   "next": "Ask, \"Is there a shadow on the table? How dark is it?\""
+  },
+  "needs-an-outline": {
+   "means": "Your child may be used to outlines.",
+   "next": "Cover the lines together. Ask, \"What shows the edge now?\""
+  },
+  "more-lamps-more-depth": {
+   "means": "Your child may mix up bright and solid.",
+   "next": "Try it with one lamp, then turn on the ceiling light too."
+  },
+  "shadow-is-a-mistake": {
+   "means": "Your child may want to see every part.",
+   "next": "Ask, \"What do you look at first because the rest is dark?\""
+  }
+ },
+ "tasks": {
+  "one-strong-light-or-light-all-over": {
+   "title": "Strong or even light?",
+   "about": "This checks whether your child can tell strong light and dark from even light."
+  },
+  "what-does-the-lamp-do": {
+   "title": "What does the lamp do?",
+   "about": "This checks whether your child can say what one lamp does to a thing."
+  },
+  "three-lights-one-bear": {
+   "title": "Three lights, one thing",
+   "materials": "You need {thing}, a flashlight or a cool LED lamp, a dark cloth or dark paper as a wall behind it, paper folded in three and a soft pencil.",
+   "setup": "Dim the room. Stand the thing in front of the dark wall. You hold the light.",
+   "say": "Your child is the director: light from the side, from below, from beside your head. Before each ask, \"What will be dark?\" Then look. Draw each for one minute, only the dark shapes, no outline. Lay the three side by side and ask, \"Which looks most solid? Which mysterious? Which flat?\" Then put on the ceiling light and ask, \"What is lost?\"",
+   "watch": [
+    {
+     "see": "Says ahead which side will be dark.",
+     "means": "Your child links lamp and shadow.",
+     "next": "Ask, \"Where must the lamp be so that only one small part is lit?\""
+    },
+    {
+     "see": "Draws an outline first.",
+     "means": "That is the usual habit.",
+     "next": "Say, \"Start in the middle of the dark, not at the edge.\""
+    },
+    {
+     "see": "Finds the light from below spooky.",
+     "means": "Many people do, since we seldom see it.",
+     "next": "Ask, \"Where would a film use it?\""
+    },
+    {
+     "see": "Gets only a weak shadow.",
+     "means": "There is too much other light.",
+     "next": "Close the curtain and bring the lamp nearer."
+    }
+   ],
+   "safety": "Use a flashlight or a cool LED lamp, and never shine it into eyes. Keep the cord where nobody trips. No candles. Clear the floor in a dim room. Hold pencils and pens point down when walking about."
+  },
+  "no-outline-allowed": {
+   "title": "No outline allowed",
+   "materials": "{paper}. For the light, {light}. For the dark, {dark}. Also a white mug or a pale ball, and a flashlight or a cool LED lamp.",
+   "setup": "Dim the room, with light from one side.",
+   "say": "Say, \"Today no line around it, only light and dark. Look with nearly shut eyes. Where is it brightest, where darkest?\" The middle tone is {mid}. Put in the light, pressing hardest at the brightest spot. Then add the dark, unless the paper is the dark. Stop before all the paper is covered. Step back three steps and ask, \"Can you see the thing? Where is its edge easy to see? Where did your eye fill it in?\"",
+   "watch": [
+    {
+     "see": "Leaves the paper free as the middle tone.",
+     "means": "Your child uses three steps with two pencils.",
+     "next": "Ask, \"How much of the paper did you leave?\""
+    },
+    {
+     "see": "Draws a line around it all the same.",
+     "means": "Your child may need it as a hold.",
+     "next": "Say, \"Fine, make it very thin. Let light and dark cover it.\""
+    },
+    {
+     "see": "Rubs white and dark into each other.",
+     "means": "The two meet with nothing between.",
+     "next": "Leave a strip of paper between them."
+    },
+    {
+     "see": "Worries that a part is missing.",
+     "means": "On the dark side that belongs to it.",
+     "next": "Show it to somebody and ask, \"Do you miss it too?\""
+    }
+   ],
+   "safety": "Use a flashlight or a cool LED lamp, and never shine it into eyes. Keep the cord where nobody trips. No candles. Clear the floor in a dim room. Small pieces (crayon bits) are a choking risk for a child under 3 or one who mouths things. Use blunt scissors, sitting down. No knife and no loose blade. Hold pencils and pens point down when walking about."
+  },
+  "hide-it-in-the-dark": {
+   "title": "Hide it in the dark",
+   "materials": "Dark paper, light crayons or colored pencils (white, yellow, a pale one) and one dark one.",
+   "setup": "Show no example first.",
+   "say": "Say, \"Make {scene}. There is one light only. Decide where it is. The light shows {show}. The dark half hides {hide}, so that one finds it only at a second look.\" Your child draws only what the light touches, and just a hint of the hidden thing. Show it to somebody and count silently until they find it. Ask, \"What did you leave out? What did the dark do for the story?\"",
+   "watch": [
+    {
+     "see": "Lights only the sides that face the lamp.",
+     "means": "Your child keeps to one light.",
+     "next": "Ask, \"What would change if the lamp went out slowly?\""
+    },
+    {
+     "see": "Makes the hidden thing quite bright.",
+     "means": "Your child wants it to be found.",
+     "next": "Say, \"Take away light, not the thing.\""
+    },
+    {
+     "see": "Hides it so well that nobody finds it.",
+     "means": "It is too well hidden.",
+     "next": "Add one small spot of light, such as an eye."
+    },
+    {
+     "see": "Tells a long story and draws little.",
+     "means": "The idea is there.",
+     "next": "Ask, \"Which one spot of light would tell most of it?\""
+    }
+   ],
+   "safety": "Small pieces (crayon bits) are a choking risk for a child under 3 or one who mouths things. Hold pencils and pens point down when walking about."
+  }
+ },
+ "lines": {
+  "kind": "How would a picture of this look? Tap one. Then tap the check mark.",
+  "kind.strong": "Light comes from one place, so one side is bright and the other sinks into the dark.",
+  "kind.even": "Light comes from all around, so no side is very dark.",
+  "lamp.two": "What happens to the dark side?",
+  "lamp.two.why": "The second lamp shines right into the dark side. With less dark, the ball looks less round.",
+  "lamp.front": "How does the ball look?",
+  "lamp.front.why": "Nearly all you can see is lit. Light from the side shows the roundness better.",
+  "lamp.melt": "Must you draw a line there?",
+  "lamp.melt.why": "The light side tells enough. Many painters let the dark edge melt away.",
+  "lamp.white": "What do you draw?",
+  "lamp.white.why": "The paper is the dark already. You only add the light.",
+  "lamp.words": "What is a chiaroscuro picture about?",
+  "lamp.words.why": "The two words together make the name. It is about how the light falls, not about certain colors.",
+  "lamp.ceiling": "What do you see?",
+  "lamp.ceiling.why": "The ceiling light falls into the shadow too. That is why painters often make the room dark.",
+  "lamp.blanket": "What will most people look at first?",
+  "lamp.blanket.why": "A bright place in the dark is easy to find. The dark around it helps.",
+  "lamp.same": "What has to change?",
+  "lamp.same.why": "The shadow falls on the side away from the lamp. Light and shadow must tell the same story.",
+  "lamp.wrong": "What could you answer?",
+  "lamp.wrong.why": "Light looks brighter beside dark. In this kind of picture deep shadow belongs to it."
+ }
+}

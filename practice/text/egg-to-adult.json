@@ -1,0 +1,172 @@
+{
+ "title": "From egg to grown animal",
+ "intro": "Your child is learning how a young animal is built inside an egg, and how eggs fit the places where they lie. Some animals lay very many eggs and leave them, and others lay few and look after them.",
+ "errors": {
+  "does-not-know-it-yet": {
+   "means": "Your child may not know this one yet, or may have tapped too fast.",
+   "next": "Read the clue again and look the word up in the lesson together."
+  },
+  "helps-where-it-harms": {
+   "means": "Your child wants to help the bird, which is a kind thought.",
+   "next": "Say, \"The best help is to go away quietly and tell a grown-up.\""
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may be mixing up two names that belong together.",
+   "next": "Say both names and what is different about them. Then play again."
+  },
+  "mixes-up-yolk-and-chick": {
+   "means": "Your child may be taking the yolk for the chick. This is very common.",
+   "next": "Say, \"The chick starts as a tiny pale spot on the yolk. The yolk is its food.\""
+  },
+  "starts-at-the-end": {
+   "means": "Your child may have read the question the other way round.",
+   "next": "Ask, \"Which one is at the very start?\""
+  },
+  "swaps-two-steps": {
+   "means": "Your child may know the start and the end but not the middle.",
+   "next": "Ask, \"Could this step happen if that one had not happened yet?\""
+  },
+  "thinks-every-egg-hatches": {
+   "means": "Your child may not know that most eggs for eating are not fertilized.",
+   "next": "Say, \"For a chick there must be a rooster too, and then weeks of warmth.\""
+  },
+  "thinks-it-is-ready-from-the-start": {
+   "means": "Your child may think a finished chick is in there and only gets bigger.",
+   "next": "Ask, \"What would you see on the third day?\""
+  },
+  "thinks-more-is-better": {
+   "means": "Your child may be looking only at the first number.",
+   "next": "Ask, \"How many of them grow up?\""
+  },
+  "thinks-parents-always-care": {
+   "means": "Your child may be thinking of birds only.",
+   "next": "Ask, \"Who sits on the eggs of a cod?\""
+  },
+  "thinks-water-suits-all-eggs": {
+   "means": "Your child may not think of what covers the egg.",
+   "next": "Ask, \"Has it a shell, or only jelly?\""
+  }
+ },
+ "tasks": {
+  "whose-egg-is-it": {
+   "title": "Whose egg is it?",
+   "about": "This checks whether your child can tell from a clue whose egg it is."
+  },
+  "day-by-day": {
+   "title": "Day by day",
+   "about": "This checks whether your child can put the way from egg to grown animal in order."
+  },
+  "egg-questions": {
+   "title": "Egg questions",
+   "about": "This checks whether your child can explain what goes on in an egg, and why numbers differ."
+  },
+  "thirty-two-or-two": {
+   "title": "Thirty-two or two",
+   "materials": "Paper and a pencil.",
+   "setup": "On the left, draw 32 small circles for the eggs of {a}. On the right, draw two circles for the eggs of {b}. Real numbers are often much larger. These are made small so that you can count them.",
+   "say": "Say, \"On the left, nobody looks after them. Five dangers come: {d}. At each one, cross out half of those that are left. On the right, the parents feed and guard them. Only one danger gets through, so cross out half.\" First ask, \"Which side will have more left?\" Answer: the left goes 32, 16, 8, 4, 2, 1 and the right goes 2, 1, so one is left on each side. Ask, \"What did each parent spend its strength on?\" Ask, \"What would happen to the ones on the left if they laid only two? And could the ones on the right feed 32?\"",
+   "watch": [
+    {
+     "see": "Is surprised that both end with one.",
+     "means": "Your child may see that a big number of eggs does not mean many grown animals.",
+     "next": "Ask, \"What if one more danger came on the left?\""
+    },
+    {
+     "see": "Calls the turtle a bad mother.",
+     "means": "Your child is thinking of people.",
+     "next": "Say, \"She cannot do otherwise. Laying many is her way.\""
+    },
+    {
+     "see": "Feels sorry for the young ones.",
+     "means": "That is a kind thought.",
+     "next": "Say, \"Yes. And many other animals live on them.\""
+    },
+    {
+     "see": "Finds that half of 1 cannot be done.",
+     "means": "Your child is right.",
+     "next": "Say, \"Then toss a coin for it, or say: about one.\""
+    }
+   ],
+   "values": {
+    "crabs; gulls; big fish; not enough food; a storm": "crabs, gulls, big fish, not enough food and a storm",
+    "the pond gets low; newts; water beetles; ducks; a cold spring": "the pond gets low, newts, water beetles, ducks and a cold spring",
+    "little fish; jellyfish; big fish; not enough food; seals": "little fish, jellyfish, big fish, not enough food and seals"
+   }
+  },
+  "nest-on-a-screen": {
+   "title": "A nest on a screen",
+   "materials": "A nest camera or a film from a zoo, a university or a nature group, found by a grown-up, plus paper, a pencil and a clock.",
+   "setup": "Open the page yourself and stay. Outside the nesting season, use a recorded film.",
+   "say": "Say, \"For ten minutes you are the scientist. Write the time and what you see. Look above all for {look}. Say what you saw, not what you think it felt.\" Then ask, \"{q}\" One answer: {eg}. Ask, \"How would you find out more tomorrow?\" Ask, \"Why is a camera better than going there ourselves?\"",
+   "watch": [
+    {
+     "see": "Writes what it sees and the time.",
+     "means": "Your child is doing it as scientists do.",
+     "next": "Ask, \"What would you count next time?\""
+    },
+    {
+     "see": "Writes that the bird is sad, or that she loves them.",
+     "means": "This is natural, but nobody can see that.",
+     "next": "Ask, \"What did you see that made you think so?\""
+    },
+    {
+     "see": "Gets bored since nothing happens.",
+     "means": "Sitting still is what birds do most.",
+     "next": "Say, \"Write down how long nothing happened. That is a result too.\""
+    },
+    {
+     "see": "Sees a chick die or be taken.",
+     "means": "This can happen on a live camera.",
+     "next": "Switch off, talk about it, and use a recorded film next time."
+    }
+   ],
+   "safety": "No real nests: stay away from them. Droppings, nests and feathers: do not touch, wash hands after. Live chicks and raw eggs can carry Salmonella, also when they look clean. This card uses none. After any other contact, wash with soap and water with a grown-up.",
+   "values": {
+    "what would happen to the eggs if nobody came back?": "What would happen to the eggs if nobody came back?",
+    "how many times would that be in a whole day?": "How many times would that be in a whole day?",
+    "which bird is quicker: a duckling or a robin chick?": "Which bird is quicker: a duckling or a robin chick?",
+    "count for half an hour, then work it out": "count for half an hour, then work it out",
+    "a duckling walks on its first day; a robin chick is bare and blind and stays about two weeks in the nest": "a duckling walks on its first day, while a robin chick is bare and blind and stays about two weeks in the nest"
+   }
+  }
+ },
+ "lines": {
+  "egg-clue": "Whose egg is this? Tap one. Then tap the check mark.",
+  "egg-clue.why": "Look at the cover, the place and who looks after it.",
+  "hen-egg": "Inside a warm hen's egg, over three weeks. Put these in order. Tap them in order. Then tap the check mark.",
+  "hen-egg.why": "The chick is built bit by bit: heart first, then legs and wings, then feathers. It hatches after about 21 days.",
+  "turtle-egg": "The start of a sea turtle's life, beginning with the mother. Put these in order. Tap them in order. Then tap the check mark.",
+  "turtle-egg.why": "Nobody looks after the eggs. The sun warms the sand, and the young find the sea by themselves.",
+  "salmon-egg": "The life of a salmon, from the egg. Put these in order. Tap them in order. Then tap the check mark.",
+  "salmon-egg.why": "It hatches in a stream, grows large in the sea, and comes back to lay eggs.",
+  "egg-why.store": "Could a chick grow in one of them? Tap one. Then tap the check mark.",
+  "egg-why.store.why": "Most eggs for eating come from hens that live without a rooster. Such an egg never becomes a chick.",
+  "egg-why.first-day": "What is in it? Tap one. Then tap the check mark.",
+  "egg-why.first-day.why": "The chick is built during the three weeks that follow.",
+  "egg-why.yolk": "Where did it go? Tap one. Then tap the check mark.",
+  "egg-why.yolk.why": "The last bit of yolk is drawn into its belly and feeds it for a day or two after hatching.",
+  "egg-why.holes": "What are they good for? Tap one. Then tap the check mark.",
+  "egg-why.holes.why": "The chick needs oxygen, long before it hatches.",
+  "egg-why.cod": "Why not? Tap one. Then tap the check mark.",
+  "egg-why.cod.why": "Of all the eggs that a pair has in its whole life, only about two grow up, if the number of cod stays the same.",
+  "egg-why.eagle": "Which way is better? Tap one. Then tap the check mark.",
+  "egg-why.eagle.why": "The eagle feeds and guards its chicks for months. The turtle leaves, and very few of the young grow up. Both kinds have lived for a very long time.",
+  "egg-why.frog-dry": "What happens to the eggs? Tap one. Then tap the check mark.",
+  "egg-why.frog-dry.why": "Jelly holds water only for a short time. Most frogs leave their eggs.",
+  "egg-why.nest": "What do you do? Tap one. Then tap the check mark.",
+  "egg-why.nest.why": "She is likely nearby, and comes back when nobody is there. Near a nest you only do harm.",
+  "egg-why.pecking": "What should the farmer do? Tap one. Then tap the check mark.",
+  "egg-why.pecking.why": "It can take a day. Blood still runs in the skin under the shell, and pulling can make it bleed.",
+  "egg-clue.w1": "The jelly keeps it wet, and the tadpole inside can be seen as a dark dot.",
+  "egg-clue.w2": "The mother digs a hollow in the gravel, and cold water flows through.",
+  "egg-clue.w3": "About a hundred lie together in the sand. The mother goes back to the sea.",
+  "egg-clue.w4": "It weighs as much as about two dozen hen's eggs.",
+  "egg-clue.w5": "The father keeps it off the ice for about two months.",
+  "egg-clue.w6": "The mother puts the eggs in, and the father carries them until they hatch.",
+  "egg-clue.w7": "Many cuckoos let other birds hatch and feed their young.",
+  "egg-clue.w8": "A caterpillar can start to eat right where it hatches.",
+  "egg-clue.w9": "Some mothers guard the ball or carry it with them.",
+  "egg-clue.w10": "Many mosquitoes lay such rafts. That is why old buckets of water should be emptied.",
+  "egg-clue.w11": "She guards them and does not eat until they hatch."
+ }
+}

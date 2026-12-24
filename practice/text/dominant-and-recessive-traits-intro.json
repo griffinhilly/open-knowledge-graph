@@ -1,0 +1,182 @@
+{
+ "title": "Dominant and recessive traits",
+ "intro": "Your child is learning that peas have two copies of most genes, and that a recessive form shows only when both copies are recessive. A hidden copy is not gone, and dominant does not mean common or better.",
+ "errors": {
+  "forgets-that-one-copy-is-enough": {
+   "means": "Your child may think that both copies must be dominant, or that they mix.",
+   "next": "Ask, \"Is there even one dominant copy?\""
+  },
+  "lets-dominant-win-always": {
+   "means": "Your child may think that dominant always wins, even when it is not there.",
+   "next": "Ask, \"Which copies are there? Is even one of them dominant?\""
+  },
+  "takes-chance-for-a-promise": {
+   "means": "Your child may not think of chance.",
+   "next": "Ask, \"If you toss a coin twice, do you always get one head?\""
+  },
+  "thinks-dominant-means-common-or-strong": {
+   "means": "Your child may be going by the everyday word, which means common, strong or better.",
+   "next": "Say, \"Here the word only tells which version shows when there is one of each.\""
+  },
+  "thinks-one-gene-tells-all": {
+   "means": "Your child may think one gene decides a feature that takes many. Many old school books said so about eye color.",
+   "next": "Say, \"Peas were a lucky choice. Most features are not so simple.\""
+  },
+  "thinks-the-hidden-copy-is-gone": {
+   "means": "Your child may think that what cannot be seen is not there.",
+   "next": "Ask, \"What does the plant hand on to its seeds?\""
+  },
+  "thinks-they-mix-like-paint": {
+   "means": "Your child may be thinking of paint. Some features do look mixed, but not these.",
+   "next": "Ask, \"How could pure white come back out of a mixture?\""
+  },
+  "mixes-up-the-two-words": {
+   "means": "Your child may have mixed up the words dominant and recessive.",
+   "next": "Say what each word means. Then read the two copies again."
+  },
+  "does-not-compare-the-numbers": {
+   "means": "Your child may not have compared the two numbers.",
+   "next": "Ask, \"How many times does 224 fit into 705?\""
+  }
+ },
+ "tasks": {
+  "which-form-shows": {
+   "title": "Which form shows?",
+   "about": "This checks whether your child can read from the two copies which form will show."
+  },
+  "how-can-that-be": {
+   "title": "How can that be?",
+   "about": "This checks whether your child can explain how a hidden form comes back, and what the word dominant does not mean."
+  },
+  "two-squares-of-cardboard": {
+   "title": "Two squares of cardboard",
+   "materials": "Two flat squares of cardboard, each as wide as your hand, a pencil and paper.",
+   "setup": "Each square is one parent, and its sides are its two copies. P stands for purple and p for white, and purple is dominant. First square: {a}. Second square: {b}.",
+   "say": "Say, \"Here are {cross}.\" First ask, \"Out of 20 seeds, how many will have white flowers? Write down your bet.\" Then say, \"Shut your eyes, turn each square over a few times and lay it down. Now look: that is one seed. Write its two letters and its color.\" Do that 20 times. Expected: {exp}. Ask, \"Did it come out as you bet? Would it come out the same again? Try.\" Ask, \"What must a parent have, so that a white flower is possible?\"",
+   "watch": [
+    {
+     "see": "Gets a count far from the expected number.",
+     "means": "This is quite usual with only 20 seeds.",
+     "next": "Add 20 more and look again. With more seeds it gets closer to what is expected."
+    },
+    {
+     "see": "Says it did not work.",
+     "means": "Your child may be taking a chance for a promise.",
+     "next": "Say, \"Chance is what we are looking at.\" Put both results side by side."
+    },
+    {
+     "see": "Says Pp is white, or pink.",
+     "means": "Your child may not yet see that one dominant copy is enough.",
+     "next": "Look at the letters and ask, \"Is there a big P?\""
+    },
+    {
+     "see": "Sees that white needs a p from both sides.",
+     "means": "Your child may have the main idea.",
+     "next": "Ask, \"Could two white plants have a purple one? Why not?\""
+    }
+   ],
+   "safety": "Use blunt scissors, sitting down. A grown-up cuts thick cardboard.",
+   "values": {
+    "about 5 of 20 white, but anything from 2 to 8 is quite usual": "about 5 of 20 are white, but anything from 2 to 8 is quite usual",
+    "about 10 of 20 white, but anything from 6 to 14 is quite usual": "about 10 of 20 are white, but anything from 6 to 14 is quite usual",
+    "none white, though about half carry a hidden white copy": "none are white, though about half carry a hidden white copy"
+   }
+  },
+  "four-boxes": {
+   "title": "Four boxes",
+   "materials": "Paper and a pencil.",
+   "setup": "Draw a square with four boxes. These are {who}. Write the two copies of one parent on top, one over each column: {p1}. Write the copies of the other parent at the side, one beside each row: {p2}.",
+   "say": "Say, \"Fill each box with one letter from the top and one from the side.\" Answer: {res}. Ask, \"What does each box mean?\" Each box is one of the four pairs that can come together, and each is as likely as the others. The boxes are not the first, second, third and fourth young one. Then ask, \"{q}\" Answer: {a}.",
+   "watch": [
+    {
+     "see": "Fills the boxes and says what shows.",
+     "means": "Your child may be able to read the grid.",
+     "next": "Ask, \"Which boxes look alike, but have different copies?\""
+    },
+    {
+     "see": "Takes the boxes for four real young ones.",
+     "means": "This is very common.",
+     "next": "Say, \"Shut your eyes and tap the grid with a fingertip, once for each young one.\" Two can land in the same box."
+    },
+    {
+     "see": "Writes both letters of one parent into a box.",
+     "means": "Your child may not see that each parent gives only one.",
+     "next": "Cover the side letters and write only the top ones first."
+    },
+    {
+     "see": "Writes sS instead of Ss.",
+     "means": "It is the same pair.",
+     "next": "Say, \"Right. Most people put the big letter first.\""
+    }
+   ],
+   "values": {
+    "made-up animals called zogs; striped (S) is dominant, plain (s) is recessive": "made-up animals called zogs, where striped (S) is dominant and plain (s) is recessive",
+    "SS, Ss, Ss, ss: three boxes striped, one plain": "SS, Ss, Ss and ss, so three boxes are striped and one is plain",
+    "two striped zogs have a plain young one. what does that tell you about both parents?": "Two striped zogs have a plain young one. What does that tell you about both parents?",
+    "made-up fish called blips; round tail (R) is dominant, forked (r) is recessive": "made-up fish called blips, where a round tail (R) is dominant and a forked one (r) is recessive",
+    "Rr, Rr, rr, rr: two boxes round, two forked": "Rr, Rr, rr and rr, so two boxes are round and two are forked",
+    "could these two ever have a young one with RR?": "Could these two ever have a young one with RR?",
+    "no, the second parent has no R to give": "no, because the second parent has no R to give",
+    "pea plants; tall (T) is dominant, short (t) is recessive": "pea plants, where tall (T) is dominant and short (t) is recessive",
+    "Tt in all four boxes: all tall": "Tt in all four boxes, so all are tall",
+    "if two of these young plants are crossed, can a short one turn up?": "If two of these young plants are crossed, can a short one turn up?",
+    "yes, with a chance of 1 in 4": "yes, with a chance of 1 in 4"
+   }
+  },
+  "what-the-word-does-not-mean": {
+   "title": "What the word does not mean",
+   "materials": "Nothing, or paper for the letters.",
+   "setup": "Read out what a friend says.",
+   "say": "Say, \"A friend says that {idea}. Is that right? What would you tell your friend? Try it with P and p.\" Answer: {ans}. Then ask, \"{ask}\" Answer: {eg}.",
+   "watch": [
+    {
+     "see": "Uses the letters to show it.",
+     "means": "Your child may have the idea ready for use.",
+     "next": "Ask, \"Can you make it work for round and wrinkled seeds?\""
+    },
+    {
+     "see": "Says the friend is right.",
+     "means": "The everyday words dominant and recessive sound like strong and weak.",
+     "next": "Say, \"Think of the words as shows with one copy, and shows only with two.\""
+    },
+    {
+     "see": "Wants to try it on the family.",
+     "means": "That is natural.",
+     "next": "Say, \"People are not simple peas. Most of what we see in people takes many genes, and food and light play a part too. Let us stay with peas.\""
+    }
+   ],
+   "values": {
+    "no: it only tells which version shows when a plant has one of each; a dominant version can be rare": "no, it only tells which version shows when a plant has one of each, and a dominant version can be rare",
+    "how would you find out which form is more common in a field?": "How would you find out which form is more common in a field?",
+    "no: it is passed on just as often as the other one, only it is hidden in some plants": "no, it is passed on just as often as the other one, only it is hidden in some plants",
+    "in which plants can you not see it?": "In which plants can you not see it?",
+    "no: it can be hidden and show again later": "no, it can be hidden and show again later",
+    "how could you test whether a purple pea has a hidden white copy?": "How could you test whether a purple pea has a hidden white copy?",
+    "cross it with a white one and look for white young ones": "cross it with a white one and look for white young ones"
+   }
+  }
+ },
+ "lines": {
+  "form-shows": "Look at the two copies. Which form will you see? Tap one. Then tap the check mark.",
+  "form-shows.dom": "At least one copy is dominant, and one is enough.",
+  "form-shows.rec": "Both copies are recessive, so nothing hides them.",
+  "pea-why.white-back": "How can that be? Tap one. Then tap the check mark.",
+  "pea-why.white-back.why": "The young plant got the white copy from each parent, so white shows.",
+  "pea-why.two-white": "What will the young plants look like? Tap one. Then tap the check mark.",
+  "pea-why.two-white.why": "White shows only when both copies are white, so these parents have nothing else to hand on.",
+  "pea-why.first-cross": "What color will the young ones have? Tap one. Then tap the check mark.",
+  "pea-why.first-cross.why": "Each gets one purple copy and one white. One purple copy is enough.",
+  "pea-why.mendel": "About how many purple ones came for each white one? Tap one. Then tap the check mark.",
+  "pea-why.mendel.why": "705 divided by 224 is a little more than 3.",
+  "pea-why.four-seeds": "How many of the four will be white? Tap one. Then tap the check mark.",
+  "pea-why.four-seeds.why": "Chance decides for each seed anew. Only with very many seeds do we get close to a quarter.",
+  "pea-why.island": "How can that be? Tap one. Then tap the check mark.",
+  "pea-why.island.why": "Dominant tells what shows when both are there, not how many there are.",
+  "pea-why.mouse": "Which mouse is better off there? Tap one. Then tap the check mark.",
+  "pea-why.mouse.why": "Pale fur is harder to see on pale sand. Dominant does not mean better.",
+  "pea-why.eaten": "What has happened to the white copy? Tap one. Then tap the check mark.",
+  "pea-why.eaten.why": "It does not show, but it can be handed on to the next seeds just as it was.",
+  "pea-why.eyes": "Can two letters tell a person's eye color? Tap one. Then tap the check mark.",
+  "pea-why.eyes.why": "Old school books said so, but it is not that simple. Peas are a better example."
+ }
+}

@@ -23,59 +23,80 @@ status: validated
 # Grid Transfer Method
 
 ## Core Idea
-The grid transfer method divides a reference image and the drawing surface into equal squares, allowing artists to accurately scale and transfer complex images. This systematic approach helps beginners place proportions correctly and reduces reliance on eyeballing distances. It bridges the gap between referential accuracy and developing observational skill.
+A grid is a net of equal squares. Draw one over a picture and one with just as many squares on a new sheet. Then copy square by square: where does the line come in, and where does it go out? Bigger squares on the new sheet make a bigger copy, and smaller squares make a smaller one. Artists have used this for hundreds of years to enlarge their drawings.
 
 ## How It's Best Learned
-Start with a simple reference image and a 1:1 scale grid. Graduate to enlarging or reducing images using larger or smaller grid squares.
+Draw nets only on a copy or on tracing paper, not in a book. Hold a sharp pencil point down when you walk. Use blunt scissors, sitting down.
+
+1. Cut a small sheet, 4 inches by 4 inches, and draw a simple cat that fills it.
+2. Draw a net on it with squares of 1 inch, 4 across and 4 down.
+3. On a big sheet draw a net of 4 across and 4 down again, but with squares of 2 inches. Press very lightly.
+4. Write A, B, C, D across the top and 1, 2, 3, 4 down the side, on both sheets.
+5. Start with the emptiest square. Where does the line come in and go out?
+6. Go on square by square. Leave empty squares empty.
+7. Rub out the net and measure. Is the cat twice as wide?
+8. Next time use one line down and one across, then none.
+
+For many curves, divide that square into four on both sheets. For a part in the wrong place, check letter and number.
+
+Small pieces such as an eraser are a choking risk for a child under 3 or one who mouths things.
 
 ## Common Misconceptions
-Relying exclusively on grids without developing observational skills. Grids are a learning tool, not a replacement for direct observation.
+- "A bigger copy needs more squares." It needs the same number, each one bigger.
+- "The new boxes may have any shape." If they are wider than high, a round clock turns into an oval.
+- "The grid does the drawing." You still have to look at what is in each square.
+- "I will remember where I am." Mark letters and numbers, or you slip by one square.
+- "Using a grid is cheating." Artists have long used it to enlarge their own drawings. Drawing without it is another skill, and worth practicing as well.
 
 ## Questions
 
 ```yaml
-- question: "An artist wants to transfer a sketch from a 4×6 inch photo to a 12×18 inch canvas (three times larger). She draws a 1-inch grid on the photo. What size should each grid square be on the canvas?"
+- question: "A picture is 4 inches wide and 6 inches high, with 1-inch squares. You want a copy 12 inches wide and 18 inches high. How big are the new squares?"
   type: multiple-choice
   options:
-    - "1 inch — the same as the reference to keep the grid consistent"
-    - "3 inches — scaling the grid squares up by the same ratio as the canvas enlargement"
-    - "6 inches — one large square per row of the reference"
-    - "0.5 inch — smaller squares provide more detail"
-  answer: 1
-  explanation: "The key to the grid method is that both grids have the same *number* of squares, but the canvas squares are proportionally larger. If the photo has 1-inch squares and the canvas is 3 times larger in each dimension, the canvas squares must be 3 inches to maintain the same proportional relationships. A 4×6 photo with 1-inch squares has a 4×6 grid; the 12×18 canvas gets a 4×6 grid of 3-inch squares. Each square corresponds to its partner, and the local relationships within each square are preserved automatically."
+    - "3 inches"
+    - "1 inch, the same as on the picture"
+    - "8 inches, because 12 is 8 more than 4"
+    - "6 inches"
+  answer: 0
+  explanation: "There are 4 squares side by side, and they must fill 12 inches. 12 divided by 4 is 3. For the height, 6 squares of 3 inches make 18 inches."
 
-- question: "A student says she will use the grid method for all her drawings indefinitely because it reliably produces accurate results. What is the most accurate response to this plan?"
+- question: "All squares are copied with care, but the round clock has become a wide oval. What went wrong?"
   type: multiple-choice
   options:
-    - "She is correct; professional artists use grids for all serious work"
-    - "The grid is a transitional tool that builds observational skill; relying on it permanently prevents the development of freehand proportion judgment"
-    - "She is wrong; grids are only for copying, not for original artwork"
-    - "She is correct; accuracy is the only goal in drawing"
-  answer: 1
-  explanation: "The grid method is explicitly described as a transitional tool — most valuable while you are learning to see proportions, not as a permanent crutch. Its real benefit is training your eye: as you work square by square, you practice comparing angles and distances against a reference frame. Over time, you internalize this spatial reasoning and can estimate proportions mentally without drawing the grid. Relying on grids indefinitely bypasses this developmental step and keeps your observational skills from maturing."
+    - "There were too many squares"
+    - "The squares were copied in the wrong order"
+    - "The pencil was too soft for this kind of careful work"
+    - "The new boxes were wider than high"
+  answer: 3
+  explanation: "The new boxes must be squares too. If they are wider than high, everything in them gets wider."
 
-- question: "The grid transfer method improves accuracy by replacing one large, complex spatial judgment with many smaller, more manageable local ones."
+- question: "In the grid method you ask in each square: where does the line come in, and where does it go out?"
   type: true-false
   answer: true
-  explanation: "True. This is the core mechanism of the grid method. Instead of asking 'where does this curve go on my entire page?' — a difficult global judgment — you ask 'where does this curve enter and exit this specific 1-inch square?' — a simple local judgment. Breaking a complex task into many small, tractable sub-tasks is a general problem-solving strategy. The grid applies this principle to spatial reasoning."
+  explanation: "That is a small question, and easier than asking where a line goes on the whole sheet."
 
-- question: "To enlarge an image using the grid method, you should draw more grid squares on the canvas than on the reference image."
+- question: "A picture has 4 squares across and 5 down. For a copy twice as wide and twice as high you need 40 squares."
   type: true-false
   answer: false
-  explanation: "False. To enlarge an image, you keep the same number of squares on both surfaces but make each canvas square larger. For example, a 4×6 grid on a small photo corresponds to a 4×6 grid on a large canvas — same grid count, larger squares. Adding more squares to the canvas would change the proportional mapping and distort the image. The one-to-one correspondence between reference squares and canvas squares is what preserves proportions during scaling."
+  explanation: "You need the same number: 4 times 5 is 20. Each new square is twice as wide and twice as high."
 
-- question: "In your own words, explain why the grid transfer method improves drawing accuracy and what skill it helps you develop for drawings you make later without a grid."
+- question: "You copy a fish with a grid, and its tail lands one box too far to the right. What probably happened, and how can you prevent it?"
   type: short-answer
-  answer: "The grid works by breaking the drawing into small squares, each of which contains a simple, local piece of the image. Instead of judging where a line goes across the whole page, you only ask where it enters and exits one small square. This makes each individual judgment far easier and more accurate. Over time, working with grids trains your eye to estimate proportions, compare angles, and measure distances against reference points — so that eventually you can do these judgments mentally, without the physical grid."
-  explanation: "The long-term value of the grid method is not the drawings it produces directly, but the perceptual training it provides. Artists who practice with grids gradually develop the ability to mentally subdivide a reference image, imagining horizontal and vertical guidelines without drawing them. This is called 'measuring by eye,' and it is the foundation of observational drawing. The grid is a scaffolding that is gradually removed as the underlying skill grows strong enough to stand on its own."
+  answer: "You probably slipped by one square. Write letters across the top and numbers down the side on both sheets."
+  explanation: "Then each square has a name, such as B3, and you can check it before you draw."
 ```
 
 ## Explainer
 
-From your study of proportion and scale, you understand that accurate drawing depends on correctly judging the relative sizes and positions of forms. The **grid transfer method** gives you a systematic tool for doing exactly that — breaking a complex image into manageable pieces so that you can focus on one small area at a time rather than trying to hold the entire composition in your head at once. It is one of the oldest techniques in art, used by Renaissance masters to scale up preparatory sketches into full-size murals, and it remains valuable today as both a practical tool and a training exercise for the eye.
+You have a small drawing and want it as big as a door. By eye it often goes wrong. The head gets too big and the tail does not fit.
 
-The method works by dividing your reference image into a grid of equal squares — say, a 4×4 or 8×8 grid — and then drawing an identical grid (at whatever scale you want) on your drawing surface. You then copy what you see in each individual square of the reference into the corresponding square on your drawing. Instead of asking "where does this line go on the whole page?", you ask a much simpler question: "where does this line enter and exit *this specific square*?" By reducing a complex spatial judgment to a series of small, local judgments, the grid dramatically improves accuracy, especially for beginners who haven't yet trained their eye to gauge proportions across large distances.
+The trick is to cut one hard question into many easy ones. Draw a net on the picture. Draw a net with just as many squares on the new sheet. Then take one square. A line comes in halfway up the left side and goes out at the top right corner. Do the same in the big square. Give the squares names, like on a map, such as B3.
 
-To **scale up** an image — say, from a small photograph to a large canvas — you simply make the grid squares on the drawing surface larger than those on the reference. A 1-inch grid on a 4×6 photo becomes a 3-inch grid on a 12×18 canvas, and the proportional relationships are preserved automatically. Scaling down works the same way in reverse. The key practical detail is to draw your grid lines lightly, using a hard pencil (2H or 4H) so they can be erased later without leaving marks. Some artists use a transparent overlay on the reference to avoid marking it directly, and others use digital tools to overlay a grid on a photograph.
+The size works like this. Squares three times as wide make a picture three times as wide. Four squares of 1 inch are 4 inches. Four squares of 3 inches are 12 inches. The number of squares never changes. The boxes must be square, or a clock turns into an egg.
 
-The grid method is most valuable as a **transitional tool** — a bridge between not being able to draw proportions accurately and developing the observational skill to do so without assistance. As you work with grids, pay attention to what you are learning: you are training your eye to compare angles, distances, and curves against a fixed reference framework. Over time, you will find that you can mentally subdivide a reference image without physically drawing the grid, estimating proportions by imagining horizontal and vertical guidelines. This is the method doing its real job — not producing one accurate drawing, but rewiring your perception so that every future drawing benefits from the spatial awareness you built while using the grid.
+This is old. Artists hundreds of years ago drew nets over their small drawings to make big pictures. Some of these nets can still be seen.
+
+Draw the net lightly, so that it comes off. The grid is one tool. Practice by eye as well. Use fewer lines each time, until the lines are only in your head.
+
+What would you like to see three times as big?

@@ -1,0 +1,149 @@
+{
+ "title": "Blending pencil shading",
+ "intro": "Your child is learning that blending moves the gray already on the paper into the white gaps. Light and dark come first with the pencil, and some edges stay sharp.",
+ "errors": {
+  "blends-the-edge": {
+   "means": "Your child may think that smooth is always better.",
+   "next": "Run a finger over a box together. Ask, \"Where does it change suddenly?\""
+  },
+  "hardens-the-soft": {
+   "means": "Your child may be seeing the outline first.",
+   "next": "Look at a ball with nearly shut eyes. Ask, \"Where does the dark begin?\""
+  },
+  "expects-new-gray": {
+   "means": "Your child may think that the stump brings gray.",
+   "next": "Blend one pale patch together. Ask, \"How dark did it get?\""
+  },
+  "rubs-harder": {
+   "means": "Your child may think that more rubbing is better.",
+   "next": "Ask, \"Is there still gray to move? Is the paper getting rough?\""
+  },
+  "forgets-the-dirt": {
+   "means": "Your child may not have seen the stump or a hand carry gray.",
+   "next": "Press the used stump on clean paper and look together."
+  }
+ },
+ "tasks": {
+  "soft-change-or-sharp-edge": {
+   "title": "Soft change or sharp edge?",
+   "about": "This checks whether your child can tell where a drawing needs a soft change and where a sharp edge."
+  },
+  "what-went-wrong-here": {
+   "title": "What went wrong?",
+   "about": "This checks whether your child can find out why a blend did not work."
+  },
+  "can-blending-make-it-dark": {
+   "title": "Can blending make dark?",
+   "materials": "One soft pencil (2B or softer, though a school pencil works, only paler), paper taped down over newspaper, {b} and scrap paper.",
+   "setup": "Your child draws three patches as big as a stamp: one thin and pale, one middle, one as dark as it goes. Beside each stays a white patch of the same size.",
+   "say": "Say, \"Soon you will rub each one twenty times with {b}. Which will be darkest after that? Can the pale one catch up?\" Your child bets, then rubs with the same light hand and compares. Then say, \"Now rub the white patch beside the dark one with the used side. What happens? Where did that gray come from?\" Ask, \"So what must be on the paper before you blend?\"",
+   "watch": [
+    {
+     "see": "Says the pale one stays pale, only smoother.",
+     "means": "Your child sees that blending brings no gray.",
+     "next": "Ask, \"How could it become dark, then?\""
+    },
+    {
+     "see": "Finds the pale one a little darker than before.",
+     "means": "That is right too, because the white gaps have filled up.",
+     "next": "Ask, \"Is it as dark as the dark one?\""
+    },
+    {
+     "see": "Makes the paper rough.",
+     "means": "Your child is rubbing too hard or too long.",
+     "next": "Say, \"Light hand. Count to twenty and stop.\""
+    },
+    {
+     "see": "Draws with the gray on the blender.",
+     "means": "Your child has found a new tool.",
+     "next": "Ask, \"For which part of a picture would that be good?\""
+    }
+   ],
+   "safety": "Use pencil only, no charcoal and no powder. Do not blow the gray dust. Leave it until the tape is off, then tip it onto newspaper. Wipe the table with a damp cloth. Keep hands off the face, and wash them after. Hold pencils and pens point down when walking about. Use no fixative spray and no hairspray. Lay a clean sheet over the drawing instead. A cotton swab never goes into an ear."
+  },
+  "which-blender-for-which-place": {
+   "title": "Which blender where?",
+   "materials": "A soft pencil, paper taped down over newspaper, a folded paper towel, a piece of paper rolled tightly into a thin stick with tape around it, and scrap paper.",
+   "setup": "Your child draws {pic}, as big as a hand, and puts in light and dark with the pencil. No blending yet.",
+   "say": "Say, \"Two places need a soft change: {wide} and {small}. Which blender for which place, and why?\" Your child tries each on scrap paper, then blends from the light side toward the dark one, so no dark is dragged into the light. Then swap the blenders on another small sheet. Ask, \"What could each one do, and what not? Which strokes would you rather leave?\"",
+   "watch": [
+    {
+     "see": "Takes the towel for the wide place and the stick for the small one.",
+     "means": "Your child fits the tool to the size.",
+     "next": "Ask, \"And if you had only one of them?\""
+    },
+    {
+     "see": "Turns the stick to a clean end for the light part.",
+     "means": "Your child is thinking of the gray that travels.",
+     "next": "Ask, \"How did you know?\""
+    },
+    {
+     "see": "Smears all around the small place.",
+     "means": "The blender is too big for it.",
+     "next": "Lay a scrap of paper beside the place as a shield."
+    },
+    {
+     "see": "Wants to leave the strokes.",
+     "means": "That is a good choice as well.",
+     "next": "Ask, \"What do the strokes tell that a smooth gray does not?\""
+    }
+   ],
+   "safety": "Use pencil only, no charcoal and no powder. Do not blow the gray dust. Leave it until the tape is off, then tip it onto newspaper. Wipe the table with a damp cloth. Keep hands off the face, and wash them after. Hold pencils and pens point down when walking about. Use no fixative spray and no hairspray. Lay a clean sheet over the drawing instead."
+  },
+  "smooth-here-sharp-there": {
+   "title": "Smooth here, sharp there",
+   "materials": "{a} and {b}, a soft pencil, paper, an eraser, a paper towel or a rolled paper stick, a scrap of paper with a straight edge, and a flashlight or a cool LED lamp.",
+   "setup": "Light the things from one side and set them so that {cover}.",
+   "say": "Ask, \"Where does the gray change slowly? Where all at once? Point.\" Your child draws both with light, middle and dark, and blends only the slow places, with the straight scrap as a shield along a sharp edge. Look from three steps away and redraw a lost edge. Ask somebody, \"Which is round, which stands in front? How can you tell?\" Ask, \"What if you blended everything?\"",
+   "watch": [
+    {
+     "see": "Leaves the edge between the two things sharp.",
+     "means": "Your child separates the two kinds of place.",
+     "next": "Ask, \"Which edge of yours is the sharpest? Why that one?\""
+    },
+    {
+     "see": "Blends across the edge.",
+     "means": "The hand may have been faster than the plan.",
+     "next": "Draw the edge again, then use the shield."
+    },
+    {
+     "see": "Lets one edge vanish on purpose, on the dark side.",
+     "means": "Artists do that as well.",
+     "next": "Ask, \"Can one still tell what it is?\""
+    },
+    {
+     "see": "Wants it all smooth.",
+     "means": "Your child likes the look.",
+     "next": "Say, \"Fine. Now make a second one with one sharp edge. What is different?\""
+    }
+   ],
+   "safety": "Use a flashlight or a cool LED lamp, and never shine it into eyes. Keep the cord where nobody trips. No candles. Clear the floor in a dim room. Use pencil only, no charcoal and no powder. Do not blow the gray dust. Tip it onto newspaper, and if the sheet is taped, only when the tape is off. Wipe the table with a damp cloth. Keep hands off the face, and wash them after. Hold pencils and pens point down when walking about. Small pieces (eraser) are a choking risk for a child under 3 or one who mouths things. Use no fixative spray and no hairspray. Lay a clean sheet over the drawing instead.",
+   "values": {
+    "a paper tube, standing up": "an upright paper tube"
+   }
+  }
+ },
+ "lines": {
+  "edge": "You draw this in gray. What does the place need? Tap one. Then tap the check mark.",
+  "edge.soft": "The gray changes little by little here, so a blend fits.",
+  "edge.sharp": "Here one thing or one side stops and another begins, so the change is sudden.",
+  "fix.pale": "What is missing?",
+  "fix.pale.why": "Blending only moves the gray that is there. Put more on with the pencil, then blend again.",
+  "fix.white": "Where did that gray come from?",
+  "fix.white.why": "The stump picks up gray and carries it along. Take a clean end for light places.",
+  "fix.fog": "What would help most?",
+  "fix.fog.why": "The blend took the edges away. The pencil can bring back the ones you need.",
+  "fix.light": "What do you do with it while you blend?",
+  "fix.light.why": "White paper is the lightest light you have. Gray that is rubbed in does not always come out again.",
+  "fix.fuzzy": "What should you do now?",
+  "fix.fuzzy.why": "The top of the paper is worn. It does not become smooth again.",
+  "fix.order": "What comes last?",
+  "fix.order.why": "First the grays with the pencil, then the blend. At the end the pencil can make a few places dark and sharp again.",
+  "fix.fur": "What happens if you blend them all?",
+  "fix.fur.why": "Blending wipes the strokes together. Sometimes the strokes are just what you want.",
+  "fix.dark": "Which one is darker now?",
+  "fix.dark.why": "There was more gray on the left from the start. Blending spreads it, it does not add any.",
+  "fix.hand": "What helps next time?",
+  "fix.hand.why": "The hand rubs the gray along, just as a stump does. A sheet of paper under it keeps the drawing clean."
+ }
+}

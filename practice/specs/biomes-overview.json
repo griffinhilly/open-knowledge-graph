@@ -1,0 +1,522 @@
+{
+ "topic": "biomes-overview",
+ "understand": {
+  "what": "a biome is a kind of large region with its own climate, plants and animals; the same biome is found on several continents",
+  "why": "mostly warmth and water decide which plants can grow; the plants decide much of the rest",
+  "trees": "trees are missing where it is too dry or too cold",
+  "edges": "biomes blend into each other; a line on a map is a help for the eye",
+  "up": "going up a mountain is a little like going toward a pole: it gets colder",
+  "size": "a biome is far larger than the habitat of one animal",
+  "water": "lakes, rivers and the sea are biomes too"
+ },
+ "can": {
+  "climate": {
+   "claim": "recognize",
+   "does": "works out the biome from a short report on the weather of a whole year"
+  },
+  "line": {
+   "claim": "produce",
+   "does": "puts biomes in order along a trip"
+  },
+  "reason": {
+   "claim": "explain",
+   "does": "uses warmth and water to explain what grows"
+  },
+  "map": {
+   "claim": "transfer",
+   "does": "predicts where the biomes lie on a map, then checks"
+  },
+  "home": {
+   "claim": "transfer",
+   "does": "thinks through what would grow in the own place under another climate"
+  }
+ },
+ "errors": {
+  "does-not-know-it-yet": {
+   "looks": "picks a name that does not fit the clue",
+   "suggests": "may not know this one yet, or tapped too fast",
+   "next": "read the clue again | look the word up in the lesson together"
+  },
+  "forgets-the-warmth": {
+   "looks": "looks only at the rain",
+   "suggests": "may think that only water matters",
+   "next": "ask: how fast does a puddle dry on a hot day, and on a cold day?"
+  },
+  "mixes-up-biome-and-habitat": {
+   "looks": "names one small place",
+   "suggests": "may mix up a home for one animal and a whole region",
+   "next": "ask: would we find this on a map of the world?"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks a name that is close to the right one",
+   "suggests": "may mix up two names that belong together",
+   "next": "say both names and what is different about them | then play again"
+  },
+  "starts-at-the-end": {
+   "looks": "puts the steps in backward order",
+   "suggests": "may have read the question the other way round",
+   "next": "ask: which one is at the very start?"
+  },
+  "swaps-two-steps": {
+   "looks": "has one or two steps out of place",
+   "suggests": "may know the start and the end but not the middle",
+   "next": "ask: could this step happen if that one had not happened yet?"
+  },
+  "thinks-alike-means-related": {
+   "looks": "says look-alikes must be the same plant or have traveled",
+   "suggests": "may not think of the same climate",
+   "next": "ask: what is the same about the two places?"
+  },
+  "thinks-borders-are-sharp": {
+   "looks": "expects a sharp edge",
+   "suggests": "maps show lines and flat colors",
+   "next": "ask: where does a beach end and the land begin?"
+  },
+  "thinks-land-stays-bare": {
+   "looks": "says nothing grows without people",
+   "suggests": "may think that plants need gardeners",
+   "next": "ask: what comes up in a crack in the pavement?"
+  },
+  "thinks-lush-means-good-soil": {
+   "looks": "thinks rich forest means rich soil",
+   "suggests": "a fair guess, but wrong for most rainforest",
+   "next": "ask: where are the minerals: in the ground or in the plants?"
+  },
+  "thinks-somebody-planted-it": {
+   "looks": "says people planted the biome",
+   "suggests": "may think of parks and gardens",
+   "next": "ask: what grew here before anybody lived here?"
+  }
+ },
+ "lines": {
+  "year-report": "which biome fits this weather report?",
+  "year-report.why": "look for two things: how warm the summer and the winter are, and how much rain or snow comes, and when",
+  "trip-north": "a trip from the equator to the far north. you start in the wettest place. put these in order",
+  "trip-north.why": "near the equator it is warm and wet; then comes a belt with a dry season, then deserts; farther north it gets cooler, and at the end too cold for trees",
+  "trip-up": "a climb up a high mountain near the equator, from the foot to the top. put these in order",
+  "trip-up.why": "the higher you get, the colder it is, so the plants get lower and at last stop",
+  "trip-rain": "warm lands, from the driest to the wettest. put these in order",
+  "trip-rain.why": "all of these are warm; more rain means more and taller plants",
+  "why-biome.mountain": "why do the plants change on the way up?",
+  "why-biome.mountain.why": "higher up the air is colder; above some height it is too cold for trees",
+  "why-biome.edge": "what would you see if you walked across that line?",
+  "why-biome.edge.why": "one biome blends into the next, often over many miles",
+  "why-biome.soil": "how will the crops do after a few years?",
+  "why-biome.soil.why": "most of the minerals were in the living plants, not in the ground",
+  "why-biome.same-rain": "why the difference?",
+  "why-biome.same-rain.why": "in the heat much of the water dries up before roots can use it",
+  "why-biome.frog": "which part of this is the biome?",
+  "why-biome.frog.why": "the pond is the frog’s habitat; a biome is a kind of region as large as the forest belt, the taiga",
+  "why-biome.twins": "why do they look alike?",
+  "why-biome.twins.why": "they are not close kin; in both deserts plants with thick stems did well",
+  "why-biome.old-field": "what will most likely stand there?",
+  "why-biome.old-field.why": "the climate there is right for trees; seeds come with wind and animals",
+  "why-biome.tundra-july": "what does the land look like in July?",
+  "why-biome.tundra-july.why": "little rain falls, but the water has nowhere to go and dries up slowly",
+  "why-biome.two-coasts": "why in three places so far apart?",
+  "why-biome.two-coasts.why": "a biome shows up wherever warmth and rain are right for it"
+ },
+ "tasks": [
+  {
+   "id": "read-the-year",
+   "can": "climate",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "params": {
+    "ask": "year-report",
+    "pairs": [
+     {
+      "q": "Warm in every month, heavy rain all year.",
+      "a": "tropical rainforest",
+      "near": [
+       "savanna",
+       "temperate forest"
+      ]
+     },
+     {
+      "q": "No winter, no dry months, more than 80 inches of rain.",
+      "a": "tropical rainforest",
+      "near": [
+       "savanna",
+       "temperate forest"
+      ]
+     },
+     {
+      "q": "Very hot summer, mild winter, hardly ever rain.",
+      "a": "hot desert",
+      "near": [
+       "cold desert",
+       "savanna"
+      ]
+     },
+     {
+      "q": "Snow is unknown here, and a whole year may bring 4 inches of rain.",
+      "a": "hot desert",
+      "near": [
+       "cold desert",
+       "savanna"
+      ]
+     },
+     {
+      "q": "Icy winter, hot summer, hardly any rain or snow.",
+      "a": "cold desert",
+      "near": [
+       "hot desert",
+       "tundra"
+      ]
+     },
+     {
+      "q": "Summer days are hot, winter days stay below freezing, and all year it is dry.",
+      "a": "cold desert",
+      "near": [
+       "hot desert",
+       "tundra"
+      ]
+     },
+     {
+      "q": "Warm all year, half of the year wet, half dry.",
+      "a": "savanna",
+      "near": [
+       "tropical rainforest",
+       "hot desert"
+      ]
+     },
+     {
+      "q": "Never any frost. The rain comes in one long season, then stops for months.",
+      "a": "savanna",
+      "near": [
+       "tropical rainforest",
+       "hot desert"
+      ]
+     },
+     {
+      "q": "Cold winter, hot summer, enough rain for grass but not for a forest.",
+      "a": "prairie",
+      "near": [
+       "temperate forest",
+       "cold desert"
+      ]
+     },
+     {
+      "q": "Snow in January, heat in July, about 20 inches of rain, and strong wind.",
+      "a": "prairie",
+      "near": [
+       "temperate forest",
+       "cold desert"
+      ]
+     },
+     {
+      "q": "Cold winter, warm summer, plenty of rain in every season.",
+      "a": "temperate forest",
+      "near": [
+       "prairie",
+       "taiga"
+      ]
+     },
+     {
+      "q": "Four seasons, a long warm summer, about 40 inches of rain.",
+      "a": "temperate forest",
+      "near": [
+       "prairie",
+       "taiga"
+      ]
+     },
+     {
+      "q": "Long, icy winter; short, mild summer, just warm enough for trees.",
+      "a": "taiga",
+      "near": [
+       "tundra",
+       "temperate forest"
+      ]
+     },
+     {
+      "q": "Snow for half the year, then a few months warm enough for conifers.",
+      "a": "taiga",
+      "near": [
+       "tundra",
+       "temperate forest"
+      ]
+     },
+     {
+      "q": "Long, icy winter; a summer too short and cool for trees.",
+      "a": "tundra",
+      "near": [
+       "taiga",
+       "cold desert"
+      ]
+     },
+     {
+      "q": "Even in July it is cool, and deep down the ground stays frozen.",
+      "a": "tundra",
+      "near": [
+       "taiga",
+       "cold desert"
+      ]
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "three-trips",
+   "can": "line",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "trip-north",
+      "steps": [
+       "Rainforest, wet all year",
+       "Grassland with a long dry season",
+       "A hot, stony desert",
+       "Forest that drops its leaves in the fall",
+       "A wide belt of conifers",
+       "Low plants on frozen ground"
+      ]
+     },
+     {
+      "id": "trip-up",
+      "steps": [
+       "Hot grassland",
+       "Tall, wet forest",
+       "Bushes as high as your knee",
+       "Bare stones with a few small plants",
+       "Ice"
+      ]
+     },
+     {
+      "id": "trip-rain",
+      "steps": [
+       "Bare stones, a plant here and there",
+       "Short, dry grass",
+       "High grass with single trees",
+       "Forest that is bare in the dry season",
+       "Forest that is green all year"
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "why-here",
+   "can": "reason",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "why-biome",
+    "items": [
+     {
+      "id": "mountain",
+      "a": "It gets colder and colder.",
+      "no": {
+       "It never rains up there.": "forgets-the-warmth",
+       "Nobody planted trees up there.": "thinks-somebody-planted-it"
+      },
+      "show": "At the foot of a mountain near the equator there is rainforest. Near the top there are no trees."
+     },
+     {
+      "id": "edge",
+      "a": "Fewer and fewer trees",
+      "no": {
+       "A sharp edge, like a wall": "thinks-borders-are-sharp",
+       "A bare strip between the two": "thinks-borders-are-sharp"
+      },
+      "show": "On a map, a green forest ends at a line. A yellow grassland begins."
+     },
+     {
+      "id": "soil",
+      "a": "Badly, the soil is soon poor.",
+      "no": {
+       "As well as the giant trees did": "thinks-lush-means-good-soil",
+       "Better every year, with no help": "thinks-lush-means-good-soil"
+      },
+      "show": "In a rainforest, dead leaves rot within weeks, and roots take up the minerals at once. A piece is cut and burned to make a field."
+     },
+     {
+      "id": "same-rain",
+      "a": "Heat dries the ground faster.",
+      "no": {
+       "Grass is stronger than trees.": "forgets-the-warmth",
+       "Forests are only planted in cool lands.": "thinks-somebody-planted-it"
+      },
+      "show": "Two places each get 20 inches of rain and snow a year. The cool one has a forest. The hot one has only grass and a few bushes."
+     },
+     {
+      "id": "frog",
+      "a": "The whole wide forest",
+      "no": {
+       "The pond where the frog lives": "mixes-up-biome-and-habitat",
+       "The plants at the edge of the pond": "mixes-up-biome-and-habitat"
+      },
+      "show": "A frog lives in a small pond. Around it, dark conifer forest goes on for a thousand miles."
+     },
+     {
+      "id": "twins",
+      "a": "Both live in dry places.",
+      "no": {
+       "They are the same plant.": "thinks-alike-means-related",
+       "The cactuses crossed the sea.": "thinks-alike-means-related"
+      },
+      "show": "Cactuses grow wild in American deserts. In Africa other plants, called spurges, look much the same: thick green stems with thorns."
+     },
+     {
+      "id": "old-field",
+      "a": "A forest",
+      "no": {
+       "Bare ground": "thinks-land-stays-bare",
+       "The same corn as before": "thinks-somebody-planted-it"
+      },
+      "show": "In a land of temperate forest, a farm field is left alone for a hundred years."
+     },
+     {
+      "id": "tundra-july",
+      "a": "Wet, with many small ponds",
+      "no": {
+       "Dry and dusty, since little rain falls": "forgets-the-warmth",
+       "All ice, as in winter": "does-not-know-it-yet"
+      },
+      "show": "In the tundra only the top of the ground thaws in summer. Below it stays frozen, so water cannot sink in."
+     },
+     {
+      "id": "two-coasts",
+      "a": "The climate there is alike.",
+      "no": {
+       "Settlers planted all three.": "thinks-somebody-planted-it",
+       "One forest was cut into three by a map maker.": "thinks-alike-means-related"
+      },
+      "show": "Leafy forests with four seasons grow in the eastern United States, in Europe and in China."
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "guess-the-map",
+   "can": "map",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "land": "Africa",
+      "ans": "rainforest around the equator; savanna in a wide belt around that; deserts in the north and the southwest",
+      "tip": "the equator runs through the middle"
+     },
+     {
+      "land": "South America",
+      "ans": "rainforest in the north; savanna south and east of it; a very dry desert along part of the west coast; grassland in the south",
+      "tip": "the equator runs through the north; high mountains stand along the west"
+     },
+     {
+      "land": "North America",
+      "ans": "tundra in the far north; taiga below it; prairie in the middle; temperate forest in the east; deserts in the southwest",
+      "tip": "the wind brings little rain to the lands behind the western mountains"
+     }
+    ]
+   },
+   "materials": "paper and pencil | an atlas or an online map of the biomes, kept shut until the end",
+   "setup": "draw the rough shape of {land} together | say: {tip}",
+   "ask": "ask: where do you expect the wettest forest? where a desert? where is it too cold for trees? draw it and say why | then open the map and compare | what the map shows, roughly: {ans} | ask: what surprised you? what could be the reason? | ask: where on the map would the colors really run into each other?",
+   "watch": [
+    {
+     "see": "uses the equator, the poles or the mountains as a reason",
+     "means": "may see that climate decides",
+     "next": "ask: find the same biome on another continent. what is alike about the two places?"
+    },
+    {
+     "see": "puts deserts right on the equator, since it is hot there",
+     "means": "very common: hot is taken for dry",
+     "next": "say: at the equator warm, wet air rises and rains out; the great deserts lie north and south of it"
+    },
+    {
+     "see": "puts one biome on the whole continent",
+     "means": "may think that a continent is one kind of place",
+     "next": "ask: is it the same in the far north and in the far south?"
+    },
+    {
+     "see": "two maps show different borders or names",
+     "means": "true: map makers divide in their own ways",
+     "next": "ask: which parts do all the maps agree on?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "what-would-grow-here",
+   "can": "home",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "chg": "half as much rain as now",
+      "eg": "fewer and smaller trees, more grass; where it is dry already, bare ground"
+     },
+     {
+      "chg": "every winter icy for six months",
+      "eg": "plants that stand frost, such as conifers; palms and other tender plants die"
+     },
+     {
+      "chg": "warm all year, with heavy rain in every month",
+      "eg": "tall evergreen forest with climbing plants; plants that need a cold winter do badly"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "look out of the window, or think of the nearest park",
+   "ask": "ask: what are winter and summer like here? is it wet or dry? | ask: if nobody mowed, planted or built for a hundred years, what would grow here? which biome is that? | check it in an atlas or on a biome map | now change one thing: {chg} | ask: what would still grow? what would go? who eats those plants, and what about them? | likely: {eg} | ask: how sure are you? what would you want to know?",
+   "watch": [
+    {
+     "see": "starts with the plants, then goes on to the animals",
+     "means": "may see that the climate works through the plants",
+     "next": "ask: and who eats those animals?"
+    },
+    {
+     "see": "says the animals would just change",
+     "means": "may think that animals can change their bodies",
+     "next": "ask: what can one animal do in its own life? move away, eat something else, or die"
+    },
+    {
+     "see": "says nothing would grow without gardeners",
+     "means": "may know only planted places",
+     "next": "ask: who plants the weeds in a crack in the pavement?"
+    },
+    {
+     "see": "worries that the climate is changing",
+     "means": "true: it is, and many people work on it",
+     "next": "say: yes, it changes, and people are working on that; what have you heard?"
+    }
+   ],
+   "safety": "closed window, no climbing on the sill"
+  }
+ ],
+ "left_out": {
+  "which habitat fits which short description": "covered by what-is-a-habitat",
+  "forest and desert in detail": "covered by forest-and-desert-habitats",
+  "numbers of tree species": "sources differ widely"
+ },
+ "sources": [
+  "https://ucmp.berkeley.edu/exhibits/biomes/tundra.php",
+  "https://ucmp.berkeley.edu/exhibits/biomes/forests.php",
+  "https://ucmp.berkeley.edu/exhibits/biomes/grasslands.php"
+ ]
+}

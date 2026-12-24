@@ -1,0 +1,576 @@
+{
+ "topic": "natural-selection-basics",
+ "understand": {
+  "three": "it takes three things: the living things of a group differ, the difference is passed on, and it changes how many young they leave",
+  "group": "the group changes over generations; no single animal changes",
+  "fit": "fit here means leaving young that live, not being strong",
+  "now": "what helps depends on the place and the time; when the place changes, another form can win",
+  "luck": "if it is pure luck who lives, that is not natural selection",
+  "nobody": "nobody chooses or plans it, neither the animal nor nature"
+ },
+ "can": {
+  "missing": {
+   "claim": "explain",
+   "does": "finds which of the three things is missing"
+  },
+  "outcome": {
+   "claim": "explain",
+   "does": "predicts what happens to the group, and says why"
+  },
+  "chain": {
+   "claim": "produce",
+   "does": "puts the steps of one case in order"
+  },
+  "count": {
+   "claim": "transfer",
+   "does": "works out the numbers over several generations"
+  },
+  "design": {
+   "claim": "transfer",
+   "does": "makes up a case with all three things, then takes one away"
+  }
+ },
+ "errors": {
+  "forgets-to-count-the-young": {
+   "looks": "does not see that all leave the same number of young",
+   "suggests": "may think any difference is enough",
+   "next": "ask: who has more young: these or those?"
+  },
+  "mixes-up-who-chooses": {
+   "looks": "does not see who does the choosing",
+   "suggests": "may not know that people breed animals",
+   "next": "ask: who decided which sheep have lambs?"
+  },
+  "overlooks-that-all-are-alike": {
+   "looks": "does not see that all are alike",
+   "suggests": "may look only at the danger",
+   "next": "ask: is there anything to choose between?"
+  },
+  "starts-at-the-end": {
+   "looks": "puts the steps in backward order",
+   "suggests": "may have read the question the other way round",
+   "next": "ask: which one is at the very start?"
+  },
+  "swaps-two-steps": {
+   "looks": "has one or two steps out of place",
+   "suggests": "may know the start and the end but not the middle",
+   "next": "ask: could this step happen if that one had not happened yet?"
+  },
+  "takes-fit-for-strong": {
+   "looks": "takes the strongest or oldest one for the fittest",
+   "suggests": "the everyday word fit means sporty and healthy",
+   "next": "ask: whose features will be found in the next generation?"
+  },
+  "takes-luck-for-selection": {
+   "looks": "calls pure luck natural selection",
+   "suggests": "may think that whoever is left must be better",
+   "next": "ask: did the difference have anything to do with who lived?"
+  },
+  "thinks-animals-change-on-purpose": {
+   "looks": "says they learned, tried or wanted to",
+   "suggests": "the most common idea about evolution, in people of all ages",
+   "next": "ask: did one of them change, or are there more of one sort now?"
+  },
+  "thinks-everything-is-passed-on": {
+   "looks": "thinks a scar, a skill or a dye is passed on",
+   "suggests": "may not separate what happened to the body from what is inherited",
+   "next": "ask: would its young be born that way?"
+  },
+  "thinks-nothing-changes": {
+   "looks": "says the group stays as it was",
+   "suggests": "may not think on over many generations",
+   "next": "ask: who are the parents of the next ones?"
+  },
+  "thinks-one-animal-evolves": {
+   "looks": "says a single animal evolves",
+   "suggests": "films and games use the word like that",
+   "next": "say: one animal grows and learns; a group evolves"
+  }
+ },
+ "lines": {
+  "three-things": "natural selection needs three things. which one is missing here?",
+  "three-things.alike": "when all are alike, there is nothing that could become more or less common",
+  "three-things.body": "it happened to one body in its life, or was learned; the young are not born with it",
+  "three-things.equal": "they differ, but the difference does not change how many young there are",
+  "group-later.sand": "what will you find after many generations?",
+  "group-later.sand.why": "on pale sand the brown ones are now easier to see, so the pale ones leave more young",
+  "group-later.germs": "why does the medicine work badly later?",
+  "group-later.germs.why": "the few that could withstand it were there already, and passed that on",
+  "group-later.fittest": "which one is fitter, as a biologist uses the word?",
+  "group-later.fittest.why": "fit means here: leaving young that live",
+  "group-later.one-rabbit": "does this rabbit evolve?",
+  "group-later.one-rabbit.why": "evolving means that a group has other inherited features after generations",
+  "group-later.island": "what may you find after thousands of years?",
+  "group-later.island.why": "where nobody hunts them, small wings are no harm and save food, so those birds raised more chicks",
+  "group-later.drought": "what are the beaks of the next chicks like?",
+  "group-later.drought.why": "most of the parents that were left had thick beaks, and beak size is passed on",
+  "group-later.storm": "was that natural selection?",
+  "group-later.storm.why": "stripes or no stripes made no difference to who was washed away",
+  "group-later.farmer": "who chose here?",
+  "group-later.farmer.why": "the group changed in the same way, but here a person did the choosing; in natural selection nobody does",
+  "group-later.warmer": "is long fur still the best?",
+  "group-later.warmer.why": "there is no form that is best everywhere and for ever",
+  "chain-mice": "mice on pale sand, over many years. put these in order",
+  "chain-mice.why": "the difference is there first; then hunters catch more of one kind; the others leave more young, and the group changes",
+  "chain-finches": "finches in a dry year. put these in order",
+  "chain-finches.why": "the beaks differed before the drought; the drought did not make them",
+  "chain-germs": "germs and a medicine. put these in order",
+  "chain-germs.why": "the few that can withstand it were there before; the medicine only takes away the others"
+ },
+ "tasks": [
+  {
+   "id": "which-of-the-three-is-missing",
+   "can": "missing",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "three-things",
+    "groups": {
+     "alike": "They do not differ.",
+     "body": "It is not passed on.",
+     "equal": "All leave as many young."
+    },
+    "items": [
+     {
+      "t": "Every snail in the pond has the same brown shell.",
+      "g": "alike",
+      "e": {
+       "body": "overlooks-that-all-are-alike",
+       "equal": "overlooks-that-all-are-alike"
+      }
+     },
+     {
+      "t": "A field holds exact copies of one single banana plant.",
+      "g": "alike",
+      "e": {
+       "body": "overlooks-that-all-are-alike",
+       "equal": "overlooks-that-all-are-alike"
+      }
+     },
+     {
+      "t": "The mice in the barn all have gray fur, and always had.",
+      "g": "alike",
+      "e": {
+       "body": "overlooks-that-all-are-alike",
+       "equal": "overlooks-that-all-are-alike"
+      }
+     },
+     {
+      "t": "There are no pale beetles here, only black ones.",
+      "g": "alike",
+      "e": {
+       "body": "overlooks-that-all-are-alike",
+       "equal": "overlooks-that-all-are-alike"
+      }
+     },
+     {
+      "t": "Each fish in the cave is blind, and so were its parents.",
+      "g": "alike",
+      "e": {
+       "body": "overlooks-that-all-are-alike",
+       "equal": "overlooks-that-all-are-alike"
+      }
+     },
+     {
+      "t": "You cannot find two different flowers in this meadow: all are red.",
+      "g": "alike",
+      "e": {
+       "body": "overlooks-that-all-are-alike",
+       "equal": "overlooks-that-all-are-alike"
+      }
+     },
+     {
+      "t": "All the lizards on the rock can run at just one speed.",
+      "g": "alike",
+      "e": {
+       "body": "overlooks-that-all-are-alike",
+       "equal": "overlooks-that-all-are-alike"
+      }
+     },
+     {
+      "t": "Some mice turned red when paint was spilled on them.",
+      "g": "body",
+      "e": {
+       "alike": "thinks-everything-is-passed-on",
+       "equal": "thinks-everything-is-passed-on"
+      }
+     },
+     {
+      "t": "One crab in the bay lost a claw in a fight.",
+      "g": "body",
+      "e": {
+       "alike": "thinks-everything-is-passed-on",
+       "equal": "thinks-everything-is-passed-on"
+      }
+     },
+     {
+      "t": "A dog has learned to open the door to the food.",
+      "g": "body",
+      "e": {
+       "alike": "thinks-everything-is-passed-on",
+       "equal": "thinks-everything-is-passed-on"
+      }
+     },
+     {
+      "t": "The wind on the hill has bent some of the trees.",
+      "g": "body",
+      "e": {
+       "alike": "thinks-everything-is-passed-on",
+       "equal": "thinks-everything-is-passed-on"
+      }
+     },
+     {
+      "t": "A few lizards lost their tails to a cat.",
+      "g": "body",
+      "e": {
+       "alike": "thinks-everything-is-passed-on",
+       "equal": "thinks-everything-is-passed-on"
+      }
+     },
+     {
+      "t": "Some sheep have short wool, since they were sheared.",
+      "g": "body",
+      "e": {
+       "alike": "thinks-everything-is-passed-on",
+       "equal": "thinks-everything-is-passed-on"
+      }
+     },
+     {
+      "t": "Some plants stayed small, because the soil is poor there.",
+      "g": "body",
+      "e": {
+       "alike": "thinks-everything-is-passed-on",
+       "equal": "thinks-everything-is-passed-on"
+      }
+     },
+     {
+      "t": "Some rabbits are born faster. Slow ones have families just as large.",
+      "g": "equal",
+      "e": {
+       "alike": "forgets-to-count-the-young",
+       "body": "forgets-to-count-the-young"
+      }
+     },
+     {
+      "t": "Some moths are born dark. Birds catch both sorts equally often.",
+      "g": "equal",
+      "e": {
+       "alike": "forgets-to-count-the-young",
+       "body": "forgets-to-count-the-young"
+      }
+     },
+     {
+      "t": "Some frogs are born with one more spot. It does nothing.",
+      "g": "equal",
+      "e": {
+       "alike": "forgets-to-count-the-young",
+       "body": "forgets-to-count-the-young"
+      }
+     },
+     {
+      "t": "Red stems run in some clover families. Cows eat both kinds equally often.",
+      "g": "equal",
+      "e": {
+       "alike": "forgets-to-count-the-young",
+       "body": "forgets-to-count-the-young"
+      }
+     },
+     {
+      "t": "Long tails run in one mouse family. It is no larger than the rest.",
+      "g": "equal",
+      "e": {
+       "alike": "forgets-to-count-the-young",
+       "body": "forgets-to-count-the-young"
+      }
+     },
+     {
+      "t": "Some beetles inherit a dent. It neither helps nor harms.",
+      "g": "equal",
+      "e": {
+       "alike": "forgets-to-count-the-young",
+       "body": "forgets-to-count-the-young"
+      }
+     },
+     {
+      "t": "Some ducks hatch with pale feet. Their nests are just as full.",
+      "g": "equal",
+      "e": {
+       "alike": "forgets-to-count-the-young",
+       "body": "forgets-to-count-the-young"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "what-becomes-of-the-group",
+   "can": "outcome",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "group-later",
+    "items": [
+     {
+      "id": "sand",
+      "a": "More pale mice",
+      "no": {
+       "Brown mice that turned pale": "thinks-animals-change-on-purpose",
+       "The same mix": "thinks-nothing-changes"
+      },
+      "show": "A brown field is slowly covered by pale sand. Some mice there are brown, some pale. Hawks catch the mice that they see best."
+     },
+     {
+      "id": "germs",
+      "a": "Most germs now come from those few.",
+      "no": {
+       "They learned to fight it.": "thinks-animals-change-on-purpose",
+       "Each germ grew a thick skin when it needed one.": "thinks-animals-change-on-purpose"
+      },
+      "show": "A medicine kills nearly all the germs. A few can withstand it, by chance. These few multiply."
+     },
+     {
+      "id": "fittest",
+      "a": "The small one",
+      "no": {
+       "The strong one": "takes-fit-for-strong",
+       "The one that lives longest": "takes-fit-for-strong"
+      },
+      "show": "One bird is big and strong and lives long, but raises no chicks. A small one raises twelve."
+     },
+     {
+      "id": "one-rabbit",
+      "a": "No, only a group of rabbits can.",
+      "no": {
+       "Yes, a little every winter": "thinks-one-animal-evolves",
+       "Yes, if it tries hard enough to get used to it": "thinks-animals-change-on-purpose"
+      },
+      "show": "A rabbit lives through five cold winters."
+     },
+     {
+      "id": "island",
+      "a": "Birds that cannot fly",
+      "no": {
+       "Birds that forgot how to fly": "thinks-animals-change-on-purpose",
+       "Just the same birds as at the start": "thinks-nothing-changes"
+      },
+      "show": "Birds land on an island without hunters. Flying takes much food. Some birds are born with smaller wings and need less."
+     },
+     {
+      "id": "drought",
+      "a": "Thicker on average",
+      "no": {
+       "As thick as before": "thinks-nothing-changes",
+       "Thick from all the cracking": "thinks-everything-is-passed-on"
+      },
+      "show": "A drought leaves only big, hard seeds. Finches with thick beaks can crack them. Many others starve."
+     },
+     {
+      "id": "storm",
+      "a": "No, it was luck.",
+      "no": {
+       "Yes, since the best ones are left.": "takes-luck-for-selection",
+       "Yes, many died.": "takes-luck-for-selection"
+      },
+      "show": "Some snails are striped, some plain. A big wave washes away half of them, whichever kind they are."
+     },
+     {
+      "id": "farmer",
+      "a": "The farmer",
+      "no": {
+       "The sheep, who wanted thick wool": "thinks-animals-change-on-purpose",
+       "Nobody, the wool just grew": "mixes-up-who-chooses"
+      },
+      "show": "A farmer lets only the sheep with the thickest wool have lambs. After many years all the sheep have thick wool."
+     },
+     {
+      "id": "warmer",
+      "a": "No, short fur may do better now.",
+      "no": {
+       "Yes, the best stays the best.": "takes-fit-for-strong",
+       "Yes, and every fox sheds it for good when it wants to.": "thinks-animals-change-on-purpose"
+      },
+      "show": "In a cold land most foxes have long, thick fur. Then the land gets warm and stays warm."
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "step-by-step",
+   "can": "chain",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "chain-mice",
+      "steps": [
+       "Some mice in the group are pale, some dark.",
+       "Owls find the dark ones more easily.",
+       "More of the pale ones live to have young.",
+       "The young have the fur of their parents.",
+       "Most mice in the group are pale."
+      ]
+     },
+     {
+      "id": "chain-finches",
+      "steps": [
+       "Some finches are born with thicker beaks.",
+       "No rain falls, and only hard seeds are left.",
+       "Many birds with thin beaks starve.",
+       "Birds with thick beaks raise the next chicks.",
+       "The new flock has thicker beaks on average."
+      ]
+     },
+     {
+      "id": "chain-germs",
+      "steps": [
+       "A few of the germs can withstand the medicine, by chance.",
+       "The medicine kills most of the germs.",
+       "Only the tough ones multiply.",
+       "Nearly all the germs can withstand it.",
+       "Doctors need another medicine."
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "four-rounds-with-a-pencil",
+   "can": "count",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "rule": "half of the dark ones are caught, none of the pale ones",
+      "res": "pale: 20, 40, 80, 160; dark: 10, 10, 10, 10",
+      "mean": "the dark ones did not die out and none changed; but of 170 only 10 are dark",
+      "next": "what part of the mice was dark at the start, and what part is dark now?",
+      "eg": "half at the start; 10 of 170 now, less than a tenth"
+     },
+     {
+      "rule": "half of the dark ones and half of the pale ones are caught",
+      "res": "pale: 10, 10, 10, 10; dark: 10, 10, 10, 10",
+      "mean": "many were caught, and still the group did not change: color made no difference",
+      "next": "is this natural selection?",
+      "eg": "no, both kinds leave as many young"
+     },
+     {
+      "rule": "in rounds one and two, half of the dark ones are caught; then dark leaves cover the sand, and in rounds three and four half of the pale ones are caught",
+      "res": "pale: 20, 40, 40, 40; dark: 10, 10, 20, 40",
+      "mean": "when the ground changed, the dark ones caught up",
+      "next": "which color is the best one?",
+      "eg": "neither: it depends on the ground"
+     }
+    ]
+   },
+   "materials": "paper and pencil | a calculator, if you like",
+   "setup": "make a table with two columns, pale and dark | start with 10 mice of each | rule for this field: {rule} | after that each mouse that is left has one young of its own color, so each number doubles",
+   "ask": "ask first: what do you expect after four rounds? | work out four rounds: first take away, then double | answer: {res} | ask: what happened to the group? did any mouse change its color? | answer: {mean} | then ask: {next} | {eg}",
+   "watch": [
+    {
+     "see": "doubles first and takes away then",
+     "means": "a slip in the order; the pattern stays the same",
+     "next": "say: the hunt comes first, and only those that are left have young"
+    },
+    {
+     "see": "says the mice turned pale",
+     "means": "may think of one mouse, not of the group",
+     "next": "point to the table: ask which mouse turned pale"
+    },
+    {
+     "see": "says real mice have more than one young",
+     "means": "true: the numbers are made small to be easy",
+     "next": "ask: what would change with four young each?"
+    },
+    {
+     "see": "sees that the group changed though no mouse did",
+     "means": "may have the main idea",
+     "next": "ask: what must be true about color, so that this works? | it is passed on"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "make-a-case-break-a-case",
+   "can": "design",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "brk": "make them all alike",
+      "ans": "nothing can change any more: there is only one kind",
+      "re": "now and then a new kind turns up by chance, when DNA is copied with a small slip"
+     },
+     {
+      "brk": "say the difference is only dirt on the fur, and not passed on",
+      "ans": "some may live longer, but their young are born like all the others",
+      "re": "it must be something they are born with"
+     },
+     {
+      "brk": "take the danger away, so that all have as many young",
+      "ans": "both kinds go on; there may be small changes by luck",
+      "re": "one kind must leave more young again"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "your child makes up an animal and a place | two kinds of this animal are born there; draw both",
+   "ask": "ask: how do they differ? do their young get it from them? why does one kind leave more young here? | then ask: what will the group look like after a hundred generations? | now change one thing: {brk} | ask: what happens now? | answer: {ans} | ask: what would we have to put back? | {re}",
+   "watch": [
+    {
+     "see": "tells it with parents and young",
+     "means": "may have the chain",
+     "next": "ask: what if the place changed after fifty generations?"
+    },
+    {
+     "see": "lets the animals decide to change",
+     "means": "the usual way of telling stories",
+     "next": "say: in this game no animal may know anything; tell it again"
+    },
+    {
+     "see": "lets one kind win because it is stronger",
+     "means": "may take fit for strong",
+     "next": "ask: and does it have more young for that?"
+    },
+    {
+     "see": "makes up a wild animal that could never live",
+     "means": "fine: the rules count here",
+     "next": "ask only: do they differ, is it passed on, who leaves more young?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "picking paper scraps as a hunter": "covered by adaptation-basics",
+  "groups of people": "no examples with people",
+  "how DNA changes": "comes later"
+ },
+ "sources": [
+  "https://evolution.berkeley.edu/evolution-101/mechanisms-the-processes-of-evolution/natural-selection/",
+  "https://evolution.berkeley.edu/misconceptions-about-natural-selection-and-adaptation/the-straight-story (summary only)",
+  "https://www.bu.edu/cdl/files/2013/11/Kelemen_et_al_NatSelectionStory.pdf (summary only)"
+ ]
+}

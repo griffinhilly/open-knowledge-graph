@@ -1,0 +1,612 @@
+{
+ "topic": "grid-transfer-method",
+ "understand": {
+  "how": "draw a net of equal squares over the picture and a net with just as many squares on the new sheet; copy square by square",
+  "ask": "in each square ask one small question: where does the line come in, and where does it go out?",
+  "size": "bigger squares make a bigger copy, smaller ones a smaller copy; the number of squares stays the same",
+  "shape": "the new boxes must be squares too; if they are wider than high, the picture is stretched",
+  "use": "it is an old way to enlarge a drawing, and a help for the eye; it does not say what to draw, and drawing without it is another skill"
+ },
+ "can": {
+  "size": {
+   "claim": "recognize",
+   "does": "tells from the squares what the copy will be like"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "plans a grid and finds what went wrong"
+  },
+  "copy": {
+   "claim": "produce",
+   "does": "enlarges a drawing with a grid"
+  },
+  "team": {
+   "claim": "transfer",
+   "does": "copies single squares without knowing the picture"
+  },
+  "fade": {
+   "claim": "transfer",
+   "does": "draws with fewer and fewer lines"
+  }
+ },
+ "errors": {
+  "mixes-bigger-and-smaller": {
+   "looks": "mixes up a bigger and a smaller copy",
+   "suggests": "may have read old and new the wrong way round",
+   "next": "ask: which net goes on the new sheet?"
+  },
+  "overlooks-the-stretch": {
+   "looks": "does not see that the box is no square",
+   "suggests": "may compare one side only",
+   "next": "ask: is the new box as wide as it is high?"
+  },
+  "sees-a-change-that-is-not-there": {
+   "looks": "sees a change where there is none",
+   "suggests": "may expect one",
+   "next": "compare the numbers once more, one by one"
+  },
+  "changes-the-number": {
+   "looks": "wants more squares for a bigger copy",
+   "suggests": "may think that big means many",
+   "next": "draw two by two squares small and large: count them"
+  },
+  "loses-the-square": {
+   "looks": "copies into the wrong square",
+   "suggests": "has lost the place",
+   "next": "write letters across the top and numbers down the side on both sheets"
+  },
+  "adds-instead-of-times": {
+   "looks": "adds the same amount to each side",
+   "suggests": "may not yet multiply lengths",
+   "next": "ask: how many old squares fit side by side? each one gets bigger"
+  },
+  "trusts-the-net-alone": {
+   "looks": "thinks that the net does the looking",
+   "suggests": "it does help a lot",
+   "next": "ask: what must you still look at inside the square?"
+  },
+  "misses-the-change": {
+   "looks": "says that the size stays, though the squares differ",
+   "suggests": "may have counted the boxes and not looked at their size",
+   "next": "ask: which square is bigger, the old one or the new one?"
+  }
+ },
+ "lines": {
+  "size": "both nets have the same number of boxes. what will the copy be like?",
+  "size.big": "the new boxes are squares and bigger, so all grows alike",
+  "size.small": "the new boxes are squares and smaller, so all shrinks alike",
+  "size.same": "old and new squares are equal, so the copy is as big as the first picture",
+  "size.odd": "the new boxes are not squares, so the picture gets too wide or too tall",
+  "net.poster": "how big are the new squares?",
+  "net.poster.why": "four squares side by side must fill 12 inches | 12 divided by 4 is 3",
+  "net.count": "how many squares does the new net have?",
+  "net.count.why": "4 times 5 is 20, and the number stays | each square is bigger instead",
+  "net.high": "how high is the copy?",
+  "net.high.why": "seven squares lie one above the other | 7 times 2 is 14",
+  "net.inout": "where do you begin in the new B2?",
+  "net.inout.why": "the line enters at the same place in both squares | then let it run to the top right corner",
+  "net.tail": "what most likely happened?",
+  "net.tail.why": "it is easy to lose your place | letters across the top and numbers down the side prevent it",
+  "net.fat": "what do you check?",
+  "net.fat.why": "boxes that are wider than high stretch everything | measure both sides of one box",
+  "net.empty": "what do you do in the new one?",
+  "net.empty.why": "an empty square tells you where nothing is | that helps as much as a line",
+  "net.curve": "what could you do?",
+  "net.curve.why": "smaller squares make smaller questions. The other squares can stay as they are.",
+  "net.light": "what would you do next time?",
+  "net.light.why": "light lines come off with an eraser | hard pressing leaves dents"
+ },
+ "tasks": [
+  {
+   "id": "what-will-the-copy-be-like",
+   "can": "size",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "ask": "size",
+    "groups": {
+     "big": "Bigger, same shape",
+     "small": "Smaller, same shape",
+     "same": "Same size",
+     "odd": "Stretched"
+    },
+    "items": [
+     {
+      "t": "Old squares: 1 inch wide and high. New boxes: 3 inches wide, 3 inches high.",
+      "g": "big",
+      "e": {
+       "small": "mixes-bigger-and-smaller",
+       "same": "misses-the-change",
+       "odd": "sees-a-change-that-is-not-there"
+      }
+     },
+     {
+      "t": "Old squares: 2 inches wide and high. New boxes: 6 inches wide, 6 inches high.",
+      "g": "big",
+      "e": {
+       "small": "mixes-bigger-and-smaller",
+       "same": "misses-the-change",
+       "odd": "sees-a-change-that-is-not-there"
+      }
+     },
+     {
+      "t": "Old squares: 1 inch wide and high. New boxes: 2 inches wide, 2 inches high.",
+      "g": "big",
+      "e": {
+       "small": "mixes-bigger-and-smaller",
+       "same": "misses-the-change",
+       "odd": "sees-a-change-that-is-not-there"
+      }
+     },
+     {
+      "t": "Old squares: 3 inches wide and high. New boxes: 6 inches wide, 6 inches high.",
+      "g": "big",
+      "e": {
+       "small": "mixes-bigger-and-smaller",
+       "same": "misses-the-change",
+       "odd": "sees-a-change-that-is-not-there"
+      }
+     },
+     {
+      "t": "Old squares: 2 inches wide and high. New boxes: 5 inches wide, 5 inches high.",
+      "g": "big",
+      "e": {
+       "small": "mixes-bigger-and-smaller",
+       "same": "misses-the-change",
+       "odd": "sees-a-change-that-is-not-there"
+      }
+     },
+     {
+      "t": "Old squares: 4 inches wide and high. New boxes: 8 inches wide, 8 inches high.",
+      "g": "big",
+      "e": {
+       "small": "mixes-bigger-and-smaller",
+       "same": "misses-the-change",
+       "odd": "sees-a-change-that-is-not-there"
+      }
+     },
+     {
+      "t": "Old squares: 2 inches wide and high. New boxes: 1 inch wide, 1 inch high.",
+      "g": "small",
+      "e": {
+       "big": "mixes-bigger-and-smaller",
+       "same": "misses-the-change",
+       "odd": "sees-a-change-that-is-not-there"
+      }
+     },
+     {
+      "t": "Old squares: 6 inches wide and high. New boxes: 2 inches wide, 2 inches high.",
+      "g": "small",
+      "e": {
+       "big": "mixes-bigger-and-smaller",
+       "same": "misses-the-change",
+       "odd": "sees-a-change-that-is-not-there"
+      }
+     },
+     {
+      "t": "Old squares: 4 inches wide and high. New boxes: 2 inches wide, 2 inches high.",
+      "g": "small",
+      "e": {
+       "big": "mixes-bigger-and-smaller",
+       "same": "misses-the-change",
+       "odd": "sees-a-change-that-is-not-there"
+      }
+     },
+     {
+      "t": "Old squares: 5 inches wide and high. New boxes: 1 inch wide, 1 inch high.",
+      "g": "small",
+      "e": {
+       "big": "mixes-bigger-and-smaller",
+       "same": "misses-the-change",
+       "odd": "sees-a-change-that-is-not-there"
+      }
+     },
+     {
+      "t": "Old squares: 3 inches wide and high. New boxes: 1 inch wide, 1 inch high.",
+      "g": "small",
+      "e": {
+       "big": "mixes-bigger-and-smaller",
+       "same": "misses-the-change",
+       "odd": "sees-a-change-that-is-not-there"
+      }
+     },
+     {
+      "t": "Old squares: 8 inches wide and high. New boxes: 4 inches wide, 4 inches high.",
+      "g": "small",
+      "e": {
+       "big": "mixes-bigger-and-smaller",
+       "same": "misses-the-change",
+       "odd": "sees-a-change-that-is-not-there"
+      }
+     },
+     {
+      "t": "Old squares: 1 inch wide and high. New boxes: 1 inch wide, 1 inch high.",
+      "g": "same",
+      "e": {
+       "big": "sees-a-change-that-is-not-there",
+       "small": "sees-a-change-that-is-not-there",
+       "odd": "sees-a-change-that-is-not-there"
+      }
+     },
+     {
+      "t": "Old squares: 2 inches wide and high. New boxes: 2 inches wide, 2 inches high.",
+      "g": "same",
+      "e": {
+       "big": "sees-a-change-that-is-not-there",
+       "small": "sees-a-change-that-is-not-there",
+       "odd": "sees-a-change-that-is-not-there"
+      }
+     },
+     {
+      "t": "Old squares: 3 inches wide and high. New boxes: 3 inches wide, 3 inches high.",
+      "g": "same",
+      "e": {
+       "big": "sees-a-change-that-is-not-there",
+       "small": "sees-a-change-that-is-not-there",
+       "odd": "sees-a-change-that-is-not-there"
+      }
+     },
+     {
+      "t": "Old squares: 4 inches wide and high. New boxes: 4 inches wide, 4 inches high.",
+      "g": "same",
+      "e": {
+       "big": "sees-a-change-that-is-not-there",
+       "small": "sees-a-change-that-is-not-there",
+       "odd": "sees-a-change-that-is-not-there"
+      }
+     },
+     {
+      "t": "Old squares: 5 inches wide and high. New boxes: 5 inches wide, 5 inches high.",
+      "g": "same",
+      "e": {
+       "big": "sees-a-change-that-is-not-there",
+       "small": "sees-a-change-that-is-not-there",
+       "odd": "sees-a-change-that-is-not-there"
+      }
+     },
+     {
+      "t": "Old squares: 6 inches wide and high. New boxes: 6 inches wide, 6 inches high.",
+      "g": "same",
+      "e": {
+       "big": "sees-a-change-that-is-not-there",
+       "small": "sees-a-change-that-is-not-there",
+       "odd": "sees-a-change-that-is-not-there"
+      }
+     },
+     {
+      "t": "Old squares: 1 inch wide and high. New boxes: 1 inch wide, 2 inches high.",
+      "g": "odd",
+      "e": {
+       "big": "overlooks-the-stretch",
+       "small": "overlooks-the-stretch",
+       "same": "overlooks-the-stretch"
+      }
+     },
+     {
+      "t": "Old squares: 2 inches wide and high. New boxes: 4 inches wide, 3 inches high.",
+      "g": "odd",
+      "e": {
+       "big": "overlooks-the-stretch",
+       "small": "overlooks-the-stretch",
+       "same": "overlooks-the-stretch"
+      }
+     },
+     {
+      "t": "Old squares: 2 inches wide and high. New boxes: 2 inches wide, 4 inches high.",
+      "g": "odd",
+      "e": {
+       "big": "overlooks-the-stretch",
+       "small": "overlooks-the-stretch",
+       "same": "overlooks-the-stretch"
+      }
+     },
+     {
+      "t": "Old squares: 1 inch wide and high. New boxes: 3 inches wide, 2 inches high.",
+      "g": "odd",
+      "e": {
+       "big": "overlooks-the-stretch",
+       "small": "overlooks-the-stretch",
+       "same": "overlooks-the-stretch"
+      }
+     },
+     {
+      "t": "Old squares: 3 inches wide and high. New boxes: 5 inches wide, 6 inches high.",
+      "g": "odd",
+      "e": {
+       "big": "overlooks-the-stretch",
+       "small": "overlooks-the-stretch",
+       "same": "overlooks-the-stretch"
+      }
+     },
+     {
+      "t": "Old squares: 4 inches wide and high. New boxes: 2 inches wide, 4 inches high.",
+      "g": "odd",
+      "e": {
+       "big": "overlooks-the-stretch",
+       "small": "overlooks-the-stretch",
+       "same": "overlooks-the-stretch"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "plan-the-net",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "gen": "askAbout",
+   "params": {
+    "ask": "net",
+    "items": [
+     {
+      "id": "poster",
+      "show": "A picture is 4 inches wide and 6 inches high, with 1-inch squares. The copy should be 12 inches wide.",
+      "a": "3 inches",
+      "no": {
+       "9 inches, because 12 is 8 more than 4": "adds-instead-of-times",
+       "1 inch": "changes-the-number"
+      }
+     },
+     {
+      "id": "count",
+      "show": "A picture has 4 squares across and 5 down. You want a copy twice as wide and twice as high.",
+      "a": "20, the same number as in the old net",
+      "no": {
+       "80, because both sides double": "changes-the-number",
+       "40, because it is twice as big": "changes-the-number"
+      }
+     },
+     {
+      "id": "high",
+      "show": "A picture is 5 inches wide and 7 inches high, with 1-inch squares. The new squares are 2 inches.",
+      "a": "14 inches",
+      "no": {
+       "9 inches, which is 2 more than before": "adds-instead-of-times",
+       "7 inches, the same as before": "sees-a-change-that-is-not-there"
+      }
+     },
+     {
+      "id": "inout",
+      "show": "In square B2 a line comes in at the middle of the left side and goes out at the top right corner.",
+      "a": "Middle of the left side",
+      "no": {
+       "In the middle of the whole square, always": "trusts-the-net-alone",
+       "The lower left corner": "trusts-the-net-alone"
+      }
+     },
+     {
+      "id": "tail",
+      "show": "On your copy the tail of the fish sits one box too far to the right.",
+      "a": "You slipped by one square",
+      "no": {
+       "The net moved the tail there by itself": "trusts-the-net-alone",
+       "The first picture was drawn badly": "trusts-the-net-alone"
+      }
+     },
+     {
+      "id": "fat",
+      "show": "All squares were copied with care. Still, the round clock has become a wide oval.",
+      "a": "Are the new boxes square?",
+      "no": {
+       "Are there enough of the small boxes?": "changes-the-number",
+       "Is the pencil sharp?": "trusts-the-net-alone"
+      }
+     },
+     {
+      "id": "empty",
+      "show": "One square of the first picture is empty.",
+      "a": "Leave it empty too, as on the picture",
+      "no": {
+       "Draw something small in it": "trusts-the-net-alone",
+       "Shrink that square": "overlooks-the-stretch"
+      }
+     },
+     {
+      "id": "curve",
+      "show": "A curve inside one square is hard to copy. It wiggles three times.",
+      "a": "Split that one square into four small ones on both sheets",
+      "no": {
+       "Draw a straight line from the start to the end": "trusts-the-net-alone",
+       "Nothing, the net will do the curve for you": "trusts-the-net-alone"
+      }
+     },
+     {
+      "id": "light",
+      "show": "The copy is done. Dark lines of the net run through the face of the cat.",
+      "a": "Draw the net very lightly",
+      "no": {
+       "Nothing, as the net belongs to the picture": "trusts-the-net-alone",
+       "Draw the cat much darker": "trusts-the-net-alone"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "make-it-bigger-with-a-net",
+   "can": "copy",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "pic": "a simple cat of your child’s own",
+      "x": "two",
+      "net": "4 inches wide and 4 high",
+      "a": "1 inch",
+      "b": "2 inches"
+     },
+     {
+      "pic": "a simple ship of your child’s own",
+      "x": "three",
+      "net": "3 inches wide and 3 high",
+      "a": "1 inch",
+      "b": "3 inches"
+     },
+     {
+      "pic": "a simple leaf of your child’s own",
+      "x": "four",
+      "net": "2 inches wide and 2 high",
+      "a": "half an inch",
+      "b": "2 inches"
+     }
+    ]
+   },
+   "materials": "a small sheet cut to {net} | a big sheet | a ruler, a pencil, an eraser",
+   "setup": "your child draws {pic} on the small sheet, filling it",
+   "ask": "the small sheet gets a net with squares of {a}, the big sheet a net with just as many squares, each {b}, very lightly | write letters across the top and numbers down the side on both | begin with the square that has least in it; say aloud: the line comes in here and goes out there | square by square | then rub out the net | ask: the squares are {x} times as wide; is the whole picture {x} times as wide too? measure it | ask: which square was hardest? why?",
+   "watch": [
+    {
+     "see": "names where the line enters and leaves",
+     "means": "asks the small question",
+     "next": "ask: what do you do when it only touches the side?"
+    },
+    {
+     "see": "draws the whole outline at once",
+     "means": "works by eye, which is another way",
+     "next": "say: compare it now, square by square"
+    },
+    {
+     "see": "is one square off",
+     "means": "lost the place",
+     "next": "cover the rows above with a sheet of paper"
+    },
+    {
+     "see": "the net will not come off",
+     "means": "pressed too hard",
+     "next": "next time hold the pencil at its end"
+    }
+   ],
+   "safety": "pencils and pens: point down when walking about | small pieces: choking risk for a child under 3 or one who mouths things (eraser) | scissors: blunt ones, sitting down; no knife, no loose blade"
+  },
+  {
+   "id": "nobody-knows-the-picture",
+   "can": "team",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "pic": "a big animal face of your own making",
+      "n": "nine",
+      "rows": "three by three"
+     },
+     {
+      "pic": "a page from a picture calendar with one big thing on it",
+      "n": "twelve",
+      "rows": "three by four"
+     },
+     {
+      "pic": "a sailboat drawn with thick lines",
+      "n": "nine",
+      "rows": "three by three"
+     }
+    ]
+   },
+   "materials": "a picture that may be cut up: {pic} | {n} new squares of paper, each twice as wide and twice as high as the old ones | pencils or crayons | tape",
+   "setup": "you draw lines, {rows}, and cut the picture into {n} equal squares; write a number and an arrow for up on the back of each; your child has not seen the whole",
+   "ask": "everybody takes squares by chance and copies each on a new sheet, twice as big, only what is there, number and arrow on the back | nobody guesses aloud | lay all the copies in order, by number | ask: what is it? | ask: where do the lines not meet? why? | ask: was it easier or harder not to know what it is? | mend two places where lines should meet",
+   "watch": [
+    {
+     "see": "copies strange bits exactly",
+     "means": "draws what is there, not what it knows",
+     "next": "ask: did you guess what it was?"
+    },
+    {
+     "see": "turns a square",
+     "means": "the arrow was forgotten",
+     "next": "look for the arrow together"
+    },
+    {
+     "see": "lines do not meet at the edges",
+     "means": "everybody measures a bit differently",
+     "next": "say: check where the line leaves the square: half, a third?"
+    },
+    {
+     "see": "is unhappy that it does not fit",
+     "means": "wants it neat",
+     "next": "say: that shows many hands; do you want to mend it or keep it?"
+    }
+   ],
+   "safety": "scissors: blunt ones, sitting down; no knife, no loose blade | pencils and pens: point down when walking about | small pieces: choking risk for a child under 3 or one who mouths things (crayon bits) | only a picture that belongs to you"
+  },
+  {
+   "id": "fewer-lines-each-time",
+   "can": "fade",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a photo of a teapot",
+      "first": "four by four squares"
+     },
+     {
+      "thing": "a photo of a dog or another animal",
+      "first": "four by four squares"
+     },
+     {
+      "thing": "a drawing of a bicycle in a book, under a sheet of tracing paper",
+      "first": "six by four squares"
+     }
+    ]
+   },
+   "materials": "{thing}, printed, or with tracing paper for the lines | three equal sheets | a pencil, a ruler",
+   "setup": "you may draw the lines on a copy or on tracing paper, never in a book that belongs to others",
+   "ask": "first sheet: with a net of {first} | second sheet, another day or after a break: only one line down the middle and one across, on the picture and on the paper | third sheet: no line at all; look and imagine the two lines | lay the three side by side | ask: where did you still think of the lines? | ask: which of the three do you like to look at? is it the most exact one? | ask: when would you take a net again?",
+   "watch": [
+    {
+     "see": "asks on sheet three: is that above or below the middle?",
+     "means": "carries the lines in the head",
+     "next": "ask: what else can you use as a line? the edge of the paper, a table"
+    },
+    {
+     "see": "sheet three is less exact",
+     "means": "to be expected",
+     "next": "ask: which two things are too far apart?"
+    },
+    {
+     "see": "wants the net each time",
+     "means": "likes to be sure",
+     "next": "say: fine; try one line less next time"
+    },
+    {
+     "see": "prefers the freest one",
+     "means": "being exact is not all",
+     "next": "ask: what does it have that the first does not?"
+    }
+   ],
+   "safety": "pencils and pens: point down when walking about"
+  }
+ ],
+ "left_out": {
+  "measuring with a pencil at arm’s length": "observational-drawing-practice",
+  "giant spoon by numbers": "proportion-and-scale",
+  "tracing": "another way, with another use"
+ },
+ "sources": [
+  "https://www.thehistoryofart.org/drawings/transferring/",
+  "https://artsandculture.google.com/asset/traditional-transfer-techniques-squaring-step-1-the-j-paul-getty-museum/rQFTD8iRkyVZWQ (summary only)",
+  "https://www.oca.ac.uk/?p=16635 (summary only)"
+ ]
+}

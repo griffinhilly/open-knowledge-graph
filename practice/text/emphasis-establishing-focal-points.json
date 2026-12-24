@@ -1,0 +1,147 @@
+{
+ "title": "Making a focal point",
+ "intro": "Your child is learning ways to make one thing in a picture the place people often look at first. It works by difference from the rest.",
+ "errors": {
+  "misses-the-tool": {
+   "means": "Your child may be looking at the thing and not at what is different.",
+   "next": "Ask, \"What does this one have that the others do not?\""
+  },
+  "big-wins-always": {
+   "means": "Size is the best known tool.",
+   "next": "Show nine big gray circles and one small red one."
+  },
+  "middle-wins-always": {
+   "means": "Many people do look in the middle early, so your child may think that is enough.",
+   "next": "Put a pale gray dot in the middle and a black one at the edge."
+  },
+  "more-of-everything": {
+   "means": "Your child may want it all to be seen.",
+   "next": "Ask, \"If all shout, whom do you hear?\""
+  }
+ },
+ "tasks": {
+  "which-tool-makes-it-stand-out": {
+   "title": "Which tool is it?",
+   "about": "This checks whether your child can name the tool that makes a thing stand out."
+  },
+  "why-does-it-not-stand-out": {
+   "title": "Why not this one?",
+   "about": "This checks whether your child can find why nothing, or the wrong thing, stands out."
+  },
+  "one-star-many-ways": {
+   "title": "One star, many ways",
+   "materials": "Three equal sheets, a cardboard shape to trace, and crayons or colored pencils.",
+   "setup": "Each sheet gets nine shapes, and one of them will be the star, {star}. Your child traces all but the star, the same on each sheet. For size, they draw the star bigger or smaller by hand. Otherwise they trace it too.",
+   "say": "Say, \"On sheet one the star stands out by {t1} only. On sheet two, by {t2} only. On sheet three, you invent another way.\" Use just one tool on each sheet, with everything else alike. Show each sheet for one breath to somebody else and ask, \"Which one did you see first?\" Ask your child, \"Which tool worked fastest? Could you use two tools at once? Is it better or too much?\"",
+   "watch": [
+    {
+     "see": "Keeps to one tool on each sheet.",
+     "means": "Your child knows what does the work.",
+     "next": "Ask, \"What tool is left that we have not used?\""
+    },
+    {
+     "see": "The star gets all tools at once.",
+     "means": "Your child wants to be sure.",
+     "next": "Say, \"Take one away. Does it still work?\""
+    },
+    {
+     "see": "The others get more and more decoration.",
+     "means": "They are fun too.",
+     "next": "Ask, \"Who is the star now?\""
+    },
+    {
+     "see": "The viewer names another one.",
+     "means": "The difference is too small.",
+     "next": "Make it twice as strong and ask somebody else."
+    }
+   ],
+   "safety": "Hold pencils and pens point down when walking about. Small pieces (crayon bits) are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "tone: much lighter or darker": "being much lighter or darker"
+   }
+  },
+  "the-smallest-one-wins": {
+   "title": "The smallest one wins",
+   "materials": "A big sheet, crayons, colored pencils and paper scraps.",
+   "setup": "The scene has {small} and {big}. The small one must stay small.",
+   "say": "Say, \"People should see {small} first. It may not grow.\" Before drawing, your child tries at least two tools with scraps, such as color, empty room, lines that lead there or quiet neighbors. Then they draw it. Show it for one breath and ask, \"What did you see first?\" If they name the big ones, ask, \"What can be turned down?\" Ask your child, \"What did you do to the big ones, so that the small one could win?\"",
+   "watch": [
+    {
+     "see": "Turns the big ones pale or plain.",
+     "means": "Your child knows that quiet neighbors help.",
+     "next": "Ask, \"Can you still tell what the big ones are?\""
+    },
+    {
+     "see": "Draws an arrow with a sign.",
+     "means": "It works, and it is a line.",
+     "next": "Say, \"Clever. Can you find one way without an arrow?\""
+    },
+    {
+     "see": "The small one grows after all.",
+     "means": "Size is the first idea.",
+     "next": "Say, \"The rule is no bigger than a thumbnail.\""
+    },
+    {
+     "see": "Viewers see the big ones first.",
+     "means": "Big is strong.",
+     "next": "Give the small one more empty room."
+    }
+   ],
+   "safety": "Hold pencils and pens point down when walking about. Small pieces (crayon bits, paper scraps) are a choking risk for a child under 3 or one who mouths things."
+  },
+  "catch-the-trick": {
+   "title": "Catch the trick",
+   "materials": "{where}, a slip of paper and a pencil. Keep any packages closed.",
+   "setup": "Cover each one until it is its turn.",
+   "say": "Uncover one for a breath and cover it again. Ask, \"What did you see first?\" Both of you say it at the same time. Then look slowly and ask, \"Which tool did the maker use? Size, color or tone, standing alone, detail or lines?\" Cover that place with the slip and ask, \"What comes first now?\" Keep a tally of the tools. Ask, \"Which was used most? Did we see different things first? Why could that be?\"",
+   "watch": [
+    {
+     "see": "Names the tool and the proof.",
+     "means": "Your child can show it.",
+     "next": "Ask, \"What would you change to make another thing the star?\""
+    },
+    {
+     "see": "Says, \"Because it is in the middle.\"",
+     "means": "That may be part of it.",
+     "next": "Ask, \"Would a gray dot there work too?\""
+    },
+    {
+     "see": "Names what is best liked.",
+     "means": "Liking pulls the eye as well.",
+     "next": "Say, \"True for you. What would a stranger see?\""
+    },
+    {
+     "see": "You two disagree.",
+     "means": "People differ.",
+     "next": "Ask a third person."
+    }
+   ],
+   "safety": "Hold pencils and pens point down when walking about. Keep packages closed."
+  }
+ },
+ "lines": {
+  "tool": "One thing stands out here. What does the trick? Tap one. Then tap the check mark.",
+  "tool.size": "It is much bigger or much smaller than the rest.",
+  "tool.tone": "Its color, or how light or dark it is, differs from the rest.",
+  "tool.alone": "It is like the others, but there is empty room around it.",
+  "tool.lines": "Edges, roads or pointing things run toward it.",
+  "star.mid": "What would help most?",
+  "star.mid.why": "The middle alone is not enough. The cat must differ from the wall.",
+  "star.all": "What is missing?",
+  "star.all.why": "Everything calls equally loudly. Make one thing stronger, or the others quieter.",
+  "star.small": "Can that small place be the star?",
+  "star.small.why": "Among loud things the quiet one is different. Difference does it, not size.",
+  "star.ten": "What do you do?",
+  "star.ten.why": "Being big helps only when the others are not. The middle one is still one red word among ten.",
+  "star.road": "What works against the dog?",
+  "star.road.why": "The eye tends to follow lines. Turn them toward the dog.",
+  "star.edge": "What do people look at first?",
+  "star.edge.why": "It is the only thing that differs. The place does not matter much here.",
+  "star.detail": "What is the trick?",
+  "star.detail.why": "Many small things in one spot, little elsewhere. This tool is called detail.",
+  "star.two": "Why does it not work?",
+  "star.two.why": "A color stands out only if the others do not have it. Give the others gray or green.",
+  "star.how": "What is a good test?",
+  "star.how.why": "Take somebody who has not seen it yet. Their answer tells more than your plan."
+ }
+}

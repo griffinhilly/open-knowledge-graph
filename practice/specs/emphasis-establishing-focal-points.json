@@ -1,0 +1,580 @@
+{
+ "topic": "emphasis-establishing-focal-points",
+ "understand": {
+  "what": "a focal point is the place most people look at first; to give a place emphasis means to make it that place",
+  "tools": "tools: another size, another color or tone, standing alone, more detail than the rest, lines that lead there",
+  "relative": "it works only by difference: big is no help if all is big",
+  "place": "it can sit anywhere; the middle is one place among many",
+  "test": "show it for one breath and ask what they saw first"
+ },
+ "can": {
+  "tool": {
+   "claim": "recognize",
+   "does": "names the tool that makes a thing stand out"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "finds why nothing, or the wrong thing, stands out"
+  },
+  "five": {
+   "claim": "produce",
+   "does": "makes the same thing the star in different ways"
+  },
+  "small": {
+   "claim": "transfer",
+   "does": "lets the smallest thing win"
+  },
+  "hunt": {
+   "claim": "transfer",
+   "does": "finds the tool in pictures at home"
+  }
+ },
+ "errors": {
+  "misses-the-tool": {
+   "looks": "names another tool",
+   "suggests": "may look at the thing and not at what is different",
+   "next": "ask: what does this one have that the others do not?"
+  },
+  "big-wins-always": {
+   "looks": "thinks that only size counts",
+   "suggests": "size is the best known tool",
+   "next": "show nine big gray circles and one small red one"
+  },
+  "middle-wins-always": {
+   "looks": "thinks that the middle is enough",
+   "suggests": "many people do look there early",
+   "next": "put a pale gray dot in the middle and a black one at the edge"
+  },
+  "more-of-everything": {
+   "looks": "makes everything stronger",
+   "suggests": "wants it all to be seen",
+   "next": "ask: if all shout, whom do you hear?"
+  }
+ },
+ "lines": {
+  "tool": "one thing stands out here. what does the trick?",
+  "tool.size": "it is much bigger or much smaller than the rest",
+  "tool.tone": "its color, or how light or dark it is, differs from the rest",
+  "tool.alone": "it is like the others, but there is empty room around it",
+  "tool.lines": "edges, roads or pointing things run toward it",
+  "star.mid": "what would help most?",
+  "star.mid.why": "the middle alone is not enough | the cat must differ from the wall",
+  "star.all": "what is missing?",
+  "star.all.why": "everything calls equally loudly | make one thing stronger, or the others quieter",
+  "star.small": "can that small place be the star?",
+  "star.small.why": "among loud things the quiet one is different | difference does it, not size",
+  "star.ten": "what do you do?",
+  "star.ten.why": "being big helps only when the others are not | the middle one is still one red word among ten",
+  "star.road": "what works against the dog?",
+  "star.road.why": "the eye tends to follow lines | turn them toward the dog",
+  "star.edge": "what do people look at first?",
+  "star.edge.why": "it is the only thing that differs | the place does not matter much here",
+  "star.detail": "what is the trick?",
+  "star.detail.why": "many small things in one spot, little elsewhere. This tool is called detail.",
+  "star.two": "why does it not work?",
+  "star.two.why": "a color stands out only if the others do not have it | give the others gray or green",
+  "star.how": "what is a good test?",
+  "star.how.why": "take somebody who has not seen it yet. Their answer tells more than your plan."
+ },
+ "tasks": [
+  {
+   "id": "which-tool-makes-it-stand-out",
+   "can": "tool",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "ask": "tool",
+    "groups": {
+     "size": "Its size",
+     "tone": "Its color or tone",
+     "alone": "It stands alone",
+     "lines": "Lines lead to it"
+    },
+    "items": [
+     {
+      "t": "A giant boot among nine normal boots, all brown",
+      "g": "size",
+      "e": {
+       "tone": "misses-the-tool",
+       "alone": "misses-the-tool",
+       "lines": "misses-the-tool"
+      }
+     },
+     {
+      "t": "One tiny house between tall ones, all gray",
+      "g": "size",
+      "e": {
+       "tone": "misses-the-tool",
+       "alone": "misses-the-tool",
+       "lines": "misses-the-tool"
+      }
+     },
+     {
+      "t": "A pumpkin as big as a cart among small ones, all orange",
+      "g": "size",
+      "e": {
+       "tone": "misses-the-tool",
+       "alone": "misses-the-tool",
+       "lines": "misses-the-tool"
+      }
+     },
+     {
+      "t": "One huge letter at the start of a page of small black ones",
+      "g": "size",
+      "e": {
+       "tone": "misses-the-tool",
+       "alone": "misses-the-tool",
+       "lines": "misses-the-tool"
+      }
+     },
+     {
+      "t": "A mouse-sized elephant in a herd of big ones, all gray",
+      "g": "size",
+      "e": {
+       "tone": "misses-the-tool",
+       "alone": "misses-the-tool",
+       "lines": "misses-the-tool"
+      }
+     },
+     {
+      "t": "A single long pencil among short stubs, all yellow",
+      "g": "size",
+      "e": {
+       "tone": "misses-the-tool",
+       "alone": "misses-the-tool",
+       "lines": "misses-the-tool"
+      }
+     },
+     {
+      "t": "One red umbrella in a crowd of black ones",
+      "g": "tone",
+      "e": {
+       "size": "big-wins-always",
+       "alone": "misses-the-tool",
+       "lines": "misses-the-tool"
+      }
+     },
+     {
+      "t": "A white sheep among black sheep of the same size",
+      "g": "tone",
+      "e": {
+       "size": "big-wins-always",
+       "alone": "misses-the-tool",
+       "lines": "misses-the-tool"
+      }
+     },
+     {
+      "t": "One lit window in a dark row of windows",
+      "g": "tone",
+      "e": {
+       "size": "big-wins-always",
+       "alone": "misses-the-tool",
+       "lines": "misses-the-tool"
+      }
+     },
+     {
+      "t": "A yellow leaf among green leaves, all equally big",
+      "g": "tone",
+      "e": {
+       "size": "big-wins-always",
+       "alone": "misses-the-tool",
+       "lines": "misses-the-tool"
+      }
+     },
+     {
+      "t": "One dark egg in a box of white eggs",
+      "g": "tone",
+      "e": {
+       "size": "big-wins-always",
+       "alone": "misses-the-tool",
+       "lines": "misses-the-tool"
+      }
+     },
+     {
+      "t": "A blue door in a row of brown doors, all alike",
+      "g": "tone",
+      "e": {
+       "size": "big-wins-always",
+       "alone": "misses-the-tool",
+       "lines": "misses-the-tool"
+      }
+     },
+     {
+      "t": "Thirteen equal penguins: twelve in a bunch, one far off",
+      "g": "alone",
+      "e": {
+       "size": "big-wins-always",
+       "tone": "misses-the-tool",
+       "lines": "misses-the-tool"
+      }
+     },
+     {
+      "t": "Equal gray stones in a heap, and one across the path",
+      "g": "alone",
+      "e": {
+       "size": "big-wins-always",
+       "tone": "misses-the-tool",
+       "lines": "misses-the-tool"
+      }
+     },
+     {
+      "t": "Equal chairs along the wall, one in the empty middle",
+      "g": "alone",
+      "e": {
+       "size": "big-wins-always",
+       "tone": "misses-the-tool",
+       "lines": "misses-the-tool"
+      }
+     },
+     {
+      "t": "A black flock, and one black bird by itself",
+      "g": "alone",
+      "e": {
+       "size": "big-wins-always",
+       "tone": "misses-the-tool",
+       "lines": "misses-the-tool"
+      }
+     },
+     {
+      "t": "Ten equal boats: nine at the pier, one out on the lake",
+      "g": "alone",
+      "e": {
+       "size": "big-wins-always",
+       "tone": "misses-the-tool",
+       "lines": "misses-the-tool"
+      }
+     },
+     {
+      "t": "All buttons in the tin, one like them on the table",
+      "g": "alone",
+      "e": {
+       "size": "big-wins-always",
+       "tone": "misses-the-tool",
+       "lines": "misses-the-tool"
+      }
+     },
+     {
+      "t": "A long road runs straight to a gate",
+      "g": "lines",
+      "e": {
+       "size": "big-wins-always",
+       "tone": "misses-the-tool",
+       "alone": "misses-the-tool"
+      }
+     },
+     {
+      "t": "Six people point at a door",
+      "g": "lines",
+      "e": {
+       "size": "big-wins-always",
+       "tone": "misses-the-tool",
+       "alone": "misses-the-tool"
+      }
+     },
+     {
+      "t": "The spokes of a wheel all run to its hub",
+      "g": "lines",
+      "e": {
+       "size": "big-wins-always",
+       "tone": "misses-the-tool",
+       "alone": "misses-the-tool"
+      }
+     },
+     {
+      "t": "Two rows of trees run toward a tower",
+      "g": "lines",
+      "e": {
+       "size": "big-wins-always",
+       "tone": "misses-the-tool",
+       "alone": "misses-the-tool"
+      }
+     },
+     {
+      "t": "Fence rails run from both sides to a stable",
+      "g": "lines",
+      "e": {
+       "size": "big-wins-always",
+       "tone": "misses-the-tool",
+       "alone": "misses-the-tool"
+      }
+     },
+     {
+      "t": "Eight arrows on a wall all point at one small key",
+      "g": "lines",
+      "e": {
+       "size": "big-wins-always",
+       "tone": "misses-the-tool",
+       "alone": "misses-the-tool"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "why-does-it-not-stand-out",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "gen": "askAbout",
+   "params": {
+    "ask": "star",
+    "items": [
+     {
+      "id": "mid",
+      "show": "A pale gray cat sits right in the middle of a pale gray wall. Nobody notices it.",
+      "a": "A darker cat",
+      "no": {
+       "Moving it even closer to the exact middle": "middle-wins-always",
+       "A much bigger wall": "big-wins-always"
+      }
+     },
+     {
+      "id": "all",
+      "show": "Red barn, blue sky, green trees, yellow flowers, all equally bright. A friend does not know where to look.",
+      "a": "One thing that differs",
+      "no": {
+       "More things to look at in the picture": "more-of-everything",
+       "A bigger sheet": "big-wins-always"
+      }
+     },
+     {
+      "id": "small",
+      "show": "A sheet full of big, wild, colorful shapes. One small, plain white place is left.",
+      "a": "Yes, it is the odd one",
+      "no": {
+       "No, because small things never win": "big-wins-always",
+       "Only in the middle": "middle-wins-always"
+      }
+     },
+     {
+      "id": "ten",
+      "show": "Ten words on a poster, all huge and red. You want people to see one of them first.",
+      "a": "Make nine of them small",
+      "no": {
+       "Make all ten even bigger and add a star to each": "more-of-everything",
+       "Put it in the middle": "middle-wins-always"
+      }
+     },
+     {
+      "id": "road",
+      "show": "A road, a fence and a pointing arm all run toward an empty corner. The star is a dog on the other side.",
+      "a": "All the lines lead the eye away from where the dog is",
+      "no": {
+       "There are far too few lines in the picture": "more-of-everything",
+       "The dog does not sit in the exact middle": "middle-wins-always"
+      }
+     },
+     {
+      "id": "edge",
+      "show": "A black dot sits near the edge of a white sheet. There is nothing else.",
+      "a": "The dot",
+      "no": {
+       "The empty middle of the sheet, for a long time": "middle-wins-always",
+       "Nothing, as it is too small": "big-wins-always"
+      }
+     },
+     {
+      "id": "detail",
+      "show": "A whole village in soft gray, with no small things. One window has curtains, a cat and a flower pot.",
+      "a": "There is much more to find in that one window than elsewhere",
+      "no": {
+       "The window is the biggest thing in the village": "big-wins-always",
+       "The window is painted in a bright color": "misses-the-tool"
+      }
+     },
+     {
+      "id": "two",
+      "show": "You want the bird to be the star. You make it red. The tree, the sun and the house are red as well.",
+      "a": "Red is everywhere",
+      "no": {
+       "There is not enough red in it yet": "more-of-everything",
+       "Birds are small": "big-wins-always"
+      }
+     },
+     {
+      "id": "how",
+      "show": "You want to know whether your star works.",
+      "a": "Show it for one breath and ask what was seen first",
+      "no": {
+       "Make it all stronger and look again yourself": "more-of-everything",
+       "Measure whether it sits in the middle": "middle-wins-always"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-star-many-ways",
+   "can": "five",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "star": "a fish in a school of fish",
+      "t1": "color",
+      "t2": "standing alone"
+     },
+     {
+      "star": "a house in a row of houses",
+      "t1": "size",
+      "t2": "more detail"
+     },
+     {
+      "star": "a tree in a wood",
+      "t1": "tone: much lighter or darker",
+      "t2": "lines that lead to it"
+     }
+    ]
+   },
+   "materials": "three equal sheets | a cardboard shape to trace | crayons or colored pencils",
+   "setup": "your child traces the same nine shapes on each sheet; one of them will be the star: {star}",
+   "ask": "sheet one: the star stands out by {t1} only. sheet two: by {t2} only. sheet three: your child invents another way | rule: just one tool on each sheet, everything else alike | show each sheet for one breath to somebody else: which one did you see first? | ask: which tool worked fastest? | ask: could you make the star with two tools at once? is it better or too much?",
+   "watch": [
+    {
+     "see": "keeps to one tool on each sheet",
+     "means": "knows what does the work",
+     "next": "ask: what tool is left that we have not used?"
+    },
+    {
+     "see": "the star gets all tools at once",
+     "means": "wants to be sure",
+     "next": "say: take one away; does it still work?"
+    },
+    {
+     "see": "the others get more and more decoration",
+     "means": "they are fun too",
+     "next": "ask: who is the star now?"
+    },
+    {
+     "see": "the viewer names another one",
+     "means": "the difference is too small",
+     "next": "make it twice as strong and ask somebody else"
+    }
+   ],
+   "safety": "pencils and pens: point down when walking about | small pieces: choking risk for a child under 3 or one who mouths things (crayon bits)"
+  },
+  {
+   "id": "the-smallest-one-wins",
+   "can": "small",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "small": "an ant",
+      "big": "three elephants"
+     },
+     {
+      "small": "a ladybug",
+      "big": "four big leaves"
+     },
+     {
+      "small": "a tiny boat",
+      "big": "big waves"
+     }
+    ]
+   },
+   "materials": "a big sheet | crayons, colored pencils, paper scraps",
+   "setup": "the scene: {small} and {big}; the small one must stay small",
+   "ask": "say: people should see {small} first. it may not grow | your child tries at least two tools with scraps before drawing: color, empty room, lines that lead there, quiet neighbors | draws it | show it for one breath: what did you see first? | if they name the big ones: what can be turned down? | ask: what did you do to the big ones, so that the small one could win?",
+   "watch": [
+    {
+     "see": "turns the big ones pale or plain",
+     "means": "knows that quiet neighbors help",
+     "next": "ask: are they still elephants?"
+    },
+    {
+     "see": "draws an arrow with a sign",
+     "means": "it works, and it is a line",
+     "next": "say: clever. and one way without an arrow?"
+    },
+    {
+     "see": "the small one grows after all",
+     "means": "size is the first idea",
+     "next": "say: the rule: no bigger than a thumbnail"
+    },
+    {
+     "see": "viewers see the big ones first",
+     "means": "big is strong",
+     "next": "give the small one more empty room"
+    }
+   ],
+   "safety": "pencils and pens: point down when walking about | small pieces: choking risk for a child under 3 or one who mouths things (crayon bits, paper scraps)"
+  },
+  {
+   "id": "catch-the-trick",
+   "can": "hunt",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "where": "three book covers"
+     },
+     {
+      "where": "three packages from the kitchen shelf"
+     },
+     {
+      "where": "three photos in a calendar or an old magazine that you have looked through"
+     }
+    ]
+   },
+   "materials": "{where} | a slip of paper | a pencil",
+   "setup": "cover each one until it is its turn",
+   "ask": "uncover one for a breath, cover it again: what did you see first? both say it at the same time | then look at it slowly: which tool did the maker use? size, color or tone, standing alone, detail, lines? | cover that place with the slip: what comes first now? | keep a tally of the tools | ask: which tool was used most? | ask: did we ever see different things first? why could that be?",
+   "watch": [
+    {
+     "see": "names tool and proof",
+     "means": "can show it",
+     "next": "ask: what would you change to make another thing the star?"
+    },
+    {
+     "see": "says: because it is in the middle",
+     "means": "may be part of it",
+     "next": "ask: would a gray dot there work too?"
+    },
+    {
+     "see": "names what is best liked",
+     "means": "liking pulls the eye as well",
+     "next": "say: true for you; what would a stranger see?"
+    },
+    {
+     "see": "you two disagree",
+     "means": "people differ",
+     "next": "ask a third person"
+    }
+   ],
+   "safety": "pencils and pens: point down when walking about | packages closed"
+  }
+ ],
+ "left_out": {
+  "second and third place, and moving the focus": "emphasis-and-focal-point",
+  "one odd one among equal ones": "contrast-creating-visual-interest",
+  "the rule of thirds": "a habit of artists; the lesson names it as that"
+ },
+ "sources": [
+  "https://human.libretexts.org/Bookshelves/Art/Art_Introduction_and_Fundamentals/Introduction_To_Art_(Jones)/01%3A_Media_and_Techniques/1.03%3A_Principles_of_Design",
+  "https://mdpi.com/2411-5150/7/3/55",
+  "https://www.biorxiv.org/content/10.1101/2020.08.10.244707v3 (summary only)"
+ ]
+}

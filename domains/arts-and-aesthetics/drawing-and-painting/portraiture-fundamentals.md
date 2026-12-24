@@ -31,60 +31,82 @@ status: validated
 # Portraiture Fundamentals
 
 ## Core Idea
-Portraiture is the practice of drawing or painting human faces and heads with attention to both accurate proportion and individual likeness. The canonical proportions of the head — eyes at the midpoint of the skull, nose halfway between eyes and chin, mouth one-third of the way between nose and chin — provide a structural framework, but achieving likeness requires observing how this specific face deviates from the ideal. The head is an egg-like volume, and features sit on its curved surface, not on a flat plane. Understanding the three-quarter view, the tilt of the head, and the direction of light are all essential for compelling portraiture.
+A portrait is a picture of a certain person. The head is more than the face: the eyes sit about halfway between the top of the head and the chin. Many people draw them too high at first. Guide lines help you to begin, and then you look, because every face is different. Things, clothes and places can tell about a person too. Ask before you draw somebody, and ask before you show it.
 
 ## How It's Best Learned
-Begin with a front-view self-portrait using a mirror, measuring proportions carefully with the sighting method. Then draw a three-quarter view. Use a single strong light source to reveal facial planes through chiaroscuro. Spend at least half your drawing time observing the subject.
+Use blunt scissors, sitting down. Shine no lamp into anybody's eyes. Talk about lines on paper, not about anybody's real face.
+
+1. Make up a person. Cut a big oval and fold it both ways.
+2. Put the eyes on the fold across, the nose about halfway from there to the chin, the mouth between nose and chin, and hair in the top part.
+3. Compare with a head you drew earlier. Where were the eyes?
+4. Now draw a doll or a teddy bear, first the whole head, light and big.
+5. Add light lines for eyes, nose and mouth, as dots only.
+6. On the toy, compare the gap between the eyes with the width of the nose. Move your marks to fit.
+7. Draw details last. Then find the one thing that makes it this toy.
+8. Later, draw somebody at home who said yes. Draw from life and take no photo. They may stop at any time and decide who sees it.
+
+If it looks odd, check the middle. If it could be anybody, find something special, such as glasses.
+
+Hold pencils point down when you walk about.
 
 ## Common Misconceptions
-- The eyes are at the midpoint of the skull height, not near the top. Beginners consistently place eyes too high because the face occupies only the lower half of the head.
-- Drawing each feature in isolation (one eye, then the nose) without constant cross-referencing leads to misalignment. Features must be placed in relation to each other.
+- "The eyes are near the top." We may forget the forehead. Fold an oval in half and see.
+- "I draw one eye first, down to the lashes." Then the other lands in the wrong place. Put dots and lines for all parts first.
+- "The guide shows the right face." It is only a start. There is no right face.
+- "A portrait must have a face." Things and places can tell about a person too.
+- "It is my drawing, so I decide who sees it." Ask the one who is shown.
 
 ## Questions
 
 ```yaml
-- question: "A student draws a portrait and places the eyes about one-quarter of the way down from the top of the head outline. The portrait looks wrong. What is the most likely cause?"
+- question: "A drawn head is 8 inches high. The eyes are 2 inches from the top. Where do they sit on most grown-up heads?"
   type: multiple-choice
   options:
-    - "The eyes are drawn too large relative to the nose and mouth"
-    - "The eyes are placed too high — they should sit at the midpoint of the full skull height, not near the top of the face"
-    - "The student used the wrong lighting angle, which distorts perceived proportions"
-    - "The ears are misaligned, pulling the eyes out of position"
+    - "About 1 inch from the top"
+    - "About 4 inches from the top"
+    - "2 inches from the top, as here"
+    - "About 7 inches from the top"
   answer: 1
-  explanation: "This is the single most common beginner error in portraiture. The face — nose, mouth, chin — occupies only the lower half of the skull. The forehead and cranium take up more space than intuition suggests. Eyes at the midpoint of the skull feel 'too low' to beginners because they are accustomed to faces cropped below the hairline. Placing eyes at one-quarter down from the top of the head means placing them in the upper face, not the midpoint of the skull — consistently producing a portrait that looks off."
+  explanation: "They sit about halfway down, and half of 8 is 4. Many people draw them too high at first. One reason may be that we look at the face and forget the forehead."
 
-- question: "A student draws their portrait by fully completing the left eye, then fully completing the right eye on its own, then adding the nose, then the mouth. The result is misaligned and doesn't look like the subject. What fundamental approach did they get wrong?"
+- question: "You finish one eye with every eyelash. Then the other eye lands much lower. What helps next time?"
   type: multiple-choice
   options:
-    - "They should have started with the mouth and worked upward"
-    - "They drew features in isolation instead of continuously comparing each feature's position relative to the others"
-    - "They relied too heavily on canonical proportions instead of measuring from life"
-    - "They should have sketched with ink rather than pencil to commit to correct lines"
-  answer: 1
-  explanation: "Portraiture requires relational seeing — each feature must be placed in relationship to all the others, not completed in isolation. The distance between the eyes must match what you observe relative to the nose width. The corner of the mouth may align with the pupil. The ear relates to the eye line and nose. Drawing one feature to completion before placing the others breaks this relational web and produces misalignment that cannot be fixed by adjusting individual features."
+    - "To put light dots for all parts first"
+    - "To draw the first eye with even more care"
+    - "To begin with the ears"
+    - "To use a pen, so that nothing can be changed afterward"
+  answer: 0
+  explanation: "First each part gets a place. When the places fit, you draw the details."
 
-- question: "In canonical head proportions, the eyes are located approximately at the vertical midpoint of the skull, meaning the distance from the top of the skull to the eye line roughly equals the distance from the eye line to the chin."
-  type: true-false
-  answer: true
-  explanation: "This is the foundational proportional fact of portraiture and the one beginners most often violate. The skull extends significantly above the hairline — the cranium is roughly as tall as the face. Measured from the very top of the head to the chin, the eye line falls near the middle. When drawing, measuring this midpoint and placing the eyes there before drawing any features prevents the most common portrait error."
-
-- question: "Achieving a convincing likeness in portraiture is primarily a matter of correctly applying the standard proportional rules for the human head, since individual faces are mostly variations on the same template."
+- question: "A doll has its eyes far below the middle of its head. The guide says: eyes in the middle. You should follow the guide."
   type: true-false
   answer: false
-  explanation: "Standard proportions are the starting framework — a scaffold, not the destination. Likeness lives in the subtle deviations from those proportions: the specific distance between this person's eyes, the exact angle of their jawline, the precise curve of their upper lip. Two people can share nearly identical proportional measurements and look completely different. Capturing likeness requires closely observing how this particular face differs from the average — which is why relational seeing and constant comparison are so essential."
+  explanation: "Draw what you see on the doll. The guide is only a start."
 
-- question: "Why might two portrait drawings with nearly identical proportional measurements look like two completely different people? What does capturing 'likeness' actually require beyond correct proportions?"
+- question: "A picture of muddy boots, a violin and a red scarf on a chair can be a portrait of somebody."
+  type: true-false
+  answer: true
+  explanation: "Things can tell what a person does and likes. A portrait need not show a face."
+
+- question: "Two made-up faces have the same eyes, nose and mouth, and still look like two people. How can that be?"
   type: short-answer
-  answer: "Standard proportions describe the average face, but no real person is perfectly average. Likeness lives in the specific deviations: the exact width between the eyes, the particular angle of the jawline, the precise way the lip curves. Capturing likeness requires closely observing these individual differences and rendering them accurately — which demands constant comparison between features rather than applying a formula."
-  explanation: "This is the central challenge of portraiture. Proportion gives you structure; observation gives you the person. An artist who only applies the canonical rules will produce a 'generic face' — technically correct but belonging to nobody in particular. The leap from accurate proportion to recognizable likeness requires the same observational precision applied to individual deviations that observational drawing trains in general."
+  answer: "The parts sit in different places. Eyes that stand farther apart or a mouth that sits lower make another person."
+  explanation: "Try it with paper parts on a paper oval. A tiny move is enough."
 ```
 
 ## Explainer
 
-You have spent time learning to observe accurately, measure proportions, and understand how light reveals form. **Portraiture** is where all of those skills converge on the most demanding subject in representational art: the human face. We are hardwired to recognize faces — even tiny errors in proportion or placement register immediately as "something is off." This means portraiture has a higher standard of accuracy than almost any other drawing subject, but it also means that when you get it right, the result is uniquely compelling.
+Draw a head, then fold it top to bottom. Are the eyes on the fold? Many people have them higher, grown-ups too. We look at eyes, nose and mouth. Perhaps the forehead and the top of the head seem empty to us, so we shrink them.
 
-Start with **structure before features**. The canonical proportions of the head provide your scaffolding: the eyes sit at the vertical midpoint of the skull (not the face — the entire skull, including the cranium above the hairline). The bottom of the nose falls roughly halfway between the eye line and the chin. The mouth sits about one-third of the distance from the nose to the chin. These proportions are averages, and no real face matches them exactly — but they give you a reliable starting framework that you then adjust based on observation. The most common beginner error is placing the eyes too high, because the forehead and cranium take up more space than intuition suggests. If your portraits consistently look "off," check this measurement first.
+Here is a guide. The eyes sit about halfway down, the nose about halfway from there to the chin, and the mouth between nose and chin. It helps you to begin, but it is no law. Real heads differ, and children's heads differ from grown-ups'.
 
-The shift from accurate proportions to actual **likeness** is the central challenge of portraiture. Two people can share nearly identical proportions but look completely different. Likeness lives in the subtle deviations: the specific distance between this person's eyes, the particular angle of their jawline, the exact way their upper lip curves. Capturing likeness requires constant **comparison** — not drawing the left eye and then the right eye in isolation, but continuously checking how the distance between the eyes relates to the width of the nose, how the corner of the mouth aligns with the pupil, how the ear relates to the eye line and the nose. This relational seeing is what your observational drawing practice has been training you for.
+The head is like an egg. If it turns, the middle line turns. If it tips, the lines tip.
 
-**Light** is your most powerful tool for revealing the three-dimensional structure of the face. A single strong light source from above and to one side creates clear distinctions between the planes of the forehead, cheek, nose, and jaw. The shadow under the brow ridge separates the forehead from the eye socket. The cast shadow beside the nose defines its projection from the face. The light side of the cheek turns gradually into shadow as the form curves away from the light source. Work with a strong, simple light setup — especially when learning — because diffuse or multiple light sources flatten the face and make the structure harder to see. Your compositional sketching skills are valuable here too: before beginning a portrait, make thumbnail studies to find the most interesting angle and lighting arrangement. A three-quarter view with strong side lighting is the classic starting point because it reveals the most structural information about the face.
+Give each part a place first and draw details last. Small moves matter. Put the same eyes a bit farther apart, and it is somebody else. What makes it this one? It may be a curl, glasses or a torn teddy ear.
+
+A portrait can be without a face. Boots, a violin or a favorite chair can tell who it is.
+
+Be kind. Ask first, and talk about your lines and not about a person's face. The one you draw may say no, and decides who sees the picture. Toys are good too, because they sit still for hours.
+
+Which three things would stand for you?

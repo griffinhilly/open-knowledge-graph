@@ -23,59 +23,81 @@ status: validated
 # Blending and Smoothing Techniques
 
 ## Core Idea
-Blending techniques smooth transitions between tones using tools like blending stumps, tissues, or fingers to create soft, gradual value shifts. This approach contrasts with linear techniques and is essential for creating realistic skin, fabric, and smooth surfaces. Effective blending requires building value layers progressively.
+Blending makes the change from light to dark smooth. You rub softly over pencil marks with a paper towel or a rolled paper stick, called a stump. The rubbing moves the gray into the small white gaps. It adds no new gray, so put the light and dark down first and blend after. Soft changes suit round things, and edges stay sharp. You need not blend, though. Strokes that show are fine too.
 
 ## How It's Best Learned
-Lay down value layers with pencil or charcoal first, then introduce blending tools. Practice on faces and spheres where smooth transitions are expected.
+Use pencil, not charcoal or powder. Do not blow the gray dust. Newspaper lies under your sheet. Leave the dust until the tape is off, then tip it onto the newspaper. Wipe the table with a damp cloth. Keep your hands off your face. Use no fixative spray and no hairspray.
+
+1. Tape your paper over newspaper. Draw three patches: pale, middle and very dark.
+2. Rub each one lightly with a folded paper towel. Pale gets smoother, not dark.
+3. Roll paper into a tight, thin stick and tape it. That is your stump.
+4. Draw a ball. Leave a white spot and put in light, middle and dark gray.
+5. Blend from light toward dark with soft circles. Go around the white spot.
+6. Use a clean end for light places.
+7. With the pencil, make the darkest place darker. Draw the edge sharp where the ball stands in front of something.
+
+If too pale, add pencil. If foggy, redraw edges.
+
+Lay a clean sheet over your drawing, wash your hands after and hold pencils point down when you walk about.
 
 ## Common Misconceptions
-Over-blending until the drawing becomes muddy and loses all line character. Blending works best when combined with preserved highlights and edge definition.
+- "Rubbing makes it dark." It only moves the gray that is there. Put more on with the pencil first.
+- "The smoother, the better." If all edges are blended, nobody can see where one thing stops.
+- "The stump is clean." A used one carries gray into the light places. Turn it or take a new end.
+- "White can always be rubbed out again." Gray that is rubbed in does not always come off, so go around white places.
+- "Real artists blend." Some do, and some leave every stroke. Look at what your thing needs.
 
 ## Questions
 
 ```yaml
-- question: "An art student wants to create a deep shadow on a sphere. She lays down a single faint pencil stroke, then blends it vigorously with a stump. The result is a pale, washed-out smear. What went wrong?"
+- question: "A pupil makes one thin, pale layer of pencil and rubs it hard with a stump. It stays pale. What is missing?"
   type: multiple-choice
   options:
-    - "She used the wrong type of blending stump for graphite"
-    - "She blended in the wrong direction — she should blend light-to-dark"
-    - "She tried to blend a value that was too light — blending only redistributes material already on the paper, so there was not enough graphite to create the dark value she wanted"
-    - "She should have used a finger instead of a stump for deep shadows"
-  answer: 2
-  explanation: "Blending does not generate value — it redistributes the graphite or charcoal already on the paper surface. If only a faint layer was laid down, blending just smears that faint layer around. To create a convincing dark shadow, you must first build up the value with pencil strokes until the darkness is there, then blend to smooth the transitions. The correct sequence is: lay down value, then blend — not: blend to create value."
+    - "A stump that is bigger and softer"
+    - "Rubbing in the other direction"
+    - "A finger in place of the stump"
+    - "More pencil on the paper"
+  answer: 3
+  explanation: "Blending moves the gray that is there. It brings no new gray. For a dark shadow, put more pencil down first and blend after."
 
-- question: "Which approach produces the most effective blended drawing?"
+- question: "You draw a round pear in gray and want a smooth look. Which order works best?"
   type: multiple-choice
   options:
-    - "Blend everything completely to eliminate all visible pencil strokes throughout the drawing"
-    - "Blend first to create the tonal base, then add pencil lines on top for detail"
-    - "Build the full range of values with pencil first, then blend to smooth transitions, then go back in with pencil to reinforce darks and sharpen key edges"
-    - "Apply a single layer and blend immediately before building any additional values"
+    - "Blend the white paper, then draw the pear on it"
+    - "Draw one pale layer and rub it until it is dark"
+    - "Put in light and dark, blend, then sharpen some edges"
+    - "Draw it all, then blend everything, also the outside edge"
   answer: 2
-  explanation: "Professional rendering follows a cycle: build values with pencil → blend to smooth → refine edges and reinforce darks → repeat. Blending everything (option A) destroys edges and produces a muddy result with no definition. Blending first (option B) gives you nothing to redistribute. The back-and-forth between laying down tone and smoothing it, while deliberately preserving sharp edges where needed, is what creates both realism and visual energy."
+  explanation: "The pencil makes the light and dark. The blending makes the change smooth. At the end the pencil brings back the edges that got too soft."
 
-- question: "The more thoroughly you blend a drawing, the more realistic and polished it will look."
+- question: "You blend every part of a drawing of a cup, also the line between cup and wall. Now the cup is easier to see."
   type: true-false
   answer: false
-  explanation: "Over-blending is one of the most common mistakes in drawing. A drawing needs edges — some transitions should be sharp (where a jaw meets a neck, where a cast shadow begins) and some soft (the gradual turn of a cheek). Smoothing everything to the same softness eliminates the contrast between edges that gives a drawing visual energy and definition. The result is a blurry, muddy image that lacks the structure of a well-rendered drawing. Knowing when NOT to blend is the real skill."
+  explanation: "The cup gets harder to see. The edge showed where the cup stops and the wall begins. Blend the round side of the cup and leave that edge sharp."
 
-- question: "A blending stump works by pushing graphite or charcoal particles deeper into the tooth of the paper, filling the white gaps between strokes to create a smoother appearance."
+- question: "Paper has tiny bumps and hollows. Blending rubs the gray from the pencil strokes into the white gaps between them."
   type: true-false
   answer: true
-  explanation: "Paper has 'tooth' — a textured surface of microscopic hills and valleys. Pencil strokes deposit particles on the high points but leave gaps between them. A blending stump physically moves those particles across the surface, pushing them into the low points (the gaps) and creating a more even distribution of material. This is why you can only blend values that are already present — you are redistributing, not adding, material."
+  explanation: "That is why the patch looks smoother after blending. It is also why nothing dark can come out of a patch that has little gray on it."
 
-- question: "Why must you build your values with pencil before blending, rather than using blending to create values from scratch? What does blending actually do to the material on the paper?"
+- question: "You blend a dark place and then a light place with the same end of the stump. The light place turns gray. Why, and what can you do?"
   type: short-answer
-  answer: "Blending redistributes the graphite or charcoal already on the paper — it does not add new material or create value. If you try to blend a light layer, you get a smeared light layer. The tone must already exist at the right darkness before blending can smooth it into a gradation. Blending smooths transitions between tones by pushing particles into the gaps between strokes; the value (how dark or light) comes from how much material was laid down in the first place."
-  explanation: "This distinction is crucial because it changes the workflow. Many beginners try to use blending as a shortcut to smooth shading, but the result is always washed-out. The correct mental model is: pencil = value building, blending = transition smoothing. Both roles are necessary, but they cannot substitute for each other. Building value is the foundation; blending refines it."
+  answer: "The stump picked up gray and carried it along. Use a clean end for light places, or begin with the light places."
+  explanation: "Everything that touches the pencil marks carries gray: the stump, the paper towel and your hand."
 ```
 
 ## Explainer
 
-Your work with pencil shading and value has given you the ability to lay down a range of tones from light to dark. **Blending** is the next step: using tools or techniques to soften the transitions between those tones so they flow into each other without visible strokes. Think of the difference between a staircase and a ramp — hatching and crosshatching create a staircase of discrete value steps, while blending creates a smooth ramp of continuous gradation. Both approaches are valid, but blending is essential for rendering subjects with smooth surfaces: skin, polished metal, fabric, clouds, and rounded forms.
+Look at an egg near a lamp. You see no line between the light side and the dark side. The gray changes slowly.
 
-The most common blending tools are **blending stumps** (tightly rolled paper shaped like a pencil), **tortillons** (loosely wound paper), **chamois cloth**, tissues, and fingers. Each produces a different quality of blend. A stump gives precise, controlled smoothing — useful for small areas like the curve of a nostril. A tissue or chamois creates broad, soft gradations — ideal for backgrounds or large shadow masses. Fingers deposit skin oils that can affect the paper's ability to accept more graphite, so they work in a pinch but are the least predictable tool. The principle behind all of them is the same: you are redistributing the graphite or charcoal particles already on the paper, pushing them into the tooth of the surface to fill in the white gaps between strokes.
+Pencil strokes leave tiny white gaps. Rub softly over them, and the gray moves into the gaps. That is blending. A folded paper towel is good for wide places. A stump, which is a tight roll of paper, is good for small ones.
 
-The critical technique is to **build your values first, then blend**. If you try to blend a single light layer into a smooth gradient, you will get a pale, washed-out smear. Instead, lay down your full range of values with the pencil — darks, mid-tones, and transitions — then use your blending tool to smooth them together. Work from light areas toward dark areas to avoid dragging dark material where it does not belong. After blending, you can go back in with your pencil to reinforce darks and sharpen edges that became too soft. This back-and-forth between laying down tone and smoothing it is how professional renderings are built: layer, blend, refine, repeat.
+Here is the big rule: blending adds nothing. Pale stays pale. So first put in light, middle and dark with the pencil, and then blend. Go from the light side to the dark side, so you do not drag dark into light. A used stump carries gray. Take a clean end for light places. You can even draw with the dirty end.
 
-The biggest danger is **over-blending** — smoothing everything until the drawing looks like a blurry photograph with no definition. A drawing needs edges. Some transitions should be sharp (where a jaw meets a neck, where a cast shadow begins) and some should be soft (the gradual turn of a cheek, the core shadow on a sphere). Knowing when to blend and when to leave a crisp edge is the real skill. As a rule, preserve your lightest highlights by leaving them unblended — paper white is your brightest value, and once blending material covers it, you cannot fully recover it with an eraser. The interplay of smooth blended passages against crisp, defined edges is what gives a drawing both realism and visual energy.
+Not everything wants a blend. The corner of a box, a roof against the sky and a cup in front of a dark wall change all at once. Leave those edges sharp.
+
+Say you draw an apple on a box. Blend the round side of the apple, keep the corner of the box, and draw the front edge of the apple again at the end. Strokes can say more than smooth gray, too, as in fur, grass or wood.
+
+Lay a clean sheet under your hand. Do not blow pencil dust. Wipe it with a damp cloth and wash your hands.
+
+Which place in your next drawing should stay sharp?

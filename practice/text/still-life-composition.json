@@ -1,0 +1,155 @@
+{
+ "title": "Still life: building a scene",
+ "intro": "Your child is learning to build a scene of things that do not move, and then draw it. What covers what, where the gaps are, the light and the seat all change the picture.",
+ "errors": {
+  "misses-the-overlap": {
+   "means": "Your child knows the whole thing and may be filling it in.",
+   "next": "Ask, \"Can you see all of it from here?\""
+  },
+  "misses-the-touch": {
+   "means": "Your child may be looking at the things, not at the edges.",
+   "next": "Follow both edges with a finger."
+  },
+  "misses-the-gap": {
+   "means": "The empty place may seem to be nothing.",
+   "next": "Ask, \"What lies between them? Which shape does it have?\""
+  },
+  "likes-them-in-a-row": {
+   "means": "Your child may want to show all of them.",
+   "next": "Ask, \"Which one is nearest? How can one see that?\""
+  },
+  "forgets-the-light": {
+   "means": "Light may seem to be just there.",
+   "next": "Move the lamp and ask, \"What else moves?\""
+  },
+  "moves-things-not-seat": {
+   "means": "Your child may be forgetting their own place.",
+   "next": "Let your child take one step to the side."
+  },
+  "forgets-that-things-change": {
+   "means": "Your child may not have watched a thing for hours or days.",
+   "next": "Look at the same shadow again after ten minutes. Ask, \"What has moved?\""
+  }
+ },
+ "tasks": {
+  "cover-touch-or-gap": {
+   "title": "Cover, touch or gap?",
+   "about": "This checks whether your child can tell overlap, touch and gap."
+  },
+  "what-will-the-change-do": {
+   "title": "What will the change do?",
+   "about": "This checks whether your child can say what a change in the scene will do."
+  },
+  "build-it-for-an-aim": {
+   "title": "Build it for an aim",
+   "materials": "Eight sturdy things of different heights, such as a plastic bottle, a box, an apple, a sock, a book, a spoon, a cup and a cloth. Also a paper frame, as big as a hand, cut from stiff paper.",
+   "setup": "Lay the things beside the table. Use nothing breakable and nothing hot.",
+   "say": "Tell your child the aim: {aim}. Then say, \"Choose four or five things and build it.\" Your child looks through the frame with one eye shut, from their seat. Ask, \"Does something overlap? Do two edges just touch? Which shape do the gaps have?\" Change one thing at a time. If your child is stuck, {hint}. Your child draws a tiny plan, then a bigger drawing, big shapes first. Ask, \"Which single move helped most?\"",
+   "watch": [
+    {
+     "see": "Moves a thing by an inch and looks again.",
+     "means": "Your child builds with the eyes.",
+     "next": "Ask, \"What was wrong before?\""
+    },
+    {
+     "see": "Puts all in a row.",
+     "means": "Your child wants to show each thing whole.",
+     "next": "Ask, \"Which one is the nearest? How would I know?\""
+    },
+    {
+     "see": "Uses all eight.",
+     "means": "Your child likes them all.",
+     "next": "Say, \"Take one out. Do you miss it?\""
+    },
+    {
+     "see": "Looks from above while standing.",
+     "means": "Then the drawing seat shows something else.",
+     "next": "Say, \"Build it from your seat.\""
+    }
+   ],
+   "safety": "Use blunt scissors, sitting down. No knife and no loose blade. Hold pencils and pens point down when walking about. Keep heavy things low, and nothing near the table edge."
+  },
+  "one-scene-three-lights": {
+   "title": "One scene, three lights",
+   "materials": "You need {things}, a flashlight or a cool LED lamp, paper folded in three and a soft pencil.",
+   "setup": "Dim the room. The things overlap a little. You hold the light where your child tells you.",
+   "say": "Try three lights: low from the left, high from the right and from behind the things. For each, your child draws for one minute only the shapes of the shadows, on the things and on the table. Ask, \"Which light suits this scene? Why?\" They make a bigger drawing with that light, shadow shapes first, edges after. Ask, \"What do the shadows join together? Where does a shadow help to fill an empty place?\"",
+   "watch": [
+    {
+     "see": "Uses a shadow as one of the shapes.",
+     "means": "Your child sees more than the things.",
+     "next": "Ask, \"Does it point at something?\""
+    },
+    {
+     "see": "Draws the things and forgets the shadows.",
+     "means": "The things have names, and shadows do not.",
+     "next": "Cover the things with your hand and ask, \"What is still there?\""
+    },
+    {
+     "see": "Chooses the light from behind.",
+     "means": "This gives dark things and long shadows toward you.",
+     "next": "Ask, \"What sort of story is that?\""
+    },
+    {
+     "see": "Starts with outlines.",
+     "means": "That is also a way.",
+     "next": "Say, \"Today shadows first, tomorrow your way. Then we compare.\""
+    }
+   ],
+   "safety": "Use a flashlight or a cool LED lamp, and never shine it into eyes. Keep the cord where nobody trips. No candles. Clear the floor in a dim room. Never point the light at your child, also not from behind the things. Keep it low and let a thing cover the bulb. Hold pencils and pens point down when walking about."
+  },
+  "three-things-tell-a-story": {
+   "title": "Three things tell a story",
+   "materials": "Things from your home that may be moved, paper and crayons or pencils.",
+   "setup": "Say this only to your child: {t}.",
+   "say": "Your child chooses three things that tell it, with no person and no writing. They build the scene. Ask, \"What stands, what lies, what has fallen over? Where is the light?\" Your child draws it, or shows it as it stands. Somebody who does not know comes in. Ask them, \"What has happened here? How can you tell?\" Ask your child, \"Which thing told most? What if you stood them neatly in a row?\"",
+   "watch": [
+    {
+     "see": "Tips a thing over or leaves one half open.",
+     "means": "The way it lies tells something.",
+     "next": "Ask, \"What happened one minute before?\""
+    },
+    {
+     "see": "Chooses things that are too clear, such as a cake with a sign.",
+     "means": "Your child wants to be understood.",
+     "next": "Say, \"Take out the clearest one. Is it still a story?\""
+    },
+    {
+     "see": "The visitor tells another story.",
+     "means": "The things allow it.",
+     "next": "Ask, \"Which thing led them there?\""
+    },
+    {
+     "see": "Wants ten things.",
+     "means": "Your child has many ideas.",
+     "next": "Say, \"Three now. The rest goes into the next picture.\""
+    }
+   ],
+   "safety": "Hold pencils and pens point down when walking about. Small pieces (crayon bits, small things) are a choking risk for a child under 3 or one who mouths things. Use nothing breakable and no candles. Leave nothing on the floor where people walk."
+  }
+ },
+ "lines": {
+  "meet": "How do the two things meet in the picture? Tap one. Then tap the check mark.",
+  "meet.over": "A part of one thing is hidden, so the other one looks nearer.",
+  "meet.touch": "Both are whole and there is no gap. It is hard to tell which one is nearer.",
+  "meet.gap": "You can see what lies behind, between the two.",
+  "scene.row": "What gives it more depth?",
+  "scene.row.why": "What is partly hidden must be farther away. That is how the eye sees depth.",
+  "scene.hide": "What could you do?",
+  "scene.hide.why": "A thing may be partly hidden, but some of its shape must show. Half hidden is often plenty.",
+  "scene.lamps": "How do you get a calmer scene?",
+  "scene.lamps.why": "One light gives each thing one shadow. They all point the same way.",
+  "scene.seat": "What can you change?",
+  "scene.seat.why": "From another seat other things overlap. Sit lower and the tall ones stand higher.",
+  "scene.high": "What might bring in some up and down?",
+  "scene.high.why": "High and low side by side make a lively edge along the top. A tall thing is one way, a pile of books another.",
+  "scene.kiss": "What is a simple cure?",
+  "scene.kiss.why": "Two edges that just meet seem glued together. A clear overlap or a clear gap is easier to read.",
+  "scene.days": "What is the best plan?",
+  "scene.days.why": "Cut fruit spoils and changes its color. Hard, dry things do not.",
+  "scene.window": "Why?",
+  "scene.window.why": "The Sun seems to travel across the sky. A lamp stays where it is.",
+  "scene.one": "What is worth a try?",
+  "scene.one.why": "Fewer things are easier to place and to see. You can always add one again."
+ }
+}

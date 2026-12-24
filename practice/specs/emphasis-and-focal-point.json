@@ -1,0 +1,410 @@
+{
+ "topic": "emphasis-and-focal-point",
+ "understand": {
+  "order": "a picture can have a first, a second and a third place to look at; that is a rank, not a fault",
+  "rivals": "when two places are equally strong, the eye may jump between them; sometimes that is wanted",
+  "shift": "you can move the focus without moving anything: change light and dark, sharp and soft, or detail",
+  "down": "turning one thing down works as well as turning another one up",
+  "fit": "the first place should be what the picture is about; otherwise it works against you",
+  "people": "viewers differ: many look at the same strong places, but not all in the same order"
+ },
+ "can": {
+  "why": {
+   "claim": "explain",
+   "does": "decides what to turn up or down"
+  },
+  "loud": {
+   "claim": "recognize",
+   "does": "puts things in order by how much they stand out"
+  },
+  "rank": {
+   "claim": "produce",
+   "does": "makes a first, second and third place and tests them"
+  },
+  "shift": {
+   "claim": "transfer",
+   "does": "moves the focus without moving anything"
+  },
+  "rivals": {
+   "claim": "transfer",
+   "does": "uses or ends a tie of two strong places"
+  }
+ },
+ "errors": {
+  "only-turns-up": {
+   "looks": "makes the wanted thing stronger and stronger",
+   "suggests": "does not think of the neighbors",
+   "next": "ask: whom could you make quieter?"
+  },
+  "moves-it": {
+   "looks": "wants to move or enlarge the thing",
+   "suggests": "the best-known way",
+   "next": "say: today all stay where they are"
+  },
+  "one-place-only": {
+   "looks": "thinks that only one place may stand out",
+   "suggests": "has learned that there is one focal point",
+   "next": "ask: what do you see after that?"
+  },
+  "star-of-the-wrong-thing": {
+   "looks": "lets something unimportant win",
+   "suggests": "did not ask what the picture is about",
+   "next": "ask: what should people remember?"
+  },
+  "everybody-sees-the-same": {
+   "looks": "is sure that all viewers go the same way",
+   "suggests": "may only have asked one person",
+   "next": "ask two more people"
+  },
+  "swaps-two-steps": {
+   "looks": "puts two steps the wrong way round",
+   "suggests": "the two may be close",
+   "next": "nearly shut your eyes: which one vanishes first?"
+  },
+  "starts-at-the-end": {
+   "looks": "begins at the other end",
+   "suggests": "may have turned the question round",
+   "next": "read the question again"
+  },
+  "forgets-what-light-does": {
+   "looks": "thinks that the first place stays, as nothing was moved",
+   "suggests": "may not have thought of the light",
+   "next": "in a dim room switch on one lamp: where do you look now?"
+  }
+ },
+ "lines": {
+  "white": "all dots are equally big, on white paper. put them in order, from the one you notice last to the one you notice first.",
+  "white.why": "the more a dot differs from the white paper, the sooner it is seen",
+  "black": "all dots are equally big, on black paper. put them in order, from the one you notice last to the one you notice first.",
+  "black.why": "on black paper the light dots differ most | the order turns round",
+  "dial.girl": "what is the simplest cure?",
+  "dial.girl.why": "the bucket is not what the picture is about | turn it down, and the girl can win",
+  "dial.stay": "what could you do?",
+  "dial.stay.why": "less contrast makes the bridge quieter | the boat stays as it is and still comes first",
+  "dial.three": "is it a fault that three things stand out?",
+  "dial.three.why": "first, second, third: the eye finds more and more | it gets difficult when all three are equally strong",
+  "dial.tie": "when is that just right?",
+  "dial.tie.why": "two equal rivals make a tie | for a contest that tells the story",
+  "dial.sign": "what goes wrong?",
+  "dial.sign.why": "the first place should hold what matters most | let owl and word trade their strength",
+  "dial.ask": "what do you know now?",
+  "dial.ask.why": "viewers differ | ask two or three more",
+  "dial.blur": "what does the blur do?",
+  "dial.blur.why": "sharp edges stand out beside soft ones | the photographer turned the flowers down",
+  "dial.wash": "the parrot is dry and done. what now?",
+  "dial.wash.why": "both are at full strength already | the way is down, not up",
+  "dial.light": "nothing was moved. where do you look now?",
+  "dial.light.why": "the light has moved the focus | painters use this without moving a thing"
+ },
+ "tasks": [
+  {
+   "id": "from-last-to-first",
+   "can": "loud",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "items": 8,
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "white",
+      "steps": [
+       "A white dot",
+       "A very pale gray dot",
+       "A light gray dot",
+       "A middle gray dot",
+       "A dark gray dot",
+       "A black dot"
+      ]
+     },
+     {
+      "id": "black",
+      "steps": [
+       "A black dot",
+       "A very dark gray dot",
+       "A middle gray dot",
+       "A light gray dot",
+       "A white dot"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "turn-it-up-or-turn-it-down",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "gen": "askAbout",
+   "params": {
+    "ask": "dial",
+    "items": [
+     {
+      "id": "girl",
+      "show": "A picture is about a girl and her lost dog. Everybody looks at a bright red bucket first.",
+      "a": "A dull gray bucket",
+      "no": {
+       "A girl twice as big, who hides the house": "only-turns-up",
+       "Two red buckets": "star-of-the-wrong-thing"
+      }
+     },
+     {
+      "id": "stay",
+      "show": "Nothing may be moved or made bigger. You want the boat to be seen before the bridge.",
+      "a": "Make the bridge paler",
+      "no": {
+       "Move the boat": "moves-it",
+       "Draw the boat three times as long as it is now": "moves-it"
+      }
+     },
+     {
+      "id": "three",
+      "show": "People see the clown first, then the ball, then the small dog behind the curtain.",
+      "a": "No, they have an order",
+      "no": {
+       "Yes, a picture may have only one such place": "one-place-only",
+       "Yes, the dog must go": "one-place-only"
+      }
+     },
+     {
+      "id": "tie",
+      "show": "Two knights face each other, equally big, equally bright. Your eye jumps from one to the other.",
+      "a": "When it is about a contest",
+      "no": {
+       "Never, since only one place may be strong": "one-place-only",
+       "When it is about the sky above the two of them": "star-of-the-wrong-thing"
+      }
+     },
+     {
+      "id": "sign",
+      "show": "A sign says: Library closed on Friday. First you see a big smiling owl. The word closed is tiny and gray.",
+      "a": "What matters most is the last thing that you notice",
+      "no": {
+       "The owl should be even bigger": "star-of-the-wrong-thing",
+       "Nothing, since everybody reads every word anyway": "everybody-sees-the-same"
+      }
+     },
+     {
+      "id": "ask",
+      "show": "You show your picture to one friend, who sees the moon first, as you planned.",
+      "a": "That it worked for this friend, and no more than that",
+      "no": {
+       "That all people will see the moon first": "everybody-sees-the-same",
+       "That nobody will see the stars": "one-place-only"
+      }
+     },
+     {
+      "id": "blur",
+      "show": "In a photo the bee is sharp. The flowers around it are soft and blurred.",
+      "a": "It lets the bee come first",
+      "no": {
+       "It makes the flowers come first, as they are odd": "star-of-the-wrong-thing",
+       "Nothing, as the bee is the same": "only-turns-up"
+      }
+     },
+     {
+      "id": "wash",
+      "show": "You painted a parrot in strong colors. The jungle behind it is just as strong, and the parrot is lost.",
+      "a": "Calm the jungle down",
+      "no": {
+       "Put more and more red on the parrot": "only-turns-up",
+       "Add another parrot": "only-turns-up"
+      }
+     },
+     {
+      "id": "light",
+      "show": "A room at noon: you look at the table. The same room at night, with only a lamp by the window.",
+      "a": "At the window, because the light is there now",
+      "no": {
+       "At the table, as it has not moved": "forgets-what-light-does",
+       "Everywhere, just as at noon": "forgets-what-light-does"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "first-second-third",
+   "can": "rank",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "job": "a poster for a lost mitten",
+      "a": "the mitten",
+      "b": "the phone number, a made-up one",
+      "c": "where it was lost"
+     },
+     {
+      "job": "the cover of a book about a brave snail",
+      "a": "the snail",
+      "b": "the title",
+      "c": "a bird that looks on from a branch"
+     },
+     {
+      "job": "an invitation to a puppet show",
+      "a": "the puppet",
+      "b": "the day",
+      "c": "the stage with its curtain"
+     }
+    ]
+   },
+   "materials": "paper, crayons or colored pencils | three paper scraps with 1, 2 and 3 on them",
+   "setup": "{job}",
+   "ask": "say: decide first: what should people see first, second, third? lay the scraps on the sheet. one plan: first {a}, second {b}, third {c} | draw it; the first gets the strongest contrast, the second less, the third little | show it for one breath to somebody: what did you see? then again for three breaths: and what else? | compare with the plan | if it went another way: turn one thing down before you turn another up",
+   "watch": [
+    {
+     "see": "the order comes out as planned",
+     "means": "can rank by strength",
+     "next": "ask: what did you do so that the second one stayed second?"
+    },
+    {
+     "see": "two things come out equal",
+     "means": "the usual trouble",
+     "next": "ask: which one may be quieter?"
+    },
+    {
+     "see": "the viewer sees number three first",
+     "means": "it has a strong color, or a face",
+     "next": "ask: what pulls there? turn that down"
+    },
+    {
+     "see": "a second viewer sees another order",
+     "means": "people differ",
+     "next": "ask a third; go by what most say"
+    }
+   ],
+   "safety": "pencils and pens: point down when walking about | small pieces: choking risk for a child under 3 or one who mouths things (crayon bits, paper scraps) | no real phone number, name or address"
+  },
+  {
+   "id": "move-the-focus-not-the-things",
+   "can": "shift",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "tool": "a soft pencil and an eraser: make things darker or paler",
+      "from": "the house",
+      "to": "the tree"
+     },
+     {
+      "tool": "tracing paper: lay a torn piece over what should be quiet",
+      "from": "the ship",
+      "to": "the lighthouse"
+     },
+     {
+      "tool": "detail: many small marks on one thing, none on the others",
+      "from": "the big cat",
+      "to": "the sleeping dog"
+     }
+    ]
+   },
+   "materials": "two equal drawings with three things on them; draw one and trace it, or copy it | for the change: {tool}",
+   "setup": "the three things sit side by side; at first {from} is seen first",
+   "ask": "say: now {to} should be first. nothing moves, nothing grows. you have only {tool} | your child bets how much it will take, does a little, steps back, does more | show both sheets to somebody who does not know the plan: what do you see first here? and there? | then bring the focus back again, on the second sheet, if it can be done | ask: did you turn one thing up or the others down? which was easier?",
+   "watch": [
+    {
+     "see": "works on the neighbors first",
+     "means": "knows that quiet helps",
+     "next": "ask: how quiet can they get before they vanish?"
+    },
+    {
+     "see": "asks to move it",
+     "means": "the known way",
+     "next": "say: that works too; today it stays"
+    },
+    {
+     "see": "nothing changes for the viewer",
+     "means": "the change is too small",
+     "next": "go on until you see it with nearly shut eyes"
+    },
+    {
+     "see": "both are now strong",
+     "means": "a tie",
+     "next": "ask: which of them gives way?"
+    }
+   ],
+   "safety": "pencils and pens: point down when walking about | gray eraser crumbs: do not blow, wipe them up | small pieces: choking risk for a child under 3 or one who mouths things (eraser, paper scraps)"
+  },
+  {
+   "id": "tie-or-winner",
+   "can": "rivals",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "two": "two goats on a narrow bridge",
+      "tie": "neither will step back",
+      "win": "one is already giving in"
+     },
+     {
+      "two": "the Sun and the Moon in one sky",
+      "tie": "nobody knows whether it is day or night",
+      "win": "the night has just begun"
+     },
+     {
+      "two": "two friends, each with half of a treasure map",
+      "tie": "both halves are needed",
+      "win": "one has a secret"
+     }
+    ]
+   },
+   "materials": "paper folded in two | crayons, colored pencils",
+   "setup": "the picture shows {two}; people and animals are made up",
+   "ask": "left half: a tie: {tie}. both must be equally strong | right half: the same two, but one comes first: {win}. change as little as you can | cover one half, show the other: where do you look? does your eye jump? | ask the viewer: what is going on here? | ask your child: which one change made the winner? | ask: which half do you want to look at longer? any answer is right",
+   "watch": [
+    {
+     "see": "makes the tie by equal size, color and distance",
+     "means": "knows what makes a rival",
+     "next": "ask: what tiny change would end the tie?"
+    },
+    {
+     "see": "the tie has a winner already",
+     "means": "one is a little bigger or looks at us",
+     "next": "nearly shut your eyes: which one stays longer?"
+    },
+    {
+     "see": "makes the winner huge",
+     "means": "size is the first idea",
+     "next": "say: once more, same size"
+    },
+    {
+     "see": "likes the tie better",
+     "means": "it can be exciting",
+     "next": "ask: what does the jumping do to the story?"
+    }
+   ],
+   "safety": "pencils and pens: point down when walking about | small pieces: choking risk for a child under 3 or one who mouths things (crayon bits)"
+  }
+ ],
+ "left_out": {
+  "which tools there are": "emphasis-establishing-focal-points",
+  "turning down the rest of a poster": "contrast-in-design",
+  "one right path for the eye": "studies find that viewers differ"
+ },
+ "sources": [
+  "https://mdpi.com/2411-5150/7/3/55",
+  "https://human.libretexts.org/Bookshelves/Art/Art_Introduction_and_Fundamentals/Introduction_To_Art_(Jones)/01%3A_Media_and_Techniques/1.03%3A_Principles_of_Design",
+  "https://arxiv.org/pdf/2610.30481 (summary only)"
+ ]
+}

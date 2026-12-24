@@ -26,53 +26,81 @@ status: validated
 # Contour Drawing: Outline and Edge Definition
 
 ## Core Idea
-Contour drawing traces the perceived edge or boundary of an object or form without looking at the paper (blind contour) or with minimal reference (sighted contour). This discipline trains direct observation and hand-eye coordination while loosening inhibition about 'correctness.' Contours are rarely perfectly smooth; nature's edges are varied, and capturing that variation produces convincing results.
+An outline is a line where a thing stops. It tells the shape, but not whether the thing is flat or round: a circle can be a ball, a plate or a hole. A line that runs across the thing, like a stripe on a sock, shows how it bends. Artists call it a cross-contour. A line can also be thick, thin or stop for a bit. With these three helps, line alone can show a solid thing.
+
+## How It's Best Learned
+
+1. Draw five equal circles. With lines inside only, turn them into five things, such as a ball, a plate and a clock.
+2. Put five strips of paper tape around a banana or a sturdy mug. Set it a little below your eyes.
+3. Draw only the strips you see, with no outline. Do they bend? Which one bends most?
+4. Do the same with a small box. The strips stay straight and turn at the corner.
+5. Take two things, one in front of the other. Draw them once with an even line.
+6. Draw them again, thicker where one lies in front. Let the line stop where you can hardly see the edge.
+7. Show it to somebody. Ask what is in front and what is round.
+
+If the stripes look wrong, hold a pencil level in front of a strip and see how far the strip bends away. If thick and thin do not show, make the difference bigger.
+
+Nobody eats a banana that had tape on it. Hold pencils point down when you walk about. Keep small bits of tape away from little children.
+
+## Common Misconceptions
+
+- "The outline tells what a thing is." You know it only because you know what you drew. Ask somebody else.
+- "A stripe is straight, so I draw it straight." On a round thing it bends on the paper.
+- "A line must never stop." Where the eye loses the edge, a gap can be right.
+- "Thick always means near." Some artists use thick for shade, some for near. Keep to one meaning in one drawing.
+- "Contour drawing means drawing without looking at the paper." That is one exercise. Here you may look as often as you like.
 
 ## Questions
 
 ```yaml
-- question: "A beginning artist draws a face using only the outer silhouette line. The result looks flat, like a coloring-book page. What is most likely missing?"
+- question: "You drew a circle for a ball. A friend thinks it is a plate. You may add one line and no shading. Which one helps most?"
   type: multiple-choice
   options:
-    - "Color and shading to fill in the form"
-    - "More precise measurement of facial proportions"
-    - "Cross-contour lines that travel across the surface and reveal the three-dimensional structure of the form"
-    - "A detailed background to create contrast with the figure"
-  answer: 2
-  explanation: "Pure outline captures the 2D silhouette but loses all volume information. Cross-contour lines — the curve of a cheekbone, the wrinkle of a brow — describe surface topography and communicate that the form is three-dimensional. Without them, even an accurate outline will look flat. This is why contour drawing is not just about tracing the edge of a shape."
+    - "A second line around the outside of the circle"
+    - "A straight line from side to side"
+    - "A line under it for the table top"
+    - "A curved stripe that goes over the ball"
+  answer: 3
+  explanation: "A stripe on a ball bends on the paper. The bend shows that the surface is round. A straight line would make it look flat."
 
-- question: "What does a soft or 'lost' edge in a contour drawing communicate about the form?"
+- question: "A white rabbit sits in the snow. On one side you cannot see where it stops. What may you do with your line there?"
   type: multiple-choice
   options:
-    - "A mistake where the pencil slipped or pressure was uneven"
-    - "A hard corner where two surface planes meet at a sharp angle"
-    - "A gradual surface turn, similar values merging, or atmospheric softness — areas where two regions blend rather than sharply contrast"
-    - "An unfinished area that the artist intended to complete later"
+    - "Draw it extra thick all the way around"
+    - "Draw it twice, so that it is easy to find"
+    - "Leave a small gap in the line"
+    - "Color the snow black around the whole rabbit"
   answer: 2
-  explanation: "Edge quality carries spatial information. A hard, crisp edge signals a sudden surface change (like the corner of a box) or strong contrast between object and background. A soft or lost edge signals a gradual turn (like a cheek curving away), two areas of similar value merging, or atmospheric haze. Varying edge quality with line weight is how a contour drawing communicates light and depth using only line."
+  explanation: "Where the eye loses the edge, the line may stop. The rest of the line is enough to see the rabbit."
 
-- question: "Varying line weight in a contour drawing — pressing harder for sharp edges and lifting for soft ones — can create the illusion of depth and light using only a single drawing tool."
+- question: "Two apples lie one in front of the other. A thicker line on the front one can make it easier to see which is in front."
   type: true-false
   answer: true
-  explanation: "Line weight is one of the most expressive tools available in contour drawing. Heavy pressure produces dark, definite edges that advance visually; light pressure produces soft, receding edges. By modulating pressure in response to observed edge quality, a skilled contour drawing can communicate light source, form volume, and spatial recession without any shading or color."
+  explanation: "The difference helps the eye. It is a common way, but not a law. It only has to stay the same in one drawing."
 
-- question: "Blind contour drawing is primarily a test of accuracy — a well-executed blind contour should look exactly like the subject."
+- question: "A strip of tape is wrapped around a mug. You look at the mug from a little above. On your paper the strip is a straight line."
   type: true-false
   answer: false
-  explanation: "Blind contour drawing is a training exercise for hand-eye coordination and observational discipline, not a test of accuracy. The drawing is often distorted or disconnected, and that is acceptable. The goal is to slow down perception, force the eye to follow every edge carefully, and break the habit of drawing what you think something looks like rather than what you actually see."
+  explanation: "The strip bends on the paper, because the mug is round. On a flat side of a box it would be straight."
 
-- question: "Why is relying only on outline (silhouette) insufficient for capturing the full three-dimensional character of a subject in a drawing?"
+- question: "Somebody draws one plain circle. Name three things it could be. What would you add to show which one it is?"
   type: short-answer
-  answer: "Outline only shows where the object ends and the background begins — its 2D shape. It cannot show whether a surface curves, turns, or recedes in space. A circle outline could be a ball, a plate, or a coin. Cross-contour lines and varied edge quality add the information about surface direction and depth that turns a flat silhouette into a convincing three-dimensional form."
-  explanation: "The limitation of pure outline is that it converts a three-dimensional object into a flat shape. Cross-contour lines — wrapping across the surface rather than tracing the edge — are what communicate volume. Think of the rings on a topographic map: they describe the three-dimensional landscape using lines on a flat surface. Contour drawing uses the same principle, and understanding this distinction is what separates beginning from intermediate drawing observation."
+  answer: "It could be a ball, a plate or a hole, for example. A bent stripe shows a ball, a second circle inside shows the rim of a plate, dark inside shows a hole."
+  explanation: "The outline only shows where a thing stops. Lines inside show what its surface does. Other answers are right too."
 ```
 
 ## Explainer
 
-From your contour drawing fundamentals, you know the basic practice: tracing the edges of what you see with a continuous line. This topic deepens that practice by asking you to think critically about what an "edge" actually is and how different kinds of edges communicate different information about form.
+Draw a circle. Is it a ball, a plate, a coin or a hole? Nobody knows. An outline only shows where a thing stops. Think of a black paper cutout: you know the shape and nothing else.
 
-An **outline** is the simplest kind of contour — the silhouette boundary where an object ends and the background begins. If you cut a shape out of black paper and laid it on a white surface, the outline is what you'd see. Outlines communicate shape but not much else. A circle outline could be a ball, a plate, a coin, or a hole. The limitation of pure outline is that it flattens everything into a two-dimensional silhouette. This is why beginning artists who rely on outline alone produce work that looks like coloring-book pages rather than observed reality.
+The first help is lines across. A stripe on a sock goes around your ankle. On paper it bends, and the bend says "round". On a box, a strip stays straight and turns at the corner. Artists call these lines cross-contours. A map of hills has such lines too.
 
-**Cross-contour lines** solve this problem. These are lines that travel across the surface of a form rather than around its edge, revealing the form's three-dimensional structure. Imagine wrapping a rubber band around a cylinder — the rubber band's curve tells you the surface is round even without shading. When you draw the lip of a cup, the curve of a collar, or the wrinkles across a knuckle, you're drawing cross-contours that communicate volume. The key insight is that contour drawing is not just about tracing outlines — it's about selecting which edges carry the most spatial information and emphasizing those.
+The second help is lines inside, where one part covers another, such as your thumb in front of your palm.
 
-Edge quality — whether a line is sharp, soft, thick, or thin — carries enormous information. A hard, crisp edge suggests a sudden change in surface plane (the corner of a box) or a strong contrast between object and background. A soft or lost edge suggests a gradual surface turn (the side of a cheek curving away), atmospheric haze, or similar values merging. Varying your line weight — pressing harder where edges are sharp and lifting where they soften — creates the illusion of depth and light with nothing but a single drawing tool. The practice of **sighted contour drawing** (glancing between subject and paper) trains you to make these edge-quality decisions in real time, translating three-dimensional observation into expressive line on a flat surface.
+The third help is the line itself. It can be thick, thin or gone. An apple in front can have the thicker line. A white rabbit sits in the snow. Where you cannot see its edge, let the line stop. Your eye fills it in.
+
+There is no fixed rule for thick and thin. Some artists use thick for shade, some for near. Keep to one meaning in one drawing. Other artists use the same thin line everywhere, and that is a style too.
+
+Try it now. Put tape stripes on a banana. Draw the stripes only, then ask somebody what it is.
+
+Can you draw a ball with three lines?

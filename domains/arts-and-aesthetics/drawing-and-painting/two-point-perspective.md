@@ -22,60 +22,82 @@ status: validated
 # Two-Point Perspective
 
 ## Core Idea
-Two-point perspective places two vanishing points on the horizon line — one to the left and one to the right — allowing the artist to draw objects seen from a corner angle rather than head-on. Each set of receding horizontal edges converges to one of the two vanishing points, while vertical edges remain vertical. This system is essential for drawing buildings, furniture, and any box-like form seen at an oblique angle. It more closely matches how we actually perceive objects in everyday environments.
+Two-point perspective is for things that turn a corner toward you, such as a house at a street corner or a box. Two sides run away from you, one to the left and one to the right. Each side has its own vanishing point, and both sit on the horizon line, which is as high as your eyes. Upright edges stay upright. If a side faces you flat, one point is enough.
 
 ## How It's Best Learned
-Set two vanishing points far apart at the edges of a large sheet, draw a vertical center line for the front corner of a box, and use a ruler to run edges to each vanishing point. Practice drawing cityscapes and interior corners with this system before attempting freehand two-point perspective.
+Look at houses from the sidewalk with a grown-up, or in photos. Hold pencils point down when you walk.
+
+1. Hold a small box with one upright edge toward you.
+2. Take a big sheet, the long way. Draw a level line across and a dot near each end.
+3. In the middle, draw the nearest edge, upright, finger long.
+4. Draw light lines from its top and its bottom to both dots.
+5. Close each side with an upright line between the light lines.
+6. For the top, draw a light line from the left corner to the right dot, and one from the right corner to the left dot.
+7. Add a door on one side and a window on the other. Ask for each edge: left dot, right dot or upright?
+8. Draw one box below the line and one above it.
+
+If you are not sure which dot, lay a finger on the edge. Which side is it on? If the box looks stretched, move the dots farther apart, on paper strips taped to the sides. If it seems to fall, check the uprights against the paper edge.
+
+Keep tape strips where nobody trips.
 
 ## Common Misconceptions
-- Placing the two vanishing points too close together produces extreme, distorted foreshortening. Keep them far apart on the horizon line for natural-looking proportions.
-- Beginners sometimes converge vertical lines as well — in two-point perspective, all verticals stay perfectly vertical.
+- "All edges go to the points." Upright ones do not.
+- "One point is enough for a corner." Each side runs its own way and needs its own.
+- "The points should sit close to the box." Then it looks stretched. Far apart is calmer.
+- "The points can sit anywhere." Both belong on the horizon line, as high as your eyes.
+- "Two points are better than one." It depends on the view. A hallway seen straight needs one.
 
 ## Questions
 
 ```yaml
-- question: "In a two-point perspective drawing of a building corner, which edges converge to the LEFT vanishing point?"
+- question: "A house corner points at you. The wall with the door runs off to the left, the wall with the windows to the right. Which edge runs to the right point?"
   type: multiple-choice
   options:
-    - "All edges that recede into space, regardless of which face they belong to"
-    - "The vertical edges of the building"
-    - "The horizontal edges of the left-facing wall only"
-    - "All horizontal edges on both visible faces of the building"
-  answer: 2
-  explanation: "Each vanishing point governs one set of receding edges — the edges of one face. The left vanishing point pulls the horizontal edges of the left-facing wall; the right vanishing point pulls the horizontal edges of the right-facing wall. Vertical edges don't converge to either vanishing point — they remain vertical. Option A (all receding edges to one point) describes one-point perspective, not two-point."
+    - "The sill of a window"
+    - "The top of the door"
+    - "The house corner itself"
+    - "The gutter above the wall that has the door in it"
+  answer: 0
+  explanation: "The sill lies on the wall with the windows, and that wall runs off to the right. The top of the door and its gutter run to the left point. The corner is upright."
 
-- question: "An artist drawing a building in two-point perspective tilts the vertical lines slightly inward at the top, thinking this will make the building look more dramatic. What is the correct approach?"
+- question: "In your drawing the upright edges of a house lean toward the points. It seems to fall over. What do you change?"
   type: multiple-choice
   options:
-    - "This is correct — more vanishing points always improve realism"
-    - "In two-point perspective, vertical lines must remain perfectly vertical; converging verticals only appear in three-point perspective when viewing at a steep up or down angle"
-    - "Vertical lines should converge downward toward the ground, not upward"
-    - "Two-point perspective does not allow any vertical lines at all"
-  answer: 1
-  explanation: "Tilting the verticals introduces a third vanishing point above or below the drawing — that is three-point perspective, which depicts extreme upward or downward viewing angles. Two-point perspective assumes you are looking straight ahead (not dramatically up or down), so vertical edges stay parallel to each other and to the sides of your paper. Tilting them by accident creates an unstable, distorted look."
+    - "Move the points higher"
+    - "Add more windows"
+    - "Make the lines much thinner"
+    - "Draw them upright again"
+  answer: 3
+  explanation: "Only the edges that run away from you go to the points. When you look straight ahead, upright edges stay upright."
 
-- question: "In two-point perspective, both sets of receding horizontal edges converge to the same vanishing point."
+- question: "You look at a shoebox. Its front faces you flat. You need two vanishing points to draw it."
   type: true-false
   answer: false
-  explanation: "That would be one-point perspective. In two-point perspective, each set of receding horizontal edges has its own vanishing point — left-face edges converge to the left VP, right-face edges converge to the right VP. This is precisely what makes two-point perspective necessary for corner views: neither face points directly at the viewer, so each needs its own convergence point."
+  explanation: "The front faces you, so its edges stay level and upright. Only the edges that run straight away need a point. One is enough."
 
-- question: "Placing two vanishing points very close together in a two-point perspective drawing will make the subject look more natural and proportionate."
+- question: "If you move the two points farther apart, a box between them looks calmer and less stretched."
   type: true-false
-  answer: false
-  explanation: "The opposite is true. When the two vanishing points are close together, the convergence lines rush steeply toward each other, producing extreme foreshortening — like a fisheye lens. Natural-looking two-point perspective requires the vanishing points to be placed far apart, typically two to three times the width of the subject or even off the drawing surface."
+  answer: true
+  explanation: "Points that are close together make the edges slant steeply. Far apart, they slant less. The points may even lie outside the paper."
 
-- question: "Why does two-point perspective require two vanishing points instead of one? What visual situation makes a second point necessary?"
+- question: "Why does a house corner that points at you need two vanishing points?"
   type: short-answer
-  answer: "Two vanishing points are needed when the viewer sees an object at a corner angle — neither face of the object points directly at the viewer. Each visible face has its own set of receding horizontal edges, and each set must converge to its own point on the horizon. One vanishing point handles objects seen head-on (one face receding); two vanishing points handle objects seen at a corner (two faces receding in different directions)."
-  explanation: "One-point perspective works when one face is parallel to the picture plane — the viewer looks straight down a corridor or road. The moment an object is turned so the viewer sees a corner, both faces are oblique, and each needs its own vanishing point. Recognizing this relationship — viewing angle determines how many vanishing points are required — is the conceptual foundation of the entire perspective system."
+  answer: "Two walls run away from you, in two directions. Each direction has its own point."
+  explanation: "If one wall faced you flat, only the other direction would run away, and one point would be enough."
 ```
 
 ## Explainer
 
-In one-point perspective, you learned to draw objects that face you head-on, with all receding edges converging to a single vanishing point on the horizon line. That system works beautifully for corridors, roads, and anything you see straight down the middle — but it breaks down the moment you turn a corner. If you look at the corner of a building, neither face points directly at you, so both sets of horizontal edges recede into space. **Two-point perspective** solves this by placing two vanishing points on the horizon line, one to the left and one to the right, each governing one set of receding edges.
+You know the hallway, where all that runs away goes to one point. Now stand at a street corner and look at the corner of a house. No wall faces you. One runs off to the left and one to the right. So you need two points.
 
-The setup begins the same way as one-point perspective: establish a **horizon line** at eye level. Then place two vanishing points on that line, ideally near the edges of your drawing surface or even beyond it. The key structural element is the **leading vertical edge** — the corner of the object closest to you. Draw this vertical line first, then run lines from its top and bottom to both vanishing points. These four converging lines define the two visible faces of your box. Close each face with a vertical line, and you have a convincing three-dimensional form seen from an angle.
+Draw the horizon line as before, as high as your eyes. Put both points on it, far apart. Begin with the nearest edge. It is upright and it is the longest. Its top and bottom send lines to both points. Between them lie the walls.
 
-The critical rule that distinguishes two-point from three-point perspective is that **all vertical lines remain perfectly vertical**. You are not tilting your head up or down — you are simply turning to see the corner of an object. The two vanishing points handle the horizontal recession on both faces, but vertical edges stay parallel to each other and to the edges of your paper. This constraint keeps the drawing grounded and prevents the warped, "falling building" look that beginners accidentally create.
+For each edge, ask three questions. Is it on the wall that runs left? Is it on the wall that runs right? Or is it upright? The top of a door in the left wall goes to the left point. The sides of the door stay upright.
 
-Spacing matters enormously. If you place your two vanishing points too close together, the convergence becomes extreme — edges rush toward each other and the object looks like it was photographed with a fisheye lens. A good rule of thumb is to keep the vanishing points at least two to three times the width of the object apart. As you gain confidence, try drawing a row of buildings along a street: each building shares the same two vanishing points (because they share the same orientation), but their leading edges sit at different positions, creating a convincing cityscape with consistent spatial logic built on the same one-point foundation you already know.
+Below the line, you see the top of a box. Above it, you see the underside. Points close together look wild and stretched, which is good for a comic. Points far apart look calm. They may lie outside the paper.
+
+On a straight street, all houses that are lined up share the same two points. A crate that is turned another way has its own.
+
+A flat front needs one point. A corner needs two.
+
+What do you see from your seat, a front or a corner?

@@ -1,0 +1,729 @@
+{
+ "topic": "two-point-perspective",
+ "understand": {
+  "corner": "when a corner of a house or a box points at you, both sides run away from you",
+  "two": "so each side has its own vanishing point on the horizon line, one far to the left, one far to the right",
+  "up": "the upright edges stay upright, and the nearest one is drawn first and is the longest",
+  "far": "points that are close together make the box look stretched and sharp; far apart looks calmer",
+  "line": "both points sit on one line, as high as your eyes"
+ },
+ "can": {
+  "which": {
+   "claim": "recognize",
+   "does": "knows which edge goes to which point"
+  },
+  "one": {
+   "claim": "recognize",
+   "does": "tells when one point is enough and when two are needed"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "finds what is wrong in a corner drawing"
+  },
+  "box": {
+   "claim": "produce",
+   "does": "draws a box from its nearest edge"
+  },
+  "apart": {
+   "claim": "explain",
+   "does": "compares points close together and far apart"
+  },
+  "find": {
+   "claim": "transfer",
+   "does": "finds both points in a photo"
+  }
+ },
+ "errors": {
+  "swaps-the-sides": {
+   "looks": "sends an edge to the other point",
+   "suggests": "may not ask on which side it lies",
+   "next": "lay a finger on the edge: on which wall is it?"
+  },
+  "tips-the-uprights": {
+   "looks": "sends an upright edge to a point",
+   "suggests": "may think that all edges run away",
+   "next": "ask: does this edge go up, or away from you?"
+  },
+  "keeps-it-upright": {
+   "looks": "lets an edge stay upright that runs away",
+   "suggests": "may be a slip",
+   "next": "trace the edge in the air"
+  },
+  "one-is-enough": {
+   "looks": "wants one point where two are needed",
+   "suggests": "knows it from the hallway",
+   "next": "ask: do you look at a flat front or at a corner?"
+  },
+  "two-for-everything": {
+   "looks": "wants two points where one is enough",
+   "suggests": "has a new tool",
+   "next": "ask: does one side face you flat?"
+  },
+  "points-too-close": {
+   "looks": "does not think of the distance of the points",
+   "suggests": "the paper is small",
+   "next": "tape a strip of paper to each side and move the points out"
+  },
+  "loses-the-eye-line": {
+   "looks": "forgets that the line is as high as the eyes",
+   "suggests": "may see it as a mere helper",
+   "next": "ask: do you see the top of the box, or its underside?"
+  },
+  "forgets-near-is-longest": {
+   "looks": "does not use that the nearest upright edge is the longest",
+   "suggests": "may see all edges of a box as equal, as they are on the real box",
+   "next": "ask: which edge is closest to you? measure it and the far one in the drawing"
+  },
+  "forgets-the-direction": {
+   "looks": "counts things, not the directions of their sides",
+   "suggests": "may not be asking which way the sides run",
+   "next": "lay two blocks side by side, then turn one: which sides still run the same way?"
+  },
+  "keeps-it-level": {
+   "looks": "leaves an edge level that runs away",
+   "suggests": "knows that the real edge is level",
+   "next": "hold a box with one corner toward your child, below the eyes: does its top edge look level?"
+  }
+ },
+ "lines": {
+  "edge": "a house corner points at you. the wall with the door runs off to the left, the wall with the windows runs off to the right. where does this edge go?",
+  "edge.left": "it lies on the wall with the door, and that wall runs off to the left",
+  "edge.right": "it lies on the wall with the windows, and that wall runs off to the right",
+  "edge.up": "this edge stands upright, and upright edges stay upright here",
+  "many": "how many vanishing points do you need to draw this?",
+  "many.one": "you look at it straight on, so only the edges that run straight away need a point",
+  "many.two": "you look at a corner, so two sides run off in two directions",
+  "mend.tilt": "what do you change?",
+  "mend.tilt.why": "only edges that run away go to the points | with your head level, uprights stay upright",
+  "mend.close": "what helps?",
+  "mend.close.why": "close points pull the edges into steep slants | move them out, even beyond the paper",
+  "mend.height": "where do they belong?",
+  "mend.height.why": "level edges lead to the line that is as high as your eyes | that is true for both sides",
+  "mend.start": "which edge do you draw first?",
+  "mend.start.why": "from its top and its bottom the lines run to both points | it is the longest upright edge in the drawing",
+  "mend.top": "what can you see besides two sides?",
+  "mend.top.why": "below the line means below your eyes | so you look down on it",
+  "mend.row": "how many points do you need for all three?",
+  "mend.row.why": "lined up means that the sides are parallel. So the three houses share both points.",
+  "mend.turned": "can it use the same two points?",
+  "mend.turned.why": "its sides run in other directions | its points lie on the same horizon line, but in other places",
+  "mend.far": "what is wrong?",
+  "mend.far.why": "the lines to the point come together | so an edge farther back has less room",
+  "mend.window": "what should it do?",
+  "mend.window.why": "the window lies on that wall and follows it | its sides stay upright"
+ },
+ "tasks": [
+  {
+   "id": "which-point-does-it-run-to",
+   "can": "which",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "ask": "edge",
+    "groups": {
+     "left": "To the left point",
+     "right": "To the right point",
+     "up": "Straight up and down"
+    },
+    "items": [
+     {
+      "t": "The top of the door",
+      "g": "left",
+      "e": {
+       "right": "swaps-the-sides",
+       "up": "keeps-it-upright"
+      }
+     },
+     {
+      "t": "The step in front of the door, its long edge along the wall",
+      "g": "left",
+      "e": {
+       "right": "swaps-the-sides",
+       "up": "keeps-it-upright"
+      }
+     },
+     {
+      "t": "The gutter above the door",
+      "g": "left",
+      "e": {
+       "right": "swaps-the-sides",
+       "up": "keeps-it-upright"
+      }
+     },
+     {
+      "t": "Where the wall with the door meets the ground",
+      "g": "left",
+      "e": {
+       "right": "swaps-the-sides",
+       "up": "keeps-it-upright"
+      }
+     },
+     {
+      "t": "The lower edge of the house number beside the door",
+      "g": "left",
+      "e": {
+       "right": "swaps-the-sides",
+       "up": "keeps-it-upright"
+      }
+     },
+     {
+      "t": "A row of bricks above the door",
+      "g": "left",
+      "e": {
+       "right": "swaps-the-sides",
+       "up": "keeps-it-upright"
+      }
+     },
+     {
+      "t": "The rail of a bench that stands along the wall with the door",
+      "g": "left",
+      "e": {
+       "right": "swaps-the-sides",
+       "up": "keeps-it-upright"
+      }
+     },
+     {
+      "t": "The sill of a window",
+      "g": "right",
+      "e": {
+       "left": "swaps-the-sides",
+       "up": "keeps-it-upright"
+      }
+     },
+     {
+      "t": "The top of a window",
+      "g": "right",
+      "e": {
+       "left": "swaps-the-sides",
+       "up": "keeps-it-upright"
+      }
+     },
+     {
+      "t": "The gutter above the windows",
+      "g": "right",
+      "e": {
+       "left": "swaps-the-sides",
+       "up": "keeps-it-upright"
+      }
+     },
+     {
+      "t": "Where the wall with the windows meets the ground",
+      "g": "right",
+      "e": {
+       "left": "swaps-the-sides",
+       "up": "keeps-it-upright"
+      }
+     },
+     {
+      "t": "The long edge of a flower box below a window",
+      "g": "right",
+      "e": {
+       "left": "swaps-the-sides",
+       "up": "keeps-it-upright"
+      }
+     },
+     {
+      "t": "A row of bricks between two windows",
+      "g": "right",
+      "e": {
+       "left": "swaps-the-sides",
+       "up": "keeps-it-upright"
+      }
+     },
+     {
+      "t": "A clothesline stretched tight and level along the wall with the windows",
+      "g": "right",
+      "e": {
+       "left": "swaps-the-sides",
+       "up": "keeps-it-upright"
+      }
+     },
+     {
+      "t": "The house corner that points at you",
+      "g": "up",
+      "e": {
+       "left": "tips-the-uprights",
+       "right": "tips-the-uprights"
+      }
+     },
+     {
+      "t": "The side of the door",
+      "g": "up",
+      "e": {
+       "left": "tips-the-uprights",
+       "right": "tips-the-uprights"
+      }
+     },
+     {
+      "t": "The side of a window",
+      "g": "up",
+      "e": {
+       "left": "tips-the-uprights",
+       "right": "tips-the-uprights"
+      }
+     },
+     {
+      "t": "The far end of the wall with the windows",
+      "g": "up",
+      "e": {
+       "left": "tips-the-uprights",
+       "right": "tips-the-uprights"
+      }
+     },
+     {
+      "t": "The far end of the wall with the door",
+      "g": "up",
+      "e": {
+       "left": "tips-the-uprights",
+       "right": "tips-the-uprights"
+      }
+     },
+     {
+      "t": "A rain pipe from the roof down to the ground",
+      "g": "up",
+      "e": {
+       "left": "tips-the-uprights",
+       "right": "tips-the-uprights"
+      }
+     },
+     {
+      "t": "The post of the street lamp in front of the house",
+      "g": "up",
+      "e": {
+       "left": "tips-the-uprights",
+       "right": "tips-the-uprights"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-point-or-two",
+   "can": "one",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "ask": "many",
+    "groups": {
+     "one": "One",
+     "two": "Two"
+    },
+    "items": [
+     {
+      "t": "You look straight down a long hallway",
+      "g": "one",
+      "e": {
+       "two": "two-for-everything"
+      }
+     },
+     {
+      "t": "A shoebox with its front flat toward you",
+      "g": "one",
+      "e": {
+       "two": "two-for-everything"
+      }
+     },
+     {
+      "t": "A straight, empty road, seen from its middle",
+      "g": "one",
+      "e": {
+       "two": "two-for-everything"
+      }
+     },
+     {
+      "t": "A bus seen from exactly behind, straight down the road",
+      "g": "one",
+      "e": {
+       "two": "two-for-everything"
+      }
+     },
+     {
+      "t": "A room, and you face its back wall",
+      "g": "one",
+      "e": {
+       "two": "two-for-everything"
+      }
+     },
+     {
+      "t": "A store aisle, seen from its end",
+      "g": "one",
+      "e": {
+       "two": "two-for-everything"
+      }
+     },
+     {
+      "t": "A tunnel, seen from its middle",
+      "g": "one",
+      "e": {
+       "two": "two-for-everything"
+      }
+     },
+     {
+      "t": "A stage, seen from the middle seat",
+      "g": "one",
+      "e": {
+       "two": "two-for-everything"
+      }
+     },
+     {
+      "t": "A dresser that stands flat in front of you",
+      "g": "one",
+      "e": {
+       "two": "two-for-everything"
+      }
+     },
+     {
+      "t": "A straight pier, seen from its start",
+      "g": "one",
+      "e": {
+       "two": "two-for-everything"
+      }
+     },
+     {
+      "t": "A house at a street corner, its corner toward you",
+      "g": "two",
+      "e": {
+       "one": "one-is-enough"
+      }
+     },
+     {
+      "t": "A shoebox turned so that one edge points at you",
+      "g": "two",
+      "e": {
+       "one": "one-is-enough"
+      }
+     },
+     {
+      "t": "A bus that stands slantwise to you, so that you see front and side",
+      "g": "two",
+      "e": {
+       "one": "one-is-enough"
+      }
+     },
+     {
+      "t": "A room, and you look into one of its corners",
+      "g": "two",
+      "e": {
+       "one": "one-is-enough"
+      }
+     },
+     {
+      "t": "A square tower; you see two walls, both slanting away",
+      "g": "two",
+      "e": {
+       "one": "one-is-enough"
+      }
+     },
+     {
+      "t": "A brick lying on the ground, turned toward you with one corner",
+      "g": "two",
+      "e": {
+       "one": "one-is-enough"
+      }
+     },
+     {
+      "t": "A bed seen from beyond one of its corners",
+      "g": "two",
+      "e": {
+       "one": "one-is-enough"
+      }
+     },
+     {
+      "t": "A toy block, seen with one upright edge in front",
+      "g": "two",
+      "e": {
+       "one": "one-is-enough"
+      }
+     },
+     {
+      "t": "A barn; you see its front and its long side, both slanting away",
+      "g": "two",
+      "e": {
+       "one": "one-is-enough"
+      }
+     },
+     {
+      "t": "A cupboard, turned so that both the door and the side slant away",
+      "g": "two",
+      "e": {
+       "one": "one-is-enough"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "mend-the-corner",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "items": 8,
+   "gen": "askAbout",
+   "params": {
+    "ask": "mend",
+    "items": [
+     {
+      "id": "tilt",
+      "show": "All upright edges of a drawn house lean toward the points. It looks as if it falls over.",
+      "a": "Draw them upright again",
+      "no": {
+       "Move both of the points a little higher": "loses-the-eye-line",
+       "Lean them all to the same side": "tips-the-uprights"
+      }
+     },
+     {
+      "id": "close",
+      "show": "The two points are as close together as your thumb is long. The box looks sharp and stretched.",
+      "a": "Points farther apart",
+      "no": {
+       "Points that are even closer together": "points-too-close",
+       "A thicker line": "points-too-close"
+      }
+     },
+     {
+      "id": "height",
+      "show": "One point sits on the horizon line, the other one a hand’s width above it. The ground looks tilted.",
+      "a": "Both on the line",
+      "no": {
+       "Both above it, side by side in the sky": "loses-the-eye-line",
+       "Anywhere": "loses-the-eye-line"
+      }
+     },
+     {
+      "id": "start",
+      "show": "You are about to draw a box with a corner toward you. The line and the points are there.",
+      "a": "The upright one that is the nearest of all to you",
+      "no": {
+       "The upright one on the far left": "forgets-near-is-longest",
+       "The one at the back that you cannot see": "forgets-near-is-longest"
+      }
+     },
+     {
+      "id": "top",
+      "show": "The whole box lies below the horizon line.",
+      "a": "Its top",
+      "no": {
+       "Its underside, since it lies so low": "loses-the-eye-line",
+       "Neither top nor underside": "loses-the-eye-line"
+      }
+     },
+     {
+      "id": "row",
+      "show": "Three houses stand in a row along a straight street, all lined up. You see each from its corner.",
+      "a": "Two, because all their walls run the same two ways",
+      "no": {
+       "Six, because each house needs two of its own": "forgets-the-direction",
+       "Three, one for each": "forgets-the-direction"
+      }
+     },
+     {
+      "id": "turned",
+      "show": "Beside a row of houses lies a crate that is turned another way.",
+      "a": "No, it needs its own",
+      "no": {
+       "Yes, a picture can only have two points": "forgets-the-direction",
+       "Yes, if it is small": "forgets-the-direction"
+      }
+     },
+     {
+      "id": "far",
+      "show": "On one box the near upright edge is 3 inches high. You draw the far one 4 inches high.",
+      "a": "The far edge must be shorter than the near one",
+      "no": {
+       "Nothing, as boxes may be of any height": "forgets-near-is-longest",
+       "The near edge should be the shorter one": "forgets-near-is-longest"
+      }
+     },
+     {
+      "id": "window",
+      "show": "A window in the wall on the right: you drew its top level, like the edge of your paper.",
+      "a": "Run to the right point",
+      "no": {
+       "Run to the left point, like everything else": "swaps-the-sides",
+       "Stay level, as real windows are": "keeps-it-level"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-box-from-its-nearest-edge",
+   "can": "box",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "below the horizon line",
+      "see": "its top",
+      "extra": "turn it into a present with a ribbon on both sides"
+     },
+     {
+      "w": "above the horizon line",
+      "see": "its underside",
+      "extra": "turn it into the basket of a flying ship"
+     },
+     {
+      "w": "so that the line runs through it",
+      "see": "neither top nor underside",
+      "extra": "turn it into a house with a door on one side and two windows on the other"
+     }
+    ]
+   },
+   "materials": "a big sheet, the long way across | a ruler, a pencil, an eraser | a small box to look at",
+   "setup": "your child holds the box with one edge pointing at them: both sides run away | draws a level line across the sheet and a dot near each end of it",
+   "ask": "draw the nearest upright edge, as long as a finger, somewhere in the middle, {w} | from its top and its bottom light lines to both dots: four lines | choose how long each side is: an upright line between the two light lines, left and right | for a top or an underside, run light lines from the new corners to the other dot, across each other | darken the box | for you: here one sees {see} | then: {extra}; which point does each new edge run to?",
+   "watch": [
+    {
+     "see": "asks for each edge: left, right or up?",
+     "means": "has the idea",
+     "next": "ask: and the edge of a roof tile?"
+    },
+    {
+     "see": "the lines for the top do not meet behind",
+     "means": "took the wrong dot",
+     "next": "say: the left corner goes to the right dot, the right corner to the left dot"
+    },
+    {
+     "see": "the uprights lean",
+     "means": "pulled along by the points",
+     "next": "compare with the edge of the paper"
+    },
+    {
+     "see": "one side is much longer",
+     "means": "allowed: sides may differ",
+     "next": "ask: from where do we look at it now?"
+    }
+   ],
+   "safety": "pencils and pens: point down when walking about | small pieces: choking risk for a child under 3 or one who mouths things (eraser)"
+  },
+  {
+   "id": "near-points-far-points",
+   "can": "apart",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "near": "4 inches",
+      "far": "as far apart as the big sheet is wide",
+      "thing": "a plain box"
+     },
+     {
+      "near": "5 inches",
+      "far": "on paper strips taped to both sides, about 20 inches apart",
+      "thing": "a house with a door"
+     }
+    ]
+   },
+   "materials": "two big sheets | a long ruler or a strip of cardboard with a straight edge | paper strips, tape | a pencil",
+   "setup": "both sheets get a level line; on sheet one the points are {near} apart, on sheet two {far}",
+   "ask": "your child draws {thing} on both, with the nearest edge equally long, 2 inches, right on the line | on sheet one the box must stay between the points | hang them side by side and step back | ask: which one looks like the box on our table? which one looks wild? | now bring your eye very close to sheet one, one eye shut: does it look better? | ask: when would a comic artist want the wild one?",
+   "watch": [
+    {
+     "see": "finds the far points calmer",
+     "means": "most people do",
+     "next": "ask: what do the edges do when the points move apart?"
+    },
+    {
+     "see": "likes the wild one",
+     "means": "it has its uses",
+     "next": "ask: what could it show: a giant, a tiny viewer?"
+    },
+    {
+     "see": "the box runs out past a point",
+     "means": "then it bends oddly",
+     "next": "keep it between the points"
+    },
+    {
+     "see": "the ruler is too short",
+     "means": "usual with far points",
+     "next": "use a cardboard strip; you hold one end"
+    }
+   ],
+   "safety": "pencils and pens: point down when walking about | tape strips where nobody trips"
+  },
+  {
+   "id": "two-points-in-a-photo",
+   "can": "find",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "pic": "a house seen from a corner",
+      "edges": "gutters, rows of windows, the line where wall and ground meet"
+     },
+     {
+      "pic": "a cardboard box, taken by you from the height of your chest, with one edge in front",
+      "edges": "top and bottom edges of both sides"
+     },
+     {
+      "pic": "a tower of building blocks, taken by you, with a corner in front",
+      "edges": "the seams between the blocks"
+     }
+    ]
+   },
+   "materials": "a printed photo: {pic} | a very big sheet, or several taped together | a long ruler, two colors of pencil",
+   "setup": "tape the photo in the middle of the big sheet",
+   "ask": "bet first: how far out are the points? | one color for the left side, one for the right: lay the ruler along {edges} and draw on, far beyond the photo | where does each color come together? | join the two places with a line: it should be about level, and as high as the camera | ask: which one is farther away? | what do the uprights do? if they lean, the camera was tipped up or down",
+   "watch": [
+    {
+     "see": "finds that the points lie far outside",
+     "means": "the usual surprise",
+     "next": "ask: why does nobody see them in photos?"
+    },
+    {
+     "see": "the lines miss each other a little",
+     "means": "short edges, thick pencil",
+     "next": "a small patch is good enough"
+    },
+    {
+     "see": "one side hardly comes together at all",
+     "means": "its point lies very far out",
+     "next": "say: that side is turned nearly flat toward us"
+    },
+    {
+     "see": "the uprights lean",
+     "means": "the camera was tipped",
+     "next": "ask: was it pointing up or down?"
+    }
+   ],
+   "safety": "photos: printed, or taken by you; nobody stands in a street for one; no people in them | pencils and pens: point down when walking about"
+  }
+ ],
+ "left_out": {
+  "one point, and the eye line": "one-point-perspective",
+  "three points": "not needed yet",
+  "rounded things that point at you": "foreshortening"
+ },
+ "sources": [
+  "https://wacom.com/en-us/discover/draw/2-point-perspective-drawing-a-tutorial",
+  "https://human.libretexts.org/Bookshelves/Art/Studio_Arts/Drawing_Perspectives_II_(Kennedy)/04:_Linear_Perspective/4.06:_Two-Point_Perspective",
+  "https://drawabox.com/lesson/1/19/about (summary only)",
+  "https://www.creativebloq.com/how-to/draw-perspective (opened by the first checker: both points inside the frame give dramatic angles and sometimes stretched things; outside looks more natural)",
+  "note: the LibreTexts page says the opposite about distance; geometry decides: the farther a point, the flatter the lines to it"
+ ]
+}

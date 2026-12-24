@@ -1,0 +1,155 @@
+{
+ "title": "What is a life cycle?",
+ "intro": "Your child is learning that behind all life cycles is one pattern: begin, grow, be grown, make new ones. The circle is about the kind, since one living thing has a start and an end.",
+ "errors": {
+  "misses-a-life-cycle": {
+   "means": "Your child may think only of animals.",
+   "next": "Ask, \"Does it make new ones of its kind?\""
+  },
+  "mixes-up-the-stages": {
+   "means": "Your child may be going by size or by looks.",
+   "next": "Ask, \"Can it make new ones already?\""
+  },
+  "puts-death-into-the-joint": {
+   "means": "Your child may think that the end joins the start.",
+   "next": "Ask, \"What is there first when the new round begins?\""
+  },
+  "takes-any-circle-for-life": {
+   "means": "The word cycle is used for many things, and your child may call any circle a life cycle.",
+   "next": "Ask, \"Is anybody born here?\""
+  },
+  "takes-one-life-for-the-circle": {
+   "means": "Your child may think that the circle is about one animal.",
+   "next": "Ask, \"Where do the next ones come from?\""
+  },
+  "thinks-all-take-the-same-time": {
+   "means": "Your child may think that every life cycle takes a year.",
+   "next": "Ask, \"How long does a mouse need? And an elephant?\""
+  },
+  "thinks-everyone-must-have-young": {
+   "means": "Your child may mix up the kind and the one.",
+   "next": "Say, \"The kind goes on through some of them. Many never have young, and that is fine.\""
+  },
+  "does-not-check-the-end": {
+   "means": "Your child may have stopped before the end of the line.",
+   "next": "Ask, \"What comes after the last word? Does it begin again?\""
+  }
+ },
+ "tasks": {
+  "which-kind-of-story": {
+   "title": "Which kind of story?",
+   "about": "This checks whether your child can tell a life cycle from other circles and from a one-way story."
+  },
+  "where-on-the-circle": {
+   "title": "Where on the circle?",
+   "about": "This checks whether your child can place a stage of any living thing in the common pattern."
+  },
+  "odd-circles": {
+   "title": "Odd circles",
+   "about": "This checks whether your child can use the pattern on odd cases."
+  },
+  "two-circles-on-top": {
+   "title": "Two circles on top",
+   "materials": "Paper, a plate to draw round and two colored pencils.",
+   "setup": "Draw one large circle. Write four words round it: begins, grows, is grown, makes new ones.",
+   "say": "Say, \"Write or draw {a} inside the circle and {b} outside it, stage beside stage.\" Ask, \"What is the same?\" Answer: {same}. Ask, \"What is different?\" {diff}. Ask, \"Which word could we leave out, and it would still be a circle?\" None, since without new ones it is only a line. Ask, \"Can you find a living thing that does not fit in at all?\" This is hard: try a mushroom, a bacterium or a whale.",
+   "watch": [
+    {
+     "see": "Matches by what the stage does, not by looks.",
+     "means": "Your child may see the pattern behind them.",
+     "next": "Ask, \"What goes beside the pupa in a plant?\" Nothing fits well, and that is fine."
+    },
+    {
+     "see": "Ends with: it dies.",
+     "means": "That is natural, since one living thing does end.",
+     "next": "Ask, \"What joins the end to the beginning?\""
+    },
+    {
+     "see": "Wants to put in people.",
+     "means": "People fit too: baby, growing up, grown.",
+     "next": "Say, \"Yes, people belong here. And many grown people have no children, which is just as fine.\""
+    },
+    {
+     "see": "Finds more stages for one than for the other.",
+     "means": "Your child is right, since a stage can be split.",
+     "next": "Ask, \"Which four does every one of them have?\""
+    }
+   ],
+   "values": {
+    "seed and egg begin; seedling and tadpole grow; the plant in bloom and the frog are grown; both leave new ones": "seed and egg begin, seedling and tadpole grow, the plant in bloom and the frog are grown, and both leave new ones",
+    "the sunflower stays in one place and dies in the fall; the frog changes its shape and lives for years": "The sunflower stays in one place and dies in the fall, while the frog changes its shape and lives for years",
+    "acorn and newborn kitten begin; young tree and young cat grow; both are grown one day and can have new ones": "acorn and newborn kitten begin, young tree and young cat grow, and both are grown one day and can have new ones",
+    "an oak needs decades, a cat less than a year; the cat feeds its young, the oak does not": "An oak needs decades and a cat less than a year, and the cat feeds its young while the oak does not",
+    "spore and egg begin; green flake and caterpillar grow; the big fern and the butterfly make new spores or eggs": "spore and egg begin, green flake and caterpillar grow, and the big fern and the butterfly make new spores or eggs",
+    "both have a stage that looks quite different; the butterfly needs one kind of plant for its eggs, the fern needs wet ground": "Both have a stage that looks quite different, and the butterfly needs one kind of plant for its eggs while the fern needs wet ground"
+   }
+  },
+  "where-can-it-break": {
+   "title": "Where can it break?",
+   "materials": "Paper and a pencil.",
+   "setup": "Draw the circle of {who} together, with four stages or more.",
+   "say": "Say, \"Now this happens: {ev}.\" Ask, \"At which place does the circle break? Put a cross there.\" Answer: {brk}. Ask, \"What happens to the stages after it? And who does not notice at first?\" {who2}. Ask, \"What could people do?\" One way: {fix}. Ask, \"How would you find out whether it worked?\"",
+   "watch": [
+    {
+     "see": "Says one broken stage is enough to stop it all.",
+     "means": "Your child may see that every stage counts.",
+     "next": "Ask, \"How many years until we would notice?\""
+    },
+    {
+     "see": "Wants to catch the animals and raise them at home.",
+     "means": "That is a kind thought.",
+     "next": "Say, \"That is work for trained people. What can we do about the place?\""
+    },
+    {
+     "see": "Says they will get used to it.",
+     "means": "Your child may think that animals can change as they need to.",
+     "next": "Ask, \"Could a caterpillar decide to like grass?\""
+    },
+    {
+     "see": "Gets sad about it.",
+     "means": "It is sad, and people do help.",
+     "next": "Look up together a place where it got better."
+    }
+   ],
+   "values": {
+    "the eggs and caterpillars: caterpillars eat nothing but milkweed": "at the eggs and caterpillars, since caterpillars eat nothing but milkweed",
+    "the way back: grown fish cannot reach the gravel where they lay eggs": "on the way back, since grown fish cannot reach the gravel where they lay eggs",
+    "the young ones: they crawl toward the lamps, not to the sea": "at the young ones, since they crawl toward the lamps and not to the sea",
+    "grown butterflies still find nectar for a while": "Grown butterflies still find nectar for a while",
+    "fish that are already in the sea go on for some years": "Fish that are already in the sea go on for some years",
+    "old turtles live on for decades, so at first nobody may notice": "Old turtles live on for decades, so at first nobody may notice",
+    "a fish ladder, a kind of water stair round the dam, or taking old dams away": "a fish ladder (a kind of water stair round the dam), or taking old dams away",
+    "grown-ups leave milkweed standing, or plant the kind that grows wild in the region; its sap is poisonous and hurts eyes, so children do not touch it": "grown-ups leave milkweed standing, or plant the kind that grows wild in the region (its sap is poisonous and hurts eyes, so children do not touch it)"
+   }
+  }
+ },
+ "lines": {
+  "circle-kind": "Is this a life cycle, another kind of cycle, or a story that does not go round? Tap one. Then tap the check mark.",
+  "circle-kind.life": "Something lives, grows and makes new ones of its kind, and those do the same.",
+  "circle-kind.other": "It comes round again and again, but nothing here is born or grows up.",
+  "circle-kind.once": "It has a start and an end, and nothing starts it again from here.",
+  "circle-place": "Where on the circle of its kind does this belong? Tap one. Then tap the check mark.",
+  "circle-place.begin": "Here a new life starts, and it has not begun to grow up yet.",
+  "circle-place.grow": "It is on its way, but it cannot make new ones yet.",
+  "circle-place.grown": "It is grown, and new ones come from it.",
+  "circle-why.who-starts": "Who is right? Tap one. Then tap the check mark.",
+  "circle-why.who-starts.why": "A circle has no first point. You may begin where you like and go round in the same direction.",
+  "circle-why.george": "What happened to the life cycle of his kind? Tap one. Then tap the check mark.",
+  "circle-why.george.why": "When there are no new ones, the circle of that kind is broken for good. That is called extinct.",
+  "circle-why.cicada": "Which of them has a life cycle? Tap one. Then tap the check mark.",
+  "circle-why.cicada.why": "What counts is the pattern, not the time.",
+  "circle-why.mule": "Where do new mules come from? Tap one. Then tap the check mark.",
+  "circle-why.mule.why": "Mules have no circle of their own. People pair a horse and a donkey each time. It is one of the odd cases.",
+  "circle-why.salmon": "Does their circle go on? Tap one. Then tap the check mark.",
+  "circle-why.salmon.why": "One round ends for the parents. The next began with the eggs.",
+  "circle-why.where-death": "Where does dying belong? Tap one. Then tap the check mark.",
+  "circle-why.where-death.why": "Many die young, some old. The circle is closed by new babies, not by dying.",
+  "circle-why.bacteria": "Is that a life cycle? Tap one. Then tap the check mark.",
+  "circle-why.bacteria.why": "It begins, grows and makes new ones. That is all it takes.",
+  "circle-why.aunt": "Do those helpers belong to the life cycle of wolves? Tap one. Then tap the check mark.",
+  "circle-why.aunt.why": "The kind goes on through some of them. Grown means grown, with or without young.",
+  "circle-kind.w15": "That is the life of one dog, from start to end. The circle would need new puppies.",
+  "circle-kind.w19": "The egg is cooked, so no new hen can come from it.",
+  "circle-kind.w21": "That is the life of one tree, from start to end. The circle would need new seeds."
+ }
+}

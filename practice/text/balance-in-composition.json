@@ -1,0 +1,150 @@
+{
+ "title": "Balance in a picture",
+ "intro": "Your child is learning that things in a picture seem to pull the eye. A picture can be balanced with equal halves, around a middle or with unlike sides.",
+ "errors": {
+  "dark-is-always-heavy": {
+   "means": "Your child may have learned it on white paper.",
+   "next": "Lay a black and a white dot on black paper together."
+  },
+  "size-only": {
+   "means": "Size is often the easiest thing to see.",
+   "next": "Show a small red dot among big gray shapes."
+  },
+  "mirror-only": {
+   "means": "Your child may know symmetry from math.",
+   "next": "Show a big pale shape and a small dark one far out."
+  },
+  "adds-to-the-heavy-side": {
+   "means": "Your child may want to finish that side.",
+   "next": "Ask, \"Which side pulls now? Where is there little?\""
+  },
+  "empty-is-nothing": {
+   "means": "Your child may think that empty means not finished.",
+   "next": "Cover the empty part with your hand and ask, \"What changes?\""
+  },
+  "reads-it-the-wrong-way": {
+   "means": "This may be a slip.",
+   "next": "Read the change again, before and after."
+  }
+ },
+ "tasks": {
+  "does-it-pull-more-or-less": {
+   "title": "More pull or less?",
+   "about": "This checks whether your child can tell what usually makes a shape pull the eye more or less."
+  },
+  "what-would-level-it": {
+   "title": "What would level it?",
+   "about": "This checks whether your child can choose a change that levels a picture."
+  },
+  "same-pieces-three-balances": {
+   "title": "Same pieces, three ways",
+   "materials": "Colored paper, blunt scissors, a sheet of pale gray or brown paper as the ground, and paper for quick sketches.",
+   "setup": "Cut {set}. Nothing is glued.",
+   "say": "Say, \"First make a mirror picture, both halves alike. What goes in the middle?\" Your child sketches it in half a minute, then makes one around a middle, like a wheel, and one with unlike sides that still feels level. All pieces are used each time. Ask one other person about the third, \"Does it tip? Which way?\" Ask your child, \"Which one was hardest? Which would you take for a flag, a plate or a book cover?\" Any reason counts.",
+   "watch": [
+    {
+     "see": "Puts the single piece in the middle for the mirror.",
+     "means": "Your child sees the line in the middle.",
+     "next": "Ask, \"What else could sit on that line?\""
+    },
+    {
+     "see": "Makes the third one a mirror again.",
+     "means": "Your child may feel safe that way.",
+     "next": "Say, \"Move one piece across and mend the rest.\""
+    },
+    {
+     "see": "The wheel has a gap.",
+     "means": "The number of pieces does not fit.",
+     "next": "Ask, \"Could two pieces go on top of each other?\""
+    },
+    {
+     "see": "The other person feels it tip, your child does not.",
+     "means": "Both are fair.",
+     "next": "Turn the sheet upside down and look again."
+    }
+   ],
+   "safety": "Use blunt scissors, sitting down. No knife and no loose blade. Small pieces (paper bits) are a choking risk for a child under 3 or one who mouths things."
+  },
+  "let-the-empty-part-work": {
+   "title": "Let the empty part work",
+   "materials": "Three sheets of the same size, one dark paper shape ({hero}), no bigger than two fingers, and tape that comes off.",
+   "setup": "Your child cuts or tears the shape. The same one is used on each sheet.",
+   "say": "Say, \"You have only this one piece, and it stays the same size. {wish}.\" Your child tries ten places on the first sheet and looks from three steps away each time. Mark the three best places, one on each sheet. Cover part of the empty paper with your hands and ask, \"What gets lost?\" Show the three to somebody and ask, \"What do you feel here, here and here?\" Ask your child, \"How much of the sheet is empty? Does it look unfinished?\"",
+   "watch": [
+    {
+     "see": "Puts it far from the middle and likes it.",
+     "means": "Your child lets the empty part count.",
+     "next": "Ask, \"Which way does it look? Where is more room?\""
+    },
+    {
+     "see": "Wants to add clouds and trees.",
+     "means": "Empty may feel unfinished.",
+     "next": "Say, \"Later. Today the paper does the work.\""
+    },
+    {
+     "see": "Always chooses the middle.",
+     "means": "It feels safe and calm.",
+     "next": "Ask, \"What would happen two hands farther to the right?\""
+    },
+    {
+     "see": "People feel different things.",
+     "means": "Pictures do that.",
+     "next": "Ask them, \"What in the picture makes you say so?\""
+    }
+   ],
+   "safety": "Use blunt scissors, sitting down. No knife and no loose blade. Small pieces (paper bits) are a choking risk for a child under 3 or one who mouths things."
+  },
+  "turn-it-upside-down": {
+   "title": "Turn it upside down",
+   "materials": "{pic}, a small mirror with a frame or a phone that you hold, and some dark and pale paper scraps.",
+   "setup": "Look at it the right way up first, for one slow breath.",
+   "say": "Ask, \"Where does it pull most? Put a finger there.\" Turn it upside down and ask, \"And now?\" Look at it in the mirror and ask, \"Does it tip the other way?\" Your child lays one paper scrap on it to level it, then tries another place and scrap. Then one that makes it tip as far as possible. Ask, \"What was easier to see upside down? Why? Did the maker want it level? How can you tell?\"",
+   "watch": [
+    {
+     "see": "Sees new things upside down.",
+     "means": "Your child looks at shapes, not at names.",
+     "next": "Ask, \"What did you not notice before?\""
+    },
+    {
+     "see": "Says it looks silly.",
+     "means": "It does.",
+     "next": "Say, \"Good, now we see only shapes. Where is the darkest one?\""
+    },
+    {
+     "see": "Levels it with a tiny red scrap.",
+     "means": "Your child knows that small can pull.",
+     "next": "Ask, \"Where does it stop working?\""
+    },
+    {
+     "see": "Wants to change the drawing.",
+     "means": "Your child has a plan.",
+     "next": "Lay it with scraps first."
+    }
+   ],
+   "safety": "Use a mirror with a frame, held by you, and never in the sun. Small pieces (paper scraps) are a choking risk for a child under 3 or one who mouths things."
+  }
+ },
+ "lines": {
+  "pull": "Only this one thing is changed. What does the change usually do? Tap one. Then tap the check mark.",
+  "pull.more": "Now it is bigger, or differs more from what is around it, or stands alone.",
+  "pull.less": "Now it is smaller, or more like what is around it.",
+  "level.add": "Which one helps most?",
+  "level.add.why": "The right side needs some pull. Far out and dark, even a small thing pulls.",
+  "level.black": "Which side pulls more?",
+  "level.black.why": "On black, white differs most from the ground. What stands out pulls more.",
+  "level.same": "Can that be balance?",
+  "level.same.why": "Big but pale on one side, small but dark and far out on the other. So neither side seems to win.",
+  "level.bird": "What makes up for the bird?",
+  "level.bird.why": "Empty room is a part of the picture. It gives the bird its place.",
+  "level.move": "What can you do?",
+  "level.move.why": "Moving changes the pull on both sides at the same time. No new piece is needed.",
+  "level.wheel": "What is this balance built around?",
+  "level.wheel.why": "The parts go out from the middle like the spokes of a wheel. This is called radial.",
+  "level.quiet": "How can the words pull more?",
+  "level.quiet.why": "A stronger contrast gives them pull. Then top and bottom get along.",
+  "level.people": "What is the best next step?",
+  "level.people.why": "Upside down, a picture looks new, and you see where it pulls. Feelings differ a little from person to person.",
+  "level.storm": "Should the picture be level?",
+  "level.storm.why": "Balance is a tool, not a duty. Tipping can tell part of the story."
+ }
+}

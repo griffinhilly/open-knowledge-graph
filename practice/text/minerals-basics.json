@@ -1,0 +1,165 @@
+{
+ "title": "Minerals: what rocks are made of",
+ "intro": "Your child is learning that a mineral is a solid stuff made by nature, not by a living thing, the same all through and with a regular order inside. A rock is made of minerals.",
+ "errors": {
+  "does-not-know-it-yet": {
+   "means": "Your child may not know this one yet, or may have tapped too fast.",
+   "next": "Read the clue again and look the word up in the lesson together."
+  },
+  "forgets-that-nature-must-make-it": {
+   "means": "Your child may take something people or living things made for a mineral or a rock, since it is hard or it shines.",
+   "next": "Ask, \"Who made it?\""
+  },
+  "goes-by-color": {
+   "means": "Your child may be going only by the color, which is what we see first.",
+   "next": "Ask, \"What else could we test?\""
+  },
+  "goes-by-shine-or-price": {
+   "means": "Your child may be thinking of gems.",
+   "next": "Ask, \"How much does a handful of sand cost?\""
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may be mixing up two names that belong together.",
+   "next": "Say both names and what is different about them. Then play again."
+  },
+  "mixes-up-the-two-words": {
+   "means": "The same word stands for two things, and your child may be mixing them up.",
+   "next": "Say, \"In food, minerals means single elements, dissolved or bound.\""
+  },
+  "takes-a-mineral-for-a-rock": {
+   "means": "Your child may think that everything hard from the ground is a rock.",
+   "next": "Ask, \"Would every crumb of it be the same stuff?\""
+  },
+  "takes-a-rock-for-a-mineral": {
+   "means": "Your child may take both words for the same.",
+   "next": "Ask, \"Is it one stuff, or several mixed?\""
+  },
+  "thinks-a-crystal-must-have-points": {
+   "means": "Your child may think that without flat faces it is no crystal, since pictures show the finest ones.",
+   "next": "Ask, \"What happened to the corners of a grain that rolled in a river?\""
+  }
+ },
+ "tasks": {
+  "mineral-rock-or-neither": {
+   "title": "Mineral, rock or neither?",
+   "about": "This checks whether your child can tell mineral, rock and neither apart."
+  },
+  "where-do-we-meet-it": {
+   "title": "Where do we meet it?",
+   "about": "This checks whether your child can link a mineral with a place where we meet it."
+  },
+  "doubtful-cases": {
+   "title": "Doubtful cases",
+   "about": "This checks whether your child can use the meaning of the word mineral on doubtful cases."
+  },
+  "salt-comes-back": {
+   "title": "Salt comes back",
+   "materials": "A quarter teaspoon of table salt, one tablespoon of lukewarm water from the tap, a plastic cup and a spoon, two dark plates, and a magnifying glass if you have one. You measure the salt and put the package away.",
+   "setup": "Stir the salt into the water until you cannot see it. Put half of it on each plate. Set them up like this: {cmp}. Put them where nobody can bump into them.",
+   "say": "Ask, \"The salt has vanished. Is it gone? How could we get it back without a sieve?\" Ask, \"What will the grains look like? Will the plates differ? Bet.\" Look a few times a day until they are dry, often one to three days. Usual result: small boxes with flat sides, and {res}. Ask, \"Who made these shapes?\" Nobody: the tiny parts of the salt lie side by side in a square order. Ask, \"Why did the plates differ?\" Answer: {why}. Ask, \"Is this salt a mineral?\" It is the same stuff as the mineral halite. Ours was grown on a plate, so some would not call it one.",
+   "watch": [
+    {
+     "see": "Sees boxes or pyramids with steps.",
+     "means": "Your child is looking closely.",
+     "next": "Say, \"Draw one, large, with all the edges.\""
+    },
+    {
+     "see": "Sees only a white crust.",
+     "means": "This happens when it dries fast.",
+     "next": "Use a magnifying glass at the edge, or start again in a cooler place, so that it dries more slowly."
+    },
+    {
+     "see": "Says the salt was made by the water.",
+     "means": "Your child may think that it was new.",
+     "next": "Ask, \"Where was it yesterday?\""
+    },
+    {
+     "see": "Finds that both plates look alike.",
+     "means": "This happens.",
+     "next": "Say, \"What we expected did not show. What could we change next time?\""
+    }
+   ],
+   "safety": "Use only this little salt. Salt water stings in eyes and cuts: rinse with clean water. Nothing here is for eating. Keep it away from pets and small children. Use lukewarm water, never hot. Wipe up spills. Keep the magnifying glass out of the sun, also when put away: it can start a fire and burn skin. Never look at the sun, with or without the glass: it can burn the eye for good. Use the glass indoors in good light.",
+   "values": {
+    "a dark plate in a warm room and a dark plate in a cool room": "a dark plate in a warm room and a dark plate in a cool room",
+    "two dark plates in the same room: one left in peace, one stirred with a spoon now and then": "two dark plates in the same room, with one left in peace and one stirred with a spoon now and then",
+    "the cool one dries more slowly, and its crystals are often larger": "the cool one dries more slowly, with crystals that are often larger",
+    "the one left in peace often has larger, squarer crystals; the stirred one has many small ones": "the one left in peace often has larger, squarer crystals, while the stirred one has many small ones",
+    "two dark plates in the same room: spread thin on one, left as one small puddle on the other": "two dark plates in the same room, spread thin on one and left as one small puddle on the other",
+    "the thin one is dry first, with small crystals; the puddle takes longer and often has larger ones": "the thin one is dry first, with small crystals, while the puddle takes longer and often has larger ones"
+   }
+  },
+  "five-questions": {
+   "title": "Five questions",
+   "materials": "Paper, a pencil and things to look at in {room}: {list}.",
+   "setup": "Write the five questions. Did nature make it? Is it solid? Is it not from a living thing? Is it the same stuff all through? Do its tiniest parts lie in order?",
+   "say": "Say, \"A mineral must get five times yes. Test these things.\" Answer: {ans}. The last question cannot be seen with bare eyes, and flat faces and even splitting are a hint. Ask, \"Which question throws out the most things?\" Ask, \"Which thing came from a mineral, though it is none itself?\" Then ask, \"Does a rock pass?\" Often not: it is not the same stuff all through.",
+   "watch": [
+    {
+     "see": "Stops at the first no and gives the reason.",
+     "means": "Your child is using the meaning of the word.",
+     "next": "Ask, \"Can you think of one that fails only at the last question?\""
+    },
+    {
+     "see": "Says it is hard, so it is a mineral.",
+     "means": "Your child is going by one property.",
+     "next": "Ask, \"A bone is hard. Does it pass?\""
+    },
+    {
+     "see": "Calls everything from the ground a mineral.",
+     "means": "Your child may be mixing up mineral, soil and rock.",
+     "next": "Ask, \"Is a handful of soil the same stuff all through?\""
+    },
+    {
+     "see": "Asks about shells, pearls or gems grown in a factory.",
+     "means": "Even scientists argue about some of these.",
+     "next": "Say, \"Good question. The edges of a word are often not sharp.\""
+    }
+   ],
+   "safety": "Only the grown-up handles glass. Look at things, and do not taste, scratch or open them. No hammer and no breaking. Paper clips and small things are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "salt passes; sugar fails: from a plant; steel fails: people made it; wood fails: from a tree; glass fails: people made it, and it has no order inside": "salt passes. Sugar fails, since it is from a plant. Steel fails, since people made it. Wood fails, since it is from a tree. Glass fails, since people made it and it has no order inside",
+    "the crust is mostly calcite, left by hard water, much as in a cave; tile, soap, metal and plastic fail: people made them": "the white crust is mostly calcite, left by hard water, much as in a cave. Tile, soap, metal and plastic fail, since people made them",
+    "the pencil lead holds the mineral graphite, mixed with clay; eraser, paper, clip and phone fail, though the metals in clip and phone came out of minerals": "the pencil lead holds the mineral graphite, mixed with clay. Eraser, paper, clip and phone fail, though the metals in clip and phone came out of minerals"
+   }
+  }
+ },
+ "lines": {
+  "mineral-or-not": "Is it a mineral, a rock, or neither? Tap one. Then tap the check mark.",
+  "mineral-or-not.min": "Nature made it, it is one stuff all through, and its tiniest parts lie in a regular order.",
+  "mineral-or-not.rock": "Nature made it, from grains or crystals of one or more minerals.",
+  "mineral-or-not.none": "People made it, or it comes from a living thing.",
+  "mineral-or-not.w12": "Marble is made of very many crystals, nearly all of the same mineral, calcite. It is a rock of one mineral.",
+  "mineral-or-not.w15": "People make it from melted sand, and its tiniest parts lie in no order.",
+  "mineral-or-not.w19": "It is a crystal, but its stuff was made by a plant.",
+  "mineral-use": "Which mineral is it? Tap one. Then tap the check mark.",
+  "mineral-use.why": "Most of these are common. We use them every day.",
+  "mineral-why.sugar": "Why is only the salt a mineral? Tap one. Then tap the check mark.",
+  "mineral-why.sugar.why": "Both are crystals. But the stuff of a mineral does not come from a living thing.",
+  "mineral-why.round-quartz": "Is it still a crystal of quartz? Tap one. Then tap the check mark.",
+  "mineral-why.round-quartz.why": "Only the outside was rubbed off. Inside, its parts still lie in the same order.",
+  "mineral-why.granite": "What are the grains? Tap one. Then tap the check mark.",
+  "mineral-why.granite.why": "They are mostly feldspar, quartz and a dark mineral such as black mica.",
+  "mineral-why.purple": "How can that be? Tap one. Then tap the check mark.",
+  "mineral-why.purple.why": "A tiny bit of something else changes the color. Hardness and inner order stay the same.",
+  "mineral-why.label": "Are there bits of stone in the box? Tap one. Then tap the check mark.",
+  "mineral-why.label.why": "In food the word means single elements that the body needs in small amounts.",
+  "mineral-why.rare": "What would you show your friend? Tap one. Then tap the check mark.",
+  "mineral-why.rare.why": "Most sand is quartz. Feldspar and quartz together make up more than half of the crust.",
+  "mineral-why.marble": "Is marble a rock or a mineral? Tap one. Then tap the check mark.",
+  "mineral-why.marble.why": "A rock may have one mineral or many. Each single crystal in it is the mineral.",
+  "mineral-why.glass": "Why is glass not a mineral? Tap one. Then tap the check mark.",
+  "mineral-why.glass.why": "A mineral must come from nature and have its tiniest parts in a regular order.",
+  "mineral-why.ice": "What do scientists call natural ice? Tap one. Then tap the check mark.",
+  "mineral-why.ice.why": "Natural ice passes all five questions. When it melts, it is a mineral no longer, since it is not solid.",
+  "mineral-use.w1": "Halite is the salt that we eat. It is dug from the ground or left when sea water dries up.",
+  "mineral-use.w2": "Graphite is soft and gray and rubs off on paper. Pencils hold it mixed with clay.",
+  "mineral-use.w3": "Quartz is hard and does not wear away easily, so it is left as sand.",
+  "mineral-use.w4": "Gypsum is soft. Heated and mixed with water it sets hard as plaster.",
+  "mineral-use.w5": "Many shells are made of calcite too, and it fizzes with vinegar.",
+  "mineral-use.w6": "No other mineral is as common in the crust as feldspar.",
+  "mineral-use.w7": "Mica splits so easily because its parts lie in flat layers.",
+  "mineral-use.w8": "Only a diamond scratches a diamond.",
+  "mineral-use.w9": "Hematite is an ore, which means a metal can be won from it. It gives red soils and red paints their color."
+ }
+}

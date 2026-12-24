@@ -24,15 +24,24 @@ status: validated
 # Cell Parts and Their Jobs
 
 ## Core Idea
-Every cell contains specialized parts called organelles, each with a specific job. The nucleus stores the cell's genetic instructions (DNA) and directs cell activities. The cell membrane controls what enters and leaves the cell. The cytoplasm is the gel-like fluid where chemical reactions occur. Mitochondria convert food into usable energy. In plant cells, chloroplasts capture sunlight to make food, and the cell wall provides rigid support. Understanding what each part does helps explain how a cell — and by extension, an entire organism — stays alive.
+The cells of plants and animals have parts called organelles, each with its own job. The nucleus keeps the cell's instructions (DNA), and what the cell builds depends on them. The cell membrane controls what enters and leaves the cell. The cytoplasm is the gel-like fluid where chemical reactions occur. Mitochondria convert food into usable energy. In plant cells, chloroplasts capture sunlight to make food, and the cell wall provides rigid support. Understanding what each part does helps explain how a cell — and by extension, an entire organism — stays alive.
 
 ## How It's Best Learned
-Use the analogy of a cell as a factory or a city: the nucleus is the boss's office (gives instructions), mitochondria are the power plants (generate energy), the cell membrane is the security gate (controls entry and exit), and the cytoplasm is the factory floor (where work gets done). Have students label diagrams and then match each part to its function. Building 3D cell models from everyday materials (clay, bags, beans) is especially effective because it forces students to think about the size, shape, and location of each part.
+1. Draw a large cell and put in the parts one by one. As you draw each, say its job: membrane, nucleus, cytoplasm, mitochondria. Then make it a plant cell and add the wall, the chloroplasts and the big water sac (vacuole).
+2. Make cards, with a part on one side and its job on the other. Say the job before you turn the card over.
+3. Play the membrane. Write water, sugar, oxygen, carbon dioxide, DNA and germ on slips. Decide for each one: in, out or stop.
+4. Take one part away. What goes wrong first, and what then?
+5. Compare the cell with a factory or a school. Then find where the picture breaks: nobody in a cell thinks, plans or goes home.
+6. Make a model from playdough on a tray. Use playdough from a shop, or a recipe that cooks the dough. Never use dough made with raw flour: it can carry germs and hands go to mouths. It is not for eating. Many contain wheat, so check for allergy. Keep it from pets (salt).
+
+Small parts are a choking risk for a child under 3 or one who mouths things.
+
+Stuck? Ask what the cell would run short of without this part.
 
 ## Common Misconceptions
 - Thinking the nucleus is the "brain" that thinks — it holds instructions (DNA) but does not think or process information the way a brain does.
 - Believing mitochondria are only in animal cells — both plant and animal cells have mitochondria.
-- Confusing the cell wall with the cell membrane — the wall provides structural support (plants only), while the membrane controls transport (all cells).
+- Confusing the cell wall with the cell membrane — the wall is stiff and gives support. Plants, fungi and most bacteria have one, and animals do not. Every cell has a membrane, and it decides what gets through.
 
 ## Questions
 
@@ -50,16 +59,28 @@ Use the analogy of a cell as a factory or a city: the nucleus is the boss's offi
 
 - question: "Describe the job of the cell membrane and explain why it is important for keeping the cell alive."
   type: short-answer
-  answer: "The cell membrane controls what enters and leaves the cell. It lets in nutrients and water that the cell needs while keeping out harmful substances and preventing important molecules from leaking out. Without it, the cell could not maintain the right internal conditions to survive."
-  explanation: "The cell membrane acts as a selective barrier. This function is critical because cells need specific concentrations of molecules to carry out life processes. A cell without a functioning membrane would lose its contents and die."
+  answer: "The cell membrane controls what enters and leaves the cell. It lets in food and water, keeps many harmful things out, and stops important things from leaking out. Without it, the cell could not maintain the right internal conditions to survive."
+  explanation: "The membrane lets some things through and stops others. A cell can only work with the right things inside, in the right amounts. A cell without a functioning membrane would lose its contents and die."
 ```
 
 ## Explainer
 
-Think of a cell as a tiny factory. Like any factory, it has different departments that handle different jobs, and each department has the equipment it needs to do its work. The "departments" inside a cell are called organelles, and each one plays a specific role in keeping the cell — and the organism — alive.
+A cell is tiny, but it has parts with different jobs. The parts inside it are called organelles.
 
-The nucleus is the cell's control center. It contains DNA, which is like an instruction manual for everything the cell needs to build and do. When the cell needs to make a protein or get ready to divide, the nucleus provides the instructions. The nucleus is usually the largest organelle and is surrounded by its own membrane, called the nuclear membrane, which separates it from the rest of the cell.
+The **membrane** is the thin, soft skin of every cell. It lets some things through, such as water, oxygen and sugar, and stops others. It does not think. Some things fit through and some do not.
 
-Surrounding the nucleus and filling most of the cell is the cytoplasm — a thick, gel-like fluid where many of the cell's chemical reactions take place. Floating in the cytoplasm are the other organelles. The mitochondria are the power generators: they take in sugar molecules and oxygen and produce energy the cell can use. Every active cell has mitochondria — muscle cells, which need lots of energy, have thousands of them.
+The **cytoplasm** is the watery jelly in which everything lies. Much of the work is done here.
 
-The cell membrane wraps around the entire cell like a flexible skin. It is selectively permeable, meaning it lets some things through and blocks others. Water, oxygen, and nutrients can enter; waste products can exit; but harmful substances are kept out. In plant cells, a rigid cell wall sits outside the membrane, giving the cell its boxy shape and structural strength. Plant cells also have chloroplasts, which capture sunlight and use it to make sugar — but they still need mitochondria to convert that sugar into energy. Every organelle has a role, and together they keep the cell running like a well-organized factory.
+The **nucleus** keeps the DNA, the instructions for building new parts. It is like a cookbook, not like a brain.
+
+The **mitochondria** use sugar and oxygen to free energy. A hard-working muscle cell has very many.
+
+Plant cells also have a **cell wall**, which is stiff and sits outside the membrane. They have a **vacuole**, a big sac of water that presses outward and keeps leaves firm. In their green parts they have **chloroplasts**, which make sugar with light.
+
+Plant cells have mitochondria too. Chloroplasts make the sugar, and mitochondria free its energy, also at night.
+
+The parts need one another. With no mitochondria there is no energy, and soon nothing works. With a torn membrane the cell leaks and dies.
+
+Cells differ. A person's red blood cell throws out its nucleus as it ripens. It carries oxygen for about four months, but it cannot build new parts.
+
+A cell is a bit like a factory. Supplies come in, waste goes out, things are built from a plan and energy is used. But a cell has no boss, nobody rests, and it can split into two.

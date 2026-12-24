@@ -1,0 +1,512 @@
+{
+ "topic": "chiaroscuro",
+ "understand": {
+  "word": "chiaroscuro (say: kee-ah-roh-SKOO-roh) is Italian for light-dark: a picture built from strong light and deep shadow",
+  "round": "the change from light to dark makes a thing look solid, also without an outline",
+  "one": "one light from one side gives clear shadows; many lights from all sides make them weak",
+  "lost": "on the dark side the edge may melt into the background; the eye fills it in",
+  "choice": "strong contrast is one choice; soft, even light is another, not a worse one"
+ },
+ "can": {
+  "see": {
+   "claim": "recognize",
+   "does": "tells strong light and dark from even light"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "says what one lamp does to a thing"
+  },
+  "light": {
+   "claim": "produce",
+   "does": "sets up a light and says what it changed"
+  },
+  "draw": {
+   "claim": "produce",
+   "does": "draws a thing from light and dark, with no outline"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "uses light and dark to hide and to show"
+  }
+ },
+ "errors": {
+  "goes-by-color": {
+   "looks": "chooses by colors or by things, not by light",
+   "suggests": "may think that a dark thing is a dark picture",
+   "next": "ask: where does the light come from? how dark is its other side?"
+  },
+  "any-light-will-do": {
+   "looks": "does not see that the light is strong or even",
+   "suggests": "may not have looked for shadows",
+   "next": "ask: is there a shadow on the table? how dark is it?"
+  },
+  "needs-an-outline": {
+   "looks": "wants a line around everything",
+   "suggests": "is used to outlines",
+   "next": "cover the lines: what shows the edge now?"
+  },
+  "more-lamps-more-depth": {
+   "looks": "thinks that more light makes a thing look rounder",
+   "suggests": "may mix up bright and solid",
+   "next": "try it: one lamp, then the ceiling light too"
+  },
+  "shadow-is-a-mistake": {
+   "looks": "wants to remove the dark",
+   "suggests": "may want to see every part",
+   "next": "ask: what do you look at first because the rest is dark?"
+  }
+ },
+ "lines": {
+  "kind": "how would a picture of this look?",
+  "kind.strong": "light comes from one place, so one side is bright and the other sinks into the dark",
+  "kind.even": "light comes from all around, so no side is very dark",
+  "lamp.two": "what happens to the dark side?",
+  "lamp.two.why": "the second lamp shines right into the dark side. With less dark, the ball looks less round.",
+  "lamp.front": "how does the ball look?",
+  "lamp.front.why": "nearly all you can see is lit. Light from the side shows the roundness better.",
+  "lamp.melt": "must you draw a line there?",
+  "lamp.melt.why": "the light side tells enough | many painters let the dark edge melt away",
+  "lamp.white": "what do you draw?",
+  "lamp.white.why": "the paper is the dark already | you only add the light",
+  "lamp.words": "what is a chiaroscuro picture about?",
+  "lamp.words.why": "the two words together make the name | it is about how the light falls, not about certain colors",
+  "lamp.ceiling": "what do you see?",
+  "lamp.ceiling.why": "the ceiling light falls into the shadow too | that is why painters often make the room dark",
+  "lamp.blanket": "what will most people look at first?",
+  "lamp.blanket.why": "a bright place in the dark is easy to find | the dark around it helps",
+  "lamp.same": "what has to change?",
+  "lamp.same.why": "the shadow falls on the side away from the lamp | light and shadow must tell the same story",
+  "lamp.wrong": "what could you answer?",
+  "lamp.wrong.why": "light looks brighter beside dark. In this kind of picture deep shadow belongs to it."
+ },
+ "tasks": [
+  {
+   "id": "one-strong-light-or-light-all-over",
+   "can": "see",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "ask": "kind",
+    "groups": {
+     "strong": "Strong light and dark",
+     "even": "Even light, soft shadows"
+    },
+    "items": [
+     {
+      "t": "A flashlight at the side of a jug in a black room",
+      "g": "strong",
+      "e": {
+       "even": "any-light-will-do"
+      }
+     },
+     {
+      "t": "A toy bear beside the only lamp at night",
+      "g": "strong",
+      "e": {
+       "even": "any-light-will-do"
+      }
+     },
+     {
+      "t": "A face at a campfire, with the dark forest behind",
+      "g": "strong",
+      "e": {
+       "even": "any-light-will-do"
+      }
+     },
+     {
+      "t": "One sunbeam through a small window into a dark barn",
+      "g": "strong",
+      "e": {
+       "even": "any-light-will-do"
+      }
+     },
+     {
+      "t": "A stage with one spotlight on a singer",
+      "g": "strong",
+      "e": {
+       "even": "any-light-will-do"
+      }
+     },
+     {
+      "t": "A white egg next to a small lamp, all else black",
+      "g": "strong",
+      "e": {
+       "even": "any-light-will-do"
+      }
+     },
+     {
+      "t": "An open door throws light into a dark hallway",
+      "g": "strong",
+      "e": {
+       "even": "any-light-will-do"
+      }
+     },
+     {
+      "t": "A cave with one lantern on the ground",
+      "g": "strong",
+      "e": {
+       "even": "any-light-will-do"
+      }
+     },
+     {
+      "t": "A black cat in the beam of a flashlight at night",
+      "g": "strong",
+      "e": {
+       "even": "any-light-will-do"
+      }
+     },
+     {
+      "t": "A stone statue at night, with one low lamp beside it",
+      "g": "strong",
+      "e": {
+       "even": "any-light-will-do"
+      }
+     },
+     {
+      "t": "A jug outdoors on a gray, cloudy day",
+      "g": "even",
+      "e": {
+       "strong": "any-light-will-do"
+      }
+     },
+     {
+      "t": "A classroom with bright lamps all over the ceiling",
+      "g": "even",
+      "e": {
+       "strong": "any-light-will-do"
+      }
+     },
+     {
+      "t": "A black cat on the grass under a cloudy sky",
+      "g": "even",
+      "e": {
+       "strong": "goes-by-color"
+      }
+     },
+     {
+      "t": "A snowy field in thin fog",
+      "g": "even",
+      "e": {
+       "strong": "any-light-will-do"
+      }
+     },
+     {
+      "t": "A white room with large windows on all sides",
+      "g": "even",
+      "e": {
+       "strong": "any-light-will-do"
+      }
+     },
+     {
+      "t": "A supermarket with long rows of lights",
+      "g": "even",
+      "e": {
+       "strong": "any-light-will-do"
+      }
+     },
+     {
+      "t": "A street on a dull, rainy noon",
+      "g": "even",
+      "e": {
+       "strong": "any-light-will-do"
+      }
+     },
+     {
+      "t": "A red apple in a tent of thin white cloth, lit from every side",
+      "g": "even",
+      "e": {
+       "strong": "any-light-will-do"
+      }
+     },
+     {
+      "t": "A swimming hall with a glass roof under clouds",
+      "g": "even",
+      "e": {
+       "strong": "any-light-will-do"
+      }
+     },
+     {
+      "t": "A black hat on a table under many ceiling lamps",
+      "g": "even",
+      "e": {
+       "strong": "goes-by-color"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-the-lamp-do",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "gen": "askAbout",
+   "params": {
+    "ask": "lamp",
+    "items": [
+     {
+      "id": "two",
+      "show": "One lamp stands at the left of a white ball. You add a lamp at the right that is just as bright.",
+      "a": "It gets much lighter, and the ball looks flatter",
+      "no": {
+       "It gets darker, as there are two shadows now": "more-lamps-more-depth",
+       "Nothing, as the first lamp is still there": "any-light-will-do"
+      }
+     },
+     {
+      "id": "front",
+      "show": "You hold a flashlight beside your head and shine it at a ball.",
+      "a": "Rather flat, with little dark to be seen",
+      "no": {
+       "Very round, because it is so bright": "more-lamps-more-depth",
+       "Half bright and half black": "any-light-will-do"
+      }
+     },
+     {
+      "id": "melt",
+      "show": "The dark side of a jug stands before a black wall. You cannot see where the jug stops.",
+      "a": "No, the eye fills it in",
+      "no": {
+       "Yes, else it is not finished": "needs-an-outline",
+       "Yes, and it should be a thick white one": "needs-an-outline"
+      }
+     },
+     {
+      "id": "white",
+      "show": "You draw on black paper with a white pencil. A lamp lights the left side of a cup.",
+      "a": "Only the lit parts",
+      "no": {
+       "The outline, then the whole cup in white": "needs-an-outline",
+       "The dark side": "goes-by-color"
+      }
+     },
+     {
+      "id": "words",
+      "show": "Chiaro means light in Italian. Oscuro means dark.",
+      "a": "Strong light and dark",
+      "no": {
+       "Dark colors, such as brown and black only": "goes-by-color",
+       "Light colors next to each other": "goes-by-color"
+      }
+     },
+     {
+      "id": "ceiling",
+      "show": "A lamp makes a strong shadow beside a cup. Then somebody switches on the bright ceiling light.",
+      "a": "The shadow gets paler",
+      "no": {
+       "The shadow gets blacker, as there is more light": "more-lamps-more-depth",
+       "The cup turns dark": "any-light-will-do"
+      }
+     },
+     {
+      "id": "blanket",
+      "show": "Someone in a dark painting holds a letter. Only the letter and the hands are lit.",
+      "a": "The letter and the hands",
+      "no": {
+       "The dark corner behind the person": "shadow-is-a-mistake",
+       "All parts of the painting at once": "any-light-will-do"
+      }
+     },
+     {
+      "id": "same",
+      "show": "A ball is lit from the upper left. In your drawing the shadow on the table also lies to the left.",
+      "a": "The shadow moves right",
+      "no": {
+       "Nothing, as shadows can lie anywhere they like": "any-light-will-do",
+       "The ball turns dark": "goes-by-color"
+      }
+     },
+     {
+      "id": "wrong",
+      "show": "A friend says: that side is black, so the drawing is spoiled.",
+      "a": "The dark is wanted, as it makes the light shine",
+      "no": {
+       "Then we must erase all of the black at once": "shadow-is-a-mistake",
+       "Black is never allowed": "shadow-is-a-mistake"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-lights-one-bear",
+   "can": "light",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a teddy bear or another soft toy"
+     },
+     {
+      "thing": "a white mug of plastic or another sturdy one"
+     },
+     {
+      "thing": "a crumpled paper bag"
+     }
+    ]
+   },
+   "materials": "{thing} | a flashlight or a cool LED lamp | a dark cloth or dark paper as a wall behind it | paper folded in three, a soft pencil",
+   "setup": "dim the room; the thing stands in front of the dark wall; you hold the light",
+   "ask": "your child is the director: light from the side, light from below, light from beside the eyes | before each: what will be dark? then look | for each one minute of drawing: only the dark shapes, no outline | lay the three side by side | ask: in which one does it look most solid? in which one mysterious? in which one flat? | then put on the ceiling light: what is lost?",
+   "watch": [
+    {
+     "see": "foretells which side will be dark",
+     "means": "links lamp and shadow",
+     "next": "ask: where must the lamp be so that only one ear is lit?"
+    },
+    {
+     "see": "draws an outline first",
+     "means": "the usual habit",
+     "next": "say: start in the middle of the dark, not at the edge"
+    },
+    {
+     "see": "finds the light from below spooky",
+     "means": "many people do; we seldom see it",
+     "next": "ask: where would a film use it?"
+    },
+    {
+     "see": "the shadow is weak",
+     "means": "too much other light",
+     "next": "close the curtain, bring the lamp nearer"
+    }
+   ],
+   "safety": "a flashlight or a cool LED lamp, never into eyes; cord where nobody trips; no candles | clear the floor in a dim room | pencils and pens: point down when walking about"
+  },
+  {
+   "id": "no-outline-allowed",
+   "can": "draw",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "paper": "a brown paper bag, cut open",
+      "dark": "a black crayon or colored pencil",
+      "light": "a white crayon or colored pencil",
+      "mid": "the brown of the bag, left free"
+     },
+     {
+      "paper": "gray or blue construction paper",
+      "dark": "a dark blue or black colored pencil",
+      "light": "a white crayon or colored pencil",
+      "mid": "the color of the paper, left free"
+     },
+     {
+      "paper": "black paper",
+      "dark": "nothing: the paper is the dark",
+      "light": "a white colored pencil or crayon",
+      "mid": "thin white strokes, far apart"
+     }
+    ]
+   },
+   "materials": "{paper} | for the light: {light} | for the dark: {dark} | a white mug or a pale ball | a flashlight or a cool LED lamp",
+   "setup": "dim the room, light from one side",
+   "ask": "say: today no line around it. only light and dark | first look with nearly shut eyes: where is it brightest, where darkest? | the middle tone is {mid} | put in the light, pressing hardest at the brightest spot; then the dark | stop before all the paper is covered | step back three steps: can you see the thing? | ask: where is its edge easy to see? where did your eye fill it in?",
+   "watch": [
+    {
+     "see": "leaves the paper free as the middle tone",
+     "means": "uses three steps with two pencils",
+     "next": "ask: how much of the paper did you leave?"
+    },
+    {
+     "see": "draws a line around it all the same",
+     "means": "needs it as a hold",
+     "next": "say: fine, very thin; let light and dark cover it"
+    },
+    {
+     "see": "white and dark get rubbed into each other",
+     "means": "the two meet with nothing between",
+     "next": "leave a strip of paper between them"
+    },
+    {
+     "see": "is worried that a part is missing",
+     "means": "on the dark side that belongs to it",
+     "next": "show it to somebody: do they miss it too?"
+    }
+   ],
+   "safety": "a flashlight or a cool LED lamp, never into eyes; cord where nobody trips; no candles | clear the floor in a dim room | small pieces: choking risk for a child under 3 or one who mouths things (crayon bits) | scissors: blunt ones, sitting down; no knife, no loose blade | pencils and pens: point down when walking about"
+  },
+  {
+   "id": "hide-it-in-the-dark",
+   "can": "use",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "scene": "a treasure in a cave",
+      "show": "the treasure",
+      "hide": "a sleeping dragon"
+     },
+     {
+      "scene": "somebody reading by lamplight at night",
+      "show": "the book and the hands",
+      "hide": "a cat in the corner"
+     },
+     {
+      "scene": "a door that stands open a little",
+      "show": "the strip of light on the floor",
+      "hide": "a dog that waits behind the door"
+     }
+    ]
+   },
+   "materials": "dark paper | light crayons or colored pencils: white, yellow, a pale one | one dark one",
+   "setup": "no example first",
+   "ask": "say: make {scene}. there is one light only. decide where it is | the light shows {show}; the dark half hides {hide}, so that one finds it only at second look | your child draws only what the light touches, and just a hint of the hidden thing | show it to somebody and count silently: when do they find it? | ask: what did you leave out? what did the dark do for the story?",
+   "watch": [
+    {
+     "see": "lights only the sides that face the lamp",
+     "means": "keeps to one light",
+     "next": "ask: what would change if the lamp went out slowly?"
+    },
+    {
+     "see": "the hidden thing is quite bright",
+     "means": "wants it to be found",
+     "next": "say: take away light, not the thing"
+    },
+    {
+     "see": "nobody finds the hidden thing",
+     "means": "too well hidden",
+     "next": "add one small spot of light, such as an eye"
+    },
+    {
+     "see": "tells a long story and draws little",
+     "means": "the idea is there",
+     "next": "ask: which one spot of light would tell most of it?"
+    }
+   ],
+   "safety": "small pieces: choking risk for a child under 3 or one who mouths things (crayon bits) | pencils and pens: point down when walking about"
+  }
+ ],
+ "left_out": {
+  "names of the parts of light and shadow": "light-and-shadow",
+  "where a lamp stood": "shape-and-form",
+  "famous paintings by name": "many show violence or unclothed people; a grown-up chooses in a book"
+ },
+ "sources": [
+  "https://www.nationalgallery.org.uk/paintings/glossary/chiaroscuro",
+  "https://theleidencollection.com/glossary/chiaroscuro",
+  "https://snl.no/chiaroscuro (summary only)",
+  "https://www.getty.edu/news/what-is-chiaroscuro (summary only)"
+ ]
+}

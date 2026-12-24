@@ -1,0 +1,150 @@
+{
+ "title": "Painting outdoors",
+ "intro": "Your child is learning to paint in the open air, which painters call plein air (say: plen AIR). The light keeps changing, so your child chooses one moment and works from big shapes to small.",
+ "errors": {
+  "freezes-the-light": {
+   "means": "The change is slow and easy to miss.",
+   "next": "Mark the tip of a shadow and look again after ten minutes."
+  },
+  "moves-the-ground": {
+   "means": "Your child may be thinking of its look or its shadow.",
+   "next": "Ask, \"Is it the thing that changes, or the light on it?\""
+  },
+  "chases-the-light": {
+   "means": "Your child may want the picture to be true at every moment.",
+   "next": "Ask, \"Where was the Sun when you began?\""
+  },
+  "wants-every-detail": {
+   "means": "Small things are easy to name.",
+   "next": "Ask your child to nearly shut their eyes. Then ask, \"What is left?\""
+  },
+  "shadow-means-gray": {
+   "means": "Your child may know the word shadow and not have looked at the color.",
+   "next": "Lay a white sheet half in the shadow and compare."
+  },
+  "forgets-to-be-safe": {
+   "means": "Your child was busy with the picture.",
+   "next": "Read the safety lines together before you go."
+  }
+ },
+ "tasks": {
+  "will-it-still-look-the-same": {
+   "title": "Will it look the same?",
+   "about": "This checks whether your child can tell what changes within an hour and what stays."
+  },
+  "what-now-out-there": {
+   "title": "What now, out there?",
+   "about": "This checks whether your child can decide what to do when light and weather change."
+  },
+  "the-shadow-that-walks": {
+   "title": "The shadow that walks",
+   "materials": "You need {thing}, a big sheet taped down, a pencil, three crayons and a clock.",
+   "setup": "Set it {place}. Draw around its foot, so that it always stands in the same place. Your child sits with the sun behind or at the side.",
+   "say": "Trace the edge of the shadow and write the time beside it. Ask, \"Where will it be in ten minutes?\" Your child draws the bet in crayon. Trace again after ten minutes, then twice more. Ask, \"Which way does it walk? Did it get longer or shorter?\" Say, \"A painter began with the first shadow and needs an hour. What could they do?\" Your child paints or colors the thing with only one of the shadows.",
+   "watch": [
+    {
+     "see": "Says where the third shadow will be from the first two.",
+     "means": "Your child sees the path.",
+     "next": "Ask, \"Where will it be before supper?\""
+    },
+    {
+     "see": "Mixes two shadows in the picture.",
+     "means": "Your child likes them all.",
+     "next": "Ask, \"How many suns are there in your picture?\""
+    },
+    {
+     "see": "The shadow is gone.",
+     "means": "A cloud has come.",
+     "next": "Say, \"Painters outdoors know that well. We wait or come back.\""
+    },
+    {
+     "see": "Thinks the thing has moved.",
+     "means": "Your child is looking at the shadow only.",
+     "next": "Show the line around its foot."
+    }
+   ],
+   "safety": "Never look at the sun, and never look through anything at the sun. By a window, keep it closed or guarded. No climbing on the sill. Outdoors, a grown-up stays beside your child, with shade and a hat. Small pieces (crayon bits, small toys) are a choking risk for a child under 3 or one who mouths things. Hold pencils and pens point down when walking about."
+  },
+  "twenty-minutes-outdoors": {
+   "title": "Twenty minutes outdoors",
+   "materials": "One small sheet, as big as a postcard, clipped to a stiff board. Crayons, colored pencils or watercolor for children. For paint, a wide, marked jar of water, one brush and a cloth. A hat, drinking water and a bag for waste.",
+   "setup": "Go with your child, choose the place together and sit beside your child all the time.",
+   "say": "Say, \"Today we paint {view}. First only look, for two minutes. Where are the shadows?\" Your child marks them first, lightly, then the biggest three shapes. Color the sky early, because clouds move. Add {small} only at the end, as a few marks. Stop after twenty minutes, done or not. Write time and weather on the back. Ask, \"What changed while you worked? What did you leave out? Do you miss it?\"",
+   "watch": [
+    {
+     "see": "Marks the shadows first and keeps them.",
+     "means": "Your child has chosen a moment.",
+     "next": "Ask, \"What time is it in your picture?\""
+    },
+    {
+     "see": "Sits for a long time over one flower.",
+     "means": "Your child loves the small thing.",
+     "next": "Say, \"A good subject for a second sheet. The big shapes first here.\""
+    },
+    {
+     "see": "Is watched by people.",
+     "means": "That happens outdoors.",
+     "next": "You do the talking. Your child may turn the board around."
+    },
+    {
+     "see": "It starts to rain or blow.",
+     "means": "That is the weather.",
+     "next": "Pack up, go in and finish from memory."
+    }
+   ],
+   "safety": "Go outdoors only with a grown-up who sits beside your child the whole time. Ask first whether you may sit there. Stay well away from cars, water, edges and animals. Use shade, a hat with a brim all around and sunscreen. Before 10 or after 4 is best. Bring drinking water in a bottle of its own. Never look at the sun, and sit with it behind you or at your side. If there is thunder, go in at once, into a building or a closed car with a metal roof. Wait until 30 minutes after the last thunder. After grass and bushes, look for ticks, also in the hair, behind the ears and behind the knees. With plants, put nothing in the mouth, and wash hands after. Use paint made for children, with the AP seal, the words \"conforms to ASTM D4236\" and no warning on the label. It is not for eating. Cover cuts first. The brush never goes in the mouth. Never shape its tip with the lips. Put paint water in a wide, marked jar that is no drinking cup. Keep food and drinks off the table. Pour the water away right after. Wash hands after. Wipe wet floors. Hold pencils and pens point down when walking about."
+  },
+  "is-a-shadow-gray": {
+   "title": "Is a shadow gray?",
+   "materials": "A sheet of white paper on a board, another board or a book to make the shadow, and crayons or colored pencils in gray, black, blue, violet, yellow and brown.",
+   "setup": "Choose {when}. Sit outdoors with your child, or where the sun comes through an open door. The sun is behind you both.",
+   "say": "Ask first, \"Which pencil comes closest to the shadow on white paper?\" Hold the book so that half the sheet is in its shadow. Look at the border between the halves. Hold each pencil beside the shaded half and ask, \"Which color would you mix?\" Usual finding: {find}. Ask, \"If the sun does not reach into the shadow, which light does?\" Come back at another time or in other weather and compare.",
+   "watch": [
+    {
+     "see": "Chooses a grayish blue.",
+     "means": "Your child has looked, not guessed.",
+     "next": "Ask, \"What gives the shadow this light?\""
+    },
+    {
+     "see": "Chooses gray or black.",
+     "means": "Your child may see it so, or may know the word shadow.",
+     "next": "Both are fair. Look at the border again for ten seconds."
+    },
+    {
+     "see": "Two people choose differently.",
+     "means": "Eyes and brains even out colors.",
+     "next": "Write both down."
+    },
+    {
+     "see": "Wants to look up at the sun.",
+     "means": "Your child is curious.",
+     "next": "Say, \"Never. The sun can burn your eyes for good. Look at the paper.\""
+    }
+   ],
+   "safety": "Go outdoors only with a grown-up who sits beside your child the whole time. Ask first whether you may sit there. Stay well away from cars, water, edges and animals. Use shade, a hat with a brim all around and sunscreen. Before 10 or after 4 is best. Bring drinking water in a bottle of its own. Never look at the sun, and sit with it behind you or at your side. If there is thunder, go in at once, into a building or a closed car with a metal roof. Wait until 30 minutes after the last thunder. After grass and bushes, look for ticks, also in the hair, behind the ears and behind the knees. With plants, put nothing in the mouth, and wash hands after. Hold pencils and pens point down when walking about."
+  }
+ },
+ "lines": {
+  "hour": "You paint outdoors on a sunny day. An hour goes by. What about this? Tap one. Then tap the check mark.",
+  "hour.change": "Light, air or life moves on while you paint.",
+  "hour.stay": "This is fixed. Only the light on it may change.",
+  "out.turn": "What do you do in your picture?",
+  "out.turn.why": "One picture shows one moment. Shadows from two moments do not fit together.",
+  "out.first": "What comes first?",
+  "out.first.why": "Big shapes hold the picture together. Flowers can be a few dots at the end.",
+  "out.sun": "How do you do that?",
+  "out.sun.why": "The sun can burn your eyes for good, and it does not hurt while it happens. Sunglasses do not help. Paint it from your idea of it.",
+  "out.thunder": "What now?",
+  "out.thunder.why": "Lightning can strike before the rain comes. Never wait under a tree. The car needs a metal roof. Stay in until 30 minutes after the last thunder.",
+  "out.alone": "What do you do?",
+  "out.alone.why": "Outdoors you paint with a grown-up beside you. Near water that is most important.",
+  "out.cloud": "How can you keep it?",
+  "out.cloud.why": "What changes fastest comes first. The house will wait.",
+  "out.blue": "Where does the blue come from?",
+  "out.blue.why": "The post keeps the sunlight away, but not the light of the blue sky. Our eyes make the blue a little stronger too.",
+  "out.home": "What is a good plan?",
+  "out.home.why": "A small sketch and a few color words are enough to go on with. Many painters have finished pictures indoors.",
+  "out.early": "What is most different?",
+  "out.early.why": "In the morning the Sun is low and shadows are long. At noon it is higher and they are shorter."
+ }
+}

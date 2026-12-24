@@ -35,47 +35,67 @@ status: validated
 # Still Life Drawing and Composition
 
 ## Core Idea
-Still life drawing is the practice of arranging and drawing inanimate objects — traditionally fruit, vessels, fabric, and everyday objects — under controlled lighting. Setting up the still life is itself an act of compositional design: the artist controls grouping, overlap, height variation, and light direction. A successful still life conveys volume through light and shadow, depth through overlap and scale variation, and visual interest through compositional contrast. Still life is the classical training ground for all representational painting traditions.
+A still life is a picture of things that do not move, such as cups, fruit, books or shoes. You build the scene yourself, and that is half of the work. You decide what stands in front, what is tall or low, where the gaps are and where the light comes from. A thing that covers part of another looks nearer. Then you draw it, big shapes first.
 
 ## How It's Best Learned
-Set up 3–5 objects of varying heights and textures. Light them with a single lamp from one side, creating strong shadows. Do a compositional sketch first, then work from large shapes to small details. Change the object arrangement and re-draw from a new angle to understand how arrangement affects composition.
+Use sturdy things, nothing breakable or hot. Fruit that has lain about for long, or has been cut, is not for eating later. Hold pencils point down when you walk. Use blunt scissors, sitting down.
+
+1. Take four or five things of different heights.
+2. Sit down where you will draw and build the scene from that seat.
+3. Let some things cover others and leave a few gaps. Move edges that only just touch.
+4. Look through a small paper frame with one eye shut.
+5. Before you dim the room, clear the floor. Light the scene from one side with a flashlight or a cool LED lamp. Never shine into eyes, use no candle and keep the cord where nobody trips.
+6. Draw a matchbox-size plan of big shapes and shadows.
+7. Then make the bigger drawing. Draw big shapes and shadows first and small things last.
+8. Move one thing or take another seat, and make a second plan.
+
+If it looks flat, slide one thing behind another. If it is too much, take two things away. If the light keeps changing, close the curtain and use the lamp.
 
 ## Common Misconceptions
-- Randomly placing objects on a table and drawing whatever is there is not composition. The artist must actively arrange objects to create visual relationships.
-- Beginning with outlines and then filling in tone produces flat-looking work. Work from tone masses first, then refine edges.
+- "Any heap will do." Move one thing at a time and see what it does.
+- "Each thing must be seen whole." Half hidden is fine and shows what is nearer.
+- "Edges that just touch are neat." They look glued together. Overlap them or leave a gap.
+- "The empty places are nothing." They have shapes, and you decide them too.
+- "You must begin with outlines" or "you must never do so." Both ways work. Try shadow shapes first once and compare.
 
 ## Questions
 
 ```yaml
-- question: "What is the primary compositional reason for arranging still life objects at varying heights?"
+- question: "Five things stand in a row with equal gaps. The picture looks flat. What gives it more depth?"
   type: multiple-choice
   options:
-    - "To make the drawing take longer and develop patience"
-    - "To create a consistent horizon line across all objects"
-    - "To generate visual rhythm, overlap, and depth through size and height contrast"
-    - "To ensure each object is fully visible without being obscured by another"
-  answer: 2
-  explanation: "Height variation creates visual rhythm (alternating high and low shapes keep the eye moving) and enables overlap. Overlapping objects are one of the strongest cues for depth in a flat drawing: the object in front reads as closer, the one behind as farther. Ensuring every object is fully visible actually works against depth, since it eliminates overlap and creates a flat row effect."
+    - "Wider gaps"
+    - "Moving some things behind others"
+    - "A sixth thing at the end of the row"
+    - "A thicker line around each one of the five things"
+  answer: 1
+  explanation: "What is partly hidden must be farther away. That is how the eye finds depth in a flat picture."
 
-- question: "Drawing careful outlines first and then filling them in with tone is the most effective approach to a realistic still life."
+- question: "The tip of a pear ends exactly where the table edge behind it begins. A small move of the pear can make the picture easier to read."
   type: true-false
-  answer: false
-  explanation: "Beginning with outlines commits you to edges before establishing the tonal masses that define three-dimensional form. Since volume in representational drawing is primarily created by light and shadow rather than outlines, starting with large tonal areas — the shadow masses under single-source lighting — builds form more effectively. Outlines are a secondary refinement on top of established tone, not the foundation."
+  answer: true
+  explanation: "Two edges that just meet look glued together. A clear overlap or a clear gap is easier to read."
 
-- question: "Why is controlling the light source one of the first compositional decisions in setting up a still life, rather than an afterthought?"
+- question: "You build a scene and light it with two lamps, one from each side. Why might you switch one off?"
   type: short-answer
-  answer: "A single, directional light source creates clear shadows that define the three-dimensional form of every object. It also unifies the scene — all shadows fall in the same direction, making the composition read as coherent. Ambient or multiple light sources flatten form and create confusing, crossing shadow patterns."
-  explanation: "Light direction determines where highlights and shadows fall on every object. A lamp placed to one side produces a clear terminator line (the boundary between lit and shadow), cast shadows, and reflected light in the shadow areas — all of which communicate volume. Without deliberate lighting, objects look flat and the composition lacks visual drama."
+  answer: "With one lamp each thing has one shadow, and all shadows point the same way. With two lamps the shadows cross and are weaker."
+  explanation: "Try it with a cup and two flashlights. Never shine into eyes."
 ```
 
 ## Explainer
 
-Still life drawing occupies a unique place in the history of art training because it gives you total control. Unlike drawing from life or landscape, you arrange the scene yourself — which objects to include, how to group them, where to place the light. This control is the point: every decision you make about arrangement is a compositional decision, and the still life makes the consequences of those decisions immediately visible on paper.
+With a landscape you take what is there. With a still life you are the boss of the table. Choose a few things that differ in height and shape.
 
-Before you draw a single line, the arrangement must be designed. Place objects of varying heights to create a silhouette that moves the eye — a tall vase next to short fruit next to a medium jar creates rhythm. Allow objects to overlap so that some are partially behind others: overlap is one of the most powerful depth cues available in a flat drawing. Leave some deliberate negative space — the space between and around objects — because negative space has its own shape and contributes to the overall composition. Randomly placed objects in a row with no overlap is not a composition; it is an inventory.
+Put them in a row with gaps, and they look like things in a store. Slide the apple in front of the jug, and at once one is near and one is far. Things can meet in three ways: one covers the other, they just touch, or there is a gap. Just touching is the tricky one. Gaps have shapes too, so look at them.
 
-Lighting is the second major compositional act. Place a single lamp to one side at roughly 45 degrees. This creates a clear **light side** and **shadow side** on every object, a visible **cast shadow** on the surface behind or below each object, and — if conditions are right — a **reflected light** within the shadow areas. Single-source lighting unifies the entire scene under one logic. Multiple light sources create crossing shadow patterns that flatten form and make the drawing difficult to read. The shadows are not obstacles to the drawing; they are the drawing — they are how three-dimensional form is communicated on a two-dimensional surface.
+Now the light. Use one lamp from the side. The shadows join the things and point one way.
 
-When you begin to draw, resist the instinct to start with outlines. Outlines are edges, and edges are refinements — they exist where light and shadow meet, or where one object's surface ends and another begins. If you draw outlines first, you are committing to edges before you have established the tonal masses they belong to. Instead, begin with the largest shadow shapes: squint at the scene until fine detail disappears and only light and dark masses remain, then lay those masses in broadly. A sphere, a cylinder, and a cube each have characteristic shadow patterns; recognizing these patterns in your actual objects connects the practice to the observational drawing and shading skills you already have.
+Your seat matters. Sit lower, and the bottle towers over all. Move one step to the left, and something else hides.
 
-The final stage is working from general to specific. With tonal masses established, you can refine edges where they need to be sharp (the lit edge of a sphere against a dark background), soften them where they should be gradual (the shadow side of a rounded object), and add the smallest surface details last. This sequence — arrangement, lighting, tonal mass, edge refinement, detail — is the classical workflow because each step prepares the ground for the next.
+Plan small, change things, then draw big. Do the large shapes and shadows first and small things last.
+
+A scene can tell a story with a tipped cup, a wet umbrella or one glove. Cut fruit and flowers change from day to day. Cups and shells wait for you.
+
+There is no single best scene. Say what yours should do, then see if it does it.
+
+Which four things on your table would make a picture right now?

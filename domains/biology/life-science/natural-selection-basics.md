@@ -28,10 +28,19 @@ status: validated
 # Natural Selection Basics
 
 ## Core Idea
-Natural selection is the process by which organisms with traits better suited to their environment are more likely to survive, reproduce, and pass those traits to the next generation. It requires three conditions: variation (individuals in a population differ in their traits), heritability (those traits can be passed to offspring), and differential survival (some traits give an advantage in the current environment). Over many generations, natural selection causes populations to become better adapted to their environment. It is the main mechanism driving evolution — the change in inherited traits of populations over time.
+Natural selection is the process by which organisms with traits better suited to their environment are more likely to survive, reproduce, and pass those traits to the next generation. It requires three conditions: variation (individuals in a population differ in their traits), heritability (those traits can be passed to offspring), and differential survival (some traits give an advantage in the current environment). Over many generations, natural selection causes populations to become better adapted to their environment. It is one of the main ways in which evolution happens, which means that the inherited features of a group change over many generations. Pure luck plays a part in evolution too.
 
 ## How It's Best Learned
-Use a simulation activity: scatter colored paper "organisms" on different colored backgrounds and have students act as "predators" picking up as many as they can in 30 seconds. The organisms that match the background survive (are harder to see) and "reproduce." After several rounds, the population shifts toward the background color. This models natural selection in action. Then connect to real examples: peppered moths in Industrial Revolution England, Darwin's finches with different beak shapes for different food sources, antibiotic resistance in bacteria.
+1. Start with a table of 10 pale and 10 dark mice on pale sand. In each round half of the dark ones are caught and no pale ones. Then each mouse that is left has one young of its own color. Work out four rounds.
+2. Look at the table and say what changed: the group, not one mouse.
+3. Now check the three things. Do they differ? Is it passed on? Do some leave more young? Take one away and work it out again: nothing happens.
+4. Change the place, so that dark leaves cover the sand. Who does better now?
+5. Tell a true case in five steps: finches in a dry year, when only hard seeds were left.
+6. Last, tell it without the words want, need, learn or try.
+
+You can also act it out with large paper scraps on a patterned cloth. Keep the scraps away from a child under 3 or one who mouths things, since they are a choking risk.
+
+Stuck? Ask: who are the parents of the next ones?
 
 ## Common Misconceptions
 - Thinking organisms choose to adapt or change themselves — natural selection acts on existing variation; individuals cannot change their traits on purpose.
@@ -41,16 +50,16 @@ Use a simulation activity: scatter colored paper "organisms" on different colore
 ## Questions
 
 ```yaml
-- question: "What does 'fitness' mean in the context of natural selection?"
+- question: "A biologist says: this bird is the fittest of all. What does that mean?"
   type: multiple-choice
-  options: ["Physical strength and speed", "The ability to survive and reproduce successfully in a given environment", "Being the largest organism in the population", "The ability to change traits to match the environment"]
+  options: ["It is the strongest and wins every fight", "It leaves the most young that go on to live", "It is the largest and oldest bird of the whole flock", "It can change its body when it needs to"]
   answer: 1
-  explanation: "In biology, fitness refers to an organism's ability to survive AND reproduce in its environment. A 'fit' organism is one that passes its genes to the next generation — not necessarily the strongest or fastest. A small, camouflaged insect may be more 'fit' than a large, visible one if it avoids predators and reproduces more successfully."
+  explanation: "Fit means here that its features are passed on to many young that live. A small bird that raises twelve chicks is fitter than a strong one with none."
 
 - question: "Individual organisms can evolve during their lifetime in response to environmental changes."
   type: true-false
   answer: false
-  explanation: "Individuals do NOT evolve. Evolution is a change in the inherited traits of a POPULATION over many generations. An individual organism is born with its genes and cannot change them. Natural selection acts on variation that already exists — organisms with advantageous traits survive and reproduce more, shifting the population's traits over time."
+  explanation: "Individuals do NOT evolve. Evolution is a change in the inherited traits of a POPULATION over many generations. One animal can grow and learn, but it does not change what it hands on. Natural selection acts on variation that already exists — organisms with advantageous traits survive and reproduce more, shifting the population's traits over time."
 
 - question: "Explain the three conditions necessary for natural selection to occur."
   type: short-answer
@@ -60,10 +69,24 @@ Use a simulation activity: scatter colored paper "organisms" on different colore
 
 ## Explainer
 
-Imagine a population of mice living in a field. Most of the mice have brown fur, but a few have lighter tan fur. A hawk hunting from above can spot the tan mice more easily against the brown soil. The brown mice are harder to see, so they survive longer and have more babies. Because fur color is inherited, most of those babies are also brown. Over many generations, the population becomes almost entirely brown — not because any mouse changed its color, but because brown mice were more likely to survive and reproduce. This is natural selection.
+Picture a field of pale sand. Some mice there are pale and some are dark. Hawks see the dark ones more easily. So more pale mice live to have young, and the young have the fur of their parents. After many generations most mice are pale.
 
-Natural selection requires three ingredients. First, variation: individuals in the population must differ in some trait. In our example, fur color varies from brown to tan. Second, heritability: the trait must be passed from parents to offspring through genes. Brown mice have babies that tend to be brown. Third, differential survival and reproduction: the trait must affect how well the organism survives and reproduces in its current environment. Brown mice survive better because they are camouflaged against brown soil.
+No mouse changed its color, and no mouse tried. This is **natural selection**.
 
-Charles Darwin first described natural selection in 1859 in his book On the Origin of Species. He observed that organisms produce more offspring than can survive (there is not enough food and space for all of them), that individuals vary in their traits, and that some traits help individuals survive and reproduce in their particular environment. Those individuals pass their advantageous traits to the next generation, and over time, the population changes. Darwin called this "descent with modification," and we now call it evolution.
+Three things must come together. The mice differ, which is called **variation**. The difference is passed on, which is called **inheritance**. And some leave more young than others, because of the difference.
 
-A crucial point: natural selection does not involve organisms choosing to change. A giraffe does not grow a longer neck by stretching — rather, giraffes with naturally longer necks can reach more food, survive better, and have more offspring that also have longer necks. Natural selection is not about trying or wanting; it is about which traits happen to be advantageous in the current environment. And the environment matters enormously: if the field in our mouse example were covered in snow, the tan mice would be better camouflaged and would have the advantage instead. Natural selection always operates relative to the current conditions — there is no such thing as a trait that is universally "best."
+Take one away and it stops. Nothing happens if all are alike, if the difference is only paint on the fur, or if color makes no difference to hawks.
+
+Pure luck is something else. Think of a flood that washes away half the snails, striped or not.
+
+Fit means here leaving young that live. It does not mean the strongest.
+
+What is best depends on the place. If dark leaves cover the sand, the dark mice do better.
+
+People have seen this happen. In a drought on a Galápagos island only big, hard seeds were left. Finches with thicker beaks lived and had chicks. The next birds had thicker beaks on average.
+
+It happens to germs too. A medicine kills nearly all of them. A few can withstand it by chance, and they multiply. That is why a doctor decides when such medicine is needed and how it is taken.
+
+People choose as well. A farmer may let only the sheep with thick wool have lambs. The group changes in the same way, but a person did the choosing.
+
+Charles Darwin and Alfred Russel Wallace had this idea. Darwin wrote a famous book about it in 1859.

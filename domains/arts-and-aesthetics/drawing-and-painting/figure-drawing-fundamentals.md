@@ -30,49 +30,68 @@ status: validated
 # Figure Drawing Fundamentals
 
 ## Core Idea
-Figure drawing is the practice of drawing the human body, integrating gesture, proportion, anatomy, and tonal modeling into unified representations of the figure. The classical proportion system uses the head as a unit of measurement: the adult figure is approximately seven-to-eight heads tall. Beyond proportion, understanding the major rhythms of the body — the tilt of shoulders against the tilt of hips — brings life to a pose. Figure drawing is considered the most rigorous training ground in observational art because the human eye is uniquely calibrated to detect errors in human proportion.
+Figure drawing means drawing people: how they stand, sit, lean and move. Work from big to small: first the lean of the whole body, then the big parts, then clothes and details. Ask what carries the weight, such as a foot, a chair or a wall. Books say that a grown-up is about seven or eight heads high. That helps with made-up figures, but real people differ, so look. Draw dressed people who said yes, or toys and dolls.
 
 ## How It's Best Learned
-Attend a life drawing session or use a timed pose platform. Begin every figure with a gesture (30 seconds), then block in the major proportions (2 minutes), then add tonal modeling. Work from long poses (20+ minutes) weekly to develop sustained observational capacity.
+Use no websites with models and no photos of strangers. Do not pose or be photographed for people you do not know. If somebody asks you to, say no and tell a grown-up you trust.
+
+1. Begin with a toy or a jointed doll that can sit and lean.
+2. In half a minute, draw one line for the lean of the whole body, one for the shoulders and one for the hips.
+3. Take three minutes to put on the head, trunk, arms and legs as simple shapes.
+4. Check what holds it up. Does it touch the chair, the floor or the wall?
+5. Take five minutes for clothes, folds and hair.
+6. Ask somebody at home, "May I draw you?" They stay dressed, choose an easy pose, may stop at any time and decide whether you may show the drawing.
+7. Try the same pose yourself on a clear floor. Where is your weight?
+
+If it looks stiff, draw the lean again. If it tips, put the foot that carries the weight under the body.
+
+Say nothing about how a body looks. Say which way it leans.
+
+Hold pencils point down when you walk about.
 
 ## Common Misconceptions
-- Anatomical memorization is less important than accurate observation. Anatomy knowledge helps interpret what you see, but does not replace looking.
-- Beginners draw heads too large — this is a near-universal error. Actively check head-to-body proportions with sighting.
+- "I start with the face and finish it first." Then the rest has no room. Start with the lean.
+- "Arms and legs one by one make a person." Without the long line it looks stiff.
+- "A figure can stand anywhere." Something must carry it. Look for the foot, the chair or the wall.
+- "Every grown-up is eight heads high." That is a rule for made-up figures. People differ, and no body is the right one.
+- "Anybody may be drawn." Ask first. No means no.
 
 ## Questions
 
 ```yaml
-- question: "In the classical proportion system, the adult human figure is approximately how many heads tall?"
+- question: "A book says: draw a grown-up seven or eight heads high. The doll in front of you is five heads high. How high do you draw the doll?"
   type: multiple-choice
   options:
-    - "Four to five heads"
-    - "Six heads"
-    - "Seven to eight heads"
-    - "Ten heads"
-  answer: 2
-  explanation: "The classical canon — used since antiquity and codified in Renaissance treatises — sets the ideal adult figure at seven to eight heads tall. This is also the proportion used in academic figure drawing today. Beginners typically draw heads that are too large relative to the body, effectively placing the figure at five or six heads — which reads as childlike."
+    - "Eight of its heads"
+    - "Seven, because the book says so"
+    - "Six and a half heads, halfway between the two"
+    - "Five of its heads"
+  answer: 3
+  explanation: "You can look and measure, so draw what is there. The rule is a help for made-up grown-ups. Real people and dolls differ."
 
-- question: "Memorizing anatomical structures is the most important skill for becoming a strong figure drawer."
+- question: "A figure stands on one leg with nothing to hold on to. To look steady, it needs its foot under the middle of its body."
   type: true-false
-  answer: false
-  explanation: "This is a common misconception. Accurate observation is more fundamental than anatomical memorization. Anatomy knowledge helps you interpret and correct what you see — you notice when a shoulder looks wrong because you know where the deltoid attaches — but a figure drawer who observes carefully will outperform one who has memorized anatomy but stopped looking at the model."
+  answer: true
+  explanation: "Try it on a clear floor. If the foot is far out to the side, you tip over, and so does the figure on paper."
 
-- question: "Why do figure drawing instructors typically ask students to begin every pose with a 30-second gesture rather than immediately working out the proportions?"
+- question: "Why is it a good idea to draw the lean of the whole body before the face and the buttons?"
   type: short-answer
-  answer: "The gesture captures the overall movement, weight, and rhythm of the pose before detail work begins. Starting with proportions or anatomy risks producing a stiff, correct-but-lifeless figure. The gesture establishes the living quality of the pose that all subsequent work should preserve."
-  explanation: "Gesture drawing trains the eye and hand to see and record the large dynamic forces of a pose — the tilt of hips against shoulders, the flow of weight through the spine — rather than fixating on parts. Working from large-to-small (gesture first, then proportion, then detail) prevents the 'assembled parts' error where anatomically correct pieces fail to read as a living figure."
+  answer: "The lean decides where everything else goes. If you start with the details, the rest may not fit or may look stiff."
+  explanation: "One long line takes a few seconds. Head, arms and clothes then have a place to hang on."
 ```
 
 ## Explainer
 
-Figure drawing is considered the master discipline of observational art for a simple reason: every person who views your drawing has an intimate, lifelong familiarity with the human body. Errors in proportion, weight, and gesture register immediately, even to viewers with no art training. This makes the figure an unforgiving but enormously instructive subject — the feedback is instant and unmistakable.
+Look at somebody who waits for a bus. One leg is straight and one knee is loose. The hips tip, and the shoulders often tip the other way. So your first line is not the face. It is the lean of the whole body.
 
-You already know from gesture drawing that a good figure begins with movement, not outline. The gesture captures the large dynamic forces of a pose: the tilt of the shoulders against the tilt of the hips, the direction in which weight flows through the body, the arc of the spine. This underlying rhythm is what separates a living figure from an assembled set of anatomically correct parts. Every subsequent step — proportion, anatomy, tonal modeling — should serve the gesture, not bury it.
+Draw in three rounds. In round one, make one long line, a short one for the shoulders and a short one for the hips. In round two, add simple shapes for head, trunk, arms and legs. In round three, draw clothes, folds, hair and laces.
 
-Proportion gives gesture its structure. The classical system uses the head as a unit of measurement: hold a pencil at arm's length, close one eye, and "sight" the head size against the body. Most beginners draw the head too large — placing the figure at five or six heads instead of the classical seven to eight. This makes the figure read as childlike. The solution is not to draw the head smaller but to check the relationship actively and repeatedly, using sighting as a calibration tool rather than trusting your initial impression.
+Then ask what holds this person up. Is it a foot, a chair or a wall? The figure must touch it. Test it with your own body. Stand on one leg: where does your foot go? Carry a bucket and you lean away from it. Push a box and you lean into it.
 
-Anatomy knowledge enters here as an interpretive aid, not a substitute for looking. When you know that the shoulder width typically spans two head-widths, or that the elbow falls at the waist, you have checkpoints against which to test your observation. Anatomy tells you what you should be seeing; observation tells you what is actually there. A model in an unusual pose will not conform to memorized templates, which is why experienced figure drawers trust their eyes first.
+Books give numbers, such as seven or eight heads for a grown-up. They help when you make somebody up. Real people come in many shapes, and all of them are fine.
 
-Tonal modeling — building light and shadow across the form — is the final layer that transforms flat shapes into a three-dimensional figure. Apply what you know about light and shadow: locate the light source, identify the form shadow on the figure, and distinguish it from cast shadows falling onto other surfaces. Long poses give you the time to develop this layer fully; quick poses train the speed and economy needed when time compresses everything into gesture and proportion alone. Working through all three timescales — 30 seconds, 2 minutes, 20 minutes — is the complete figure drawing curriculum in miniature.
+Toys are great models. They hold still and nobody minds. With people, ask first. They stay dressed as always, they may stop, and they decide who sees the drawing.
+
+Which pose can you hold longest, and what carries you in it?
 
 

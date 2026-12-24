@@ -1,0 +1,146 @@
+{
+ "title": "Contour drawing: outlines and edges",
+ "intro": "Your child is learning what an outline tells and what it cannot. Lines that run across a thing, and thick, thin or broken lines, help to show it as solid.",
+ "errors": {
+  "takes-across-for-around": {
+   "means": "Your child may be calling every line an outline.",
+   "next": "Ask, \"Does the thing stop at this line?\""
+  },
+  "takes-around-for-across": {
+   "means": "Your child may not be asking where the thing stops.",
+   "next": "Follow the line with a finger together. Ask, \"What is on its other side?\""
+  },
+  "outline-tells-all": {
+   "means": "Your child may already know what the drawing is meant to be.",
+   "next": "Draw one circle and ask, \"Can you name three things it could be?\""
+  },
+  "straight-on-round": {
+   "means": "Your child knows that the stripe itself is straight.",
+   "next": "Wrap a strip of paper around a cup and look from a little above."
+  },
+  "line-means-one-thing": {
+   "means": "Your child may have learned one rule for thick and thin.",
+   "next": "Ask, \"What does it do in this drawing?\""
+  }
+ },
+ "tasks": {
+  "around-it-or-across-it": {
+   "title": "Edge or across?",
+   "about": "This checks whether your child can tell the edge of a thing from a line across it."
+  },
+  "what-does-this-line-tell": {
+   "title": "What does this line tell?",
+   "about": "This checks whether your child can say what an outline cannot tell."
+  },
+  "one-circle-five-things": {
+   "title": "One outline, five things",
+   "materials": "Paper and a pencil. A coin or a card to trace, if you like.",
+   "setup": "Your child draws {shape} five times, all alike.",
+   "say": "Say, \"The outline stays as it is. Add lines inside only, no writing, no color. Make five different things.\" Let your child find their own first. Some ideas are {some}. Show them to somebody who has not heard the task and ask what each one is. Ask, \"Which one looks solid? Which lines do that? Which looks flat although the outline is the same?\"",
+   "watch": [
+    {
+     "see": "Bends lines to make one solid.",
+     "means": "Your child is using lines across the form.",
+     "next": "Ask, \"How would they bend if you looked from below?\""
+    },
+    {
+     "see": "Adds things around it, such as a leg or a stem.",
+     "means": "That changes the outline.",
+     "next": "Say, \"Clever. And now with lines inside only?\""
+    },
+    {
+     "see": "Somebody reads it as another thing.",
+     "means": "The outline fits both.",
+     "next": "Ask, \"Which one line would settle it?\""
+    },
+    {
+     "see": "Stops after two.",
+     "means": "The well-known ones may be used up.",
+     "next": "Turn the sheet and ask, \"What could it be from above?\""
+    }
+   ],
+   "safety": "Hold pencils and pens point down when walking about. Small pieces (coin) are a choking risk for a child under 3 or one who mouths things."
+  },
+  "only-the-stripes": {
+   "title": "Only the stripes",
+   "materials": "You need {thing}, paper tape or thin strips of paper with a bit of tape, paper and a pencil.",
+   "setup": "Your child puts five or six strips around it, about a finger apart. It lies a little below the eyes.",
+   "say": "Say, \"Draw only the strips you can see, no outline at all. Start each strip at one side and end it at the other.\" Then say, \"Look: {look}.\" Hide the thing and show the drawing to somebody: \"What is it? Is it flat or round?\" Draw the outline very lightly around the ends of the strips. Ask, \"Did you need it? What did the strips tell that an outline does not?\"",
+   "watch": [
+    {
+     "see": "Bends the strips.",
+     "means": "Your child is drawing what they see.",
+     "next": "Ask, \"Which one bends most? Why?\""
+    },
+    {
+     "see": "Draws them straight.",
+     "means": "Your child knows that a strip of paper is straight.",
+     "next": "Hold a pencil level in front of one strip and compare."
+    },
+    {
+     "see": "Bends them the other way round.",
+     "means": "Your child may be mixing the view from above and from below.",
+     "next": "Lift the thing above the eyes and ask, \"Now which way?\""
+    },
+    {
+     "see": "Others cannot say what it is but call it round.",
+     "means": "The strips did their job.",
+     "next": "Add one detail and ask again."
+    }
+   ],
+   "safety": "Hold pencils and pens point down when walking about. Take the tape off after use. Nobody eats a banana that had tape on it. Small pieces (bits of tape) are a choking risk for a child under 3 or one who mouths things."
+  },
+  "thick-thin-gone": {
+   "title": "Thick, thin, gone",
+   "materials": "Two or three plain things close together, such as an apple, a cup and a box, a flashlight or a cool LED lamp at one side, paper and a soft pencil.",
+   "setup": "Set the things so that one covers a part of another.",
+   "say": "First your child draws all lines the same, as if made of wire. Then the same view with one rule: {rule}. Press more or go over it twice for thick, and lift the pencil for thin. Show both to somebody and ask of the second one: {test} If they cannot tell, make the difference bigger. Then your child invents a rule and somebody guesses it.",
+   "watch": [
+    {
+     "see": "Makes a difference that is easy to see from three steps away.",
+     "means": "Your child is brave with thick and thin.",
+     "next": "Ask, \"Where is your thickest place? Why there?\""
+    },
+    {
+     "see": "Mixes thick and thin without the rule.",
+     "means": "The hand may be forgetting it.",
+     "next": "Mark three places first where it must be thick."
+    },
+    {
+     "see": "The viewer reads another rule.",
+     "means": "Thick can mean several things.",
+     "next": "Say, \"Both readings make sense. How could you make yours clearer?\""
+    },
+    {
+     "see": "Likes the wire drawing better.",
+     "means": "An even line is a style of its own.",
+     "next": "Ask, \"What does it do better?\""
+    }
+   ],
+   "safety": "Use a flashlight or a cool LED lamp, and never shine it into eyes. Keep the cord where nobody trips. No candles. Clear the floor in a dim room. Hold pencils and pens point down when walking about."
+  }
+ },
+ "lines": {
+  "line": "You draw this line. Is it the edge of the thing, or does it run across the thing? Tap one. Then tap the check mark.",
+  "line.around": "The thing stops at this line. On the other side something else begins.",
+  "line.across": "The thing goes on at both sides of this line. The line runs over it.",
+  "tell.circle": "What do you know about the thing?",
+  "tell.circle.why": "A ball, a plate, a coin and a hole can all have this outline. Other lines must tell the rest.",
+  "tell.ball": "How do you draw the stripe?",
+  "tell.ball.why": "The stripe goes round the ball, so it bends on the paper. A straight one makes the ball look flat.",
+  "tell.box": "What does the strip do at the corner?",
+  "tell.box.why": "Each side of the box is flat, so the strip is straight there. At the corner it changes direction all at once.",
+  "tell.same": "What would help you to tell?",
+  "tell.same.why": "All three share this outline. Strings, a rim or a shine inside show which one it is.",
+  "tell.snow": "What may you do with the line there?",
+  "tell.snow.why": "Where the eye loses the edge, the line may stop. The part you do draw is enough to see the rabbit.",
+  "tell.front": "What could you try?",
+  "tell.front.why": "A difference helps the eye. The same change on both does not. Thick in front is common, but not a law.",
+  "tell.sleeve": "How does the arm look?",
+  "tell.sleeve.why": "Stripes that bend show the round arm. Straight ones tell the eye that it is flat.",
+  "tell.thick": "Which comic is right?",
+  "tell.thick.why": "An artist may choose what thick means. It only has to stay the same in one drawing.",
+  "tell.hill": "What do the bent rows show?",
+  "tell.hill.why": "The rows lie on the ground and go up and down with it. They are lines across the hill."
+ }
+}

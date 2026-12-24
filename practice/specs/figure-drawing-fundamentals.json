@@ -1,0 +1,379 @@
+{
+ "topic": "figure-drawing-fundamentals",
+ "understand": {
+  "order": "from big to small: first the lean of the whole figure, then the big parts, then clothes and details",
+  "weight": "somebody who stands on both feet has their weight between the feet; on one leg the standing foot is under the middle of the body",
+  "tilt": "with the weight on one leg, the line of the hips often tips one way and the line of the shoulders the other",
+  "looking": "rules such as so many heads high are helps for invented figures; real people differ, and looking comes first",
+  "ask": "draw dressed people who said yes, or toys and jointed dolls"
+ },
+ "can": {
+  "why": {
+   "claim": "explain",
+   "does": "finds out why a figure tips, floats or looks stiff"
+  },
+  "order": {
+   "claim": "recognize",
+   "does": "puts the steps from big to small"
+  },
+  "puppet": {
+   "claim": "explain",
+   "does": "shows with a paper figure how weight and lean go together"
+  },
+  "measure": {
+   "claim": "produce",
+   "does": "measures a toy by its own head and draws it"
+  },
+  "layers": {
+   "claim": "transfer",
+   "does": "draws a dressed person in three rounds, from lean to details"
+  }
+ },
+ "errors": {
+  "starts-with-the-details": {
+   "looks": "begins with the face, fingers or buttons",
+   "suggests": "they are what we look at first",
+   "next": "cover the details: which way does the whole figure lean?"
+  },
+  "forgets-the-weight": {
+   "looks": "does not think of what holds the figure up",
+   "suggests": "may see arms and legs one by one",
+   "next": "stand up in the pose: which foot carries you?"
+  },
+  "trusts-the-rule": {
+   "looks": "follows a rule and not the eyes",
+   "suggests": "may think there is one right body",
+   "next": "ask: what do you see here, on this figure?"
+  },
+  "swaps-two-steps": {
+   "looks": "puts two steps the wrong way round",
+   "suggests": "may be a slip",
+   "next": "ask: which one is bigger?"
+  },
+  "does-not-ask": {
+   "looks": "draws or shows somebody without asking",
+   "suggests": "may not have thought of it",
+   "next": "ask: how would you like it?"
+  },
+  "starts-at-the-end": {
+   "looks": "begins with the smallest things",
+   "suggests": "may start with what is easiest to name",
+   "next": "ask: which line covers most of the paper?"
+  }
+ },
+ "lines": {
+  "build": "you draw a person in a chair. put the steps from the biggest to the smallest.",
+  "build.why": "the line through the whole figure is the biggest | the eyelets are the smallest | big things first, because they decide where the small ones go",
+  "fig.tips": "what will people feel?",
+  "fig.tips.why": "the foot that carries him must be under him | stand on one leg and feel where your foot goes",
+  "fig.lean": "what does she seem to do now?",
+  "fig.lean.why": "the wall held part of her weight | draw what holds a figure up as well",
+  "fig.buttons": "what could you do next time?",
+  "fig.buttons.why": "one line through the whole figure takes a few seconds | then everything has its place",
+  "fig.rule": "how high do you draw the doll?",
+  "fig.rule.why": "the rule is a help for made-up grown-ups | here you can look and measure",
+  "fig.one": "which hip is most likely higher?",
+  "fig.one.why": "the straight leg pushes its hip up, the other side sinks | feel it with your hands on your own hips",
+  "fig.ask": "what is the fair way?",
+  "fig.ask.why": "people decide themselves whether they are drawn | at home there is somebody to ask, or a toy",
+  "fig.stiff": "what may be missing?",
+  "fig.stiff.why": "a runner leans and bends. That line comes before the parts.",
+  "fig.chair": "what is wrong?",
+  "fig.chair.why": "the seat holds most of his weight, so he must touch it | look where body and chair meet",
+  "fig.moved": "what do you do?",
+  "fig.moved.why": "whoever sits for you may stop at any time | a doll has more patience"
+ },
+ "tasks": [
+  {
+   "id": "from-big-to-small",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "items": 8,
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "build",
+      "steps": [
+       "One line that shows how the whole body leans",
+       "The trunk, the head, arms and legs as simple shapes",
+       "The outline of the coat and the shoes",
+       "The pocket and the collar",
+       "The eyelets for the laces"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-is-odd-about-this-figure",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "gen": "askAbout",
+   "params": {
+    "ask": "fig",
+    "items": [
+     {
+      "id": "tips",
+      "show": "A drawn man stands on his right foot only. The foot is far out to the side, and nothing holds him.",
+      "a": "That he is about to fall over to one side",
+      "no": {
+       "That he is in a great hurry": "forgets-the-weight",
+       "That his shoes are the wrong color": "starts-with-the-details"
+      }
+     },
+     {
+      "id": "lean",
+      "show": "A woman leans on a wall in your drawing. You erase the wall.",
+      "a": "Fall over",
+      "no": {
+       "Stand quite still, because a pose does not change": "forgets-the-weight",
+       "Sit": "forgets-the-weight"
+      }
+     },
+     {
+      "id": "buttons",
+      "show": "You have ten minutes. After nine you have drawn a fine face and four buttons, but no legs.",
+      "a": "Start with the whole lean",
+      "no": {
+       "Draw the four buttons much faster than today": "starts-with-the-details",
+       "Leave the legs out": "starts-with-the-details"
+      }
+     },
+     {
+      "id": "rule",
+      "show": "A book says: draw a grown-up seven or eight heads high. The doll in front of you is five heads high.",
+      "a": "Five of its heads",
+      "no": {
+       "Seven, because it is in the book": "trusts-the-rule",
+       "Six and a half, halfway between": "trusts-the-rule"
+      }
+     },
+     {
+      "id": "one",
+      "show": "Somebody stands with all their weight on the left leg. The right knee is bent.",
+      "a": "The left one",
+      "no": {
+       "The right one, because that knee is bent": "forgets-the-weight",
+       "Neither, as hips are always level": "forgets-the-weight"
+      }
+     },
+     {
+      "id": "ask",
+      "show": "At the bus stop you see somebody you would like to draw.",
+      "a": "Leave them alone and draw somebody at home who said yes",
+      "no": {
+       "Take a photo without their noticing it": "does-not-ask",
+       "Follow them": "does-not-ask"
+      }
+     },
+     {
+      "id": "stiff",
+      "show": "You drew each arm and leg with great care. Still, the runner looks as stiff as a board.",
+      "a": "One long line for the lean of the whole body",
+      "no": {
+       "More fingers and eyelashes": "starts-with-the-details",
+       "A thicker line around all of it": "starts-with-the-details"
+      }
+     },
+     {
+      "id": "chair",
+      "show": "You draw your brother on a chair. In the drawing there is a gap between him and the seat.",
+      "a": "Nothing carries him",
+      "no": {
+       "He is too small for a chair of that kind": "forgets-the-weight",
+       "His sleeves are too long": "starts-with-the-details"
+      }
+     },
+     {
+      "id": "moved",
+      "show": "Your sister sat for you. After two minutes she wants to get up.",
+      "a": "Say thanks and stop",
+      "no": {
+       "Tell her that she must stay until you are done": "does-not-ask",
+       "Hold her arm": "does-not-ask"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-paper-person-that-can-lean",
+   "can": "puppet",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "pose": "waiting for a bus, all the weight on one leg",
+      "look": "the hips slant, the shoulders slant the other way, the head is above the standing foot"
+     },
+     {
+      "pose": "carrying a heavy bucket in one hand",
+      "look": "the body leans away from the bucket"
+     },
+     {
+      "pose": "pushing a big box",
+      "look": "the whole body slants, the feet are far back"
+     },
+     {
+      "pose": "reaching up to a high branch with one hand",
+      "look": "one side is long, the other side is folded"
+     }
+    ]
+   },
+   "materials": "stiff paper | scissors | a dark sheet to lay it on | paper, a pencil",
+   "setup": "your child cuts simple parts: an oval head, a strip for the shoulders, a strip for the hips, one long curved strip for the back, two strips for each arm and each leg; nothing is fastened, the parts just lie there",
+   "ask": "ask your child to stand in the pose first: {pose}. where is the weight? | then lay it with the paper parts, the curved back first | for you: {look} | the test: hold a pencil upright over the picture, through the foot that carries most: is there about as much body on the left as on the right? | draw it, quickly, from the back outward | ask: what happens if you lay the shoulders level?",
+   "watch": [
+    {
+     "see": "lays the curved back first",
+     "means": "starts with the whole",
+     "next": "ask: what does the head do now?"
+    },
+    {
+     "see": "begins with head and fingers",
+     "means": "starts with what we know best",
+     "next": "say: put the head on last this time"
+    },
+    {
+     "see": "the figure tips over",
+     "means": "the foot is not under it",
+     "next": "your child takes the pose once more and looks at their feet"
+    },
+    {
+     "see": "the pencil test does not fit a pushing or carrying figure",
+     "means": "right: box or bucket holds or pulls too",
+     "next": "ask: what would happen if the box were gone?"
+    }
+   ],
+   "safety": "scissors: blunt ones, sitting down; no knife, no loose blade | your child does each pose on a clear floor, no chairs, pretends only, stops when it hurts or wobbles | pencils and pens: point down when walking about | small pieces: choking risk for a child under 3 or one who mouths things (paper bits)"
+  },
+  {
+   "id": "how-many-heads-high-is-this-toy",
+   "can": "measure",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "a teddy bear",
+      "b": "a doll or a toy figure"
+     },
+     {
+      "a": "a toy robot",
+      "b": "a jointed wooden doll or another toy figure"
+     },
+     {
+      "a": "a soft rabbit",
+      "b": "a toy knight, farmer or other small figure"
+     }
+    ]
+   },
+   "materials": "{a} and {b} | a strip of paper | a pencil, two sheets",
+   "setup": "both toys stand or lie flat in front of you; we measure toys, never people",
+   "ask": "mark on the strip how high the head of {a} is, from chin to top | how many times does the strip go into the whole toy? bet first | do the same with {b} | then draw both toys equally tall on the paper: first the marks for the heads, then the lean, then the parts | ask: which one has the bigger head for its size? what does that do to its look? | ask: what if you gave the first toy the head of the second one? try it small | say: books give such numbers for grown-ups too, but real people differ, so we look",
+   "watch": [
+    {
+     "see": "uses the head as a measure and marks first",
+     "means": "has a tool for any toy",
+     "next": "ask: where is its middle: at the belly, at the knees?"
+    },
+    {
+     "see": "the head comes out too big",
+     "means": "often the case when one begins with the head",
+     "next": "put the marks down first, then draw"
+    },
+    {
+     "see": "wants to measure people",
+     "means": "curious",
+     "next": "say: toys only; people are not for comparing"
+    },
+    {
+     "see": "says that the big head looks younger",
+     "means": "many people see it that way",
+     "next": "ask: where do cartoons use that?"
+    }
+   ],
+   "safety": "pencils and pens: point down when walking about | small pieces: choking risk for a child under 3 or one who mouths things (small toys and their parts)"
+  },
+  {
+   "id": "three-rounds-for-one-person",
+   "can": "layers",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "somebody at home who reads in a chair",
+      "hold": "seat, back of the chair and floor"
+     },
+     {
+      "who": "somebody at home who stands and leans on the door frame",
+      "hold": "the frame and one foot, mostly"
+     },
+     {
+      "who": "a big soft toy that sits against a cushion",
+      "hold": "the cushion and the floor"
+     }
+    ]
+   },
+   "materials": "one sheet, a light pencil and a darker one | a clock",
+   "setup": "ask first: may I draw you? what do you want to do meanwhile? | {who}; dressed as always, in a pose that is easy to hold",
+   "ask": "round one, half a minute: one line for the lean, two short ones for shoulders and hips | round two, three minutes, on top of it: head, trunk, arms and legs as simple shapes; check: does it touch what holds it? here: {hold} | round three, five minutes, darker: clothes, folds, hair, chair | a break for the person after each round | ask: which round did the most? | the person may see it and say whether it may hang on the wall",
+   "watch": [
+    {
+     "see": "round three still follows the line of round one",
+     "means": "the lean has survived",
+     "next": "ask: where did you nearly lose it?"
+    },
+    {
+     "see": "begins with the eyes",
+     "means": "the usual habit",
+     "next": "say: that is round three; now only the lean"
+    },
+    {
+     "see": "the figure floats",
+     "means": "the seat or floor is missing",
+     "next": "draw what holds it, then look again"
+    },
+    {
+     "see": "the person has moved",
+     "means": "people do",
+     "next": "say: go on from round one; it still tells the old pose"
+    }
+   ],
+   "safety": "people: only someone at home who wants to, fully dressed, in an easy pose; they may stop at any time; nobody is photographed, and your child does not pose for strangers | say nothing about how a body looks, only which way it leans | pencils and pens: point down when walking about"
+  }
+ ],
+ "left_out": {
+  "quick poses, one line for a pose": "gesture-drawing",
+  "how many heads high real people are": "bodies differ; no comparing",
+  "websites and classes with models": "they often show people without clothes",
+  "muscles and bones": "too much for this age"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Body_proportion",
+  "https://stockton.edu/social-behavioral-sciences/documents/ostrofsky2016knowledge.pdf",
+  "https://en.wikipedia.org/wiki/Contrapposto (opened by the first checker: hips and shoulders slant opposite ways)"
+ ]
+}

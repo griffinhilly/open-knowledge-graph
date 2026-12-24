@@ -1,0 +1,507 @@
+{
+ "topic": "drawing-tools-papers-and-substrates",
+ "understand": {
+  "pair": "a mark is made by two: the tool and the surface under it; change one, and the mark changes",
+  "names": "a surface to paint on is called a support: paper, canvas (cloth on a frame), wood panel, cardboard",
+  "prime": "bare cloth, wood and cardboard soak up paint; a first white coat, often called gesso, makes them soak less and gives grip",
+  "test": "when it goes wrong, change one thing at a time; then you know what it was",
+  "price": "the dearest is not always the best one; what fits the job is"
+ },
+ "can": {
+  "name": {
+   "claim": "recognize",
+   "does": "knows surfaces by what they do"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "finds what does not fit: tool, surface or water"
+  },
+  "prime": {
+   "claim": "explain",
+   "does": "tests what a first coat does"
+  },
+  "one": {
+   "claim": "transfer",
+   "does": "finds the cause by changing one thing"
+  },
+  "kit": {
+   "claim": "transfer",
+   "does": "chooses tool and surface for a job and gives a reason"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "mixes up two surfaces that are alike",
+   "suggests": "may know the names but not what they do",
+   "next": "feel both, then put one drop of water on each"
+  },
+  "does-not-know-it-yet": {
+   "looks": "has not met this surface",
+   "suggests": "a new word",
+   "next": "look for one at home or in a store and touch it"
+  },
+  "blames-the-hand": {
+   "looks": "says the person drew badly",
+   "suggests": "may not think of the surface",
+   "next": "ask: would it work on other paper?"
+  },
+  "buys-something-dearer": {
+   "looks": "wants a more expensive thing",
+   "suggests": "may think that price makes the mark",
+   "next": "try the cheap one on another surface first"
+  },
+  "changes-everything": {
+   "looks": "changes several things at once",
+   "suggests": "wants it to work quickly",
+   "next": "ask: how will you know which change helped?"
+  },
+  "mixes-up-the-cure": {
+   "looks": "chooses a cure for another trouble",
+   "suggests": "has not looked at what goes wrong",
+   "next": "ask: does it slide, soak in, or wave?"
+  }
+ },
+ "lines": {
+  "surface.why": "each surface has its own feel and does its own thing to a mark",
+  "surface": "which surface is it?",
+  "surface.cloth": "cloth has threads, so it feels woven and bends a little under the brush",
+  "surface.wood": "wood is stiff; a flat board does not give way under the brush",
+  "surface.smooth": "pressed between hot rollers it gets smooth; thin pen lines like that",
+  "surface.rough": "big bumps and hollows; a nearly dry brush only touches the bumps",
+  "surface.news": "thin, cheap and grayish; it turns yellow in the light",
+  "surface.trace": "you can see through it, so you can follow a drawing below",
+  "surface.board": "two flat sheets with a wavy one between them",
+  "surface.shine": "the shiny coat closes the paper, so pencil and chalk find no hold",
+  "surface.black": "the sheet is dark from the start, so you add the light",
+  "surface.cold": "it has small bumps, fewer than rough paper and more than smooth paper",
+  "fit.slip": "what would you change first?",
+  "fit.slip.why": "the same crayon worked on paper, so the crayon is fine | the folder is too smooth to hold the wax",
+  "fit.soak": "what helps?",
+  "fit.soak.why": "the bare board soaks up the paint | a first coat fills it, so the next one stays on top",
+  "fit.two": "what was the cause?",
+  "fit.two.why": "after two changes, either one may have helped. Change one, look, then change the other.",
+  "fit.pool": "why?",
+  "fit.pool.why": "this paper has a coat that holds off water and fat | watercolor needs paper that takes in a little",
+  "fit.wave": "which change fits this trouble?",
+  "fit.wave.why": "wet paper swells, and a thin sheet cannot hold itself flat | thicker paper waves less",
+  "fit.price": "what does that show?",
+  "fit.price.why": "the bag has bumps that hold the wax, the shiny card has none | for a printed photo the shiny card is the better one",
+  "fit.cloth": "why?",
+  "fit.cloth.why": "ink creeps along threads and fibers | on smooth, firm paper the same pen draws a thin line",
+  "fit.stiff": "what is the simplest cure?",
+  "fit.stiff.why": "a firm support holds the paper still | a piece of thick cardboard will do",
+  "fit.test": "what is a fair test?",
+  "fit.test.why": "change only one thing | if the pencil is dark on the other paper, it was the card"
+ },
+ "tasks": [
+  {
+   "id": "which-surface-is-it",
+   "can": "name",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "gen": "matchUp",
+   "params": {
+    "ask": "surface",
+    "pairs": [
+     {
+      "q": "Woven cloth, pulled tight over a frame",
+      "a": "Canvas",
+      "near": [
+       "Wood panel",
+       "Rough watercolor paper"
+      ],
+      "w": "cloth"
+     },
+     {
+      "q": "It gives a little when you press the brush, and you can feel threads",
+      "a": "Canvas",
+      "near": [
+       "Wood panel",
+       "Rough watercolor paper"
+      ],
+      "w": "cloth"
+     },
+     {
+      "q": "A stiff, flat board, cut from a tree",
+      "a": "Wood panel",
+      "near": [
+       "Canvas",
+       "Corrugated cardboard"
+      ],
+      "w": "wood"
+     },
+     {
+      "q": "Stiff, hard and rather heavy, and it does not bend under the brush",
+      "a": "Wood panel",
+      "near": [
+       "Canvas",
+       "Tracing paper"
+      ],
+      "w": "wood"
+     },
+     {
+      "q": "Thick paper for paint, ironed smooth in the paper mill",
+      "a": "Hot-pressed paper",
+      "near": [
+       "Cold-pressed paper",
+       "Rough watercolor paper"
+      ],
+      "w": "smooth"
+     },
+     {
+      "q": "For fine pen lines, made for paint but without bumps",
+      "a": "Hot-pressed paper",
+      "near": [
+       "Cold-pressed paper",
+       "Rough watercolor paper"
+      ],
+      "w": "smooth"
+     },
+     {
+      "q": "Thick paper with small bumps, neither smooth nor very bumpy",
+      "a": "Cold-pressed paper",
+      "near": [
+       "Hot-pressed paper",
+       "Rough watercolor paper"
+      ],
+      "w": "cold"
+     },
+     {
+      "q": "The bumpiest paper of all: a dry brush leaves many white specks",
+      "a": "Rough watercolor paper",
+      "near": [
+       "Hot-pressed paper",
+       "Cold-pressed paper"
+      ],
+      "w": "rough"
+     },
+     {
+      "q": "Thin, grayish and cheap; good for a hundred quick tries",
+      "a": "Newsprint",
+      "near": [
+       "Tracing paper",
+       "Hot-pressed paper"
+      ],
+      "w": "news"
+     },
+     {
+      "q": "It turns yellow after some weeks in a sunny window",
+      "a": "Newsprint",
+      "near": [
+       "Tracing paper",
+       "Canvas"
+      ],
+      "w": "news"
+     },
+     {
+      "q": "Lay it on a drawing and you still see the lines below",
+      "a": "Tracing paper",
+      "near": [
+       "Newsprint",
+       "Glossy photo paper"
+      ],
+      "w": "trace"
+     },
+     {
+      "q": "Two flat brown sheets with waves in between",
+      "a": "Corrugated cardboard",
+      "near": [
+       "Wood panel",
+       "Newsprint"
+      ],
+      "w": "board"
+     },
+     {
+      "q": "It shines, and a pencil slips on it",
+      "a": "Glossy photo paper",
+      "near": [
+       "Tracing paper",
+       "Hot-pressed paper"
+      ],
+      "w": "shine"
+     },
+     {
+      "q": "Here you draw the light, because the dark is there already",
+      "a": "Black paper",
+      "near": [
+       "Newsprint",
+       "Glossy photo paper"
+      ],
+      "w": "black"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-not-fit",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "gen": "askAbout",
+   "params": {
+    "ask": "fit",
+    "items": [
+     {
+      "id": "slip",
+      "show": "A wax crayon leaves only thin, broken marks on a plastic folder. On paper it was fine.",
+      "a": "The surface",
+      "no": {
+       "The hand, which must press three times as hard": "blames-the-hand",
+       "The crayon, for a brand new one": "buys-something-dearer"
+      }
+     },
+     {
+      "id": "soak",
+      "show": "You paint on bare cardboard. The color sinks in at once and looks dull.",
+      "a": "A first coat of white",
+      "no": {
+       "A much smaller brush": "mixes-up-the-cure",
+       "Paint from a more expensive box, used the same way": "buys-something-dearer"
+      }
+     },
+     {
+      "id": "two",
+      "show": "A pen blots on a napkin. You take another pen and another paper at once. Now it is fine.",
+      "a": "You cannot know yet, as both were changed",
+      "no": {
+       "The pen, for sure": "changes-everything",
+       "The napkin, for sure": "changes-everything"
+      }
+     },
+     {
+      "id": "pool",
+      "show": "Watercolor stands in drops on baking parchment and does not spread.",
+      "a": "The paper keeps water out",
+      "no": {
+       "The brush was cheap, with too few hairs": "buys-something-dearer",
+       "You painted too slowly": "blames-the-hand"
+      }
+     },
+     {
+      "id": "wave",
+      "show": "Thin paper has hills and valleys after a wet wash of paint.",
+      "a": "Thicker paper",
+      "no": {
+       "Smoother paper, just as thin": "mixes-up-the-cure",
+       "A long brush": "mixes-up-the-cure"
+      }
+     },
+     {
+      "id": "price",
+      "show": "A cheap paper bag takes crayon very well. An expensive shiny card does not.",
+      "a": "That the tool and the surface must fit each other",
+      "no": {
+       "That you pressed badly on the card": "blames-the-hand",
+       "That you need a card that costs even more": "buys-something-dearer"
+      }
+     },
+     {
+      "id": "cloth",
+      "show": "You draw with a felt-tip pen on an old T-shirt. The lines get wide and fuzzy.",
+      "a": "The threads of the cloth pull the ink along",
+      "no": {
+       "The pen is old and has run dry": "blames-the-hand",
+       "The shirt is too thick": "mixes-up-the-cure"
+      }
+     },
+     {
+      "id": "stiff",
+      "show": "You want to paint outdoors on your knees. Your paper is thin and flaps about.",
+      "a": "Clip it to a stiff board",
+      "no": {
+       "Paint faster than the wind": "blames-the-hand",
+       "Buy the most expensive brush in the store": "buys-something-dearer"
+      }
+     },
+     {
+      "id": "test",
+      "show": "A dark pencil gives a pale line on one card. You want to know whether the pencil or the card is to blame.",
+      "a": "Same pencil, other paper",
+      "no": {
+       "Other pencil, other paper": "changes-everything",
+       "The same pencil on the same card, but pressed very hard": "blames-the-hand"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "with-a-first-coat-or-without",
+   "can": "prime",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "brown corrugated cardboard",
+      "see": "on the bare half the color sinks in and looks browner and duller"
+     },
+     {
+      "s": "a scrap of plain cotton cloth, taped to a board",
+      "see": "on the bare half the paint spreads along the threads"
+     },
+     {
+      "s": "a brown paper bag, taped to a board",
+      "see": "on the bare half the color looks darker and the bag may wave"
+     }
+    ]
+   },
+   "materials": "{s}, as big as two hands | white washable or acrylic paint made for children | one bright color | two brushes, clean water, a cloth",
+   "setup": "your child paints one half white and lets it dry fully; the other half stays bare",
+   "ask": "ask first: what will a red stripe look like on each half? | one stripe with plenty of water and one with little water, right across both halves | look at once, and again when dry | usual result: {see} | ask: what did the white coat do? two things: it lets less sink in, and its white shines through | say: painters do this too; the first coat is often called gesso | ask: when would you like the bare half better?",
+   "watch": [
+    {
+     "see": "names both things: less sinking in, and a white ground",
+     "means": "has looked closely",
+     "next": "ask: what would a black first coat do?"
+    },
+    {
+     "see": "the white coat waves or cracks",
+     "means": "too thick, or not dry yet",
+     "next": "two thin coats are better than one thick one"
+    },
+    {
+     "see": "the two halves look nearly the same",
+     "means": "the paint was thick",
+     "next": "try the stripe with more water"
+    },
+    {
+     "see": "likes the bare one more",
+     "means": "a choice with a reason",
+     "next": "ask: for what picture?"
+    }
+   ],
+   "safety": "paint made for children, with the AP seal, the words \"conforms to ASTM D4236\" and no warning on the label; not for eating; cover cuts first | brush never in the mouth, never shape its tip with the lips | paint water in a wide, marked jar that is no drinking cup; food and drinks off the table; pour it away right after | wash hands after | wipe wet floors | no gesso from a store unless its label has the same seal; no sanding"
+  },
+  {
+   "id": "only-one-change",
+   "can": "one",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "bad": "a wax crayon on a plastic folder",
+      "want": "a strong, even line"
+     },
+     {
+      "bad": "a felt-tip pen on a paper towel",
+      "want": "a thin, clean line"
+     },
+     {
+      "bad": "watery paint on thin printer paper",
+      "want": "a flat sheet with an even color"
+     }
+    ]
+   },
+   "materials": "for the start: {bad} | three or four other tools and surfaces from your home, such as cardboard, a paper bag, printer paper, baking parchment | a sheet for notes",
+   "setup": "your child makes the first mark: {bad}; it goes wrong",
+   "ask": "say: we want {want}. rule of the game: only one change at a time | your child says the change, bets, tries it, and writes it down: changed this, got that | then goes back to the start and changes something else | after three tries: which change did the most? | ask: was it the tool, the surface or how you did it? how do you know? | ask: what if we had changed two things at once?",
+   "watch": [
+    {
+     "see": "goes back to the start before the next change",
+     "means": "understands a fair test",
+     "next": "ask: what would you tell somebody who has the same trouble?"
+    },
+    {
+     "see": "changes two things",
+     "means": "is in a hurry",
+     "next": "say: good, it works. which of the two was it?"
+    },
+    {
+     "see": "finds that two changes both help",
+     "means": "quite possible",
+     "next": "ask: which one is easier? which one costs less?"
+    },
+    {
+     "see": "says that they cannot draw",
+     "means": "blames the hand",
+     "next": "let the hand do the same on another surface"
+    }
+   ],
+   "safety": "paint made for children, with the AP seal, the words \"conforms to ASTM D4236\" and no warning on the label; not for eating; cover cuts first | brush never in the mouth, never shape its tip with the lips | paint water in a wide, marked jar that is no drinking cup; food and drinks off the table; pour it away right after | wash hands after | wipe wet floors | small pieces: choking risk for a child under 3 or one who mouths things (crayon bits, marker caps)"
+  },
+  {
+   "id": "pack-for-this-job",
+   "can": "kit",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "job": "a sign for the front door that stays up for a rainy week",
+      "need": "color that water does not wash off, a stiff support, big marks"
+     },
+     {
+      "job": "a birthday card with tiny drawings",
+      "need": "smooth, firm paper, a fine tip, no blots"
+     },
+     {
+      "job": "a big stormy sky, done in ten minutes",
+      "need": "a large sheet, thick paper, a wide brush or the side of a crayon"
+     },
+     {
+      "job": "twenty quick tries that you will throw away",
+      "need": "cheap paper, a tool that is ready at once"
+     }
+    ]
+   },
+   "materials": "what you have at home: papers, cardboard, pencils, crayons, pens, paint | a sheet for a list",
+   "setup": "nobody buys anything",
+   "ask": "say: the job: {job} | your child chooses one tool and one surface and gives a reason for each: what must it be able to do? | for you, what counts: {need} | you choose another pair, also with reasons | both make a test strip as long as a finger | ask: which pair does the job? what would you take if that one were gone? | ask: did the price matter?",
+   "watch": [
+    {
+     "see": "gives a reason that has to do with the job",
+     "means": "chooses by what a thing can do",
+     "next": "ask: what is the weak point of your pair?"
+    },
+    {
+     "see": "takes the favorite one",
+     "means": "knows it best",
+     "next": "ask: what will it do in the rain, or when it is tiny?"
+    },
+    {
+     "see": "chooses something you did not think of",
+     "means": "may be better",
+     "next": "test it"
+    },
+    {
+     "see": "wants to buy the right thing",
+     "means": "thinks of the store first",
+     "next": "ask: what at home does nearly the same?"
+    }
+   ],
+   "safety": "paint, if you use it: washable, made for children, with the AP seal and no warning on the label; cover cuts first, wash hands after | scissors: blunt ones, sitting down; no knife, no loose blade | small pieces: choking risk for a child under 3 or one who mouths things (crayon bits, marker caps)"
+  }
+ ],
+ "left_out": {
+  "tools by hardness and by whether they rub out": "drawing-materials-selection-and-properties",
+  "three papers with one tool; paper that yellows": "paper-selection-for-drawing",
+  "oil paint and its grounds": "grown-ups only"
+ },
+ "sources": [
+  "https://www.thehistoryofart.org/topics/art-materials/watercolor-paper/",
+  "https://www.winsornewton.com/blogs/guides/priming-canvas-guide",
+  "https://www.jacksonsart.com/blog/2021/08/23/size-primer-gesso-and-ground-explained/ (summary only)",
+  "https://www.cpsc.gov/s3fs-public/5015.pdf (row \"Art materials\" in practice/SAFETY-FACTS.md)",
+  "https://en.wikipedia.org/wiki/Newsprint (opened by the first checker: turns yellow in air or sunlight)"
+ ]
+}

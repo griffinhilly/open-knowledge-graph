@@ -1,0 +1,396 @@
+{
+ "topic": "tree-and-foliage-rendering",
+ "understand": {
+  "whole": "first the shape of the whole tree, then its big clumps of leaves, then a few marks for leaves",
+  "clumps": "leaves hang in clumps; each clump has a lighter and a darker side",
+  "gaps": "many trees have gaps where the sky or a branch shows; some are so thick that they have hardly any",
+  "branch": "branches get thinner toward the ends, and the trunk is the thickest part",
+  "vary": "kinds of trees differ in shape, and two trees of one kind can differ too: by age, sun and crowding"
+ },
+ "can": {
+  "order": {
+   "claim": "recognize",
+   "does": "knows from thick to thin, and what one sees from far to near"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "finds what makes a drawn tree look like a lollipop"
+  },
+  "clumps": {
+   "claim": "produce",
+   "does": "draws a real tree from its big shapes"
+  },
+  "marks": {
+   "claim": "produce",
+   "does": "invents marks for different leaves"
+  },
+  "branch": {
+   "claim": "transfer",
+   "does": "lets a branch fork and get thinner"
+  }
+ },
+ "errors": {
+  "swaps-two-steps": {
+   "looks": "puts two steps the wrong way round",
+   "suggests": "may be a slip",
+   "next": "ask: which of the two is thicker, or which one do you see from farther off?"
+  },
+  "starts-at-the-end": {
+   "looks": "begins at the other end",
+   "suggests": "may have turned the question round",
+   "next": "read the question once more together"
+  },
+  "lollipop": {
+   "looks": "makes one round ball on a stick",
+   "suggests": "draws the sign for a tree",
+   "next": "look at one tree: where are its lumps and gaps?"
+  },
+  "counts-every-leaf": {
+   "looks": "wants to draw each leaf",
+   "suggests": "knows that there are leaves",
+   "next": "walk back until you cannot see single leaves: what is left?"
+  },
+  "branches-like-pipes": {
+   "looks": "draws branches of one thickness",
+   "suggests": "may not have looked at the ends",
+   "next": "follow a branch with your eyes from trunk to tip"
+  },
+  "one-shape-for-all": {
+   "looks": "thinks that all trees, or all of one kind, look alike",
+   "suggests": "has one tree in mind",
+   "next": "compare two trees that you can see from the window"
+  },
+  "mixes-up-light-and-dark": {
+   "looks": "puts the dark on the side that faces the Sun, or everywhere alike",
+   "suggests": "may not have asked where the light comes from",
+   "next": "ask: where is the Sun? which side of the tree does it reach?"
+  }
+ },
+ "lines": {
+  "thick": "put the parts of the tree in order, from the thickest to the thinnest.",
+  "thick.why": "the trunk carries everything, and each fork leads to something thinner, down to the stalk of a leaf",
+  "far": "you walk toward a big tree. what do you see, from far away to very close?",
+  "far.why": "far away only the whole shape can be seen | the closer you come, the smaller the things you can make out",
+  "tree.ball": "what do you change first?",
+  "tree.ball.why": "the oak has lumps, hollows and gaps | leaves along the edge still leave a ball",
+  "tree.pipe": "what do they look like?",
+  "tree.pipe.why": "real branches get thinner after each fork | at the tips they are hardly a line",
+  "tree.leaf": "what works best from there?",
+  "tree.leaf.why": "from there you see clumps, not single leaves | a few marks at the edges say: leaves",
+  "tree.sky": "what do you do with them?",
+  "tree.sky.why": "the gaps show how airy the tree is | you need not copy each one",
+  "tree.dense": "what do you draw?",
+  "tree.dense.why": "some trees and hedges have hardly any gaps | look first",
+  "tree.light": "where are most clumps darker?",
+  "tree.light.why": "the light side faces the Sun | each clump is a bit like a lumpy ball",
+  "tree.two": "what is likely?",
+  "tree.two.why": "crowded trees often grow tall and narrow | alone there is room to spread",
+  "tree.trunk": "how do you draw the trunk there?",
+  "tree.trunk.why": "the leaves are in front, so they cover it. In a gap between them you may see a bit of it too.",
+  "tree.winter": "what can you learn from it?",
+  "tree.winter.why": "without leaves you see the frame that carries them | it helps you with the leafy tree in summer"
+ },
+ "tasks": [
+  {
+   "id": "from-thick-to-thin-from-far-to-near",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "items": 8,
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "thick",
+      "steps": [
+       "The trunk near the ground",
+       "A big branch at the trunk",
+       "A side branch in the middle of the crown",
+       "A twig with ten leaves",
+       "The stalk of one leaf"
+      ]
+     },
+     {
+      "id": "far",
+      "steps": [
+       "A small green bump on the hill",
+       "A crown with a trunk below it",
+       "Big clumps with gaps of sky",
+       "Twigs, each with its own leaves",
+       "The edge of one leaf, with its tiny teeth"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "mend-the-lollipop",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "gen": "askAbout",
+   "params": {
+    "ask": "tree",
+    "items": [
+     {
+      "id": "ball",
+      "show": "A tree is a brown stick with one even green ball on top. It should look like the oak outside.",
+      "a": "Break the ball into clumps",
+      "no": {
+       "Draw a hundred leaves along its edge": "counts-every-leaf",
+       "Use a darker green": "lollipop"
+      }
+     },
+     {
+      "id": "pipe",
+      "show": "All branches in your drawing are as thick as your finger, from the trunk to the tip.",
+      "a": "Pipes",
+      "no": {
+       "Very old branches, because old ones are thick": "branches-like-pipes",
+       "Twigs in winter": "branches-like-pipes"
+      }
+     },
+     {
+      "id": "leaf",
+      "show": "A tree stands across the street. You want it to look leafy.",
+      "a": "Groups of small marks",
+      "no": {
+       "Each leaf with its stalk and its veins": "counts-every-leaf",
+       "One smooth green area without marks": "lollipop"
+      }
+     },
+     {
+      "id": "sky",
+      "show": "Bits of blue sky show between the leaves of a birch.",
+      "a": "Leave some of them open and let the blue show through",
+      "no": {
+       "Fill them with green, as a tree is green": "lollipop",
+       "Draw a thick line around each one of them": "counts-every-leaf"
+      }
+     },
+     {
+      "id": "dense",
+      "show": "A yew hedge is so thick that no sky shows. A friend says: every tree needs sky holes.",
+      "a": "No gaps, as you see none",
+      "no": {
+       "Gaps anyway, as the rule is for all trees": "one-shape-for-all",
+       "Big gaps, as in a birch": "one-shape-for-all"
+      }
+     },
+     {
+      "id": "light",
+      "show": "The Sun shines on a tree from the upper left.",
+      "a": "On their lower right",
+      "no": {
+       "On their upper left, where the light hits": "mixes-up-light-and-dark",
+       "The same all around, like a green ball": "mixes-up-light-and-dark"
+      }
+     },
+     {
+      "id": "two",
+      "show": "One oak grew alone in a field, one in a thick forest. Same kind, same age.",
+      "a": "They have different shapes, one wide and one narrow",
+      "no": {
+       "They look alike, as both of them are oaks": "one-shape-for-all",
+       "They look alike, if both are healthy": "one-shape-for-all"
+      }
+     },
+     {
+      "id": "trunk",
+      "show": "The lowest leaves of a tree hang in front of part of the trunk.",
+      "a": "It vanishes behind the leaves and comes out again below",
+      "no": {
+       "In full, right across the leaves": "lollipop",
+       "It stops at the first leaf for good": "lollipop"
+      }
+     },
+     {
+      "id": "winter",
+      "show": "In winter you draw a tree with no leaves.",
+      "a": "How the branches fork",
+      "no": {
+       "Nothing, since there is no tree left to draw": "lollipop",
+       "The color of leaves": "counts-every-leaf"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "five-lumps-and-a-trunk",
+   "can": "clumps",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "view": "a tree seen through a closed window",
+      "far": "step back from the window until single leaves vanish"
+     },
+     {
+      "view": "a photo of one big tree in a book or a calendar",
+      "far": "prop it up at the other end of the table"
+     },
+     {
+      "view": "a tree in a yard or park, with you beside your child",
+      "far": "sit in the shade, as far from it as the tree is high, or farther"
+     }
+    ]
+   },
+   "materials": "paper | a soft pencil or a green and a dark blue crayon | an eraser",
+   "setup": "view: {view} | {far}",
+   "ask": "say: nearly shut your eyes. what shape has the whole tree? wide, narrow, pointed, lopsided? draw it lightly as big as your hand | find its three to six biggest lumps; draw them inside | where does the light come from? give each lump a darker side | where does the sky shine through? rub or leave a few gaps | where does the trunk or a branch show in a gap? | leaves last: a few marks at the edges, in two or three places only | ask: could somebody find this very tree with your drawing?",
+   "watch": [
+    {
+     "see": "the crown is lopsided, like the real one",
+     "means": "has looked",
+     "next": "ask: why might it have grown that way? wind, a wall, another tree?"
+    },
+    {
+     "see": "makes a round ball",
+     "means": "the sign for a tree",
+     "next": "trace the real edge in the air with one finger first"
+    },
+    {
+     "see": "draws leaf after leaf",
+     "means": "loves the small things",
+     "next": "say: do that on one twig, on another sheet"
+    },
+    {
+     "see": "no gaps to be seen",
+     "means": "some trees are that thick",
+     "next": "say: then draw none; where is it darkest instead?"
+    }
+   ],
+   "safety": "window closed or guarded, no climbing on the sill | outdoors only with a grown-up who sits beside your child the whole time; ask first whether you may sit there; well away from cars, water, edges and animals; shade, a hat with a brim all around and sunscreen; best before 10 or after 4; drinking water in a bottle of its own | never look at the sun, and sit with it behind you or at your side | thunder: go in at once, into a building or a closed car with a metal roof, and wait until 30 minutes after the last thunder | grass and bushes: look for ticks after, also in the hair, behind the ears and knees | plants: nothing in the mouth, wash hands after | small pieces: choking risk for a child under 3 or one who mouths things (eraser, crayon bits) | pencils and pens: point down when walking about"
+  },
+  {
+   "id": "a-mark-for-every-leaf",
+   "can": "marks",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "needles, as on a pine",
+      "b": "small round leaves",
+      "c": "long, hanging leaves, as on a weeping willow"
+     },
+     {
+      "a": "big, lobed leaves, as on an oak",
+      "b": "needles",
+      "c": "tiny leaves of a hedge"
+     },
+     {
+      "a": "a palm",
+      "b": "a bush with tiny leaves",
+      "c": "big round leaves"
+     }
+    ]
+   },
+   "materials": "paper with six boxes | a pencil, a felt-tip pen, a crayon",
+   "setup": "talk about three kinds of leaves: {a}; {b}; {c}; a picture in a book helps",
+   "ask": "say: you may not draw a single leaf shape. find a mark for each: dots, hooks, dashes, scribbles, loops | fill one box for each kind; the marks go the way the leaves hang | then three boxes with a clump of each: many marks on the dark side, few on the light side | show it to somebody: which is which? | ask: what did you change: the mark, its direction, or how close they are? | ask: which one would you use for a tree far away?",
+   "watch": [
+    {
+     "see": "changes the direction of the marks",
+     "means": "thinks of how leaves grow",
+     "next": "ask: what happens in the wind?"
+    },
+    {
+     "see": "uses the same scribble three times",
+     "means": "the hand has a favorite",
+     "next": "say: no loops in the next box"
+    },
+    {
+     "see": "fills the light side as well",
+     "means": "cannot stop, it is fun",
+     "next": "leave a paper scrap on the light side as a shield"
+    },
+    {
+     "see": "draws real leaves",
+     "means": "wants to be exact",
+     "next": "say: hold it at arm’s length; do you still see them?"
+    }
+   ],
+   "safety": "pencils and pens: point down when walking about | small pieces: choking risk for a child under 3 or one who mouths things (crayon bits, marker caps)"
+  },
+  {
+   "id": "grow-a-tree-by-forks",
+   "can": "branch",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "rule": "each branch forks into two, and both are thinner",
+      "wind": "then a tree that has stood in the wind from the left all its life"
+     },
+     {
+      "rule": "one branch goes on, a thinner one leaves to the side, first left, then right",
+      "wind": "then a tree that grew beside a high wall"
+     },
+     {
+      "rule": "three thin ones come out of each thick one",
+      "wind": "then a very old tree that has lost a big branch"
+     }
+    ]
+   },
+   "materials": "a big sheet | a soft pencil or a brown crayon",
+   "setup": "you draw a short, thick trunk; from there it is your child’s tree",
+   "ask": "say: the rule is: {rule}. go on until the tips are as thin as a hair | half of the forks point a little toward us or away: let some branches cross in front of others | no two branches may be quite alike | {wind} | compare with a real bare tree, from the window or in a book: what is the same, what does no real tree do? | then hang clumps of leaves on half of it: which forks vanish?",
+   "watch": [
+    {
+     "see": "the branches get thinner and thinner",
+     "means": "sees the rule",
+     "next": "ask: how many tips do you have after four forks?"
+    },
+    {
+     "see": "all branches lie flat, left and right",
+     "means": "no branch comes toward us",
+     "next": "let one cross in front of the trunk"
+    },
+    {
+     "see": "very even, like a pattern",
+     "means": "followed the rule strictly",
+     "next": "ask: what might disturb a real tree?"
+    },
+    {
+     "see": "the tips are thick",
+     "means": "has run out of room",
+     "next": "begin with a longer trunk"
+    }
+   ],
+   "safety": "pencils and pens: point down when walking about | small pieces: choking risk for a child under 3 or one who mouths things (crayon bits) | nobody climbs a tree or breaks off a branch for this"
+  }
+ ],
+ "left_out": {
+  "names of trees": "a book for your place knows them better",
+  "rubbings of bark and leaves": "texture-in-art",
+  "far trees that turn pale": "atmospheric-perspective"
+ },
+ "sources": [
+  "https://www.gutenberg.org/files/30325/30325-h/30325-h.htm",
+  "https://kids.nationalgeographic.com/books/article/field-guide-trees",
+  "https://mdc.mo.gov/node/240642 (summary only)",
+  "practice/SAFETY-FACTS.md: sun, thunder ; https://www.cdc.gov/ticks/prevention/index.html",
+  "https://ptes.org/campaigns/wood-pasture-parkland/wildlife/open-grown-trees/ (opened by the first checker: woodland trees tall and thin, open-grown ones wide)"
+ ]
+}

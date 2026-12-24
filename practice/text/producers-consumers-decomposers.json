@@ -1,0 +1,158 @@
+{
+ "title": "Producers, consumers and decomposers",
+ "intro": "Your child is learning that producers make their own food, consumers eat others, and decomposers break down what is dead. Stuff goes round and round, and energy passes through once.",
+ "errors": {
+  "goes-by-moving": {
+   "means": "Your child may think that plants never eat and animals always hunt.",
+   "next": "Ask, \"Where does its food come from?\""
+  },
+  "leaves-people-out": {
+   "means": "Your child may not think of people as part of nature.",
+   "next": "Ask, \"Do we make our food out of light?\""
+  },
+  "takes-eaters-of-the-dead-for-decomposers": {
+   "means": "Vultures and crabs do eat dead things, and many books put them close to decomposers, so your child may too.",
+   "next": "Ask, \"Does it bite and swallow, or does it soak its food up?\""
+  },
+  "takes-fungi-for-plants": {
+   "means": "Your child may see that mushrooms stand still and grow from the ground, and take them for plants.",
+   "next": "Ask, \"Is it green? Does it need light?\""
+  },
+  "thinks-energy-goes-round": {
+   "means": "Your child may think energy is used again and again, since many drawings show one ring for everything.",
+   "next": "Ask, \"Can you catch the warmth of a run and use it again?\""
+  },
+  "thinks-minerals-give-energy": {
+   "means": "Your child may have heard the words plant food.",
+   "next": "Say, \"Minerals are for building. Energy comes from sugar.\""
+  },
+  "thinks-only-light-will-do": {
+   "means": "Your child may think nothing can live without light, which is true nearly everywhere.",
+   "next": "Say, \"A few bacteria deep in the sea use stuff from hot springs instead.\""
+  },
+  "thinks-stuff-disappears": {
+   "means": "Your child may think that rotting makes things vanish.",
+   "next": "Ask, \"Where did the minerals go? Where did the gas go?\""
+  },
+  "does-not-know-the-three-jobs": {
+   "means": "Your child may not have the three jobs clear yet, or may have tapped too fast.",
+   "next": "Ask, \"Does it make its food, eat others, or break down what is dead?\""
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may not know this one yet, or may have tapped too fast.",
+   "next": "Read the question again and look it up in the lesson together."
+  }
+ },
+ "tasks": {
+  "what-is-its-job": {
+   "title": "What is its job?",
+   "about": "This checks whether your child can tell the job of a living thing from how it gets its food."
+  },
+  "round-or-through": {
+   "title": "Round or through?",
+   "about": "This checks whether your child can tell what goes round from what passes through."
+  },
+  "odd-cases": {
+   "title": "Odd cases",
+   "about": "This checks whether your child can use the three jobs to explain odd cases."
+  },
+  "two-kinds-of-arrows": {
+   "title": "Two kinds of arrows",
+   "materials": "A large sheet of paper, two colored pencils and a plain pencil.",
+   "setup": "Write these in a ring for {place}: {who}. Write the word sun above the ring.",
+   "say": "Say, \"The first color is for stuff, such as minerals. Draw its way: who gets it from whom, until you are back at the start.\" Then say, \"The second color is for energy. Where does it come in? Who gets it next? Where does it go in the end?\" Stuff makes a ring: {tip}. Energy comes from the sun, is handed on, and leaves everybody as warmth. Ask, \"Which color makes a ring, and which one does not?\" Ask, \"What if we took away the fungi and bacteria? And what if we took away the sun?\"",
+   "watch": [
+    {
+     "see": "Draws the energy back to the plants.",
+     "means": "Many books draw one ring for everything.",
+     "next": "Ask, \"How would the warmth of an animal get back into the plant?\""
+    },
+    {
+     "see": "Forgets that every living thing dies or leaves waste.",
+     "means": "Your child may be thinking only of who eats whom.",
+     "next": "Ask, \"What about old leaves and droppings?\""
+    },
+    {
+     "see": "Draws arrows from the one who eats to the food.",
+     "means": "Your child is reading the arrow as eats.",
+     "next": "Say, \"Here an arrow shows where the stuff goes.\""
+    },
+    {
+     "see": "Draws warmth leaving at every step.",
+     "means": "Your child may see why new light is needed each day.",
+     "next": "Ask, \"So why are there fewer hunters than plant eaters?\""
+    }
+   ],
+   "values": {
+    "dead leaves, droppings and dead animals go to the fungi and bacteria": "dead leaves, droppings and dead animals go to the fungi and bacteria",
+    "dead algae and fish droppings sink into the mud, where bacteria work": "dead algae and fish droppings sink into the mud, where bacteria work",
+    "if people eat the beans, some minerals leave the garden: compost brings some back": "if people eat the beans, some minerals leave the garden, and compost brings some back"
+   }
+  },
+  "what-becomes-of-it": {
+   "title": "What becomes of it?",
+   "materials": "Paper and a pencil for a strip of five pictures.",
+   "setup": "This is a story to tell and draw. Nothing dead or moldy is touched or collected.",
+   "say": "Say, \"Tell me what becomes of {dead}. Who comes first? Who comes next? What is left at the end? Draw five pictures.\" One way it can go: {eg}. Ask, \"Which of them are consumers, and which are decomposers?\" Ask, \"Where is the stuff at the end?\" Ask, \"What would make it faster or slower?\" {cold}.",
+   "watch": [
+    {
+     "see": "Ends with: it is gone.",
+     "means": "Your child may think that rotting makes things vanish.",
+     "next": "Ask, \"What does the young plant on that spot use?\""
+    },
+    {
+     "see": "Calls the crab, the wasp or the beetle a decomposer.",
+     "means": "That is close: they eat dead things, and some books say so.",
+     "next": "Ask, \"Does it have a mouth? Who does the very last bit?\""
+    },
+    {
+     "see": "Finds it disgusting.",
+     "means": "That is fine, since the smell keeps us away from germs.",
+     "next": "Say, \"Right, we keep our hands off. And still the forest needs it.\""
+    },
+    {
+     "see": "Asks about a pet or a person who died.",
+     "means": "Your child may be thinking of somebody.",
+     "next": "Stop the game, listen, answer simply and truthfully, and stay close."
+    }
+   ],
+   "safety": "Mushrooms, mold, dead animals, droppings and rotting things: look from a distance, never touch, taste or collect them. Do not grow mold at home. Wild animals: look, never touch, chase, feed or pick up. A bat above all, alive or dead, since a bat bite may not show and can give rabies: call a doctor or health department after any contact. An animal bite: wash at once with soap and running water for 15 minutes, then call a doctor straight away. Droppings, nests and feathers: do not touch, wash hands after.",
+   "values": {
+    "beetles bore into the bark; fungi soften the wood; woodpeckers look for grubs; moss and ferns grow on it; after some decades it crumbles and young trees stand on it": "beetles bore into the bark, fungi soften the wood, woodpeckers look for grubs, moss and ferns grow on it, and after some decades it crumbles and young trees stand on it",
+    "on dry, cold mountains it can take hundreds of years": "On dry, cold mountains it can take hundreds of years",
+    "wasps and a blackbird eat of it; yeast and mold spread; it turns brown and soft; within some weeks only seeds and a brown skin are left; the grass there grows well": "wasps and a blackbird eat of it, yeast and mold spread, it turns brown and soft, within some weeks only seeds and a brown skin are left, and the grass there grows well",
+    "in the refrigerator it would last for months": "In the refrigerator it would last for months",
+    "sharks and crabs eat the flesh for months; small worms and snails come for the scraps; bacteria live on the fat in the bones for many years": "sharks and crabs eat the flesh for months, small worms and snails come for the scraps, and bacteria live on the fat in the bones for many years",
+    "in the cold deep sea all this goes slowly": "In the cold deep sea all this goes slowly"
+   }
+  }
+ },
+ "lines": {
+  "job-in-nature": "How does it get its food? So what is its job? Tap one. Then tap the check mark.",
+  "job-in-nature.pro": "It makes its own sugar with light.",
+  "job-in-nature.con": "It eats others, living or dead, and digests them inside its body.",
+  "job-in-nature.dec": "Bacteria and fungi break down what is dead, and soak up what comes loose.",
+  "job-in-nature.w3": "A flytrap makes its sugar with light, so it is a producer. It is an odd one, since it also digests insects for their minerals.",
+  "round-through": "Can nature use this again and again, or does it pass through only once? Tap one. Then tap the check mark.",
+  "round-through.round": "This is stuff. It changes its place and its form, but it is still there and is used again.",
+  "round-through.through": "This is energy. In the end it is warmth that spreads out, and no living thing can collect it again.",
+  "job-why.cave": "Who made the food in the first place? Tap one. Then tap the check mark.",
+  "job-why.cave.why": "The insects outside had eaten plants. The bats carried that food into the cave.",
+  "job-why.mushroom": "Where does it get its energy? Tap one. Then tap the check mark.",
+  "job-why.mushroom.why": "Its threads digest the wood. The sugar in the wood was made by the tree.",
+  "job-why.vulture": "Is the work done now? Tap one. Then tap the check mark.",
+  "job-why.vulture.why": "Vultures leave scraps and droppings. Bacteria and fungi break those down until the minerals are free.",
+  "job-why.person": "What is the cook's job in nature? Tap one. Then tap the check mark.",
+  "job-why.person.why": "Cooking changes food. Making food from light is what plants do.",
+  "job-why.field": "What will the soil have less of? Tap one. Then tap the check mark.",
+  "job-why.field.why": "The minerals leave with the plants. That is why farmers bring back compost or fertilizer.",
+  "job-why.freezer": "Why did only one get moldy? Tap one. Then tap the check mark.",
+  "job-why.freezer.why": "Mold spores are nearly everywhere. They need warmth and water to grow.",
+  "job-why.vent": "What are these bacteria? Tap one. Then tap the check mark.",
+  "job-why.vent.why": "They make food themselves, so they are producers. Worms and crabs there live on them.",
+  "job-why.jar-light": "What still has to come in from outside? Tap one. Then tap the check mark.",
+  "job-why.jar-light.why": "Water and minerals go round inside. Energy leaves as warmth, so new light must come in.",
+  "job-why.log": "Where is the old tree now? Tap one. Then tap the check mark.",
+  "job-why.log.why": "Fungi and bacteria took it apart. Gas went into the air, minerals into the soil, and roots took them up."
+ }
+}

@@ -1,0 +1,152 @@
+{
+ "title": "Foreshortening",
+ "intro": "Your child is learning that a long thing pointing toward you or away from you looks shorter than it is. The near end looks bigger and covers part of what lies behind.",
+ "errors": {
+  "draws-the-known-length": {
+   "means": "Your child knows how long the thing is.",
+   "next": "Hold a pencil at arm’s length, one eye shut. Ask, \"How long does it look from here?\""
+  },
+  "overlooks-the-turn": {
+   "means": "Your child may only be naming the thing.",
+   "next": "Ask, \"Does it lie across in front of you, or does it point at you?\""
+  },
+  "thinks-the-thing-changed": {
+   "means": "Your child may be mixing up how it looks and how it is.",
+   "next": "Lay it across again and measure it."
+  },
+  "keeps-both-ends-equal": {
+   "means": "Your child knows that the two ends are the same.",
+   "next": "Look with one eye shut and ask, \"Which end covers more?\""
+  },
+  "shade-will-do-it": {
+   "means": "Your child may think that dark means deep.",
+   "next": "Mend the length first, then shade."
+  }
+ },
+ "tasks": {
+  "how-much-of-its-length-can-you-see": {
+   "title": "How much length shows?",
+   "about": "This checks whether your child can tell how much length of a thing is still to be seen."
+  },
+  "what-changes-when-it-turns": {
+   "title": "What changes as it turns?",
+   "about": "This checks whether your child can say what changes when a thing turns."
+  },
+  "one-tube-three-turns": {
+   "title": "One tube, three turns",
+   "materials": "You need {thing}, with {mark}. Also a table with a cushion or a book to prop it up, paper folded in three and a blunt pencil.",
+   "setup": "It lies on the table, two steps from your child.",
+   "say": "First it lies across, then it slants toward your child, then it points nearly straight at them. Before each ask, \"How long will it look? Show me with two fingers.\" Then measure with a straight arm, one eye shut, thumb slid along the pencil. Draw all three side by side. Ask, \"What happens to the gaps between the stripes?\" They get narrower. In turn three ask, \"What do you see most of?\"",
+   "watch": [
+    {
+     "see": "The drawings get shorter from turn to turn.",
+     "means": "Your child trusts the eye.",
+     "next": "Ask, \"What did the front end do meanwhile?\""
+    },
+    {
+     "see": "All three have the same length.",
+     "means": "Your child is drawing the length they know.",
+     "next": "Measure once more and compare with the drawing."
+    },
+    {
+     "see": "The stripes stay straight on a round thing.",
+     "means": "Your child has looked at the length only.",
+     "next": "Ask, \"Do they bend? Which way?\""
+    },
+    {
+     "see": "Laughs because turn three looks wrong.",
+     "means": "It feels odd to most people.",
+     "next": "Hold the drawing at arm’s length and close one eye."
+    }
+   ],
+   "safety": "Point the blunt end of the pencil up, away from all faces, with an arm’s length clear on every side. Nobody walks with it held out. Hold pencils and pens point down when walking about."
+  },
+  "it-is-coming-at-me": {
+   "title": "It is coming at me",
+   "materials": "Paper on a firm board, a pencil and an eraser. The thing to draw is named below.",
+   "setup": "Your child draws {thing}. Your child sees it from close by and keeps their head still.",
+   "say": "Say, \"Draw only what you see from here. Start with the nearest part, {big}. Draw it large. Then draw what looks out from behind it. It will be short.\" For you, what is hidden is {hidden}. Check which shape the floor has in the gaps beside it. Hold a pencil out and compare the front part with the rest. Ask, \"What does your head say the length should be? What do your eyes say?\"",
+   "watch": [
+    {
+     "see": "Draws the near part big and the rest short.",
+     "means": "Your child is drawing what they see.",
+     "next": "Ask, \"Which line did the most for the depth?\""
+    },
+    {
+     "see": "Draws the hidden part too.",
+     "means": "Your child knows that it is there.",
+     "next": "Say, \"Point at it. Can you see it from here?\""
+    },
+    {
+     "see": "The length grows while drawing.",
+     "means": "What your child knows is taking over.",
+     "next": "Mark the far end first with a dot."
+    },
+    {
+     "see": "Moves the head all the time.",
+     "means": "So the view changes.",
+     "next": "Let your child line up two things and keep them so."
+    }
+   ],
+   "safety": "Sit on a clear floor. Hold pencils and pens point down when walking about. Small pieces (eraser, small toy parts) are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "your child’s own legs and shoes, while your child sits on the floor with straight legs": "their own legs and shoes, after they sit down on the floor with straight legs",
+    "a toy animal with a long snout or trunk, turned toward you": "a toy animal with a long snout or trunk, turned toward them",
+    "a stuffed glove on a stick-like paper tube that points at you, like an arm": "a stuffed glove on a stick-like paper tube that points at them, like an arm"
+   }
+  },
+  "cut-out-and-come-forward": {
+   "title": "Cut out, come forward",
+   "materials": "Colored paper, blunt scissors, a glue stick and a big sheet.",
+   "setup": "Show no example first.",
+   "say": "Say, \"Make {what}. Cut out these one by one: {parts}. First lay them side by side without overlap. Does it come toward us? Now slide them behind each other, nearest on top. Make the nearest one bigger if you like. Then try the shapes even shorter. Choose and glue.\" Show both ways to somebody and ask, \"Which one comes at you?\" Ask your child, \"What did more: the overlap, the size or the short shapes?\"",
+   "watch": [
+    {
+     "see": "Uses overlap and size together.",
+     "means": "Your child has two tools.",
+     "next": "Ask, \"Which one could you leave out?\""
+    },
+    {
+     "see": "The back pieces lie on top.",
+     "means": "Then it goes away from us.",
+     "next": "Say, \"Funny, now it backs off! Which piece is nearest?\""
+    },
+    {
+     "see": "Makes the far pieces longer so they can be seen.",
+     "means": "Your child does not want to lose them.",
+     "next": "Ask, \"Must one see all of it to know that it is there?\""
+    },
+    {
+     "see": "The viewer cannot decide.",
+     "means": "The steps in size are small.",
+     "next": "Make the front piece twice as wide."
+    }
+   ],
+   "safety": "Use blunt scissors, sitting down. No knife and no loose blade. Small pieces (paper bits) are a choking risk for a child under 3 or one who mouths things."
+  }
+ },
+ "lines": {
+  "len": "How long does it look from where you are? Tap one. Then tap the check mark.",
+  "len.full": "You see it from the side, so nothing makes it look shorter.",
+  "len.part": "It slants toward you or away from you, so its length looks shorter.",
+  "len.end": "It points straight at you, so the front end hides the rest.",
+  "turn.tube": "What happens to the round opening?",
+  "turn.tube.why": "From the side the opening is a line, then a narrow oval. When it points at you it is a full circle.",
+  "turn.real": "How long is it really?",
+  "turn.real.why": "Only the look has changed, not the ruler. Lay it across again and compare.",
+  "turn.shade": "What must change first?",
+  "turn.shade.why": "As long as the arm is drawn long, it seems to hang down or stick out sideways. Shading can help after that.",
+  "turn.shoe": "What covers part of your legs?",
+  "turn.shoe.why": "Your feet stand up in front of what lies behind them. Such overlaps show the depth.",
+  "turn.near": "Which end is bigger in your drawing?",
+  "turn.near.why": "Near things take up more room for the eye. The closer you are, the more it shows.",
+  "turn.away": "What can you see at the end?",
+  "turn.away.why": "Pointing away shortens a thing just as pointing toward you. The long side has gone from view.",
+  "turn.far": "How does the snout look?",
+  "turn.far.why": "What is nearer takes up more room for the eye. From farther off the difference would be smaller.",
+  "turn.check": "What helps most?",
+  "turn.check.why": "Hold the pencil at arm’s length, one eye shut. That measures the look, not the thing.",
+  "turn.order": "How do you draw them?",
+  "turn.order.why": "The nearest ring hides a bit of the one behind it. This overlap says: it points at you."
+ }
+}

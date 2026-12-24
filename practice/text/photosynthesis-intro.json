@@ -1,0 +1,195 @@
+{
+ "title": "How plants make their food",
+ "intro": "Your child is learning that with light, a green plant makes sugar from water and carbon dioxide, a gas in the air, and sets oxygen free. The sugar is the food of the plant, and soil gives water and a few minerals.",
+ "errors": {
+  "goes-by-the-color": {
+   "means": "Your child may not know that other colors can hide the green.",
+   "next": "Say, \"A dark red leaf has green in it too.\""
+  },
+  "starts-at-the-end": {
+   "means": "Your child may have read the question the other way round.",
+   "next": "Ask, \"Which one is at the very start?\""
+  },
+  "stops-at-the-animal": {
+   "means": "Your child may not go back to the plant.",
+   "next": "Ask, \"And what did that one eat?\""
+  },
+  "swaps-in-and-out": {
+   "means": "Your child may be thinking of our own breathing.",
+   "next": "Draw a leaf with arrows: in on the left, out on the right."
+  },
+  "swaps-two-steps": {
+   "means": "Your child may know the start and the end but not the middle.",
+   "next": "Ask, \"Could this step happen if that one had not happened yet?\""
+  },
+  "takes-soil-for-food": {
+   "means": "Your child may think plants eat soil or live on fertilizer. This is the most common idea about plants, at any age, and the words plant food on a bag lead there.",
+   "next": "Ask, \"How do water plants grow with no soil at all?\""
+  },
+  "thinks-all-around-a-plant-is-used": {
+   "means": "Your child may be ticking everything that belongs to gardens.",
+   "next": "Ask, \"Is it used up when sugar is made?\""
+  },
+  "thinks-dark-feeds-plants": {
+   "means": "Your child may not be thinking of what is stored in the seed.",
+   "next": "Ask, \"What was inside the seed?\""
+  },
+  "thinks-light-turns-into-stuff": {
+   "means": "Your child may not separate energy from stuff.",
+   "next": "Ask, \"Can you put light on a scale?\""
+  },
+  "thinks-plants-never-use-oxygen": {
+   "means": "Your child may think plants never need oxygen, since school books often show only one half.",
+   "next": "Ask, \"What does the plant live on at night?\""
+  },
+  "thinks-only-of-land-plants": {
+   "means": "Your child may be thinking only of plants on land.",
+   "next": "Ask, \"What does a green thing need to make sugar? Is that there in the sea?\""
+  }
+ },
+ "tasks": {
+  "in-out-or-neither": {
+   "title": "In, out or neither?",
+   "about": "This checks whether your child can tell what goes into a leaf, what comes out, and what has no part in making sugar."
+  },
+  "why-is-that": {
+   "title": "Why is that?",
+   "about": "This checks whether your child can use photosynthesis to explain what is seen."
+  },
+  "follow-one-thing": {
+   "title": "Follow one thing",
+   "about": "This checks whether your child can follow water, light and carbon step by step."
+  },
+  "a-window-on-a-leaf": {
+   "title": "A window on a leaf",
+   "materials": "You need {what}, plus paper and a pencil for notes.",
+   "setup": "To set it up, {how}. Keep everything else the same: water and warmth.",
+   "say": "First ask, \"What do you think will change without light? Why?\" Then wait {wait}. Usual result: {see}. Ask, \"What could the part in the dark not make?\" Sugar. Ask, \"Where did it get sugar meanwhile?\" From the other leaves or from what was stored. Ask, \"Does it help to give more fertilizer instead of light? Why not?\" Then give it light again and ask, \"What do you expect now?\"",
+   "watch": [
+    {
+     "see": "Says the leaf was hungry.",
+     "means": "This is a good way to put it: it made no sugar.",
+     "next": "Ask, \"And what does the plant make the sugar from?\""
+    },
+    {
+     "see": "Says the leaf was cold or thirsty.",
+     "means": "That is a fair thought, since covers change more than light.",
+     "next": "Ask, \"How could we test that?\" Cover another part with clear plastic wrap, so that light gets in."
+    },
+    {
+     "see": "Finds that nothing changed.",
+     "means": "This happens with tough leaves or a short time.",
+     "next": "Write down \"no change yet\" and wait another week."
+    },
+    {
+     "see": "Says the paper sucked the color out.",
+     "means": "Your child may think the green is a paint.",
+     "next": "Say, \"The green stuff breaks down and is built again. Without light too little is built.\""
+    }
+   ],
+   "safety": "Only plants you know are safe. No climbing plants on trunks (poison ivy, dead ones too). No berries or mushrooms. Nothing in the mouth. Wash hands after. Plastic wrap goes only on the plant, never near a face, and a grown-up puts it away. You lift cardboard off the grass yourself, far edge first, with your child behind you, since an animal may rest under it. Do not work under a tree with a climbing plant on it (poison ivy).",
+   "values": {
+    "fold a strip of dark paper over half of the leaf and hold it with tape on the paper, not on the leaf": "fold a strip of dark paper over half of the leaf and hold it with tape on the paper, not on the leaf",
+    "two to three weeks; look under it once a week": "two to three weeks, and look under it once a week",
+    "the covered half is often paler; a tough old leaf may hardly change": "the covered half is often paler, though a tough old leaf may hardly change",
+    "the grass under it is yellowish and longer or limp; beside it, it stayed green": "the grass under it is yellowish and longer or limp, while the grass beside it stayed green",
+    "lay a sheet of thick cardboard on the grass; a grown-up lays a flat stone on each corner": "lay a sheet of thick cardboard on the grass, and then a grown-up lays a flat stone on each corner"
+   }
+  },
+  "nothing-gets-lost": {
+   "title": "Nothing gets lost",
+   "materials": "Paper and a pencil.",
+   "setup": "Write down that carbon dioxide has 1 carbon and 2 oxygen atoms, and water has 2 hydrogen and 1 oxygen. Sugar (glucose) has 6 carbon, 12 hydrogen and 6 oxygen, and oxygen gas has 2 oxygen. For one sugar a leaf uses 6 carbon dioxide and 6 water, and 6 oxygen gas come out.",
+   "say": "Say, \"Today the leaf makes this many sugars: {n}.\" Ask, \"How many atoms of each kind go in?\" Answer: carbon {c}, hydrogen {h}, oxygen {o}. Ask, \"How many come out?\" Answer: {back}. Ask, \"Is anything missing? What does the light do, if it is not in the count?\" Light brings energy, not stuff. Ask, \"How did you check it?\"",
+   "watch": [
+    {
+     "see": "Finds the same numbers on both sides.",
+     "means": "Your child may see that stuff is only put together in another way.",
+     "next": "Ask, \"So what is a tree made of?\""
+    },
+    {
+     "see": "Forgets that carbon dioxide has oxygen too.",
+     "means": "This is a frequent slip.",
+     "next": "Draw each one as circles with letters and count again."
+    },
+    {
+     "see": "Looks for the light in the count.",
+     "means": "Your child may think that light is stuff.",
+     "next": "Say, \"Light has no atoms. It is what makes the change possible.\""
+    },
+    {
+     "see": "Finds the letters and numbers too much.",
+     "means": "This is a hard card.",
+     "next": "Draw it for one sugar only, with colored circles."
+    }
+   ],
+   "values": {
+    "6 carbon, 12 hydrogen and 6 oxygen in the sugar; 12 oxygen in the oxygen gas": "6 carbon, 12 hydrogen and 6 oxygen in the sugar, and 12 oxygen in the oxygen gas",
+    "12 carbon, 24 hydrogen and 12 oxygen in the sugar; 24 oxygen in the oxygen gas": "12 carbon, 24 hydrogen and 12 oxygen in the sugar, and 24 oxygen in the oxygen gas",
+    "60 carbon, 120 hydrogen and 60 oxygen in the sugar; 120 oxygen in the oxygen gas": "60 carbon, 120 hydrogen and 60 oxygen in the sugar, and 120 oxygen in the oxygen gas"
+   }
+  },
+  "made-of-air": {
+   "title": "Made of air",
+   "materials": "You need {thing}.",
+   "setup": "Your child holds {thing}.",
+   "say": "Say, \"Most of this was once in the air. How can that be? Go back step by step.\" Answer: {way}. Ask, \"What did the soil give?\" Water, and a little of some minerals. Then ask, \"Can you do the same with {two}?\" Then ask, \"Can you find something here that never was a plant? How do you know?\" For example a stone, a steel pan or a glass.",
+   "watch": [
+    {
+     "see": "Goes back as far as the air.",
+     "means": "Your child may have the main idea of this page.",
+     "next": "Ask, \"And when the wood rots or burns, where does it go?\""
+    },
+    {
+     "see": "Stops at the soil.",
+     "means": "This is the most common idea.",
+     "next": "Tell the story of the willow in the tub and ask, \"Where did 160 pounds come from?\""
+    },
+    {
+     "see": "Says air weighs nothing.",
+     "means": "Your child may think that air is nothing.",
+     "next": "Ask, \"What makes a ball hard when it is pumped up?\""
+    },
+    {
+     "see": "Names plastic as something that never was alive.",
+     "means": "Careful: most plastic is made from oil and gas, which came mostly from tiny sea life long ago.",
+     "next": "Say, \"That one is tricky. Let us look it up together.\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "in-or-out": "A leaf makes sugar in the light. Does this go in, does it come out, or neither? Tap one. Then tap the check mark.",
+  "in-or-out.in": "Light, water and carbon dioxide go in. Light gives the energy, and the other two are the stuff.",
+  "in-or-out.out": "Sugar and oxygen come out. The sugar feeds the plant, and much of the oxygen goes into the air.",
+  "in-or-out.no": "It may be near a plant, or help it to grow in other ways, but no sugar is made from it.",
+  "leaf-why.willow": "Where did most of the tree come from? Tap one. Then tap the check mark.",
+  "leaf-why.willow.why": "The soil had hardly lost anything. The wood was built from water and a gas in the air, with the energy of light.",
+  "leaf-why.night": "Does it use oxygen now? Tap one. Then tap the check mark.",
+  "leaf-why.night.why": "A tree frees energy from its sugar with oxygen all the time. By day it makes far more oxygen than it uses.",
+  "leaf-why.patches": "Which part makes sugar? Tap one. Then tap the check mark.",
+  "leaf-why.patches.why": "The green stuff that catches the light is missing in the white patches.",
+  "leaf-why.red-leaf": "Can these leaves make sugar? Tap one. Then tap the check mark.",
+  "leaf-why.red-leaf.why": "The red only covers the green. Without green stuff such a tree could not live.",
+  "leaf-why.bag": "Is it food, as sugar is? Tap one. Then tap the check mark.",
+  "leaf-why.bag.why": "Minerals are a little like vitamins: needed in small amounts, but nobody can live on them. The food is sugar.",
+  "leaf-why.closet": "What has it been living on? Tap one. Then tap the check mark.",
+  "leaf-why.closet.why": "The seed holds stored food. When that is gone, the plant needs light or it dies.",
+  "leaf-why.cheese": "Where did the energy for running come from in the first place? Tap one. Then tap the check mark.",
+  "leaf-why.cheese.why": "Cheese comes from milk, milk from grass, and the grass made its sugar with light.",
+  "leaf-why.bubbles": "What is in the bubbles? Tap one. Then tap the check mark.",
+  "leaf-why.bubbles.why": "In the light the plant sets oxygen free, faster than the water can take it up.",
+  "leaf-why.sea": "What do these algae do for the air? Tap one. Then tap the check mark.",
+  "leaf-why.sea.why": "Algae in the sea do about half of all the photosynthesis on Earth.",
+  "way-water": "Follow the water, from the cloud into the sugar. Put these in order. Tap them in order. Then tap the check mark.",
+  "way-water.why": "Water comes in through the roots and goes up to the leaves. Sugar goes the other way, down to the roots too.",
+  "way-energy": "Follow the energy, from the sun to a runner. Put these in order. Tap them in order. Then tap the check mark.",
+  "way-energy.why": "Plants catch the light and store its energy in sugar and starch. The runner uses it.",
+  "way-carbon": "Follow the carbon, from the air and back to the air. It starts in the air. Put these in order. Tap them in order. Then tap the check mark.",
+  "way-carbon.why": "The same carbon goes round: from the air into the plant, and back when wood rots or burns.",
+  "in-or-out.w6": "The bubbles in soda water are carbon dioxide, the gas that a leaf takes in.",
+  "in-or-out.w7": "Fires and animals give off carbon dioxide. A leaf takes it in.",
+  "in-or-out.w12": "We need oxygen from the air. A leaf in the light sets it free.",
+  "in-or-out.w13": "That is sugar, made in the leaves and carried to the grape."
+ }
+}

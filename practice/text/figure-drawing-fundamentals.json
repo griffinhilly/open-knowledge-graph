@@ -1,0 +1,149 @@
+{
+ "title": "Figure drawing: drawing people",
+ "intro": "Your child is learning to draw people from big to small: first the lean of the whole figure, then the big parts, then clothes and details.",
+ "errors": {
+  "starts-with-the-details": {
+   "means": "Faces, fingers and buttons are what we look at first.",
+   "next": "Cover the details and ask, \"Which way does the whole figure lean?\""
+  },
+  "forgets-the-weight": {
+   "means": "Your child may be seeing arms and legs one by one.",
+   "next": "Stand up in the pose together and ask, \"Which foot carries you?\""
+  },
+  "trusts-the-rule": {
+   "means": "Your child may think there is one right body.",
+   "next": "Ask, \"What do you see here, on this figure?\""
+  },
+  "swaps-two-steps": {
+   "means": "This may be a slip.",
+   "next": "Ask, \"Which one is bigger?\""
+  },
+  "does-not-ask": {
+   "means": "Your child may not have thought of asking.",
+   "next": "Ask, \"How would you like it?\""
+  },
+  "starts-at-the-end": {
+   "means": "Your child may be starting with what is easiest to name.",
+   "next": "Ask, \"Which line covers most of the paper?\""
+  }
+ },
+ "tasks": {
+  "from-big-to-small": {
+   "title": "From big to small",
+   "about": "This checks whether your child can put the steps of a figure drawing in order from big to small."
+  },
+  "what-is-odd-about-this-figure": {
+   "title": "What is odd here?",
+   "about": "This checks whether your child can find why a figure tips, floats or looks stiff."
+  },
+  "a-paper-person-that-can-lean": {
+   "title": "A paper person leans",
+   "materials": "Stiff paper, blunt scissors, a dark sheet to lay the parts on, more paper and a pencil.",
+   "setup": "Your child cuts simple parts: an oval head, a strip for the shoulders, one for the hips, one long curved strip for the back and two strips for each arm and leg. Nothing is fastened.",
+   "say": "First ask your child to stand in the pose, {pose}, and ask, \"Where is your weight?\" Then lay it with the parts, the curved back first. For you, look for this: {look}. Hold a pencil upright over the picture, through the foot that carries most. Is there about as much body left as right? Draw it quickly, from the back outward. Ask, \"What happens if you lay the shoulders level?\"",
+   "watch": [
+    {
+     "see": "Lays the curved back first.",
+     "means": "Your child starts with the whole.",
+     "next": "Ask, \"What does the head do now?\""
+    },
+    {
+     "see": "Begins with head and fingers.",
+     "means": "Your child starts with what we know best.",
+     "next": "Say, \"Put the head on last this time.\""
+    },
+    {
+     "see": "The figure tips over.",
+     "means": "The foot is not under it.",
+     "next": "Your child takes the pose once more and looks at their feet."
+    },
+    {
+     "see": "The pencil test does not fit a pushing or carrying figure.",
+     "means": "That is right, because the box or bucket holds or pulls too.",
+     "next": "Ask, \"What would happen if the box were gone?\""
+    }
+   ],
+   "safety": "Use blunt scissors, sitting down. No knife and no loose blade. Your child does each pose on a clear floor, with no chairs, and pretends only. Your child stops when it hurts or wobbles. Hold pencils and pens point down when walking about. Small pieces (paper bits) are a choking risk for a child under 3 or one who mouths things."
+  },
+  "how-many-heads-high-is-this-toy": {
+   "title": "How many heads high?",
+   "materials": "You need {a} and {b}, a strip of paper, a pencil and two sheets.",
+   "setup": "Both toys stand or lie flat in front of you. We measure toys, never people.",
+   "say": "Mark on the strip how high the head of {a} is, from chin to top. Ask, \"How many times does the strip go into the whole toy?\" Your child bets first. Do the same with {b}. Draw both toys equally tall: marks for the heads, then the lean, then the parts. Ask, \"Which has the bigger head for its size? What does that do to its look?\" Make a small sketch of the first toy with the head size of the second. Say, \"Books give such numbers for grown-ups too, but real people differ, so we look.\"",
+   "watch": [
+    {
+     "see": "Uses the head as a measure and marks first.",
+     "means": "Your child has a tool for any toy.",
+     "next": "Ask, \"Where is its middle, at the belly or at the knees?\""
+    },
+    {
+     "see": "Draws the head too big.",
+     "means": "This is often so when one begins with the head.",
+     "next": "Put the marks down first, then draw."
+    },
+    {
+     "see": "Wants to measure people.",
+     "means": "Your child is curious.",
+     "next": "Say, \"Toys only. People are not for comparing.\""
+    },
+    {
+     "see": "Says that the big head looks younger.",
+     "means": "Many people see it that way.",
+     "next": "Ask, \"Where do cartoons use that?\""
+    }
+   ],
+   "safety": "Hold pencils and pens point down when walking about. Small pieces (small toys and their parts) are a choking risk for a child under 3 or one who mouths things."
+  },
+  "three-rounds-for-one-person": {
+   "title": "Three rounds, one person",
+   "materials": "One sheet, a light pencil and a darker one, and a clock.",
+   "setup": "Ask first, \"May I draw you? What do you want to do meanwhile?\" A toy needs no asking. Draw {who}, dressed as always, in a pose that is easy to hold.",
+   "say": "Round one, half a minute: one line for the lean, two short ones for shoulders and hips. Round two, three minutes: head, trunk, arms and legs as simple shapes. Ask, \"Does it touch what holds it?\" Here that is {hold}. Round three, five minutes, darker: clothes, folds, hair, chair. Give the person a break after each round. Ask, \"Which round did the most?\" The person may see it and say whether it may hang on the wall.",
+   "watch": [
+    {
+     "see": "Round three still follows the line of round one.",
+     "means": "The lean has survived.",
+     "next": "Ask, \"Where did you nearly lose it?\""
+    },
+    {
+     "see": "Begins with the eyes.",
+     "means": "That is the usual habit.",
+     "next": "Say, \"That is round three. Now only the lean.\""
+    },
+    {
+     "see": "The figure floats.",
+     "means": "The seat or floor is missing.",
+     "next": "Draw what holds it, then look again."
+    },
+    {
+     "see": "The person has moved.",
+     "means": "People do.",
+     "next": "Say, \"Go on from round one. It still tells the old pose.\""
+    }
+   ],
+   "safety": "Ask only someone at home who wants to, fully dressed, in an easy pose. They may stop at any time. Nobody is photographed, and your child does not pose for strangers. Say nothing about how a body looks, only which way it leans. Hold pencils and pens point down when walking about."
+  }
+ },
+ "lines": {
+  "build": "You draw a person in a chair. Put the steps from the biggest to the smallest. Tap one. Then tap the check mark.",
+  "build.why": "The line through the whole figure is the biggest. The eyelets are the smallest. Big things first, because they decide where the small ones go.",
+  "fig.tips": "What will people feel?",
+  "fig.tips.why": "The foot that carries him must be under him. Stand on one leg and feel where your foot goes.",
+  "fig.lean": "What does she seem to do now?",
+  "fig.lean.why": "The wall held part of her weight. Draw what holds a figure up as well.",
+  "fig.buttons": "What could you do next time?",
+  "fig.buttons.why": "One line through the whole figure takes a few seconds. Then everything has its place.",
+  "fig.rule": "How high do you draw the doll?",
+  "fig.rule.why": "The rule is a help for made-up grown-ups. Here you can look and measure.",
+  "fig.one": "Which hip is most likely higher?",
+  "fig.one.why": "The straight leg pushes its hip up, and the other side sinks. Feel it with your hands on your own hips.",
+  "fig.ask": "What is the fair way?",
+  "fig.ask.why": "People decide themselves whether they are drawn. At home there is somebody to ask, or a toy.",
+  "fig.stiff": "What may be missing?",
+  "fig.stiff.why": "A runner leans and bends. That line comes before the parts.",
+  "fig.chair": "What is wrong?",
+  "fig.chair.why": "The seat holds most of his weight, so he must touch it. Look where body and chair meet.",
+  "fig.moved": "What do you do?",
+  "fig.moved.why": "Whoever sits for you may stop at any time. A doll has more patience."
+ }
+}

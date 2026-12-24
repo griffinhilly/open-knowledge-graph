@@ -26,24 +26,32 @@ status: validated
 # Photosynthesis Introduction
 
 ## Core Idea
-Photosynthesis is the process by which plants (and some other organisms) use sunlight, carbon dioxide, and water to produce glucose (sugar) and oxygen. It occurs in chloroplasts — organelles found in plant cells that contain the green pigment chlorophyll. The simplified equation is: sunlight + carbon dioxide + water → glucose + oxygen. Photosynthesis is the foundation of nearly all food chains because it converts light energy into chemical energy that other organisms can use. It also produces the oxygen that most living things need to breathe.
+Photosynthesis is the process by which plants (and some other organisms) use sunlight, carbon dioxide, and water to produce glucose (sugar) and oxygen. It occurs in chloroplasts — organelles found in plant cells that contain the green pigment chlorophyll. The simplified equation is: sunlight + carbon dioxide + water → glucose + oxygen. Photosynthesis is the foundation of nearly all food chains because it converts light energy into chemical energy that other organisms can use. It also gives the oxygen that most living things need, plants included.
 
 ## How It's Best Learned
-Use the "inputs and outputs" approach: draw a plant and label what goes in (sunlight hits the leaves, CO₂ enters through tiny pores, water is absorbed by roots) and what comes out (glucose is made for the plant's food, oxygen is released into the air). A simple experiment — placing an aquatic plant in water under light and watching oxygen bubbles form — provides direct evidence that photosynthesis produces oxygen. Connect to the ecosystem concept: photosynthesis is why producers are at the base of every food chain.
+1. Draw a plant. Draw arrows in: light, water from the roots and carbon dioxide from the air. Draw arrows out: sugar for the plant and oxygen into the air.
+2. Say it as a sentence in your own words. Then cover the drawing and say it again.
+3. Try it. Fold a strip of dark paper over half of a houseplant leaf, with tape on the paper only. Look once a week for two to three weeks. The covered half is often paler, though a tough leaf may hardly change.
+4. Tell the story of the willow. It gained 160 pounds in five years, and the soil lost only two ounces. Where did the wood come from?
+5. Last, think about the night. A plant uses sugar and oxygen all the time, also in the dark.
+
+Only plants that a grown-up knows are safe. No climbing plants on trunks (poison ivy, dead ones too). No berries or mushrooms. Nothing in the mouth. Wash hands after. No boiling of leaves and no alcohol: that burns.
+
+Stuck? Ask: is it food, or only something the plant needs, like water and minerals?
 
 ## Common Misconceptions
 - Thinking plants get their food from the soil — plants get minerals from soil, but their food (glucose) is made through photosynthesis using sunlight, CO₂, and water.
-- Believing plants do not perform respiration — plants both photosynthesize (make glucose) AND respire (break down glucose for energy), but photosynthesis dominates during daylight.
+- Believing plants do not perform respiration — plants also use sugar and oxygen for energy, day and night, as animals do. In good light they make much more oxygen than they use.
 - Assuming photosynthesis only benefits plants — photosynthesis produces the oxygen that almost all other organisms breathe and creates the base of the food chain.
 
 ## Questions
 
 ```yaml
-- question: "What are the raw materials (inputs) needed for photosynthesis?"
+- question: "What does a leaf need to make sugar?"
   type: multiple-choice
-  options: ["Glucose and oxygen", "Carbon dioxide, water, and sunlight", "Soil, minerals, and water", "Oxygen and glucose"]
+  options: ["Oxygen, soil and warmth from the ground", "Light, water and carbon dioxide", "Sugar and light", "Minerals, worms and rain"]
   answer: 1
-  explanation: "Photosynthesis uses three inputs: carbon dioxide (from the air, entering through leaf pores called stomata), water (absorbed by roots from the soil), and sunlight (captured by chlorophyll in chloroplasts). These are converted into glucose (the plant's food) and oxygen (released as a byproduct). Glucose and oxygen are the OUTPUTS, not inputs."
+  explanation: "Water comes up from the roots, carbon dioxide comes in from the air through tiny pores, and the green stuff in the leaf catches the light. Out come sugar and oxygen. Minerals help the plant to grow, but sugar is not made from them."
 
 - question: "Plants get their food by absorbing it from the soil through their roots."
   type: true-false
@@ -58,12 +66,24 @@ Use the "inputs and outputs" approach: draw a plant and label what goes in (sunl
 
 ## Explainer
 
-Plants are the original solar-powered machines. While animals must eat to get energy, plants make their own food using nothing more than sunlight, carbon dioxide from the air, and water from the soil. This process — photosynthesis — is one of the most important chemical reactions on Earth.
+Animals must eat. A green plant makes its own food. This is called **photosynthesis**. Photo means light, and synthesis means putting together.
 
-Photosynthesis happens inside chloroplasts, the small green organelles found in plant cells (and in some protists and bacteria). Chloroplasts contain a pigment called chlorophyll, which gives plants their green color. Chlorophyll absorbs light energy — primarily red and blue light, reflecting green light back to our eyes (which is why plants look green). This captured light energy powers a chemical reaction that combines carbon dioxide (CO₂) and water (H₂O) to produce glucose (C₆H₁₂O₆) and oxygen (O₂).
+Three things go in. The roots take up water. Carbon dioxide, a gas in the air, comes in through tiny pores in the leaf. And there is light.
 
-The equation looks like this: 6CO₂ + 6H₂O + sunlight → C₆H₁₂O₆ + 6O₂. In words: six molecules of carbon dioxide plus six molecules of water, powered by sunlight, produce one molecule of glucose and six molecules of oxygen. The glucose is the plant's food — it stores chemical energy that the plant can use for growth, repair, and reproduction. The oxygen is released into the air as a byproduct, and it is the oxygen that you and every other air-breathing organism depend on to survive.
+The work goes on in the **chloroplasts**, tiny green grains in the leaf cells. Their green stuff, **chlorophyll**, catches the light. It takes up much of the red and blue light and sends more of the green back, so leaves look green.
 
-One of the most persistent misconceptions about plants is that they "eat" from the soil. Plants do absorb water and dissolved minerals through their roots, but the bulk of a plant's mass actually comes from carbon dioxide in the air. When a tiny seed grows into a massive tree, most of that new material was built from carbon atoms pulled out of the atmosphere during photosynthesis. It is a staggering thought: the wood in a tree is essentially solidified air.
+Two things come out. One is sugar, the food of the plant. The other is oxygen, much of which goes into the air.
 
-Photosynthesis connects everything in an ecosystem. It is the reason producers sit at the base of every food chain. The glucose plants make feeds the herbivores, which feed the carnivores, which feed the top predators. The oxygen plants release allows those same organisms to breathe. If photosynthesis stopped, the food supply and the oxygen supply would both eventually run out. Life on Earth, as we know it, depends on this single chemical reaction happening in the chloroplasts of green organisms.
+The plant uses the sugar for energy, builds wood and fibers from it, or stores it as starch, in a potato or a grain of wheat.
+
+Soil is not food. It gives water and a few minerals. A bag of fertilizer says plant food, but it holds only minerals.
+
+About 400 years ago Jan Baptist van Helmont grew a small willow in a tub for five years with rainwater. It gained about 160 pounds, and the dry soil lost only two ounces. He thought it was all water. Today we know that much of it came from a gas in the air.
+
+Light is energy, not stuff. It does not turn into wood.
+
+At night there is no light, so no sugar is made. But the plant goes on using sugar and oxygen, as you do.
+
+Nearly all food goes back to photosynthesis. Cheese comes from milk, milk from a cow, the cow lives on grass, and grass grows with light.
+
+Algae in the sea, too small to see, do about half of all the photosynthesis on Earth. Nearly all the oxygen in the air was made this way, over billions of years. If photosynthesis stopped, food would run out long before the oxygen.

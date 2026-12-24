@@ -1,0 +1,149 @@
+{
+ "title": "Predators and prey",
+ "intro": "Your child is learning that a predator catches and eats other animals, and that many animals are both predator and prey. Hunting is not mean, and hunters and prey depend on each other.",
+ "errors": {
+  "believes-the-old-story": {
+   "means": "Your child may be repeating a story that tests do not bear out. Many books still tell it.",
+   "next": "Say, \"Scientists compared, and flies made the difference.\""
+  },
+  "goes-by-size-or-cuteness": {
+   "means": "Your child may think a predator must be large and fierce.",
+   "next": "Ask, \"Is a worm an animal?\""
+  },
+  "mixes-up-the-sides": {
+   "means": "Your child may be thinking of an animal that does both.",
+   "next": "Ask, \"Who is glad about this: the one that is hungry, or the one that is hunted?\""
+  },
+  "takes-the-eye-rule-for-a-law": {
+   "means": "Your child may be using the rule about eyes as if it were always true, since many books put it that way.",
+   "next": "Say, \"A shark has its eyes at the sides.\""
+  },
+  "thinks-hunters-always-win": {
+   "means": "Your child may think the hunter always succeeds, since films show the hunts that worked.",
+   "next": "Ask, \"How would the prey still exist?\""
+  },
+  "thinks-numbers-only-go-one-way": {
+   "means": "Your child may not be thinking of the other animal.",
+   "next": "Ask, \"What do more hunters need?\""
+  },
+  "thinks-only-one-role": {
+   "means": "Your child may be giving an animal only one role, perhaps thinking of lions, that nobody hunts.",
+   "next": "Ask, \"And who eats this one?\""
+  },
+  "thinks-predators-are-mean": {
+   "means": "Your child may call hunting mean, as stories do.",
+   "next": "Ask, \"What else could it eat?\""
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may not know this one yet, or may have tapped too fast.",
+   "next": "Read the question again and look it up in the lesson together."
+  }
+ },
+ "tasks": {
+  "to-catch-or-to-get-away": {
+   "title": "To catch or to get away?",
+   "about": "This checks whether your child can tell whether a feature helps to catch or to get away."
+  },
+  "who-is-who": {
+   "title": "Who is who?",
+   "about": "This checks whether your child can explain double roles, failed hunts and changing numbers."
+  },
+  "front-eyes-side-eyes": {
+   "title": "Front eyes, side eyes",
+   "materials": "A paper ball and a plastic cup, or a mark on the wall, for the test of today.",
+   "setup": "Your child sits on a chair in the middle of a clear floor.",
+   "say": "First ask, \"What do you expect?\" Do the test: {test}. Write down the result. Usual result: {res}. Ask, \"Which animal needs that?\" For example, {who}. Ask, \"{q}\" Answer: {eg}. Then ask, \"Is it always so?\" No: a shark hunts with eyes at the sides, and fruit bats and some monkeys have eyes in front but live mostly on plants.",
+   "watch": [
+    {
+     "see": "Says why the place of the eyes matters.",
+     "means": "Your child may see what each way is good for.",
+     "next": "Ask, \"Where are the eyes of a frog, which is both?\" They sit high up and wide apart."
+    },
+    {
+     "see": "Says it has eyes in front, so it is a hunter.",
+     "means": "Your child is taking a rule of thumb for a law.",
+     "next": "Ask, \"And we? Are all people hunters?\""
+    },
+    {
+     "see": "Hits just as well with one eye.",
+     "means": "This happens, since there are other clues and practice helps.",
+     "next": "Move the cup and try again at once."
+    },
+    {
+     "see": "Turns the head or the eyes.",
+     "means": "That is natural.",
+     "next": "Put a sticker on the wall and ask what color it is while you walk."
+    }
+   ],
+   "safety": "Clear the floor. Cover the eye with a cupped hand, with no pressing. No pencils or sticks near eyes.",
+   "values": {
+    "drop a paper ball into a cup that stands an arm’s length away: ten times with both eyes open, ten times with one eye covered by your own hand": "drop a paper ball into a cup that stands an arm’s length away, ten times with both eyes open and ten times with one eye covered by your own hand",
+    "most people hit less often with one eye, as it is harder to judge how far away the cup is": "most people hit less often with one eye, as it is harder to judge how far away the cup is",
+    "a cat or an owl, which must jump or swoop to the right spot": "a cat or an owl, which must jump or swoop to the right spot",
+    "which would be better for a bird that catches flies in the air?": "Which would be better for a bird that catches flies in the air?",
+    "to judge how far; it needs to hit": "to judge how far, since it needs to hit",
+    "look straight ahead at a mark on the wall; I walk slowly from behind you along the side of the room; say now when you first notice me, without turning your eyes": "look straight ahead at a mark on the wall while I walk slowly from behind you along the side of the room, and say now when you first notice me, without turning your eyes",
+    "you notice me about level with your ears; behind you there is a big part that you cannot see": "you notice me about level with your ears, and behind you there is a big part that you cannot see",
+    "what does a rabbit give up for that?": "What does a rabbit give up for that?",
+    "it is worse at judging how far something is, in most directions": "it is worse at judging how far something is, in most directions"
+   }
+  },
+  "creep-up": {
+   "title": "Creep up",
+   "materials": "A clear room or lawn about six big steps long.",
+   "setup": "Your child is {hunter} and you are {prey}, at the other end. The rule: walk, do not run. The hunt has worked when the hunter can touch your sleeve gently.",
+   "say": "Say, \"Come as close as you can without being noticed.\" The prey uses its {sense}. Whoever is noticed goes back to the start. Take six tries and count. Then change places. Ask, \"How many of the hunts worked? What helped the hunter? What helped the prey?\" Often it is {win}. Ask, \"What if there were three of the prey, all watching?\" Ask, \"Was the hunter mean?\"",
+   "watch": [
+    {
+     "see": "Says that most tries failed.",
+     "means": "Your child may see that hunting is hard.",
+     "next": "Say, \"About three of four lion hunts fail too.\""
+    },
+    {
+     "see": "Runs at you at the end.",
+     "means": "This is fun, but not the game.",
+     "next": "Say, \"Walk only. The clear part is small.\""
+    },
+    {
+     "see": "Wants to be the prey only, or the hunter only.",
+     "means": "Some like to be chased and some do not.",
+     "next": "Let your child choose. Both sides teach something."
+    },
+    {
+     "see": "Says the prey has it easy.",
+     "means": "Your child may forget that it must eat too.",
+     "next": "Ask, \"How much can you eat if you look up all the time?\""
+    }
+   ],
+   "safety": "Clear the floor and stay away from stairs and hard edges. No socks on a slippery floor. Walk, do not run. Eyes stay open. Touch a sleeve only, and only if both like that.",
+   "values": {
+    "ears: the mouse sits with its back to the cat and points at any sound": "ears, so the mouse sits with its back to the cat and points at any sound",
+    "eyes: the fish looks up every few seconds; whoever moves at that moment is seen": "eyes, so the fish looks up every few seconds, and whoever moves at that moment is seen",
+    "eyes: the zebra feeds with its head down, and looks up when it likes": "eyes, so the zebra feeds with its head down and looks up when it likes"
+   }
+  }
+ },
+ "lines": {
+  "catch-or-escape": "Does this help an animal to catch others, or to not be caught? Tap one. Then tap the check mark.",
+  "catch-or-escape.catch": "This helps to find, reach, hold or bite prey.",
+  "catch-or-escape.away": "This helps to notice danger, to get away, or to be hard to eat.",
+  "hunt-why.frog": "What is the frog? Tap one. Then tap the check mark.",
+  "hunt-why.frog.why": "It hunts flies and is hunted by snakes. Many animals are both.",
+  "hunt-why.lions": "How many hunts are likely to have worked? Tap one. Then tap the check mark.",
+  "hunt-why.lions.why": "About one lion hunt in four works. Wolves fail even more often.",
+  "hunt-why.robin": "Is the robin a predator? Tap one. Then tap the check mark.",
+  "hunt-why.robin.why": "Whoever catches and eats animals is a predator, whatever its size.",
+  "hunt-why.shark": "What does that tell us about the rule that hunters have eyes in front? Tap one. Then tap the check mark.",
+  "hunt-why.shark.why": "The rule fits many land animals. In the sea, and for many birds and insects, it often does not.",
+  "hunt-why.lynx": "What comes next? Tap one. Then tap the check mark.",
+  "hunt-why.lynx.why": "With plenty of hares more lynx kittens live. More lynx catch more hares, and hares also run out of food. The numbers swing up and down over about ten years.",
+  "hunt-why.wolf-test": "Which elk are they most likely to catch? Tap one. Then tap the check mark.",
+  "hunt-why.wolf-test.why": "A strong elk runs or kicks. The weak ones are easier and less dangerous to catch.",
+  "hunt-why.fox": "Is the fox mean? Tap one. Then tap the check mark.",
+  "hunt-why.fox.why": "Mean is a word for what people do on purpose to hurt. A fox feeds its cubs.",
+  "hunt-why.zebra": "What do stripes seem to be good for? Tap one. Then tap the check mark.",
+  "hunt-why.zebra.why": "People long said that stripes confuse lions. When it was checked, that did not hold up, but the flies did.",
+  "hunt-why.cow": "Is the cow a predator? Tap one. Then tap the check mark.",
+  "hunt-why.cow.why": "A predator catches animals. The cow is a plant eater."
+ }
+}

@@ -1,0 +1,511 @@
+{
+ "topic": "egg-to-adult",
+ "understand": {
+  "grow": "inside the egg the young one is built bit by bit from a tiny spot; the yolk is its food; air comes in through the shell",
+  "where": "the egg fits its place: jelly in water, a leathery or hard shell on land, silk, or a parent’s pouch",
+  "care": "some animals lay very many eggs and leave them; others lay few and look after them; both ways can work",
+  "even": "on average about two young of each pair grow up, if the number of animals stays the same",
+  "store": "eggs for eating are mostly not fertilized; no chick can grow in them",
+  "leave": "eggs and nests in nature stay where they are"
+ },
+ "can": {
+  "whose": {
+   "claim": "recognize",
+   "does": "tells from a clue whose egg it is"
+  },
+  "order": {
+   "claim": "produce",
+   "does": "puts the way from egg to grown animal in order"
+  },
+  "reason": {
+   "claim": "explain",
+   "does": "explains what goes on in an egg, and why numbers differ"
+  },
+  "risk": {
+   "claim": "transfer",
+   "does": "tests many eggs without care against few with care"
+  },
+  "watch": {
+   "claim": "transfer",
+   "does": "watches real birds on a screen and keeps notes"
+  }
+ },
+ "errors": {
+  "does-not-know-it-yet": {
+   "looks": "picks a name that does not fit the clue",
+   "suggests": "may not know this one yet, or tapped too fast",
+   "next": "read the clue again | look the word up in the lesson together"
+  },
+  "helps-where-it-harms": {
+   "looks": "wants to help the bird",
+   "suggests": "a kind thought",
+   "next": "say: the best help is to go away quietly and tell a grown-up"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks a name that is close to the right one",
+   "suggests": "may mix up two names that belong together",
+   "next": "say both names and what is different about them | then play again"
+  },
+  "mixes-up-yolk-and-chick": {
+   "looks": "takes the yolk for the chick",
+   "suggests": "very common",
+   "next": "say: the chick starts as a tiny pale spot on the yolk; the yolk is its food"
+  },
+  "starts-at-the-end": {
+   "looks": "puts the steps in backward order",
+   "suggests": "may have read the question the other way round",
+   "next": "ask: which one is at the very start?"
+  },
+  "swaps-two-steps": {
+   "looks": "has one or two steps out of place",
+   "suggests": "may know the start and the end but not the middle",
+   "next": "ask: could this step happen if that one had not happened yet?"
+  },
+  "thinks-every-egg-hatches": {
+   "looks": "says any egg can hatch",
+   "suggests": "may not know that most eggs for eating are not fertilized",
+   "next": "say: for a chick there must be a rooster too, and then weeks of warmth"
+  },
+  "thinks-it-is-ready-from-the-start": {
+   "looks": "says a finished chick is in there from the first day",
+   "suggests": "may think that it only gets bigger",
+   "next": "ask: what would you see on the third day?"
+  },
+  "thinks-more-is-better": {
+   "looks": "thinks the one with more eggs does better",
+   "suggests": "may look only at the first number",
+   "next": "ask: how many of them grow up?"
+  },
+  "thinks-parents-always-care": {
+   "looks": "says a parent comes to help",
+   "suggests": "may think of birds only",
+   "next": "ask: who sits on a cod’s eggs?"
+  },
+  "thinks-water-suits-all-eggs": {
+   "looks": "mixes up which eggs can stand water or dry air",
+   "suggests": "may not think of the cover",
+   "next": "ask: has it a shell, or only jelly?"
+  }
+ },
+ "lines": {
+  "egg-clue": "whose egg is this?",
+  "egg-clue.why": "look at the cover, the place and who looks after it",
+  "egg-clue.w1": "the jelly keeps it wet, and the tadpole inside can be seen as a dark dot",
+  "egg-clue.w2": "the mother digs a hollow in the gravel, and cold water flows through",
+  "egg-clue.w3": "about a hundred lie together in the sand; the mother goes back to the sea",
+  "egg-clue.w4": "it weighs as much as about two dozen hen’s eggs",
+  "egg-clue.w5": "the father keeps it off the ice for about two months",
+  "egg-clue.w6": "the mother puts the eggs in, and the father carries them until they hatch",
+  "egg-clue.w7": "many cuckoos let other birds hatch and feed their young",
+  "egg-clue.w8": "a caterpillar can start to eat right where it hatches",
+  "egg-clue.w9": "some mothers guard the ball or carry it with them",
+  "egg-clue.w10": "many mosquitoes lay such rafts; that is why old buckets of water should be emptied",
+  "egg-clue.w11": "she guards them and does not eat until they hatch",
+  "hen-egg": "inside a warm hen’s egg, over three weeks. put these in order",
+  "hen-egg.why": "the chick is built bit by bit: heart first, then legs and wings, then feathers; it hatches after about 21 days",
+  "turtle-egg": "the start of a sea turtle’s life, beginning with the mother. put these in order",
+  "turtle-egg.why": "nobody looks after the eggs; the sun warms the sand, and the young find the sea by themselves",
+  "salmon-egg": "the life of a salmon, from the egg. put these in order",
+  "salmon-egg.why": "it hatches in a stream, grows large in the sea, and comes back to lay eggs",
+  "egg-why.store": "could a chick grow in one of them?",
+  "egg-why.store.why": "most eggs for eating come from hens that live without a rooster; such an egg never becomes a chick",
+  "egg-why.first-day": "what is in it?",
+  "egg-why.first-day.why": "the chick is built during the three weeks that follow",
+  "egg-why.yolk": "where did it go?",
+  "egg-why.yolk.why": "the last bit of yolk is drawn into its belly and feeds it for a day or two after hatching",
+  "egg-why.holes": "what are they good for?",
+  "egg-why.holes.why": "the chick needs oxygen, long before it hatches",
+  "egg-why.cod": "why not?",
+  "egg-why.cod.why": "of all the eggs of a pair, in their whole life, only about two grow up, if the number of cod stays the same",
+  "egg-why.eagle": "which way is better?",
+  "egg-why.eagle.why": "the eagle feeds and guards its chicks for months; the turtle leaves, and very few of the young grow up; both kinds have lived for a very long time",
+  "egg-why.frog-dry": "what happens to the eggs?",
+  "egg-why.frog-dry.why": "jelly holds water only for a short time; most frogs leave their eggs",
+  "egg-why.nest": "what do you do?",
+  "egg-why.nest.why": "she is likely nearby, and comes back when nobody is there; near a nest you only do harm",
+  "egg-why.pecking": "what should the farmer do?",
+  "egg-why.pecking.why": "it can take a day; blood still runs in the skin under the shell, and pulling can make it bleed"
+ },
+ "tasks": [
+  {
+   "id": "whose-egg-is-it",
+   "can": "whose",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "params": {
+    "ask": "egg-clue",
+    "pairs": [
+     {
+      "q": "It lies in a clump of clear jelly in a pond.",
+      "a": "frog",
+      "near": [
+       "salmon",
+       "mosquito"
+      ],
+      "w": "w1"
+     },
+     {
+      "q": "It is orange, and buried in the gravel of a cold stream.",
+      "a": "salmon",
+      "near": [
+       "frog",
+       "sea turtle"
+      ],
+      "w": "w2"
+     },
+     {
+      "q": "It is round and white, and lies buried in warm beach sand.",
+      "a": "sea turtle",
+      "near": [
+       "ostrich",
+       "salmon"
+      ],
+      "w": "w3"
+     },
+     {
+      "q": "It is the largest of all bird eggs, in a hollow on the ground.",
+      "a": "ostrich",
+      "near": [
+       "emperor penguin",
+       "sea turtle"
+      ],
+      "w": "w4"
+     },
+     {
+      "q": "There is only one, and it rests on its father’s feet in the ice.",
+      "a": "emperor penguin",
+      "near": [
+       "ostrich",
+       "sea horse"
+      ],
+      "w": "w5"
+     },
+     {
+      "q": "It is carried in a pouch on its father’s belly, in the sea.",
+      "a": "sea horse",
+      "near": [
+       "octopus",
+       "emperor penguin"
+      ],
+      "w": "w6"
+     },
+     {
+      "q": "Its mother laid it in the nest of another kind of bird.",
+      "a": "cuckoo",
+      "near": [
+       "ostrich",
+       "emperor penguin"
+      ],
+      "w": "w7"
+     },
+     {
+      "q": "It is stuck to a leaf that the young one will eat.",
+      "a": "butterfly",
+      "near": [
+       "spider",
+       "mosquito"
+      ],
+      "w": "w8"
+     },
+     {
+      "q": "Hundreds are wrapped together in a ball of silk.",
+      "a": "spider",
+      "near": [
+       "butterfly",
+       "octopus"
+      ],
+      "w": "w9"
+     },
+     {
+      "q": "Hundreds float like a tiny raft on still water.",
+      "a": "mosquito",
+      "near": [
+       "frog",
+       "spider"
+      ],
+      "w": "w10"
+     },
+     {
+      "q": "It hangs with many others in a den in the sea; the mother stays.",
+      "a": "octopus",
+      "near": [
+       "sea horse",
+       "salmon"
+      ],
+      "w": "w11"
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "day-by-day",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "hen-egg",
+      "steps": [
+       "Only a tiny pale spot lies on the yolk.",
+       "A small heart begins to beat.",
+       "Stubs of legs and wings show.",
+       "Soft down covers the back.",
+       "The body fills almost the whole shell.",
+       "The beak pecks a hole, and cracks run round."
+      ]
+     },
+     {
+      "id": "turtle-egg",
+      "steps": [
+       "The mother crawls up the beach at night.",
+       "She digs a deep hole.",
+       "About a hundred eggs drop into it.",
+       "She covers them and goes back to the sea.",
+       "For about two months the sand keeps them warm.",
+       "The young dig up and race to the water."
+      ]
+     },
+     {
+      "id": "salmon-egg",
+      "steps": [
+       "Orange eggs lie in the gravel.",
+       "Tiny fish with a food bag on the belly hatch.",
+       "Finger-long fish hunt insects in the stream.",
+       "They swim down to the sea.",
+       "Large and strong, they swim up the river.",
+       "They lay eggs in the gravel."
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "egg-questions",
+   "can": "reason",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "egg-why",
+    "items": [
+     {
+      "id": "store",
+      "a": "No, they were not fertilized.",
+      "no": {
+       "Yes, if you keep them warm.": "thinks-every-egg-hatches",
+       "Yes, there is one in every yolk.": "mixes-up-yolk-and-chick"
+      },
+      "show": "A carton of eggs from the store stands on the kitchen table."
+     },
+     {
+      "id": "first-day",
+      "a": "A tiny spot and food for it",
+      "no": {
+       "A finished chick, only very small": "thinks-it-is-ready-from-the-start",
+       "A chick that is fast asleep": "thinks-it-is-ready-from-the-start"
+      },
+      "show": "A hen has just begun to sit on her egg."
+     },
+     {
+      "id": "yolk",
+      "a": "The chick used it as food.",
+      "no": {
+       "The yolk turned into the chick’s head.": "mixes-up-yolk-and-chick",
+       "It became the feathers and the beak.": "mixes-up-yolk-and-chick"
+      },
+      "show": "By the time a chick hatches, the yolk has nearly gone."
+     },
+     {
+      "id": "holes",
+      "a": "Air gets in.",
+      "no": {
+       "The chick looks out.": "thinks-it-is-ready-from-the-start",
+       "Rain gets in, so that it can drink.": "does-not-know-it-yet"
+      },
+      "show": "A bird’s eggshell has thousands of holes, too small to see."
+     },
+     {
+      "id": "cod",
+      "a": "Nearly all are eaten or die young.",
+      "no": {
+       "The mother can only look after a few of them.": "thinks-parents-always-care",
+       "Most cod eggs are empty.": "does-not-know-it-yet"
+      },
+      "show": "A cod can lay more than a million eggs. The sea is not full of cod."
+     },
+     {
+      "id": "eagle",
+      "a": "Both work.",
+      "no": {
+       "The turtle’s, since a hundred is more": "thinks-more-is-better",
+       "The eagle’s, since turtles die out that way": "thinks-parents-always-care"
+      },
+      "show": "A bald eagle lays one to three eggs a year. A sea turtle lays a hundred in one night."
+     },
+     {
+      "id": "frog-dry",
+      "a": "They dry out and die.",
+      "no": {
+       "They grow a shell.": "thinks-water-suits-all-eggs",
+       "The mother carries them to a lake.": "thinks-parents-always-care"
+      },
+      "show": "A pond dries up a week after the frogs laid their eggs."
+     },
+     {
+      "id": "nest",
+      "a": "Go away quietly.",
+      "no": {
+       "Stay close until the bird is back.": "helps-where-it-harms",
+       "Call the bird.": "helps-where-it-harms"
+      },
+      "show": "You find a nest with eggs in a bush. No bird is there."
+     },
+     {
+      "id": "pecking",
+      "a": "Wait and let it work.",
+      "no": {
+       "Pull the shell off quickly.": "helps-where-it-harms",
+       "Put it into water to soften it.": "thinks-water-suits-all-eggs"
+      },
+      "show": "On a farm film a chick has been pecking at its shell for ten hours."
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "thirty-two-or-two",
+   "can": "risk",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "a sea turtle",
+      "b": "an eagle",
+      "d": "crabs; gulls; big fish; not enough food; a storm"
+     },
+     {
+      "a": "a frog",
+      "b": "a swan",
+      "d": "the pond gets low; newts; water beetles; ducks; a cold spring"
+     },
+     {
+      "a": "a cod",
+      "b": "a penguin",
+      "d": "little fish; jellyfish; big fish; not enough food; seals"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "left: 32 small circles for the eggs of {a} | right: two circles for the eggs of {b} | real numbers are often much larger; these are made small so that you can count them",
+   "ask": "say: left, nobody looks after them. five dangers come: {d}. at each one cross out half of those that are left | right: the parents feed and guard them. only one danger gets through: cross out half | ask first: which side will have more left? | answer: left 32, 16, 8, 4, 2, 1; right 2, 1: one on each side | ask: what did each parent spend its strength on? | ask: what would happen to the ones on the left if they laid only two? and could the ones on the right feed 32?",
+   "watch": [
+    {
+     "see": "is surprised that both end with one",
+     "means": "may see that a big number of eggs does not mean many grown animals",
+     "next": "ask: what if one more danger came on the left?"
+    },
+    {
+     "see": "calls the turtle a bad mother",
+     "means": "thinks of people",
+     "next": "say: she cannot do otherwise; laying many is her way"
+    },
+    {
+     "see": "feels sorry for the young ones",
+     "means": "a kind thought",
+     "next": "say: yes; and many other animals live on them"
+    },
+    {
+     "see": "finds that half of 1 cannot be done",
+     "means": "right",
+     "next": "say: then toss for it, or say: about one"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "nest-on-a-screen",
+   "can": "watch",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "look": "who sits on the eggs, and for how long",
+      "q": "what would happen to the eggs if nobody came back?",
+      "eg": "they get cold, and the chicks inside stop growing"
+     },
+     {
+      "look": "what is brought to the nest, and how often",
+      "q": "how many times would that be in a whole day?",
+      "eg": "count for half an hour, then work it out"
+     },
+     {
+      "look": "what the chicks can do already, and what not yet",
+      "q": "which bird is quicker: a duckling or a robin chick?",
+      "eg": "a duckling walks on its first day; a robin chick is bare and blind and stays about two weeks in the nest"
+     }
+    ]
+   },
+   "materials": "a nest camera or a film from a zoo, a university or a nature group, found by a grown-up | paper and pencil | a clock",
+   "setup": "the grown-up opens the page and stays | outside the nesting season use a recorded film",
+   "ask": "say: for ten minutes you are the scientist. write the time and what you see. look above all for {look} | say what you saw, not what you think it felt | then ask: {q} | {eg} | ask: how would you find out more tomorrow? | ask: why is a camera better than going there ourselves?",
+   "watch": [
+    {
+     "see": "writes what it sees and the time",
+     "means": "does it as scientists do",
+     "next": "ask: what would you count next time?"
+    },
+    {
+     "see": "writes: she is sad, she loves them",
+     "means": "natural, but nobody can see that",
+     "next": "ask: what did you see that made you think so?"
+    },
+    {
+     "see": "gets bored since nothing happens",
+     "means": "sitting still is what birds do most",
+     "next": "say: write down how long nothing happened; that is a result too"
+    },
+    {
+     "see": "sees a chick die or be taken",
+     "means": "can happen on a live camera",
+     "next": "switch off, talk about it, and use a recorded film next time"
+    }
+   ],
+   "safety": "no real nests: stay away from them | live chicks and raw eggs can carry Salmonella, also when they look clean: this card uses none; after any other contact wash with soap and water with a grown-up"
+  }
+ ],
+ "left_out": {
+  "raw eggs, chicks and incubators": "Salmonella; see the lesson for the rules",
+  "small copy or new shape": "covered by animal-life-cycles",
+  "caterpillar and tadpole changes": "covered by metamorphosis"
+ },
+ "sources": [
+  "https://www.cdc.gov/healthy-pets/about/backyard-poultry.html",
+  "https://www.allaboutbirds.org/guide/Bald_eagle/lifehistory (summary only)",
+  "https://oliveridleyproject.org/ufaqs/how-many-eggs-does-a-sea-turtle-lay (summary only)",
+  "https://en.wikipedia.org/wiki/Common_cuckoo",
+  "https://en.wikipedia.org/wiki/Emperor_penguin",
+  "https://en.wikipedia.org/wiki/Sea_turtle"
+ ]
+}

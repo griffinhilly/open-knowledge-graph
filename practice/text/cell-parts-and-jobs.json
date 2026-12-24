@@ -1,0 +1,169 @@
+{
+ "title": "Cell parts and their jobs",
+ "intro": "Your child is learning that a cell has parts with different jobs, and that no part keeps the cell alive alone. A factory is a helpful picture of a cell, but nobody in a cell thinks, plans or rests.",
+ "errors": {
+  "does-not-know-it-yet": {
+   "means": "Your child may not know this one yet, or may have tapped too fast.",
+   "next": "Read the clue again and look the word up in the lesson together."
+  },
+  "does-not-see-the-likeness": {
+   "means": "Your child may not see how busy one cell is.",
+   "next": "Ask, \"What would happen to a cell that never did this?\""
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may be mixing up two names that belong together.",
+   "next": "Say both names and what is different about them. Then play again."
+  },
+  "mixes-up-the-jobs": {
+   "means": "Your child may know the names, but not yet the jobs.",
+   "next": "Name the job of each answer, one by one."
+  },
+  "takes-the-picture-too-far": {
+   "means": "Your child may forget that the factory is only a picture.",
+   "next": "Ask, \"Is this in a real cell, or only in the factory?\""
+  },
+  "thinks-each-part-works-alone": {
+   "means": "Your child may see the parts as separate.",
+   "next": "Ask, \"What does this part hand on to the others?\""
+  },
+  "thinks-parts-think": {
+   "means": "Words such as control center and boss may lead your child to give a cell or a part thoughts and wishes.",
+   "next": "Ask, \"Does a cookbook think?\""
+  },
+  "thinks-plants-need-no-mitochondria": {
+   "means": "Your child may think that chloroplasts give all the energy.",
+   "next": "Ask, \"What does a leaf live on at night?\""
+  }
+ },
+ "tasks": {
+  "part-and-job": {
+   "title": "Part and job",
+   "about": "This checks whether your child can link each part of a cell with its job."
+  },
+  "one-part-stops": {
+   "title": "One part stops",
+   "about": "This checks whether your child can work out what goes wrong when one part stops."
+  },
+  "cell-or-only-factory": {
+   "title": "Cell or only factory?",
+   "about": "This checks whether your child can tell what is true of a real cell and what belongs only to the factory picture."
+  },
+  "you-are-the-membrane": {
+   "title": "You are the membrane",
+   "materials": "A pencil and eight slips of paper with one word each: water, sugar, oxygen, carbon dioxide, minerals, DNA, germ, light.",
+   "setup": "Your child is the membrane of {cell} and sits at a table. Left is outside, right is inside. Lay all the slips in the middle.",
+   "say": "Say, \"You decide for each slip: in, out or stop? Tell me why.\" Answer: {yes}. {no}. Light does not pass through a gate. It shines through, and only a green cell can use it. Some slips do not matter for this cell. Then ask, \"{q}\" Answer: {a}. At the end ask, \"Does a real membrane think about it, as you did?\" No: some things fit through and some do not.",
+   "watch": [
+    {
+     "see": "Lets DNA out.",
+     "means": "Your child may not yet connect DNA with the instructions.",
+     "next": "Ask, \"What could the cell still build without its instructions?\""
+    },
+    {
+     "see": "Keeps carbon dioxide in.",
+     "means": "Your child may not know that it is waste for most cells.",
+     "next": "Say, \"It comes from using sugar. In most cells it has to go.\""
+    },
+    {
+     "see": "Lets every slip in.",
+     "means": "Your child may see a gate as an open door.",
+     "next": "Ask, \"What if a germ came in with the crowd?\""
+    },
+    {
+     "see": "Says a germ can sometimes get in.",
+     "means": "That is right, since some viruses and bacteria do.",
+     "next": "Say, \"True, that is how some of them make us ill. Other cells then hunt them.\""
+    }
+   ],
+   "safety": "Small slips and pencils are a choking risk for a child under 3 or one who mouths things. Keep them away.",
+   "values": {
+    "sugar in, oxygen in, water in or out, carbon dioxide out": "sugar in, oxygen in, water in or out and carbon dioxide out",
+    "DNA stays in; a germ stays out": "DNA stays in, and a germ stays out",
+    "you are running fast now. what must come in quicker?": "You are running fast now. What must come in quicker?",
+    "sugar and oxygen; more carbon dioxide goes out": "sugar and oxygen, and more carbon dioxide goes out",
+    "water in, carbon dioxide in, oxygen out, sugar out to the rest of the plant": "water in, carbon dioxide in, oxygen out and sugar out to the rest of the plant",
+    "now it is night. what changes?": "Now it is night. What changes?",
+    "no light, so no sugar is made; the cell uses oxygen and sugar, and carbon dioxide goes out": "there is no light, so no sugar is made, and the cell uses oxygen and sugar while carbon dioxide goes out",
+    "water in, minerals in, sugar in from the leaves, oxygen in, carbon dioxide out": "water in, minerals in, sugar in from the leaves, oxygen in and carbon dioxide out",
+    "the soil is full of water, with no air in it. what is missing?": "The soil is full of water, with no air in it. What is missing?",
+    "oxygen; the root cells cannot free energy, and the roots rot": "oxygen, so the root cells cannot free energy and the roots rot"
+   }
+  },
+  "your-own-picture": {
+   "title": "Your own picture",
+   "materials": "Paper and a pencil.",
+   "setup": "Write down four parts: membrane, nucleus, mitochondria, cytoplasm.",
+   "say": "Say, \"Some people say a cell is like a factory. Let us try {pic}. What would be the membrane? The nucleus? The mitochondria? The cytoplasm?\" One way: {fit}. Other answers are fine if the job is the same. Then ask, \"Where does this picture break down? What does a cell do that it cannot, or the other way round?\" For example, {brk}. Ask, \"Now can you find a picture of your own? Which part is hardest to match?\"",
+   "watch": [
+    {
+     "see": "Matches by the job.",
+     "means": "Your child may know what the parts do.",
+     "next": "Ask, \"In a plant cell, what would be the wall, and the chloroplasts?\""
+    },
+    {
+     "see": "Matches by the shape, such as round like a ball.",
+     "means": "Your child may know the drawing better than the jobs.",
+     "next": "Ask, \"What does that part do all day?\""
+    },
+    {
+     "see": "Finds no point where it breaks down.",
+     "means": "Your child may be taking the picture for the real thing.",
+     "next": "Ask, \"Can your picture split in two, and both halves go on?\""
+    },
+    {
+     "see": "Finds a better match than the one given here.",
+     "means": "This happens often.",
+     "next": "Say, \"Yours fits better. Tell me why.\""
+    }
+   ],
+   "values": {
+    "walls and doors: membrane; the office with all the papers: nucleus; the heating room: mitochondria; the halls: cytoplasm": "the walls and doors are the membrane, the office with all the papers is the nucleus, the heating room is the mitochondria and the halls are the cytoplasm",
+    "the principal thinks, a nucleus does not; pupils go home, cell parts stay": "the principal thinks and a nucleus does not, and pupils go home while cell parts stay",
+    "the door: membrane; the cookbook: nucleus; the stove: mitochondria; the space where it all happens: cytoplasm": "the door is the membrane, the cookbook is the nucleus, the stove is the mitochondria and the space where it all happens is the cytoplasm",
+    "a cook reads the book, but in a cell nobody reads; a stove can be switched off for the night": "a cook reads the book, but in a cell nobody reads, and a stove can be switched off for the night",
+    "the hull: membrane; the charts and plans: nucleus; the engine: mitochondria; the inside of the ship: cytoplasm": "the hull is the membrane, the charts and plans are the nucleus, the engine is the mitochondria and the inside of the ship is the cytoplasm",
+    "a captain decides, a cell does not; a ship cannot split into two ships": "a captain decides and a cell does not, and a ship cannot split into two ships"
+   }
+  }
+ },
+ "lines": {
+  "cell-part": "Which part of a cell has this job? Tap one. Then tap the check mark.",
+  "cell-part.flip": "What is the job of this part? Tap one. Then tap the check mark.",
+  "cell-part.why": "Each part has its own job, and the cell needs them all.",
+  "part-stops.poison": "What does the cell run short of first? Tap one. Then tap the check mark.",
+  "part-stops.poison.why": "Without mitochondria hardly any energy is freed from sugar, and soon nothing in the cell can work.",
+  "part-stops.red-cell": "What can it not do anymore? Tap one. Then tap the check mark.",
+  "part-stops.red-cell.why": "The instructions are gone, so worn parts are not replaced. It still carries oxygen.",
+  "part-stops.hole": "What happens? Tap one. Then tap the check mark.",
+  "part-stops.hole.why": "The membrane keeps the inside in. Without it no part can do its job for long.",
+  "part-stops.night": "Which of its parts still frees energy? Tap one. Then tap the check mark.",
+  "part-stops.night.why": "Mitochondria work day and night, on sugar that was made by day.",
+  "part-stops.root": "Where does its sugar come from? Tap one. Then tap the check mark.",
+  "part-stops.root.why": "Leaf cells make more sugar than they use. It travels down to the roots.",
+  "part-stops.brain": "What is wrong with that? Tap one. Then tap the check mark.",
+  "part-stops.brain.why": "The nucleus keeps instructions, like a cookbook. It has no thoughts.",
+  "part-stops.two-cells": "Which one is likely to be from a heart muscle? Tap one. Then tap the check mark.",
+  "part-stops.two-cells.why": "A heart never stops beating, so its cells need much energy.",
+  "part-stops.crossed-out": "What would you tell the child? Tap one. Then tap the check mark.",
+  "part-stops.crossed-out.why": "Plant cells need both. Chloroplasts make the sugar, and mitochondria free its energy.",
+  "part-stops.holes": "What then decides what gets into the cell? Tap one. Then tap the check mark.",
+  "part-stops.holes.why": "The wall gives strength. The membrane lets some things through and stops others.",
+  "cell-factory": "A cell is a bit like a factory. Is this true of a real cell too, or only of a factory? Tap one. Then tap the check mark.",
+  "cell-factory.cell": "A real cell does this as well, with no one in charge.",
+  "cell-factory.only": "Here the picture breaks down. A cell has no people, no thoughts and no tools of metal.",
+  "cell-part.w1": "The nucleus keeps the DNA, the instructions of the cell.",
+  "cell-part.w2": "The instructions are the DNA, and most of it is in the nucleus.",
+  "cell-part.w3": "The membrane is the thin, soft skin of the cell. It lets some things through and stops others.",
+  "cell-part.w4": "Every cell has a membrane. Only some also have a stiff wall outside it.",
+  "cell-part.w5": "The cytoplasm is the watery jelly with everything that floats in it.",
+  "cell-part.w6": "The other parts lie in the cytoplasm, and much of the cell's work is done there.",
+  "cell-part.w7": "Mitochondria use sugar and oxygen to free energy. Chloroplasts make sugar.",
+  "cell-part.w8": "Pulling takes much energy, so muscle cells have very many mitochondria.",
+  "cell-part.w9": "Chloroplasts catch light and make sugar. Mitochondria use the sugar.",
+  "cell-part.w10": "The green stuff is called chlorophyll, and it is in the chloroplasts.",
+  "cell-part.w11": "The wall is outside the membrane, and it is stiff.",
+  "cell-part.w12": "Water presses from inside, and the stiff wall holds against it.",
+  "cell-part.w13": "The vacuole is a sac of water with sugar and other things in it.",
+  "cell-part.w14": "A full vacuole presses against the wall. When it shrinks, the leaf goes limp."
+ }
+}

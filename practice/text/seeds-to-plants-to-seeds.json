@@ -1,0 +1,160 @@
+{
+ "title": "From seed to plant to seed",
+ "intro": "Your child is learning that plants and seeds follow each other round after round. A seed grows into the same kind of plant, but not into a copy.",
+ "errors": {
+  "ends-with-the-old-plant": {
+   "means": "Your child may be thinking of one plant only.",
+   "next": "Ask, \"What lies in the ground now?\""
+  },
+  "mixes-up-the-generations": {
+   "means": "Your child may lose the thread over three rounds.",
+   "next": "Draw it with arrows from the old plant to its seeds."
+  },
+  "mixes-up-the-kinds": {
+   "means": "Your child may think that the soil or the neighbor decides what grows.",
+   "next": "Ask, \"What would grow from a pumpkin seed on an apple farm?\""
+  },
+  "starts-at-the-end": {
+   "means": "Your child may have read the question the other way round.",
+   "next": "Ask, \"Which one is at the very start?\""
+  },
+  "swaps-two-steps": {
+   "means": "Your child may know the start and the end but not the middle.",
+   "next": "Ask, \"Could this step happen if that one had not happened yet?\""
+  },
+  "takes-a-seed-for-a-piece": {
+   "means": "Your child may not see that a grain, a nut or a pea is a seed.",
+   "next": "Ask, \"Is there a tiny plant inside?\""
+  },
+  "thinks-a-dry-seed-is-dead": {
+   "means": "Your child may think so because a dry seed does not move, eat or grow.",
+   "next": "Ask, \"What happens when it gets water?\""
+  },
+  "thinks-any-part-can-grow": {
+   "means": "Your child may not think of the tiny plant in the grain.",
+   "next": "Ask, \"Is the tiny plant still whole and alive?\""
+  },
+  "thinks-every-plant-needs-a-seed": {
+   "means": "Your child may think that plants have no other way.",
+   "next": "Ask, \"What did the gardener put into the ground?\""
+  },
+  "thinks-seeds-make-copies": {
+   "means": "Your child may think that one plant makes the seed alone.",
+   "next": "Ask, \"Where did the pollen come from?\""
+  }
+ },
+ "tasks": {
+  "from-a-seed-or-from-a-piece": {
+   "title": "From a seed or a piece?",
+   "about": "This checks whether your child can tell a plant that came from a seed from a plant that came from a piece."
+  },
+  "two-rounds": {
+   "title": "Two rounds",
+   "about": "This checks whether your child can put two rounds of one kind of plant in order."
+  },
+  "what-is-passed-on": {
+   "title": "What is passed on?",
+   "about": "This checks whether your child can explain what is passed on and what is not."
+  },
+  "save-some-for-next-year": {
+   "title": "Save some for next year",
+   "materials": "You need {f}, a spoon, a plate, a paper envelope and a pencil.",
+   "setup": "Cut it open on a board yourself. Your child does the rest, at the table.",
+   "say": "Ask, \"How many seeds are in there? Guess, then count, or count a part and work it out.\" Tell your child to {prep}. Spread the seeds on the plate, not on top of each other, and let them dry for {dry}. Then they go into the envelope. Ask, \"What must stand on it, so that somebody else could use it next year?\" The kind, the date and where it is from. Keep it dry and cool. When to sow: {when}. Ask, \"How many plants do you expect? What will their fruits be like?\" Possible: {exp}. Ask, \"And how many seeds would there be after that round?\"",
+   "watch": [
+    {
+     "see": "Says the new fruits will be just the same.",
+     "means": "Your child may forget the second parent.",
+     "next": "Ask, \"Who brought the pollen to the flower?\""
+    },
+    {
+     "see": "Writes only: seeds.",
+     "means": "Your child may not be thinking of the reader.",
+     "next": "Say, \"I find this next year and know nothing. What do I need to know?\""
+    },
+    {
+     "see": "Finds that nothing comes up in spring.",
+     "means": "This happens: the seeds were too old, not ripe or too wet, or the plant has no good seeds.",
+     "next": "Ask, \"How could we test five of them first?\" On a damp paper towel in a warm room."
+    },
+    {
+     "see": "Wants to sow at once.",
+     "means": "That is natural.",
+     "next": "Do it with some of them, in a pot by a window, and keep the others."
+    }
+   ],
+   "safety": "Only the grown-up uses the knife. Seeds, wet or dry, are a choking risk for a child under 3 or one who mouths things. A bean, seed or bead in the nose or ear: beans and seeds swell when damp. Do not poke or rinse. Get medical help at once. No eating of these seeds. Leave out any food your child is allergic to. A grown-up throws away seeds with mold. Rinse and empty the bowl at once. Wash hands before and after. Use no soil from beside old painted walls or busy roads (lead), or from places cats and dogs use. Wash hands after.",
+   "values": {
+    "rinse the seeds in a bowl until no flesh sticks to them": "rinse the seeds in a bowl until no flesh sticks to them",
+    "squeeze the seeds into a sieve and rinse and rub them under cold water until they are not slippery": "squeeze the seeds into a sieve, then rinse and rub them under cold water until they are not slippery",
+    "tap the seeds off with a spoon; they need no rinsing": "tap the seeds off with a spoon (they need no rinsing)",
+    "a tomato plant; from a mixed (F1) kind the fruits can differ from the one you ate": "a tomato plant, and from a mixed (F1) kind the fruits can differ from the one you ate",
+    "a pepper plant; the fruits can differ from the one you ate": "a pepper plant, with fruits that can differ from the one you ate",
+    "a melon plant; the fruits can differ from the one you ate, since bees carry pollen from melon to melon": "a melon plant, with fruits that can differ from the one you ate, since bees carry pollen from melon to melon"
+   }
+  },
+  "family-tree-of-a-plant": {
+   "title": "Family tree of a plant",
+   "materials": "A large sheet of paper and a pencil.",
+   "setup": "At the top draw {who}. This is generation one.",
+   "say": "Say, \"Of all its seeds, this many grow up: {n}. Each of those does the same. Draw four generations.\" Ask, \"How many plants are in each?\" Answer: {num}. Ask, \"Who is the grandparent of the last ones?\" Generation two. Say, \"It lives for {life}.\" Ask, \"Which generations could be alive at the same time?\" Answer: {alive}. Ask, \"Where on your drawing was the seed? What was it doing?\" Ask, \"What would happen to the drawing if in one year nobody made seeds?\"",
+   "watch": [
+    {
+     "see": "Multiplies instead of drawing all of them.",
+     "means": "Your child is working it out like a scientist.",
+     "next": "Ask, \"How many in the tenth generation?\" Use a calculator."
+    },
+    {
+     "see": "Draws the old plant again in the next row.",
+     "means": "Your child may think that the same plant starts again.",
+     "next": "Ask, \"Is this the old one, or its young?\""
+    },
+    {
+     "see": "Says no plant could have so many.",
+     "means": "That is right, since in a real field most do not grow up.",
+     "next": "Ask, \"What stops them?\""
+    },
+    {
+     "see": "Asks about their own family.",
+     "means": "That is natural.",
+     "next": "Answer shortly and kindly. This card stays with plants."
+    }
+   ],
+   "values": {
+    "fifty years or more, with fruit from about its sixth year on": "fifty years or more, with fruit from about its sixth year on",
+    "only the youngest: each plant dies in the fall": "only the youngest, since each plant dies in the fall",
+    "all four generations can stand there at the same time": "all four generations can stand there at the same time",
+    "only the youngest: each plant dies when its peas are ripe": "only the youngest, since each plant dies when its peas are ripe"
+   }
+  }
+ },
+ "lines": {
+  "seed-or-piece": "Did this new plant come from a seed, or from a piece of an old plant? Tap one. Then tap the check mark.",
+  "seed-or-piece.seed": "It began as a seed, with a tiny plant inside. Most seeds have two parents, so it can differ from both.",
+  "seed-or-piece.piece": "No seed was needed. A part of the old plant grew on, so it is a copy of the old one.",
+  "round-tomato": "Tomatoes, from one spring to the next. It starts with a seed from an old packet. Put these in order. Tap them in order. Then tap the check mark.",
+  "round-tomato.why": "The seeds of this year are the start of next year's plants.",
+  "round-oak": "An oak, from acorn to acorn. Put these in order. Tap them in order. Then tap the check mark.",
+  "round-oak.why": "An oak needs many years before it has acorns of its own.",
+  "round-wheat": "Wheat, from field to field. It starts with last year's grain. Put these in order. Tap them in order. Then tap the check mark.",
+  "round-wheat.why": "A farmer must keep some grain back, or there is nothing to sow.",
+  "seed-why.apple": "What are they like? Tap one. Then tap the check mark.",
+  "seed-why.apple.why": "The pollen came from another apple tree, so the seed has two parents. It is still an apple.",
+  "seed-why.orange": "What will grow? Tap one. Then tap the check mark.",
+  "seed-why.orange.why": "The instructions are in the seed, not in the ground or in the neighbors.",
+  "seed-why.flour": "Will wheat grow? Tap one. Then tap the check mark.",
+  "seed-why.flour.why": "Only a whole, living seed can sprout.",
+  "seed-why.palm": "What was the seed in all that time? Tap one. Then tap the check mark.",
+  "seed-why.palm.why": "Something dead cannot start to grow again. The dry seed was alive all along.",
+  "seed-why.frost": "Is that the end of pumpkins there? Tap one. Then tap the check mark.",
+  "seed-why.frost.why": "This plant is dead, but its seeds are alive.",
+  "seed-why.grandmother": "What is A to C? Tap one. Then tap the check mark.",
+  "seed-why.grandmother.why": "B is the parent of C, and A is the parent of B.",
+  "seed-why.banana": "How do farmers get new banana plants? Tap one. Then tap the check mark.",
+  "seed-why.banana.why": "The black dots are seeds that never ripened. Shoots grow beside the old stem, and each is a copy.",
+  "seed-why.poppies": "What happens after some years? Tap one. Then tap the check mark.",
+  "seed-why.poppies.why": "Some seeds wait in the ground for years, but with no new ones they run out.",
+  "seed-why.potato": "What should go into the ground? Tap one. Then tap the check mark.",
+  "seed-why.potato.why": "Pieces grow into copies. Seeds have two parents and differ."
+ }
+}

@@ -1,0 +1,507 @@
+{
+ "topic": "contour-drawing-outline-and-edge",
+ "understand": {
+  "outline": "an outline shows where a thing stops; many things share one outline: a circle can be a ball, a plate or a hole",
+  "across": "a line that runs across the thing (a cross-contour), like a stripe on a sock, shows how it curves",
+  "weight": "a line can be thick, thin, or stop for a bit; that can show where a thing lies in front, where it is in the dark or where it is hard to see",
+  "codes": "what thick and thin mean is not fixed; it must be clear in this one drawing"
+ },
+ "can": {
+  "which": {
+   "claim": "recognize",
+   "does": "tells a line around a thing from a line across it"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "says what an outline cannot tell"
+  },
+  "many": {
+   "claim": "transfer",
+   "does": "turns one outline into several things"
+  },
+  "across": {
+   "claim": "produce",
+   "does": "shows a round thing with lines across it only"
+  },
+  "weight": {
+   "claim": "produce",
+   "does": "uses thick, thin and broken lines for a purpose"
+  }
+ },
+ "errors": {
+  "takes-across-for-around": {
+   "looks": "calls a line across the thing its outline",
+   "suggests": "may call every line an outline",
+   "next": "ask: does the thing stop at this line?"
+  },
+  "takes-around-for-across": {
+   "looks": "calls the edge a line across",
+   "suggests": "may not ask where the thing stops",
+   "next": "follow the line with a finger: what is on its other side?"
+  },
+  "outline-tells-all": {
+   "looks": "thinks that the outline is enough to know the thing",
+   "suggests": "knows already what it is meant to be",
+   "next": "draw one circle: name three things it could be"
+  },
+  "straight-on-round": {
+   "looks": "draws a stripe on a round thing straight",
+   "suggests": "knows that the stripe itself is straight",
+   "next": "wrap a strip of paper around a cup and look from a little above"
+  },
+  "line-means-one-thing": {
+   "looks": "takes one rule for thick and thin",
+   "suggests": "may have learned one rule",
+   "next": "ask: what does it do in this drawing?"
+  }
+ },
+ "lines": {
+  "line": "you draw this line. is it the edge of the thing, or does it run across the thing?",
+  "line.around": "the thing stops at this line; on the other side something else begins",
+  "line.across": "the thing goes on at both sides of this line; the line runs over it",
+  "tell.circle": "what do you know about the thing?",
+  "tell.circle.why": "a ball, a plate, a coin and a hole can all have this outline | other lines must tell the rest",
+  "tell.ball": "how do you draw the stripe?",
+  "tell.ball.why": "the stripe goes round the ball, so it bends on the paper | a straight one makes the ball look flat",
+  "tell.box": "what does the strip do at the corner?",
+  "tell.box.why": "each side of the box is flat, so the strip is straight there | at the corner it changes direction all at once",
+  "tell.same": "what would help you to tell?",
+  "tell.same.why": "all three share this outline | strings, a rim or a shine inside show which one it is",
+  "tell.snow": "what may you do with the line there?",
+  "tell.snow.why": "where the eye loses the edge, the line may stop. The part you do draw is enough to see the rabbit.",
+  "tell.front": "what could you try?",
+  "tell.front.why": "a difference helps the eye, the same change on both does not | thick in front is common, but not a law",
+  "tell.sleeve": "how does the arm look?",
+  "tell.sleeve.why": "stripes that bend show the round arm | straight ones tell the eye that it is flat",
+  "tell.thick": "which comic is right?",
+  "tell.thick.why": "an artist may choose what thick means | it only has to stay the same in one drawing",
+  "tell.hill": "what do the bent rows show?",
+  "tell.hill.why": "the rows lie on the ground and go up and down with it | they are lines across the hill"
+ },
+ "tasks": [
+  {
+   "id": "around-it-or-across-it",
+   "can": "which",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "ask": "line",
+    "groups": {
+     "around": "Its edge: the thing stops here",
+     "across": "Across it: over its surface"
+    },
+    "items": [
+     {
+      "t": "Where a pear stops and the wall begins",
+      "g": "around",
+      "e": {
+       "across": "takes-around-for-across"
+      }
+     },
+     {
+      "t": "The top of a mountain against the sky",
+      "g": "around",
+      "e": {
+       "across": "takes-around-for-across"
+      }
+     },
+     {
+      "t": "The border of a leaf on a white sheet",
+      "g": "around",
+      "e": {
+       "across": "takes-around-for-across"
+      }
+     },
+     {
+      "t": "A shadow puppet, all along its rim",
+      "g": "around",
+      "e": {
+       "across": "takes-around-for-across"
+      }
+     },
+     {
+      "t": "Where a cat’s back meets the carpet behind it",
+      "g": "around",
+      "e": {
+       "across": "takes-around-for-across"
+      }
+     },
+     {
+      "t": "The left side of a bottle, against the curtain behind it",
+      "g": "around",
+      "e": {
+       "across": "takes-around-for-across"
+      }
+     },
+     {
+      "t": "Where a gingerbread man stops and the tray begins",
+      "g": "around",
+      "e": {
+       "across": "takes-around-for-across"
+      }
+     },
+     {
+      "t": "The rim of a full moon",
+      "g": "around",
+      "e": {
+       "across": "takes-around-for-across"
+      }
+     },
+     {
+      "t": "A hand laid flat, traced with a pencil",
+      "g": "around",
+      "e": {
+       "across": "takes-around-for-across"
+      }
+     },
+     {
+      "t": "A roof against the clouds",
+      "g": "around",
+      "e": {
+       "across": "takes-around-for-across"
+      }
+     },
+     {
+      "t": "A stripe on a sock that is on a foot",
+      "g": "across",
+      "e": {
+       "around": "takes-across-for-around"
+      }
+     },
+     {
+      "t": "A rubber band around the middle of a tin",
+      "g": "across",
+      "e": {
+       "around": "takes-across-for-around"
+      }
+     },
+     {
+      "t": "The belt on a thick winter coat",
+      "g": "across",
+      "e": {
+       "around": "takes-across-for-around"
+      }
+     },
+     {
+      "t": "The hoop in the middle of a barrel",
+      "g": "across",
+      "e": {
+       "around": "takes-across-for-around"
+      }
+     },
+     {
+      "t": "A line of latitude on a globe",
+      "g": "across",
+      "e": {
+       "around": "takes-across-for-around"
+      }
+     },
+     {
+      "t": "A ribbon tied around the middle of a parcel",
+      "g": "across",
+      "e": {
+       "around": "takes-across-for-around"
+      }
+     },
+     {
+      "t": "The stripes on a bee’s belly",
+      "g": "across",
+      "e": {
+       "around": "takes-across-for-around"
+      }
+     },
+     {
+      "t": "A tape wound around the middle of a banana",
+      "g": "across",
+      "e": {
+       "around": "takes-across-for-around"
+      }
+     },
+     {
+      "t": "The seam on a tennis ball, in the middle of what you see",
+      "g": "across",
+      "e": {
+       "around": "takes-across-for-around"
+      }
+     },
+     {
+      "t": "The rings on an earthworm",
+      "g": "across",
+      "e": {
+       "around": "takes-across-for-around"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-this-line-tell",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "gen": "askAbout",
+   "params": {
+    "ask": "tell",
+    "items": [
+     {
+      "id": "circle",
+      "show": "Somebody has drawn one plain circle. Nothing else.",
+      "a": "Only its shape from here",
+      "no": {
+       "That it is a ball, because it is round": "outline-tells-all",
+       "That it is a plate": "outline-tells-all"
+      }
+     },
+     {
+      "id": "ball",
+      "show": "You have a circle. It should look like a ball, with one stripe around its middle, seen from a little above.",
+      "a": "As a curved line",
+      "no": {
+       "As a straight line from side to side": "straight-on-round",
+       "As two short straight lines": "straight-on-round"
+      }
+     },
+     {
+      "id": "box",
+      "show": "A strip of paper is wrapped around a square box. You look at the front and one side.",
+      "a": "It turns with the box",
+      "no": {
+       "It bends slowly, as on a cup": "straight-on-round",
+       "It stops there and begins again lower down": "takes-across-for-around"
+      }
+     },
+     {
+      "id": "same",
+      "show": "A black shadow has a round body and a long handle. It could be a pan, a mirror or a racket.",
+      "a": "The lines inside it",
+      "no": {
+       "A thicker line all around the outside": "outline-tells-all",
+       "Bigger paper": "outline-tells-all"
+      }
+     },
+     {
+      "id": "snow",
+      "show": "A white rabbit sits in the snow. On one side you cannot see where it stops.",
+      "a": "Leave a gap there, since the eye can fill in the rest",
+      "no": {
+       "Draw it extra thick, as lines must be closed": "line-means-one-thing",
+       "Draw a second line right beside it": "line-means-one-thing"
+      }
+     },
+     {
+      "id": "front",
+      "show": "Two apples have outlines that are the same thickness. It is hard to see which one lies in front.",
+      "a": "A thicker line on the front one",
+      "no": {
+       "A thicker line on both of the apples": "line-means-one-thing",
+       "Nothing, as the outlines tell enough": "outline-tells-all"
+      }
+     },
+     {
+      "id": "sleeve",
+      "show": "You draw an arm in a striped sleeve. The arm hangs down. All stripes are straight and level.",
+      "a": "Flat, like a board with lines painted on it",
+      "no": {
+       "Round, because an arm is round": "straight-on-round",
+       "Shorter than it is": "straight-on-round"
+      }
+     },
+     {
+      "id": "thick",
+      "show": "In one comic, thick lines mean near. In another one, thick lines mean shade.",
+      "a": "Both of them, as each one keeps its own rule",
+      "no": {
+       "The first, as thick always means near": "line-means-one-thing",
+       "Neither of them": "line-means-one-thing"
+      }
+     },
+     {
+      "id": "hill",
+      "show": "A field on a round hill has been plowed in rows. The rows run over the hill.",
+      "a": "How the ground curves",
+      "no": {
+       "Where the hill stops": "takes-across-for-around",
+       "Nothing, as only the edge shows a shape": "outline-tells-all"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-circle-five-things",
+   "can": "many",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "shape": "a circle",
+      "some": "a ball, a plate, a hole, a clock, a drum seen from above"
+     },
+     {
+      "shape": "a tall rectangle",
+      "some": "a door, a can, a book, a towel, a tower"
+     },
+     {
+      "shape": "an egg shape lying on its side",
+      "some": "an egg, a lake, a potato, a mirror, a loaf of bread"
+     }
+    ]
+   },
+   "materials": "paper | a pencil | a coin or a card to trace, if you like",
+   "setup": "your child draws {shape} five times, all alike",
+   "ask": "say: the outline stays as it is. add lines inside only, no writing, no color. make five different things | let your child find their own first; some ideas: {some} | show them to somebody who has not heard the task: what is each one? | ask: which one looks solid? which lines do that? | ask: which one looks flat although the outline is the same?",
+   "watch": [
+    {
+     "see": "bends lines to make one solid",
+     "means": "uses lines across the form",
+     "next": "ask: how would they bend if you looked from below?"
+    },
+    {
+     "see": "adds things around it, such as a leg or a stem",
+     "means": "that changes the outline",
+     "next": "say: clever; and now with lines inside only?"
+    },
+    {
+     "see": "somebody reads it as another thing",
+     "means": "the outline fits both",
+     "next": "ask: which one line would settle it?"
+    },
+    {
+     "see": "stops after two",
+     "means": "the well-known ones are used up",
+     "next": "turn the sheet: what could it be from above?"
+    }
+   ],
+   "safety": "pencils and pens: point down when walking about | small pieces: choking risk for a child under 3 or one who mouths things (coin)"
+  },
+  {
+   "id": "only-the-stripes",
+   "can": "across",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a banana",
+      "look": "the strips bend, and the last ones at the ends are short"
+     },
+     {
+      "thing": "a mug of plastic or another sturdy one",
+      "look": "the strips near the rim bend a little, those near the bottom more, if you look from above"
+     },
+     {
+      "thing": "a rolled-up towel, lying slantwise to you both",
+      "look": "all strips bend, and all the same way"
+     },
+     {
+      "thing": "a small box and a paper tube side by side",
+      "look": "on the box the strips stay straight and turn at the edge, on the tube they bend"
+     }
+    ]
+   },
+   "materials": "{thing} | paper tape or thin strips of paper with a bit of tape | paper, a pencil",
+   "setup": "your child puts five or six strips around it, about a finger apart; it lies a little below the eyes",
+   "ask": "say: draw only the strips you can see. no outline at all | start each strip at one side and end it at the other | look: {look} | then hide the thing and show the drawing to somebody: what is it? is it flat or round? | now draw the outline very lightly around the ends of the strips: did you need it? | ask: what did the strips tell that an outline does not?",
+   "watch": [
+    {
+     "see": "bends the strips",
+     "means": "draws what it sees",
+     "next": "ask: which one bends most? why?"
+    },
+    {
+     "see": "draws them straight",
+     "means": "knows that a strip of paper is straight",
+     "next": "hold a pencil level in front of one strip and compare"
+    },
+    {
+     "see": "bends them the other way round",
+     "means": "mixes view from above and from below",
+     "next": "lift the thing above the eyes: now which way?"
+    },
+    {
+     "see": "others cannot say what it is but call it round",
+     "means": "the strips did their job",
+     "next": "add one detail and ask again"
+    }
+   ],
+   "safety": "pencils and pens: point down when walking about | tape off after use, nobody eats a banana that had tape on it | small pieces: choking risk for a child under 3 or one who mouths things (bits of tape)"
+  },
+  {
+   "id": "thick-thin-gone",
+   "can": "weight",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "rule": "thick where one thing lies in front of another",
+      "test": "which thing is in front?"
+     },
+     {
+      "rule": "thick on the side away from the lamp, thin on the lit side",
+      "test": "where is the lamp?"
+     },
+     {
+      "rule": "a gap wherever you can hardly see the edge",
+      "test": "can you still tell what it is?"
+     }
+    ]
+   },
+   "materials": "two or three plain things close together, such as an apple, a cup and a box | a flashlight or a cool LED lamp at one side | paper, a soft pencil",
+   "setup": "one covers a part of another",
+   "ask": "first drawing: all lines the same, as if made of wire | second drawing, same view, with one rule: {rule} | press more or go over it twice for thick; lift the pencil for thin | show both to somebody and ask of the second: {test} | could they tell? if not, make the difference bigger | then your child invents a rule of their own and somebody guesses it",
+   "watch": [
+    {
+     "see": "the difference is easy to see from three steps away",
+     "means": "is brave with thick and thin",
+     "next": "ask: where is your thickest place? why there?"
+    },
+    {
+     "see": "thick and thin are mixed without the rule",
+     "means": "the hand forgets it",
+     "next": "mark three places first where it must be thick"
+    },
+    {
+     "see": "the viewer reads another rule",
+     "means": "thick can mean several things",
+     "next": "say: both readings make sense; how could you make yours clearer?"
+    },
+    {
+     "see": "likes the wire drawing better",
+     "means": "an even line is a style of its own",
+     "next": "ask: what does it do better?"
+    }
+   ],
+   "safety": "a flashlight or a cool LED lamp, never into eyes; cord where nobody trips; no candles | clear the floor in a dim room | pencils and pens: point down when walking about"
+  }
+ ],
+ "left_out": {
+  "edges inside a thing; drawing without a look at the paper": "contour-drawing",
+  "thick and thin for a feeling": "line-weight-direction-and-continuity",
+  "hatching that follows the form": "hatching-and-cross-hatching"
+ },
+ "sources": [
+  "https://www1.udel.edu/artfoundations/drawing/crosscontour.html",
+  "https://app.fiveable.me/drawing-foundations/unit-4/contour-line/study-guide/2xLYUl4WOp7NxWQN (summary only)"
+ ]
+}

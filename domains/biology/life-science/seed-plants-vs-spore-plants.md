@@ -23,10 +23,18 @@ status: validated
 # Seed Plants vs. Spore Plants
 
 ## Core Idea
-Plants reproduce in two fundamentally different ways: through seeds or through spores. Seed plants (gymnosperms and angiosperms) produce seeds — structures that contain an embryo, a food supply, and a protective coat. Spore plants (mosses and ferns) produce spores — tiny, single-celled reproductive units with no embryo or food supply. Seeds give plants a major survival advantage: the embryo is protected and nourished until conditions are right for growth. Spore plants evolved first and dominated ancient forests, but seed plants now dominate most land ecosystems.
+Plants reproduce in two fundamentally different ways: through seeds or through spores. Seed plants (gymnosperms and angiosperms) produce seeds — structures that contain an embryo, a food supply, and a protective coat. Spore plants (mosses, ferns and a few others, such as horsetails) make spores — tiny, single-celled reproductive units with no embryo or food supply. Seeds give plants a major survival advantage: the embryo is protected and nourished until conditions are right for growth. Spore plants came first, and long ago whole forests were made of them. Today most land plants are seed plants, but thousands of kinds of ferns and mosses do well.
 
 ## How It's Best Learned
-Compare a seed and a spore side by side (or use diagrams showing their internal structure). A seed has three key parts visible at this level: the embryo (baby plant), stored food (endosperm or cotyledons), and seed coat (protective outer layer). A spore is a single cell with a tough outer wall — no embryo, no food supply. Discuss why seeds are an advantage: they can survive droughts, travel long distances, and give the new plant a head start. Show fern spores (tiny brown dots on the underside of fronds) and contrast with familiar seeds (bean, sunflower, pine nut).
+1. Draw both, large: a seed with a tiny plant, food and a coat, and a spore as one single cell with a tough wall.
+2. A spore is far too small to see. A heap of them looks like dust.
+3. Sort sentences such as "has food with it", "is one cell" and "can be carried by the wind". Is each one true only of a seed, only of a spore, or of both?
+4. Play few or many on paper, with three seeds that have many good spots or thirty spores that have few. Which would you choose in a dry year, and in a wet one?
+5. Look at a fern in a shop or a garden with a grown-up. Are there brown dots in a pattern under a leaf? Look, do not rub them.
+
+Only plants you know are safe. No climbing plants on trunks (poison ivy, dead ones too). No berries or mushrooms. Nothing in the mouth. Wash hands after. Seeds are a choking risk for a child under 3 or one who mouths things.
+
+Stuck? Ask: is there a tiny plant inside already?
 
 ## Common Misconceptions
 - Thinking spores are seeds — they are fundamentally different; a spore is a single cell, while a seed is a multicellular structure with an embryo.
@@ -36,11 +44,11 @@ Compare a seed and a spore side by side (or use diagrams showing their internal 
 ## Questions
 
 ```yaml
-- question: "What advantage do seeds have over spores for plant reproduction?"
+- question: "A bean comes up from under the soil in the dark. A fern spore could not do that. What does the bean have that a spore has not?"
   type: multiple-choice
-  options: ["Spores are larger and easier to spread", "Seeds contain an embryo and food supply protected by a seed coat, giving the new plant a head start", "Seeds are lighter than spores and travel farther", "Spores require more water to develop than seeds"]
+  options: ["A hard outside to keep out the rain and the cold", "A store of food to live on while it grows", "Wings for a long flight on the wind", "A wish to see the light"]
   answer: 1
-  explanation: "A seed contains a baby plant (embryo) with a built-in food supply, all wrapped in a protective coat. This means the new plant has nutrients available to begin growing even before its roots can absorb water and minerals. A spore is just a single cell with no food supply — it must land in exactly the right conditions to develop. Seeds can also survive harsh conditions (drought, cold) that spores cannot."
+  explanation: "A seed holds a tiny plant and food for its first days. A spore is one single cell with next to no food, so it must land in just the right spot."
 
 - question: "Ferns and mosses are extinct because they could not compete with seed plants."
   type: true-false
@@ -49,16 +57,26 @@ Compare a seed and a spore side by side (or use diagrams showing their internal 
 
 - question: "Explain why spore plants are more dependent on moist environments than seed plants."
   type: short-answer
-  answer: "Spore plants need moisture for two reasons: their spores are more vulnerable to drying out than seeds (they lack a protective coat and food supply), and their reproductive process requires water for the sperm cells to swim to the egg cells. Seed plants do not need water for fertilization because pollen carries the sperm to the egg through wind or animal transport."
+  answer: "Spore plants need moisture for two reasons: the small green flake that grows from a spore is thin and dries out easily, and the sperm cells must swim to the egg cell through a film of water. Seed plants do not need water for fertilization because pollen carries the sperm to the egg through wind or animal transport."
   explanation: "This water requirement explains the ecological distribution of spore plants — they dominate in moist, humid habitats and are rare in deserts. The evolution of pollen and seeds freed plants from dependence on water for reproduction, allowing them to colonize drier environments."
 ```
 
 ## Explainer
 
-If you walk through a forest, you will see two very different reproductive strategies at work. The towering oaks and pines produce seeds — little survival packages that contain a baby plant, a food supply, and a protective shell. The ferns and mosses on the forest floor produce spores — microscopic single cells released into the air by the millions. Both strategies have allowed plants to reproduce and spread, but they work in fundamentally different ways and have very different strengths.
+Plants have two ways to send out new ones: **seeds** and **spores**.
 
-A spore is as simple as a reproductive unit can be: one cell with a tough outer coating. Ferns produce spores in structures called sori — the small brown clusters you can find on the underside of fern fronds. When the spores are mature, they are released into the wind. If a spore lands somewhere warm and moist, it can develop into a tiny, heart-shaped structure called a prothallus, which produces sperm and egg cells. The sperm must swim through a film of water to reach the egg — which is why ferns and mosses are most common in moist environments. The fertilized egg grows into a new fern plant.
+A seed is like a packed lunch. It holds a tiny plant of many cells, food for its first days, and a coat. Beans, acorns, wheat and pine seeds are all seeds. Before a seed can form, pollen must arrive. Flowering plants have their seeds inside a fruit, and conifers have them on the scales of cones.
 
-A seed is far more complex. It contains a multicellular embryo — a tiny plant that has already begun developing — surrounded by a food supply (which gives the young plant energy to start growing) and encased in a protective seed coat. This combination makes seeds remarkably durable. Some seeds can survive freezing winters, years of drought, or passage through an animal's digestive system. When conditions become favorable — adequate water, warmth, and oxygen — the seed germinates: the embryo breaks through the coat and begins growing, using the stored food to fuel its first days of life before photosynthesis kicks in.
+A spore is one single cell with a tough wall. It has no tiny plant and next to no food. It is so small that a heap of spores looks like dust. One fern leaf can let go millions.
 
-The evolution of seeds was a game-changer in plant history. Spore plants dominated the Earth for hundreds of millions of years, and some ancient spore-producing trees grew over 100 feet tall. But when seed plants evolved, their reproductive advantage allowed them to colonize drier, more seasonal environments that spore plants could not handle. Seed plants did not need water for fertilization (pollen replaced swimming sperm), and their embryos came pre-packaged with food and protection. Today, seed plants — both gymnosperms (conifers, which produce seeds in cones) and angiosperms (flowering plants, which produce seeds inside fruits) — dominate nearly every land ecosystem on Earth. Ferns and mosses persist in their moist niches, but the planet belongs to seeds.
+The brown dots under a fern leaf are heaps of spore cases. They are not a disease and not eggs. Mosses have small cases on stalks.
+
+A fern does not grow from a spore at once. First comes a green flake, about as big as a fingernail. On its underside are egg cells and sperm cells. The sperm must swim to the egg through a film of water. Then a new fern grows there.
+
+That is why most ferns and mosses live in damp places. Seed plants use pollen, which comes by wind or animals, so they need no water for that step.
+
+Both ways have a good side. A seed is well supplied and can wait, but it is heavy and costs much. Spores are cheap and light, and they are among the first to reach new islands.
+
+Spore plants came first. About 300 million years ago tall ones grew in warm swamps, and much of our coal comes from them. Seeds appeared more than 350 million years ago.
+
+Today more than ten thousand kinds of ferns are alive, and as many mosses. Mushrooms make spores too, but they are fungi, not plants.

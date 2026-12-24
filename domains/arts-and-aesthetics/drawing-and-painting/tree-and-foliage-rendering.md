@@ -22,59 +22,80 @@ status: validated
 # Tree and Foliage Rendering
 
 ## Core Idea
-Trees and foliage are essential to landscape drawing but often challenge artists because of their complex, organic structure. Rather than rendering every leaf, successful foliage rendering uses gestural masses, light-and-dark variation, and implied detail to suggest leafy form. Understanding tree silhouettes, branching structure, and how light penetrates foliage depth creates convincing landscape elements.
+A tree has thousands of leaves, and nobody has to draw them all. Begin with the shape of the whole tree: wide, narrow, pointed or lopsided. Then draw its big clumps of leaves, each with a lighter and a darker side. Next come the gaps where sky or branches show, and last a few marks that say "leaves". Branches get thinner toward the tips.
 
 ## How It's Best Learned
-Study trees from life with a focus on overall shape and value pattern. Use hatching, stippling, or loose gestural marks to suggest foliage mass. Practice simplifying complex foliage into large shapes before adding textural detail.
+Look at a tree through a closed window, or outdoors with a grown-up who stays beside you. Outdoors, ask whether you may sit there, well away from cars, water, edges and animals. Use shade, a hat with a brim all around and sunscreen, and bring water to drink. Before 10 or after 4 is best. Never look at the sun. If there is thunder, go in at once, into a building or a closed car with a metal roof, never under a tree, and wait until 30 minutes after the last thunder. Do not climb or break branches. No plants in your mouth. Wash your hands and look for ticks after. Hold pencils point down when you walk.
+
+1. Nearly shut your eyes. Lightly draw the whole shape, hand-sized.
+2. Draw its three to six biggest clumps inside.
+3. Give each clump a darker side, away from the light.
+4. Leave gaps where you see sky, with the trunk and some branches in them.
+5. Let branches get thinner after each fork.
+6. Add a few leaf marks: dots, hooks or dashes.
+
+For a ball on a stick, trace the real edge in the air.
 
 ## Common Misconceptions
-Trees are not solid green blobs—they have structure, gaps between branches, and a range of greens and neutral tones. Light hits foliage edges and penetrates some areas, creating internal light and shadow.
+- "A tree is a green ball on a stick." That is a sign for a tree. Look for lumps, hollows and gaps.
+- "I must draw each leaf." From across the street nobody sees single leaves. A few marks are enough.
+- "Branches are as thick at the end as at the trunk." They get thinner after each fork.
+- "Every tree has holes of sky." Many do, but a thick hedge has hardly any. Draw what you see.
+- "All oaks look alike." Sun, crowding and age change their shape.
 
 ## Questions
 
 ```yaml
-- question: "An artist draws a tree by outlining the trunk, adding branch lines, and filling the canopy with a solid green shape. The result looks flat and symbolic. What is the most important correction?"
+- question: "A tree in a drawing is a brown stick with one even green ball. It should look like the oak outside. What do you change first?"
   type: multiple-choice
   options:
-    - "Use a darker green and add more branch lines inside the canopy"
-    - "Break the canopy into separate foliage mass clusters with light, shadow, and sky holes between them"
-    - "Add individual leaves around the edge of the circular canopy"
-    - "Increase the size of the trunk relative to the canopy"
+    - "Use a darker green"
+    - "Break the ball into clumps with gaps"
+    - "Make the trunk twice as wide"
+    - "Draw a hundred single leaves all along the edge of the ball"
   answer: 1
-  explanation: "The 'lollipop tree' failure — flat, symbolic outline filled solidly — comes from treating the canopy as a single shape. The correction is to build foliage masses: distinct clusters with their own light and shadow sides, separated by sky holes (negative gaps where background shows through). This three-dimensional structure, not more detail or darker color, is what makes a tree look convincing."
+  explanation: "The oak has lumps, hollows and gaps. Leaves along the edge would still leave a ball."
 
-- question: "When rendering foliage, an artist squints at the tree and notices patches of bright sky visible through the leaves. What should the artist do with these sky holes?"
+- question: "All branches in your drawing are equally thick from the trunk to the tips. What do they look like?"
   type: multiple-choice
   options:
-    - "Ignore them and fill the entire canopy, since sky holes are distracting irregularities"
-    - "Carefully outline each sky hole to create a precise map of the gaps"
-    - "Draw them as negative shapes — they break up the mass and give the tree dimensional quality"
-    - "Add sky holes only when drawing species known for gaps, like pines"
-  answer: 2
-  explanation: "Sky holes — negative spaces between foliage clusters — are essential to a convincing tree. They break up the solid mass, reveal structure, and give the tree its characteristic density or lacy quality. Ignoring them produces a flat blob. Outlining each one precisely over-renders the detail. Sky holes should be suggested naturally through the placement of foliage masses."
+    - "Straight pipes"
+    - "Very old branches"
+    - "Young branches in spring"
+    - "Bare twigs"
+  answer: 0
+  explanation: "Real branches get thinner after each fork. At the tips they are hardly a line."
 
-- question: "The most important factor in making a drawn tree look three-dimensional is establishing a value structure — distinguishing light sides, shadow sides, and sky holes across the foliage masses."
+- question: "The Sun shines on a tree from the upper left. Most of its clumps are darker on their lower right."
   type: true-false
   answer: true
-  explanation: "Value (light vs. dark) creates the illusion of three-dimensional form. A tree with correct value structure — light on sunlit outer edges, mid-tones where light partially filters through, deep shadows in interior clusters — reads as volumetric even without detailed leaf rendering. Value is more powerful than texture, color, or line complexity for creating convincing depth."
+  explanation: "The side that faces the Sun is lighter. Each clump is a bit like a lumpy ball."
 
-- question: "To draw convincing foliage, an artist should render as many individual leaves as possible to achieve realistic texture."
+- question: "Two oaks of the same age must have the same shape."
   type: true-false
   answer: false
-  explanation: "This is the central misconception. Leaf-by-leaf rendering misses the forest for the trees: viewers perceive foliage as grouped masses, not individual leaves. Successful foliage rendering works at the scale of masses — clusters that catch light as a unit — using gestural marks (stippling, hatching, loose strokes) that suggest texture without literally depicting every leaf. Attempting individual leaves produces tedious, unconvincing results."
+  explanation: "One may have grown alone with room to spread, the other in a thick forest, tall and narrow. Sun and wind matter too."
 
-- question: "Why is it important to identify the overall silhouette and large foliage masses before adding texture or individual details when drawing a tree?"
+- question: "You draw a tree across the street. Why is it a good idea to begin with the big clumps and not with the leaves?"
   type: short-answer
-  answer: "The large masses establish the structure and value pattern that make the tree readable as a three-dimensional form. Starting with texture or individual leaves causes you to lose the overall shape and how light falls across the whole. Getting the big masses right first means all subsequent texture has a foundation — detail without structure looks random."
-  explanation: "This 'whole to part' discipline applies to all observational drawing, but trees especially reveal it. The tree's silhouette and mass groupings are its skeleton; texture and detail are its surface. A correct skeleton with rough texture reads better than precise leaf detail attached to a wrong mass. Squinting to see only large value patterns forces this mass-first thinking."
+  answer: "From there you see clumps, not single leaves. If the clumps are in the right place, a few marks are enough to say: leaves."
+  explanation: "If you begin with leaves, you easily lose the shape of the whole tree."
 ```
 
 ## Explainer
 
-When you first attempt to draw a tree, the temptation is to outline a trunk, add some branches, and fill the top with green. The result looks like a lollipop — flat, symbolic, and nothing like the organic complexity you observe in life. The shift from symbolic drawing to convincing foliage rendering begins with the same observational discipline you developed in your prerequisite work: look at what is actually there, not what you think should be there. A real tree is not a solid mass. It is a collection of **foliage clusters** — groups of leaves that catch light as a unit — separated by gaps where sky or background shows through. These clusters are your primary building blocks.
+Draw a tree in ten seconds. Did you make a stick and a ball? That is a sign for a tree, like a letter. It is fine for a map.
 
-Start by identifying the tree's **overall silhouette** and its major mass groupings. Every species has a characteristic envelope shape: oaks spread wide and rounded, poplars stand tall and narrow, pines taper to a point. Sketch this outer contour lightly, then divide the interior into three to five large masses of foliage. Think of each mass the way you would think of any three-dimensional form — it has a light side, a shadow side, and a core shadow where the mass curves away from the light source. The texture work you practiced earlier applies here: rather than drawing individual leaves, use clusters of marks — stippling, short curved hatching, or loose gestural strokes — that suggest leaf texture at the scale the viewer will perceive.
+Now look at a real one. It leans, it has lumps and one side is thicker. Nobody can draw all the leaves. Nearly shut your eyes, and they melt into clumps. Three to six clumps are enough. Each has a light side and a dark side.
 
-**Value structure** is what separates a convincing tree from a flat one. The sunlit tops and outer edges of foliage masses will be your lightest greens, while the interior where branches overlap creates deep shadow pockets. Between these extremes, you will find mid-tones where light filters partially through leaf layers. Pay special attention to the **sky holes** — small gaps between foliage clusters where background shows through. These negative shapes are just as important as the positive foliage shapes, because they break up the mass and give the tree its characteristic lacy or dense quality. A tree with no sky holes reads as a solid blob; one with well-placed gaps immediately looks dimensional and alive.
+Look for gaps, where the sky shines through and branches show. Some trees are airy, like a birch. Others are so thick that nothing shines through.
 
-Finally, remember that the trunk and branches are not separate from the foliage — they are the skeleton that the foliage hangs on. Major branches emerge from the trunk and subdivide, getting thinner as they extend outward. You do not need to draw every branch, but showing a few where they emerge from or pass between foliage clusters anchors the canopy to the trunk and gives the tree structural believability. When working from life, squint to reduce detail and see only the large value patterns. Get those masses right first, then add selective texture and detail only where you want the viewer's eye to linger.
+At the edges, add leaf marks such as dots, hooks or dashes. Needles need other marks than round leaves. Branches are thick at the trunk and thinner after each fork, like rivers seen from above.
+
+Trees can be round, pointed, narrow or hanging. Two of one kind can differ too, because of age, sun and crowding. In winter a tree shows its frame.
+
+In 1857 a drawing teacher, John Ruskin, told beginners to look at the white gaps between the branches as carefully as at the branches.
+
+A tree far off is only a bump. A near one has twigs.
+
+Which tree could a friend find with your drawing?

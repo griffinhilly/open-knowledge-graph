@@ -1,0 +1,520 @@
+{
+ "topic": "plein-air-painting",
+ "understand": {
+  "word": "plein air (say: plen AIR) is French for open air: painting outdoors, in front of the thing itself",
+  "light": "the Sun seems to move, so shadows turn and change their length while you paint; clouds change even faster",
+  "choose": "choose one moment, mark its shadows first, and keep them",
+  "big": "time is short: big shapes first, small things last or not at all",
+  "blue": "on a clear day a shadow gets its light mostly from the blue sky, so it can look bluish; many people see it only when they look for it",
+  "safe": "a grown-up sits beside you the whole time; never look at the sun"
+ },
+ "can": {
+  "moves": {
+   "claim": "recognize",
+   "does": "tells what changes within an hour and what stays"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "decides what to do when light and weather change"
+  },
+  "shadow": {
+   "claim": "explain",
+   "does": "shows how a shadow moves"
+  },
+  "paint": {
+   "claim": "produce",
+   "does": "makes a small, quick picture on the spot"
+  },
+  "blue": {
+   "claim": "explain",
+   "does": "looks at the color of a shadow"
+  }
+ },
+ "errors": {
+  "freezes-the-light": {
+   "looks": "thinks that light and shadow stay as they are",
+   "suggests": "the change is slow and easy to miss",
+   "next": "mark the tip of a shadow and look again after ten minutes"
+  },
+  "moves-the-ground": {
+   "looks": "says that a fixed thing changes",
+   "suggests": "may think of its look or its shadow",
+   "next": "ask: is it the thing or the light on it?"
+  },
+  "chases-the-light": {
+   "looks": "paints each new shadow",
+   "suggests": "wants it to be true at every moment",
+   "next": "ask: where was the Sun when you began?"
+  },
+  "wants-every-detail": {
+   "looks": "begins with small things",
+   "suggests": "they are easy to name",
+   "next": "nearly shut your eyes: what is left?"
+  },
+  "shadow-means-gray": {
+   "looks": "takes for granted that every shadow is gray or black",
+   "suggests": "knows the word, has not looked at the color",
+   "next": "lay a white sheet half in the shadow and compare"
+  },
+  "forgets-to-be-safe": {
+   "looks": "chooses a way that is not safe",
+   "suggests": "was busy with the picture",
+   "next": "read the safety lines together before you go"
+  }
+ },
+ "lines": {
+  "hour": "you paint outdoors on a sunny day. an hour goes by. what about this?",
+  "hour.change": "light, air or life moves on while you paint",
+  "hour.stay": "this is fixed; only the light on it may change",
+  "out.turn": "what do you do in your picture?",
+  "out.turn.why": "one picture shows one moment | shadows from two moments do not fit together",
+  "out.first": "what comes first?",
+  "out.first.why": "big shapes hold the picture together | flowers can be a few dots at the end",
+  "out.sun": "how do you do that?",
+  "out.sun.why": "the sun can burn your eyes for good, and it does not hurt while it happens | sunglasses do not help; paint it from your idea of it",
+  "out.thunder": "what now?",
+  "out.thunder.why": "lightning can strike before the rain comes. Never wait under a tree. The car needs a metal roof. Stay in until 30 minutes after the last thunder.",
+  "out.alone": "what do you do?",
+  "out.alone.why": "outdoors you paint with a grown-up beside you | near water that is most important",
+  "out.cloud": "how can you keep it?",
+  "out.cloud.why": "what changes fastest comes first | the house will wait",
+  "out.blue": "where does the blue come from?",
+  "out.blue.why": "the post keeps the sunlight away, but not the light of the blue sky | our eyes make the blue a little stronger too",
+  "out.home": "what is a good plan?",
+  "out.home.why": "a small sketch and a few color words are enough to go on with. Many painters have finished pictures indoors.",
+  "out.early": "what is most different?",
+  "out.early.why": "in the morning the Sun is low and shadows are long | at noon it is higher and they are shorter"
+ },
+ "tasks": [
+  {
+   "id": "will-it-still-look-the-same",
+   "can": "moves",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "ask": "hour",
+    "groups": {
+     "change": "It will have changed",
+     "stay": "It is still the same"
+    },
+    "items": [
+     {
+      "t": "Where the shadow of a tree falls",
+      "g": "change",
+      "e": {
+       "stay": "freezes-the-light"
+      }
+     },
+     {
+      "t": "The shape of a cloud",
+      "g": "change",
+      "e": {
+       "stay": "freezes-the-light"
+      }
+     },
+     {
+      "t": "Where the edge of the shade lies on the path",
+      "g": "change",
+      "e": {
+       "stay": "freezes-the-light"
+      }
+     },
+     {
+      "t": "How long your own shadow is",
+      "g": "change",
+      "e": {
+       "stay": "freezes-the-light"
+      }
+     },
+     {
+      "t": "The sparkles on the pond",
+      "g": "change",
+      "e": {
+       "stay": "freezes-the-light"
+      }
+     },
+     {
+      "t": "How far the shadow of the house reaches",
+      "g": "change",
+      "e": {
+       "stay": "freezes-the-light"
+      }
+     },
+     {
+      "t": "The patch of sun on the wall",
+      "g": "change",
+      "e": {
+       "stay": "freezes-the-light"
+      }
+     },
+     {
+      "t": "The steam from a chimney",
+      "g": "change",
+      "e": {
+       "stay": "freezes-the-light"
+      }
+     },
+     {
+      "t": "Where the ducks swim",
+      "g": "change",
+      "e": {
+       "stay": "freezes-the-light"
+      }
+     },
+     {
+      "t": "The shadow of a fence on the grass",
+      "g": "change",
+      "e": {
+       "stay": "freezes-the-light"
+      }
+     },
+     {
+      "t": "Where the trunk of the tree stands",
+      "g": "stay",
+      "e": {
+       "change": "moves-the-ground"
+      }
+     },
+     {
+      "t": "The shape of the far hill",
+      "g": "stay",
+      "e": {
+       "change": "moves-the-ground"
+      }
+     },
+     {
+      "t": "How many windows the house has",
+      "g": "stay",
+      "e": {
+       "change": "moves-the-ground"
+      }
+     },
+     {
+      "t": "Which way the road bends",
+      "g": "stay",
+      "e": {
+       "change": "moves-the-ground"
+      }
+     },
+     {
+      "t": "The line of the roof",
+      "g": "stay",
+      "e": {
+       "change": "moves-the-ground"
+      }
+     },
+     {
+      "t": "How many arches the bridge has",
+      "g": "stay",
+      "e": {
+       "change": "moves-the-ground"
+      }
+     },
+     {
+      "t": "Which of two stones is bigger",
+      "g": "stay",
+      "e": {
+       "change": "moves-the-ground"
+      }
+     },
+     {
+      "t": "The place of the big rock",
+      "g": "stay",
+      "e": {
+       "change": "moves-the-ground"
+      }
+     },
+     {
+      "t": "How wide the gate is",
+      "g": "stay",
+      "e": {
+       "change": "moves-the-ground"
+      }
+     },
+     {
+      "t": "Which church tower is the taller one",
+      "g": "stay",
+      "e": {
+       "change": "moves-the-ground"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-now-out-there",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "gen": "askAbout",
+   "params": {
+    "ask": "out",
+    "items": [
+     {
+      "id": "turn",
+      "show": "You began with the shadows to the left of the trees. An hour later they have turned.",
+      "a": "Keep the first shadows",
+      "no": {
+       "Paint the new ones beside the old ones": "chases-the-light",
+       "Turn the trees": "moves-the-ground"
+      }
+     },
+     {
+      "id": "first",
+      "show": "You have half an hour for a hill, a path, a tree and hundreds of flowers.",
+      "a": "The big shapes",
+      "no": {
+       "The flowers, one after the other from the left": "wants-every-detail",
+       "One petal": "wants-every-detail"
+      }
+     },
+     {
+      "id": "sun",
+      "show": "You want to paint a bright sky with the sun in it.",
+      "a": "Without looking at the sun",
+      "no": {
+       "Look at it for a moment through sunglasses": "forgets-to-be-safe",
+       "Look at it with one eye": "forgets-to-be-safe"
+      }
+     },
+     {
+      "id": "thunder",
+      "show": "You are painting in a park. You hear thunder far away. It is still dry.",
+      "a": "Go in at once, into a building or a closed car",
+      "no": {
+       "Finish quickly, as it is not raining yet": "forgets-to-be-safe",
+       "Stay seated and wait for the rain": "forgets-to-be-safe"
+      }
+     },
+     {
+      "id": "alone",
+      "show": "The view from the river bank is nicer. Your grown-up is still packing the bag.",
+      "a": "Wait, and go there together with your grown-up",
+      "no": {
+       "Go ahead and wave from there": "forgets-to-be-safe",
+       "Go for five minutes": "forgets-to-be-safe"
+      }
+     },
+     {
+      "id": "cloud",
+      "show": "A lovely cloud hangs over the roof. In five minutes it will look quite different.",
+      "a": "Sketch it right away",
+      "no": {
+       "Paint the house first, with all its bricks": "wants-every-detail",
+       "Wait until it stops moving": "freezes-the-light"
+      }
+     },
+     {
+      "id": "blue",
+      "show": "Clear blue sky, sunshine, snow. The shadow of a post looks bluish.",
+      "a": "From the light of the sky",
+      "no": {
+       "From nowhere, as a shadow has no color": "shadow-means-gray",
+       "It is a mistake of the eye, shadows are gray": "shadow-means-gray"
+      }
+     },
+     {
+      "id": "home",
+      "show": "It starts to rain, and your picture is only half done.",
+      "a": "Go in and finish it there from your notes or a sketch",
+      "no": {
+       "Throw it away, since it is no longer real": "chases-the-light",
+       "Stay until it is done, however wet you get": "forgets-to-be-safe"
+      }
+     },
+     {
+      "id": "early",
+      "show": "You paint the same yard at eight in the morning and at noon, on a sunny day.",
+      "a": "How long the shadows are",
+      "no": {
+       "The shape of the house": "moves-the-ground",
+       "Nothing, because it is the same yard with the same things in it": "freezes-the-light"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-shadow-that-walks",
+   "can": "shadow",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a toy animal",
+      "place": "on a table by a sunny window"
+     },
+     {
+      "thing": "a plastic cup",
+      "place": "on a table by a sunny window"
+     },
+     {
+      "thing": "a toy tree or a small plant pot",
+      "place": "outdoors in a yard, with you beside your child"
+     }
+    ]
+   },
+   "materials": "{thing} | a big sheet, taped down | a pencil, three crayons | a clock",
+   "setup": "{place}; draw around the foot of the thing, so that it always stands in the same place; your child sits with the sun behind or at the side",
+   "ask": "trace the edge of the shadow and write the time beside it | bet: where will it be in ten minutes? draw the bet in crayon | after ten minutes trace again, then twice more | ask: which way does it walk? did it get longer or shorter? | say: a painter began with the first shadow and needs an hour. what could they do? | your child now paints or colors the thing with only one of the shadows",
+   "watch": [
+    {
+     "see": "foretells the third shadow from the first two",
+     "means": "sees the path",
+     "next": "ask: where will it be before supper?"
+    },
+    {
+     "see": "mixes two shadows in the picture",
+     "means": "likes them all",
+     "next": "ask: how many suns are there in your picture?"
+    },
+    {
+     "see": "the shadow is gone",
+     "means": "a cloud",
+     "next": "say: that is what painters outdoors know well; wait or come back"
+    },
+    {
+     "see": "thinks the thing has moved",
+     "means": "looks at the shadow only",
+     "next": "show the line around its foot"
+    }
+   ],
+   "safety": "never look at the sun, and never through anything at the sun | by a window: closed or guarded, no climbing on the sill | outdoors: a grown-up beside your child, shade and a hat | small pieces: choking risk for a child under 3 or one who mouths things (crayon bits, small toys) | pencils and pens: point down when walking about"
+  },
+  {
+   "id": "twenty-minutes-outdoors",
+   "can": "paint",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "view": "one tree and what is behind it",
+      "small": "the leaves"
+     },
+     {
+      "view": "a wall, a gate or a shed",
+      "small": "the bricks or boards"
+     },
+     {
+      "view": "the sky over a row of roofs",
+      "small": "windows and chimneys"
+     },
+     {
+      "view": "a bench, a path and a bush",
+      "small": "the grass"
+     }
+    ]
+   },
+   "materials": "one small sheet, as big as a postcard, clipped to a stiff board | crayons, colored pencils or watercolor for children | if paint: a wide, marked jar of water, one brush, a cloth | hat, drinking water, a bag for waste",
+   "setup": "you go with your child, choose the place together and sit beside your child all the time",
+   "ask": "today: {view} | two minutes of looking only: where are the shadows? mark them first, lightly | then the biggest three shapes, no small things | then color, the sky early, because clouds move | {small}: only at the end, a few marks | stop after twenty minutes, done or not; write the time and the weather on the back | ask: what changed while you worked? what did you leave out? do you miss it?",
+   "watch": [
+    {
+     "see": "marks the shadows first and keeps them",
+     "means": "has chosen a moment",
+     "next": "ask: what time is it in your picture?"
+    },
+    {
+     "see": "sits for a long time over one flower",
+     "means": "loves the small thing",
+     "next": "say: good subject for a second sheet; and the big shapes first here"
+    },
+    {
+     "see": "is watched by people",
+     "means": "that happens outdoors",
+     "next": "you do the talking; your child may turn the board around"
+    },
+    {
+     "see": "it starts to rain or blow",
+     "means": "weather",
+     "next": "pack up, go in, finish from memory"
+    }
+   ],
+   "safety": "outdoors only with a grown-up who sits beside your child the whole time; ask first whether you may sit there; well away from cars, water, edges and animals; shade, a hat with a brim all around and sunscreen; best before 10 or after 4; drinking water in a bottle of its own | never look at the sun, and sit with it behind you or at your side | thunder: go in at once, into a building or a closed car with a metal roof, and wait until 30 minutes after the last thunder | grass and bushes: look for ticks after, also in the hair, behind the ears and knees | plants: nothing in the mouth, wash hands after | paint made for children, with the AP seal, the words \"conforms to ASTM D4236\" and no warning on the label; not for eating; cover cuts first | brush never in the mouth, never shape its tip with the lips | paint water in a wide, marked jar that is no drinking cup; food and drinks off the table; pour it away right after | wash hands after | wipe wet floors | pencils and pens: point down when walking about"
+  },
+  {
+   "id": "is-a-shadow-gray",
+   "can": "blue",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "when": "a clear day with a blue sky",
+      "find": "the shaded half often looks a little bluish beside the sunny half; some people see only gray"
+     },
+     {
+      "when": "a gray, cloudy day",
+      "find": "there is hardly a shadow, and the white looks nearly the same all over"
+     },
+     {
+      "when": "an hour before sunset, clear sky",
+      "find": "the sunny half looks yellowish, and the shaded half may look bluer beside it"
+     }
+    ]
+   },
+   "materials": "a sheet of white paper on a board | another board or a book to make the shadow | crayons or colored pencils: gray, black, blue, violet, yellow, brown",
+   "setup": "{when}; you sit outdoors with your child, or the sun comes through an open door; the sun is behind you both",
+   "ask": "bet first: which pencil comes closest to the shadow on white paper? | hold the book so that half of the sheet is in its shadow | look at the border between the halves, not at the sun | hold each pencil beside the shaded half: which color would you mix to paint it? | usual finding: {find} | ask: which light still falls into the shadow, if the sun does not? | come back at another time or in other weather: is it the same?",
+   "watch": [
+    {
+     "see": "chooses a grayish blue",
+     "means": "has looked, not guessed",
+     "next": "ask: what gives the shadow this light?"
+    },
+    {
+     "see": "chooses gray or black",
+     "means": "sees it so, or knows the word shadow",
+     "next": "both are fair; look again at the border for ten seconds"
+    },
+    {
+     "see": "two people choose differently",
+     "means": "eyes and brains even out colors",
+     "next": "write both down"
+    },
+    {
+     "see": "wants to look up at the sun",
+     "means": "curious",
+     "next": "say: never; the sun can burn your eyes for good; look at the paper"
+    }
+   ],
+   "safety": "outdoors only with a grown-up who sits beside your child the whole time; ask first whether you may sit there; well away from cars, water, edges and animals; shade, a hat with a brim all around and sunscreen; best before 10 or after 4; drinking water in a bottle of its own | never look at the sun, and sit with it behind you or at your side | thunder: go in at once, into a building or a closed car with a metal roof, and wait until 30 minutes after the last thunder | grass and bushes: look for ticks after, also in the hair, behind the ears and knees | plants: nothing in the mouth, wash hands after | pencils and pens: point down when walking about"
+  }
+ ],
+ "left_out": {
+  "far hills that turn pale": "atmospheric-perspective",
+  "planning in small": "compositional-sketching",
+  "oil paint outdoors": "grown-ups only: solvents and oily rags",
+  "names of painters and pictures": "only the museum glossary was opened"
+ },
+ "sources": [
+  "https://tate.org.uk/art/art-terms/plein-air",
+  "https://nga.gov/features/slideshows/the-beginnings-of-impressionist-landscape.html (summary only)",
+  "https://wtamu.edu/~cbaird/sq/2014/02/10/why-doesnt-the-outside-world-appear-blue-even-though-so-much-light-comes-from-the-blue-sky/",
+  "https://opg.optica.org/ao/abstract.cfm?URI=AO-33-21-4719 (abstract opened by the first checker: skylight, and color contrast makes the blue stronger; most people see the shadow as colorless)",
+  "https://www.healthychildren.org/English/safety-prevention/at-play/Pages/Sun-Safety.aspx",
+  "https://www.cdc.gov/ticks/prevention/index.html",
+  "practice/SAFETY-FACTS.md: sun, thunder, art materials"
+ ]
+}

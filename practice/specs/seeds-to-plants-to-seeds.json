@@ -1,0 +1,551 @@
+{
+ "topic": "seeds-to-plants-to-seeds",
+ "understand": {
+  "rounds": "plant, seed, plant, seed: each round is a new generation; the old plant may live on or die",
+  "like": "a seed grows into the same kind of plant, but not into a copy: most seeds have two parents",
+  "copy": "a new plant from a piece (tuber, runner, cutting, bulb) is a copy of the old one",
+  "wait": "a dry seed is alive and waits; crushed or cooked it is dead",
+  "many": "a plant makes many seeds, since most never grow up",
+  "save": "people have saved seeds for the next year for thousands of years"
+ },
+ "can": {
+  "way": {
+   "claim": "recognize",
+   "does": "tells a plant from a seed from a plant from a piece"
+  },
+  "rounds": {
+   "claim": "produce",
+   "does": "puts two rounds of one kind in order"
+  },
+  "reason": {
+   "claim": "explain",
+   "does": "explains what is passed on and what is not"
+  },
+  "save": {
+   "claim": "transfer",
+   "does": "saves seeds for next year, with a label"
+  },
+  "tree": {
+   "claim": "transfer",
+   "does": "draws the family of one plant over four generations"
+  }
+ },
+ "errors": {
+  "ends-with-the-old-plant": {
+   "looks": "says it ends when the old plant dies",
+   "suggests": "may think of one plant only",
+   "next": "ask: what lies in the ground now?"
+  },
+  "mixes-up-the-generations": {
+   "looks": "mixes up parent, grandparent and young",
+   "suggests": "may lose the thread over three rounds",
+   "next": "draw it with arrows from the old plant to its seeds"
+  },
+  "mixes-up-the-kinds": {
+   "looks": "says another kind of plant could grow",
+   "suggests": "may think that the soil or the neighbor decides",
+   "next": "ask: what would grow from a pumpkin seed on an apple farm?"
+  },
+  "starts-at-the-end": {
+   "looks": "puts the steps in backward order",
+   "suggests": "may have read the question the other way round",
+   "next": "ask: which one is at the very start?"
+  },
+  "swaps-two-steps": {
+   "looks": "has one or two steps out of place",
+   "suggests": "may know the start and the end but not the middle",
+   "next": "ask: could this step happen if that one had not happened yet?"
+  },
+  "takes-a-seed-for-a-piece": {
+   "looks": "says it grew from a piece",
+   "suggests": "may not see that a grain, a nut or a pea is a seed",
+   "next": "ask: is there a tiny plant inside?"
+  },
+  "thinks-a-dry-seed-is-dead": {
+   "looks": "says a dry seed is dead",
+   "suggests": "it does not move, eat or grow",
+   "next": "ask: what happens when it gets water?"
+  },
+  "thinks-any-part-can-grow": {
+   "looks": "says it can still grow",
+   "suggests": "may not think of the tiny plant in the grain",
+   "next": "ask: is the tiny plant still whole and alive?"
+  },
+  "thinks-every-plant-needs-a-seed": {
+   "looks": "says it came from a seed",
+   "suggests": "may think that plants have no other way",
+   "next": "ask: what did the gardener put into the ground?"
+  },
+  "thinks-seeds-make-copies": {
+   "looks": "says the young plant is just like the old one",
+   "suggests": "may think that one plant makes the seed alone",
+   "next": "ask: where did the pollen come from?"
+  }
+ },
+ "lines": {
+  "seed-or-piece": "did this new plant come from a seed, or from a piece of an old plant?",
+  "seed-or-piece.seed": "it began as a seed, with a tiny plant inside; most seeds have two parents, so it can differ from both",
+  "seed-or-piece.piece": "no seed was needed: a part of the old plant grew on, so it is a copy of the old one",
+  "round-tomato": "tomatoes, from one spring to the next. it starts with a seed from an old packet. put these in order",
+  "round-tomato.why": "the seeds of this year are the start of next year’s plants",
+  "round-oak": "an oak, from acorn to acorn. put these in order",
+  "round-oak.why": "an oak needs many years before it has acorns of its own",
+  "round-wheat": "wheat, from field to field. it starts with last year’s grain. put these in order",
+  "round-wheat.why": "a farmer must keep some grain back, or there is nothing to sow",
+  "seed-why.apple": "what are they like?",
+  "seed-why.apple.why": "the pollen came from another apple tree, so the seed has two parents; it is still an apple",
+  "seed-why.orange": "what will grow?",
+  "seed-why.orange.why": "the instructions are in the seed, not in the ground or in the neighbors",
+  "seed-why.flour": "will wheat grow?",
+  "seed-why.flour.why": "only a whole, living seed can sprout",
+  "seed-why.palm": "what was the seed in all that time?",
+  "seed-why.palm.why": "something dead cannot start to grow again; the dry seed was alive all along",
+  "seed-why.frost": "is that the end of pumpkins there?",
+  "seed-why.frost.why": "this plant is dead, but its seeds are alive",
+  "seed-why.grandmother": "what is A to C?",
+  "seed-why.grandmother.why": "B is the parent of C, and A is the parent of B",
+  "seed-why.banana": "how do farmers get new banana plants?",
+  "seed-why.banana.why": "the black dots are seeds that never ripened; shoots grow beside the old stem, and each is a copy",
+  "seed-why.poppies": "what happens after some years?",
+  "seed-why.poppies.why": "some seeds wait in the ground for years, but with no new ones they run out",
+  "seed-why.potato": "what should go into the ground?",
+  "seed-why.potato.why": "pieces grow into copies; seeds have two parents and differ"
+ },
+ "tasks": [
+  {
+   "id": "from-a-seed-or-from-a-piece",
+   "can": "way",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "seed-or-piece",
+    "groups": {
+     "seed": "from a seed",
+     "piece": "from a piece"
+    },
+    "items": [
+     {
+      "t": "A pumpkin vine comes up from an old pumpkin on the compost.",
+      "g": "seed",
+      "e": {
+       "piece": "takes-a-seed-for-a-piece"
+      }
+     },
+     {
+      "t": "Wheat comes up after grains were scattered.",
+      "g": "seed",
+      "e": {
+       "piece": "takes-a-seed-for-a-piece"
+      }
+     },
+     {
+      "t": "A young oak grows where a jay hid an acorn.",
+      "g": "seed",
+      "e": {
+       "piece": "takes-a-seed-for-a-piece"
+      }
+     },
+     {
+      "t": "Peas come up after dry peas were pushed into the soil.",
+      "g": "seed",
+      "e": {
+       "piece": "takes-a-seed-for-a-piece"
+      }
+     },
+     {
+      "t": "A tiny maple grows in a gutter, where a winged fruit landed.",
+      "g": "seed",
+      "e": {
+       "piece": "takes-a-seed-for-a-piece"
+      }
+     },
+     {
+      "t": "A tomato plant comes up from a rotten tomato.",
+      "g": "seed",
+      "e": {
+       "piece": "takes-a-seed-for-a-piece"
+      }
+     },
+     {
+      "t": "Sunflowers grow under a bird feeder.",
+      "g": "seed",
+      "e": {
+       "piece": "takes-a-seed-for-a-piece"
+      }
+     },
+     {
+      "t": "Radishes come up from tiny brown grains out of a packet.",
+      "g": "seed",
+      "e": {
+       "piece": "takes-a-seed-for-a-piece"
+      }
+     },
+     {
+      "t": "A coconut palm grows on a beach, out of a nut.",
+      "g": "seed",
+      "e": {
+       "piece": "takes-a-seed-for-a-piece"
+      }
+     },
+     {
+      "t": "Corn grows from last year’s kernels.",
+      "g": "seed",
+      "e": {
+       "piece": "takes-a-seed-for-a-piece"
+      }
+     },
+     {
+      "t": "A potato plant grows out of an old potato.",
+      "g": "piece",
+      "e": {
+       "seed": "thinks-every-plant-needs-a-seed"
+      }
+     },
+     {
+      "t": "A strawberry sends out a runner, and it takes root.",
+      "g": "piece",
+      "e": {
+       "seed": "thinks-every-plant-needs-a-seed"
+      }
+     },
+     {
+      "t": "A mint stem in a cup of water grows roots.",
+      "g": "piece",
+      "e": {
+       "seed": "thinks-every-plant-needs-a-seed"
+      }
+     },
+     {
+      "t": "One clove becomes a whole head of garlic.",
+      "g": "piece",
+      "e": {
+       "seed": "thinks-every-plant-needs-a-seed"
+      }
+     },
+     {
+      "t": "A lump of ginger grows a green shoot.",
+      "g": "piece",
+      "e": {
+       "seed": "thinks-every-plant-needs-a-seed"
+      }
+     },
+     {
+      "t": "A banana plant sends up a shoot beside the old stem.",
+      "g": "piece",
+      "e": {
+       "seed": "thinks-every-plant-needs-a-seed"
+      }
+     },
+     {
+      "t": "A spider plant hangs down a baby with its own roots.",
+      "g": "piece",
+      "e": {
+       "seed": "thinks-every-plant-needs-a-seed"
+      }
+     },
+     {
+      "t": "A tulip bulb has split into two bulbs.",
+      "g": "piece",
+      "e": {
+       "seed": "thinks-every-plant-needs-a-seed"
+      }
+     },
+     {
+      "t": "A willow twig stuck in wet ground gets leaves.",
+      "g": "piece",
+      "e": {
+       "seed": "thinks-every-plant-needs-a-seed"
+      }
+     },
+     {
+      "t": "A twig of an apple tree is joined onto another trunk.",
+      "g": "piece",
+      "e": {
+       "seed": "thinks-every-plant-needs-a-seed"
+      }
+     }
+    ]
+   },
+   "items": 12
+  },
+  {
+   "id": "two-rounds",
+   "can": "rounds",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "round-tomato",
+      "steps": [
+       "A seed from an old packet is sown.",
+       "A small plant with two leaves comes up.",
+       "Yellow flowers open.",
+       "Red fruits hang on the plant.",
+       "Seeds from a red fruit are washed and dried.",
+       "Next spring they are sown."
+      ]
+     },
+     {
+      "id": "round-oak",
+      "steps": [
+       "An acorn lies under dead leaves.",
+       "A root and a thin shoot come out.",
+       "For twenty years or more the tree only grows.",
+       "It blooms for the first time.",
+       "Its own acorns ripen.",
+       "A jay carries one of these away and hides it."
+      ]
+     },
+     {
+      "id": "round-wheat",
+      "steps": [
+       "The farmer sows last year’s grain.",
+       "The field looks like a green lawn.",
+       "Tall stems carry green ears.",
+       "The ears are dry and golden.",
+       "The grain is harvested.",
+       "A part of this harvest is kept for sowing."
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "what-is-passed-on",
+   "can": "reason",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "seed-why",
+    "items": [
+     {
+      "id": "apple",
+      "a": "Apples, but maybe not so sweet",
+      "no": {
+       "Exactly the same very sweet apples": "thinks-seeds-make-copies",
+       "Perhaps pears, if the ground is right": "mixes-up-the-kinds"
+      },
+      "show": "You eat a very sweet apple and sow one of its seeds. Ten years later the tree has fruit."
+     },
+     {
+      "id": "orange",
+      "a": "An orange tree",
+      "no": {
+       "An eleventh apple tree": "mixes-up-the-kinds",
+       "A tree with both fruits": "mixes-up-the-kinds"
+      },
+      "show": "An orange seed is sown between ten apple trees."
+     },
+     {
+      "id": "flour",
+      "a": "No, the tiny plants are crushed.",
+      "no": {
+       "Yes, each crumb becomes a plant.": "thinks-any-part-can-grow",
+       "Yes, but much smaller wheat.": "thinks-any-part-can-grow"
+      },
+      "show": "Wheat grains are ground into flour. The flour is watered."
+     },
+     {
+      "id": "palm",
+      "a": "Alive, but at rest",
+      "no": {
+       "Dead, until the water came": "thinks-a-dry-seed-is-dead",
+       "A stone that turned into a seed": "thinks-a-dry-seed-is-dead"
+      },
+      "show": "A date seed lay in a dry ruin for about 2,000 years. Scientists gave it water, and a palm grew."
+     },
+     {
+      "id": "frost",
+      "a": "No, seeds may sprout in spring.",
+      "no": {
+       "Yes, the plant is dead.": "ends-with-the-old-plant",
+       "No, the dead plant wakes up in spring.": "ends-with-the-old-plant"
+      },
+      "show": "Frost kills a pumpkin plant in the fall. Its pumpkins lie on the ground and rot."
+     },
+     {
+      "id": "grandmother",
+      "a": "Its grandparent",
+      "no": {
+       "Its parent": "mixes-up-the-generations",
+       "Its young": "mixes-up-the-generations"
+      },
+      "show": "Bean plant A made a seed. It became plant B. A seed of plant B became plant C."
+     },
+     {
+      "id": "banana",
+      "a": "From shoots of old plants",
+      "no": {
+       "From the soft black dots": "thinks-any-part-can-grow",
+       "From the seeds of plums": "mixes-up-the-kinds"
+      },
+      "show": "The bananas in the store have no hard seeds."
+     },
+     {
+      "id": "poppies",
+      "a": "Hardly any poppies are left.",
+      "no": {
+       "There are as many as ever.": "ends-with-the-old-plant",
+       "The old plants just bloom again.": "ends-with-the-old-plant"
+      },
+      "show": "Poppies live for one summer. Every summer people pick all the flowers of a meadow before there are seeds."
+     },
+     {
+      "id": "potato",
+      "a": "Pieces of one potato plant’s tubers",
+      "no": {
+       "Seeds from the fruits of a hundred different potato plants": "thinks-seeds-make-copies",
+       "Any seeds, as long as the soil is the same": "mixes-up-the-kinds"
+      },
+      "show": "A farmer wants a hundred potato plants that are all alike."
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "save-some-for-next-year",
+   "can": "save",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "f": "a ripe melon",
+      "prep": "rinse the seeds in a bowl until no flesh sticks to them",
+      "dry": "one to two weeks",
+      "exp": "a melon plant; the fruits can differ from the one you ate, since bees carry pollen from melon to melon",
+      "when": "in late spring, when there is no more frost"
+     },
+     {
+      "f": "a ripe tomato",
+      "prep": "squeeze the seeds into a sieve and rinse and rub them under cold water until they are not slippery",
+      "dry": "about one week",
+      "exp": "a tomato plant; from a mixed (F1) kind the fruits can differ from the one you ate",
+      "when": "in early spring, in a pot at a window"
+     },
+     {
+      "f": "a ripe red or yellow bell pepper",
+      "prep": "tap the seeds off with a spoon; they need no rinsing",
+      "dry": "about one week",
+      "exp": "a pepper plant; the fruits can differ from the one you ate",
+      "when": "in early spring, in a pot at a warm window"
+     }
+    ]
+   },
+   "materials": "{f} | a spoon | a plate | a paper envelope | pencil",
+   "setup": "the grown-up cuts it open on a board, alone | your child does the rest, at the table",
+   "ask": "ask: how many seeds are in there? guess, then count, or count a part and work it out | {prep} | spread them on the plate, not on top of each other; let them dry for {dry} | then into the envelope. ask: what must stand on it, so that somebody else could use it next year? | the kind, the date, where it is from | keep it dry and cool | when to sow: {when} | ask: how many plants do you expect? what will their fruits be like? | possible: {exp} | ask: and how many seeds would there be after that round?",
+   "watch": [
+    {
+     "see": "says the new fruits will be just the same",
+     "means": "may forget the second parent",
+     "next": "ask: who brought the pollen to the flower?"
+    },
+    {
+     "see": "writes only: seeds",
+     "means": "may not think of the reader",
+     "next": "say: I find this next year and know nothing; what do I need to know?"
+    },
+    {
+     "see": "nothing comes up in spring",
+     "means": "happens: too old, not ripe, too wet, or grown so that it has no good seeds",
+     "next": "ask: how could we test five of them first? | on a damp paper towel in a warm room"
+    },
+    {
+     "see": "wants to sow at once",
+     "means": "natural",
+     "next": "do it with some of them, in a pot by a window, and keep the others"
+    }
+   ],
+   "safety": "only the grown-up uses the knife | seeds, wet or dry: choking risk for a child under 3 or one who mouths things | bean, seed or bead in the nose or ear: it swells when damp; do not poke or rinse; get medical help at once | no eating of these seeds; leave out any food your child is allergic to; mold on seeds: a grown-up throws them away | rinse and empty the bowl at once | wash hands before and after, also after soil"
+  },
+  {
+   "id": "family-tree-of-a-plant",
+   "can": "tree",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "a sunflower",
+      "life": "one summer",
+      "n": "2",
+      "num": "1, 2, 4, 8",
+      "alive": "only the youngest: each plant dies in the fall"
+     },
+     {
+      "who": "an apple tree",
+      "life": "fifty years or more, with fruit from about its sixth year on",
+      "n": "3",
+      "num": "1, 3, 9, 27",
+      "alive": "all four generations can stand there at the same time"
+     },
+     {
+      "who": "a pea plant",
+      "life": "a few months",
+      "n": "4",
+      "num": "1, 4, 16, 64",
+      "alive": "only the youngest: each plant dies when its peas are ripe"
+     }
+    ]
+   },
+   "materials": "a large sheet of paper | pencil",
+   "setup": "at the top draw {who}: generation one | say: of all its seeds, this many grow up: {n}, and each of those does the same",
+   "ask": "say: draw four generations | ask: how many plants are in each? | answer: {num} | ask: who is the grandparent of the last ones? | generation two | say: it lives for {life} | ask: which generations could be alive at the same time? | answer: {alive} | ask: where on your drawing was the seed? what was it doing? | ask: what would happen to the drawing if in one year nobody made seeds?",
+   "watch": [
+    {
+     "see": "multiplies instead of drawing all of them",
+     "means": "works it out like a scientist",
+     "next": "ask: how many in the tenth generation? use a calculator"
+    },
+    {
+     "see": "draws the old plant again in the next row",
+     "means": "may think that the same plant starts again",
+     "next": "ask: is this the old one, or its young?"
+    },
+    {
+     "see": "says no plant could have so many",
+     "means": "right: in a real field most do not grow up",
+     "next": "ask: what stops them?"
+    },
+    {
+     "see": "asks about their own family",
+     "means": "natural",
+     "next": "answer shortly and kindly; this card stays with plants"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "stages of one plant, once or again": "covered by plant-life-cycle",
+  "how seeds travel": "covered by fruits-and-seed-dispersal",
+  "dandelions": "most make seeds without pollen, so their seeds are copies: an odd case that would blur the rule"
+ },
+ "sources": [
+  "https://yardandgarden.extension.iastate.edu/faq/can-i-grow-apple-tree-seed",
+  "https://ucmp.berkeley.edu/seedplants/seedplantsfr.html",
+  "https://extension.oregonstate.edu/ask-extension/featured/are-volunteer-squash-toxic",
+  "https://en.wikipedia.org/wiki/Judean_date_palm"
+ ]
+}

@@ -1,0 +1,539 @@
+{
+ "topic": "foreshortening",
+ "understand": {
+  "what": "a long thing that points toward you or away from you looks shorter than it is; this is called foreshortening",
+  "turn": "the more it turns toward you, the shorter it looks; at last you see only its end",
+  "near": "the near end looks bigger than the far end, most of all when it is close to your eye",
+  "over": "near parts cover far parts; these overlaps tell the eye that it points at you",
+  "see": "the hand wants to draw the length it knows; measure what you see from your seat"
+ },
+ "can": {
+  "how": {
+   "claim": "recognize",
+   "does": "tells how much length is still to be seen"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "says what changes when a thing turns"
+  },
+  "tube": {
+   "claim": "produce",
+   "does": "draws one tube in three turns"
+  },
+  "soles": {
+   "claim": "transfer",
+   "does": "draws long things that point at the viewer"
+  },
+  "over": {
+   "claim": "produce",
+   "does": "uses overlaps to make a thing come forward"
+  }
+ },
+ "errors": {
+  "draws-the-known-length": {
+   "looks": "gives the thing its full length",
+   "suggests": "knows how long it is",
+   "next": "hold a pencil at arm’s length, one eye shut: how long does it look from here?"
+  },
+  "overlooks-the-turn": {
+   "looks": "does not see that it has turned",
+   "suggests": "may only name the thing",
+   "next": "ask: does it lie across in front of you, or does it point at you?"
+  },
+  "thinks-the-thing-changed": {
+   "looks": "says that the thing itself is shorter or bigger",
+   "suggests": "mixes up how it looks and how it is",
+   "next": "lay it across again and measure it"
+  },
+  "keeps-both-ends-equal": {
+   "looks": "makes near and far end the same",
+   "suggests": "knows that they are the same",
+   "next": "look with one eye shut: which end covers more?"
+  },
+  "shade-will-do-it": {
+   "looks": "wants to show the depth by shading only",
+   "suggests": "may think that dark means deep",
+   "next": "mend the length first, then shade"
+  }
+ },
+ "lines": {
+  "len": "how long does it look from where you are?",
+  "len.full": "you see it from the side, so nothing makes it look shorter",
+  "len.part": "it slants toward you or away from you, so its length looks shorter",
+  "len.end": "it points straight at you, so the front end hides the rest",
+  "turn.tube": "what happens to the round opening?",
+  "turn.tube.why": "from the side the opening is a line, then a narrow oval | when it points at you it is a full circle",
+  "turn.real": "how long is it really?",
+  "turn.real.why": "only the look has changed, not the ruler | lay it across again and compare",
+  "turn.shade": "what must change first?",
+  "turn.shade.why": "as long as the arm is drawn long, it seems to hang down or stick out sideways | shading can help after that",
+  "turn.shoe": "what covers part of your legs?",
+  "turn.shoe.why": "your feet stand up in front of what lies behind them | such overlaps show the depth",
+  "turn.near": "which end is bigger in your drawing?",
+  "turn.near.why": "near things take up more room for the eye | the closer you are, the more it shows",
+  "turn.away": "what can you see at the end?",
+  "turn.away.why": "pointing away shortens a thing just as pointing toward you | the long side has gone from view",
+  "turn.far": "how does the snout look?",
+  "turn.far.why": "what is nearer takes up more room for the eye. From farther off the difference would be smaller.",
+  "turn.check": "what helps most?",
+  "turn.check.why": "hold the pencil at arm’s length, one eye shut | that measures the look, not the thing",
+  "turn.order": "how do you draw them?",
+  "turn.order.why": "the nearest ring hides a bit of the one behind it | this overlap says: it points at you"
+ },
+ "tasks": [
+  {
+   "id": "how-much-of-its-length-can-you-see",
+   "can": "how",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "ask": "len",
+    "groups": {
+     "full": "Its full length",
+     "part": "Shorter than it is",
+     "end": "Only its end"
+    },
+    "items": [
+     {
+      "t": "A ruler held level across in front of you",
+      "g": "full",
+      "e": {
+       "part": "overlooks-the-turn",
+       "end": "overlooks-the-turn"
+      }
+     },
+     {
+      "t": "A long train, seen from the side across a field",
+      "g": "full",
+      "e": {
+       "part": "overlooks-the-turn",
+       "end": "overlooks-the-turn"
+      }
+     },
+     {
+      "t": "A paper tube on a shelf at eye level, lying from left to right",
+      "g": "full",
+      "e": {
+       "part": "overlooks-the-turn",
+       "end": "overlooks-the-turn"
+      }
+     },
+     {
+      "t": "A bus that stands sideways to you",
+      "g": "full",
+      "e": {
+       "part": "overlooks-the-turn",
+       "end": "overlooks-the-turn"
+      }
+     },
+     {
+      "t": "A flagpole straight in front of you, seen from far off",
+      "g": "full",
+      "e": {
+       "part": "overlooks-the-turn",
+       "end": "overlooks-the-turn"
+      }
+     },
+     {
+      "t": "A snake stretched out from left to right along a far wall",
+      "g": "full",
+      "e": {
+       "part": "overlooks-the-turn",
+       "end": "overlooks-the-turn"
+      }
+     },
+     {
+      "t": "A bench, seen exactly from its long side",
+      "g": "full",
+      "e": {
+       "part": "overlooks-the-turn",
+       "end": "overlooks-the-turn"
+      }
+     },
+     {
+      "t": "A ruler with one end tipped toward you",
+      "g": "part",
+      "e": {
+       "full": "draws-the-known-length",
+       "end": "overlooks-the-turn"
+      }
+     },
+     {
+      "t": "A train that comes around a bend, half turned to you",
+      "g": "part",
+      "e": {
+       "full": "draws-the-known-length",
+       "end": "overlooks-the-turn"
+      }
+     },
+     {
+      "t": "A paper tube with its open end turned halfway to you",
+      "g": "part",
+      "e": {
+       "full": "draws-the-known-length",
+       "end": "overlooks-the-turn"
+      }
+     },
+     {
+      "t": "A bus that has just begun to turn toward your street",
+      "g": "part",
+      "e": {
+       "full": "draws-the-known-length",
+       "end": "overlooks-the-turn"
+      }
+     },
+     {
+      "t": "A ladder on the ground that runs slantwise away from you",
+      "g": "part",
+      "e": {
+       "full": "draws-the-known-length",
+       "end": "overlooks-the-turn"
+      }
+     },
+     {
+      "t": "A toy crocodile with its snout turned halfway to you",
+      "g": "part",
+      "e": {
+       "full": "draws-the-known-length",
+       "end": "overlooks-the-turn"
+      }
+     },
+     {
+      "t": "A pencil on the table, its tip turned partly toward you",
+      "g": "part",
+      "e": {
+       "full": "draws-the-known-length",
+       "end": "overlooks-the-turn"
+      }
+     },
+     {
+      "t": "A paper tube that points right at your eye",
+      "g": "end",
+      "e": {
+       "full": "draws-the-known-length",
+       "part": "overlooks-the-turn"
+      }
+     },
+     {
+      "t": "A train on a straight track, coming exactly toward the camera",
+      "g": "end",
+      "e": {
+       "full": "draws-the-known-length",
+       "part": "overlooks-the-turn"
+      }
+     },
+     {
+      "t": "A rolled-up rug, seen exactly from one end",
+      "g": "end",
+      "e": {
+       "full": "draws-the-known-length",
+       "part": "overlooks-the-turn"
+      }
+     },
+     {
+      "t": "A pipe that you look straight through",
+      "g": "end",
+      "e": {
+       "full": "draws-the-known-length",
+       "part": "overlooks-the-turn"
+      }
+     },
+     {
+      "t": "A loaf of bread, seen exactly from its short side",
+      "g": "end",
+      "e": {
+       "full": "draws-the-known-length",
+       "part": "overlooks-the-turn"
+      }
+     },
+     {
+      "t": "A log in a woodpile: you see just the round cut",
+      "g": "end",
+      "e": {
+       "full": "draws-the-known-length",
+       "part": "overlooks-the-turn"
+      }
+     },
+     {
+      "t": "A closed umbrella that points exactly at the camera",
+      "g": "end",
+      "e": {
+       "full": "draws-the-known-length",
+       "part": "overlooks-the-turn"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-changes-when-it-turns",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "gen": "askAbout",
+   "params": {
+    "ask": "turn",
+    "items": [
+     {
+      "id": "tube",
+      "show": "A tube lies across in front of you. You turn one open end slowly toward your eye.",
+      "a": "It gets rounder",
+      "no": {
+       "It gets flatter, until it is only a line": "overlooks-the-turn",
+       "Nothing, as the tube is the same": "overlooks-the-turn"
+      }
+     },
+     {
+      "id": "real",
+      "show": "A ruler points toward you and looks as short as your thumb.",
+      "a": "As long as before",
+      "no": {
+       "As short as your thumb, as you can see": "thinks-the-thing-changed",
+       "Half as long": "thinks-the-thing-changed"
+      }
+     },
+     {
+      "id": "shade",
+      "show": "A toy arm points at you. In the drawing it has its full length, with a lot of shading.",
+      "a": "Its length",
+      "no": {
+       "The shading, which must be much darker still": "shade-will-do-it",
+       "Its color": "shade-will-do-it"
+      }
+     },
+     {
+      "id": "shoe",
+      "show": "You sit on the floor, legs straight out in front of you, and draw what you see.",
+      "a": "Your shoes, with your feet in them",
+      "no": {
+       "Nothing, because legs are long": "draws-the-known-length",
+       "Your shoulders": "overlooks-the-turn"
+      }
+     },
+     {
+      "id": "near",
+      "show": "A long loaf of bread lies close to you and points away.",
+      "a": "The near one",
+      "no": {
+       "Both ends, as the loaf is even": "keeps-both-ends-equal",
+       "The far one": "keeps-both-ends-equal"
+      }
+     },
+     {
+      "id": "away",
+      "show": "A toy car stands sideways to you. Then it turns and drives straight away from you.",
+      "a": "Only its back",
+      "no": {
+       "Its whole side, only smaller and smaller": "draws-the-known-length",
+       "Its roof": "overlooks-the-turn"
+      }
+     },
+     {
+      "id": "far",
+      "show": "You photograph a big toy dinosaur from very close. Its snout points at the camera.",
+      "a": "Much bigger than its tail, as it is so near",
+      "no": {
+       "Tiny, as snouts are smaller than bellies": "keeps-both-ends-equal",
+       "Just as it looks from the side": "draws-the-known-length"
+      }
+     },
+     {
+      "id": "check",
+      "show": "You are not sure how long the slanted tube looks from your chair.",
+      "a": "Measuring with a pencil",
+      "no": {
+       "Laying a ruler on the tube itself": "draws-the-known-length",
+       "Thinking hard about how long tubes are": "draws-the-known-length"
+      }
+     },
+     {
+      "id": "order",
+      "show": "Three rings sit on a stick that points almost at you. You can see all three.",
+      "a": "Each one covers a part of the ring that is right behind it",
+      "no": {
+       "Side by side, with gaps in between": "draws-the-known-length",
+       "All in one place, so that two of them cannot be seen": "overlooks-the-turn"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-tube-three-turns",
+   "can": "tube",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "an empty paper tube",
+      "mark": "three rings drawn around it with a felt-tip pen, at equal gaps"
+     },
+     {
+      "thing": "an empty long, narrow box, such as one for spaghetti",
+      "mark": "three stripes around it, at equal gaps"
+     },
+     {
+      "thing": "a rolled-up magazine with a bit of tape",
+      "mark": "three strips of paper around it, at equal gaps"
+     }
+    ]
+   },
+   "materials": "{thing}, with {mark} | a table, a cushion or a book to prop it up | paper folded in three | a blunt pencil",
+   "setup": "it lies on the table, two steps away from your child",
+   "ask": "turn one: it lies across. turn two: it slants toward your child. turn three: it points nearly straight at your child | before each: how long will it look? show it with two fingers in the air | then measure: arm straight, one eye shut, slide the thumb along the pencil | draw all three beside each other | look at the stripes: what happens to the gaps? they get narrower | ask: in turn three, what do you see most of?",
+   "watch": [
+    {
+     "see": "the drawings get shorter from turn to turn",
+     "means": "trusts the eye",
+     "next": "ask: what did the front end do meanwhile?"
+    },
+    {
+     "see": "all three have the same length",
+     "means": "draws the length it knows",
+     "next": "measure once more and compare with the drawing"
+    },
+    {
+     "see": "the stripes stay straight on a round thing",
+     "means": "has looked at the length only",
+     "next": "ask: do they bend? which way?"
+    },
+    {
+     "see": "laughs because turn three looks wrong",
+     "means": "it feels odd to most people",
+     "next": "hold the drawing at arm’s length and close one eye"
+    }
+   ],
+   "safety": "blunt end of the pencil up, away from all faces, an arm’s length clear on every side; nobody walks with it held out | pencils and pens: point down when walking about"
+  },
+  {
+   "id": "it-is-coming-at-me",
+   "can": "soles",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "your child’s own legs and shoes, while your child sits on the floor with straight legs",
+      "big": "the shoes",
+      "hidden": "most of the shins"
+     },
+     {
+      "thing": "a toy animal with a long snout or trunk, turned toward you",
+      "big": "the snout",
+      "hidden": "part of the head and the body"
+     },
+     {
+      "thing": "a stuffed glove on a stick-like paper tube that points at you, like an arm",
+      "big": "the glove",
+      "hidden": "most of the tube"
+     }
+    ]
+   },
+   "materials": "paper on a firm board | a pencil, an eraser | for the subject: what is named below",
+   "setup": "subject: {thing} | your child sees it from close by, head still",
+   "ask": "say: draw only what you see from here | first the part that is nearest: {big}. draw it large | then what looks out from behind it; it will be short | for you, what is hidden: {hidden} | check the gaps beside it: which shape does the floor have there? | then hold a pencil out and compare: how wide is the front part, how long the rest? | ask: what does your head say the length should be? what do your eyes say?",
+   "watch": [
+    {
+     "see": "the near part is big, the rest short",
+     "means": "draws what it sees",
+     "next": "ask: which line did the most for the depth?"
+    },
+    {
+     "see": "draws the hidden part too",
+     "means": "knows that it is there",
+     "next": "say: point at it; can you see it from here?"
+    },
+    {
+     "see": "the length grows while drawing",
+     "means": "the head takes over",
+     "next": "mark the far end first with a dot"
+    },
+    {
+     "see": "moves the head all the time",
+     "means": "and so the view changes",
+     "next": "let your child line up two things and keep them so"
+    }
+   ],
+   "safety": "sit on a clear floor | pencils and pens: point down when walking about | small pieces: choking risk for a child under 3 or one who mouths things (eraser, small toy parts)"
+  },
+  {
+   "id": "cut-out-and-come-forward",
+   "can": "over",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "what": "a crocodile that swims straight toward us",
+      "parts": "snout, head, body, tail tip"
+     },
+     {
+      "what": "a train that comes toward us out of a bend",
+      "parts": "engine and three cars"
+     },
+     {
+      "what": "a robot that stretches an arm out to us",
+      "parts": "hand, lower arm, upper arm, shoulder"
+     }
+    ]
+   },
+   "materials": "colored paper | scissors, a glue stick | a big sheet",
+   "setup": "no example first",
+   "ask": "say: make {what}, from {parts}, all cut out one by one | first try: lay them side by side without overlap. does it come toward us? | second try: slide them behind each other, the nearest on top. make the nearest one bigger if you like | third try: draw the shapes even shorter | choose, glue | show both ways to somebody: which one comes at you? | ask: what did more: the overlap, the size, or the short shapes?",
+   "watch": [
+    {
+     "see": "uses overlap and size together",
+     "means": "has two tools",
+     "next": "ask: which one could you leave out?"
+    },
+    {
+     "see": "the back pieces lie on top",
+     "means": "then it goes away from us",
+     "next": "say: funny, now it backs off! which piece is nearest?"
+    },
+    {
+     "see": "makes the far pieces longer to be seen",
+     "means": "does not want to lose them",
+     "next": "ask: must one see all of it to know that it is there?"
+    },
+    {
+     "see": "the viewer cannot decide",
+     "means": "the steps in size are small",
+     "next": "make the front piece twice as wide"
+    }
+   ],
+   "safety": "scissors: blunt ones, sitting down; no knife, no loose blade | small pieces: choking risk for a child under 3 or one who mouths things (paper bits)"
+  }
+ ],
+ "left_out": {
+  "real arms that reach at the viewer": "a toy or your own shoes do the same job without staring at anybody",
+  "websites with people to draw": "they often show people without clothes",
+  "lines that meet in a point": "one-point-perspective"
+ },
+ "sources": [
+  "https://www.thehistoryofart.org/topics/perspective-in-art/foreshortening/",
+  "https://tate.org.uk/art/art-terms/f/foreshortening",
+  "https://nationalgallery.org.uk/paintings/glossary/foreshorten (summary only)",
+  "https://link.springer.com/10.1038/s41598-022-18858-6 (summary only)"
+ ]
+}

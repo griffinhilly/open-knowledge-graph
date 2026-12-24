@@ -1,0 +1,652 @@
+{
+ "topic": "photosynthesis-intro",
+ "understand": {
+  "what": "with light, a green plant makes sugar from water and carbon dioxide, a gas in the air; oxygen is set free",
+  "food": "the sugar is the plant’s food; soil gives water and a few minerals, not food",
+  "stuff": "most of the dry stuff in a tree comes from the air, and nearly all the rest from water",
+  "where": "it goes on in the green chloroplasts, only while there is light",
+  "night": "a plant also uses sugar and oxygen for energy, day and night, just as we do",
+  "all": "nearly all food on Earth, and nearly all the oxygen in the air, goes back to photosynthesis; algae in the sea do about half of it"
+ },
+ "can": {
+  "inout": {
+   "claim": "recognize",
+   "does": "tells what goes in, what comes out, and what has no part in it"
+  },
+  "reason": {
+   "claim": "explain",
+   "does": "uses photosynthesis to explain what is seen"
+  },
+  "path": {
+   "claim": "produce",
+   "does": "follows water, light and carbon step by step"
+  },
+  "shade": {
+   "claim": "transfer",
+   "does": "tests what a green leaf does without light"
+  },
+  "count": {
+   "claim": "transfer",
+   "does": "checks that nothing gets lost by counting the atoms"
+  },
+  "trace": {
+   "claim": "transfer",
+   "does": "follows a thing in the house back to air, water and light"
+  }
+ },
+ "errors": {
+  "goes-by-the-color": {
+   "looks": "goes only by the color that is seen",
+   "suggests": "may not know that other colors can hide the green",
+   "next": "say: a dark red leaf has green in it too"
+  },
+  "starts-at-the-end": {
+   "looks": "puts the steps in backward order",
+   "suggests": "may have read the question the other way round",
+   "next": "ask: which one is at the very start?"
+  },
+  "stops-at-the-animal": {
+   "looks": "stops at the animal or the store",
+   "suggests": "may not go back to the plant",
+   "next": "ask: and what did that one eat?"
+  },
+  "swaps-in-and-out": {
+   "looks": "mixes up what goes in and what comes out",
+   "suggests": "may think of our own breathing",
+   "next": "draw a leaf with arrows: in on the left, out on the right"
+  },
+  "swaps-two-steps": {
+   "looks": "has one or two steps out of place",
+   "suggests": "may know the start and the end but not the middle",
+   "next": "ask: could this step happen if that one had not happened yet?"
+  },
+  "takes-soil-for-food": {
+   "looks": "says plants eat soil or live on fertilizer",
+   "suggests": "the most common idea about plants, at any age; the words plant food on a bag lead there",
+   "next": "ask: how do water plants grow with no soil at all?"
+  },
+  "thinks-all-around-a-plant-is-used": {
+   "looks": "counts in something that only lies near the plant",
+   "suggests": "may tick everything that belongs to gardens",
+   "next": "ask: is it used up when sugar is made?"
+  },
+  "thinks-dark-feeds-plants": {
+   "looks": "says the plant lived on the dark or on nothing",
+   "suggests": "may not think of what is stored in the seed",
+   "next": "ask: what was inside the seed?"
+  },
+  "thinks-light-turns-into-stuff": {
+   "looks": "says the light becomes wood or sugar",
+   "suggests": "may not separate energy from stuff",
+   "next": "ask: can you put light on a scale?"
+  },
+  "thinks-plants-never-use-oxygen": {
+   "looks": "says plants never need oxygen",
+   "suggests": "school books often show only one half",
+   "next": "ask: what does the plant live on at night?"
+  },
+  "thinks-only-of-land-plants": {
+   "looks": "leaves out what is green in the water",
+   "suggests": "may think only of plants on land",
+   "next": "ask: what does a green thing need to make sugar? is that there in the sea?"
+  }
+ },
+ "lines": {
+  "in-or-out": "a leaf makes sugar in the light. does this go in, does it come out, or neither?",
+  "in-or-out.in": "light, water and carbon dioxide go in: light gives the energy, the other two are the stuff",
+  "in-or-out.out": "sugar and oxygen come out: the sugar feeds the plant, and much of the oxygen goes into the air",
+  "in-or-out.no": "it may be near a plant, or help it to grow in other ways, but no sugar is made from it",
+  "in-or-out.w6": "the bubbles in soda water are carbon dioxide, the gas that a leaf takes in",
+  "in-or-out.w7": "fires and animals give off carbon dioxide; a leaf takes it in",
+  "in-or-out.w12": "we need oxygen from the air; a leaf in the light sets it free",
+  "in-or-out.w13": "that is sugar, made in the leaves and carried to the grape",
+  "leaf-why.willow": "where did most of the tree come from?",
+  "leaf-why.willow.why": "the soil had hardly lost anything; the wood was built from water and a gas in the air, with the energy of light",
+  "leaf-why.night": "does it use oxygen now?",
+  "leaf-why.night.why": "a tree frees energy from its sugar with oxygen all the time; by day it makes far more oxygen than it uses",
+  "leaf-why.patches": "which part makes sugar?",
+  "leaf-why.patches.why": "the green stuff that catches the light is missing in the white patches",
+  "leaf-why.red-leaf": "can these leaves make sugar?",
+  "leaf-why.red-leaf.why": "the red only covers the green; without green stuff such a tree could not live",
+  "leaf-why.bag": "is it food, as sugar is?",
+  "leaf-why.bag.why": "minerals are a little like vitamins: needed in small amounts, but nobody can live on them; the food is sugar",
+  "leaf-why.closet": "what has it been living on?",
+  "leaf-why.closet.why": "the seed holds stored food; when that is gone, the plant needs light or it dies",
+  "leaf-why.cheese": "where did the energy for running come from in the first place?",
+  "leaf-why.cheese.why": "cheese comes from milk, milk from grass, and the grass made its sugar with light",
+  "leaf-why.bubbles": "what is in the bubbles?",
+  "leaf-why.bubbles.why": "in the light the plant sets oxygen free, faster than the water can take it up",
+  "leaf-why.sea": "what do these algae do for the air?",
+  "leaf-why.sea.why": "algae in the sea do about half of all the photosynthesis on Earth",
+  "way-water": "follow the water, from the cloud into the sugar. put these in order",
+  "way-water.why": "water comes in through the roots and goes up to the leaves; sugar goes the other way, down to the roots too",
+  "way-energy": "follow the energy, from the sun to a runner. put these in order",
+  "way-energy.why": "plants catch the light and store its energy in sugar and starch; the runner uses it",
+  "way-carbon": "follow the carbon, from the air and back to the air. it starts in the air. put these in order",
+  "way-carbon.why": "the same carbon goes round: from the air into the plant, and back when wood rots or burns"
+ },
+ "tasks": [
+  {
+   "id": "in-out-or-neither",
+   "can": "inout",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "in-or-out",
+    "groups": {
+     "in": "It goes in.",
+     "out": "It comes out.",
+     "no": "Neither of the two"
+    },
+    "items": [
+     {
+      "t": "sunlight on a leaf",
+      "g": "in",
+      "e": {
+       "out": "swaps-in-and-out",
+       "no": "swaps-in-and-out"
+      }
+     },
+     {
+      "t": "light from a bright lamp",
+      "g": "in",
+      "e": {
+       "out": "swaps-in-and-out",
+       "no": "swaps-in-and-out"
+      }
+     },
+     {
+      "t": "water that the roots have taken up",
+      "g": "in",
+      "e": {
+       "out": "swaps-in-and-out",
+       "no": "swaps-in-and-out"
+      }
+     },
+     {
+      "t": "rain that has soaked down to the roots",
+      "g": "in",
+      "e": {
+       "out": "swaps-in-and-out",
+       "no": "swaps-in-and-out"
+      }
+     },
+     {
+      "t": "carbon dioxide from the air",
+      "g": "in",
+      "e": {
+       "out": "swaps-in-and-out",
+       "no": "swaps-in-and-out"
+      }
+     },
+     {
+      "t": "the gas that makes the bubbles in soda water",
+      "g": "in",
+      "e": {
+       "out": "swaps-in-and-out",
+       "no": "swaps-in-and-out"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "the gas that a fire and an animal give off",
+      "g": "in",
+      "e": {
+       "out": "swaps-in-and-out",
+       "no": "swaps-in-and-out"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "oxygen for the air",
+      "g": "out",
+      "e": {
+       "in": "swaps-in-and-out",
+       "no": "swaps-in-and-out"
+      }
+     },
+     {
+      "t": "the sugar that feeds the whole plant",
+      "g": "out",
+      "e": {
+       "in": "swaps-in-and-out",
+       "no": "swaps-in-and-out"
+      }
+     },
+     {
+      "t": "bubbles of oxygen on a water plant in the sun",
+      "g": "out",
+      "e": {
+       "in": "swaps-in-and-out",
+       "no": "swaps-in-and-out"
+      }
+     },
+     {
+      "t": "the sugar that is later turned into wood",
+      "g": "out",
+      "e": {
+       "in": "swaps-in-and-out",
+       "no": "swaps-in-and-out"
+      }
+     },
+     {
+      "t": "the gas that we need from every breath",
+      "g": "out",
+      "e": {
+       "in": "swaps-in-and-out",
+       "no": "swaps-in-and-out"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "the sweet stuff that makes a grape sweet",
+      "g": "out",
+      "e": {
+       "in": "swaps-in-and-out",
+       "no": "swaps-in-and-out"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "the sugar that is packed into a potato as starch",
+      "g": "out",
+      "e": {
+       "in": "swaps-in-and-out",
+       "no": "swaps-in-and-out"
+      }
+     },
+     {
+      "t": "a handful of soil",
+      "g": "no",
+      "e": {
+       "in": "takes-soil-for-food",
+       "out": "takes-soil-for-food"
+      }
+     },
+     {
+      "t": "the worms around the roots",
+      "g": "no",
+      "e": {
+       "in": "thinks-all-around-a-plant-is-used",
+       "out": "thinks-all-around-a-plant-is-used"
+      }
+     },
+     {
+      "t": "the flowerpot",
+      "g": "no",
+      "e": {
+       "in": "thinks-all-around-a-plant-is-used",
+       "out": "thinks-all-around-a-plant-is-used"
+      }
+     },
+     {
+      "t": "the wind that shakes the leaf",
+      "g": "no",
+      "e": {
+       "in": "thinks-all-around-a-plant-is-used",
+       "out": "thinks-all-around-a-plant-is-used"
+      }
+     },
+     {
+      "t": "a stick that holds the plant up",
+      "g": "no",
+      "e": {
+       "in": "thinks-all-around-a-plant-is-used",
+       "out": "thinks-all-around-a-plant-is-used"
+      }
+     },
+     {
+      "t": "a bee on the flower",
+      "g": "no",
+      "e": {
+       "in": "thinks-all-around-a-plant-is-used",
+       "out": "thinks-all-around-a-plant-is-used"
+      }
+     },
+     {
+      "t": "kind words spoken to the plant",
+      "g": "no",
+      "e": {
+       "in": "thinks-all-around-a-plant-is-used",
+       "out": "thinks-all-around-a-plant-is-used"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "why-is-that",
+   "can": "reason",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "leaf-why",
+    "items": [
+     {
+      "id": "willow",
+      "a": "From water and air",
+      "no": {
+       "From the soil in the tub": "takes-soil-for-food",
+       "From light that turned into wood": "thinks-light-turns-into-stuff"
+      },
+      "show": "Long ago a man grew a small willow in a tub for five years, with rainwater only. The tree gained 160 pounds. The dry soil lost two ounces."
+     },
+     {
+      "id": "night",
+      "a": "Yes, all day and all night",
+      "no": {
+       "No, plants only give oxygen": "thinks-plants-never-use-oxygen",
+       "No, it is fast asleep now": "thinks-plants-never-use-oxygen"
+      },
+      "show": "It is midnight. A tree stands in the dark."
+     },
+     {
+      "id": "patches",
+      "a": "The green part",
+      "no": {
+       "The white part": "goes-by-the-color",
+       "Both, all of the leaf does": "goes-by-the-color"
+      },
+      "show": "A leaf is green with pure white patches."
+     },
+     {
+      "id": "red-leaf",
+      "a": "Yes, with the hidden green",
+      "no": {
+       "No, only leaves that look green can": "goes-by-the-color",
+       "No, red ones feed on the soil": "takes-soil-for-food"
+      },
+      "show": "Some trees have dark red leaves all summer. Under the red there is green, too."
+     },
+     {
+      "id": "bag",
+      "a": "No, it gives the plant no energy.",
+      "no": {
+       "Yes, the roots eat it for energy.": "takes-soil-for-food",
+       "Yes, plants get most of their stuff from it.": "takes-soil-for-food"
+      },
+      "show": "A bag of fertilizer has the words plant food on it. In it are minerals."
+     },
+     {
+      "id": "closet",
+      "a": "On food from inside the seed",
+      "no": {
+       "On the dark": "thinks-dark-feeds-plants",
+       "On the soil around it": "takes-soil-for-food"
+      },
+      "show": "A bean sprouts in a dark closet. After ten days it is long, thin and pale."
+     },
+     {
+      "id": "cheese",
+      "a": "From sunlight",
+      "no": {
+       "From the cow": "stops-at-the-animal",
+       "From the store": "stops-at-the-animal"
+      },
+      "show": "You eat a piece of cheese and then run."
+     },
+     {
+      "id": "bubbles",
+      "a": "Mostly oxygen",
+      "no": {
+       "Carbon dioxide that it made from light": "swaps-in-and-out",
+       "Food that comes up from the mud": "takes-soil-for-food"
+      },
+      "show": "A water plant in a pond is covered with small bubbles, on sunny days only."
+     },
+     {
+      "id": "sea",
+      "a": "They set oxygen free.",
+      "no": {
+       "Nothing, only trees do that.": "thinks-only-of-land-plants",
+       "They use up all its oxygen.": "swaps-in-and-out"
+      },
+      "show": "Far out at sea there are no trees. The water is full of green algae, too small to see."
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "follow-one-thing",
+   "can": "path",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "way-water",
+      "steps": [
+       "Rain falls from a cloud.",
+       "It soaks down between the roots.",
+       "Fine root hairs take it up.",
+       "It climbs through the stem.",
+       "It reaches a green cell in a leaf.",
+       "In the light, it becomes part of sugar."
+      ]
+     },
+     {
+      "id": "way-energy",
+      "steps": [
+       "Light leaves the sun.",
+       "A wheat leaf catches it.",
+       "Its energy is stored in sugar.",
+       "The plant packs it into the grain as starch.",
+       "The grain is baked into bread.",
+       "A runner uses it to run."
+      ]
+     },
+     {
+      "id": "way-carbon",
+      "steps": [
+       "Carbon dioxide drifts past a tree.",
+       "It slips into a leaf through a tiny pore.",
+       "It is built into sugar.",
+       "The sugar is turned into wood.",
+       "The old tree falls and rots.",
+       "The gas is back in the air."
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "a-window-on-a-leaf",
+   "can": "shade",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "what": "one leaf of a houseplant that stands by a window, a strip of dark paper and tape",
+      "how": "fold a strip of dark paper over half of the leaf and hold it with tape on the paper, not on the leaf",
+      "wait": "two to three weeks; look under it once a week",
+      "see": "the covered half is often paler; a tough old leaf may hardly change"
+     },
+     {
+      "what": "a piece of lawn where you may do that, a sheet of thick cardboard and four flat stones",
+      "how": "lay a sheet of thick cardboard on the grass; a grown-up lays a flat stone on each corner",
+      "wait": "about one week",
+      "see": "the grass under it is yellowish and longer or limp; beside it, it stayed green"
+     },
+     {
+      "what": "two pots of the same herb",
+      "how": "put one by the window and one in a cupboard, and water both alike",
+      "wait": "one to two weeks",
+      "see": "the one in the dark gets pale, thin and long, or drops leaves"
+     }
+    ]
+   },
+   "materials": "{what} | paper and pencil for notes",
+   "setup": "{how} | keep everything else the same: water and warmth",
+   "ask": "ask first: what do you think will change without light? why? | wait: {wait} | usual result: {see} | ask: what could the part in the dark not make? | sugar | ask: where did it get sugar meanwhile? | from the other leaves or from what was stored | ask: does it help to give more fertilizer instead of light? why not? | then give it light again: what do you expect now?",
+   "watch": [
+    {
+     "see": "says the leaf was hungry",
+     "means": "a good way to put it: it made no sugar",
+     "next": "ask: and what does the plant make the sugar from?"
+    },
+    {
+     "see": "says the leaf was cold or thirsty",
+     "means": "a fair thought: covers change more than light",
+     "next": "ask: how could we test that? | cover another part with clear plastic wrap, so that light gets in"
+    },
+    {
+     "see": "nothing changed",
+     "means": "happens with tough leaves or a short time",
+     "next": "write down: no change yet, and wait another week"
+    },
+    {
+     "see": "says the paper sucked the color out",
+     "means": "may think the green is a paint",
+     "next": "say: the green stuff breaks down and is built again; without light too little is built"
+    }
+   ],
+   "safety": "only plants you know are safe; nothing in the mouth; wash hands after | plastic wrap only on the plant, never near a face; a grown-up puts it away | cardboard on grass: the grown-up lifts it off, far edge first, child behind the grown-up, since an animal may rest under it | not under a tree with a climbing plant on it (poison ivy)"
+  },
+  {
+   "id": "nothing-gets-lost",
+   "can": "count",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "1",
+      "c": "6",
+      "h": "12",
+      "o": "18",
+      "back": "6 carbon, 12 hydrogen and 6 oxygen in the sugar; 12 oxygen in the oxygen gas"
+     },
+     {
+      "n": "2",
+      "c": "12",
+      "h": "24",
+      "o": "36",
+      "back": "12 carbon, 24 hydrogen and 12 oxygen in the sugar; 24 oxygen in the oxygen gas"
+     },
+     {
+      "n": "10",
+      "c": "60",
+      "h": "120",
+      "o": "180",
+      "back": "60 carbon, 120 hydrogen and 60 oxygen in the sugar; 120 oxygen in the oxygen gas"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write down: carbon dioxide has 1 carbon and 2 oxygen atoms; water has 2 hydrogen and 1 oxygen | sugar (glucose) has 6 carbon, 12 hydrogen and 6 oxygen; oxygen gas has 2 oxygen | for one sugar a leaf uses 6 carbon dioxide and 6 water, and 6 oxygen gas come out",
+   "ask": "say: today the leaf makes this many sugars: {n} | ask: how many atoms of each kind go in? | answer: carbon {c}, hydrogen {h}, oxygen {o} | ask: how many come out? | answer: {back} | ask: is anything missing? what does the light do, if it is not in the count? | answer: light brings the energy, not stuff | ask: how did you check it?",
+   "watch": [
+    {
+     "see": "finds the same numbers on both sides",
+     "means": "may see that stuff is only put together in another way",
+     "next": "ask: so what is a tree made of?"
+    },
+    {
+     "see": "forgets that carbon dioxide has oxygen too",
+     "means": "a frequent slip",
+     "next": "draw each one as circles with letters and count again"
+    },
+    {
+     "see": "looks for the light in the count",
+     "means": "may think that light is stuff",
+     "next": "say: light has no atoms; it is what makes the change possible"
+    },
+    {
+     "see": "finds the letters and numbers too much",
+     "means": "this is a hard card",
+     "next": "draw it for one sugar only, with colored circles"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "made-of-air",
+   "can": "trace",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a wooden spoon",
+      "way": "wood, from a tree, which built it from carbon dioxide and water, with light",
+      "two": "a cotton shirt"
+     },
+     {
+      "thing": "a cotton shirt",
+      "way": "cotton fibers, from a cotton plant, which built them from carbon dioxide and water, with light",
+      "two": "a slice of bread"
+     },
+     {
+      "thing": "a sheet of paper",
+      "way": "mostly wood fibers, from trees, which built them from carbon dioxide and water, with light",
+      "two": "an egg"
+     }
+    ]
+   },
+   "materials": "{thing}",
+   "setup": "your child holds {thing}",
+   "ask": "say: most of this was once in the air. how can that be? go back step by step | answer: {way} | ask: what did the soil give? | water, and a little of some minerals | then ask: can you do the same with {two}? | then ask: find something here that never was a plant. how do you know? | for example a stone, a steel pan or a glass",
+   "watch": [
+    {
+     "see": "goes back as far as the air",
+     "means": "may have the main idea of this page",
+     "next": "ask: and when the wood rots or burns, where does it go?"
+    },
+    {
+     "see": "stops at the soil",
+     "means": "the most common idea",
+     "next": "tell the story of the willow in the tub: where did 160 pounds come from?"
+    },
+    {
+     "see": "says air weighs nothing",
+     "means": "may think that air is nothing",
+     "next": "ask: what makes a ball hard when it is pumped up?"
+    },
+    {
+     "see": "names plastic as something that never was alive",
+     "means": "careful: most plastic is made from oil and gas, which came mostly from tiny sea life long ago",
+     "next": "say: that one is tricky; look it up together"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "boiling leaves in alcohol to test for starch": "burns and fire",
+  "water plants in a jar": "pond water and plants should stay where they are; the bubbles are told instead",
+  "plants need water, light and air": "covered by what-plants-need-to-grow",
+  "chloroplasts and mitochondria": "covered by plant-vs-animal-cells and cell-parts-and-jobs"
+ },
+ "sources": [
+  "https://beyondpenguins.ehe.osu.edu/?p=2290",
+  "https://arboretum.harvard.edu/wp-content/uploads/2020/07/Energy-flow-misconceptions.pdf (summary only)",
+  "https://arxiv.org/pdf/astro-ph/0610926 (summary only)",
+  "https://en.wikipedia.org/wiki/Jan_Baptist_van_Helmont",
+  "https://phys.org/news/2021-08-humans-oxygen-ocean-life.html"
+ ]
+}

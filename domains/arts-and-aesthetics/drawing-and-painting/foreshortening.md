@@ -26,60 +26,82 @@ status: validated
 # Foreshortening
 
 ## Core Idea
-Foreshortening is the apparent compression of a form that is oriented toward or away from the viewer, caused by the same perspective principles that make railroad tracks seem to converge. A forearm pointing directly at the viewer appears very short — perhaps a third of its actual length — even though the circles of the knuckles remain full size. Drawing foreshortened forms requires abandoning knowledge of 'how long an arm is' and drawing only what is seen: overlapping shapes, compressed lengths, and the ellipses of rounded cross-sections. It is one of the most counterintuitive challenges in observational drawing.
+A long thing that points toward you or away from you looks shorter than it is. This is called foreshortening. The more it turns to you, the shorter it looks, until at last you see only its end. The near end looks bigger and covers part of what lies behind. The thing itself has not changed. It is hard to draw because you know how long it really is, so measure what you see.
 
 ## How It's Best Learned
-Practice by drawing your own arm extended toward you in a mirror. Compare the apparent length to the width. Then work with posed figures on Quickposes filtered to foreshortening views. Use negative space around the foreshortened limb to check accuracy.
+Use toys and your own shoes, and no websites with models. Hold the pencil away from faces, and never walk with it held out.
+
+1. Take a paper tube and draw three rings around it, at equal gaps.
+2. Lay it across in front of you and draw it.
+3. Turn one end halfway toward you. Before you draw, measure: arm straight, one eye shut, slide your thumb along a pencil, blunt end up.
+4. Turn it until it points nearly at you and draw it again. Look at the rings. The gaps shrink, and each ring covers part of the next.
+5. Sit on the floor with your legs straight and draw your own shoes and legs. Draw the shoes first and large, then the little that shows behind them.
+6. Then draw a toy animal whose snout points at you.
+
+If it always gets too long, mark the far end with a dot first. If it looks flat, check which part covers which. If you do not believe it, close one eye and look past the edge of your drawing at the thing.
+
+Sit on a clear floor.
 
 ## Common Misconceptions
-- Students consistently draw foreshortened limbs too long because they 'know' how long a limb is. Trust what the eye sees, not what the brain expects.
-- Overlapping forms are the most powerful cue for foreshortening — emphasize them rather than trying to indicate depth through shading alone.
+- "I know how long it is, so I draw it long." Draw what you see from your seat.
+- "It looks short, so it is short." The thing is the same. Lay it across and compare.
+- "Both ends are equal, so I draw them equal." The near one looks bigger.
+- "Shading will make it point at me." First draw the short shape and the overlaps, then shade.
+- "This only happens to arms and legs." Boxes, trains, snakes and tubes do it too.
 
 ## Questions
 
 ```yaml
-- question: "You are drawing a friend's arm extended directly toward you. How should its apparent length compare to its apparent width in your drawing?"
+- question: "A paper tube points exactly at your eye. What do you see?"
   type: multiple-choice
   options:
-    - "Much longer than its width, as it normally appears from the side"
-    - "Slightly shorter than it looks from the side, with careful shading to suggest depth"
-    - "Roughly close to its width — the apparent length compresses dramatically while width stays relatively unchanged"
-    - "Invisible, because a form pointing directly at you has no visible length"
-  answer: 2
-  explanation: "When a form points directly at the viewer, perspective compresses its length while its width (the circular cross-sections) remains relatively unchanged. An arm pointing straight at you might appear almost as wide as it is long — a ratio that feels wrong to draw but looks correct. Option A is the misconception: the brain's stored knowledge of arm length fights the artist into drawing it too long."
-
-- question: "A student drawing a foreshortened arm keeps the arm at its 'normal' length but adds heavy shading to suggest depth. What fundamental error is being made?"
-  type: multiple-choice
-  options:
-    - "Shading should never be used when drawing foreshortened forms"
-    - "The student is relying on prior knowledge of arm length instead of observing actual apparent proportions — the arm must appear much shorter, with overlapping shapes emphasized"
-    - "The shading direction is wrong for foreshortened forms"
-    - "Foreshortening only affects flat geometric shapes; organic forms like arms are exempt"
+    - "The whole long side of the tube"
+    - "Only a round circle"
+    - "A long rectangle that gets thinner"
+    - "Nothing at all, it is gone"
   answer: 1
-  explanation: "Shading can enhance foreshortening, but it cannot substitute for accurate proportions. If the arm is drawn at its 'normal' length, no amount of shading will make it look foreshortened — it will just look like a normally-oriented arm with dramatic lighting. The essential step is first observing and drawing the compressed apparent length, then using overlapping forms and shading to reinforce depth."
+  explanation: "The round front end hides the rest. Turn the tube a little and a bit of its side comes into view."
 
-- question: "When drawing a foreshortened limb, overlapping shapes are a more powerful visual cue for depth than shading alone."
+- question: "A toy arm points at you. A pupil draws it at full length and shades it darkly. It still does not come toward us. What should change first?"
+  type: multiple-choice
+  options:
+    - "The length: much shorter"
+    - "The shading: much darker"
+    - "The sleeve: another color"
+    - "The outline: thicker all the way around the arm"
+  answer: 0
+  explanation: "As long as the arm is drawn long, it seems to stick out sideways. Make it short and let the hand cover part of it. Then shade."
+
+- question: "Three rings sit on a stick that points at you. Each ring covers part of the next one. This tells the eye that the stick points at you."
   type: true-false
   answer: true
-  explanation: "Overlap — one form passing in front of another — is the strongest spatial cue available in two-dimensional drawing. The contour line where a nearer form crosses in front of a farther one immediately reads as depth to the viewer's brain. Shading supports the illusion but cannot create the same unambiguous sense of one form being in front of another that overlap provides."
+  explanation: "What covers something else must be nearer. So overlaps show depth, even without shading."
 
-- question: "Foreshortening applies the same perspective principles as one- and two-point perspective, but mainly to flat geometric forms like buildings — not to organic forms like arms and legs."
+- question: "A ruler points toward you and looks as short as your thumb. So the ruler has become shorter."
   type: true-false
   answer: false
-  explanation: "Foreshortening applies the same perspective compression to any form directed toward the viewer — organic or geometric. An arm, a leg, a finger, a torso are all subject to the same rules as a cylinder or a box: forms pointing at the viewer appear compressed in length. In fact, foreshortening is most demanding precisely because organic forms are harder to simplify than boxes."
+  explanation: "Only the look has changed. Lay the ruler across in front of you and it looks long again."
 
-- question: "Why do most beginners consistently draw foreshortened limbs too long, and what is the most effective strategy to counteract this tendency?"
+- question: "Why do many people draw a thing that points at them too long? What can you do about it?"
   type: short-answer
-  answer: "Beginners draw foreshortened limbs too long because the brain holds stored knowledge of how long a limb 'should be' and overrides what the eye actually sees. The most effective counter-strategies are: (1) measuring with a pencil held at arm's length to compare apparent width to apparent length — often finding they are close to equal; (2) emphasizing overlapping forms, which communicate depth more powerfully than any amount of shading; and (3) using negative space around the form as a cross-reference to check proportions."
-  explanation: "This is a psychological problem as much as a technical one. The solution is not to think harder about perspective formulas but to replace the brain's stored model with direct visual measurement. Once the measured ratio is established, the correct (short) length stops feeling wrong and the drawing reads as convincingly foreshortened."
+  answer: "They know how long it really is and draw that. You can measure with a pencil at arm’s length, with one eye shut, and draw what you see."
+  explanation: "It also helps to draw the near part first and to check what it covers."
 ```
 
 ## Explainer
 
-You already understand how one-point and two-point perspective make parallel lines converge toward vanishing points, creating the illusion of depth on a flat surface. Foreshortening applies the same principle to **organic, rounded forms** — arms, legs, torsos, cylinders, fingers pointing at you. When a form extends directly toward or away from the viewer, perspective compresses its apparent length while its width remains relatively unchanged. The result looks dramatically different from what you "know" the form looks like, which is why foreshortening is one of the hardest drawing skills to develop.
+Take a paper tube. Across in front of you, it is long. Turn it toward you and it seems to shrink. Pointing at your eye, it is only a circle. Nothing has happened to the tube. You just see less of its length. Artists call this foreshortening.
 
-Consider a simple cylinder — like a paper towel roll — lying flat on a table. Viewed from the side, it looks like a rectangle. Now tilt one end toward you. The rectangle appears to shorten. Tilt it further until it points straight at you, and you see mostly a circle with almost no visible length. The cylinder has not changed, but your viewing angle has compressed its longest dimension. This is foreshortening in its simplest form. Now replace the cylinder with a human arm: the shoulder is a sphere, the upper arm a tapered cylinder, the elbow a hinge, the forearm another cylinder, the hand a complex block. When that arm points at you, each segment compresses, and the key visual information shifts from **length** to **overlap** — the hand overlaps the forearm, the forearm overlaps the upper arm, the upper arm overlaps the shoulder.
+What changes? The length gets short. The round end opens from a line to an oval to a circle. The near end looks bigger. Near parts cover far parts.
 
-**Overlap** is the single most important tool for drawing foreshortened forms convincingly. When one form passes in front of another, the viewer's brain instantly reads depth. The contour line where the nearer form crosses in front of the farther one — called a **cross-contour** or **overlap line** — does more to communicate foreshortening than any amount of shading. This is why the Common Misconceptions section warns against relying on shading alone. To practice, think of each body segment as a simple geometric solid and focus on where each solid passes in front of the next.
+Sit on the floor with your legs out. You see big shoes and hardly any shins.
 
-The psychological challenge is trusting observation over knowledge. Your brain insists that an arm is much longer than it is wide, and it will fight you when you try to draw an arm that appears almost as wide as it is long. The antidote is **measuring** — use your pencil held at arm's length to compare the apparent width to the apparent length of the foreshortened form. You will often find the ratio is close to 1:1, which feels wrong but draws correctly. Checking proportions through measurement, using negative space around the form as a cross-reference, and consciously emphasizing overlaps will gradually override the brain's distortion and make foreshortened forms feel natural to draw.
+The trouble is in your head. It says that legs are long. Your eyes say short. Trust your eyes. To check, hold a pencil at arm's length, shut one eye and compare the width with the length.
+
+Draw the near part first, and large. Then draw what peeks out behind it. A dot at the far end helps. Overlaps say what is near and what is far, without any shading.
+
+This works for trains, snakes, bread and arms alike. It also happens when a thing points away from you.
+
+It feels wrong while you draw. Step back, and it looks right.
+
+What in your room points at you just now?

@@ -1,0 +1,542 @@
+{
+ "topic": "still-life-composition",
+ "understand": {
+  "build": "a still life is a picture of things that do not move; you are the one who builds the scene",
+  "over": "a thing that covers part of another one looks nearer; a row with gaps looks flat",
+  "kiss": "two edges that only just touch are hard to read; let them overlap clearly or leave a gap",
+  "light": "light from one side gives shadows that belong to the scene",
+  "gaps": "the empty places have shapes too",
+  "seat": "your seat matters: one step to the side makes a new picture"
+ },
+ "can": {
+  "over": {
+   "claim": "recognize",
+   "does": "tells overlap, touch and gap"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "says what a change in the scene will do"
+  },
+  "build": {
+   "claim": "produce",
+   "does": "builds a scene for an aim"
+  },
+  "light": {
+   "claim": "explain",
+   "does": "chooses the light for a scene"
+  },
+  "story": {
+   "claim": "transfer",
+   "does": "lets three things tell something"
+  }
+ },
+ "errors": {
+  "misses-the-overlap": {
+   "looks": "does not see that one thing covers another",
+   "suggests": "knows the whole thing and fills it in",
+   "next": "ask: can you see all of it from here?"
+  },
+  "misses-the-touch": {
+   "looks": "does not see that the edges only meet",
+   "suggests": "may look at the things, not at the edges",
+   "next": "follow both edges with a finger"
+  },
+  "misses-the-gap": {
+   "looks": "does not see the space between",
+   "suggests": "the empty place seems to be nothing",
+   "next": "ask: what lies between them? which shape does it have?"
+  },
+  "likes-them-in-a-row": {
+   "looks": "wants all things side by side, each one whole",
+   "suggests": "wants to show all of them",
+   "next": "ask: which one is nearest? how can one see that?"
+  },
+  "forgets-the-light": {
+   "looks": "does not think of the lamp",
+   "suggests": "light seems to be just there",
+   "next": "move the lamp: what else moves?"
+  },
+  "moves-things-not-seat": {
+   "looks": "thinks that only moving things changes the picture",
+   "suggests": "forgets the own place",
+   "next": "let your child take one step to the side"
+  },
+  "forgets-that-things-change": {
+   "looks": "expects light or fruit to stay as they are",
+   "suggests": "may not have watched a thing for hours or days",
+   "next": "look at the same shadow again after ten minutes: what has moved?"
+  }
+ },
+ "lines": {
+  "meet": "how do the two things meet in the picture?",
+  "meet.over": "a part of one thing is hidden, so the other one looks nearer",
+  "meet.touch": "both are whole and there is no gap; it is hard to tell which one is nearer",
+  "meet.gap": "you can see what lies behind, between the two",
+  "scene.row": "what gives it more depth?",
+  "scene.row.why": "what is partly hidden must be farther away | that is how the eye sees depth",
+  "scene.hide": "what could you do?",
+  "scene.hide.why": "a thing may be partly hidden, but some of its shape must show. Half hidden is often plenty.",
+  "scene.lamps": "how do you get a calmer scene?",
+  "scene.lamps.why": "one light gives each thing one shadow | they all point the same way",
+  "scene.seat": "what can you change?",
+  "scene.seat.why": "from another seat other things overlap | sit lower and the tall ones stand higher",
+  "scene.high": "what might bring in some up and down?",
+  "scene.high.why": "high and low side by side make a lively edge along the top | a tall thing is one way, a pile of books another",
+  "scene.kiss": "what is a simple cure?",
+  "scene.kiss.why": "two edges that just meet seem glued together | a clear overlap or a clear gap is easier to read",
+  "scene.days": "what is the best plan?",
+  "scene.days.why": "cut fruit spoils and changes its color. Hard, dry things do not.",
+  "scene.window": "why?",
+  "scene.window.why": "the Sun seems to travel across the sky | a lamp stays where it is",
+  "scene.one": "what is worth a try?",
+  "scene.one.why": "fewer things are easier to place and to see | you can always add one again"
+ },
+ "tasks": [
+  {
+   "id": "cover-touch-or-gap",
+   "can": "over",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "ask": "meet",
+    "groups": {
+     "over": "One covers part of the other",
+     "touch": "Their edges just touch",
+     "gap": "There is a gap"
+    },
+    "items": [
+     {
+      "t": "The jug hides the left half of the apple",
+      "g": "over",
+      "e": {
+       "touch": "misses-the-overlap",
+       "gap": "misses-the-overlap"
+      }
+     },
+     {
+      "t": "You see the pear, but its stem is behind the cup",
+      "g": "over",
+      "e": {
+       "touch": "misses-the-overlap",
+       "gap": "misses-the-overlap"
+      }
+     },
+     {
+      "t": "Only the top of the box looks out from behind the loaf",
+      "g": "over",
+      "e": {
+       "touch": "misses-the-overlap",
+       "gap": "misses-the-overlap"
+      }
+     },
+     {
+      "t": "The cloth lies over one corner of the book",
+      "g": "over",
+      "e": {
+       "touch": "misses-the-overlap",
+       "gap": "misses-the-overlap"
+      }
+     },
+     {
+      "t": "The spoon goes in front of the bowl and cuts its rim in two",
+      "g": "over",
+      "e": {
+       "touch": "misses-the-overlap",
+       "gap": "misses-the-overlap"
+      }
+     },
+     {
+      "t": "One lemon is whole, the other is half hidden by it",
+      "g": "over",
+      "e": {
+       "touch": "misses-the-overlap",
+       "gap": "misses-the-overlap"
+      }
+     },
+     {
+      "t": "The handle of the cup cannot be seen, as an orange lies in front of it",
+      "g": "over",
+      "e": {
+       "touch": "misses-the-overlap",
+       "gap": "misses-the-overlap"
+      }
+     },
+     {
+      "t": "The side of the apple meets the side of the jug in one point",
+      "g": "touch",
+      "e": {
+       "over": "misses-the-touch",
+       "gap": "misses-the-touch"
+      }
+     },
+     {
+      "t": "The tip of the pear ends exactly at the rim of the plate",
+      "g": "touch",
+      "e": {
+       "over": "misses-the-touch",
+       "gap": "misses-the-touch"
+      }
+     },
+     {
+      "t": "The box ends just where the loaf begins",
+      "g": "touch",
+      "e": {
+       "over": "misses-the-touch",
+       "gap": "misses-the-touch"
+      }
+     },
+     {
+      "t": "The two eggs meet like two balls side by side",
+      "g": "touch",
+      "e": {
+       "over": "misses-the-touch",
+       "gap": "misses-the-touch"
+      }
+     },
+     {
+      "t": "The bottle ends exactly at the lower edge of the shelf above",
+      "g": "touch",
+      "e": {
+       "over": "misses-the-touch",
+       "gap": "misses-the-touch"
+      }
+     },
+     {
+      "t": "The end of the spoon meets the edge of the bowl and goes no farther",
+      "g": "touch",
+      "e": {
+       "over": "misses-the-touch",
+       "gap": "misses-the-touch"
+      }
+     },
+     {
+      "t": "The left lemon and the right lemon meet in the middle at one spot",
+      "g": "touch",
+      "e": {
+       "over": "misses-the-touch",
+       "gap": "misses-the-touch"
+      }
+     },
+     {
+      "t": "A strip of blue wall shows from top to bottom between jug and apple",
+      "g": "gap",
+      "e": {
+       "over": "misses-the-gap",
+       "touch": "misses-the-gap"
+      }
+     },
+     {
+      "t": "You could lay a finger on the picture between the cup and the pear",
+      "g": "gap",
+      "e": {
+       "over": "misses-the-gap",
+       "touch": "misses-the-gap"
+      }
+     },
+     {
+      "t": "The book lies on the left, the lamp stands far on the right",
+      "g": "gap",
+      "e": {
+       "over": "misses-the-gap",
+       "touch": "misses-the-gap"
+      }
+     },
+     {
+      "t": "Two inches of tablecloth show between plate and loaf",
+      "g": "gap",
+      "e": {
+       "over": "misses-the-gap",
+       "touch": "misses-the-gap"
+      }
+     },
+     {
+      "t": "Between the two bottles you see the window",
+      "g": "gap",
+      "e": {
+       "over": "misses-the-gap",
+       "touch": "misses-the-gap"
+      }
+     },
+     {
+      "t": "In the picture the egg and the bowl are a finger’s width apart",
+      "g": "gap",
+      "e": {
+       "over": "misses-the-gap",
+       "touch": "misses-the-gap"
+      }
+     },
+     {
+      "t": "You see bare table between the orange and the plate",
+      "g": "gap",
+      "e": {
+       "over": "misses-the-gap",
+       "touch": "misses-the-gap"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-will-the-change-do",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "gen": "askAbout",
+   "params": {
+    "ask": "scene",
+    "items": [
+     {
+      "id": "row",
+      "show": "Five things stand in a row with equal gaps, all the same distance from you. The picture looks flat.",
+      "a": "Moving some behind others",
+      "no": {
+       "Adding a sixth and a seventh one to the row": "likes-them-in-a-row",
+       "Making the gaps wider": "likes-them-in-a-row"
+      }
+     },
+     {
+      "id": "hide",
+      "show": "A cup stands so far behind the jug that only a bit of its rim shows. Nobody can tell what it is.",
+      "a": "Slide it out until one can tell what it is",
+      "no": {
+       "Push it even farther behind the jug": "misses-the-overlap",
+       "Leave it, since the whole cup is there": "misses-the-overlap"
+      }
+     },
+     {
+      "id": "lamps",
+      "show": "One lamp on the left, one on the right. Each thing throws two shadows that cross.",
+      "a": "Switch one lamp off",
+      "no": {
+       "Add a third lamp right in the middle": "forgets-the-light",
+       "Turn the things": "forgets-the-light"
+      }
+     },
+     {
+      "id": "seat",
+      "show": "You may not touch the things. Still you want another picture.",
+      "a": "Where you sit",
+      "no": {
+       "Nothing at all, as the things stay where they are": "moves-things-not-seat",
+       "Only the pencil": "moves-things-not-seat"
+      }
+     },
+     {
+      "id": "high",
+      "show": "A plate, a coin, a flat book and a sheet of paper. All of them are low.",
+      "a": "A tall bottle",
+      "no": {
+       "A second flat book, next to the first one": "likes-them-in-a-row",
+       "A much bigger coin": "likes-them-in-a-row"
+      }
+     },
+     {
+      "id": "kiss",
+      "show": "The tip of a pear ends exactly at the edge of the table behind it. It looks odd.",
+      "a": "Slide the pear a little",
+      "no": {
+       "Draw the tip twice as thick as before": "misses-the-touch",
+       "Draw the edge of the table much darker": "misses-the-touch"
+      }
+     },
+     {
+      "id": "days",
+      "show": "You want to draw the scene for three days. Real cut fruit is part of it.",
+      "a": "Take things that stay the same, such as cups and shells",
+      "no": {
+       "Put a cloth over the fruit, so that it stays fresh": "forgets-that-things-change",
+       "Leave the fruit there, it will look the same": "forgets-that-things-change"
+      }
+     },
+     {
+      "id": "window",
+      "show": "You draw by a sunny window. After an hour the shadows lie quite differently.",
+      "a": "The light now comes from another side than before",
+      "no": {
+       "Someone must have pushed the things around": "forgets-that-things-change",
+       "Shadows get longer when nobody looks": "forgets-that-things-change"
+      }
+     },
+     {
+      "id": "one",
+      "show": "You have built a scene with nine things and cannot decide what it is about.",
+      "a": "Take five of them away",
+      "no": {
+       "Add three more, so that each finds a friend": "likes-them-in-a-row",
+       "Turn off the light": "forgets-the-light"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "build-it-for-an-aim",
+   "can": "build",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "aim": "it should look deep, as if you could walk into it",
+      "hint": "let near things cover far ones, and leave a way in between"
+     },
+     {
+      "aim": "one small thing should be the star",
+      "hint": "give it room, let the others stand back or lean toward it"
+     },
+     {
+      "aim": "it should look crowded and cozy",
+      "hint": "let many things overlap and leave hardly a gap"
+     }
+    ]
+   },
+   "materials": "eight sturdy things of different heights, such as a plastic bottle, a box, an apple, a sock, a book, a spoon, a cup, a cloth | a paper frame, as big as a hand, cut from stiff paper",
+   "setup": "the things lie beside the table; nothing breakable, nothing hot",
+   "ask": "say: {aim}. choose four or five things and build it | then look through the frame with one eye shut, from your seat | check three things: does something overlap? do two edges just touch? which shape do the gaps have? | change one thing at a time | for you, if your child is stuck: {hint} | draw a tiny plan, then a bigger drawing, big shapes first | ask: which single move helped most?",
+   "watch": [
+    {
+     "see": "moves a thing by an inch and looks again",
+     "means": "builds with the eyes",
+     "next": "ask: what was wrong before?"
+    },
+    {
+     "see": "puts all in a row",
+     "means": "wants to show each thing whole",
+     "next": "ask: which one is the nearest? how would I know?"
+    },
+    {
+     "see": "uses all eight",
+     "means": "likes them all",
+     "next": "say: take one out; do you miss it?"
+    },
+    {
+     "see": "looks from above while standing",
+     "means": "then the drawing seat shows something else",
+     "next": "say: build it from your seat"
+    }
+   ],
+   "safety": "scissors: blunt ones, sitting down; no knife, no loose blade | pencils and pens: point down when walking about | heavy things low, nothing near the table edge"
+  },
+  {
+   "id": "one-scene-three-lights",
+   "can": "light",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "things": "a cup, an apple and a small box"
+     },
+     {
+      "things": "a plastic bottle, a spoon and a ball of paper"
+     },
+     {
+      "things": "a toy animal, a block and a mitten"
+     }
+    ]
+   },
+   "materials": "{things} | a flashlight or a cool LED lamp | paper folded in three, a soft pencil",
+   "setup": "dim the room; the things overlap a little; you hold the light where your child tells you",
+   "ask": "three lights: low from the left, high from the right, from behind the things | for each: one minute, draw only the shapes of the shadows, on the things and on the table | then choose: which light suits this scene? why? | make a bigger drawing with that light; begin with the shadow shapes, add edges after | ask: what do the shadows join together? where does a shadow help to fill an empty place?",
+   "watch": [
+    {
+     "see": "uses a shadow as one of the shapes",
+     "means": "sees more than the things",
+     "next": "ask: does it point at something?"
+    },
+    {
+     "see": "draws the things and forgets the shadows",
+     "means": "the things have names, shadows do not",
+     "next": "cover the things with your hand: what is still there?"
+    },
+    {
+     "see": "chooses the light from behind",
+     "means": "dark things, long shadows toward you",
+     "next": "ask: what sort of story is that?"
+    },
+    {
+     "see": "starts with outlines",
+     "means": "also a way",
+     "next": "say: today shadows first; tomorrow your way. compare"
+    }
+   ],
+   "safety": "a flashlight or a cool LED lamp, never into eyes; cord where nobody trips; no candles | clear the floor in a dim room | the light is never pointed at your child, also not from behind the things: keep it low and let a thing cover the bulb | pencils and pens: point down when walking about"
+  },
+  {
+   "id": "three-things-tell-a-story",
+   "can": "story",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "somebody left in a great hurry"
+     },
+     {
+      "t": "it is somebody’s birthday tomorrow"
+     },
+     {
+      "t": "a long walk in the rain is over"
+     }
+    ]
+   },
+   "materials": "things from your home that may be moved | paper, crayons or pencils",
+   "setup": "say it only to your child: {t}",
+   "ask": "your child chooses three things that tell it, with no person and no writing | builds the scene: what stands, what lies, what has fallen over? where is the light? | draws it, or shows it as it stands | somebody who does not know comes in: what has happened here? how can you tell? | ask: which thing told most? what would happen if you stood them neatly in a row?",
+   "watch": [
+    {
+     "see": "tips a thing over or leaves one half open",
+     "means": "the way it lies tells something",
+     "next": "ask: what happened one minute before?"
+    },
+    {
+     "see": "chooses things that are too clear, such as a cake with a sign",
+     "means": "wants to be understood",
+     "next": "say: take out the clearest one; is it still a story?"
+    },
+    {
+     "see": "the visitor tells another story",
+     "means": "the things allow it",
+     "next": "ask: which thing led them there?"
+    },
+    {
+     "see": "wants ten things",
+     "means": "has many ideas",
+     "next": "say: three now; the rest goes into the next picture"
+    }
+   ],
+   "safety": "pencils and pens: point down when walking about | small pieces: choking risk for a child under 3 or one who mouths things (crayon bits, small things) | nothing breakable, no candles, nothing on the floor where people walk"
+  }
+ ],
+ "left_out": {
+  "the same three things in four ways": "compositional-sketching",
+  "names of shadows": "light-and-shadow",
+  "drawing the gaps": "observational-drawing-practice",
+  "famous still lifes": "only a lesson page of a museum was opened"
+ },
+ "sources": [
+  "https://www.getty.edu/education/teachers/classroom_resources/curricula/arts_lang_arts/a_la_lesson34.html",
+  "https://www.getty.edu/education/teachers/classroom_resources/curricula/when_art_talks/wat_lesson02.html (summary only)",
+  "https://gurneyjourney.blogspot.com/2009/05/tangencies.html (opened by the first checker: shapes that just touch flatten a picture)",
+  "https://en.wikipedia.org/wiki/Depth_perception (opened by the first checker: what covers another thing looks nearer)"
+ ]
+}

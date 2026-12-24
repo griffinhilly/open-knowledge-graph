@@ -1,0 +1,172 @@
+{
+ "title": "Portraits: heads and people",
+ "intro": "Your child is learning where the parts of a head sit, and that guide lines are only a start. A portrait can also tell about a person by things and places.",
+ "errors": {
+  "eyes-too-high": {
+   "means": "Your child may see the face and forget the head above it.",
+   "next": "Fold the oval in half together. Ask, \"Where is the middle?\""
+  },
+  "one-part-at-a-time": {
+   "means": "Your child may like to begin with the eyes.",
+   "next": "Ask, \"Where will the chin be?\""
+  },
+  "the-guide-is-the-law": {
+   "means": "Your child may think that one face is the right one.",
+   "next": "Ask, \"What is different on this one?\""
+  },
+  "must-look-alike": {
+   "means": "Your child may know portraits from photos.",
+   "next": "Ask, \"What else could tell who this is?\""
+  },
+  "forgets-to-ask": {
+   "means": "Your child may not have thought of asking.",
+   "next": "Ask, \"How would you like it if it were you?\""
+  },
+  "looks-at-parts-not-places": {
+   "means": "Your child may be looking at the parts one by one, not at where they sit.",
+   "next": "Move one paper eye a little. Ask, \"Who is it now? What changed?\""
+  }
+ },
+ "tasks": {
+  "why-does-this-head-look-odd": {
+   "title": "Why does it look odd?",
+   "about": "This checks whether your child can find what makes a drawn head look odd."
+  },
+  "fold-the-head-in-half": {
+   "title": "Fold the head in half",
+   "materials": "Paper, blunt scissors, a pencil, an eraser and crayons.",
+   "setup": "Your child draws {who}, only the head and shoulders, any way. It is a made-up person.",
+   "say": "Say, \"Put that sheet away. Now draw the same person again.\" Your child cuts out a big oval and folds it top to bottom, then side to side. Put the eyes on the line across, the nose about halfway from there to the chin, the mouth between nose and chin, and hair or a hat in the top quarter. Fold the first head too, from its top (guess it under a hat) to the chin. Ask, \"Where were the eyes? Which head do you like?\" Say, \"Many people draw eyes too high at first, grown-ups too.\"",
+   "watch": [
+    {
+     "see": "Is surprised how low the eyes sit.",
+     "means": "That is a common surprise.",
+     "next": "Ask, \"What is all the room above for?\""
+    },
+    {
+     "see": "Had them in the middle already on the first one.",
+     "means": "Your child knows it or has looked well.",
+     "next": "Ask, \"How did you know?\""
+    },
+    {
+     "see": "Likes the first one better.",
+     "means": "A drawing need not follow the guide.",
+     "next": "Say, \"Fine. When would you use the fold?\""
+    },
+    {
+     "see": "Asks to measure your face.",
+     "means": "Your child is curious.",
+     "next": "Say, \"A doll or a made-up head today. Real faces are not for measuring.\""
+    }
+   ],
+   "safety": "Use blunt scissors, sitting down. No knife and no loose blade. Hold pencils and pens point down when walking about. Small pieces (eraser, crayon bits) are a choking risk for a child under 3 or one who mouths things. Say nothing about anybody’s real face, neither nice nor unkind. The talk is about marks on paper and made-up people. Nobody is photographed."
+  },
+  "the-face-that-moves-house": {
+   "title": "The face that moves",
+   "materials": "Two ovals of paper, two eyes, a nose and a mouth cut from paper for a made-up person, and paper to draw on.",
+   "setup": "Lay the parts on one oval in the usual places. Draw the same parts on the other oval and keep it as it is, to compare.",
+   "say": "Say, \"We change nothing but the places. Today we move {m}.\" After each move ask, \"Who could it be now? What age or mood?\" Draw the two that are most different, small. For you, {t}, though not everybody sees the same. Then move one part back with closed eyes, open them and mend it. Ask, \"Which move changed most? How far did you have to move it?\"",
+   "watch": [
+    {
+     "see": "Tells of a different person after a tiny move.",
+     "means": "Your child sees how much the place matters.",
+     "next": "Ask, \"What is the smallest move that you can still notice?\""
+    },
+    {
+     "see": "Makes a monster.",
+     "means": "That is good fun.",
+     "next": "Ask, \"How many moves until it is a person again?\""
+    },
+    {
+     "see": "Says a real person looks like that.",
+     "means": "It slips out.",
+     "next": "Say, \"This one is made up. Let us give it a name of its own.\""
+    },
+    {
+     "see": "Moves the whole face together.",
+     "means": "The parts stay as far apart as they were.",
+     "next": "Ask, \"What did that change?\""
+    }
+   ],
+   "safety": "Use blunt scissors, sitting down. No knife and no loose blade. Small pieces (paper bits) are a choking risk for a child under 3 or one who mouths things. Say nothing about anybody’s real face, neither nice nor unkind. The talk is about marks on paper and made-up people. Nobody is photographed."
+  },
+  "a-portrait-of-a-toy": {
+   "title": "A portrait of a toy",
+   "materials": "{toy}, paper, a pencil and an eraser.",
+   "setup": "Set the toy at the height of your child’s eyes. It looks straight at them, then a second time turned a little.",
+   "say": "First the whole head, light and big. Then a light line each for eyes, nose and mouth, with no details yet. Compare with the pencil at arm’s length and ask: {q} Step back and move a line if it does not fit. Only now draw eyes, nose, mouth, fur or hair. Turn the toy a little and ask, \"Where does the middle line go? What makes it this one and no other?\" Your child adds that.",
+   "watch": [
+    {
+     "see": "Moves the light lines before drawing details.",
+     "means": "Your child compares first.",
+     "next": "Ask, \"Which line did you move most?\""
+    },
+    {
+     "see": "Draws one eye to the end first.",
+     "means": "That is the usual habit.",
+     "next": "Say, \"Only dots for now.\""
+    },
+    {
+     "see": "Draws a person’s face on the bear.",
+     "means": "The guide has taken over.",
+     "next": "Ask, \"What sits where the forehead would be?\""
+    },
+    {
+     "see": "Finds one special thing, such as a torn ear.",
+     "means": "That is what makes it this toy.",
+     "next": "Say, \"Make that a little stronger.\""
+    }
+   ],
+   "safety": "Point the blunt end of the pencil up, away from all faces, with an arm’s length clear on every side. Hold pencils and pens point down when walking about. Small pieces (eraser, loose toy parts) are a choking risk for a child under 3 or one who mouths things."
+  },
+  "a-portrait-without-a-face": {
+   "title": "A portrait without a face",
+   "materials": "Paper and crayons or colored pencils.",
+   "setup": "Your child chooses {who}.",
+   "say": "First, {how}. Ask your child, \"Where would the three things be? On a chair, in a pocket, on a window sill?\" Your child draws the place and the things, no face. The person may say what should not be shown. Show it to somebody who knows them and ask, \"Who could it be? How can you tell?\" Ask your child, \"What does it tell that a face would not?\"",
+   "watch": [
+    {
+     "see": "Chooses the place with a reason.",
+     "means": "Your child tells more than a list.",
+     "next": "Ask, \"What time of day is it there?\""
+    },
+    {
+     "see": "The person wants one thing out.",
+     "means": "That is their right.",
+     "next": "Choose another one together."
+    },
+    {
+     "see": "Nobody guesses who it is.",
+     "means": "The things fit many people.",
+     "next": "Ask for one thing that only this person has."
+    },
+    {
+     "see": "Wants to add the face after all.",
+     "means": "Then it is another kind of portrait.",
+     "next": "Ask the person first."
+    }
+   ],
+   "safety": "The person decides what is shown and who sees it. Nothing secret or sad has to be told. Calls only happen together with you. Hold pencils and pens point down when walking about. Small pieces (crayon bits) are a choking risk for a child under 3 or one who mouths things."
+  }
+ },
+ "lines": {
+  "head.high": "Where do eyes sit on most heads?",
+  "head.high.why": "Half of 8 is 4. Most grown-up heads have the eyes about halfway down.",
+  "head.room": "What did you leave no room for?",
+  "head.room.why": "Above the eyes there is about as much head as below them. A face that fills the whole oval puts the eyes too high.",
+  "head.one": "What helps next time?",
+  "head.one.why": "First a place for each part, then the details. A line across the head keeps the eyes together.",
+  "head.line": "Where do you draw them?",
+  "head.line.why": "The guide is for a start. The doll in front of you tells the rest.",
+  "head.tilt": "What will look wrong?",
+  "head.tilt.why": "The guide lines tip with the head. Eyes, nose and mouth go with them.",
+  "head.turn": "Where does the middle line of the face go?",
+  "head.turn.why": "The face has turned, so its middle has turned too. One half looks narrower than the other.",
+  "head.things": "Can that be a portrait?",
+  "head.things.why": "Things can tell what a person does and likes. Artists have made such portraits too.",
+  "head.ask": "What do you do?",
+  "head.ask.why": "It is your drawing, but your cousin’s face. The one who is shown has a say.",
+  "head.same": "Do they look like the same person?",
+  "head.same.why": "Where the parts sit matters as much as the parts. A tiny move can make a new person."
+ }
+}

@@ -1,0 +1,560 @@
+{
+ "topic": "dominant-and-recessive-traits-intro",
+ "understand": {
+  "two": "peas, like many living things, have two copies of most genes, one from each parent; the versions are called alleles",
+  "show": "a dominant version shows with one copy; a recessive one shows only when both copies are recessive",
+  "hidden": "a hidden recessive copy is not gone: it is passed on unchanged, and can show again in the young",
+  "chance": "each parent hands on one of its two copies, by chance; 1 in 4 is a chance, not a promise",
+  "word": "dominant does not mean common, strong, good or healthy",
+  "limit": "many features, such as eye color and height in people, take many genes, so two letters cannot tell them"
+ },
+ "can": {
+  "read": {
+   "claim": "recognize",
+   "does": "reads from the two copies which form will show"
+  },
+  "cross": {
+   "claim": "explain",
+   "does": "explains how a hidden form comes back, and what the word dominant does not mean"
+  },
+  "toss": {
+   "claim": "transfer",
+   "does": "tries out chance, and compares it with what was expected"
+  },
+  "grid": {
+   "claim": "produce",
+   "does": "fills a grid of the four pairs and reads it"
+  },
+  "say": {
+   "claim": "explain",
+   "does": "puts a common mix-up right"
+  }
+ },
+ "errors": {
+  "forgets-that-one-copy-is-enough": {
+   "looks": "says the recessive form shows, though one copy is dominant",
+   "suggests": "may think that both copies must be dominant, or that they mix",
+   "next": "ask: is there even one dominant copy?"
+  },
+  "lets-dominant-win-always": {
+   "looks": "says the dominant form shows, though there is no dominant copy",
+   "suggests": "may think that dominant always wins, even when it is not there",
+   "next": "ask: which copies are there? is even one of them dominant?"
+  },
+  "takes-chance-for-a-promise": {
+   "looks": "takes 1 in 4 for exactly one of every four",
+   "suggests": "may not think of chance",
+   "next": "ask: if you toss a coin twice, do you always get one head?"
+  },
+  "thinks-dominant-means-common-or-strong": {
+   "looks": "says dominant means common, strong or better",
+   "suggests": "the everyday word means just that",
+   "next": "say: here the word only tells which version shows when there is one of each"
+  },
+  "thinks-one-gene-tells-all": {
+   "looks": "thinks one gene decides a feature that takes many",
+   "suggests": "many old school books said so about eye color",
+   "next": "say: peas were a lucky choice; most features are not so simple"
+  },
+  "thinks-the-hidden-copy-is-gone": {
+   "looks": "says the hidden copy was used up or destroyed",
+   "suggests": "may think that what cannot be seen is not there",
+   "next": "ask: what does the plant hand on to its seeds?"
+  },
+  "thinks-they-mix-like-paint": {
+   "looks": "says the colors mix",
+   "suggests": "may think of paint; some features do look mixed, but not these",
+   "next": "ask: how could pure white come back out of a mixture?"
+  },
+  "mixes-up-the-two-words": {
+   "looks": "names the form of which there is no copy",
+   "suggests": "may have mixed up the words dominant and recessive",
+   "next": "say what each word means | then read the two copies again"
+  },
+  "does-not-compare-the-numbers": {
+   "looks": "gives a number that does not fit the count",
+   "suggests": "may not have compared the two numbers",
+   "next": "ask: how many times does 224 fit into 705?"
+  }
+ },
+ "lines": {
+  "form-shows": "look at the two copies. which form will you see?",
+  "form-shows.dom": "at least one copy is dominant, and one is enough",
+  "form-shows.rec": "both copies are recessive, so nothing hides them",
+  "pea-why.white-back": "how can that be?",
+  "pea-why.white-back.why": "the young plant got the white copy from each parent, so white shows",
+  "pea-why.two-white": "what will the young plants look like?",
+  "pea-why.two-white.why": "white shows only when both copies are white, so these parents have nothing else to hand on",
+  "pea-why.first-cross": "what color will the young ones have?",
+  "pea-why.first-cross.why": "each gets one purple copy and one white; one purple copy is enough",
+  "pea-why.mendel": "about how many purple ones came for each white one?",
+  "pea-why.mendel.why": "705 divided by 224 is a little more than 3",
+  "pea-why.four-seeds": "how many of the four will be white?",
+  "pea-why.four-seeds.why": "chance decides for each seed anew; only with very many seeds do we get close to a quarter",
+  "pea-why.island": "how can that be?",
+  "pea-why.island.why": "dominant tells what shows when both are there, not how many there are",
+  "pea-why.mouse": "which mouse is better off there?",
+  "pea-why.mouse.why": "pale fur is harder to see on pale sand; dominant does not mean better",
+  "pea-why.eaten": "what has happened to the white copy?",
+  "pea-why.eaten.why": "it does not show, but it can be handed on to the next seeds just as it was",
+  "pea-why.eyes": "can two letters tell a person’s eye color?",
+  "pea-why.eyes.why": "old school books said so, but it is not that simple; peas are a better example"
+ },
+ "tasks": [
+  {
+   "id": "which-form-shows",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "form-shows",
+    "groups": {
+     "dom": "the dominant form",
+     "rec": "the recessive form"
+    },
+    "items": [
+     {
+      "t": "Pea: flowers. Purple is dominant. The two copies: white, purple.",
+      "g": "dom",
+      "e": {
+       "rec": "forgets-that-one-copy-is-enough"
+      }
+     },
+     {
+      "t": "Pea: seeds. Wrinkled is recessive. The two copies: wrinkled, round.",
+      "g": "dom",
+      "e": {
+       "rec": "forgets-that-one-copy-is-enough"
+      }
+     },
+     {
+      "t": "Pea: seeds. Yellow is dominant. The two copies: yellow, yellow.",
+      "g": "dom",
+      "e": {
+       "rec": "mixes-up-the-two-words"
+      }
+     },
+     {
+      "t": "Pea: plants. Short is recessive. The two copies: tall, short.",
+      "g": "dom",
+      "e": {
+       "rec": "forgets-that-one-copy-is-enough"
+      }
+     },
+     {
+      "t": "Pea: pods. Green is dominant. The two copies: green, yellow.",
+      "g": "dom",
+      "e": {
+       "rec": "forgets-that-one-copy-is-enough"
+      }
+     },
+     {
+      "t": "Pea: pods. Pinched is recessive. The two copies: pinched, smooth.",
+      "g": "dom",
+      "e": {
+       "rec": "forgets-that-one-copy-is-enough"
+      }
+     },
+     {
+      "t": "Made-up animal: fur. Blue is dominant. The two copies: blue, blue.",
+      "g": "dom",
+      "e": {
+       "rec": "mixes-up-the-two-words"
+      }
+     },
+     {
+      "t": "Made-up animal: ears. Short is recessive. The two copies: long, short.",
+      "g": "dom",
+      "e": {
+       "rec": "forgets-that-one-copy-is-enough"
+      }
+     },
+     {
+      "t": "Made-up animal: tails. Striped is dominant. The two copies: plain, striped.",
+      "g": "dom",
+      "e": {
+       "rec": "forgets-that-one-copy-is-enough"
+      }
+     },
+     {
+      "t": "Made-up animal: horns. Straight is recessive. The two copies: straight, curly.",
+      "g": "dom",
+      "e": {
+       "rec": "forgets-that-one-copy-is-enough"
+      }
+     },
+     {
+      "t": "Made-up animal: wings. Spotted is dominant. The two copies: spotted, spotted.",
+      "g": "dom",
+      "e": {
+       "rec": "mixes-up-the-two-words"
+      }
+     },
+     {
+      "t": "Pea: flowers. White is recessive. The two copies: white, white.",
+      "g": "rec",
+      "e": {
+       "dom": "lets-dominant-win-always"
+      }
+     },
+     {
+      "t": "Pea: seeds. Round is dominant. The two copies: wrinkled, wrinkled.",
+      "g": "rec",
+      "e": {
+       "dom": "lets-dominant-win-always"
+      }
+     },
+     {
+      "t": "Pea: seeds. Green is recessive. The two copies: green, green.",
+      "g": "rec",
+      "e": {
+       "dom": "lets-dominant-win-always"
+      }
+     },
+     {
+      "t": "Pea: plants. Tall is dominant. The two copies: short, short.",
+      "g": "rec",
+      "e": {
+       "dom": "lets-dominant-win-always"
+      }
+     },
+     {
+      "t": "Pea: pods. Yellow is recessive. The two copies: yellow, yellow.",
+      "g": "rec",
+      "e": {
+       "dom": "lets-dominant-win-always"
+      }
+     },
+     {
+      "t": "Pea: pods. Smooth is dominant. The two copies: pinched, pinched.",
+      "g": "rec",
+      "e": {
+       "dom": "lets-dominant-win-always"
+      }
+     },
+     {
+      "t": "Made-up animal: fur. Red is recessive. The two copies: red, red.",
+      "g": "rec",
+      "e": {
+       "dom": "lets-dominant-win-always"
+      }
+     },
+     {
+      "t": "Made-up animal: ears. Long is dominant. The two copies: short, short.",
+      "g": "rec",
+      "e": {
+       "dom": "lets-dominant-win-always"
+      }
+     },
+     {
+      "t": "Made-up animal: tails. Plain is recessive. The two copies: plain, plain.",
+      "g": "rec",
+      "e": {
+       "dom": "lets-dominant-win-always"
+      }
+     },
+     {
+      "t": "Made-up animal: horns. Curly is dominant. The two copies: straight, straight.",
+      "g": "rec",
+      "e": {
+       "dom": "lets-dominant-win-always"
+      }
+     },
+     {
+      "t": "Made-up animal: wings. Gray is recessive. The two copies: gray, gray.",
+      "g": "rec",
+      "e": {
+       "dom": "lets-dominant-win-always"
+      }
+     }
+    ]
+   },
+   "items": 12
+  },
+  {
+   "id": "how-can-that-be",
+   "can": "cross",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "pea-why",
+    "items": [
+     {
+      "id": "white-back",
+      "a": "Both had a hidden white copy.",
+      "no": {
+       "The purple color was all used up.": "thinks-the-hidden-copy-is-gone",
+       "The purple got weaker from plant to plant.": "thinks-they-mix-like-paint"
+      },
+      "show": "Two pea plants have purple flowers. One of their seeds grows into a plant with white flowers."
+     },
+     {
+      "id": "two-white",
+      "a": "All white",
+      "no": {
+       "Some of them purple": "lets-dominant-win-always",
+       "Pink": "thinks-they-mix-like-paint"
+      },
+      "show": "In peas, white flowers are recessive. Two plants with white flowers are crossed."
+     },
+     {
+      "id": "first-cross",
+      "a": "All of them purple",
+      "no": {
+       "All of them pink": "thinks-they-mix-like-paint",
+       "Half of them white": "forgets-that-one-copy-is-enough"
+      },
+      "show": "A plant with two purple copies is crossed with a white one. Purple is dominant."
+     },
+     {
+      "id": "mendel",
+      "a": "Three",
+      "no": {
+       "One": "does-not-compare-the-numbers",
+       "A hundred": "does-not-compare-the-numbers"
+      },
+      "show": "Gregor Mendel let such purple plants with a hidden white copy make seeds. He counted 705 purple plants and 224 white ones."
+     },
+     {
+      "id": "four-seeds",
+      "a": "It can be any number from 0 to 4.",
+      "no": {
+       "It must be one, since there are four of them.": "takes-chance-for-a-promise",
+       "It is always none, since purple is dominant.": "thinks-dominant-means-common-or-strong"
+      },
+      "show": "Each seed of a pea has a chance of 1 in 4 to grow white flowers. A pod holds four seeds."
+     },
+     {
+      "id": "island",
+      "a": "Purple copies are rare there.",
+      "no": {
+       "White must be dominant there.": "thinks-dominant-means-common-or-strong",
+       "The purple copies have lost all their strength.": "thinks-dominant-means-common-or-strong"
+      },
+      "show": "On an island nearly all the wild peas have white flowers. Purple is dominant."
+     },
+     {
+      "id": "mouse",
+      "a": "A pale one",
+      "no": {
+       "A dark one, since dark is dominant": "thinks-dominant-means-common-or-strong",
+       "One with two dark copies": "thinks-dominant-means-common-or-strong"
+      },
+      "show": "In some made-up mice dark fur is dominant. They live on pale sand, and owls hunt them."
+     },
+     {
+      "id": "eaten",
+      "a": "It is still there, unchanged.",
+      "no": {
+       "The purple copy destroyed it.": "thinks-the-hidden-copy-is-gone",
+       "It has mixed with the purple one.": "thinks-they-mix-like-paint"
+      },
+      "show": "A purple pea plant has one purple copy and one white copy."
+     },
+     {
+      "id": "eyes",
+      "a": "No, it takes far more.",
+      "no": {
+       "Yes, brown always wins.": "thinks-one-gene-tells-all",
+       "Yes, just as with the flowers of a pea.": "thinks-one-gene-tells-all"
+      },
+      "show": "A friend wants to work out eye colors in people with B and b, as with peas."
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "two-squares-of-cardboard",
+   "can": "toss",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "cross": "two purple plants, each with one purple and one white copy",
+      "a": "P on one side, p on the other",
+      "b": "P on one side, p on the other",
+      "exp": "about 5 of 20 white, but anything from 2 to 8 is quite usual"
+     },
+     {
+      "cross": "a purple plant with one hidden white copy, and a white plant",
+      "a": "P on one side, p on the other",
+      "b": "p on both sides",
+      "exp": "about 10 of 20 white, but anything from 6 to 14 is quite usual"
+     },
+     {
+      "cross": "a purple plant with two purple copies, and one with a hidden white copy",
+      "a": "P on both sides",
+      "b": "P on one side, p on the other",
+      "exp": "none white, though about half carry a hidden white copy"
+     }
+    ]
+   },
+   "materials": "two flat squares of cardboard, each as wide as your hand | pencil and paper",
+   "setup": "each square is one parent, and its sides are its two copies | P stands for purple, p for white; purple is dominant | first square: {a} | second square: {b}",
+   "ask": "say: here are {cross} | ask first: out of 20 seeds, how many will have white flowers? write down your bet | shut your eyes, turn each square over a few times and lay it down; then look: that is one seed. write its two letters and its color | do that 20 times | expected: {exp} | ask: did it come out as you bet? would it come out the same again? try | ask: what must a parent have, so that a white flower is possible?",
+   "watch": [
+    {
+     "see": "is far from the expected number",
+     "means": "quite usual with only 20 seeds",
+     "next": "add 20 more and look again: with more seeds it gets closer to what is expected"
+    },
+    {
+     "see": "says it did not work",
+     "means": "may take a chance for a promise",
+     "next": "say: chance is what we are looking at; put both results side by side"
+    },
+    {
+     "see": "says Pp is white, or pink",
+     "means": "may not yet see that one dominant copy is enough",
+     "next": "look at the letters: is there a big P?"
+    },
+    {
+     "see": "sees that white needs a p from both sides",
+     "means": "may have the main idea",
+     "next": "ask: could two white plants have a purple one? why not?"
+    }
+   ],
+   "safety": "scissors blunt, sitting down | a grown-up cuts thick cardboard"
+  },
+  {
+   "id": "four-boxes",
+   "can": "grid",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "made-up animals called zogs; striped (S) is dominant, plain (s) is recessive",
+      "p1": "S and s",
+      "p2": "S and s",
+      "res": "SS, Ss, Ss, ss: three boxes striped, one plain",
+      "q": "two striped zogs have a plain young one. what does that tell you about both parents?",
+      "a": "each has a hidden s"
+     },
+     {
+      "who": "made-up fish called blips; round tail (R) is dominant, forked (r) is recessive",
+      "p1": "R and r",
+      "p2": "r and r",
+      "res": "Rr, Rr, rr, rr: two boxes round, two forked",
+      "q": "could these two ever have a young one with RR?",
+      "a": "no, the second parent has no R to give"
+     },
+     {
+      "who": "pea plants; tall (T) is dominant, short (t) is recessive",
+      "p1": "T and T",
+      "p2": "t and t",
+      "res": "Tt in all four boxes: all tall",
+      "q": "if two of these young plants are crossed, can a short one turn up?",
+      "a": "yes, with a chance of 1 in 4"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "draw a square with four boxes | these are {who} | write the two copies of one parent on top, one over each column: {p1} | the copies of the other parent at the side, one beside each row: {p2}",
+   "ask": "say: fill each box with one letter from the top and one from the side | answer: {res} | ask: what does each box mean? | answer: one of the four pairs that can come together; each is as likely as the others | not: the first, second, third and fourth young one | then ask: {q} | answer: {a}",
+   "watch": [
+    {
+     "see": "fills the boxes and says what shows",
+     "means": "may be able to read the grid",
+     "next": "ask: which boxes look alike, but have different copies?"
+    },
+    {
+     "see": "takes the boxes for four real young ones",
+     "means": "very common",
+     "next": "say: shut your eyes and tap the grid with a fingertip, once for each young one; two can land in the same box"
+    },
+    {
+     "see": "writes both letters of one parent into a box",
+     "means": "may not see that each parent gives only one",
+     "next": "cover the side letters and write only the top ones first"
+    },
+    {
+     "see": "writes sS instead of Ss",
+     "means": "the same pair; people write the big letter first",
+     "next": "say: right; most people put the big letter first"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "what-the-word-does-not-mean",
+   "can": "say",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "idea": "dominant means that most plants have it",
+      "ans": "no: it only tells which version shows when a plant has one of each; a dominant version can be rare",
+      "ask": "how would you find out which form is more common in a field?",
+      "eg": "go and count"
+     },
+     {
+      "idea": "a recessive version is weak and will die out",
+      "ans": "no: it is passed on just as often as the other one, only it is hidden in some plants",
+      "ask": "in which plants can you not see it?",
+      "eg": "in those with one of each"
+     },
+     {
+      "idea": "if a form does not show up in the young, it is lost for good",
+      "ans": "no: it can be hidden and show again later",
+      "ask": "how could you test whether a purple pea has a hidden white copy?",
+      "eg": "cross it with a white one and look for white young ones"
+     }
+    ]
+   },
+   "materials": "nothing, or paper for the letters",
+   "setup": "read out what a friend says",
+   "ask": "say: a friend says: {idea} | ask: is that right? what would you tell your friend? try it with P and p | answer: {ans} | then ask: {ask} | answer: {eg}",
+   "watch": [
+    {
+     "see": "uses the letters to show it",
+     "means": "may have the idea ready for use",
+     "next": "ask: can you make it work for round and wrinkled seeds?"
+    },
+    {
+     "see": "says the friend is right",
+     "means": "the everyday words dominant and recessive sound like strong and weak",
+     "next": "say: think of the words as shows with one copy, and shows only with two"
+    },
+    {
+     "see": "wants to try it on the family",
+     "means": "natural",
+     "next": "say: people are not simple peas; most of what we see in people takes many genes, and food and light play a part too; let us stay with peas"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "traits of people and families": "most are not simple, and comparing families can hurt or uncover private things",
+  "the words homozygous and heterozygous": "on the page as extra words, not tested",
+  "colors that look mixed, as in snapdragons": "covered by inherited-traits"
+ },
+ "sources": [
+  "https://learn.genetics.utah.edu/content/basics/patterns/",
+  "https://www.jic.ac.uk/research-impact/molecules-from-nature/impact/peas/the-history-of-pea-research-at-the-john-innes-centre/gregor-mendel-the-father-of-genetics/",
+  "https://courses.lumenlearning.com/suny-osbiology2e/chapter/mendels-experiments-and-the-laws-of-probability/ (summary only)",
+  "https://www-archiv.fdm.uni-hamburg.de/b-online/library/bio201/mendmonoresult.html"
+ ]
+}

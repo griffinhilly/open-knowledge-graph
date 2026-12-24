@@ -1,0 +1,710 @@
+{
+ "topic": "adaptations-for-survival",
+ "understand": {
+  "three": "an adaptation can be a body part, something the living thing does from birth, or work inside the body",
+  "price": "no adaptation is perfect: each one costs something, and it helps only for some dangers and in some places",
+  "young": "what counts is living long enough to leave young, so a feature that wins a mate can be one too",
+  "used": "one body getting used to cold or thin air is not an adaptation: it is not passed on",
+  "looks": "camouflage hides, mimicry copies something else, warning colors show that something is dangerous",
+  "not": "no animal or plant wanted, chose or planned its adaptations"
+ },
+ "can": {
+  "kinds": {
+   "claim": "recognize",
+   "does": "tells body part, inborn behavior and work inside the body apart"
+  },
+  "price": {
+   "claim": "explain",
+   "does": "finds what an adaptation costs, and where it does not help"
+  },
+  "names": {
+   "claim": "recognize",
+   "does": "gives the way of surviving its name"
+  },
+  "spend": {
+   "claim": "transfer",
+   "does": "sees that more of one strength means less of another"
+  },
+  "find": {
+   "claim": "transfer",
+   "does": "finds all three kinds in one living thing, and a price for each"
+  }
+ },
+ "errors": {
+  "does-not-know-it-yet": {
+   "looks": "picks a name that does not fit the clue",
+   "suggests": "may not know this one yet, or tapped too fast",
+   "next": "read the clue again | look the word up in the lesson together"
+  },
+  "looks-only-at-the-outside": {
+   "looks": "takes work inside the body for a body part or a behavior",
+   "suggests": "may think that an adaptation must be something you can see",
+   "next": "ask: could you see it happen from outside?"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks a name that is close to the right one",
+   "suggests": "may mix up two names that belong together",
+   "next": "say both names and what is different about them | then play again"
+  },
+  "takes-a-part-for-doing": {
+   "looks": "takes a body part for a behavior or for inside work",
+   "suggests": "may think of how the part is used",
+   "next": "ask: does it still have this when it is asleep?"
+  },
+  "takes-doing-for-a-part": {
+   "looks": "takes a behavior for a part or for inside work",
+   "suggests": "may look at which animal it is, not at what the sentence tells",
+   "next": "ask: does the sentence tell what it has, or what it does?"
+  },
+  "takes-the-look-for-the-real-thing": {
+   "looks": "thinks the copy has the powers of what it copies",
+   "suggests": "may not know that a harmless animal can look dangerous",
+   "next": "ask: does it have a sting, or only the stripes?"
+  },
+  "thinks-adaptations-are-perfect": {
+   "looks": "says it has no cost, or always helps",
+   "suggests": "may think that nature makes everything just right",
+   "next": "ask: what does it have to carry, feed or give up?"
+  },
+  "thinks-animals-change-on-purpose": {
+   "looks": "says it wanted, tried or needed to",
+   "suggests": "the most common idea about adaptation, in people of all ages",
+   "next": "ask: how would it do that? what would its young get?"
+  },
+  "thinks-getting-used-to-it-counts": {
+   "looks": "takes one body getting used to something for an adaptation",
+   "suggests": "the everyday word adapt means just that",
+   "next": "ask: will its young be born with it?"
+  },
+  "thinks-only-of-staying-alive": {
+   "looks": "looks only for a way to stay alive",
+   "suggests": "may leave out that a feature lasts only if there are young",
+   "next": "ask: who gets his features if he has no chicks?"
+  }
+ },
+ "lines": {
+  "three-kinds": "what kind of adaptation does this tell about: a part of the body, something it does, or work inside the body?",
+  "three-kinds.part": "this is a part you could see or touch, also when the animal keeps quite still",
+  "three-kinds.does": "this is an action, and the animal does it without lessons",
+  "three-kinds.inside": "this goes on inside the body; nobody can watch it from outside",
+  "survival-word": "what do we call this way of surviving?",
+  "survival-word.why": "camouflage hides; mimicry copies something dangerous or uneaten; warning colors tell the truth: stay away; armor protects; the others get an animal or a plant through cold, dark or dry times",
+  "survival-word.w1": "it is hard to see against what is behind it: that is camouflage",
+  "survival-word.w2": "it is hard to see against what is behind it: that is camouflage",
+  "survival-word.w3": "it looks like something that stings, but cannot sting: that is mimicry",
+  "survival-word.w4": "it looks like something dangerous, but is not: that is mimicry",
+  "survival-word.w5": "the color tells the truth: eating it is dangerous",
+  "survival-word.w6": "the pattern tells the truth: stay away",
+  "survival-word.w7": "a hard cover that teeth cannot get through is armor",
+  "survival-word.w8": "a hard cover that keeps others out is armor",
+  "survival-word.w9": "heart and warmth go down for the winter: that is hibernation",
+  "survival-word.w10": "heart and warmth go down for the winter: that is hibernation",
+  "survival-word.w11": "a long trip with the seasons is migration",
+  "survival-word.w12": "a long trip with the seasons is migration",
+  "survival-word.w13": "it is awake in the dark and rests by day",
+  "survival-word.w14": "it is awake in the dark and rests by day",
+  "survival-word.w15": "it keeps the rain for the dry months",
+  "survival-word.w16": "it keeps the rain for the dry months",
+  "price.shell": "what is the price of the shell?",
+  "price.shell.why": "a thick shell weighs a lot; it protects, but the tortoise cannot run away",
+  "price.cheetah": "why is the cheetah not as heavy and strong as the lion too?",
+  "price.cheetah.why": "one body cannot be the lightest and the strongest; more of one means less of the other",
+  "price.hiker": "does a biologist call that an adaptation?",
+  "price.hiker.why": "it happened in one body and goes away again; it is not passed on",
+  "price.yak": "is that an adaptation to thin air?",
+  "price.yak.why": "the young are born with it, because it is passed on",
+  "price.peacock": "how can such a tail last over many generations?",
+  "price.peacock.why": "a feature lasts when its owners leave young; that can be worth some danger",
+  "price.fly": "how do the stripes help it?",
+  "price.fly.why": "a bird that was stung once leaves striped insects alone, also the harmless ones",
+  "price.ash": "what about its looks now?",
+  "price.ash.why": "camouflage works only in front of the right background",
+  "price.spines": "what does that show?",
+  "price.spines.why": "spines keep many eaters away, not all; good enough is enough to leave young",
+  "price.penguin": "why can it not do both well?",
+  "price.penguin.why": "a wing for thick water is short and stiff; a wing for thin air must be long and light"
+ },
+ "tasks": [
+  {
+   "id": "part-doing-or-inside",
+   "can": "kinds",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "three-kinds",
+    "groups": {
+     "part": "a body part",
+     "does": "something it does",
+     "inside": "work inside the body"
+    },
+    "items": [
+     {
+      "t": "The fangs of a cobra are like hollow needles.",
+      "g": "part",
+      "e": {
+       "does": "takes-a-part-for-doing",
+       "inside": "does-not-know-it-yet"
+      }
+     },
+     {
+      "t": "Tiny hairs on a spider’s feet grip a smooth wall.",
+      "g": "part",
+      "e": {
+       "does": "takes-a-part-for-doing",
+       "inside": "does-not-know-it-yet"
+      }
+     },
+     {
+      "t": "The feet of a camel are wide and flat.",
+      "g": "part",
+      "e": {
+       "does": "takes-a-part-for-doing",
+       "inside": "does-not-know-it-yet"
+      }
+     },
+     {
+      "t": "A duck has skin between its toes.",
+      "g": "part",
+      "e": {
+       "does": "takes-a-part-for-doing",
+       "inside": "does-not-know-it-yet"
+      }
+     },
+     {
+      "t": "A hummingbird’s beak is long and thin.",
+      "g": "part",
+      "e": {
+       "does": "takes-a-part-for-doing",
+       "inside": "does-not-know-it-yet"
+      }
+     },
+     {
+      "t": "The shell of a tortoise is thick and hard.",
+      "g": "part",
+      "e": {
+       "does": "takes-a-part-for-doing",
+       "inside": "does-not-know-it-yet"
+      }
+     },
+     {
+      "t": "A mole has front feet as broad as shovels.",
+      "g": "part",
+      "e": {
+       "does": "takes-a-part-for-doing",
+       "inside": "does-not-know-it-yet"
+      }
+     },
+     {
+      "t": "A cobra lifts its head and spreads its hood.",
+      "g": "does",
+      "e": {
+       "part": "takes-doing-for-a-part",
+       "inside": "takes-doing-for-a-part"
+      }
+     },
+     {
+      "t": "A spider builds a round web.",
+      "g": "does",
+      "e": {
+       "part": "takes-doing-for-a-part",
+       "inside": "takes-doing-for-a-part"
+      }
+     },
+     {
+      "t": "A duck spreads oil over its feathers with its beak.",
+      "g": "does",
+      "e": {
+       "part": "takes-doing-for-a-part",
+       "inside": "takes-doing-for-a-part"
+      }
+     },
+     {
+      "t": "A sea turtle digs a hole for its eggs.",
+      "g": "does",
+      "e": {
+       "part": "takes-doing-for-a-part",
+       "inside": "takes-doing-for-a-part"
+      }
+     },
+     {
+      "t": "Penguins stand close together in a storm.",
+      "g": "does",
+      "e": {
+       "part": "takes-doing-for-a-part",
+       "inside": "takes-doing-for-a-part"
+      }
+     },
+     {
+      "t": "A lizard lies in the sun in the morning.",
+      "g": "does",
+      "e": {
+       "part": "takes-doing-for-a-part",
+       "inside": "takes-doing-for-a-part"
+      }
+     },
+     {
+      "t": "A squirrel buries nuts in the fall.",
+      "g": "does",
+      "e": {
+       "part": "takes-doing-for-a-part",
+       "inside": "takes-doing-for-a-part"
+      }
+     },
+     {
+      "t": "A cobra makes venom.",
+      "g": "inside",
+      "e": {
+       "part": "looks-only-at-the-outside",
+       "does": "looks-only-at-the-outside"
+      }
+     },
+     {
+      "t": "A spider makes liquid silk.",
+      "g": "inside",
+      "e": {
+       "part": "looks-only-at-the-outside",
+       "does": "looks-only-at-the-outside"
+      }
+     },
+     {
+      "t": "A camel loses very little water in its urine.",
+      "g": "inside",
+      "e": {
+       "part": "looks-only-at-the-outside",
+       "does": "looks-only-at-the-outside"
+      }
+     },
+     {
+      "t": "A hummingbird’s heart slows down on a cold night.",
+      "g": "inside",
+      "e": {
+       "part": "looks-only-at-the-outside",
+       "does": "looks-only-at-the-outside"
+      }
+     },
+     {
+      "t": "Some polar fish have antifreeze in their blood.",
+      "g": "inside",
+      "e": {
+       "part": "looks-only-at-the-outside",
+       "does": "looks-only-at-the-outside"
+      }
+     },
+     {
+      "t": "Tiny helpers in a cow’s stomach break down grass.",
+      "g": "inside",
+      "e": {
+       "part": "looks-only-at-the-outside",
+       "does": "looks-only-at-the-outside"
+      }
+     },
+     {
+      "t": "A seal’s heart slows down when it dives.",
+      "g": "inside",
+      "e": {
+       "part": "looks-only-at-the-outside",
+       "does": "looks-only-at-the-outside"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "name-the-trick",
+   "can": "names",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "params": {
+    "ask": "survival-word",
+    "pairs": [
+     {
+      "q": "A gray moth cannot be seen on gray bark.",
+      "a": "camouflage",
+      "near": [
+       "mimicry",
+       "warning colors"
+      ],
+      "w": "w1"
+     },
+     {
+      "q": "A flounder takes on the pattern of the sand.",
+      "a": "camouflage",
+      "near": [
+       "mimicry",
+       "warning colors"
+      ],
+      "w": "w2"
+     },
+     {
+      "q": "A harmless fly has the stripes of a wasp.",
+      "a": "mimicry",
+      "near": [
+       "warning colors",
+       "camouflage"
+      ],
+      "w": "w3"
+     },
+     {
+      "q": "A harmless snake has the rings of a deadly one.",
+      "a": "mimicry",
+      "near": [
+       "warning colors",
+       "camouflage"
+      ],
+      "w": "w4"
+     },
+     {
+      "q": "A bright yellow frog really is full of poison.",
+      "a": "warning colors",
+      "near": [
+       "mimicry",
+       "camouflage"
+      ],
+      "w": "w5"
+     },
+     {
+      "q": "A skunk’s bold white stripe is easy to see, and its spray is real.",
+      "a": "warning colors",
+      "near": [
+       "mimicry",
+       "camouflage"
+      ],
+      "w": "w6"
+     },
+     {
+      "q": "Hard plates cover an armadillo’s back.",
+      "a": "armor",
+      "near": [
+       "warning colors",
+       "storing water"
+      ],
+      "w": "w7"
+     },
+     {
+      "q": "The two thick halves of a clam’s shell keep it safe.",
+      "a": "armor",
+      "near": [
+       "camouflage",
+       "hibernation"
+      ],
+      "w": "w8"
+     },
+     {
+      "q": "A groundhog’s heart beats slowly until spring.",
+      "a": "hibernation",
+      "near": [
+       "migration",
+       "night life"
+      ],
+      "w": "w9"
+     },
+     {
+      "q": "A hedgehog lies cold and still under leaves for months.",
+      "a": "hibernation",
+      "near": [
+       "migration",
+       "night life"
+      ],
+      "w": "w10"
+     },
+     {
+      "q": "Gray whales swim to warm water before their calves are born.",
+      "a": "migration",
+      "near": [
+       "hibernation",
+       "night life"
+      ],
+      "w": "w11"
+     },
+     {
+      "q": "Monarch butterflies fly from Canada to Mexico in the fall.",
+      "a": "migration",
+      "near": [
+       "hibernation",
+       "night life"
+      ],
+      "w": "w12"
+     },
+     {
+      "q": "A desert fox leaves its burrow only after sunset.",
+      "a": "night life",
+      "near": [
+       "hibernation",
+       "migration"
+      ],
+      "w": "w13"
+     },
+     {
+      "q": "A bat hunts while most birds are asleep.",
+      "a": "night life",
+      "near": [
+       "migration",
+       "hibernation"
+      ],
+      "w": "w14"
+     },
+     {
+      "q": "A cactus stem swells up after rain.",
+      "a": "storing water",
+      "near": [
+       "armor",
+       "hibernation"
+      ],
+      "w": "w15"
+     },
+     {
+      "q": "A baobab tree fills its thick trunk before the dry season.",
+      "a": "storing water",
+      "near": [
+       "armor",
+       "hibernation"
+      ],
+      "w": "w16"
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "everything-has-a-price",
+   "can": "price",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "price",
+    "items": [
+     {
+      "id": "shell",
+      "a": "It is slow and heavy.",
+      "no": {
+       "There is none: a shell is perfect.": "thinks-adaptations-are-perfect",
+       "It is too shy to come out.": "thinks-animals-change-on-purpose"
+      },
+      "show": "A tortoise carries a thick shell all its life."
+     },
+     {
+      "id": "cheetah",
+      "a": "Heavy muscles would slow it down.",
+      "no": {
+       "It never tried to get strong.": "thinks-animals-change-on-purpose",
+       "It has all that it could ever want.": "thinks-adaptations-are-perfect"
+      },
+      "show": "A cheetah is light and very fast. A lion can take its meal away."
+     },
+     {
+      "id": "hiker",
+      "a": "No, one body got used to it.",
+      "no": {
+       "Yes, the hiker has evolved.": "thinks-getting-used-to-it-counts",
+       "Yes, and all his children will have it.": "thinks-getting-used-to-it-counts"
+      },
+      "show": "A hiker lives high in the mountains for a month. Now his blood carries more oxygen. Back home that goes away."
+     },
+     {
+      "id": "yak",
+      "a": "Yes, calves have it from birth.",
+      "no": {
+       "No, they got used to the air.": "thinks-getting-used-to-it-counts",
+       "No, a lung cannot be an adaptation at all.": "looks-only-at-the-outside"
+      },
+      "show": "Yaks live high in the mountains. Their calves are born with large lungs."
+     },
+     {
+      "id": "peacock",
+      "a": "It helps him to have chicks.",
+      "no": {
+       "It helps him to fly away faster.": "thinks-only-of-staying-alive",
+       "It makes him safe from every tiger.": "thinks-adaptations-are-perfect"
+      },
+      "show": "A peacock’s long tail is heavy and easy to see. Peahens choose males with fine tails."
+     },
+     {
+      "id": "fly",
+      "a": "Birds take it for a wasp.",
+      "no": {
+       "It can sting when it has to.": "takes-the-look-for-the-real-thing",
+       "Wasps come and fight for it.": "takes-the-look-for-the-real-thing"
+      },
+      "show": "A hoverfly has yellow and black stripes. It has no sting."
+     },
+     {
+      "id": "ash",
+      "a": "They are of little use here.",
+      "no": {
+       "It turns black to match the hill.": "thinks-animals-change-on-purpose",
+       "Nobody can see it, here or anywhere.": "thinks-adaptations-are-perfect"
+      },
+      "show": "A stick insect looks like a green twig. A fire turns the whole hill black."
+     },
+     {
+      "id": "spines",
+      "a": "No protection stops everybody.",
+      "no": {
+       "Real spines would stop everybody.": "thinks-adaptations-are-perfect",
+       "The cactus should try harder.": "thinks-animals-change-on-purpose"
+      },
+      "show": "A cactus has sharp spines. Yet some desert animals eat it, spines and all."
+     },
+     {
+      "id": "penguin",
+      "a": "Good paddles make poor wings.",
+      "no": {
+       "It is too lazy to learn to fly.": "thinks-animals-change-on-purpose",
+       "It could fly if it needed to.": "thinks-animals-change-on-purpose"
+      },
+      "show": "A penguin’s stiff, short wings push it through water. It cannot fly."
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "ten-points-to-spend",
+   "can": "spend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "place": "a hot, open grassland",
+      "e1": "a fast hunter comes: whoever has neither 3 points of speed nor 3 of armor is caught",
+      "e2": "no rain for weeks: with less than 2 points of saving water it dies",
+      "e3": "the coolest nights of the year: warmth is hardly needed, so points spent on it are lost"
+     },
+     {
+      "place": "an icy coast",
+      "e1": "a storm for three days: with less than 3 points of warmth it dies",
+      "e2": "a strong hunter comes: whoever has neither 3 points of speed nor 3 of armor is caught",
+      "e3": "there is plenty to drink: points spent on saving water are lost"
+     },
+     {
+      "place": "a stony desert",
+      "e1": "no rain for a year: with less than 3 points of saving water it dies",
+      "e2": "a cold night: with less than 1 point of warmth it freezes",
+      "e3": "a hunter comes: whoever has neither 3 points of speed nor 3 of armor is caught"
+     }
+    ]
+   },
+   "materials": "paper and pencil for each player",
+   "setup": "each player draws a line of five words: speed, armor, warmth, saving water, many young | nobody says yet what will happen",
+   "ask": "say: a kind of animal lives in {place}. it has ten points in all. spend them on the five things | now read out what happens | one: {e1} | two: {e2} | three: {e3} | whoever is left counts the points for many young: that many young go on | ask: did anybody have enough of everything? why not? | answer: ten points are never enough; more of one means less of another | ask: what would you spend in another place? | say: in a game we choose; a real animal does not choose, it is born with what its parents had",
+   "watch": [
+    {
+     "see": "says that no list can win everywhere",
+     "means": "may see that each adaptation has a price",
+     "next": "ask: which real animal spent nearly all on armor?"
+    },
+    {
+     "see": "wants more than ten points",
+     "means": "natural: we would all like everything",
+     "next": "ask: what would the heavy armor do to the speed?"
+    },
+    {
+     "see": "puts all the points on many young",
+     "means": "a real way too: some fish and insects do that",
+     "next": "ask: how many must live, so that the kind goes on?"
+    },
+    {
+     "see": "says animals pick their points",
+     "means": "the game looks like that",
+     "next": "say: tell it again with parents and young: who had more points for speed, and who left more young?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "three-kinds-in-one",
+   "can": "find",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "a pigeon",
+      "how": "from a window, or from a bench some steps away",
+      "part": "strong wings, light bones",
+      "does": "flocks together; bobs its head to see well",
+      "inside": "makes a kind of milk in its throat for its chicks",
+      "cost": "strong wing muscles need a lot of food"
+     },
+     {
+      "who": "a tree on your street",
+      "how": "from the sidewalk",
+      "part": "a tall trunk, thick bark",
+      "does": "trees have no behavior like animals, but the twigs grow toward the light",
+      "inside": "makes sugar in its leaves; many trees make bitter stuff that insects do not like",
+      "cost": "a tall trunk takes years and a lot of sugar to build"
+     },
+     {
+      "who": "a cat, seen from across the room, or on a film",
+      "how": "from where you sit; let it be",
+      "part": "claws that pull in, soft paws",
+      "does": "creeps close, then jumps",
+      "inside": "its urine is very strong, so it loses little water",
+      "cost": "it can hardly live without meat"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "look at {who} {how}, for five minutes",
+   "ask": "ask: find one body part that helps it, one thing it does from birth, and one thing that must go on inside | some answers: part: {part} | does: {does} | inside: {inside} | then ask: what does one of these cost it? | for example: {cost} | ask: which of your answers did you see, and which did you work out or have to look up?",
+   "watch": [
+    {
+     "see": "finds parts quickly, but nothing inside",
+     "means": "common: inside work cannot be seen",
+     "next": "ask: what does it eat, and what must its body do with that?"
+    },
+    {
+     "see": "names something a person taught it",
+     "means": "may mix up learned and inborn",
+     "next": "ask: would its young do it without a teacher?"
+    },
+    {
+     "see": "says it has that because it needs it",
+     "means": "the usual short way of speaking",
+     "next": "ask: what happened to those that had less of it?"
+    },
+    {
+     "see": "names a price",
+     "means": "may see that nothing comes free",
+     "next": "ask: in which place would the price be too high?"
+    }
+   ],
+   "safety": "wild animals: look, never touch, chase, feed or pick up; a bat above all, alive or dead: call a doctor or health department after any contact | droppings, nests and feathers: do not touch | closed window, no climbing on the sill | stand away from cars | do not wake or chase a cat"
+  }
+ ],
+ "left_out": {
+  "how adaptations come about": "covered by adaptation-basics and natural-selection-basics",
+  "which beak for which food": "covered by adaptation-basics",
+  "people who live high up": "examples come from animals, so that no group of people is judged"
+ },
+ "sources": [
+  "https://evolution.berkeley.edu/evolution-101/mechanisms-the-processes-of-evolution/natural-selection/",
+  "https://www.nhm.ac.uk/discover/how-do-camels-survive-in-deserts.html (summary only)",
+  "https://link.springer.com/10.1186/s12052-020-00127-7 (summary only)",
+  "https://en.wikipedia.org/wiki/Diving_reflex",
+  "https://en.wikipedia.org/wiki/Hummingbird",
+  "https://en.wikipedia.org/wiki/Crop_milk",
+  "https://en.wikipedia.org/wiki/Columbidae",
+  "https://en.wikipedia.org/wiki/Cat",
+  "https://academy.royalcanin.com/en/veterinary/the-water-requirements-and-drinking-habits-of-cats"
+ ]
+}

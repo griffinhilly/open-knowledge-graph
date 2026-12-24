@@ -1,0 +1,570 @@
+{
+ "topic": "seed-plants-vs-spore-plants",
+ "understand": {
+  "seed": "a seed holds a tiny plant of many cells and a store of food, in a coat",
+  "spore": "a spore is one single cell, dust-fine, with a tough wall and no tiny plant in it",
+  "who": "ferns, horsetails and mosses make spores; conifers and flowering plants make seeds",
+  "water": "ferns and mosses need a film of water at one point of their lives, so most live in damp places; seed plants use pollen instead",
+  "trade": "spores are cheap, many and light; seeds are few, heavy and well supplied: both ways work",
+  "alive": "spore plants came first and are still doing well in many places; mushrooms make spores too, but are not plants"
+ },
+ "can": {
+  "tell": {
+   "claim": "recognize",
+   "does": "tells from a clue whether it is true of a seed, of a spore, or of both"
+  },
+  "reason": {
+   "claim": "explain",
+   "does": "uses what is in a seed or a spore to explain where plants grow"
+  },
+  "order": {
+   "claim": "produce",
+   "does": "puts the life of a fern, a moss and a pine in order"
+  },
+  "trade": {
+   "claim": "transfer",
+   "does": "tests few well-packed seeds against many light spores"
+  },
+  "say": {
+   "claim": "explain",
+   "does": "puts a common mix-up right"
+  }
+ },
+ "errors": {
+  "gives-seeds-the-ways-of-spores": {
+   "looks": "gives a seed something that only a spore has",
+   "suggests": "may know very small seeds, such as poppy",
+   "next": "ask: is there a tiny plant inside?"
+  },
+  "overlooks-what-both-share": {
+   "looks": "takes something both can do for one of them only",
+   "suggests": "may look for differences only",
+   "next": "ask: could the other one do that as well?"
+  },
+  "starts-at-the-end": {
+   "looks": "puts the steps in backward order",
+   "suggests": "may have read the question the other way round",
+   "next": "ask: which one is at the very start?"
+  },
+  "swaps-two-steps": {
+   "looks": "has one or two steps out of place",
+   "suggests": "may know the start and the end but not the middle",
+   "next": "ask: could this step happen if that one had not happened yet?"
+  },
+  "thinks-a-spore-is-a-small-seed": {
+   "looks": "gives a spore something that only a seed has",
+   "suggests": "may think that a spore is just a tiny seed",
+   "next": "ask: how many cells is it made of?"
+  },
+  "thinks-every-spore-maker-is-a-plant": {
+   "looks": "takes a mushroom for a plant",
+   "suggests": "mushrooms grow in the ground and make spores",
+   "next": "ask: is it green? does it make its own food?"
+  },
+  "thinks-seeds-need-flowers": {
+   "looks": "says without flowers there are no seeds",
+   "suggests": "true for most plants, not for conifers",
+   "next": "ask: what falls out of a dry pine cone?"
+  },
+  "thinks-somebody-brought-it": {
+   "looks": "says somebody or something carried it on purpose",
+   "suggests": "may not think of the wind",
+   "next": "ask: what could the wind carry over the sea?"
+  },
+  "thinks-spore-plants-died-out": {
+   "looks": "says ferns and mosses are gone",
+   "suggests": "may know them from pictures with dinosaurs",
+   "next": "ask: what are the green cushions on old walls and stones?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks an answer that does not fit",
+   "suggests": "may not know this one yet, or tapped too fast",
+   "next": "read the question again | look it up in the lesson together"
+  }
+ },
+ "lines": {
+  "seed-or-spore": "is this true of a seed, of a spore of a fern or a moss, or of both?",
+  "seed-or-spore.seed": "a seed is a packed lunch with a tiny plant: many cells, food and a coat",
+  "seed-or-spore.spore": "a spore is one single cell; what grows from it first is a small green flake or thread, not the plant we know",
+  "seed-or-spore.both": "seeds and spores both start new plants, both have a tough outside, and most of both never grow up",
+  "spore-why.desert": "why?",
+  "spore-why.desert.why": "at one point of a fern’s life there must be a film of water, or no new fern can start",
+  "spore-why.deep": "what does the bean have that the spore lacks?",
+  "spore-why.deep.why": "the bean lives on its store until its leaves reach the light; a spore has next to nothing",
+  "spore-why.volcano": "how did they get there?",
+  "spore-why.volcano.why": "spores are fine as dust, and wind can carry them far over the sea",
+  "spore-why.mushroom": "is it a plant, like a fern?",
+  "spore-why.mushroom.why": "a mushroom is a fungus: it is not green and cannot make its own food",
+  "spore-why.ancient": "what about spore plants today?",
+  "spore-why.ancient.why": "the giants are gone, but there are thousands of kinds of ferns and mosses",
+  "spore-why.pine": "does it have seeds?",
+  "spore-why.pine.why": "conifers have seeds, but no flowers and no fruits",
+  "spore-why.dots": "what are the dots?",
+  "spore-why.dots.why": "each dot is a heap of tiny cases, and each case is full of spores",
+  "spore-why.yellow-dust": "can a pine tree grow from a grain of it?",
+  "spore-why.yellow-dust.why": "pollen must land on a young cone; then a seed can form there",
+  "spore-why.many-few": "why does the fern need so many?",
+  "spore-why.many-few.why": "a spore has no food with it, so it must land just right; an acorn has much more to live on",
+  "life-fern": "the life of a fern, beginning with the leaf that lets its spores go. put these in order",
+  "life-fern.why": "from the spore grows a small green flake; on its wet underside a new fern begins",
+  "life-moss": "the life of a moss, beginning with the case that opens. put these in order",
+  "life-moss.why": "spores grow into green threads first, and leafy stems grow from the threads",
+  "life-pine": "the life of a pine, beginning with the yellow dust. put these in order",
+  "life-pine.why": "pollen comes first, then the seeds form on the scales, then the cone opens"
+ },
+ "tasks": [
+  {
+   "id": "seed-spore-or-both",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "seed-or-spore",
+    "groups": {
+     "seed": "only of a seed",
+     "spore": "only of a spore",
+     "both": "of both"
+    },
+    "items": [
+     {
+      "t": "A tiny plant lies inside it.",
+      "g": "seed",
+      "e": {
+       "spore": "thinks-a-spore-is-a-small-seed",
+       "both": "thinks-a-spore-is-a-small-seed"
+      }
+     },
+     {
+      "t": "Food for the first days is packed in it.",
+      "g": "seed",
+      "e": {
+       "spore": "thinks-a-spore-is-a-small-seed",
+       "both": "thinks-a-spore-is-a-small-seed"
+      }
+     },
+     {
+      "t": "It is made of very many cells.",
+      "g": "seed",
+      "e": {
+       "spore": "thinks-a-spore-is-a-small-seed",
+       "both": "thinks-a-spore-is-a-small-seed"
+      }
+     },
+     {
+      "t": "Pollen had to arrive before it could form.",
+      "g": "seed",
+      "e": {
+       "spore": "thinks-a-spore-is-a-small-seed",
+       "both": "thinks-a-spore-is-a-small-seed"
+      }
+     },
+     {
+      "t": "It can lie between the scales of a pine cone.",
+      "g": "seed",
+      "e": {
+       "spore": "thinks-a-spore-is-a-small-seed",
+       "both": "thinks-a-spore-is-a-small-seed"
+      }
+     },
+     {
+      "t": "A root and a shoot come straight out of it.",
+      "g": "seed",
+      "e": {
+       "spore": "thinks-a-spore-is-a-small-seed",
+       "both": "thinks-a-spore-is-a-small-seed"
+      }
+     },
+     {
+      "t": "Some of them are as large as a fist, or larger.",
+      "g": "seed",
+      "e": {
+       "spore": "thinks-a-spore-is-a-small-seed",
+       "both": "thinks-a-spore-is-a-small-seed"
+      }
+     },
+     {
+      "t": "It is one single cell.",
+      "g": "spore",
+      "e": {
+       "seed": "gives-seeds-the-ways-of-spores",
+       "both": "gives-seeds-the-ways-of-spores"
+      }
+     },
+     {
+      "t": "You cannot see just one without a microscope.",
+      "g": "spore",
+      "e": {
+       "seed": "gives-seeds-the-ways-of-spores",
+       "both": "gives-seeds-the-ways-of-spores"
+      }
+     },
+     {
+      "t": "It is made in the brown dots under a leaf.",
+      "g": "spore",
+      "e": {
+       "seed": "gives-seeds-the-ways-of-spores",
+       "both": "gives-seeds-the-ways-of-spores"
+      }
+     },
+     {
+      "t": "A green flake or a green thread grows from it first.",
+      "g": "spore",
+      "e": {
+       "seed": "gives-seeds-the-ways-of-spores",
+       "both": "gives-seeds-the-ways-of-spores"
+      }
+     },
+     {
+      "t": "Moss makes it in little cases on stalks.",
+      "g": "spore",
+      "e": {
+       "seed": "gives-seeds-the-ways-of-spores",
+       "both": "gives-seeds-the-ways-of-spores"
+      }
+     },
+     {
+      "t": "It has no tiny plant inside it.",
+      "g": "spore",
+      "e": {
+       "seed": "gives-seeds-the-ways-of-spores",
+       "both": "gives-seeds-the-ways-of-spores"
+      }
+     },
+     {
+      "t": "Horsetails make it.",
+      "g": "spore",
+      "e": {
+       "seed": "gives-seeds-the-ways-of-spores",
+       "both": "gives-seeds-the-ways-of-spores"
+      }
+     },
+     {
+      "t": "A plant made it.",
+      "g": "both",
+      "e": {
+       "seed": "overlooks-what-both-share",
+       "spore": "overlooks-what-both-share"
+      }
+     },
+     {
+      "t": "It needs water to start growing.",
+      "g": "both",
+      "e": {
+       "seed": "overlooks-what-both-share",
+       "spore": "overlooks-what-both-share"
+      }
+     },
+     {
+      "t": "It has a tough outside.",
+      "g": "both",
+      "e": {
+       "seed": "overlooks-what-both-share",
+       "spore": "overlooks-what-both-share"
+      }
+     },
+     {
+      "t": "Wind can carry it to a new place.",
+      "g": "both",
+      "e": {
+       "seed": "overlooks-what-both-share",
+       "spore": "overlooks-what-both-share"
+      }
+     },
+     {
+      "t": "Most of them never grow up.",
+      "g": "both",
+      "e": {
+       "seed": "overlooks-what-both-share",
+       "spore": "overlooks-what-both-share"
+      }
+     },
+     {
+      "t": "It can wait for some time until it is damp enough.",
+      "g": "both",
+      "e": {
+       "seed": "overlooks-what-both-share",
+       "spore": "overlooks-what-both-share"
+      }
+     },
+     {
+      "t": "A new plant can start from it.",
+      "g": "both",
+      "e": {
+       "seed": "overlooks-what-both-share",
+       "spore": "overlooks-what-both-share"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "where-and-why",
+   "can": "reason",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "spore-why",
+    "items": [
+     {
+      "id": "desert",
+      "a": "They need wet ground to start.",
+      "no": {
+       "Their spores are too heavy for the wind there.": "thinks-a-spore-is-a-small-seed",
+       "They died out long ago.": "thinks-spore-plants-died-out"
+      },
+      "show": "Ferns are common in damp woods. In deserts there are very few."
+     },
+     {
+      "id": "deep",
+      "a": "Food for the way up",
+      "no": {
+       "A wish to reach the light": "does-not-know-it-yet",
+       "Wings for a long flight": "does-not-know-it-yet"
+      },
+      "show": "A bean under an inch of dark soil comes up. A fern spore in the same place does not."
+     },
+     {
+      "id": "volcano",
+      "a": "Wind blew in their spores.",
+      "no": {
+       "Sailors planted them.": "thinks-somebody-brought-it",
+       "Ferns have big seeds that float.": "thinks-a-spore-is-a-small-seed"
+      },
+      "show": "A volcano has burned an island bare. The next land is 25 miles away. After a few years many ferns grow there."
+     },
+     {
+      "id": "mushroom",
+      "a": "No, fungi make spores as well.",
+      "no": {
+       "Yes, whatever makes spores is a plant.": "thinks-every-spore-maker-is-a-plant",
+       "Yes, it is a fern without leaves.": "thinks-every-spore-maker-is-a-plant"
+      },
+      "show": "A mushroom drops millions of spores."
+     },
+     {
+      "id": "ancient",
+      "a": "Thousands of kinds still live.",
+      "no": {
+       "Seed plants have driven them all away.": "thinks-spore-plants-died-out",
+       "Only stones in a museum.": "thinks-spore-plants-died-out"
+      },
+      "show": "Three hundred million years ago, spore plants as tall as houses grew in warm swamps."
+     },
+     {
+      "id": "pine",
+      "a": "Yes, on the scales of its cones",
+      "no": {
+       "No, seeds come only from flowers": "thinks-seeds-need-flowers",
+       "No, a pine makes spores in brown dots, as ferns do": "gives-seeds-the-ways-of-spores"
+      },
+      "show": "A pine tree never has a flower."
+     },
+     {
+      "id": "dots",
+      "a": "Heaps of spore cases",
+      "no": {
+       "Eggs of an insect": "does-not-know-it-yet",
+       "The seeds of the fern": "thinks-a-spore-is-a-small-seed"
+      },
+      "show": "Under the leaf of a healthy fern there are rows of brown dots, all alike."
+     },
+     {
+      "id": "yellow-dust",
+      "a": "No, it is pollen, not a seed.",
+      "no": {
+       "Yes, pines grow from spores.": "gives-seeds-the-ways-of-spores",
+       "Yes, it is a very small seed.": "thinks-a-spore-is-a-small-seed"
+      },
+      "show": "In spring yellow dust blows from a pine tree."
+     },
+     {
+      "id": "many-few",
+      "a": "Hardly any land in a good spot.",
+      "no": {
+       "Each fern needs a million to grow a leaf.": "does-not-know-it-yet",
+       "Most are for the animals.": "does-not-know-it-yet"
+      },
+      "show": "One fern leaf can let go millions of spores. An oak drops a few thousand acorns."
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "three-lives",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "life-fern",
+      "steps": [
+       "Brown cases under a fern leaf burst.",
+       "Dust-fine spores drift on the wind.",
+       "A spore lands on damp, shady ground.",
+       "A green flake, as small as a fingernail, grows there.",
+       "A tiny curled leaf comes up.",
+       "The fern has leaves as long as your arm."
+      ]
+     },
+     {
+      "id": "life-moss",
+      "steps": [
+       "A small case on a stalk opens.",
+       "Spores blow away like dust.",
+       "Green threads creep over damp ground.",
+       "The first leafy stems stand up.",
+       "A soft, thick cushion fills the spot.",
+       "Stalks with full cases rise from the cushion."
+      ]
+     },
+     {
+      "id": "life-pine",
+      "steps": [
+       "Yellow pollen blows to a young cone.",
+       "Seeds form on the scales, while the cone is shut.",
+       "On a dry day the brown cone opens.",
+       "Winged seeds spin to the ground.",
+       "A seedling with a star of needles comes up.",
+       "The grown pine makes pollen and cones of its own."
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "three-seeds-or-thirty-spores",
+   "can": "trade",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "year": "a usual year",
+      "s": "30",
+      "p": "4",
+      "exp": "about one of each on average, often none"
+     },
+     {
+      "year": "a dry year",
+      "s": "20",
+      "p": "1",
+      "exp": "spores mostly fail; often a seed or none comes up"
+     },
+     {
+      "year": "a very wet year",
+      "s": "40",
+      "p": "10",
+      "exp": "several spores make it, about three; about one seed"
+     }
+    ]
+   },
+   "materials": "paper with ten rows of ten boxes, drawn by hand | pencil | a colored pencil",
+   "setup": "this is the forest floor in {year} | good for a seed: any {s} boxes, light gray | good for a spore too: {p} of those boxes, with a colored cross; a seed can use these as well",
+   "ask": "say: for the same effort a plant can make three seeds or thirty spores. which would you choose this year? bet | shut your eyes and tap the sheet with a fingertip: three taps for the seeds, thirty for the spores | count the hits: gray or cross for a seed, cross only for a spore | likely: {exp} | ask: why can a seed use more boxes? | it brings food and a coat | ask: in which year would you choose the other way? so is one way better?",
+   "watch": [
+    {
+     "see": "says it depends on the year or the place",
+     "means": "may see that both ways work",
+     "next": "ask: where would you look for ferns, and where hardly?"
+    },
+    {
+     "see": "says seeds are better, since we see more of them",
+     "means": "true for most land today",
+     "next": "ask: and on a new island, far out at sea?"
+    },
+    {
+     "see": "gets quite another result than the one given",
+     "means": "usual: it is chance, with few taps",
+     "next": "play it again and add both results"
+    },
+    {
+     "see": "peeks when tapping",
+     "means": "natural",
+     "next": "turn the sheet round before each tap"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "spore-mix-ups",
+   "can": "say",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "idea": "the brown dots under a fern leaf are a disease, so cut it off",
+      "ans": "dots in even rows or lines are heaps of spore cases; the fern is healthy",
+      "ask": "how could you tell spore cases from a disease?",
+      "eg": "they are all alike and in a pattern, on the underside only"
+     },
+     {
+      "idea": "a spore is just a very small seed",
+      "ans": "no: a spore is one cell; a seed has a tiny plant of many cells and food in it; even a tiny poppy seed has that",
+      "ask": "which one would you rather be, if you fell on dry ground?",
+      "eg": "a seed: it can wait longer and has food"
+     },
+     {
+      "idea": "ferns are old-fashioned plants from the time of the dinosaurs, and hardly any are left",
+      "ans": "ferns are older than dinosaurs, and more than ten thousand kinds live today",
+      "ask": "where near us could we see a fern or a moss?",
+      "eg": "on a shady wall, by a stream, in a flower shop"
+     }
+    ]
+   },
+   "materials": "nothing, or paper to draw on",
+   "setup": "read out what a friend says",
+   "ask": "say: a friend says: {idea} | ask: is that right? what would you tell your friend? | answer: {ans} | then ask: {ask} | answer: {eg}",
+   "watch": [
+    {
+     "see": "draws one cell for the spore and a tiny plant for the seed",
+     "means": "may have the main difference",
+     "next": "ask: what does each one have to find where it lands?"
+    },
+    {
+     "see": "says both are the same, since both make plants",
+     "means": "right about what they do",
+     "next": "ask: and what is inside each of them?"
+    },
+    {
+     "see": "wants to look at a real fern",
+     "means": "a good idea",
+     "next": "look at one in a shop or a garden with a grown-up; look, do not rub the dots"
+    }
+   ],
+   "safety": "only plants a grown-up knows are safe; no mushrooms, no berries, nothing in the mouth; wash hands after"
+  }
+ ],
+ "left_out": {
+  "which plants have flowers, cones or spores": "covered by classifying-plants",
+  "opening a soaked bean": "covered by seeds-and-germination",
+  "growing ferns from spores": "months of damp soil also grow mold"
+ },
+ "sources": [
+  "https://www.sciencelearn.org.nz/image_maps/57-fern-life-cycle",
+  "https://ucmp.berkeley.edu/seedplants/seedplantsfr.html",
+  "https://en.wikipedia.org/wiki/Fern",
+  "https://en.wikipedia.org/wiki/Late_Devonian"
+ ]
+}

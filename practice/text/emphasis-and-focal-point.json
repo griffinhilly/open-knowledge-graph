@@ -1,0 +1,159 @@
+{
+ "title": "Focal point: what comes first",
+ "intro": "Your child is learning that a picture can have a first, a second and a third place to look at, and that you can change the order without moving anything.",
+ "errors": {
+  "only-turns-up": {
+   "means": "Your child may not be thinking of the neighbors.",
+   "next": "Ask, \"Whom could you make quieter?\""
+  },
+  "moves-it": {
+   "means": "Moving or enlarging is the best-known way.",
+   "next": "Say, \"Today all stay where they are.\""
+  },
+  "one-place-only": {
+   "means": "Your child may have learned that there is one focal point.",
+   "next": "Ask, \"What do you see after that?\""
+  },
+  "star-of-the-wrong-thing": {
+   "means": "Your child may not have asked what the picture is about.",
+   "next": "Ask, \"What should people remember?\""
+  },
+  "everybody-sees-the-same": {
+   "means": "Your child may only have asked one person.",
+   "next": "Ask two more people together."
+  },
+  "swaps-two-steps": {
+   "means": "The two may be close.",
+   "next": "Ask your child to nearly shut their eyes. Then ask, \"Which one vanishes first?\""
+  },
+  "starts-at-the-end": {
+   "means": "Your child may have turned the question round.",
+   "next": "Read the question again together."
+  },
+  "forgets-what-light-does": {
+   "means": "Your child may not have thought of the light.",
+   "next": "Switch on one lamp in a dim room. Ask, \"Where do you look now?\""
+  }
+ },
+ "tasks": {
+  "from-last-to-first": {
+   "title": "From last to first",
+   "about": "This checks whether your child can put things in order by how much they stand out."
+  },
+  "turn-it-up-or-turn-it-down": {
+   "title": "Turn it up or down",
+   "about": "This checks whether your child can decide what to turn up or down."
+  },
+  "first-second-third": {
+   "title": "First, second, third",
+   "materials": "Paper, crayons or colored pencils, and three paper scraps with 1, 2 and 3 on them.",
+   "setup": "The job is {job}. Use no real phone number, name or address.",
+   "say": "Say, \"Decide first what people should see first, second and third. Lay the scraps on the sheet.\" One plan is first {a}, second {b}, third {c}. Your child draws it, with the strongest contrast for the first, less for the second and little for the third. Show it for one breath and ask, \"What did you see?\" Then for three breaths and ask, \"What else?\" Compare with the plan. If it went another way, turn one thing down before you turn another up.",
+   "watch": [
+    {
+     "see": "The order comes out as planned.",
+     "means": "Your child can rank by strength.",
+     "next": "Ask, \"What did you do so that the second one stayed second?\""
+    },
+    {
+     "see": "Two things come out equal.",
+     "means": "That is the usual trouble.",
+     "next": "Ask, \"Which one may be quieter?\""
+    },
+    {
+     "see": "The viewer sees number three first.",
+     "means": "It may have a strong color, or a face.",
+     "next": "Ask, \"What pulls there?\" Then turn that down."
+    },
+    {
+     "see": "A second viewer sees another order.",
+     "means": "People differ.",
+     "next": "Ask a third, and go by what most say."
+    }
+   ],
+   "safety": "Hold pencils and pens point down when walking about. Small pieces (crayon bits, paper scraps) are a choking risk for a child under 3 or one who mouths things. Use no real phone number, name or address."
+  },
+  "move-the-focus-not-the-things": {
+   "title": "Move the focus only",
+   "materials": "Two equal drawings with three things on them. Draw one and trace or copy it. For the change, {tool}.",
+   "setup": "The three things sit side by side. At first {from} is seen first.",
+   "say": "Say, \"Now we want {to} to be first. Nothing moves and nothing grows.\" Your child bets how much it will take, does a little, steps back and does more. Show both sheets to somebody who does not know the plan and ask, \"What do you see first here? And there?\" Bring the focus back on the second sheet, if it can be done. Ask, \"Did you turn one thing up or the others down? Which was easier?\"",
+   "watch": [
+    {
+     "see": "Works on the neighbors first.",
+     "means": "Your child knows that quiet helps.",
+     "next": "Ask, \"How quiet can they get before they vanish?\""
+    },
+    {
+     "see": "Asks to move it.",
+     "means": "That is the known way.",
+     "next": "Say, \"That works too. Today it stays.\""
+    },
+    {
+     "see": "Nothing changes for the viewer.",
+     "means": "The change is too small.",
+     "next": "Go on until you see it with nearly shut eyes."
+    },
+    {
+     "see": "Both are now strong.",
+     "means": "That is a tie.",
+     "next": "Ask, \"Which of them gives way?\""
+    }
+   ],
+   "safety": "Hold pencils and pens point down when walking about. Do not blow the gray eraser crumbs. Wipe them up. Small pieces (eraser, paper scraps) are a choking risk for a child under 3 or one who mouths things."
+  },
+  "tie-or-winner": {
+   "title": "Tie or winner?",
+   "materials": "Paper folded in two, crayons and colored pencils.",
+   "setup": "The picture shows {two}. People and animals are made up.",
+   "say": "Say, \"The left half is a tie, where {tie}. Both must be equally strong. The right half has the same two, but one comes first: {win}. Change as little as you can.\" Cover one half, show the other and ask, \"Where do you look? Does your eye jump?\" Ask the viewer, \"What is going on here?\" Ask your child, \"Which one change made the winner? Which half do you want to look at longer?\" Any answer is right.",
+   "watch": [
+    {
+     "see": "Makes the tie by equal size, color and distance.",
+     "means": "Your child knows what makes a rival.",
+     "next": "Ask, \"What tiny change would end the tie?\""
+    },
+    {
+     "see": "The tie has a winner already.",
+     "means": "One may be a little bigger or looks at us.",
+     "next": "Say, \"Nearly shut your eyes. Which one stays longer?\""
+    },
+    {
+     "see": "Makes the winner huge.",
+     "means": "Size is the first idea.",
+     "next": "Say, \"Once more, the same size.\""
+    },
+    {
+     "see": "Likes the tie better.",
+     "means": "It can be exciting.",
+     "next": "Ask, \"What does the jumping do to the story?\""
+    }
+   ],
+   "safety": "Hold pencils and pens point down when walking about. Small pieces (crayon bits) are a choking risk for a child under 3 or one who mouths things."
+  }
+ },
+ "lines": {
+  "white": "All dots are equally big, on white paper. Put them in order, from the one you notice last to the one you notice first. Tap them in order. Then tap the check mark.",
+  "white.why": "The more a dot differs from the white paper, the sooner it is seen.",
+  "black": "All dots are equally big, on black paper. Put them in order, from the one you notice last to the one you notice first. Tap them in order. Then tap the check mark.",
+  "black.why": "On black paper the light dots differ most. The order turns round.",
+  "dial.girl": "What is the simplest cure?",
+  "dial.girl.why": "The bucket is not what the picture is about. Turn it down, and the girl can win.",
+  "dial.stay": "What could you do?",
+  "dial.stay.why": "Less contrast makes the bridge quieter. The boat stays as it is and still comes first.",
+  "dial.three": "Is it a fault that three things stand out?",
+  "dial.three.why": "First, second, third: the eye finds more and more. It gets difficult when all three are equally strong.",
+  "dial.tie": "When is that just right?",
+  "dial.tie.why": "Two equal rivals make a tie. For a contest that tells the story.",
+  "dial.sign": "What goes wrong?",
+  "dial.sign.why": "The first place should hold what matters most. Let owl and word trade their strength.",
+  "dial.ask": "What do you know now?",
+  "dial.ask.why": "Viewers differ. Ask two or three more.",
+  "dial.blur": "What does the blur do?",
+  "dial.blur.why": "Sharp edges stand out beside soft ones. The photographer turned the flowers down.",
+  "dial.wash": "The parrot is dry and done. What now?",
+  "dial.wash.why": "Both are at full strength already. The way is down, not up.",
+  "dial.light": "Nothing was moved. Where do you look now?",
+  "dial.light.why": "The light has moved the focus. Painters use this without moving a thing."
+ }
+}

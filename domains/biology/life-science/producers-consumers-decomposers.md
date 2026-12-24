@@ -27,24 +27,31 @@ status: validated
 # Producers, Consumers, and Decomposers
 
 ## Core Idea
-Every organism in an ecosystem plays one of three roles based on how it gets energy. Producers (like plants and algae) make their own food from sunlight through photosynthesis. Consumers eat other organisms — herbivores eat producers, carnivores eat other consumers, and omnivores eat both. Decomposers (like fungi and bacteria) break down dead organisms and waste, recycling nutrients back into the soil where producers can use them again. Together, these three roles form a cycle that keeps energy and nutrients flowing through the ecosystem.
+Nearly all living things fit one of three jobs, by how they get their food. Producers (like plants and algae) make their own food from sunlight through photosynthesis. Consumers eat other organisms — herbivores eat producers, carnivores eat other consumers, and omnivores eat both. Decomposers (like fungi and bacteria) break down dead organisms and waste, recycling nutrients back into the soil where producers can use them again. Together they keep the stuff going round, so that minerals are used again and again. Energy does not go round. It comes from the sun, is handed on and leaves as warmth.
 
 ## How It's Best Learned
-Build on students' prior knowledge of food chains and the herbivore/carnivore/omnivore categories. Create an ecosystem diagram with arrows showing energy flow: sun → producers → consumers → decomposers → nutrients in soil → producers again. Use a "what would happen if...?" approach: What if all decomposers disappeared? (Dead organisms would pile up, nutrients would not return to the soil, and producers would eventually run out of essential minerals.) This thought experiment reveals how essential each role is.
+1. Pick a place, a pond or a forest, and write down who lives there. Ask of each one: does it make its food, eat others, or break down what is dead?
+2. Be careful with vultures, crabs and worms. They eat dead things, but they have a gut and swallow. The last work is done by bacteria and fungi.
+3. Draw the ring with two colors. One is for stuff, such as minerals and water, which goes round. The other is for energy, which comes from the sun and leaves as warmth.
+4. Take one away. What if there were no fungi and bacteria? What if there were no light?
+
+Mushrooms, mold, dead animals, droppings and rotting things: look from a distance, never touch, taste or collect them. Do not grow mold at home. Wild animals: look, never touch, chase, feed or pick up. A bat above all, alive or dead, since a bat bite may not show and can give rabies: call a doctor or health department after any contact. An animal bite: wash at once with soap and running water for 15 minutes, then call a doctor straight away. Droppings, nests and feathers: do not touch, wash hands after.
+
+Stuck? Ask: where does its food come from?
 
 ## Common Misconceptions
 - Thinking decomposers are unimportant or gross — they are essential for nutrient recycling; without them, ecosystems would collapse.
 - Believing producers do not need anything from the soil — producers need minerals and nutrients from the soil, which decomposers help provide.
-- Confusing decomposers with consumers — decomposers break down dead matter externally (releasing enzymes), while consumers ingest and digest food internally.
+- Confusing decomposers with consumers — bacteria and fungi digest dead things outside their bodies and soak up what comes loose. A vulture or a crab swallows them, so it is a consumer, though it helps to clear up.
 
 ## Questions
 
 ```yaml
-- question: "Why are decomposers essential to an ecosystem?"
+- question: "Dead leaves fall in a forest every year. Why does the ground not lie deep under old leaves?"
   type: multiple-choice
-  options: ["They produce oxygen for other organisms", "They break down dead matter and return nutrients to the soil for producers to use", "They are the main food source for consumers", "They control the population of producers"]
+  options: ["The leaves sink deep into the ground as they are", "Fungi and bacteria break the leaves down", "The wind carries all of them out of the forest", "The trees take the old leaves back"]
   answer: 1
-  explanation: "Decomposers like fungi and bacteria break down dead organisms and waste products, releasing nutrients (nitrogen, phosphorus, etc.) back into the soil. Producers (plants) absorb these nutrients through their roots to grow. Without decomposers, nutrients would be locked in dead matter, and the soil would become depleted — eventually, producers could not grow, and the entire food chain would collapse."
+  explanation: "Fungi and bacteria (decomposers) break the leaves down, helped by worms and other small animals. Minerals come free, and roots take them up again. Without decomposers dead things would pile up and minerals would run short."
 
 - question: "All consumers are carnivores."
   type: true-false
@@ -54,15 +61,29 @@ Build on students' prior knowledge of food chains and the herbivore/carnivore/om
 - question: "Trace the path of energy and nutrients from the sun through a simple ecosystem, ending with decomposers."
   type: short-answer
   answer: "The sun provides energy to producers (like grass) through photosynthesis. A herbivore (like a rabbit) eats the grass and gets energy from it. A carnivore (like a hawk) eats the rabbit and gets energy. When the hawk dies, decomposers (like bacteria and fungi) break down its body, releasing nutrients into the soil. Producers absorb those nutrients to grow, and the cycle continues."
-  explanation: "This traces the flow of energy (sun → producer → consumer → consumer) and the recycling of nutrients (decomposer → soil → producer). Energy flows in one direction (and is lost as heat at each step), but nutrients are recycled in a loop."
+  explanation: "This traces the flow of energy (sun → producer → consumer → consumer) and the recycling of nutrients (decomposer → soil → producer). Energy flows in one direction (and is lost as heat at each step), but nutrients are recycled in a loop, so new light is needed every day, but not new minerals."
 ```
 
 ## Explainer
 
-In any ecosystem, every organism has a job — and that job is defined by how it gets energy. There are three fundamental roles: producers, consumers, and decomposers. Together, they form a system that keeps energy flowing and nutrients cycling, sustaining life in the ecosystem.
+In nature nearly everybody has one of three jobs, by how they get their food.
 
-Producers are the foundation. They are organisms — mostly plants and algae — that make their own food from sunlight through photosynthesis. They capture the sun's energy and store it in the chemical bonds of glucose (sugar). Without producers, there would be no food for anything else. In a grassland ecosystem, grasses are the primary producers. In an ocean ecosystem, tiny phytoplankton (microscopic algae) fill this role. Producers are sometimes called autotrophs, which means "self-feeders."
+**Producers** make their own food, nearly all with light. Plants are producers, and so are algae in the water. There are odd ones. Deep in the dark sea some bacteria make food with stuff from hot springs. A flytrap makes its sugar with light, but takes minerals from flies.
 
-Consumers are organisms that cannot make their own food — they must eat other organisms to get energy. Herbivores (like rabbits and deer) eat producers directly and are called primary consumers. Carnivores that eat herbivores (like foxes and hawks) are secondary consumers. Carnivores that eat other carnivores (like eagles that eat snakes that eat mice) are tertiary consumers. Omnivores (like bears and humans) eat both plants and animals, fitting into multiple levels. At every step, energy is transferred from one organism to the next — but not all of it. Much of the energy is lost as heat at each level, which is why there are always more producers than top-level consumers.
+**Consumers** eat others. A rabbit eats plants, a hawk eats animals and a bear eats both. You are a consumer too, since cooking is not making food out of light.
 
-Decomposers are the recyclers. When a plant drops its leaves, when an animal dies, or when any organism produces waste, decomposers go to work. Fungi and bacteria break down this dead organic matter, releasing the nutrients locked inside — nitrogen, phosphorus, potassium, and others — back into the soil. Plants absorb these nutrients through their roots and use them to grow. Without decomposers, dead matter would pile up endlessly, and the soil would become so depleted of nutrients that nothing could grow. Decomposers close the loop, connecting death back to life and ensuring that the ecosystem can sustain itself indefinitely.
+Vultures, crabs and many worms eat dead things. They are consumers that clear up. Some books call worms decomposers.
+
+**Decomposers** are bacteria and fungi. They digest dead things and waste outside their bodies and soak up a part of it. What is left over, gas and minerals, goes into the air and the soil.
+
+Mushrooms are fungi, not plants. They need no light, but they need somebody else's food.
+
+Follow one leaf. It falls, and fungi and bacteria break it down. Roots take up its minerals, and a new leaf grows. Stuff goes round.
+
+Energy is different. Light comes in, plants store a part of it in sugar and animals use it. At each step most of it leaves as warmth. No plant can catch that warmth again, so new light is needed every day.
+
+A closed glass garden shows both. Nothing is added for years, but it must stand in the light.
+
+In a freezer or a very dry place decomposers hardly work, so things keep for a long time.
+
+Nothing that rots is simply gone. An old tree is in the air, in the soil and in new plants.

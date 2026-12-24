@@ -1,0 +1,176 @@
+{
+ "title": "Adaptations for survival",
+ "intro": "Your child is learning that an adaptation can be a body part, something a living thing does from birth, or work inside the body. Each one has a price, and no animal or plant wanted, chose or planned it.",
+ "errors": {
+  "does-not-know-it-yet": {
+   "means": "Your child may not know this one yet, or may have tapped too fast.",
+   "next": "Read the clue again and look the word up in the lesson together."
+  },
+  "looks-only-at-the-outside": {
+   "means": "Your child may think that an adaptation must be something you can see.",
+   "next": "Ask, \"Could you see it happen from outside?\""
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may be mixing up two names that belong together.",
+   "next": "Say both names and what is different about them. Then play again."
+  },
+  "takes-a-part-for-doing": {
+   "means": "Your child may be thinking of how the part is used.",
+   "next": "Ask, \"Does it still have this when it is asleep?\""
+  },
+  "takes-doing-for-a-part": {
+   "means": "Your child may be looking at which animal it is, and not at what the sentence tells.",
+   "next": "Ask, \"Does the sentence tell what it has, or what it does?\""
+  },
+  "takes-the-look-for-the-real-thing": {
+   "means": "Your child may not know that a harmless animal can look dangerous.",
+   "next": "Ask, \"Does it have a sting, or only the stripes?\""
+  },
+  "thinks-adaptations-are-perfect": {
+   "means": "Your child may think that nature makes everything just right.",
+   "next": "Ask, \"What does it have to carry, feed or give up?\""
+  },
+  "thinks-animals-change-on-purpose": {
+   "means": "Your child may think an animal wanted, tried or needed to change. This is the most common idea about adaptation, in people of all ages.",
+   "next": "Ask, \"How would it do that? What would its young get?\""
+  },
+  "thinks-getting-used-to-it-counts": {
+   "means": "Your child may be going by the everyday word adapt, which means getting used to something.",
+   "next": "Ask, \"Will its young be born with it?\""
+  },
+  "thinks-only-of-staying-alive": {
+   "means": "Your child may be leaving out that a feature lasts only if there are young.",
+   "next": "Ask, \"Who gets his features if he has no chicks?\""
+  }
+ },
+ "tasks": {
+  "part-doing-or-inside": {
+   "title": "Part, action or inside?",
+   "about": "This checks whether your child can tell a body part, an inborn behavior and work inside the body apart."
+  },
+  "name-the-trick": {
+   "title": "Name the way",
+   "about": "This checks whether your child can give a way of surviving its name."
+  },
+  "everything-has-a-price": {
+   "title": "Everything has a price",
+   "about": "This checks whether your child can find what an adaptation costs and where it does not help."
+  },
+  "ten-points-to-spend": {
+   "title": "Ten points to spend",
+   "materials": "Paper and a pencil for each player.",
+   "setup": "Each player draws a line of five words: speed, armor, warmth, saving water, many young. Nobody says yet what will happen.",
+   "say": "Say, \"A kind of animal lives in {place}. It has ten points in all. Spend them on the five things.\" Then read out what happens. One: {e1}. Two: {e2}. Three: {e3}. Whoever is left counts the points for many young, and that many young go on. Ask, \"Did anybody have enough of everything? Why not?\" Ten points are never enough, and more of one means less of another. Ask, \"What would you spend in another place?\" Say, \"In a game we choose. A real animal does not choose. It is born with what its parents had.\"",
+   "watch": [
+    {
+     "see": "Says that no list can win everywhere.",
+     "means": "Your child may see that each adaptation has a price.",
+     "next": "Ask, \"Which real animal spent nearly all on armor?\""
+    },
+    {
+     "see": "Wants more than ten points.",
+     "means": "That is natural, since we would all like everything.",
+     "next": "Ask, \"What would the heavy armor do to the speed?\""
+    },
+    {
+     "see": "Puts all the points on many young.",
+     "means": "That is a real way too, and some fish and insects do it.",
+     "next": "Ask, \"How many must live, so that the kind goes on?\""
+    },
+    {
+     "see": "Says animals pick their points.",
+     "means": "The game looks like that.",
+     "next": "Say, \"Tell it again with parents and young. Who had more points for speed, and who left more young?\""
+    }
+   ],
+   "values": {
+    "a fast hunter comes: whoever has neither 3 points of speed nor 3 of armor is caught": "a fast hunter comes, and whoever has neither 3 points of speed nor 3 of armor is caught",
+    "no rain for weeks: with less than 2 points of saving water it dies": "no rain for weeks, and with less than 2 points of saving water it dies",
+    "the coolest nights of the year: warmth is hardly needed, so points spent on it are lost": "the coolest nights of the year, when warmth is hardly needed, so points spent on it are lost",
+    "a storm for three days: with less than 3 points of warmth it dies": "a storm for three days, and with less than 3 points of warmth it dies",
+    "a strong hunter comes: whoever has neither 3 points of speed nor 3 of armor is caught": "a strong hunter comes, and whoever has neither 3 points of speed nor 3 of armor is caught",
+    "there is plenty to drink: points spent on saving water are lost": "there is plenty to drink, so points spent on saving water are lost",
+    "no rain for a year: with less than 3 points of saving water it dies": "no rain for a year, and with less than 3 points of saving water it dies",
+    "a cold night: with less than 1 point of warmth it freezes": "a cold night, and with less than 1 point of warmth it freezes",
+    "a hunter comes: whoever has neither 3 points of speed nor 3 of armor is caught": "a hunter comes, and whoever has neither 3 points of speed nor 3 of armor is caught"
+   }
+  },
+  "three-kinds-in-one": {
+   "title": "Three kinds in one",
+   "materials": "Paper and a pencil.",
+   "setup": "Look at {who} {how}, for five minutes.",
+   "say": "Ask, \"Can you find one body part that helps it, one thing it does from birth, and one thing that must go on inside?\" Some answers. Part: {part}. Does: {does}. Inside: {inside}. Then ask, \"What does one of these cost it?\" For example, {cost}. Ask, \"Which of your answers did you see, and which did you work out or have to look up?\"",
+   "watch": [
+    {
+     "see": "Finds parts quickly, but nothing inside.",
+     "means": "This is common, since inside work cannot be seen.",
+     "next": "Ask, \"What does it eat, and what must its body do with that?\""
+    },
+    {
+     "see": "Names something a person taught it.",
+     "means": "Your child may be mixing up learned and inborn.",
+     "next": "Ask, \"Would its young do it without a teacher?\""
+    },
+    {
+     "see": "Says it has that because it needs it.",
+     "means": "This is the usual short way of speaking.",
+     "next": "Ask, \"What happened to those that had less of it?\""
+    },
+    {
+     "see": "Names a price.",
+     "means": "Your child may see that nothing comes free.",
+     "next": "Ask, \"In which place would the price be too high?\""
+    }
+   ],
+   "safety": "Wild animals: look, never touch, chase, feed or pick up. A bat above all, alive or dead, since a bat bite may not show and can give rabies: call a doctor or health department after any contact. An animal bite: wash at once with soap and running water for 15 minutes, then call a doctor straight away. Droppings, nests and feathers: do not touch, wash hands after. Keep the window closed. A screen does not stop a fall. Keep from blind and curtain cords. No climbing on sills. Stand away from cars. Do not wake or chase a cat.",
+   "values": {
+    "a cat, seen from across the room, or on a film": "a cat across the room or on a film",
+    "from where you sit; let it be": "from where you sit",
+    "flocks together; bobs its head to see well": "flocks with others and bobs its head to see well",
+    "makes sugar in its leaves; many trees make bitter stuff that insects do not like": "makes sugar in its leaves, and many trees make bitter stuff that insects do not like"
+   }
+  }
+ },
+ "lines": {
+  "three-kinds": "What kind of adaptation does this tell about: a part of the body, something it does, or work inside the body? Tap one. Then tap the check mark.",
+  "three-kinds.part": "This is a part you could see or touch, also when the animal keeps quite still.",
+  "three-kinds.does": "This is an action, and the animal does it without lessons.",
+  "three-kinds.inside": "This goes on inside the body. Nobody can watch it from outside.",
+  "survival-word": "What do we call this way of surviving? Tap one. Then tap the check mark.",
+  "survival-word.why": "Camouflage hides. Mimicry copies something dangerous or uneaten. Warning colors tell the truth: stay away. Armor protects. The others get an animal or a plant through cold, dark or dry times.",
+  "survival-word.w1": "It is hard to see against what is behind it. That is camouflage.",
+  "survival-word.w2": "It is hard to see against what is behind it. That is camouflage.",
+  "survival-word.w3": "It looks like something that stings, but cannot sting. That is mimicry.",
+  "survival-word.w4": "It looks like something dangerous, but is not. That is mimicry.",
+  "survival-word.w5": "The color tells the truth: eating it is dangerous.",
+  "survival-word.w6": "The pattern tells the truth: stay away.",
+  "survival-word.w7": "A hard cover that teeth cannot get through is armor.",
+  "survival-word.w8": "A hard cover that keeps others out is armor.",
+  "survival-word.w9": "Its heart and warmth go down for the winter. That is hibernation.",
+  "survival-word.w10": "Its heart and warmth go down for the winter. That is hibernation.",
+  "survival-word.w11": "A long trip with the seasons is migration.",
+  "survival-word.w12": "A long trip with the seasons is migration.",
+  "survival-word.w13": "It is awake in the dark and rests by day.",
+  "survival-word.w14": "It is awake in the dark and rests by day.",
+  "survival-word.w15": "It keeps the rain for the dry months.",
+  "survival-word.w16": "It keeps the rain for the dry months.",
+  "price.shell": "What is the price of the shell? Tap one. Then tap the check mark.",
+  "price.shell.why": "A thick shell weighs a lot. It protects, but the tortoise cannot run away.",
+  "price.cheetah": "Why is the cheetah not as heavy and strong as the lion too? Tap one. Then tap the check mark.",
+  "price.cheetah.why": "One body cannot be the lightest and the strongest. More of one means less of the other.",
+  "price.hiker": "Does a biologist call that an adaptation? Tap one. Then tap the check mark.",
+  "price.hiker.why": "It happened in one body and goes away again. It is not passed on.",
+  "price.yak": "Is that an adaptation to thin air? Tap one. Then tap the check mark.",
+  "price.yak.why": "The young are born with it, because it is passed on.",
+  "price.peacock": "How can such a tail last over many generations? Tap one. Then tap the check mark.",
+  "price.peacock.why": "A feature lasts when its owners leave young. That can be worth some danger.",
+  "price.fly": "How do the stripes help it? Tap one. Then tap the check mark.",
+  "price.fly.why": "A bird that was stung once leaves striped insects alone, also the harmless ones.",
+  "price.ash": "What about its looks now? Tap one. Then tap the check mark.",
+  "price.ash.why": "Camouflage works only in front of the right background.",
+  "price.spines": "What does that show? Tap one. Then tap the check mark.",
+  "price.spines.why": "Spines keep many eaters away, but not all. Good enough is enough to leave young.",
+  "price.penguin": "Why can it not do both well? Tap one. Then tap the check mark.",
+  "price.penguin.why": "A wing for thick water is short and stiff. A wing for thin air must be long and light."
+ }
+}

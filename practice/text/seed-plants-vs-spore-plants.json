@@ -1,0 +1,161 @@
+{
+ "title": "Seed plants and spore plants",
+ "intro": "Your child is learning that a seed holds a tiny plant and a store of food, while a spore is one single cell. Both ways of making new plants work.",
+ "errors": {
+  "gives-seeds-the-ways-of-spores": {
+   "means": "Your child may know very small seeds, such as poppy, and give them what only a spore has.",
+   "next": "Ask, \"Is there a tiny plant inside?\""
+  },
+  "overlooks-what-both-share": {
+   "means": "Your child may be looking for differences only.",
+   "next": "Ask, \"Could the other one do that as well?\""
+  },
+  "starts-at-the-end": {
+   "means": "Your child may have read the question the other way round.",
+   "next": "Ask, \"Which one is at the very start?\""
+  },
+  "swaps-two-steps": {
+   "means": "Your child may know the start and the end but not the middle.",
+   "next": "Ask, \"Could this step happen if that one had not happened yet?\""
+  },
+  "thinks-a-spore-is-a-small-seed": {
+   "means": "Your child may think that a spore is just a tiny seed.",
+   "next": "Ask, \"How many cells is it made of?\""
+  },
+  "thinks-every-spore-maker-is-a-plant": {
+   "means": "Mushrooms grow in the ground and make spores, so your child may take them for plants.",
+   "next": "Ask, \"Is it green? Does it make its own food?\""
+  },
+  "thinks-seeds-need-flowers": {
+   "means": "Your child may think that without flowers there are no seeds. That is true for most plants, not for conifers.",
+   "next": "Ask, \"What falls out of a dry pine cone?\""
+  },
+  "thinks-somebody-brought-it": {
+   "means": "Your child may not think of the wind.",
+   "next": "Ask, \"What could the wind carry over the sea?\""
+  },
+  "thinks-spore-plants-died-out": {
+   "means": "Your child may know ferns and mosses from pictures with dinosaurs.",
+   "next": "Ask, \"What are the green cushions on old walls and stones?\""
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may not know this one yet, or may have tapped too fast.",
+   "next": "Read the question again and look it up in the lesson together."
+  }
+ },
+ "tasks": {
+  "seed-spore-or-both": {
+   "title": "Seed, spore or both?",
+   "about": "This checks whether your child can tell from a clue whether it is true of a seed, of a spore, or of both."
+  },
+  "where-and-why": {
+   "title": "Where, and why?",
+   "about": "This checks whether your child can use what is in a seed or a spore to explain where plants grow."
+  },
+  "three-lives": {
+   "title": "Three lives",
+   "about": "This checks whether your child can put the life of a fern, a moss and a pine in order."
+  },
+  "three-seeds-or-thirty-spores": {
+   "title": "Three seeds or thirty spores",
+   "materials": "Paper with ten rows of ten boxes, drawn by hand, a pencil and a colored pencil.",
+   "setup": "This is the forest floor in {year}. Color any {s} boxes light gray: they are good for a seed. In {p} of those boxes, draw a colored cross: they are good for a spore too, and a seed can use them as well.",
+   "say": "Say, \"For the same effort a plant can make three seeds or thirty spores. Which would you choose this year? Bet.\" Then say, \"Shut your eyes and tap the sheet with a fingertip: three taps for the seeds, thirty for the spores.\" Count the hits: gray or cross for a seed, cross only for a spore. Likely: {exp}. Ask, \"Why can a seed use more boxes?\" It brings food and a coat. Ask, \"In which year would you choose the other way? So is one way better?\"",
+   "watch": [
+    {
+     "see": "Says it depends on the year or the place.",
+     "means": "Your child may see that both ways work.",
+     "next": "Ask, \"Where would you look for ferns, and where hardly?\""
+    },
+    {
+     "see": "Says seeds are better, since we see more of them.",
+     "means": "That is true for most land today.",
+     "next": "Ask, \"And on a new island, far out at sea?\""
+    },
+    {
+     "see": "Gets quite another result than the one given.",
+     "means": "This is usual: it is chance, with few taps.",
+     "next": "Play it again and add both results."
+    },
+    {
+     "see": "Peeks when tapping.",
+     "means": "That is natural.",
+     "next": "Turn the sheet round before each tap."
+    }
+   ],
+   "values": {
+    "about one of each on average, often none": "about one of each on average, often none",
+    "spores mostly fail; often a seed or none comes up": "spores mostly fail, and often one seed or none comes up",
+    "several spores make it, about three; about one seed": "several spores make it, about three, and about one seed"
+   }
+  },
+  "spore-mix-ups": {
+   "title": "Spore mix-ups",
+   "materials": "Nothing, or paper to draw on.",
+   "setup": "Read out what a friend says.",
+   "say": "Say, \"A friend says: {idea}. Is that right? What would you tell your friend?\" Answer: {ans}. Then ask, \"{ask}\" Answer: {eg}.",
+   "watch": [
+    {
+     "see": "Draws one cell for the spore and a tiny plant for the seed.",
+     "means": "Your child may have the main difference.",
+     "next": "Ask, \"What does each one have to find where it lands?\""
+    },
+    {
+     "see": "Says both are the same, since both make plants.",
+     "means": "Your child is right about what they do.",
+     "next": "Ask, \"And what is inside each of them?\""
+    },
+    {
+     "see": "Wants to look at a real fern.",
+     "means": "That is a good idea.",
+     "next": "Look at one in a shop or a garden with a grown-up. Look, do not rub the dots."
+    }
+   ],
+   "safety": "Only plants you know are safe. No climbing plants on trunks (poison ivy, dead ones too). No berries or mushrooms. Nothing in the mouth. Wash hands after.",
+   "values": {
+    "the brown dots under a fern leaf are a disease, so cut it off": "The brown dots under a fern leaf are a disease, so cut it off",
+    "dots in even rows or lines are heaps of spore cases; the fern is healthy": "dots in even rows or lines are heaps of spore cases, and the fern is healthy",
+    "how could you tell spore cases from a disease?": "How could you tell spore cases from a disease?",
+    "they are all alike and in a pattern, on the underside only": "they are all alike and in a pattern, on the underside only",
+    "a spore is just a very small seed": "A spore is just a very small seed",
+    "no: a spore is one cell; a seed has a tiny plant of many cells and food in it; even a tiny poppy seed has that": "no, a spore is one cell, while a seed has a tiny plant of many cells and food in it, and even a tiny poppy seed has that",
+    "which one would you rather be, if you fell on dry ground?": "Which one would you rather be, if you fell on dry ground?",
+    "a seed: it can wait longer and has food": "a seed, since it can wait longer and has food",
+    "ferns are old-fashioned plants from the time of the dinosaurs, and hardly any are left": "Ferns are old-fashioned plants from the time of the dinosaurs, and hardly any are left",
+    "ferns are older than dinosaurs, and more than ten thousand kinds live today": "ferns are older than dinosaurs, and more than ten thousand kinds live today",
+    "where near us could we see a fern or a moss?": "Where near us could we see a fern or a moss?",
+    "on a shady wall, by a stream, in a flower shop": "on a shady wall, by a stream or in a flower shop"
+   }
+  }
+ },
+ "lines": {
+  "seed-or-spore": "Is this true of a seed, of a spore of a fern or a moss, or of both? Tap one. Then tap the check mark.",
+  "seed-or-spore.seed": "A seed is a packed lunch with a tiny plant: many cells, food and a coat.",
+  "seed-or-spore.spore": "A spore is one single cell. What grows from it first is a small green flake or thread, not the plant we know.",
+  "seed-or-spore.both": "Seeds and spores both start new plants, both have a tough outside, and most of both never grow up.",
+  "spore-why.desert": "Why? Tap one. Then tap the check mark.",
+  "spore-why.desert.why": "At one point of a fern's life there must be a film of water, or no new fern can start.",
+  "spore-why.deep": "What does the bean have that the spore lacks? Tap one. Then tap the check mark.",
+  "spore-why.deep.why": "The bean lives on its store until its leaves reach the light. A spore has next to nothing.",
+  "spore-why.volcano": "How did they get there? Tap one. Then tap the check mark.",
+  "spore-why.volcano.why": "Spores are fine as dust, and wind can carry them far over the sea.",
+  "spore-why.mushroom": "Is it a plant, like a fern? Tap one. Then tap the check mark.",
+  "spore-why.mushroom.why": "A mushroom is a fungus. It is not green and cannot make its own food.",
+  "spore-why.ancient": "What about spore plants today? Tap one. Then tap the check mark.",
+  "spore-why.ancient.why": "The giants are gone, but there are thousands of kinds of ferns and mosses.",
+  "spore-why.pine": "Does it have seeds? Tap one. Then tap the check mark.",
+  "spore-why.pine.why": "Conifers have seeds, but no flowers and no fruits.",
+  "spore-why.dots": "What are the dots? Tap one. Then tap the check mark.",
+  "spore-why.dots.why": "Each dot is a heap of tiny cases, and each case is full of spores.",
+  "spore-why.yellow-dust": "Can a pine tree grow from a grain of it? Tap one. Then tap the check mark.",
+  "spore-why.yellow-dust.why": "Pollen must land on a young cone. Then a seed can form there.",
+  "spore-why.many-few": "Why does the fern need so many? Tap one. Then tap the check mark.",
+  "spore-why.many-few.why": "A spore has no food with it, so it must land just right. An acorn has much more to live on.",
+  "life-fern": "The life of a fern, beginning with the leaf that lets its spores go. Put these in order. Tap them in order. Then tap the check mark.",
+  "life-fern.why": "From the spore grows a small green flake. On its wet underside a new fern begins.",
+  "life-moss": "The life of a moss, beginning with the case that opens. Put these in order. Tap them in order. Then tap the check mark.",
+  "life-moss.why": "Spores grow into green threads first, and leafy stems grow from the threads.",
+  "life-pine": "The life of a pine, beginning with the yellow dust. Put these in order. Tap them in order. Then tap the check mark.",
+  "life-pine.why": "Pollen comes first, then the seeds form on the scales, then the cone opens."
+ }
+}

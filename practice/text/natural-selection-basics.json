@@ -1,0 +1,170 @@
+{
+ "title": "Natural selection",
+ "intro": "Your child is learning that a group changes over generations when its members differ, the difference is passed on, and it changes how many young they leave. Nobody chooses or plans it.",
+ "errors": {
+  "forgets-to-count-the-young": {
+   "means": "Your child may think any difference is enough.",
+   "next": "Ask, \"Who has more young: these or those?\""
+  },
+  "mixes-up-who-chooses": {
+   "means": "Your child may not know that people breed animals.",
+   "next": "Ask, \"Who decided which sheep have lambs?\""
+  },
+  "overlooks-that-all-are-alike": {
+   "means": "Your child may be looking only at the danger.",
+   "next": "Ask, \"Is there anything to choose between?\""
+  },
+  "starts-at-the-end": {
+   "means": "Your child may have read the question the other way round.",
+   "next": "Ask, \"Which one is at the very start?\""
+  },
+  "swaps-two-steps": {
+   "means": "Your child may know the start and the end but not the middle.",
+   "next": "Ask, \"Could this step happen if that one had not happened yet?\""
+  },
+  "takes-fit-for-strong": {
+   "means": "Your child may be going by the everyday word fit, which means sporty and healthy.",
+   "next": "Ask, \"Whose features will be found in the next generation?\""
+  },
+  "takes-luck-for-selection": {
+   "means": "Your child may think that whoever is left must be better.",
+   "next": "Ask, \"Did the difference have anything to do with who lived?\""
+  },
+  "thinks-animals-change-on-purpose": {
+   "means": "Your child may think they learned, tried or wanted to change. This is the most common idea about evolution, in people of all ages.",
+   "next": "Ask, \"Did one of them change, or are there more of one sort now?\""
+  },
+  "thinks-everything-is-passed-on": {
+   "means": "Your child may not yet separate what happened to the body from what is inherited.",
+   "next": "Ask, \"Would its young be born that way?\""
+  },
+  "thinks-nothing-changes": {
+   "means": "Your child may not be thinking on over many generations.",
+   "next": "Ask, \"Who are the parents of the next ones?\""
+  },
+  "thinks-one-animal-evolves": {
+   "means": "Films and games use the word evolve for one animal, and your child may too.",
+   "next": "Say, \"One animal grows and learns. A group evolves.\""
+  }
+ },
+ "tasks": {
+  "which-of-the-three-is-missing": {
+   "title": "Which of the three is missing?",
+   "about": "This checks whether your child can find which of the three things is missing."
+  },
+  "what-becomes-of-the-group": {
+   "title": "What becomes of the group?",
+   "about": "This checks whether your child can predict what happens to the group, and say why."
+  },
+  "step-by-step": {
+   "title": "Step by step",
+   "about": "This checks whether your child can put the steps of one case in order."
+  },
+  "four-rounds-with-a-pencil": {
+   "title": "Four rounds with a pencil",
+   "materials": "Paper, a pencil and a calculator, if you like.",
+   "setup": "Make a table with two columns, pale and dark. Start with 10 mice of each. The rule for this field: {rule}. After that each mouse that is left has one young of its own color, so each number doubles.",
+   "say": "First ask, \"What do you expect after four rounds?\" Work out four rounds: first take away, then double. Answer: {res}. Ask, \"What happened to the group? Did any mouse change its color?\" Answer: {mean}. Then ask, \"{next}\" Answer: {eg}.",
+   "watch": [
+    {
+     "see": "Doubles first and takes away then.",
+     "means": "This is a slip in the order, and the pattern stays the same.",
+     "next": "Say, \"The hunt comes first, and only those that are left have young.\""
+    },
+    {
+     "see": "Says the mice turned pale.",
+     "means": "Your child may be thinking of one mouse, not of the group.",
+     "next": "Point to the table and ask, \"Which mouse turned pale?\""
+    },
+    {
+     "see": "Says real mice have more than one young.",
+     "means": "That is true. The numbers are made small to be easy.",
+     "next": "Ask, \"What would change with four young each?\""
+    },
+    {
+     "see": "Sees that the group changed though no mouse did.",
+     "means": "Your child may have the main idea.",
+     "next": "Ask, \"What must be true about color, so that this works?\" It is passed on."
+    }
+   ],
+   "values": {
+    "half of the dark ones are caught, none of the pale ones": "half of the dark ones are caught, and none of the pale ones",
+    "pale: 20, 40, 80, 160; dark: 10, 10, 10, 10": "pale has 20, 40, 80 and 160, and dark has 10, 10, 10 and 10",
+    "the dark ones did not die out and none changed; but of 170 only 10 are dark": "the dark ones did not die out and none changed, but of 170 only 10 are dark",
+    "what part of the mice was dark at the start, and what part is dark now?": "What part of the mice was dark at the start, and what part is dark now?",
+    "half at the start; 10 of 170 now, less than a tenth": "half at the start, and 10 of 170 now, which is less than a tenth",
+    "pale: 10, 10, 10, 10; dark: 10, 10, 10, 10": "pale has 10, 10, 10 and 10, and dark has 10, 10, 10 and 10",
+    "many were caught, and still the group did not change: color made no difference": "many were caught, and still the group did not change, since color made no difference",
+    "is this natural selection?": "Is this natural selection?",
+    "no, both kinds leave as many young": "no, both kinds leave as many young",
+    "in rounds one and two, half of the dark ones are caught; then dark leaves cover the sand, and in rounds three and four half of the pale ones are caught": "in rounds one and two, half of the dark ones are caught. Then dark leaves cover the sand, and in rounds three and four half of the pale ones are caught",
+    "pale: 20, 40, 40, 40; dark: 10, 10, 20, 40": "pale has 20, 40, 40 and 40, and dark has 10, 10, 20 and 40",
+    "which color is the best one?": "Which color is the best one?",
+    "neither: it depends on the ground": "neither, since it depends on the ground"
+   }
+  },
+  "make-a-case-break-a-case": {
+   "title": "Make a case, break a case",
+   "materials": "Paper and a pencil.",
+   "setup": "Your child makes up an animal and a place. Two kinds of this animal are born there. Draw both.",
+   "say": "Ask, \"How do they differ? Do their young get it from them? Why does one kind leave more young here?\" Then ask, \"What will the group look like after a hundred generations?\" Now change one thing: {brk}. Ask, \"What happens now?\" Answer: {ans}. Ask, \"What would we have to put back?\" Answer: {re}.",
+   "watch": [
+    {
+     "see": "Tells it with parents and young.",
+     "means": "Your child may have the chain.",
+     "next": "Ask, \"What if the place changed after fifty generations?\""
+    },
+    {
+     "see": "Lets the animals decide to change.",
+     "means": "This is the usual way of telling stories.",
+     "next": "Say, \"In this game no animal may know anything. Tell it again.\""
+    },
+    {
+     "see": "Lets one kind win because it is stronger.",
+     "means": "Your child may be taking fit for strong.",
+     "next": "Ask, \"And does it have more young for that?\""
+    },
+    {
+     "see": "Makes up a wild animal that could never live.",
+     "means": "That is fine, since the rules count here.",
+     "next": "Ask only, \"Do they differ, is it passed on, and who leaves more young?\""
+    }
+   ],
+   "values": {
+    "nothing can change any more: there is only one kind": "nothing can change any more, since there is only one kind",
+    "some may live longer, but their young are born like all the others": "some may live longer, but their young are born like all the others",
+    "both kinds go on; there may be small changes by luck": "both kinds go on, and there may be small changes by luck"
+   }
+  }
+ },
+ "lines": {
+  "three-things": "Natural selection needs three things. Which one is missing here? Tap one. Then tap the check mark.",
+  "three-things.alike": "When all are alike, there is nothing that could become more or less common.",
+  "three-things.body": "It happened to one body in its life, or was learned. The young are not born with it.",
+  "three-things.equal": "They differ, but the difference does not change how many young there are.",
+  "group-later.sand": "What will you find after many generations? Tap one. Then tap the check mark.",
+  "group-later.sand.why": "On pale sand the brown ones are now easier to see, so the pale ones leave more young.",
+  "group-later.germs": "Why does the medicine work badly later? Tap one. Then tap the check mark.",
+  "group-later.germs.why": "The few that could withstand it were there already, and passed that on.",
+  "group-later.fittest": "Which one is fitter, as a biologist uses the word? Tap one. Then tap the check mark.",
+  "group-later.fittest.why": "Fit means here: leaving young that live.",
+  "group-later.one-rabbit": "Does this rabbit evolve? Tap one. Then tap the check mark.",
+  "group-later.one-rabbit.why": "Evolving means that a group has other inherited features after generations.",
+  "group-later.island": "What may you find after thousands of years? Tap one. Then tap the check mark.",
+  "group-later.island.why": "Where nobody hunts them, small wings are no harm and save food, so those birds raised more chicks.",
+  "group-later.drought": "What are the beaks of the next chicks like? Tap one. Then tap the check mark.",
+  "group-later.drought.why": "Most of the parents that were left had thick beaks, and beak size is passed on.",
+  "group-later.storm": "Was that natural selection? Tap one. Then tap the check mark.",
+  "group-later.storm.why": "Stripes or no stripes made no difference to who was washed away.",
+  "group-later.farmer": "Who chose here? Tap one. Then tap the check mark.",
+  "group-later.farmer.why": "The group changed in the same way, but here a person did the choosing. In natural selection nobody does.",
+  "group-later.warmer": "Is long fur still the best? Tap one. Then tap the check mark.",
+  "group-later.warmer.why": "There is no form that is best everywhere and for ever.",
+  "chain-mice": "Mice on pale sand, over many years. Put these in order. Tap them in order. Then tap the check mark.",
+  "chain-mice.why": "The difference is there first. Then hunters catch more of one kind, the others leave more young, and the group changes.",
+  "chain-finches": "Finches in a dry year. Put these in order. Tap them in order. Then tap the check mark.",
+  "chain-finches.why": "The beaks differed before the drought. The drought did not make them.",
+  "chain-germs": "Germs and a medicine. Put these in order. Tap them in order. Then tap the check mark.",
+  "chain-germs.why": "The few that can withstand it were there before. The medicine only takes away the others."
+ }
+}

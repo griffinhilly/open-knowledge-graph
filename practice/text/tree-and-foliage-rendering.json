@@ -1,0 +1,160 @@
+{
+ "title": "Drawing trees and leaves",
+ "intro": "Your child is learning to draw a tree from the whole to the small: its shape first, then the big clumps of leaves, then a few marks for leaves.",
+ "errors": {
+  "swaps-two-steps": {
+   "means": "This may be a slip.",
+   "next": "Ask, \"Which of the two is thicker, or which do you see from farther off?\""
+  },
+  "starts-at-the-end": {
+   "means": "Your child may have turned the question round.",
+   "next": "Read the question once more together."
+  },
+  "lollipop": {
+   "means": "Your child is drawing the sign for a tree.",
+   "next": "Look at one tree together. Ask, \"Where are its lumps and gaps?\""
+  },
+  "counts-every-leaf": {
+   "means": "Your child knows that there are leaves.",
+   "next": "Walk back until you cannot see single leaves. Ask, \"What is left?\""
+  },
+  "branches-like-pipes": {
+   "means": "Your child may not have looked at the ends.",
+   "next": "Follow a branch with your eyes from trunk to tip."
+  },
+  "one-shape-for-all": {
+   "means": "Your child may have one tree in mind.",
+   "next": "Compare two trees that you can see from the window."
+  },
+  "mixes-up-light-and-dark": {
+   "means": "Your child may not have asked where the light comes from.",
+   "next": "Ask, \"Where is the Sun? Which side of the tree does it reach?\""
+  }
+ },
+ "tasks": {
+  "from-thick-to-thin-from-far-to-near": {
+   "title": "Thick to thin, far to near",
+   "about": "This checks whether your child knows a tree from thick to thin, and what one sees from far to near."
+  },
+  "mend-the-lollipop": {
+   "title": "Mend the lollipop",
+   "about": "This checks whether your child can find what makes a drawn tree look like a lollipop."
+  },
+  "five-lumps-and-a-trunk": {
+   "title": "Lumps and a trunk",
+   "materials": "Paper, a soft pencil or a green and a dark blue crayon, and an eraser.",
+   "setup": "Your view is {view}. {far}.",
+   "say": "Say, \"Nearly shut your eyes. What shape has the whole tree? Wide, narrow, pointed or lopsided?\" Your child draws it lightly, as big as their hand, then its three to six biggest lumps. Ask, \"Where does the light come from?\" Each lump gets a darker side. Ask, \"Where does the sky shine through?\" Leave a few gaps, with the trunk or a branch in one. Leaves come last, as a few marks in two or three places. Ask, \"Could somebody find this very tree with your drawing?\"",
+   "watch": [
+    {
+     "see": "Makes the crown lopsided, like the real one.",
+     "means": "Your child has looked.",
+     "next": "Ask, \"Why might it have grown that way? Wind, a wall, another tree?\""
+    },
+    {
+     "see": "Makes a round ball.",
+     "means": "That is the sign for a tree.",
+     "next": "Trace the real edge in the air with one finger first."
+    },
+    {
+     "see": "Draws leaf after leaf.",
+     "means": "Your child loves the small things.",
+     "next": "Say, \"Do that on one twig, on another sheet.\""
+    },
+    {
+     "see": "Sees no gaps.",
+     "means": "Some trees are that thick.",
+     "next": "Say, \"Then draw none. Where is it darkest instead?\""
+    }
+   ],
+   "safety": "Keep the window closed or guarded. No climbing on the sill. Go outdoors only with a grown-up who sits beside your child the whole time. Ask first whether you may sit there. Stay well away from cars, water, edges and animals. Use shade, a hat with a brim all around and sunscreen. Before 10 or after 4 is best. Bring drinking water in a bottle of its own. Never look at the sun, and sit with it behind you or at your side. If there is thunder, go in at once, into a building or a closed car with a metal roof. Wait until 30 minutes after the last thunder. After grass and bushes, look for ticks, also in the hair, behind the ears and behind the knees. With plants, put nothing in the mouth, and wash hands after. Small pieces (eraser, crayon bits) are a choking risk for a child under 3 or one who mouths things. Hold pencils and pens point down when walking about."
+  },
+  "a-mark-for-every-leaf": {
+   "title": "Marks for leaves",
+   "materials": "Paper with six boxes, a pencil, a felt-tip pen and a crayon.",
+   "setup": "Talk about three kinds of leaves: {a}, then {b}, then {c}. A picture in a book helps.",
+   "say": "Say, \"You may not draw a single leaf shape. Find a mark for each kind, such as dots, hooks, dashes, scribbles or loops.\" Your child fills one box for each, with the marks going the way the leaves hang. Then three boxes get a clump of each, with many marks on the dark side and few on the light side. Ask somebody, \"Which is which?\" Ask your child, \"What did you change, the mark, its direction or how close they are? Which would you use for a tree far away?\"",
+   "watch": [
+    {
+     "see": "Changes the direction of the marks.",
+     "means": "Your child is thinking of how leaves grow.",
+     "next": "Ask, \"What happens in the wind?\""
+    },
+    {
+     "see": "Uses the same scribble three times.",
+     "means": "The hand has a favorite.",
+     "next": "Say, \"No loops in the next box.\""
+    },
+    {
+     "see": "Fills the light side as well.",
+     "means": "It may be too much fun to stop.",
+     "next": "Leave a scrap of paper on the light side as a shield."
+    },
+    {
+     "see": "Draws real leaves.",
+     "means": "Your child wants to be exact.",
+     "next": "Say, \"Hold it at arm’s length. Do you still see them?\""
+    }
+   ],
+   "safety": "Hold pencils and pens point down when walking about. Small pieces (crayon bits, marker caps) are a choking risk for a child under 3 or one who mouths things."
+  },
+  "grow-a-tree-by-forks": {
+   "title": "Grow a tree by forks",
+   "materials": "A big sheet and a soft pencil or a brown crayon.",
+   "setup": "Draw a short, thick trunk. From there it is your child’s tree.",
+   "say": "Say, \"The rule is that {rule}. Go on until the tips are as thin as a hair.\" Half of the forks point a little toward us or away, so some branches cross in front of others. No two branches are quite alike. Then, for the wind or place, try this: {wind}. Compare with a real bare tree, from the window or in a book. Ask, \"What is the same? What does no real tree do?\" Hang clumps of leaves on half of it. Ask, \"Which forks vanish?\"",
+   "watch": [
+    {
+     "see": "The branches get thinner and thinner.",
+     "means": "Your child sees the rule.",
+     "next": "Ask, \"How many tips do you have after four forks?\""
+    },
+    {
+     "see": "All branches lie flat, left and right.",
+     "means": "No branch comes toward us.",
+     "next": "Let one cross in front of the trunk."
+    },
+    {
+     "see": "It is very even, like a pattern.",
+     "means": "Your child followed the rule strictly.",
+     "next": "Ask, \"What might disturb a real tree?\""
+    },
+    {
+     "see": "The tips are thick.",
+     "means": "Your child has run out of room.",
+     "next": "Begin with a longer trunk."
+    }
+   ],
+   "safety": "Hold pencils and pens point down when walking about. Small pieces (crayon bits) are a choking risk for a child under 3 or one who mouths things. Nobody climbs a tree or breaks off a branch for this.",
+   "values": {
+    "then a tree that has stood in the wind from the left all its life": "a tree that has stood in the wind from the left all its life",
+    "then a tree that grew beside a high wall": "a tree that grew beside a high wall",
+    "then a very old tree that has lost a big branch": "a very old tree that has lost a big branch"
+   }
+  }
+ },
+ "lines": {
+  "thick": "Put the parts of the tree in order, from the thickest to the thinnest. Tap them in order. Then tap the check mark.",
+  "thick.why": "The trunk carries everything. Each fork leads to something thinner, down to the stalk of a leaf.",
+  "far": "You walk toward a big tree. What do you see, from far away to very close? Tap them in order. Then tap the check mark.",
+  "far.why": "Far away only the whole shape can be seen. The closer you come, the smaller the things you can make out.",
+  "tree.ball": "What do you change first?",
+  "tree.ball.why": "The oak has lumps, hollows and gaps. Leaves along the edge still leave a ball.",
+  "tree.pipe": "What do they look like?",
+  "tree.pipe.why": "Real branches get thinner after each fork. At the tips they are hardly a line.",
+  "tree.leaf": "What works best from there?",
+  "tree.leaf.why": "From there you see clumps, not single leaves. A few marks at the edges say: leaves.",
+  "tree.sky": "What do you do with them?",
+  "tree.sky.why": "The gaps show how airy the tree is. You need not copy each one.",
+  "tree.dense": "What do you draw?",
+  "tree.dense.why": "Some trees and hedges have hardly any gaps. Look first.",
+  "tree.light": "Where are most clumps darker?",
+  "tree.light.why": "The light side faces the Sun. Each clump is a bit like a lumpy ball.",
+  "tree.two": "What is likely?",
+  "tree.two.why": "Crowded trees often grow tall and narrow. Alone there is room to spread.",
+  "tree.trunk": "How do you draw the trunk there?",
+  "tree.trunk.why": "The leaves are in front, so they cover it. In a gap between them you may see a bit of it too.",
+  "tree.winter": "What can you learn from it?",
+  "tree.winter.why": "Without leaves you see the frame that carries them. It helps you with the leafy tree in summer."
+ }
+}

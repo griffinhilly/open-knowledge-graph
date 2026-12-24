@@ -1,0 +1,505 @@
+{
+ "topic": "balance-in-composition",
+ "understand": {
+  "pull": "things in a picture seem to pull the eye; this pull is called visual weight",
+  "more": "what usually pulls more: bigger, a stronger contrast with the ground, brighter color, standing alone; and far from the middle a thing tips the picture more, as on a seesaw",
+  "ground": "dark is not always heavier: on black paper the white thing pulls more",
+  "empty": "an empty place counts too: much empty room can make up for something small",
+  "ways": "you can balance by mirror, around a middle, or with unlike sides; all three can use the same pieces",
+  "judge": "no scale can weigh it; ask people, who often agree but not always"
+ },
+ "can": {
+  "pull": {
+   "claim": "recognize",
+   "does": "tells what makes a shape pull more or less"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "chooses a change that levels a picture"
+  },
+  "three": {
+   "claim": "produce",
+   "does": "balances the same pieces in three ways"
+  },
+  "empty": {
+   "claim": "transfer",
+   "does": "lets empty room do the work"
+  },
+  "turn": {
+   "claim": "explain",
+   "does": "tests a picture by turning it"
+  }
+ },
+ "errors": {
+  "dark-is-always-heavy": {
+   "looks": "says that dark pulls more, whatever the ground",
+   "suggests": "has learned it on white paper",
+   "next": "lay a black and a white dot on black paper"
+  },
+  "size-only": {
+   "looks": "looks at the size only",
+   "suggests": "size is easiest to see",
+   "next": "show a small red dot among big gray shapes"
+  },
+  "mirror-only": {
+   "looks": "thinks that only equal halves are balanced",
+   "suggests": "knows symmetry from math",
+   "next": "show a big pale shape and a small dark one far out"
+  },
+  "adds-to-the-heavy-side": {
+   "looks": "adds something where there is much already",
+   "suggests": "may want to finish that side",
+   "next": "ask: which side pulls now? where is there little?"
+  },
+  "empty-is-nothing": {
+   "looks": "wants to fill every empty place",
+   "suggests": "may think that empty means not finished",
+   "next": "cover the empty part with your hand: what changes?"
+  },
+  "reads-it-the-wrong-way": {
+   "looks": "turns more and less round",
+   "suggests": "may be a slip",
+   "next": "read the change again: before and after"
+  }
+ },
+ "lines": {
+  "pull": "only this one thing is changed. what does the change usually do?",
+  "pull.more": "now it is bigger, or differs more from what is around it, or stands alone",
+  "pull.less": "now it is smaller, or more like what is around it",
+  "level.add": "which one helps most?",
+  "level.add.why": "the right side needs some pull | far out and dark, even a small thing pulls",
+  "level.black": "which side pulls more?",
+  "level.black.why": "on black, white differs most from the ground | what stands out pulls more",
+  "level.same": "can that be balance?",
+  "level.same.why": "big but pale on one side, small but dark and far out on the other. So neither side seems to win.",
+  "level.bird": "what makes up for the bird?",
+  "level.bird.why": "empty room is a part of the picture | it gives the bird its place",
+  "level.move": "what can you do?",
+  "level.move.why": "moving changes the pull on both sides at the same time | no new piece is needed",
+  "level.wheel": "what is this balance built around?",
+  "level.wheel.why": "the parts go out from the middle like the spokes of a wheel | this is called radial",
+  "level.quiet": "how can the words pull more?",
+  "level.quiet.why": "a stronger contrast gives them pull | then top and bottom get along",
+  "level.people": "what is the best next step?",
+  "level.people.why": "turned round, a picture looks new, and you see where it pulls | feelings differ a little from person to person",
+  "level.storm": "should the picture be level?",
+  "level.storm.why": "balance is a tool, not a duty | tipping can tell part of the story"
+ },
+ "tasks": [
+  {
+   "id": "does-it-pull-more-or-less",
+   "can": "pull",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "ask": "pull",
+    "groups": {
+     "more": "It pulls the eye more",
+     "less": "It pulls the eye less"
+    },
+    "items": [
+     {
+      "t": "White paper: a pale gray dot turns black",
+      "g": "more",
+      "e": {
+       "less": "reads-it-the-wrong-way"
+      }
+     },
+     {
+      "t": "Black paper: a dark gray dot turns white",
+      "g": "more",
+      "e": {
+       "less": "dark-is-always-heavy"
+      }
+     },
+     {
+      "t": "A small square grows to three times its width",
+      "g": "more",
+      "e": {
+       "less": "reads-it-the-wrong-way"
+      }
+     },
+     {
+      "t": "All shapes are gray; one of them turns bright red",
+      "g": "more",
+      "e": {
+       "less": "reads-it-the-wrong-way"
+      }
+     },
+     {
+      "t": "White paper: a cream circle turns dark blue",
+      "g": "more",
+      "e": {
+       "less": "reads-it-the-wrong-way"
+      }
+     },
+     {
+      "t": "One dot leaves its group and stands alone in the empty part",
+      "g": "more",
+      "e": {
+       "less": "reads-it-the-wrong-way"
+      }
+     },
+     {
+      "t": "White paper: a thin gray line turns thick and black",
+      "g": "more",
+      "e": {
+       "less": "reads-it-the-wrong-way"
+      }
+     },
+     {
+      "t": "Smooth gray shapes; one of them gets wild stripes",
+      "g": "more",
+      "e": {
+       "less": "reads-it-the-wrong-way"
+      }
+     },
+     {
+      "t": "Black paper: a dark brown star turns pale yellow",
+      "g": "more",
+      "e": {
+       "less": "dark-is-always-heavy"
+      }
+     },
+     {
+      "t": "Ten upright bars; one of them leans over",
+      "g": "more",
+      "e": {
+       "less": "reads-it-the-wrong-way"
+      }
+     },
+     {
+      "t": "White paper: a black dot turns pale gray",
+      "g": "less",
+      "e": {
+       "more": "reads-it-the-wrong-way"
+      }
+     },
+     {
+      "t": "Black paper: a white dot turns dark gray",
+      "g": "less",
+      "e": {
+       "more": "dark-is-always-heavy"
+      }
+     },
+     {
+      "t": "A big circle shrinks to a third of its width",
+      "g": "less",
+      "e": {
+       "more": "reads-it-the-wrong-way"
+      }
+     },
+     {
+      "t": "All shapes are gray; the only red one turns gray as well",
+      "g": "less",
+      "e": {
+       "more": "reads-it-the-wrong-way"
+      }
+     },
+     {
+      "t": "White paper: a dark green leaf turns cream",
+      "g": "less",
+      "e": {
+       "more": "reads-it-the-wrong-way"
+      }
+     },
+     {
+      "t": "A lonely dot moves in among twenty others like it",
+      "g": "less",
+      "e": {
+       "more": "reads-it-the-wrong-way"
+      }
+     },
+     {
+      "t": "White paper: a thick black line turns thin and gray",
+      "g": "less",
+      "e": {
+       "more": "reads-it-the-wrong-way"
+      }
+     },
+     {
+      "t": "The only striped shape loses its stripes",
+      "g": "less",
+      "e": {
+       "more": "reads-it-the-wrong-way"
+      }
+     },
+     {
+      "t": "Black paper: a pale moon turns dark blue",
+      "g": "less",
+      "e": {
+       "more": "dark-is-always-heavy"
+      }
+     },
+     {
+      "t": "The only leaning bar stands up like the other nine",
+      "g": "less",
+      "e": {
+       "more": "reads-it-the-wrong-way"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-would-level-it",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "gen": "askAbout",
+   "params": {
+    "ask": "level",
+    "items": [
+     {
+      "id": "add",
+      "show": "White sheet. On the left lies a big black square, on the right nothing. You may add one thing.",
+      "a": "A black dot far to the right",
+      "no": {
+       "A second black square, close beside the first one": "adds-to-the-heavy-side",
+       "A cream dot on the left": "adds-to-the-heavy-side"
+      }
+     },
+     {
+      "id": "black",
+      "show": "Black sheet. A white dot on the left, a dark gray dot of the same size on the right.",
+      "a": "The left side",
+      "no": {
+       "The right side, since dark is heavier": "dark-is-always-heavy",
+       "Both alike": "size-only"
+      }
+     },
+     {
+      "id": "same",
+      "show": "On the left a big, pale square. On the right a small, black circle, farther out. It feels level.",
+      "a": "Yes, as unlike sides can make up for each other",
+      "no": {
+       "No, both halves must be mirror pictures": "mirror-only",
+       "No, the big one always wins": "size-only"
+      }
+     },
+     {
+      "id": "bird",
+      "show": "One small bird sits at the far right of a big, empty sky. People like it that way.",
+      "a": "The wide, empty sky",
+      "no": {
+       "Nothing: the picture is not finished yet": "empty-is-nothing",
+       "The wooden frame around it": "empty-is-nothing"
+      }
+     },
+     {
+      "id": "move",
+      "show": "Three big shapes crowd together on the right. You may add nothing.",
+      "a": "Move one to the left",
+      "no": {
+       "Make all three of them even bigger": "adds-to-the-heavy-side",
+       "Push them right": "adds-to-the-heavy-side"
+      }
+     },
+     {
+      "id": "wheel",
+      "show": "Eight petals sit around a button, all equally far from it.",
+      "a": "A middle point",
+      "no": {
+       "A line down the left edge of the sheet": "mirror-only",
+       "The biggest petal": "size-only"
+      }
+     },
+     {
+      "id": "quiet",
+      "show": "A poster has a big photo on top. The words at the bottom seem to vanish.",
+      "a": "Darker, thicker letters",
+      "no": {
+       "More and bigger photos right at the top": "adds-to-the-heavy-side",
+       "Paler letters": "reads-it-the-wrong-way"
+      }
+     },
+     {
+      "id": "people",
+      "show": "You think your picture is level. Two friends say it tips to the left.",
+      "a": "Turn the sheet upside down and look at it once more",
+      "no": {
+       "Tell them that both halves are the same": "mirror-only",
+       "Measure both halves with a ruler": "size-only"
+      }
+     },
+     {
+      "id": "storm",
+      "show": "A painter wants a ship in a storm to feel unsafe.",
+      "a": "No, it may tip on purpose to show the danger",
+      "no": {
+       "Yes, every good picture must be level": "mirror-only",
+       "Only its left half has to be level": "mirror-only"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "same-pieces-three-balances",
+   "can": "three",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "set": "two big gray squares, two small black circles, one red triangle"
+     },
+     {
+      "set": "two blue strips, four small yellow squares, one black circle"
+     },
+     {
+      "set": "four green leaf shapes, two brown circles, one white star"
+     }
+    ]
+   },
+   "materials": "colored paper, scissors | a sheet of pale gray or brown paper as the ground | paper for quick sketches",
+   "setup": "cut {set}; nothing is glued",
+   "ask": "first: a mirror picture, both halves alike; what goes in the middle? | sketch it in half a minute | then: around a middle, like a wheel | then: unlike sides that still feel level | all pieces must be used each time | ask one other person about the third: does it tip? which way? | ask: which one was hardest? which would you take for a flag, for a plate, for a book cover? any reason counts",
+   "watch": [
+    {
+     "see": "puts the single piece in the middle for the mirror",
+     "means": "sees the line in the middle",
+     "next": "ask: what else could sit on that line?"
+    },
+    {
+     "see": "makes the third one a mirror again",
+     "means": "feels safe that way",
+     "next": "say: move one piece across and mend the rest"
+    },
+    {
+     "see": "the wheel has a gap",
+     "means": "the number of pieces does not fit",
+     "next": "ask: could two pieces go on top of each other?"
+    },
+    {
+     "see": "the other person feels it tip, your child does not",
+     "means": "both are fair",
+     "next": "turn the sheet upside down and look again"
+    }
+   ],
+   "safety": "scissors: blunt ones, sitting down; no knife, no loose blade | small pieces: choking risk for a child under 3 or one who mouths things (paper bits)"
+  },
+  {
+   "id": "let-the-empty-part-work",
+   "can": "empty",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "hero": "one bird",
+      "wish": "it should feel free"
+     },
+     {
+      "hero": "one tiny boat",
+      "wish": "it should feel far out"
+     },
+     {
+      "hero": "one child with a kite",
+      "wish": "the wind should have room"
+     }
+    ]
+   },
+   "materials": "three sheets of the same size | one dark paper shape: {hero}, no bigger than two fingers | tape that comes off",
+   "setup": "your child cuts or tears the shape; the same one is used on each sheet",
+   "ask": "say: you have only this one piece, and it stays the same size. {wish} | try ten places on the first sheet; look from three steps away each time | mark the three best places, one on each sheet | cover part of the empty paper with your hands: what gets lost? | show the three to somebody: what do you feel here, here and here? | ask: how much of the sheet is empty? does it look unfinished?",
+   "watch": [
+    {
+     "see": "puts it far from the middle and likes it",
+     "means": "lets the empty part count",
+     "next": "ask: which way does it look? where is more room?"
+    },
+    {
+     "see": "wants to add clouds and trees",
+     "means": "empty feels unfinished",
+     "next": "say: later; today the paper does the work"
+    },
+    {
+     "see": "always the middle",
+     "means": "safe and calm",
+     "next": "ask: what would happen two hands farther to the right?"
+    },
+    {
+     "see": "people feel different things",
+     "means": "pictures do that",
+     "next": "ask them: what in the picture makes you say so?"
+    }
+   ],
+   "safety": "scissors: blunt ones, sitting down; no knife, no loose blade | small pieces: choking risk for a child under 3 or one who mouths things (paper bits)"
+  },
+  {
+   "id": "turn-it-upside-down",
+   "can": "turn",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "pic": "a drawing your child has made"
+     },
+     {
+      "pic": "a book cover"
+     },
+     {
+      "pic": "a postcard or a page from a calendar"
+     }
+    ]
+   },
+   "materials": "{pic} | a small mirror with a frame, or a phone that you hold | some paper scraps, dark and pale",
+   "setup": "look at it the right way up first, for one slow breath",
+   "ask": "ask: where does it pull most? put a finger there | turn it upside down: and now? | look at it in the mirror: does it tip the other way? | your child lays one paper scrap on it to level it; then another place, another scrap | then lays one that makes it tip as far as possible | ask: what was easier to see upside down? why? | ask: did the maker want it level? how can you tell?",
+   "watch": [
+    {
+     "see": "sees new things upside down",
+     "means": "looks at shapes, not at names",
+     "next": "ask: what did you not notice before?"
+    },
+    {
+     "see": "says it looks silly",
+     "means": "it does",
+     "next": "say: good, now we see only shapes. where is the darkest one?"
+    },
+    {
+     "see": "levels it with a tiny red scrap",
+     "means": "knows that small can pull",
+     "next": "ask: where does it stop working?"
+    },
+    {
+     "see": "wants to change the drawing",
+     "means": "has a plan",
+     "next": "lay it with scraps first"
+    }
+   ],
+   "safety": "mirror: with a frame, held by you, never in the sun | small pieces: choking risk for a child under 3 or one who mouths things (paper scraps)"
+  }
+ ],
+ "left_out": {
+  "names of the three kinds; coins on a ruler; tipping on purpose": "balance-equilibrium-in-visual-design",
+  "the line of symmetry": "line-symmetry",
+  "a score": "studies agree only for the average of many people"
+ },
+ "sources": [
+  "https://www.frontiersin.org/articles/10.3389/fpsyg.2016.00335/full",
+  "https://human.libretexts.org/Bookshelves/Art/Art_Introduction_and_Fundamentals/Introduction_To_Art_(Jones)/01%3A_Media_and_Techniques/1.03%3A_Principles_of_Design",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC3485800 (summary only)"
+ ]
+}

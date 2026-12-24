@@ -1,0 +1,510 @@
+{
+ "topic": "blending-and-smoothing-techniques",
+ "understand": {
+  "moves": "blending moves the gray that is on the paper already and pushes it into the white gaps; it brings no new gray",
+  "first": "so the light and dark come first, with the pencil; the blending comes after",
+  "tools": "a paper towel is good for wide places, a rolled paper stump for small ones; a used stump carries gray along and can draw with it",
+  "edges": "soft change where a round thing turns; a sharp edge where two sides meet or where one thing stands in front of another",
+  "choice": "blending is one way; strokes that stay visible are just as good, and a drawing can have both"
+ },
+ "can": {
+  "edge": {
+   "claim": "recognize",
+   "does": "tells where a drawing needs a soft change and where a sharp edge"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "finds out why a blend did not work"
+  },
+  "test": {
+   "claim": "explain",
+   "does": "tests what blending can do and what it cannot"
+  },
+  "tool": {
+   "claim": "produce",
+   "does": "chooses a blender for a place"
+  },
+  "keep": {
+   "claim": "transfer",
+   "does": "blends one part and keeps an edge sharp beside it"
+  }
+ },
+ "errors": {
+  "blends-the-edge": {
+   "looks": "blends where there is a real edge",
+   "suggests": "may think that smooth is always better",
+   "next": "run a finger over a box: where does it change suddenly?"
+  },
+  "hardens-the-soft": {
+   "looks": "wants a sharp edge where the gray changes slowly",
+   "suggests": "may see the outline first",
+   "next": "look at a ball with nearly shut eyes: where does the dark begin?"
+  },
+  "expects-new-gray": {
+   "looks": "hopes that rubbing makes it dark",
+   "suggests": "may think that the stump brings gray",
+   "next": "blend one pale patch: how dark did it get?"
+  },
+  "rubs-harder": {
+   "looks": "answers every trouble with more rubbing",
+   "suggests": "may think that more is better",
+   "next": "ask: is there still gray to move? is the paper getting rough?"
+  },
+  "forgets-the-dirt": {
+   "looks": "does not think of the gray on the stump or the hand",
+   "suggests": "may not have seen it carry gray",
+   "next": "press the used stump on clean paper"
+  }
+ },
+ "lines": {
+  "edge": "you draw this in gray. what does the place need?",
+  "edge.soft": "the gray changes little by little here, so a blend fits",
+  "edge.sharp": "here one thing or one side stops and another begins, so the change is sudden",
+  "fix.pale": "what is missing?",
+  "fix.pale.why": "blending only moves the gray that is there | put more on with the pencil, then blend again",
+  "fix.white": "where did that gray come from?",
+  "fix.white.why": "the stump picks up gray and carries it along | take a clean end for light places",
+  "fix.fog": "what would help most?",
+  "fix.fog.why": "the blend took the edges away | the pencil can bring back the ones you need",
+  "fix.light": "what do you do with it while you blend?",
+  "fix.light.why": "white paper is the lightest light you have | gray that is rubbed in does not always come out again",
+  "fix.fuzzy": "what should you do now?",
+  "fix.fuzzy.why": "the top of the paper is worn | it does not become smooth again",
+  "fix.order": "what comes last?",
+  "fix.order.why": "first the grays with the pencil, then the blend | at the end the pencil can make a few places dark and sharp again",
+  "fix.fur": "what happens if you blend them all?",
+  "fix.fur.why": "blending wipes the strokes together | sometimes the strokes are just what you want",
+  "fix.dark": "which one is darker now?",
+  "fix.dark.why": "there was more gray on the left from the start | blending spreads it, it does not add any",
+  "fix.hand": "what helps next time?",
+  "fix.hand.why": "the hand rubs the gray along, just as a stump does | a sheet of paper under it keeps the drawing clean"
+ },
+ "tasks": [
+  {
+   "id": "soft-change-or-sharp-edge",
+   "can": "edge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "ask": "edge",
+    "groups": {
+     "soft": "A soft, slow change",
+     "sharp": "A sharp edge"
+    },
+    "items": [
+     {
+      "t": "The side of an egg that turns away from the lamp",
+      "g": "soft",
+      "e": {
+       "sharp": "hardens-the-soft"
+      }
+     },
+     {
+      "t": "The round belly of a jug, from its light side to its dark side",
+      "g": "soft",
+      "e": {
+       "sharp": "hardens-the-soft"
+      }
+     },
+     {
+      "t": "A ball, halfway between its light and its dark side",
+      "g": "soft",
+      "e": {
+       "sharp": "hardens-the-soft"
+      }
+     },
+     {
+      "t": "The evening sky, from bright to dark",
+      "g": "soft",
+      "e": {
+       "sharp": "hardens-the-soft"
+      }
+     },
+     {
+      "t": "A cloud that fades into the sky",
+      "g": "soft",
+      "e": {
+       "sharp": "hardens-the-soft"
+      }
+     },
+     {
+      "t": "The front of a pear, from light to shade",
+      "g": "soft",
+      "e": {
+       "sharp": "hardens-the-soft"
+      }
+     },
+     {
+      "t": "A paper tube, from its light side around to its dark side",
+      "g": "soft",
+      "e": {
+       "sharp": "hardens-the-soft"
+      }
+     },
+     {
+      "t": "Fog that lies over a field",
+      "g": "soft",
+      "e": {
+       "sharp": "hardens-the-soft"
+      }
+     },
+     {
+      "t": "A round pillar, from its light side to its dark side",
+      "g": "soft",
+      "e": {
+       "sharp": "hardens-the-soft"
+      }
+     },
+     {
+      "t": "The middle of a balloon, between light and shade",
+      "g": "soft",
+      "e": {
+       "sharp": "hardens-the-soft"
+      }
+     },
+     {
+      "t": "A box, from its light side to its dark side",
+      "g": "sharp",
+      "e": {
+       "soft": "blends-the-edge"
+      }
+     },
+     {
+      "t": "The end of a table against a dark wall",
+      "g": "sharp",
+      "e": {
+       "soft": "blends-the-edge"
+      }
+     },
+     {
+      "t": "A white cup in front of a black cloth",
+      "g": "sharp",
+      "e": {
+       "soft": "blends-the-edge"
+      }
+     },
+     {
+      "t": "A roof against the bright sky",
+      "g": "sharp",
+      "e": {
+       "soft": "blends-the-edge"
+      }
+     },
+     {
+      "t": "A folded card, from its light half to its dark half",
+      "g": "sharp",
+      "e": {
+       "soft": "blends-the-edge"
+      }
+     },
+     {
+      "t": "A page of a book on a dark table",
+      "g": "sharp",
+      "e": {
+       "soft": "blends-the-edge"
+      }
+     },
+     {
+      "t": "Where one apple covers part of another",
+      "g": "sharp",
+      "e": {
+       "soft": "blends-the-edge"
+      }
+     },
+     {
+      "t": "A window frame with night behind it",
+      "g": "sharp",
+      "e": {
+       "soft": "blends-the-edge"
+      }
+     },
+     {
+      "t": "The rim of a plate against the tablecloth",
+      "g": "sharp",
+      "e": {
+       "soft": "blends-the-edge"
+      }
+     },
+     {
+      "t": "A black cat on a white rug, along its back",
+      "g": "sharp",
+      "e": {
+       "soft": "blends-the-edge"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-went-wrong-here",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "gen": "askAbout",
+   "params": {
+    "ask": "fix",
+    "items": [
+     {
+      "id": "pale",
+      "show": "One thin, pale layer of pencil. You blend it for a long time. You wanted a deep, dark shadow.",
+      "a": "More pencil on the paper",
+      "no": {
+       "More rubbing, with a harder hand": "rubs-harder",
+       "A bigger paper stump": "expects-new-gray"
+      }
+     },
+     {
+      "id": "white",
+      "show": "You blended a dark patch. Now you blend a white spot with the same end of the stump. The spot turns gray.",
+      "a": "From the used stump",
+      "no": {
+       "Out of the white paper itself": "forgets-the-dirt",
+       "From rubbing much too softly": "forgets-the-dirt"
+      }
+     },
+     {
+      "id": "fog",
+      "show": "You blended the whole drawing. Nobody can tell where the cup stops and the wall begins.",
+      "a": "Drawing a few of the edges again with the pencil",
+      "no": {
+       "Blending it all again": "rubs-harder",
+       "Blending only the wall behind it, for longer": "blends-the-edge"
+      }
+     },
+     {
+      "id": "light",
+      "show": "The brightest spot on the ball should stay white.",
+      "a": "Go around it, so that no gray gets there",
+      "no": {
+       "Blend it first, as softly as you can": "forgets-the-dirt",
+       "Blend it last, with the dark end": "forgets-the-dirt"
+      }
+     },
+     {
+      "id": "fuzzy",
+      "show": "You rubbed one place for so long that the paper has become rough and fuzzy.",
+      "a": "Leave that place alone",
+      "no": {
+       "Rub on until it is smooth again": "rubs-harder",
+       "Wet it and rub on": "rubs-harder"
+      }
+     },
+     {
+      "id": "order",
+      "show": "A pear needs light, middle and dark gray, and then a smooth look.",
+      "a": "The blending, then a few dark lines",
+      "no": {
+       "All the grays, on top of the smooth blend": "expects-new-gray",
+       "The first pale gray, all over the pear and the blend": "expects-new-gray"
+      }
+     },
+     {
+      "id": "fur",
+      "show": "You draw a shaggy dog. Each stroke of the pencil looks like a hair.",
+      "a": "The hairs run together and disappear",
+      "no": {
+       "The hairs get longer and thicker": "expects-new-gray",
+       "They turn much blacker than before": "expects-new-gray"
+      }
+     },
+     {
+      "id": "dark",
+      "show": "Left patch: thick, dark pencil. Right patch: thin, pale pencil. Both are blended.",
+      "a": "Still the left one, as it had more gray",
+      "no": {
+       "The right one, because blending makes gray": "expects-new-gray",
+       "Both are the same now": "expects-new-gray"
+      }
+     },
+     {
+      "id": "hand",
+      "show": "Your drawing is smooth, but there are gray smears where you laid your hand.",
+      "a": "A clean sheet under your hand",
+      "no": {
+       "Pressing down harder": "forgets-the-dirt",
+       "Blending the smears wider and wider until they are gone": "rubs-harder"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "can-blending-make-it-dark",
+   "can": "test",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "b": "a folded paper towel"
+     },
+     {
+      "b": "a cotton swab"
+     },
+     {
+      "b": "a piece of paper rolled up tightly into a thin stick, with tape around it"
+     }
+    ]
+   },
+   "materials": "one soft pencil (2B or softer; a school pencil also works, only paler) | paper, taped down over newspaper | {b} | scrap paper",
+   "setup": "your child draws three patches as big as a stamp: one thin and pale, one middle, one as dark as it goes; beside each stays a white patch of the same size",
+   "ask": "say: soon you will rub each one twenty times with {b}. which will be the darkest after that? can the pale one catch up? | your child bets first, then rubs, always with the same light hand | compare with the bet | now rub the white patch beside the dark one with the used side: what happens? | ask: where did that gray come from? | ask: so what must be on the paper before you blend?",
+   "watch": [
+    {
+     "see": "says that the pale one stays pale, only smoother",
+     "means": "sees that blending brings no gray",
+     "next": "ask: how could it become dark, then?"
+    },
+    {
+     "see": "finds the pale one a little darker than before",
+     "means": "right too: the white gaps have filled up",
+     "next": "ask: is it as dark as the dark one?"
+    },
+    {
+     "see": "the paper gets rough",
+     "means": "rubs too hard or too long",
+     "next": "say: light hand; count to twenty and stop"
+    },
+    {
+     "see": "draws with the gray on the blender",
+     "means": "has found a new tool",
+     "next": "ask: for which part of a picture would that be good?"
+    }
+   ],
+   "safety": "pencil only, no charcoal and no powder; do not blow the gray dust: tip it onto newspaper, wipe the table with a damp cloth; hands off the face, wash them after | pencils and pens: point down when walking about | no fixative spray and no hairspray: lay a clean sheet over the drawing instead | cotton swab: never into an ear"
+  },
+  {
+   "id": "which-blender-for-which-place",
+   "can": "tool",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "pic": "a big evening sky with one small bird",
+      "wide": "the sky",
+      "small": "the wing of the bird"
+     },
+     {
+      "pic": "a big balloon with a thin ribbon",
+      "wide": "the balloon",
+      "small": "the knot"
+     },
+     {
+      "pic": "a round hill with a small egg-shaped stone on it",
+      "wide": "the hill",
+      "small": "the shaded side of the stone"
+     }
+    ]
+   },
+   "materials": "a soft pencil | paper, taped down over newspaper | a folded paper towel | a piece of paper rolled up tightly into a thin stick, with tape around it | scrap paper",
+   "setup": "your child draws {pic}, as big as a hand, and puts in light and dark with the pencil; no blending yet",
+   "ask": "say: two places need a soft change: {wide} and {small}. which blender for which place, and why? | try each blender on scrap paper first | blend from the light side toward the dark one, so that no dark is dragged into the light | then swap the blenders and do it once more on another sheet, small | ask: what could each one do, and what not? | ask: which strokes would you rather leave as they are?",
+   "watch": [
+    {
+     "see": "takes the towel for the wide place and the stick for the small one",
+     "means": "fits the tool to the size",
+     "next": "ask: and if you had only one of them?"
+    },
+    {
+     "see": "turns the stick to a clean end for the light part",
+     "means": "thinks of the gray that travels",
+     "next": "ask: how did you know?"
+    },
+    {
+     "see": "the small place is smeared all around",
+     "means": "the blender is too big for it",
+     "next": "lay a scrap of paper beside the place as a shield"
+    },
+    {
+     "see": "wants to leave the strokes",
+     "means": "a good choice as well",
+     "next": "ask: what do the strokes tell that a smooth gray does not?"
+    }
+   ],
+   "safety": "pencil only, no charcoal and no powder; do not blow the gray dust: tip it onto newspaper, wipe the table with a damp cloth; hands off the face, wash them after | pencils and pens: point down when walking about | no fixative spray and no hairspray: lay a clean sheet over the drawing instead"
+  },
+  {
+   "id": "smooth-here-sharp-there",
+   "can": "keep",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "a potato",
+      "b": "a small box",
+      "cover": "the potato stands in front of the box and covers a corner of it"
+     },
+     {
+      "a": "a plain ball",
+      "b": "a thick book",
+      "cover": "the ball lies in front of the book and covers a part of its edge"
+     },
+     {
+      "a": "a paper tube, standing up",
+      "b": "a sheet of dark paper behind it",
+      "cover": "the light side of the tube is seen against the dark sheet"
+     }
+    ]
+   },
+   "materials": "{a} and {b} | a soft pencil, paper, an eraser | a paper towel or a rolled paper stick | a scrap of paper with a straight edge | a flashlight or a cool LED lamp",
+   "setup": "light from one side; {cover}",
+   "ask": "ask: where does the gray change slowly? where does it change all at once? point | your child draws both things and puts in light, middle and dark | then blends only the slow places; at a sharp edge the straight scrap lies as a shield along it | at the end look from three steps away: is there an edge that got lost? draw it again with a sharp pencil | show it to somebody: which thing is round, which one stands in front? how can you tell? | ask: what would happen if you blended everything?",
+   "watch": [
+    {
+     "see": "leaves the edge between the two things sharp",
+     "means": "separates the two kinds of place",
+     "next": "ask: which edge of yours is the sharpest? why that one?"
+    },
+    {
+     "see": "blends across the edge",
+     "means": "the hand was faster than the plan",
+     "next": "draw the edge again; then use the shield"
+    },
+    {
+     "see": "lets one edge vanish on purpose, on the dark side",
+     "means": "artists do that as well",
+     "next": "ask: can one still tell what it is?"
+    },
+    {
+     "see": "wants it all smooth",
+     "means": "likes the look",
+     "next": "say: fine; and now make a second one with one sharp edge. what is different?"
+    }
+   ],
+   "safety": "a flashlight or a cool LED lamp, never into eyes; cord where nobody trips; no candles | clear the floor in a dim room | pencil only, no charcoal and no powder; do not blow the gray dust: tip it onto newspaper, wipe the table with a damp cloth; hands off the face, wash them after | pencils and pens: point down when walking about | small pieces: choking risk for a child under 3 or one who mouths things (eraser) | no fixative spray and no hairspray: lay a clean sheet over the drawing instead"
+  }
+ ],
+ "left_out": {
+  "a band from dark to light with no steps": "pencil-shading",
+  "edges that are lost on purpose, with charcoal": "charcoal-drawing",
+  "grease from fingers": "often said, no test of it opened",
+  "chamois, solvents, powder": "not for this age"
+ },
+ "sources": [
+  "https://www.carandache.com/be/en/drawing-how-to-use-blending-stumps-and-pencil-blenders",
+  "https://rapidfireart.com/2015/05/08/detailed-guide-how-to-use-a-blending-stump/ (summary only)",
+  "https://cameo.mfa.org/wiki/Tortillon (summary only)",
+  "https://www.cpsc.gov/s3fs-public/5015.pdf (row \"Art materials\" in practice/SAFETY-FACTS.md)"
+ ]
+}

@@ -1,0 +1,174 @@
+{
+ "title": "Two-point perspective",
+ "intro": "Your child is learning to draw a house or a box with a corner toward them. Each side runs to its own vanishing point, and both points sit on a line as high as the eyes.",
+ "errors": {
+  "swaps-the-sides": {
+   "means": "Your child may not be asking on which side the edge lies.",
+   "next": "Lay a finger on the edge. Ask, \"On which wall is it?\""
+  },
+  "tips-the-uprights": {
+   "means": "Your child may think that all edges run away.",
+   "next": "Ask, \"Does this edge go up, or away from you?\""
+  },
+  "keeps-it-upright": {
+   "means": "This may be a slip.",
+   "next": "Trace the edge in the air."
+  },
+  "one-is-enough": {
+   "means": "Your child may know one point from the hallway.",
+   "next": "Ask, \"Do you look at a flat front or at a corner?\""
+  },
+  "two-for-everything": {
+   "means": "Your child may be using a new tool everywhere.",
+   "next": "Ask, \"Does one side face you flat?\""
+  },
+  "points-too-close": {
+   "means": "The paper may seem too small to your child.",
+   "next": "Tape a strip of paper to each side and move the points out."
+  },
+  "loses-the-eye-line": {
+   "means": "Your child may see the line as a mere helper.",
+   "next": "Ask, \"Do you see the top of the box, or its underside?\""
+  },
+  "forgets-near-is-longest": {
+   "means": "Your child may see all edges as equal, as on the real box.",
+   "next": "Ask, \"Which edge is closest to you?\" Then measure it and the far one in the drawing."
+  },
+  "forgets-the-direction": {
+   "means": "Your child may not be asking which way the sides run.",
+   "next": "Put two blocks side by side and turn one. Ask, \"Which sides still run the same way?\""
+  },
+  "keeps-it-level": {
+   "means": "Your child knows that the real edge is level.",
+   "next": "Hold a box a little below the eyes, one corner in front. Ask, \"Does its top edge look level?\""
+  }
+ },
+ "tasks": {
+  "which-point-does-it-run-to": {
+   "title": "Which point?",
+   "about": "This checks whether your child knows which edge goes to which point."
+  },
+  "one-point-or-two": {
+   "title": "One point or two?",
+   "about": "This checks whether your child can tell when one point is enough and when two are needed."
+  },
+  "mend-the-corner": {
+   "title": "Mend the corner",
+   "about": "This checks whether your child can find what is wrong in a corner drawing."
+  },
+  "a-box-from-its-nearest-edge": {
+   "title": "A box from its edge",
+   "materials": "A big sheet, the long way across, a ruler, a pencil, an eraser and a small box to look at.",
+   "setup": "Your child holds the box with one edge pointing at them, so both sides run away. They draw a level line across the sheet and a dot near each end.",
+   "say": "Your child draws the nearest upright edge, as long as a finger, in the middle, {w}. Draw light lines from its top and bottom to both dots. An upright line between them on each side sets its length. For a top or underside, run light lines from the new corners to the other dot, across each other. Darken the box. For you, one sees {see}. Then say, \"Now {extra}. Which point does each new edge run to?\"",
+   "watch": [
+    {
+     "see": "Asks for each edge, \"Left, right or up?\"",
+     "means": "Your child has the idea.",
+     "next": "Ask, \"And the edge of a roof tile?\""
+    },
+    {
+     "see": "The lines for the top do not meet behind.",
+     "means": "Your child took the wrong dot.",
+     "next": "Say, \"The left corner goes to the right dot, the right corner to the left dot.\""
+    },
+    {
+     "see": "The uprights lean.",
+     "means": "The points may be pulling them along.",
+     "next": "Compare with the edge of the paper."
+    },
+    {
+     "see": "One side is much longer.",
+     "means": "That is allowed, since sides may differ.",
+     "next": "Ask, \"From where do we look at it now?\""
+    }
+   ],
+   "safety": "Hold pencils and pens point down when walking about. Small pieces (eraser) are a choking risk for a child under 3 or one who mouths things."
+  },
+  "near-points-far-points": {
+   "title": "Near points, far points",
+   "materials": "Two big sheets, a long ruler or a strip of cardboard with a straight edge, paper strips, tape and a pencil.",
+   "setup": "Both sheets get a level line. On sheet one the points are {near} apart. On sheet two they are {far}.",
+   "say": "Your child draws {thing} on both, with the nearest edge 2 inches long, right on the line. On sheet one the box must stay between the points. Hang the sheets side by side and step back. Ask, \"Which looks like the box on our table? Which looks wild?\" Your child brings one eye close to sheet one, the other shut. Ask, \"Does it look better? When would a comic artist want the wild one?\"",
+   "watch": [
+    {
+     "see": "Finds the far points calmer.",
+     "means": "Most people do.",
+     "next": "Ask, \"What do the edges do when the points move apart?\""
+    },
+    {
+     "see": "Likes the wild one.",
+     "means": "It has its uses.",
+     "next": "Ask, \"What could it show, a giant or a tiny viewer?\""
+    },
+    {
+     "see": "The box runs out past a point.",
+     "means": "Then it bends oddly.",
+     "next": "Keep it between the points."
+    },
+    {
+     "see": "The ruler is too short.",
+     "means": "That is usual with far points.",
+     "next": "Use a cardboard strip, and you hold one end."
+    }
+   ],
+   "safety": "Hold pencils and pens point down when walking about. Keep tape strips where nobody trips."
+  },
+  "two-points-in-a-photo": {
+   "title": "Two points in a photo",
+   "materials": "A printed photo of {pic}, a very big sheet or several taped together, a long ruler and two colors of pencil.",
+   "setup": "Tape the photo in the middle of the big sheet.",
+   "say": "Ask first, \"How far out are the points?\" Use one color for the left side and one for the right. Lay the ruler along these edges and draw on, far beyond the photo: {edges}. Ask, \"Where does each color come together?\" Join the two places with a line. It should be about level and as high as the camera. Ask, \"Which is farther away? What do the uprights do?\" If they lean, the camera was tipped up or down.",
+   "watch": [
+    {
+     "see": "Finds that the points lie far outside.",
+     "means": "That is the usual surprise.",
+     "next": "Ask, \"Why does nobody see them in photos?\""
+    },
+    {
+     "see": "The lines miss each other a little.",
+     "means": "The edges are short and the pencil thick.",
+     "next": "A small patch is good enough."
+    },
+    {
+     "see": "One side hardly comes together at all.",
+     "means": "Its point lies very far out.",
+     "next": "Say, \"That side is turned nearly flat toward us.\""
+    },
+    {
+     "see": "The uprights lean.",
+     "means": "The camera was tipped.",
+     "next": "Ask, \"Was it pointing up or down?\""
+    }
+   ],
+   "safety": "Use photos that are printed, or taken by you. Nobody stands in a street for one. Leave people out of them. Hold pencils and pens point down when walking about."
+  }
+ },
+ "lines": {
+  "edge": "A house corner points at you. The wall with the door runs off to the left, the wall with the windows runs off to the right. Where does this edge go? Tap one. Then tap the check mark.",
+  "edge.left": "It lies on the wall with the door, and that wall runs off to the left.",
+  "edge.right": "It lies on the wall with the windows, and that wall runs off to the right.",
+  "edge.up": "This edge stands upright, and upright edges stay upright here.",
+  "many": "How many vanishing points do you need to draw this? Tap one. Then tap the check mark.",
+  "many.one": "You look at it straight on, so only the edges that run straight away need a point.",
+  "many.two": "You look at a corner, so two sides run off in two directions.",
+  "mend.tilt": "What do you change?",
+  "mend.tilt.why": "Only edges that run away go to the points. With your head level, uprights stay upright.",
+  "mend.close": "What helps?",
+  "mend.close.why": "Close points pull the edges into steep slants. Move them out, even beyond the paper.",
+  "mend.height": "Where do they belong?",
+  "mend.height.why": "Level edges lead to the line that is as high as your eyes. That is true for both sides.",
+  "mend.start": "Which edge do you draw first?",
+  "mend.start.why": "From its top and its bottom the lines run to both points. It is the longest upright edge in the drawing.",
+  "mend.top": "What can you see besides two sides?",
+  "mend.top.why": "Below the line means below your eyes. So you look down on it.",
+  "mend.row": "How many points do you need for all three?",
+  "mend.row.why": "Lined up means that the sides are parallel. So the three houses share both points.",
+  "mend.turned": "Can it use the same two points?",
+  "mend.turned.why": "Its sides run in other directions. Its points lie on the same horizon line, but in other places.",
+  "mend.far": "What is wrong?",
+  "mend.far.why": "The lines to the point come together. So an edge farther back has less room.",
+  "mend.window": "What should it do?",
+  "mend.window.why": "The window lies on that wall and follows it. Its sides stay upright."
+ }
+}

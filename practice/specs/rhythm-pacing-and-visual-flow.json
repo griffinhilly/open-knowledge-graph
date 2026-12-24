@@ -1,0 +1,544 @@
+{
+ "topic": "rhythm-pacing-and-visual-flow",
+ "understand": {
+  "pace": "things that come back make a visual rhythm; the gaps set the pace, like beats in music",
+  "change": "a row can change step by step: gaps or things that grow or shrink; this is called progressive rhythm",
+  "feel": "many small things close together often feel quick, few big ones far apart often feel slow; this is a feeling, not a law",
+  "rest": "an empty stretch works like a pause",
+  "words": "pattern and rhythm overlap: some books call an even row a pattern, others call it a regular rhythm; both are in use"
+ },
+ "can": {
+  "gaps": {
+   "claim": "recognize",
+   "does": "sees whether gaps grow, shrink or stay"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "goes on with a change step by step"
+  },
+  "pace": {
+   "claim": "produce",
+   "does": "makes a quick and a slow row and lets others clap them"
+  },
+  "strip": {
+   "claim": "transfer",
+   "does": "sets the pace of a picture story"
+  },
+  "walk": {
+   "claim": "transfer",
+   "does": "finds changing rows in things around"
+  }
+ },
+ "errors": {
+  "turns-it-round": {
+   "looks": "takes growing for shrinking",
+   "suggests": "may read from the right",
+   "next": "put a finger on the left end and go to the right"
+  },
+  "overlooks-the-change": {
+   "looks": "says that the gaps are all alike",
+   "suggests": "has looked at the things, not at the gaps",
+   "next": "say the gaps aloud: one, two, three"
+  },
+  "sees-a-change": {
+   "looks": "sees a change where there is none",
+   "suggests": "may expect one",
+   "next": "count the dots in two gaps"
+  },
+  "repeats-the-last-one": {
+   "looks": "repeats the last step",
+   "suggests": "has not seen that each step differs",
+   "next": "ask: what happened from the first to the second?"
+  },
+  "goes-too-far": {
+   "looks": "jumps too far",
+   "suggests": "knows the direction but not the step",
+   "next": "ask: how big was each step so far?"
+  },
+  "one-word-only": {
+   "looks": "wants only one word to be right",
+   "suggests": "has learned one book’s words",
+   "next": "say: books differ; tell me what you see"
+  }
+ },
+ "lines": {
+  "gap": "go from left to right. what do the gaps do?",
+  "gap.wide": "each gap has as many dots as the one before or more, and at the end the gaps are widest",
+  "gap.close": "each gap has as many dots as the one before or fewer, and at the end the gaps are narrowest",
+  "gap.even": "every gap has the same number of dots",
+  "next.posts": "how wide is the next gap?",
+  "next.posts.why": "each gap is one step wider than the one before | 4 and 1 more is 5",
+  "next.double": "how wide is the next one?",
+  "next.double.why": "each circle is twice as wide as the one before | 2 times 8 is 16",
+  "next.gray": "which one comes next?",
+  "next.gray.why": "each square is a step darker | after dark gray only black is left",
+  "next.down": "how high is the next one?",
+  "next.down.why": "each bar is 2 inches lower | 4 take away 2 is 2",
+  "next.clap": "what do you hear?",
+  "next.clap.why": "a narrow gap is a short wait | shorter waits make it faster",
+  "next.pause": "what does the empty stretch work like?",
+  "next.pause.why": "beats need silence between them. In a picture an empty place can do the same.",
+  "next.word": "who is right?",
+  "next.word.why": "the two words overlap | what counts is that you can say what comes back",
+  "next.turn": "you read it from the tip down. what do the leaves do?",
+  "next.turn.why": "from the other end the change runs the other way | say where you begin",
+  "next.lost": "why is it hard to clap?",
+  "next.lost.why": "something must come back so that others can expect it | keep one thing the same, and change another"
+ },
+ "tasks": [
+  {
+   "id": "do-the-gaps-grow",
+   "can": "gaps",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "ask": "gap",
+    "groups": {
+     "wide": "They get wider",
+     "close": "They get narrower",
+     "even": "They stay the same"
+    },
+    "items": [
+     {
+      "t": "●·●··●···●····●",
+      "g": "wide",
+      "e": {
+       "close": "turns-it-round",
+       "even": "overlooks-the-change"
+      }
+     },
+     {
+      "t": "■·■··■····■······■",
+      "g": "wide",
+      "e": {
+       "close": "turns-it-round",
+       "even": "overlooks-the-change"
+      }
+     },
+     {
+      "t": "▲·▲···▲·····▲",
+      "g": "wide",
+      "e": {
+       "close": "turns-it-round",
+       "even": "overlooks-the-change"
+      }
+     },
+     {
+      "t": "♦·♦·♦··♦···♦·····♦",
+      "g": "wide",
+      "e": {
+       "close": "turns-it-round",
+       "even": "overlooks-the-change"
+      }
+     },
+     {
+      "t": "●··●···●····●·····●",
+      "g": "wide",
+      "e": {
+       "close": "turns-it-round",
+       "even": "overlooks-the-change"
+      }
+     },
+     {
+      "t": "■·■··■···■·····■",
+      "g": "wide",
+      "e": {
+       "close": "turns-it-round",
+       "even": "overlooks-the-change"
+      }
+     },
+     {
+      "t": "▲··▲····▲······▲",
+      "g": "wide",
+      "e": {
+       "close": "turns-it-round",
+       "even": "overlooks-the-change"
+      }
+     },
+     {
+      "t": "■····■···■··■·■",
+      "g": "close",
+      "e": {
+       "wide": "turns-it-round",
+       "even": "overlooks-the-change"
+      }
+     },
+     {
+      "t": "▲······▲····▲··▲·▲",
+      "g": "close",
+      "e": {
+       "wide": "turns-it-round",
+       "even": "overlooks-the-change"
+      }
+     },
+     {
+      "t": "♦·····♦···♦·♦",
+      "g": "close",
+      "e": {
+       "wide": "turns-it-round",
+       "even": "overlooks-the-change"
+      }
+     },
+     {
+      "t": "●·····●···●··●·●·●",
+      "g": "close",
+      "e": {
+       "wide": "turns-it-round",
+       "even": "overlooks-the-change"
+      }
+     },
+     {
+      "t": "■·····■····■···■··■",
+      "g": "close",
+      "e": {
+       "wide": "turns-it-round",
+       "even": "overlooks-the-change"
+      }
+     },
+     {
+      "t": "▲·····▲···▲··▲·▲",
+      "g": "close",
+      "e": {
+       "wide": "turns-it-round",
+       "even": "overlooks-the-change"
+      }
+     },
+     {
+      "t": "●······●····●··●",
+      "g": "close",
+      "e": {
+       "wide": "turns-it-round",
+       "even": "overlooks-the-change"
+      }
+     },
+     {
+      "t": "▲·▲·▲·▲·▲·▲",
+      "g": "even",
+      "e": {
+       "wide": "sees-a-change",
+       "close": "sees-a-change"
+      }
+     },
+     {
+      "t": "♦··♦··♦··♦··♦",
+      "g": "even",
+      "e": {
+       "wide": "sees-a-change",
+       "close": "sees-a-change"
+      }
+     },
+     {
+      "t": "●···●···●···●",
+      "g": "even",
+      "e": {
+       "wide": "sees-a-change",
+       "close": "sees-a-change"
+      }
+     },
+     {
+      "t": "■····■····■····■",
+      "g": "even",
+      "e": {
+       "wide": "sees-a-change",
+       "close": "sees-a-change"
+      }
+     },
+     {
+      "t": "▲·····▲·····▲·····▲",
+      "g": "even",
+      "e": {
+       "wide": "sees-a-change",
+       "close": "sees-a-change"
+      }
+     },
+     {
+      "t": "●··●··●··●··●··●",
+      "g": "even",
+      "e": {
+       "wide": "sees-a-change",
+       "close": "sees-a-change"
+      }
+     },
+     {
+      "t": "■···■···■···■···■",
+      "g": "even",
+      "e": {
+       "wide": "sees-a-change",
+       "close": "sees-a-change"
+      }
+     }
+    ],
+    "silent": true
+   }
+  },
+  {
+   "id": "what-comes-after-this",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "gen": "askAbout",
+   "params": {
+    "ask": "next",
+    "items": [
+     {
+      "id": "posts",
+      "show": "Posts in a row. The gaps are 1 step, 2 steps, 3 steps, 4 steps.",
+      "a": "5 steps, one more than the last",
+      "no": {
+       "4 steps, just like the last": "repeats-the-last-one",
+       "10 steps, as gaps grow fast": "goes-too-far"
+      }
+     },
+     {
+      "id": "double",
+      "show": "Circles in a row: 1 inch wide, 2 inches, 4 inches, 8 inches.",
+      "a": "16 inches",
+      "no": {
+       "8 inches again": "repeats-the-last-one",
+       "12 inches, which is 4 more": "goes-too-far"
+      }
+     },
+     {
+      "id": "gray",
+      "show": "Squares in a row: white, pale gray, middle gray, dark gray.",
+      "a": "Black",
+      "no": {
+       "White once again": "turns-it-round",
+       "Dark gray": "repeats-the-last-one"
+      }
+     },
+     {
+      "id": "down",
+      "show": "Bars in a row: 10 inches high, 8 inches, 6 inches, 4 inches.",
+      "a": "2 inches",
+      "no": {
+       "6 inches": "turns-it-round",
+       "4 inches again": "repeats-the-last-one"
+      }
+     },
+     {
+      "id": "clap",
+      "show": "A row of dots is clapped, one clap for each. The gaps get narrower and narrower.",
+      "a": "The claps speed up",
+      "no": {
+       "The claps slow down until they stop": "turns-it-round",
+       "Even claps": "overlooks-the-change"
+      }
+     },
+     {
+      "id": "pause",
+      "show": "Ten birds in a row, close together. Then a wide, empty stretch. Then one more bird.",
+      "a": "Like a pause, as when the music is silent for a bit",
+      "no": {
+       "Like a mistake: a bird is missing there": "sees-a-change",
+       "Like ten more birds": "overlooks-the-change"
+      }
+     },
+     {
+      "id": "word",
+      "show": "Red, blue, red, blue, all equal. One book calls it a pattern, another one an alternating rhythm.",
+      "a": "Both books",
+      "no": {
+       "Only the first one, as nothing changes there": "one-word-only",
+       "Neither": "one-word-only"
+      }
+     },
+     {
+      "id": "turn",
+      "show": "Leaves on a branch: large ones at the bottom, smaller and smaller toward the tip.",
+      "a": "They get larger, the farther down you read",
+      "no": {
+       "They get smaller, just as before": "turns-it-round",
+       "They stay the same": "overlooks-the-change"
+      }
+     },
+     {
+      "id": "lost",
+      "show": "You make a row. Every piece has another shape, color, size and gap. Nothing comes back.",
+      "a": "There is no beat to find",
+      "no": {
+       "There are too few of the pieces in it": "overlooks-the-change",
+       "The gaps are all alike": "overlooks-the-change"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "speed-up-slow-down",
+   "can": "pace",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "speeds up",
+      "b": "slows down and stops"
+     },
+     {
+      "a": "runs evenly, takes one long pause, and runs on",
+      "b": "speeds up, then slows down again"
+     },
+     {
+      "a": "hops: two quick, one slow, again and again",
+      "b": "gets slower and slower"
+     }
+    ]
+   },
+   "materials": "about twelve equal things: spoons, clothespins or blocks | a long table edge or a clear floor",
+   "setup": "your child lays the things in a row; only the gaps may change",
+   "ask": "say: lay a row that {a}. do not tell me | you clap it from left to right: one clap for each thing, longer waits for wider gaps | ask: is that what you meant? change a gap | then a row that {b}; somebody else claps | swap: you lay, your child claps | ask: what do your hands do in a wide gap? | then draw the best row with marks of one kind",
+   "watch": [
+    {
+     "see": "changes gaps step by step",
+     "means": "has a plan for the pace",
+     "next": "ask: what if you clap it from the other end?"
+    },
+    {
+     "see": "changes the things, not the gaps",
+     "means": "the things are easier to see",
+     "next": "say: all equal today; only the empty places count"
+    },
+    {
+     "see": "you clap it differently than meant",
+     "means": "gaps are hard to read exactly",
+     "next": "make the difference between gaps bigger"
+    },
+    {
+     "see": "claps evenly, whatever the gaps",
+     "means": "follows the things only",
+     "next": "let a finger walk along the row while clapping"
+    }
+   ],
+   "safety": "clear the floor, so that nobody steps on the row | small pieces: choking risk for a child under 3 or one who mouths things (clothespins, small blocks)"
+  },
+  {
+   "id": "four-pictures-two-speeds",
+   "can": "strip",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "a cat waits for a long time in front of a mouse hole, then jumps",
+      "slow": "the waiting",
+      "fast": "the jump"
+     },
+     {
+      "s": "snow falls quietly, then a sled rushes down the hill",
+      "slow": "the snow",
+      "fast": "the sled"
+     },
+     {
+      "s": "a soap bubble drifts over the yard, then it pops",
+      "slow": "the drifting",
+      "fast": "the popping"
+     }
+    ]
+   },
+   "materials": "a long strip of paper | a pencil or crayons",
+   "setup": "the story: {s}; made up, told in one minute",
+   "ask": "say: draw it in boxes along the strip. you may make the boxes wide or narrow, and leave gaps | {slow} should feel long, {fast} should feel quick: how can boxes do that? | one way: a few wide boxes with little in them, then several narrow ones close together; there are other ways | somebody else reads it with a finger: where did you go slowly, where fast? | ask: what would happen if all boxes were the same?",
+   "watch": [
+    {
+     "see": "uses wide and narrow boxes",
+     "means": "sets the pace",
+     "next": "ask: where is a pause in your strip?"
+    },
+    {
+     "see": "does it the other way round, one huge box for the jump",
+     "means": "makes a big moment of it",
+     "next": "ask the reader: did it feel quick or strong?"
+    },
+    {
+     "see": "all boxes are equal",
+     "means": "as in many comics",
+     "next": "cut the strip apart and give the pieces new gaps"
+    },
+    {
+     "see": "the reader goes at one speed",
+     "means": "people differ",
+     "next": "ask: what would slow you down?"
+    }
+   ],
+   "safety": "pencils and pens: point down when walking about | small pieces: choking risk for a child under 3 or one who mouths things (crayon bits) | scissors: blunt ones, sitting down; no knife, no loose blade"
+  },
+  {
+   "id": "rows-that-change",
+   "can": "walk",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "where": "indoors",
+      "ideas": "measuring spoons, stacking cups, nesting bowls, nesting dolls"
+     },
+     {
+      "where": "in a photo of a street or a bridge",
+      "ideas": "lamps, windows, arches: farther away they look smaller and closer together"
+     },
+     {
+      "where": "on plants you know are safe, or in a plant book",
+      "ideas": "leaves along a stem, the parts of a fern, the rings of a cut onion"
+     }
+    ]
+   },
+   "materials": "paper, a pencil",
+   "setup": "look {where}",
+   "ask": "say: find a row in which something comes back and changes step by step: size, gap, color or height | for you: {ideas} | your child draws it with one simple mark for each thing, no details | ask: what stays the same? what changes? how big is each step? | then draw two more steps that are not there | clap it or hum it | ask: did you also find one that does not change at all?",
+   "watch": [
+    {
+     "see": "names what stays and what changes",
+     "means": "has both halves of it",
+     "next": "ask: which end is the start?"
+    },
+    {
+     "see": "finds an even row",
+     "means": "a rhythm too",
+     "next": "say: right, that one is regular; now one that changes"
+    },
+    {
+     "see": "the next steps do not fit",
+     "means": "the size of the step is hard to see",
+     "next": "measure two steps with a strip of paper"
+    },
+    {
+     "see": "finds one in sound or in moving, such as a ball that bounces lower and lower",
+     "means": "the same idea",
+     "next": "draw its hops as a row"
+    }
+   ],
+   "safety": "you cut the onion, if you use one; hands away from the eyes, wash them after | plants: nothing in the mouth, wash hands after | pencils and pens: point down when walking about | streets: photos only"
+  }
+ ],
+ "left_out": {
+  "regular, alternating, irregular": "movement-and-rhythm",
+  "strict and loose repeating": "pattern-organization-through-repetition",
+  "fast and slow as a quiz": "a feeling; it stays on cards"
+ },
+ "sources": [
+  "https://human.libretexts.org/Courses/Prince_Georges_Community_College/Introduction_to_Art_and_Art_History_Part_I/03:_Foundation-_Principles_of_Design/3.01:_Principles_of_Design-_Rhythm_and_Pattern",
+  "https://www.tate.org.uk/art/student-resource/exam-help/rhythm",
+  "https://ixdf.org/literature/article/repetition-pattern-and-rhythm (summary only)"
+ ]
+}

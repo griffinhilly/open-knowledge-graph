@@ -1,0 +1,481 @@
+{
+ "topic": "predators-and-prey",
+ "understand": {
+  "what": "a predator catches and eats other animals; prey is what gets caught; many animals are both",
+  "tools": "some features help to catch, others help not to be caught",
+  "miss": "most hunts of lions and wolves fail",
+  "eyes": "eyes in front help to judge how far; eyes at the sides see nearly all round; it is a rule of thumb with many exceptions",
+  "numbers": "hunters and prey depend on each other: more prey feeds more hunters, more hunters leave less prey",
+  "mean": "hunting is not mean; it is how a predator eats"
+ },
+ "can": {
+  "side": {
+   "claim": "recognize",
+   "does": "tells whether a feature helps to catch or to get away"
+  },
+  "reason": {
+   "claim": "explain",
+   "does": "explains double roles, failed hunts and changing numbers"
+  },
+  "eyes": {
+   "claim": "transfer",
+   "does": "tests what two eyes in front, and a wide view, are good for"
+  },
+  "creep": {
+   "claim": "transfer",
+   "does": "plays stalking, and says what helped whom"
+  }
+ },
+ "errors": {
+  "believes-the-old-story": {
+   "looks": "repeats a story that tests do not bear out",
+   "suggests": "many books still tell it",
+   "next": "say: scientists compared, and flies made the difference"
+  },
+  "goes-by-size-or-cuteness": {
+   "looks": "goes by how big or how nice it is",
+   "suggests": "may think a predator must be large and fierce",
+   "next": "ask: is a worm an animal?"
+  },
+  "mixes-up-the-sides": {
+   "looks": "gives the feature to the wrong side",
+   "suggests": "may think of an animal that does both",
+   "next": "ask: who is glad about this: the one that is hungry, or the one that is hunted?"
+  },
+  "takes-the-eye-rule-for-a-law": {
+   "looks": "uses the rule about eyes as if it were always true",
+   "suggests": "many books put it that way",
+   "next": "say: a shark has its eyes at the sides"
+  },
+  "thinks-hunters-always-win": {
+   "looks": "says the hunter always succeeds",
+   "suggests": "films show the hunts that worked",
+   "next": "ask: how would the prey still exist?"
+  },
+  "thinks-numbers-only-go-one-way": {
+   "looks": "expects the number to go on up, or to stay",
+   "suggests": "may not think of the other animal",
+   "next": "ask: what do more hunters need?"
+  },
+  "thinks-only-one-role": {
+   "looks": "gives an animal only one role",
+   "suggests": "may think of lions, that nobody hunts",
+   "next": "ask: and who eats this one?"
+  },
+  "thinks-predators-are-mean": {
+   "looks": "calls hunting mean",
+   "suggests": "stories do that",
+   "next": "ask: what else could it eat?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks an answer that does not fit",
+   "suggests": "may not know this one yet, or tapped too fast",
+   "next": "read the question again | look it up in the lesson together"
+  }
+ },
+ "lines": {
+  "catch-or-escape": "does this help an animal to catch others, or to not be caught?",
+  "catch-or-escape.catch": "this helps to find, reach, hold or bite prey",
+  "catch-or-escape.away": "this helps to notice danger, to get away, or to be hard to eat",
+  "hunt-why.frog": "what is the frog?",
+  "hunt-why.frog.why": "it hunts flies and is hunted by snakes; many animals are both",
+  "hunt-why.lions": "how many hunts are likely to have worked?",
+  "hunt-why.lions.why": "about one lion hunt in four works; wolves fail even more often",
+  "hunt-why.robin": "is the robin a predator?",
+  "hunt-why.robin.why": "whoever catches and eats animals is a predator, whatever its size",
+  "hunt-why.shark": "what does that tell us about the rule that hunters have eyes in front?",
+  "hunt-why.shark.why": "it fits many land animals; in the sea, and for many birds and insects, it often does not",
+  "hunt-why.lynx": "what comes next?",
+  "hunt-why.lynx.why": "with plenty of hares more lynx kittens live; more lynx catch more hares; hares also run out of food; the numbers swing up and down over about ten years",
+  "hunt-why.wolf-test": "which elk are they most likely to catch?",
+  "hunt-why.wolf-test.why": "a strong elk runs or kicks; the weak ones are easier and less dangerous to catch",
+  "hunt-why.fox": "is the fox mean?",
+  "hunt-why.fox.why": "mean is a word for what people do on purpose to hurt; a fox feeds its cubs",
+  "hunt-why.zebra": "what do stripes seem to be good for?",
+  "hunt-why.zebra.why": "people long said that stripes confuse lions; when it was checked, that did not hold up, but the flies did",
+  "hunt-why.cow": "is the cow a predator?",
+  "hunt-why.cow.why": "a predator catches animals; the cow is a plant eater"
+ },
+ "tasks": [
+  {
+   "id": "to-catch-or-to-get-away",
+   "can": "side",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "catch-or-escape",
+    "groups": {
+     "catch": "to catch",
+     "away": "to not be caught"
+    },
+    "items": [
+     {
+      "t": "An owl’s soft feathers make hardly a sound.",
+      "g": "catch",
+      "e": {
+       "away": "mixes-up-the-sides"
+      }
+     },
+     {
+      "t": "A chameleon shoots out a long, sticky tongue.",
+      "g": "catch",
+      "e": {
+       "away": "mixes-up-the-sides"
+      }
+     },
+     {
+      "t": "A spider’s web hangs between two twigs.",
+      "g": "catch",
+      "e": {
+       "away": "mixes-up-the-sides"
+      }
+     },
+     {
+      "t": "A deep-sea fish waves a glowing lure before its mouth.",
+      "g": "catch",
+      "e": {
+       "away": "mixes-up-the-sides"
+      }
+     },
+     {
+      "t": "A heron stands stock-still, then stabs with its beak.",
+      "g": "catch",
+      "e": {
+       "away": "mixes-up-the-sides"
+      }
+     },
+     {
+      "t": "A viper’s hollow teeth put venom into a mouse.",
+      "g": "catch",
+      "e": {
+       "away": "mixes-up-the-sides"
+      }
+     },
+     {
+      "t": "Wolves cut one elk off from its herd.",
+      "g": "catch",
+      "e": {
+       "away": "mixes-up-the-sides"
+      }
+     },
+     {
+      "t": "A pike hides in the weeds and darts out.",
+      "g": "catch",
+      "e": {
+       "away": "mixes-up-the-sides"
+      }
+     },
+     {
+      "t": "An eagle can spot a rabbit a mile away.",
+      "g": "catch",
+      "e": {
+       "away": "mixes-up-the-sides"
+      }
+     },
+     {
+      "t": "A cat’s claws stay sharp, as it pulls them in when it walks.",
+      "g": "catch",
+      "e": {
+       "away": "mixes-up-the-sides"
+      }
+     },
+     {
+      "t": "A hare runs in sudden zigzags.",
+      "g": "away",
+      "e": {
+       "catch": "mixes-up-the-sides"
+      }
+     },
+     {
+      "t": "A lizard’s tail breaks off and goes on wriggling.",
+      "g": "away",
+      "e": {
+       "catch": "mixes-up-the-sides"
+      }
+     },
+     {
+      "t": "A three-banded armadillo rolls up into a ball.",
+      "g": "away",
+      "e": {
+       "catch": "mixes-up-the-sides"
+      }
+     },
+     {
+      "t": "Musk oxen stand in a ring with their horns out.",
+      "g": "away",
+      "e": {
+       "catch": "mixes-up-the-sides"
+      }
+     },
+     {
+      "t": "A squid squirts a dark cloud of ink.",
+      "g": "away",
+      "e": {
+       "catch": "mixes-up-the-sides"
+      }
+     },
+     {
+      "t": "A moth hears a bat’s calls and drops to the ground.",
+      "g": "away",
+      "e": {
+       "catch": "mixes-up-the-sides"
+      }
+     },
+     {
+      "t": "A rabbit’s eyes see nearly all the way round.",
+      "g": "away",
+      "e": {
+       "catch": "mixes-up-the-sides"
+      }
+     },
+     {
+      "t": "A porcupine’s quills stick in the nose of a dog.",
+      "g": "away",
+      "e": {
+       "catch": "mixes-up-the-sides"
+      }
+     },
+     {
+      "t": "A prairie dog barks, and all the others dive into holes.",
+      "g": "away",
+      "e": {
+       "catch": "mixes-up-the-sides"
+      }
+     },
+     {
+      "t": "A fawn lies flat, and its spots look like patches of sun.",
+      "g": "away",
+      "e": {
+       "catch": "mixes-up-the-sides"
+      }
+     }
+    ]
+   },
+   "items": 12
+  },
+  {
+   "id": "who-is-who",
+   "can": "reason",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "hunt-why",
+    "items": [
+     {
+      "id": "frog",
+      "a": "Predator and prey",
+      "no": {
+       "Only prey, since it is eaten in the end": "thinks-only-one-role",
+       "Only a predator, since it hunts flies": "thinks-only-one-role"
+      },
+      "show": "A frog snaps up a fly. A moment later a snake grabs the frog."
+     },
+     {
+      "id": "lions",
+      "a": "About three",
+      "no": {
+       "All twelve": "thinks-hunters-always-win",
+       "Eleven, and one was bad luck": "thinks-hunters-always-win"
+      },
+      "show": "Lions hunted twelve times this week."
+     },
+     {
+      "id": "robin",
+      "a": "Yes, a worm is an animal.",
+      "no": {
+       "No, it is far too small for that.": "goes-by-size-or-cuteness",
+       "No, songbirds are gentle.": "thinks-predators-are-mean"
+      },
+      "show": "A robin pulls a worm out of the lawn."
+     },
+     {
+      "id": "shark",
+      "a": "The rule has exceptions.",
+      "no": {
+       "Sharks must be prey, not hunters.": "takes-the-eye-rule-for-a-law",
+       "The shark’s eyes will move to the front.": "takes-the-eye-rule-for-a-law"
+      },
+      "show": "A shark has its eyes at the sides of its head. It hunts fish."
+     },
+     {
+      "id": "lynx",
+      "a": "More lynx, then fewer hares",
+      "no": {
+       "More hares every year, for ever": "thinks-numbers-only-go-one-way",
+       "The lynx start to eat grass instead": "thinks-numbers-only-go-one-way"
+      },
+      "show": "In the north, lynx live mostly on snowshoe hares. For three years there have been more and more hares."
+     },
+     {
+      "id": "wolf-test",
+      "a": "An old, sick or very young one",
+      "no": {
+       "The strongest bull of the whole big herd": "thinks-hunters-always-win",
+       "One that they do not like": "thinks-predators-are-mean"
+      },
+      "show": "Wolves follow a herd of elk for hours before one attacks."
+     },
+     {
+      "id": "fox",
+      "a": "No, that is how it eats.",
+      "no": {
+       "Yes, it could eat grass.": "thinks-predators-are-mean",
+       "Yes, hunters are bad animals.": "thinks-predators-are-mean"
+      },
+      "show": "A fox carries a chick to its den. Four hungry cubs wait there."
+     },
+     {
+      "id": "zebra",
+      "a": "Keeping biting flies off",
+      "no": {
+       "Making lions dizzy": "believes-the-old-story",
+       "Hiding in the tall grass": "believes-the-old-story"
+      },
+      "show": "Scientists watched flies near horses and zebras. Biting flies had trouble landing on stripes."
+     },
+     {
+      "id": "cow",
+      "a": "No, grass is not an animal.",
+      "no": {
+       "Yes, since it is so big.": "goes-by-size-or-cuteness",
+       "Yes, everything that eats is one.": "does-not-know-it-yet"
+      },
+      "show": "A cow pulls up grass and eats it."
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "front-eyes-side-eyes",
+   "can": "eyes",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "test": "drop a paper ball into a cup that stands an arm’s length away: ten times with both eyes open, ten times with one eye covered by your own hand",
+      "res": "most people hit less often with one eye, as it is harder to judge how far away the cup is",
+      "who": "a cat or an owl, which must jump or swoop to the right spot",
+      "q": "which would be better for a bird that catches flies in the air?",
+      "eg": "to judge how far; it needs to hit"
+     },
+     {
+      "test": "look straight ahead at a mark on the wall; I walk slowly from behind you along the side of the room; say now when you first notice me, without turning your eyes",
+      "res": "you notice me about level with your ears; behind you there is a big part that you cannot see",
+      "who": "a rabbit, which sees nearly all the way round",
+      "q": "what does a rabbit give up for that?",
+      "eg": "it is worse at judging how far something is, in most directions"
+     }
+    ]
+   },
+   "materials": "a paper ball and a plastic cup, or a mark on the wall, for the test of today",
+   "setup": "your child sits on a chair in the middle of a clear floor",
+   "ask": "ask first: what do you expect? | do the test: {test} | write down the result | usual result: {res} | ask: which animal needs that? | for example {who} | ask: {q} | {eg} | then ask: is it always so? | no: a shark hunts with eyes at the sides, and fruit bats and some monkeys have eyes in front but live mostly on plants",
+   "watch": [
+    {
+     "see": "says why the place of the eyes matters",
+     "means": "may see what each way is good for",
+     "next": "ask: where are the eyes of a frog, which is both? | high up and wide apart"
+    },
+    {
+     "see": "says: eyes in front, so it is a hunter",
+     "means": "takes a rule of thumb for a law",
+     "next": "ask: and we? are all people hunters?"
+    },
+    {
+     "see": "hits just as well with one eye",
+     "means": "happens: there are other clues, and practice helps",
+     "next": "move the cup and try again at once"
+    },
+    {
+     "see": "turns the head or the eyes",
+     "means": "natural",
+     "next": "put a sticker on the wall and ask what color it is while you walk"
+    }
+   ],
+   "safety": "clear floor | cover the eye with a cupped hand, no pressing | no pencils or sticks near eyes"
+  },
+  {
+   "id": "creep-up",
+   "can": "creep",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "hunter": "a cat",
+      "prey": "a mouse",
+      "sense": "ears: the mouse sits with its back to the cat and points at any sound",
+      "win": "soft steps, going slowly, stopping often"
+     },
+     {
+      "hunter": "a heron",
+      "prey": "a fish",
+      "sense": "eyes: the fish looks up every few seconds; whoever moves at that moment is seen",
+      "win": "standing quite still at the right moment"
+     },
+     {
+      "hunter": "a lion",
+      "prey": "a zebra",
+      "sense": "eyes: the zebra feeds with its head down, and looks up when it likes",
+      "win": "moving only while the head is down"
+     }
+    ]
+   },
+   "materials": "a clear room or lawn about six big steps long",
+   "setup": "your child is {hunter}, you are {prey}, at the other end | rule: walk, do not run; the hunt has worked when the hunter can touch your sleeve gently",
+   "ask": "say: come as close as you can without being noticed | the prey uses its {sense} | whoever is noticed goes back to the start | six tries, and count | then change places | ask: how many of the hunts worked? what helped the hunter? what helped the prey? | often: {win} | ask: what if there were three of the prey, all watching? | ask: was the hunter mean?",
+   "watch": [
+    {
+     "see": "says that most tries failed",
+     "means": "may see that hunting is hard",
+     "next": "say: about three of four lion hunts fail too"
+    },
+    {
+     "see": "runs at you at the end",
+     "means": "fun, but not the game",
+     "next": "say: walk only; the clear part is small"
+    },
+    {
+     "see": "wants to be the prey only, or the hunter only",
+     "means": "some like to be chased and some do not",
+     "next": "let your child choose; both sides teach something"
+    },
+    {
+     "see": "says the prey has it easy",
+     "means": "may forget that it must eat too",
+     "next": "ask: how much can you eat if you look up all the time?"
+    }
+   ],
+   "safety": "clear floor, away from stairs and hard edges; no socks on a slippery floor | walk, do not run | eyes stay open | touch a sleeve only, and only if both like that"
+  }
+ ],
+ "left_out": {
+  "what each animal eats": "covered by carnivores-herbivores-omnivores",
+  "one hunt told from two sides": "covered by carnivores-herbivores-omnivores",
+  "watching wild hunters outdoors": "look only; no approaching"
+ },
+ "sources": [
+  "https://www.discoverwildlife.com/animal-facts/mammals/hunting-success-rates-how-predators-compare",
+  "https://www.ucdavis.edu/news/scientists-solve-riddle-zebras-stripes",
+  "https://www.nhpr.org/environment/2026-05-08/predators-forward-facing-eyes-prey-hunting",
+  "https://en.wikipedia.org/wiki/Armadillo",
+  "https://en.wikipedia.org/wiki/Snowshoe_hare",
+  "https://en.wikipedia.org/wiki/Wolf"
+ ]
+}

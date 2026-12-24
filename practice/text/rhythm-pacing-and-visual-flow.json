@@ -1,0 +1,151 @@
+{
+ "title": "Rhythm in pictures",
+ "intro": "Your child is learning that things that come back make a rhythm in a picture, and that the gaps set the pace, like beats in music.",
+ "errors": {
+  "turns-it-round": {
+   "means": "Your child may be reading from the right.",
+   "next": "Put a finger on the left end and go to the right."
+  },
+  "overlooks-the-change": {
+   "means": "Your child may have looked at the things, not at the gaps.",
+   "next": "Say the gaps aloud together, \"One, two, three.\""
+  },
+  "sees-a-change": {
+   "means": "Your child may be expecting a change.",
+   "next": "Count the dots in two gaps."
+  },
+  "repeats-the-last-one": {
+   "means": "Your child may not have seen that each step differs.",
+   "next": "Ask, \"What happened from the first to the second?\""
+  },
+  "goes-too-far": {
+   "means": "Your child knows the direction but not the step.",
+   "next": "Ask, \"How big was each step so far?\""
+  },
+  "one-word-only": {
+   "means": "Your child may have learned one book’s words.",
+   "next": "Say, \"Books differ. Tell me what you see.\""
+  }
+ },
+ "tasks": {
+  "do-the-gaps-grow": {
+   "title": "Do the gaps grow?",
+   "about": "This checks whether your child can see whether gaps grow, shrink or stay the same."
+  },
+  "what-comes-after-this": {
+   "title": "What comes next?",
+   "about": "This checks whether your child can go on with a change step by step."
+  },
+  "speed-up-slow-down": {
+   "title": "Speed up, slow down",
+   "materials": "About twelve equal things, such as spoons, clothespins or blocks, and a long table edge or a clear floor.",
+   "setup": "Your child lays the things in a row. Only the gaps may change.",
+   "say": "Say, \"Lay a row that {a}. Do not tell me.\" You clap it from left to right, one clap for each thing, with longer waits for wider gaps. Ask, \"Is that what you meant?\" Your child changes a gap. Then they lay a row that {b}, and somebody else claps. Swap, so that you lay and your child claps. Ask, \"What do your hands do in a wide gap?\" Your child draws the best row with marks of one kind.",
+   "watch": [
+    {
+     "see": "Changes gaps step by step.",
+     "means": "Your child has a plan for the pace.",
+     "next": "Ask, \"What if you clap it from the other end?\""
+    },
+    {
+     "see": "Changes the things, not the gaps.",
+     "means": "The things are easier to see.",
+     "next": "Say, \"All equal today. Only the empty places count.\""
+    },
+    {
+     "see": "You clap it differently than meant.",
+     "means": "Gaps are hard to read exactly.",
+     "next": "Make the difference between gaps bigger."
+    },
+    {
+     "see": "Claps evenly, whatever the gaps.",
+     "means": "Your child is following the things only.",
+     "next": "Let a finger walk along the row while clapping."
+    }
+   ],
+   "safety": "Clear the floor, so that nobody steps on the row. Small pieces (clothespins, small blocks) are a choking risk for a child under 3 or one who mouths things."
+  },
+  "four-pictures-two-speeds": {
+   "title": "A strip with two speeds",
+   "materials": "A long strip of paper and a pencil or crayons.",
+   "setup": "The story is that {s}. It is made up and told in one minute.",
+   "say": "Say, \"Draw it in boxes along the strip. You may make boxes wide or narrow and leave gaps. Make {slow} feel long and {fast} feel quick. How can boxes do that?\" One way is a few wide boxes with little in them, then several narrow ones close together. There are other ways. Somebody else reads it with a finger. Ask them, \"Where did you go slowly, where fast?\" Ask your child, \"What if all boxes were the same?\"",
+   "watch": [
+    {
+     "see": "Uses wide and narrow boxes.",
+     "means": "Your child sets the pace.",
+     "next": "Ask, \"Where is a pause in your strip?\""
+    },
+    {
+     "see": "Does it the other way round, with one huge box for the quick part.",
+     "means": "Your child makes a big moment of it.",
+     "next": "Ask the reader, \"Did it feel quick or strong?\""
+    },
+    {
+     "see": "All boxes are equal.",
+     "means": "Many comics are like that.",
+     "next": "Cut the strip apart and give the pieces new gaps."
+    },
+    {
+     "see": "The reader goes at one speed.",
+     "means": "People differ.",
+     "next": "Ask, \"What would slow you down?\""
+    }
+   ],
+   "safety": "Hold pencils and pens point down when walking about. Small pieces (crayon bits) are a choking risk for a child under 3 or one who mouths things. Use blunt scissors, sitting down. No knife and no loose blade."
+  },
+  "rows-that-change": {
+   "title": "Rows that change",
+   "materials": "Paper and a pencil.",
+   "setup": "Look {where}.",
+   "say": "Say, \"Find a row where something comes back and changes step by step, in size, gap, color or height.\" For you, some ideas are {ideas}. Your child draws it with one simple mark for each thing, no details. Ask, \"What stays the same? What changes? How big is each step?\" Your child draws two more steps that are not there, then claps or hums it. Ask, \"Did you also find one that does not change at all?\"",
+   "watch": [
+    {
+     "see": "Names what stays and what changes.",
+     "means": "Your child has both halves of it.",
+     "next": "Ask, \"Which end is the start?\""
+    },
+    {
+     "see": "Finds an even row.",
+     "means": "That is a rhythm too.",
+     "next": "Say, \"Right, that one is regular. Now find one that changes.\""
+    },
+    {
+     "see": "The next steps do not fit.",
+     "means": "The size of the step is hard to see.",
+     "next": "Measure two steps with a strip of paper."
+    },
+    {
+     "see": "Finds one in sound or in moving, such as a ball that bounces lower and lower.",
+     "means": "It is the same idea.",
+     "next": "Draw its hops as a row."
+    }
+   ],
+   "safety": "If you use an onion, you cut it. Keep hands away from the eyes and wash them after. With plants, put nothing in the mouth, and wash hands after. Hold pencils and pens point down when walking about. For streets, use photos only."
+  }
+ },
+ "lines": {
+  "gap": "Go from left to right. What do the gaps do? Tap one. Then tap the check mark.",
+  "gap.wide": "Each gap has as many dots as the one before or more, and at the end the gaps are widest.",
+  "gap.close": "Each gap has as many dots as the one before or fewer, and at the end the gaps are narrowest.",
+  "gap.even": "Every gap has the same number of dots.",
+  "next.posts": "How wide is the next gap?",
+  "next.posts.why": "Each gap is one step wider than the one before. 4 and 1 more is 5.",
+  "next.double": "How wide is the next one?",
+  "next.double.why": "Each circle is twice as wide as the one before. 2 times 8 is 16.",
+  "next.gray": "Which one comes next?",
+  "next.gray.why": "Each square is a step darker. After dark gray only black is left.",
+  "next.down": "How high is the next one?",
+  "next.down.why": "Each bar is 2 inches lower. 4 take away 2 is 2.",
+  "next.clap": "What do you hear?",
+  "next.clap.why": "A narrow gap is a short wait. Shorter waits make it faster.",
+  "next.pause": "What does the empty stretch work like?",
+  "next.pause.why": "Beats need silence between them. In a picture an empty place can do the same.",
+  "next.word": "Who is right?",
+  "next.word.why": "The two words overlap. What counts is that you can say what comes back.",
+  "next.turn": "You read it from the tip down. What do the leaves do?",
+  "next.turn.why": "From the other end the change runs the other way. Say where you begin.",
+  "next.lost": "Why is it hard to clap?",
+  "next.lost.why": "Something must come back so that others can expect it. Keep one thing the same, and change another."
+ }
+}

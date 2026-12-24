@@ -1,0 +1,162 @@
+{
+ "title": "Biomes: big regions and their climate",
+ "intro": "Your child is learning that a biome is a kind of large region with its own climate, plants and animals, and that the same biome is found on several continents. Mostly warmth and water decide what can grow.",
+ "errors": {
+  "does-not-know-it-yet": {
+   "means": "Your child may not know this one yet, or may have tapped too fast.",
+   "next": "Read the clue again and look the word up in the lesson together."
+  },
+  "forgets-the-warmth": {
+   "means": "Your child may think that only water matters.",
+   "next": "Ask, \"How fast does a puddle dry on a hot day, and on a cold day?\""
+  },
+  "mixes-up-biome-and-habitat": {
+   "means": "Your child may be mixing up a home for one animal and a whole region.",
+   "next": "Ask, \"Would we find this on a map of the world?\""
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may be mixing up two names that belong together.",
+   "next": "Say both names and what is different about them. Then play again."
+  },
+  "starts-at-the-end": {
+   "means": "Your child may have read the question the other way round.",
+   "next": "Ask, \"Which one is at the very start?\""
+  },
+  "swaps-two-steps": {
+   "means": "Your child may know the start and the end but not the middle.",
+   "next": "Ask, \"Could this step happen if that one had not happened yet?\""
+  },
+  "thinks-alike-means-related": {
+   "means": "Your child may not think of the same climate.",
+   "next": "Ask, \"What is the same about the two places?\""
+  },
+  "thinks-borders-are-sharp": {
+   "means": "Your child may expect a sharp edge, since maps show lines and flat colors.",
+   "next": "Ask, \"Where does a beach end and the land begin?\""
+  },
+  "thinks-land-stays-bare": {
+   "means": "Your child may think that plants need gardeners.",
+   "next": "Ask, \"What comes up in a crack in the pavement?\""
+  },
+  "thinks-lush-means-good-soil": {
+   "means": "Your child may think rich forest means rich soil. That is a fair guess, but wrong for most rainforest.",
+   "next": "Ask, \"Where are the minerals: in the ground or in the plants?\""
+  },
+  "thinks-somebody-planted-it": {
+   "means": "Your child may be thinking of parks and gardens.",
+   "next": "Ask, \"What grew here before anybody lived here?\""
+  }
+ },
+ "tasks": {
+  "read-the-year": {
+   "title": "Read the year",
+   "about": "This checks whether your child can work out the biome from a short report on the weather of a whole year."
+  },
+  "three-trips": {
+   "title": "Three trips",
+   "about": "This checks whether your child can put biomes in order along a trip."
+  },
+  "why-here": {
+   "title": "Why here?",
+   "about": "This checks whether your child can use warmth and water to explain what grows."
+  },
+  "guess-the-map": {
+   "title": "Guess the map",
+   "materials": "Paper and a pencil, and an atlas or an online map of the biomes, kept shut until the end.",
+   "setup": "Draw the rough shape of {land} together.",
+   "say": "Say, \"{tip}.\" Ask, \"Where do you expect the wettest forest? Where a desert? Where is it too cold for trees? Draw it and say why.\" Then open the map and compare. What the map shows, roughly: {ans}. Ask, \"What surprised you? What could be the reason?\" Ask, \"Where on the map would the colors really run into each other?\"",
+   "watch": [
+    {
+     "see": "Uses the equator, the poles or the mountains as a reason.",
+     "means": "Your child may see that climate decides.",
+     "next": "Ask, \"Can you find the same biome on another continent? What is alike about the two places?\""
+    },
+    {
+     "see": "Puts deserts right on the equator, since it is hot there.",
+     "means": "This is very common: hot is taken for dry.",
+     "next": "Say, \"At the equator warm, wet air rises and rains out. The great deserts lie north and south of it.\""
+    },
+    {
+     "see": "Puts one biome on the whole continent.",
+     "means": "Your child may think that a continent is one kind of place.",
+     "next": "Ask, \"Is it the same in the far north and in the far south?\""
+    },
+    {
+     "see": "Finds two maps that show different borders or names.",
+     "means": "That is true, since map makers divide in their own ways.",
+     "next": "Ask, \"Which parts do all the maps agree on?\""
+    }
+   ],
+   "values": {
+    "the equator runs through the middle": "The equator runs through the middle",
+    "the equator runs through the north; high mountains stand along the west": "The equator runs through the north, and high mountains stand along the west",
+    "the wind brings little rain to the lands behind the western mountains": "The wind brings little rain to the lands behind the western mountains",
+    "rainforest around the equator; savanna in a wide belt around that; deserts in the north and the southwest": "rainforest around the equator, savanna in a wide belt around that, and deserts in the north and the southwest",
+    "rainforest in the north; savanna south and east of it; a very dry desert along part of the west coast; grassland in the south": "rainforest in the north, savanna south and east of it, a very dry desert along part of the west coast and grassland in the south",
+    "tundra in the far north; taiga below it; prairie in the middle; temperate forest in the east; deserts in the southwest": "tundra in the far north, taiga below it, prairie in the middle, temperate forest in the east and deserts in the southwest"
+   }
+  },
+  "what-would-grow-here": {
+   "title": "What would grow here?",
+   "materials": "Paper and a pencil.",
+   "setup": "Look out of the window, or think of the nearest park.",
+   "say": "Ask, \"What are winter and summer like here? Is it wet or dry?\" Ask, \"If nobody mowed, planted or built for a hundred years, what would grow here? Which biome is that?\" Check it in an atlas or on a biome map. Now change one thing: {chg}. Ask, \"What would still grow? What would go? Who eats those plants, and what about them?\" Likely: {eg}. Ask, \"How sure are you? What would you want to know?\"",
+   "watch": [
+    {
+     "see": "Starts with the plants, then goes on to the animals.",
+     "means": "Your child may see that the climate works through the plants.",
+     "next": "Ask, \"And who eats those animals?\""
+    },
+    {
+     "see": "Says the animals would just change.",
+     "means": "Your child may think that animals can change their bodies.",
+     "next": "Ask, \"What can one animal do in its own life?\" It can move away, eat something else, or die."
+    },
+    {
+     "see": "Says nothing would grow without gardeners.",
+     "means": "Your child may know only planted places.",
+     "next": "Ask, \"Who plants the weeds in a crack in the pavement?\""
+    },
+    {
+     "see": "Worries that the climate is changing.",
+     "means": "That is true: it is, and many people work on it.",
+     "next": "Say, \"Yes, it changes, and people are working on that. What have you heard?\""
+    }
+   ],
+   "safety": "Keep the window closed. A screen does not stop a fall. Keep from blind and curtain cords. No climbing on sills.",
+   "values": {
+    "fewer and smaller trees, more grass; where it is dry already, bare ground": "fewer and smaller trees and more grass, or bare ground where it is dry already",
+    "plants that stand frost, such as conifers; palms and other tender plants die": "plants that stand frost, such as conifers, while palms and other tender plants die",
+    "tall evergreen forest with climbing plants; plants that need a cold winter do badly": "tall evergreen forest with climbing plants, where plants that need a cold winter do badly"
+   }
+  }
+ },
+ "lines": {
+  "year-report": "Which biome fits this weather report? Tap one. Then tap the check mark.",
+  "year-report.why": "Look for two things: how warm the summer and the winter are, and how much rain or snow comes, and when.",
+  "trip-north": "A trip from the equator to the far north. You start in the wettest place. Put these in order. Tap them in order. Then tap the check mark.",
+  "trip-north.why": "Near the equator it is warm and wet. Then comes a belt with a dry season, then deserts. Farther north it gets cooler, and at the end it is too cold for trees.",
+  "trip-up": "A climb up a high mountain near the equator, from the foot to the top. Put these in order. Tap them in order. Then tap the check mark.",
+  "trip-up.why": "The higher you get, the colder it is, so the plants get lower and at last stop.",
+  "trip-rain": "Warm lands, from the driest to the wettest. Put these in order. Tap them in order. Then tap the check mark.",
+  "trip-rain.why": "All of these are warm. More rain means more and taller plants.",
+  "why-biome.mountain": "Why do the plants change on the way up? Tap one. Then tap the check mark.",
+  "why-biome.mountain.why": "Higher up the air is colder. Above some height it is too cold for trees.",
+  "why-biome.edge": "What would you see if you walked across that line? Tap one. Then tap the check mark.",
+  "why-biome.edge.why": "One biome blends into the next, often over many miles.",
+  "why-biome.soil": "How will the crops do after a few years? Tap one. Then tap the check mark.",
+  "why-biome.soil.why": "Most of the minerals were in the living plants, not in the ground.",
+  "why-biome.same-rain": "Why the difference? Tap one. Then tap the check mark.",
+  "why-biome.same-rain.why": "In the heat much of the water dries up before roots can use it.",
+  "why-biome.frog": "Which part of this is the biome? Tap one. Then tap the check mark.",
+  "why-biome.frog.why": "The pond is the frog's habitat. A biome is a kind of region as large as the forest belt, the taiga.",
+  "why-biome.twins": "Why do they look alike? Tap one. Then tap the check mark.",
+  "why-biome.twins.why": "They are not close kin. In both deserts plants with thick stems did well.",
+  "why-biome.old-field": "What will most likely stand there? Tap one. Then tap the check mark.",
+  "why-biome.old-field.why": "The climate there is right for trees. Seeds come with wind and animals.",
+  "why-biome.tundra-july": "What does the land look like in July? Tap one. Then tap the check mark.",
+  "why-biome.tundra-july.why": "Little rain falls, but the water has nowhere to go and dries up slowly.",
+  "why-biome.two-coasts": "Why in three places so far apart? Tap one. Then tap the check mark.",
+  "why-biome.two-coasts.why": "A biome shows up wherever warmth and rain are right for it."
+ }
+}

@@ -1,0 +1,159 @@
+{
+ "title": "Drawing tools and surfaces",
+ "intro": "Your child is learning that a mark is made by two things: the tool and the surface under it. Change one, and the mark changes.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "Your child may know the names but not what the surfaces do.",
+   "next": "Feel both, then put one drop of water on each."
+  },
+  "does-not-know-it-yet": {
+   "means": "The word may be new to your child.",
+   "next": "Look for one at home or in a store and touch it."
+  },
+  "blames-the-hand": {
+   "means": "Your child may not be thinking of the surface.",
+   "next": "Ask, \"Would it work on other paper?\""
+  },
+  "buys-something-dearer": {
+   "means": "Your child may think that the price makes the mark.",
+   "next": "Try the cheap one on another surface first."
+  },
+  "changes-everything": {
+   "means": "Your child may want it to work quickly.",
+   "next": "Ask, \"How will you know which change helped?\""
+  },
+  "mixes-up-the-cure": {
+   "means": "Your child may not have looked at what goes wrong.",
+   "next": "Ask, \"Does it slide, soak in or wave?\""
+  }
+ },
+ "tasks": {
+  "which-surface-is-it": {
+   "title": "Which surface is it?",
+   "about": "This checks whether your child knows surfaces by what they do."
+  },
+  "what-does-not-fit": {
+   "title": "What does not fit?",
+   "about": "This checks whether your child can find what does not fit: tool, surface or water."
+  },
+  "with-a-first-coat-or-without": {
+   "title": "With or without a coat",
+   "materials": "You need {s}, as big as two hands. Also white washable or acrylic paint made for children, one bright color, two brushes, clean water and a cloth.",
+   "setup": "Your child paints one half white and lets it dry fully. The other half stays bare.",
+   "say": "Ask first, \"What will a red stripe look like on each half?\" Paint one stripe with much water and one with little, right across both halves. Look at once and again dry. Usual result: {see}. Ask, \"What did the white coat do?\" It lets less sink in, and its white shines through. Say, \"Painters do this too. The first coat is often called gesso.\" Ask, \"When would you like the bare half better?\"",
+   "watch": [
+    {
+     "see": "Names both things: less sinking in, and a white ground.",
+     "means": "Your child has looked closely.",
+     "next": "Ask, \"What would a black first coat do?\""
+    },
+    {
+     "see": "The white coat waves or cracks.",
+     "means": "It is too thick, or not dry yet.",
+     "next": "Say, \"Two thin coats are better than one thick one.\""
+    },
+    {
+     "see": "The two halves look nearly the same.",
+     "means": "The paint was thick.",
+     "next": "Try the stripe with more water."
+    },
+    {
+     "see": "Likes the bare one more.",
+     "means": "That is a choice with a reason.",
+     "next": "Ask, \"For what picture?\""
+    }
+   ],
+   "safety": "Use paint made for children, with the AP seal, the words \"conforms to ASTM D4236\" and no warning on the label. It is not for eating. Cover cuts first. The brush never goes in the mouth. Never shape its tip with the lips. Put paint water in a wide, marked jar that is no drinking cup. Keep food and drinks off the table. Pour the water away right after. Wash hands after. Wipe wet floors. Use no gesso from a store unless its label has the same seal. No sanding."
+  },
+  "only-one-change": {
+   "title": "Only one change",
+   "materials": "For the start, {bad}. Also three or four other tools and surfaces from your home, such as cardboard, a paper bag, printer paper or baking parchment, and a sheet for notes.",
+   "setup": "Your child makes the first mark with {bad}. It goes wrong.",
+   "say": "Say, \"We want {want}. The rule is one change at a time.\" Your child says the change, bets, tries it and writes down \"changed this, got that\". Then they go back to the start and change something else. After three tries ask, \"Which change did the most? Was it the tool, the surface or how you did it? How do you know? What if we had changed two things at once?\"",
+   "watch": [
+    {
+     "see": "Goes back to the start before the next change.",
+     "means": "Your child understands a fair test.",
+     "next": "Ask, \"What would you tell somebody who has the same trouble?\""
+    },
+    {
+     "see": "Changes two things.",
+     "means": "Your child may be in a hurry.",
+     "next": "Say, \"Good, it works. Which of the two was it?\""
+    },
+    {
+     "see": "Finds that two changes both help.",
+     "means": "That is quite possible.",
+     "next": "Ask, \"Which one is easier? Which one costs less?\""
+    },
+    {
+     "see": "Says that they cannot draw.",
+     "means": "Your child is blaming the hand.",
+     "next": "Let the hand do the same on another surface."
+    }
+   ],
+   "safety": "Use paint made for children, with the AP seal, the words \"conforms to ASTM D4236\" and no warning on the label. It is not for eating. Cover cuts first. The brush never goes in the mouth. Never shape its tip with the lips. Put paint water in a wide, marked jar that is no drinking cup. Keep food and drinks off the table. Pour the water away right after. Wash hands after. Wipe wet floors. Small pieces (crayon bits, marker caps) are a choking risk for a child under 3 or one who mouths things."
+  },
+  "pack-for-this-job": {
+   "title": "Pack for this job",
+   "materials": "What you have at home, such as papers, cardboard, pencils, crayons, pens and paint, and a sheet for a list.",
+   "setup": "Nobody buys anything.",
+   "say": "Say, \"The job is {job}.\" Your child chooses one tool and one surface and says what each must be able to do. For you, what counts is {need}. You choose another pair, also with reasons. Both make a test strip as long as a finger. Ask, \"Which pair does the job? What would you take if that one were gone? Did the price matter?\"",
+   "watch": [
+    {
+     "see": "Gives a reason that has to do with the job.",
+     "means": "Your child chooses by what a thing can do.",
+     "next": "Ask, \"What is the weak point of your pair?\""
+    },
+    {
+     "see": "Takes the favorite one.",
+     "means": "Your child knows it best.",
+     "next": "Ask, \"What will it do in the rain, or when it is tiny?\""
+    },
+    {
+     "see": "Chooses something you did not think of.",
+     "means": "It may be better.",
+     "next": "Test it together."
+    },
+    {
+     "see": "Wants to buy the right thing.",
+     "means": "Your child thinks of the store first.",
+     "next": "Ask, \"What at home does nearly the same?\""
+    }
+   ],
+   "safety": "If you use paint, use washable paint made for children, with the AP seal and no warning on the label. Cover cuts first and wash hands after. Use blunt scissors, sitting down. No knife and no loose blade. Small pieces (crayon bits, marker caps) are a choking risk for a child under 3 or one who mouths things."
+  }
+ },
+ "lines": {
+  "surface.why": "Each surface has its own feel and does its own thing to a mark.",
+  "surface": "Which surface is it? Tap one. Then tap the check mark.",
+  "surface.cloth": "Cloth has threads, so it feels woven and bends a little under the brush.",
+  "surface.wood": "Wood is stiff. A flat board does not give way under the brush.",
+  "surface.smooth": "Pressed between hot rollers it gets smooth. Thin pen lines like that.",
+  "surface.rough": "Big bumps and hollows. A nearly dry brush only touches the bumps.",
+  "surface.news": "Thin, cheap and grayish. It turns yellow in the light.",
+  "surface.trace": "You can see through it, so you can follow a drawing below.",
+  "surface.board": "Two flat sheets with a wavy one between them.",
+  "surface.shine": "The shiny coat closes the paper, so pencil and chalk find no hold.",
+  "surface.black": "The sheet is dark from the start, so you add the light.",
+  "surface.cold": "It has small bumps, fewer than rough paper and more than smooth paper.",
+  "fit.slip": "What would you change first?",
+  "fit.slip.why": "The same crayon worked on paper, so the crayon is fine. The folder is too smooth to hold the wax.",
+  "fit.soak": "What helps?",
+  "fit.soak.why": "The bare board soaks up the paint. A first coat fills it, so the next one stays on top.",
+  "fit.two": "What was the cause?",
+  "fit.two.why": "After two changes, either one may have helped. Change one, look, then change the other.",
+  "fit.pool": "Why?",
+  "fit.pool.why": "This paper has a coat that holds off water and fat. Watercolor needs paper that takes in a little.",
+  "fit.wave": "Which change fits this trouble?",
+  "fit.wave.why": "Wet paper swells, and a thin sheet cannot hold itself flat. Thicker paper waves less.",
+  "fit.price": "What does that show?",
+  "fit.price.why": "The bag has bumps that hold the wax, the shiny card has none. For a printed photo the shiny card is the better one.",
+  "fit.cloth": "Why?",
+  "fit.cloth.why": "Ink creeps along threads and fibers. On smooth, firm paper the same pen draws a thin line.",
+  "fit.stiff": "What is the simplest cure?",
+  "fit.stiff.why": "A firm support holds the paper still. A piece of thick cardboard will do.",
+  "fit.test": "What is a fair test?",
+  "fit.test.why": "Change only one thing. If the pencil is dark on the other paper, it was the card."
+ }
+}

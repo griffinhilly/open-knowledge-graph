@@ -1,0 +1,702 @@
+{
+ "topic": "what-is-a-life-cycle",
+ "understand": {
+  "same": "behind all life cycles is one pattern: begin, grow, be grown, make new ones",
+  "kind": "the circle is about the kind; one living thing has a start and an end",
+  "any": "dying can come at any stage; it does not close the circle, the new ones do",
+  "all": "every kind has one: animals, plants, fungi, even bacteria that split in two; but not every single one has young",
+  "speed": "a round can take twenty minutes, a year, or many years",
+  "not": "the moon, the seasons and water go round too, but nothing is born there; they are other cycles"
+ },
+ "can": {
+  "which": {
+   "claim": "recognize",
+   "does": "tells a life cycle from other circles and from a one-way story"
+  },
+  "place": {
+   "claim": "recognize",
+   "does": "places a stage of any living thing in the common pattern"
+  },
+  "reason": {
+   "claim": "explain",
+   "does": "uses the pattern on odd cases"
+  },
+  "lay": {
+   "claim": "produce",
+   "does": "lays two life cycles over each other and finds what is the same"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "finds where a circle can break, and what could be done"
+  }
+ },
+ "errors": {
+  "misses-a-life-cycle": {
+   "looks": "does not see that this is a life cycle",
+   "suggests": "may think only of animals",
+   "next": "ask: does it make new ones of its kind?"
+  },
+  "mixes-up-the-stages": {
+   "looks": "puts it into another part of the circle",
+   "suggests": "may go by size or by looks",
+   "next": "ask: can it make new ones already?"
+  },
+  "puts-death-into-the-joint": {
+   "looks": "says dying closes the circle",
+   "suggests": "may think that the end joins the start",
+   "next": "ask: what is there first when the new round begins?"
+  },
+  "takes-any-circle-for-life": {
+   "looks": "calls any circle a life cycle",
+   "suggests": "the word cycle is used for many things",
+   "next": "ask: is anybody born here?"
+  },
+  "takes-one-life-for-the-circle": {
+   "looks": "takes one life from start to end for the circle",
+   "suggests": "may think that the circle is about one animal",
+   "next": "ask: where do the next ones come from?"
+  },
+  "thinks-all-take-the-same-time": {
+   "looks": "goes by how long it takes",
+   "suggests": "may think that every life cycle takes a year",
+   "next": "ask: how long does a mouse need? and an elephant?"
+  },
+  "thinks-everyone-must-have-young": {
+   "looks": "says a single living thing without young does not count",
+   "suggests": "may mix up the kind and the one",
+   "next": "say: the kind goes on through some of them; many never have young, and that is fine"
+  },
+  "does-not-check-the-end": {
+   "looks": "mixes up a story that goes round and one that ends",
+   "suggests": "may have stopped before the end of the line",
+   "next": "ask: what comes after the last word? does it begin again?"
+  }
+ },
+ "lines": {
+  "circle-kind": "is this a life cycle, another kind of cycle, or a story that does not go round?",
+  "circle-kind.life": "something lives, grows and makes new ones of its kind, and those do the same",
+  "circle-kind.other": "it comes round again and again, but nothing here is born or grows up",
+  "circle-kind.once": "it has a start and an end, and nothing starts it again from here",
+  "circle-kind.w15": "that is the life of one dog, from start to end; the circle would need new puppies",
+  "circle-kind.w19": "the egg is cooked, so no new hen can come from it",
+  "circle-kind.w21": "that is the life of one tree, from start to end; the circle would need new seeds",
+  "circle-place": "where on the circle of its kind does this belong?",
+  "circle-place.begin": "here a new life starts, and it has not begun to grow up yet",
+  "circle-place.grow": "it is on its way, but it cannot make new ones yet",
+  "circle-place.grown": "it is grown, and new ones come from it",
+  "circle-why.who-starts": "who is right?",
+  "circle-why.who-starts.why": "a circle has no first point; you may begin where you like and go round in the same direction",
+  "circle-why.george": "what happened to the life cycle of his kind?",
+  "circle-why.george.why": "when there are no new ones, the circle of that kind is broken for good; that is called extinct",
+  "circle-why.cicada": "which of them has a life cycle?",
+  "circle-why.cicada.why": "what counts is the pattern, not the time",
+  "circle-why.mule": "where do new mules come from?",
+  "circle-why.mule.why": "mules have no circle of their own; people pair a horse and a donkey each time; it is one of the odd cases",
+  "circle-why.salmon": "does their circle go on?",
+  "circle-why.salmon.why": "one round ends for the parents; the next began with the eggs",
+  "circle-why.where-death": "where does dying belong?",
+  "circle-why.where-death.why": "many die young, some old; the circle is closed by new babies, not by dying",
+  "circle-why.bacteria": "is that a life cycle?",
+  "circle-why.bacteria.why": "it begins, grows and makes new ones: that is all it takes",
+  "circle-why.aunt": "do those helpers belong to the life cycle of wolves?",
+  "circle-why.aunt.why": "the kind goes on through some of them; grown means grown, with or without young"
+ },
+ "tasks": [
+  {
+   "id": "which-kind-of-story",
+   "can": "which",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "circle-kind",
+    "groups": {
+     "life": "a life cycle",
+     "other": "another cycle",
+     "once": "does not go round"
+    },
+    "items": [
+     {
+      "t": "egg, chick, hen, new egg",
+      "g": "life",
+      "e": {
+       "other": "misses-a-life-cycle",
+       "once": "misses-a-life-cycle"
+      }
+     },
+     {
+      "t": "acorn, seedling, oak, new acorn",
+      "g": "life",
+      "e": {
+       "other": "misses-a-life-cycle",
+       "once": "misses-a-life-cycle"
+      }
+     },
+     {
+      "t": "spore, green flake, fern, new spore",
+      "g": "life",
+      "e": {
+       "other": "misses-a-life-cycle",
+       "once": "misses-a-life-cycle"
+      }
+     },
+     {
+      "t": "cub, young bear, grown bear, new cub",
+      "g": "life",
+      "e": {
+       "other": "misses-a-life-cycle",
+       "once": "misses-a-life-cycle"
+      }
+     },
+     {
+      "t": "egg, tadpole, frog, new egg",
+      "g": "life",
+      "e": {
+       "other": "misses-a-life-cycle",
+       "once": "misses-a-life-cycle"
+      }
+     },
+     {
+      "t": "one bacterium grows and splits into two, and they do the same",
+      "g": "life",
+      "e": {
+       "other": "misses-a-life-cycle",
+       "once": "misses-a-life-cycle"
+      }
+     },
+     {
+      "t": "spore, threads in the soil, mushroom, new spore",
+      "g": "life",
+      "e": {
+       "other": "misses-a-life-cycle",
+       "once": "misses-a-life-cycle"
+      }
+     },
+     {
+      "t": "new moon, half moon, full moon, new moon",
+      "g": "other",
+      "e": {
+       "life": "takes-any-circle-for-life",
+       "once": "does-not-check-the-end"
+      }
+     },
+     {
+      "t": "rain, river, sea, cloud, rain",
+      "g": "other",
+      "e": {
+       "life": "takes-any-circle-for-life",
+       "once": "does-not-check-the-end"
+      }
+     },
+     {
+      "t": "spring, summer, fall, winter, spring",
+      "g": "other",
+      "e": {
+       "life": "takes-any-circle-for-life",
+       "once": "does-not-check-the-end"
+      }
+     },
+     {
+      "t": "Monday, Tuesday and so on, until Monday",
+      "g": "other",
+      "e": {
+       "life": "takes-any-circle-for-life",
+       "once": "does-not-check-the-end"
+      }
+     },
+     {
+      "t": "high tide, low tide, high tide",
+      "g": "other",
+      "e": {
+       "life": "takes-any-circle-for-life",
+       "once": "does-not-check-the-end"
+      }
+     },
+     {
+      "t": "red light, green light, yellow light, red light",
+      "g": "other",
+      "e": {
+       "life": "takes-any-circle-for-life",
+       "once": "does-not-check-the-end"
+      }
+     },
+     {
+      "t": "morning, noon, evening, night, morning",
+      "g": "other",
+      "e": {
+       "life": "takes-any-circle-for-life",
+       "once": "does-not-check-the-end"
+      }
+     },
+     {
+      "t": "one dog: puppy, grown dog, old dog",
+      "g": "once",
+      "e": {
+       "life": "takes-one-life-for-the-circle",
+       "other": "takes-one-life-for-the-circle"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "wood, fire, ash",
+      "g": "once",
+      "e": {
+       "life": "takes-any-circle-for-life",
+       "other": "does-not-check-the-end"
+      }
+     },
+     {
+      "t": "flour, dough, bread, crumbs",
+      "g": "once",
+      "e": {
+       "life": "takes-any-circle-for-life",
+       "other": "does-not-check-the-end"
+      }
+     },
+     {
+      "t": "new candle, short candle, no candle",
+      "g": "once",
+      "e": {
+       "life": "takes-any-circle-for-life",
+       "other": "does-not-check-the-end"
+      }
+     },
+     {
+      "t": "raw egg, pan, fried egg",
+      "g": "once",
+      "e": {
+       "life": "takes-one-life-for-the-circle",
+       "other": "does-not-check-the-end"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "new shirt, old shirt, rag",
+      "g": "once",
+      "e": {
+       "life": "takes-any-circle-for-life",
+       "other": "does-not-check-the-end"
+      }
+     },
+     {
+      "t": "one tree: seedling, tall tree, fallen trunk",
+      "g": "once",
+      "e": {
+       "life": "takes-one-life-for-the-circle",
+       "other": "takes-one-life-for-the-circle"
+      },
+      "w": "w21"
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "where-on-the-circle",
+   "can": "place",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "circle-place",
+    "groups": {
+     "begin": "the beginning",
+     "grow": "growing up",
+     "grown": "grown, with new ones"
+    },
+    "items": [
+     {
+      "t": "an acorn on the ground",
+      "g": "begin",
+      "e": {
+       "grow": "mixes-up-the-stages",
+       "grown": "mixes-up-the-stages"
+      }
+     },
+     {
+      "t": "a warm egg under a robin",
+      "g": "begin",
+      "e": {
+       "grow": "mixes-up-the-stages",
+       "grown": "mixes-up-the-stages"
+      }
+     },
+     {
+      "t": "a fern spore on wet soil",
+      "g": "begin",
+      "e": {
+       "grow": "mixes-up-the-stages",
+       "grown": "mixes-up-the-stages"
+      }
+     },
+     {
+      "t": "frog eggs in clear jelly",
+      "g": "begin",
+      "e": {
+       "grow": "mixes-up-the-stages",
+       "grown": "mixes-up-the-stages"
+      }
+     },
+     {
+      "t": "a dry bean in a packet",
+      "g": "begin",
+      "e": {
+       "grow": "mixes-up-the-stages",
+       "grown": "mixes-up-the-stages"
+      }
+     },
+     {
+      "t": "a ladybug’s egg on a leaf",
+      "g": "begin",
+      "e": {
+       "grow": "mixes-up-the-stages",
+       "grown": "mixes-up-the-stages"
+      }
+     },
+     {
+      "t": "a salmon egg in the gravel",
+      "g": "begin",
+      "e": {
+       "grow": "mixes-up-the-stages",
+       "grown": "mixes-up-the-stages"
+      }
+     },
+     {
+      "t": "a tadpole with back legs",
+      "g": "grow",
+      "e": {
+       "begin": "mixes-up-the-stages",
+       "grown": "mixes-up-the-stages"
+      }
+     },
+     {
+      "t": "a fat caterpillar",
+      "g": "grow",
+      "e": {
+       "begin": "mixes-up-the-stages",
+       "grown": "mixes-up-the-stages"
+      }
+     },
+     {
+      "t": "a knee-high oak without acorns",
+      "g": "grow",
+      "e": {
+       "begin": "mixes-up-the-stages",
+       "grown": "mixes-up-the-stages"
+      }
+     },
+     {
+      "t": "a lamb that still drinks milk",
+      "g": "grow",
+      "e": {
+       "begin": "mixes-up-the-stages",
+       "grown": "mixes-up-the-stages"
+      }
+     },
+     {
+      "t": "a pupa on a twig",
+      "g": "grow",
+      "e": {
+       "begin": "mixes-up-the-stages",
+       "grown": "mixes-up-the-stages"
+      }
+     },
+     {
+      "t": "a bean plant with its first four leaves",
+      "g": "grow",
+      "e": {
+       "begin": "mixes-up-the-stages",
+       "grown": "mixes-up-the-stages"
+      }
+     },
+     {
+      "t": "a chick that is getting its first real feathers",
+      "g": "grow",
+      "e": {
+       "begin": "mixes-up-the-stages",
+       "grown": "mixes-up-the-stages"
+      }
+     },
+     {
+      "t": "a hen that lays eggs",
+      "g": "grown",
+      "e": {
+       "begin": "mixes-up-the-stages",
+       "grow": "mixes-up-the-stages"
+      }
+     },
+     {
+      "t": "a sunflower full of ripe seeds",
+      "g": "grown",
+      "e": {
+       "begin": "mixes-up-the-stages",
+       "grow": "mixes-up-the-stages"
+      }
+     },
+     {
+      "t": "a cat with four kittens",
+      "g": "grown",
+      "e": {
+       "begin": "mixes-up-the-stages",
+       "grow": "mixes-up-the-stages"
+      }
+     },
+     {
+      "t": "a butterfly that puts eggs on a leaf",
+      "g": "grown",
+      "e": {
+       "begin": "mixes-up-the-stages",
+       "grow": "mixes-up-the-stages"
+      }
+     },
+     {
+      "t": "a fern with brown dots under its leaves",
+      "g": "grown",
+      "e": {
+       "begin": "mixes-up-the-stages",
+       "grow": "mixes-up-the-stages"
+      }
+     },
+     {
+      "t": "a mushroom that lets out spores",
+      "g": "grown",
+      "e": {
+       "begin": "mixes-up-the-stages",
+       "grow": "mixes-up-the-stages"
+      }
+     },
+     {
+      "t": "an oak that drops acorns",
+      "g": "grown",
+      "e": {
+       "begin": "mixes-up-the-stages",
+       "grow": "mixes-up-the-stages"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "odd-circles",
+   "can": "reason",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "circle-why",
+    "items": [
+     {
+      "id": "who-starts",
+      "a": "Both of them",
+      "no": {
+       "Only Ada, since a life starts with the egg": "takes-one-life-for-the-circle",
+       "Only Ben, since somebody must lay it": "takes-one-life-for-the-circle"
+      },
+      "show": "Ada draws the circle of a frog and begins with the egg. Ben begins with the grown frog."
+     },
+     {
+      "id": "george",
+      "a": "It stopped.",
+      "no": {
+       "It goes on without any tortoises.": "takes-any-circle-for-life",
+       "It waits until he is born again.": "takes-one-life-for-the-circle"
+      },
+      "show": "Lonesome George was the last giant tortoise of his kind. He died in 2012 and had no young."
+     },
+     {
+      "id": "cicada",
+      "a": "Each of them has one.",
+      "no": {
+       "Only the fast one.": "thinks-all-take-the-same-time",
+       "Only the cicada, it lives longer.": "thinks-all-take-the-same-time"
+      },
+      "show": "Some cicadas need 17 years for one round. A fruit fly needs about ten days."
+     },
+     {
+      "id": "mule",
+      "a": "From horses and donkeys",
+      "no": {
+       "From grown mules, like all animals": "thinks-everyone-must-have-young",
+       "From nowhere": "thinks-everyone-must-have-young"
+      },
+      "show": "A mule has a horse for a mother and a donkey for a father. Mules nearly always stay without young."
+     },
+     {
+      "id": "salmon",
+      "a": "Yes, through the eggs",
+      "no": {
+       "No, dead is dead": "takes-one-life-for-the-circle",
+       "Yes, the dead ones come back to life": "takes-one-life-for-the-circle"
+      },
+      "show": "Many Pacific salmon die soon after they have laid their eggs."
+     },
+     {
+      "id": "where-death",
+      "a": "It can come at any stage.",
+      "no": {
+       "Between grown rabbit and new baby": "puts-death-into-the-joint",
+       "Nowhere, since circles have no end": "puts-death-into-the-joint"
+      },
+      "show": "You draw the life cycle of a rabbit."
+     },
+     {
+      "id": "bacteria",
+      "a": "Yes, a very short one",
+      "no": {
+       "No, there is no baby": "misses-a-life-cycle",
+       "No, it is far too quick": "thinks-all-take-the-same-time"
+      },
+      "show": "A bacterium grows, then splits into two. After twenty minutes in a warm place both split again."
+     },
+     {
+      "id": "aunt",
+      "a": "Yes, not every wolf needs pups.",
+      "no": {
+       "No, they never grew up.": "thinks-everyone-must-have-young",
+       "No, without pups they do not count as wolves.": "thinks-everyone-must-have-young"
+      },
+      "show": "In one wolf pack only one pair has pups. The other grown wolves help to feed them."
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "two-circles-on-top",
+   "can": "lay",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "a sunflower",
+      "b": "a frog",
+      "same": "seed and egg begin; seedling and tadpole grow; the plant in bloom and the frog are grown; both leave new ones",
+      "diff": "the sunflower stays in one place and dies in the fall; the frog changes its shape and lives for years"
+     },
+     {
+      "a": "an oak",
+      "b": "a cat",
+      "same": "acorn and newborn kitten begin; young tree and young cat grow; both are grown one day and can have new ones",
+      "diff": "an oak needs decades, a cat less than a year; the cat feeds its young, the oak does not"
+     },
+     {
+      "a": "a fern",
+      "b": "a butterfly",
+      "same": "spore and egg begin; green flake and caterpillar grow; the big fern and the butterfly make new spores or eggs",
+      "diff": "both have a stage that looks quite different; the butterfly needs one kind of plant for its eggs, the fern needs wet ground"
+     }
+    ]
+   },
+   "materials": "paper | a plate to draw round | two colored pencils",
+   "setup": "draw one large circle | write four words round it: begins, grows, is grown, makes new ones",
+   "ask": "say: write or draw {a} inside the circle and {b} outside it, stage beside stage | ask: what is the same? | answer: {same} | ask: what is different? | {diff} | ask: which word could we leave out, and it would still be a circle? | none: without new ones it is only a line | ask: find a living thing that does not fit in at all | hard: try a mushroom, a bacterium, a whale",
+   "watch": [
+    {
+     "see": "matches by what the stage does, not by looks",
+     "means": "may see the pattern behind them",
+     "next": "ask: what goes beside the pupa in a plant? | nothing fits well; that is fine"
+    },
+    {
+     "see": "ends with: it dies",
+     "means": "natural: one living thing does end",
+     "next": "ask: what joins the end to the beginning?"
+    },
+    {
+     "see": "wants to put in people",
+     "means": "fits too: baby, growing up, grown",
+     "next": "say: yes, people belong here; and many grown people have no children, which is just as fine"
+    },
+    {
+     "see": "finds more stages for one than for the other",
+     "means": "right: a stage can be split",
+     "next": "ask: which four does every one of them have?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "where-can-it-break",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "the monarch butterfly",
+      "ev": "all the milkweed in a region is mowed",
+      "brk": "the eggs and caterpillars: caterpillars eat nothing but milkweed",
+      "fix": "grown-ups leave milkweed standing, or plant the kind that grows wild in the region; its sap is poisonous and hurts eyes, so children do not touch it",
+      "who2": "grown butterflies still find nectar for a while"
+     },
+     {
+      "who": "the salmon",
+      "ev": "a high dam is built across the river",
+      "brk": "the way back: grown fish cannot reach the gravel where they lay eggs",
+      "fix": "a fish ladder, a kind of water stair round the dam, or taking old dams away",
+      "who2": "fish that are already in the sea go on for some years"
+     },
+     {
+      "who": "the sea turtle",
+      "ev": "bright lamps shine on the beach at night",
+      "brk": "the young ones: they crawl toward the lamps, not to the sea",
+      "fix": "switch off or shade the lamps while turtles nest and hatch",
+      "who2": "old turtles live on for decades, so at first nobody may notice"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "draw the circle of {who} together, with four stages or more",
+   "ask": "say: now this happens: {ev} | ask: at which place does the circle break? put a cross there | answer: {brk} | ask: what happens to the stages after it? and who does not notice at first? | {who2} | ask: what could people do? | one way: {fix} | ask: how would you find out whether it worked?",
+   "watch": [
+    {
+     "see": "says one broken stage is enough to stop it all",
+     "means": "may see that every stage counts",
+     "next": "ask: how many years until we would notice?"
+    },
+    {
+     "see": "wants to catch the animals and raise them at home",
+     "means": "a kind thought",
+     "next": "say: that is work for trained people; what can we do about the place?"
+    },
+    {
+     "see": "says they will get used to it",
+     "means": "may think that animals can change as they need to",
+     "next": "ask: could a caterpillar decide to like grass?"
+    },
+    {
+     "see": "gets sad about it",
+     "means": "it is sad, and people do help",
+     "next": "look up together a place where it got better"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "the stages of single animals and plants": "covered by animal-life-cycles, plant-life-cycle, metamorphosis and egg-to-adult",
+  "people and their families as an example": "only if the child asks; not everybody has or wants children",
+  "dying": "told plainly in one item, no card on it"
+ },
+ "sources": [
+  "https://beyondpenguins.ehe.osu.edu/?p=2290",
+  "https://www.learner.org/?p=1673 (summary only)",
+  "https://en.wikipedia.org/wiki/Lonesome_George",
+  "https://missouripoisoncenter.org/is-this-a-poison/milkweed/"
+ ]
+}

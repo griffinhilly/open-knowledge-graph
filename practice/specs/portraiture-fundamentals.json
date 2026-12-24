@@ -1,0 +1,398 @@
+{
+ "topic": "portraiture-fundamentals",
+ "understand": {
+  "half": "the eyes sit about halfway between the top of the head and the chin; most people draw them too high",
+  "why": "we look at eyes, nose and mouth and forget the forehead and the top of the head",
+  "guide": "guide lines are a start; then look, for every face differs from the guide",
+  "place": "place all parts lightly first, then work on each; small moves change who it seems to be",
+  "more": "a portrait can also tell about a person by things, clothes and place; the person decides what is shown"
+ },
+ "can": {
+  "why": {
+   "claim": "explain",
+   "does": "finds what makes a drawn head look odd"
+  },
+  "half": {
+   "claim": "produce",
+   "does": "finds the middle of a head by folding"
+  },
+  "move": {
+   "claim": "explain",
+   "does": "shows what a small move of the parts does"
+  },
+  "doll": {
+   "claim": "transfer",
+   "does": "draws a doll or a toy face by comparing"
+  },
+  "tell": {
+   "claim": "transfer",
+   "does": "makes a portrait with things that a person chose"
+  }
+ },
+ "errors": {
+  "eyes-too-high": {
+   "looks": "puts the eyes near the top",
+   "suggests": "sees the face and forgets the head above it",
+   "next": "fold the oval in half: where is the middle?"
+  },
+  "one-part-at-a-time": {
+   "looks": "finishes one eye before the rest has a place",
+   "suggests": "likes to begin with eyes",
+   "next": "ask: where will the chin be?"
+  },
+  "the-guide-is-the-law": {
+   "looks": "trusts the guide more than the eyes",
+   "suggests": "may think that one face is the right one",
+   "next": "ask: what is different on this one?"
+  },
+  "must-look-alike": {
+   "looks": "thinks that a portrait is only about likeness",
+   "suggests": "knows it from photos",
+   "next": "ask: what else could tell who this is?"
+  },
+  "forgets-to-ask": {
+   "looks": "decides over the person",
+   "suggests": "may not have thought of it",
+   "next": "ask: how would you like it if it were you?"
+  },
+  "looks-at-parts-not-places": {
+   "looks": "sees the parts, but not where they sit",
+   "suggests": "may be comparing the parts one by one",
+   "next": "move one paper eye a little and ask: who is it now?"
+  }
+ },
+ "lines": {
+  "head.high": "where do eyes sit on most heads?",
+  "head.high.why": "half of 8 is 4 | most grown-up heads have the eyes about halfway down",
+  "head.room": "what did you leave no room for?",
+  "head.room.why": "above the eyes there is about as much head as below them | a face that fills the whole oval puts the eyes too high",
+  "head.one": "what helps next time?",
+  "head.one.why": "first a place for each part, then the details | a line across the head keeps the eyes together",
+  "head.line": "where do you draw them?",
+  "head.line.why": "the guide is for a start | the doll in front of you tells the rest",
+  "head.tilt": "what will look wrong?",
+  "head.tilt.why": "the guide lines tip with the head | eyes, nose and mouth go with them",
+  "head.turn": "where does the middle line of the face go?",
+  "head.turn.why": "the face has turned, so its middle has turned too | one half looks narrower than the other",
+  "head.things": "can that be a portrait?",
+  "head.things.why": "things can tell what a person does and likes | artists have made such portraits too",
+  "head.ask": "what do you do?",
+  "head.ask.why": "it is your drawing, but your cousin’s face | the one who is shown has a say",
+  "head.same": "do they look like the same person?",
+  "head.same.why": "where the parts sit matters as much as the parts | a tiny move can make a new person"
+ },
+ "tasks": [
+  {
+   "id": "why-does-this-head-look-odd",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "gen": "askAbout",
+   "params": {
+    "ask": "head",
+    "items": [
+     {
+      "id": "high",
+      "show": "A drawn head is 8 inches high. The eyes are 2 inches from the top.",
+      "a": "About 4 inches down, halfway to the chin",
+      "no": {
+       "About 1 inch down, close to the hair": "eyes-too-high",
+       "Just where they are": "eyes-too-high"
+      }
+     },
+     {
+      "id": "room",
+      "show": "You drew a big oval, then a face that fills all of it, from edge to edge.",
+      "a": "The forehead and the hair",
+      "no": {
+       "The chin and the lower lip of the face": "eyes-too-high",
+       "The nose": "looks-at-parts-not-places"
+      }
+     },
+     {
+      "id": "one",
+      "show": "You finished one eye with every eyelash. Then the other one landed much lower.",
+      "a": "A light line for both eyes",
+      "no": {
+       "Drawing the first eye still more carefully": "one-part-at-a-time",
+       "Starting with the ear": "one-part-at-a-time"
+      }
+     },
+     {
+      "id": "line",
+      "show": "You draw a doll. The guide says: eyes in the middle. On this doll they sit much lower.",
+      "a": "Lower, as on the doll",
+      "no": {
+       "In the middle, as the guide says so": "the-guide-is-the-law",
+       "Halfway between the two places": "the-guide-is-the-law"
+      }
+     },
+     {
+      "id": "tilt",
+      "show": "A head tips to the left. You draw the line for the eyes level.",
+      "a": "The eyes stay level, though the whole head is tipped over",
+      "no": {
+       "Nothing, because eyes are always level on every head": "the-guide-is-the-law",
+       "Nothing, if they sit right in the middle": "the-guide-is-the-law"
+      }
+     },
+     {
+      "id": "turn",
+      "show": "A toy head is turned to the side. You see one ear and the tip of the nose near the far cheek.",
+      "a": "Toward the far side",
+      "no": {
+       "Through the exact middle of the oval": "the-guide-is-the-law",
+       "There is none on a turned head": "the-guide-is-the-law"
+      }
+     },
+     {
+      "id": "things",
+      "show": "A portrait shows only a pair of muddy boots, a violin and a red scarf on a chair.",
+      "a": "Yes, it tells about someone",
+      "no": {
+       "No, a portrait has to have two eyes and a nose": "must-look-alike",
+       "Only with a name on it": "must-look-alike"
+      }
+     },
+     {
+      "id": "ask",
+      "show": "You drew your cousin. Your cousin does not want the drawing on the wall.",
+      "a": "Leave it off the wall and ask what may be done with it",
+      "no": {
+       "Hang it up, as the drawing is yours": "forgets-to-ask",
+       "Send it to everybody in the family": "forgets-to-ask"
+      }
+     },
+     {
+      "id": "same",
+      "show": "Two drawn faces have the same eyes, noses and mouths. In one, the eyes stand far apart.",
+      "a": "No, the gap changes it",
+      "no": {
+       "Yes, because all of the parts are the same": "looks-at-parts-not-places",
+       "Yes, if the hair is the same too": "looks-at-parts-not-places"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "fold-the-head-in-half",
+   "can": "half",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "a baker who is just back from vacation"
+     },
+     {
+      "who": "a captain of a flying ship"
+     },
+     {
+      "who": "a queen who would rather be a gardener"
+     }
+    ]
+   },
+   "materials": "paper | scissors | a pencil, an eraser | crayons",
+   "setup": "your child draws {who}, only the head and shoulders, any way; a made-up person",
+   "ask": "say: put that sheet away. now a second one of the same person | your child cuts out a big oval and folds it top to bottom, then side to side; opens it: there are two lines | eyes on the line across. nose about halfway from there to the chin, mouth between nose and chin | the top quarter is for hair or a hat | get out the first sheet: where were the eyes? fold it from hat line to chin and see | ask: which head do you like? which one would you use for a cartoon? | say: nearly everybody draws eyes too high at first, grown-ups too",
+   "watch": [
+    {
+     "see": "is surprised how low the eyes sit",
+     "means": "a common surprise",
+     "next": "ask: what is all the room above for?"
+    },
+    {
+     "see": "the first one had them in the middle already",
+     "means": "knows it or has looked well",
+     "next": "ask: how did you know?"
+    },
+    {
+     "see": "likes the first one better",
+     "means": "a drawing need not follow the guide",
+     "next": "say: fine. when would you use the fold?"
+    },
+    {
+     "see": "asks to measure your face",
+     "means": "curious",
+     "next": "say: a doll or a made-up head today; real faces are not for measuring"
+    }
+   ],
+   "safety": "scissors: blunt ones, sitting down; no knife, no loose blade | pencils and pens: point down when walking about | small pieces: choking risk for a child under 3 or one who mouths things (eraser, crayon bits) | say nothing about anybody’s real face, neither nice nor unkind; the talk is about marks on paper and made-up people | nobody is photographed"
+  },
+  {
+   "id": "the-face-that-moves-house",
+   "can": "move",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "the eyes up, then down",
+      "t": "with a high forehead many people see somebody younger"
+     },
+     {
+      "m": "the eyes closer together, then farther apart",
+      "t": "it seems to be another person each time"
+     },
+     {
+      "m": "the mouth up close to the nose, then far down",
+      "t": "the chin grows or shrinks"
+     }
+    ]
+   },
+   "materials": "two ovals of paper | two eyes, a nose and a mouth, cut from paper, for a made-up person | paper to draw on",
+   "setup": "lay the parts on one oval in the usual places; the other oval has the same parts drawn on it and stays as it is, to compare",
+   "ask": "say: we change nothing but the places. today: {m} | after each move say who it could be now: an age or a mood | draw the two that are most different, small | for you: {t}; not everybody sees the same | then bring one part back to its place with closed eyes, open them, mend it | ask: which move changed most? how far did you have to move it?",
+   "watch": [
+    {
+     "see": "tells a different person after a tiny move",
+     "means": "sees how much the place matters",
+     "next": "ask: what is the smallest move that you can still notice?"
+    },
+    {
+     "see": "makes a monster",
+     "means": "good fun",
+     "next": "ask: how many moves back to a baker?"
+    },
+    {
+     "see": "says a real person looks like that",
+     "means": "it slips out",
+     "next": "say: this one is made up; let us give it a name of its own"
+    },
+    {
+     "see": "moves the whole face together",
+     "means": "keeps the parts apart as they were",
+     "next": "ask: what did that change?"
+    }
+   ],
+   "safety": "scissors: blunt ones, sitting down; no knife, no loose blade | small pieces: choking risk for a child under 3 or one who mouths things (paper bits) | say nothing about anybody’s real face, neither nice nor unkind; the talk is about marks on paper and made-up people | nobody is photographed"
+  },
+  {
+   "id": "a-portrait-of-a-toy",
+   "can": "doll",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "toy": "a doll",
+      "q": "does the guide fit: are the eyes in the middle, or lower?"
+     },
+     {
+      "toy": "a teddy bear",
+      "q": "how far is it from the eyes to the nose, compared with the width of the nose?"
+     },
+     {
+      "toy": "a puppet or a mask",
+      "q": "what is much bigger or smaller than on the guide?"
+     }
+    ]
+   },
+   "materials": "{toy} | paper, a pencil, an eraser",
+   "setup": "it sits at the height of your child’s eyes and looks straight at them, then a second time turned a little",
+   "ask": "first the whole head, light and big | a light line for the eyes, one for the nose, one for the mouth; no details yet | compare with the pencil at arm’s length: {q} | step back; move a line if it does not fit | only now the eyes, the nose, the mouth, the fur or the hair | then turn the toy a little to one side: where does the middle line go? | ask: what makes it this one and no other? add that",
+   "watch": [
+    {
+     "see": "moves the light lines before drawing details",
+     "means": "compares first",
+     "next": "ask: which line did you move most?"
+    },
+    {
+     "see": "draws one eye to the end first",
+     "means": "the usual habit",
+     "next": "say: only dots for now"
+    },
+    {
+     "see": "draws a person’s face on the bear",
+     "means": "the guide has taken over",
+     "next": "ask: what sits where the forehead would be?"
+    },
+    {
+     "see": "finds one special thing, such as a torn ear",
+     "means": "that is what makes it this toy",
+     "next": "say: make that a little stronger"
+    }
+   ],
+   "safety": "blunt end of the pencil up, away from all faces, an arm’s length clear on every side | pencils and pens: point down when walking about | small pieces: choking risk for a child under 3 or one who mouths things (eraser, loose toy parts)"
+  },
+  {
+   "id": "a-portrait-without-a-face",
+   "can": "tell",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "somebody at home",
+      "how": "ask them for three things they use or love"
+     },
+     {
+      "who": "a person from a book you know well",
+      "how": "choose three things from the story"
+     },
+     {
+      "who": "somebody far away whom you both like, such as a grandparent or a friend",
+      "how": "ask them by phone together, if they want to"
+     }
+    ]
+   },
+   "materials": "paper, crayons or colored pencils",
+   "setup": "your child chooses: {who}",
+   "ask": "{how} | ask: where would the three things be: on a chair, in a pocket, on a window sill? | your child draws the place and the things, no face | the person may say what should not be shown | show it to somebody who knows them: who could it be? how can you tell? | ask: what does it tell that a face would not?",
+   "watch": [
+    {
+     "see": "chooses the place with a reason",
+     "means": "tells more than a list",
+     "next": "ask: what time of day is it there?"
+    },
+    {
+     "see": "the person wants one thing out",
+     "means": "their right",
+     "next": "choose another one together"
+    },
+    {
+     "see": "nobody guesses who it is",
+     "means": "the things fit many people",
+     "next": "ask for one thing that only this person has"
+    },
+    {
+     "see": "wants to add the face after all",
+     "means": "then it is another kind of portrait",
+     "next": "ask the person first"
+    }
+   ],
+   "safety": "the person decides what is shown and who sees it; nothing secret or sad has to be told | calls only together with you | pencils and pens: point down when walking about | small pieces: choking risk for a child under 3 or one who mouths things (crayon bits)"
+  }
+ ],
+ "left_out": {
+  "your own face in the mirror": "self-portraits",
+  "faces that show a feeling": "making-faces-and-expressions-in-art",
+  "measuring or comparing real faces": "hurts easily; toys and made-up people do the job",
+  "light on a face": "chiaroscuro uses toys"
+ },
+ "sources": [
+  "https://stockton.edu/social-behavioral-sciences/documents/ostrofsky2016knowledge.pdf",
+  "https://doaj.org/article/3536519b523849d7ada6475c188fe061 (summary only)",
+  "https://oudev.stockton.edu/social-behavioral-sciences/documents/ostrofsky2015children.pdf (summary only)"
+ ]
+}
